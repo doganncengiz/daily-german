@@ -1,0 +1,56 @@
+{
+  "mc": [
+    {
+      "q": "Wie viele der befragten Firmen sagen, dass die Regierung ihre Ankündigungen zu langsam umsetzt?",
+      "o": ["Drei Viertel.", "90 Prozent.", "100 Prozent."],
+      "c": 1,
+      "why": "<b>90 Prozent</b> der Firmen sagen, die Regierung sei zu langsam. Drei Viertel ist die Zahl der Firmen, die keinen spürbaren Bürokratieabbau erwarten, und 100 sind die ersten Tage der Regierung."
+    },
+    {
+      "q": "Was finden die Unternehmen an der Politik der Regierung gut?",
+      "o": ["Dass die Stromsteuer für alle sinken soll.", "Dass die Bürokratie schon spürbar weniger geworden ist.", "Dass das Paket vom Juli bereits ganz umgesetzt ist."],
+      "c": 0,
+      "why": "Lob gibt es für die <b>niedrigere Stromsteuer</b>. Beim Bürokratieabbau sind die Firmen skeptisch, und laut Text sind viele Punkte des Juli-Pakets bis heute nicht umgesetzt."
+    },
+    {
+      "q": "An wie vielen Sonn- oder Feiertagen im Jahr dürfen Geschäfte in NRW höchstens öffnen?",
+      "o": ["An fünf.", "An 61.", "An acht."],
+      "c": 2,
+      "why": "Das Ladenöffnungsgesetz erlaubt höchstens <b>acht</b> Sonn- oder Feiertage. Fünf ist die maximale Zahl der Öffnungsstunden, 61 die Zahl der Orte mit offenem Sonntag heute."
+    },
+    {
+      "q": "Was braucht es für einen verkaufsoffenen Sonntag?",
+      "o": ["Die Erlaubnis, an zwei Sonntagen direkt hintereinander zu öffnen.", "Eine Öffnung schon am Vormittag.", "Einen Anlass, zum Beispiel einen Weihnachtsmarkt in der Nähe."],
+      "c": 2,
+      "why": "Es braucht einen <b>Anlass</b>, also ein öffentliches Interesse – in der Adventszeit meistens einen Weihnachtsmarkt. Zwei Sonntage hintereinander sind gerade nicht erlaubt, und die Läden dürfen erst ab 13 Uhr öffnen."
+    },
+    {
+      "q": "Warum sah Joshua Kimmich die Rote Karte?",
+      "o": ["Wegen einer Tätlichkeit: Er zog einen Gegenspieler an den Haaren.", "Weil er in der 78. Minute ein Tor verhinderte.", "Weil er nach dem Spiel den Schiedsrichter kritisierte."],
+      "c": 0,
+      "why": "Kimmich zog Alexander Rössing-Lelesiit an den Haaren – eine <b>Tätlichkeit</b>, in der 44. Minute. In der 78. Minute schoss HSV-Spieler Adeline knapp vorbei, und nach dem Spiel kritisierte Kimmich sich selbst."
+    },
+    {
+      "q": "Wie ist die Lage an der Tabellenspitze nach dem Samstag?",
+      "o": ["Bayern ist jetzt Tabellenführer mit 24 Punkten.", "Dortmund hat 24 Punkte, Bayern 23, und der BVB hat ein Spiel weniger.", "Dortmund hat schon vier Punkte Vorsprung."],
+      "c": 1,
+      "why": "<b>Dortmund 24, Bayern 23</b> – und der BVB hat noch ein Spiel mehr vor sich. Bayern hat die Spitze verpasst, und vier Punkte Vorsprung hätte Dortmund erst nach einem Sieg gegen Leverkusen."
+    }
+  ],
+  "schreib": [
+    "Meine Chefin hat gesagt, das Projekt <b>sei</b> wichtig und wir <b>würden</b> mehr Zeit bekommen. <span class=\"hint\">Nach „sagen“ in Berichten: „sei“, nicht „ist“; und bei „wir/sie“ hilft oft „würden“, weil „wir bekommen“ wie der Indikativ aussieht.</span>",
+    "Ohne den Stau <b>wäre</b> ich pünktlich <b>angekommen</b>, und ich <b>hätte</b> das Meeting nicht <b>verpasst</b>. <span class=\"hint\">„ankommen“ ist ein Bewegungsverb – also „wäre angekommen“, nicht „hätte angekommen“.</span>",
+    "Damit ich mich im Kurs wohlfühle, <b>braucht es</b> eine ruhige Atmosphäre und Zeit für Fragen. <span class=\"hint\">„Es braucht“ steht immer im Singular, auch wenn danach mehrere Dinge kommen.</span>",
+    "Mein Lieblingsverein <b>ist</b> am Samstag wieder <b>nicht über</b> ein 1:1 <b>hinausgekommen</b>. <span class=\"hint\">„hinauskommen“ bildet das Perfekt mit „sein“; das „über“ braucht den Akkusativ: über einen Punkt, über ein 1:1.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Für mich ist der Sonntag eigentlich ein Ruhetag, weil …",
+      "Ab und zu finde ich einen verkaufsoffenen Sonntag aber ganz praktisch, zum Beispiel …",
+      "Ich verstehe, dass es dafür einen Anlass braucht, denn …",
+      "In meinem Heimatland ist das ganz anders: Dort …",
+      "Wenn ich ehrlich bin, würde ich mir … wünschen."
+    ],
+    "modell": "Für mich ist der Sonntag eigentlich ein Ruhetag – ich arbeite die ganze Woche und brauche einen Tag ohne Termine. Ab und zu finde ich einen <b>verkaufsoffenen</b> Sonntag aber praktisch, zum Beispiel im Advent, wenn ich Geschenke kaufen muss und samstags alles voll ist. Dann verbinde ich den Weihnachtsmarkt mit einem kleinen <b>Einkaufsbummel</b>. Ich verstehe auch, dass es einen <b>Anlass</b> braucht, denn die Verkäuferinnen und Verkäufer wollen am Sonntag auch frei haben. In meinem Heimatland sind die Geschäfte sonntags fast immer offen, und am Anfang fand ich die Regel in Deutschland komisch – heute genieße ich die Ruhe."
+  }
+}

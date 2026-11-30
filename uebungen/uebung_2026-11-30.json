@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "Was ändert sich bei der Rente nach 45 Beitragsjahren?",
+      "o": [
+        "Sie wird ganz abgeschafft – ab 2028 gibt es nur noch Rente mit Abschlägen.",
+        "Sie bleibt, aber Zeiten mit Arbeitslosengeld, Krankengeld oder Minijobs zählen nicht mehr.",
+        "Sie bleibt, aber Kindererziehung und Pflege zählen nicht mehr."
+      ],
+      "c": 1,
+      "why": "Laut Text bleibt die abschlagsfreie Rente nach 45 Beitragsjahren – aber Arbeitslosengeld, Krankengeld und Minijobs werden nicht mehr angerechnet. Abgeschafft wird sie nicht, und Kindererziehung und Pflege zählen ausdrücklich weiter."
+    },
+    {
+      "q": "Wie viel weniger Rente bekommt man nach dem Entwurf, wenn man drei Jahre früher aufhört?",
+      "o": [
+        "10,8 Prozent",
+        "27 Prozent",
+        "14,4 Prozent"
+      ],
+      "c": 2,
+      "why": "Mit 0,4 Prozent pro Monat sind es nach drei Jahren lebenslang 14,4 Prozent weniger. 10,8 Prozent ist der heutige Abschlag, und 27 Prozent ist der Anteil der Menschen, die den Weg über die 45 Beitragsjahre verlieren."
+    },
+    {
+      "q": "Was kritisiert Marcel Fratzscher?",
+      "o": [
+        "Der Plan treffe vor allem Menschen mit kleinen Renten.",
+        "Der Plan belaste vor allem Menschen mit hohen Einkommen.",
+        "Die Koalition habe sich schon geeinigt, ohne die Ökonomen zu fragen."
+      ],
+      "c": 0,
+      "why": "Fratzscher nennt den Plan „sozial kontraproduktiv“, weil er vor allem Menschen mit kleinen Renten treffe. Von hohen Einkommen spricht er nicht, und eine Einigung in der Koalition gibt es laut Text gerade noch nicht."
+    }
+  ],
+  "schreib": [
+    "<b>Wer</b> nach 18 Uhr noch im Büro <b>arbeitet</b>, <b>muss</b> sich beim Pförtner abmelden. <span class=\"hint\">Nach dem Wer-Satz direkt das Verb – nicht „…, er muss …“.</span>",
+    "Meine Kollegin sagt, sie <b>habe</b> den Bericht schon gestern <b>verschickt</b> und der Kunde <b>sei</b> zufrieden. <span class=\"hint\">Konjunktiv I: „sie habe“, „er sei“ – nicht „sie hat habe“. Im Gespräch geht auch „…, dass sie … verschickt hat“.</span>",
+    "Ab Januar <b>müssen</b> wir <b>mit</b> höheren Beiträgen für die Krankenkasse <b>rechnen</b>. <span class=\"hint\">„mit“ + Dativ: „mit höheren Beiträgen“, nicht „mit höhere Beiträge“.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Ich persönlich möchte gern bis … arbeiten, weil …",
+      "Ich kann verstehen, dass …, aber …",
+      "Für Menschen mit körperlich schwerer Arbeit …",
+      "Das geht mir zu weit.",
+      "Ein fairer Kompromiss wäre für mich …"
+    ],
+    "modell": "Ich persönlich möchte gern bis 65 arbeiten, aber nicht länger – ich habe im Lager angefangen, und mein Rücken merkt das schon. Ich kann verstehen, dass das Rentenalter an die <b>Lebenserwartung</b> gekoppelt werden soll, weil wir heute länger leben und länger Rente bekommen. Für Menschen mit körperlich schwerer Arbeit finde ich das aber nicht fair. Höhere <b>Abschläge</b> treffen vor allem Leute, die einfach nicht mehr können. Deshalb ist das Thema zu Recht so <b>umstritten</b> – ein fairer Kompromiss wäre für mich eine Ausnahme für schwere Berufe."
+  }
+}

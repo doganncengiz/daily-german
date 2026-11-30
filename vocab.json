@@ -1492,13 +1492,17 @@
     "erk": "Eine erste Fassung, die noch überarbeitet wird.",
     "bsp": "Ich schicke dir heute noch einen ersten Entwurf.",
     "dates": [
-      "2026-09-14"
+      "2026-09-14",
+      "2026-11-30"
     ],
     "sq": "drafti, versioni i parë",
     "tr": "taslak, ilk versiyon",
     "uk": "проєкт, чернетка",
     "ar": "مسوّدة، صيغة أولى",
-    "fa": "پیش‌نویس، نسخه اول"
+    "fa": "پیش‌نویس، نسخه اول",
+    "es": "borrador, proyecto",
+    "fr": "projet, ébauche",
+    "it": "bozza, progetto"
   },
   {
     "de": "erfahrungsgemäß",
@@ -4416,7 +4420,8 @@
     "bsp": "Die Vier-Tage-Woche bleibt in Deutschland umstritten.",
     "dates": [
       "2026-08-13",
-      "2026-11-18"
+      "2026-11-18",
+      "2026-11-30"
     ],
     "sq": "i kontestuar, i diskutueshëm",
     "tr": "tartışmalı",
@@ -6970,7 +6975,8 @@
     "bsp": "Im Dezember gibt es bei uns einen verkaufsoffenen Sonntag.",
     "dates": [
       "2026-09-20",
-      "2026-10-03"
+      "2026-10-03",
+      "2026-11-29"
     ],
     "sq": "me dyqane të hapura (të dielën)",
     "tr": "mağazaların açık olduğu (pazar)",
@@ -9195,7 +9201,8 @@
     "erk": "Viele Regeln, Formulare und Verfahren bei Ämtern und Firmen.",
     "bsp": "Kleine Betriebe leiden unter zu viel Bürokratie.",
     "dates": [
-      "2026-10-08"
+      "2026-10-08",
+      "2026-11-29"
     ],
     "sq": "burokracia",
     "tr": "bürokrasi",
@@ -12340,7 +12347,8 @@
     "erk": "Die ersten Plätze in der Tabelle.",
     "bsp": "Bayern und Dortmund stehen an der Tabellenspitze.",
     "dates": [
-      "2026-11-01"
+      "2026-11-01",
+      "2026-11-29"
     ],
     "sq": "kreu i tabelës",
     "tr": "puan tablosunun zirvesi",
@@ -15328,5 +15336,294 @@
     "es": "desperdiciar (una ventaja)",
     "fr": "gâcher (une avance)",
     "it": "sprecare (un vantaggio)"
+  },
+  {
+    "de": "die Enttäuschung",
+    "en": "disappointment",
+    "erk": "Das Gefühl, wenn etwas schlechter ist, als man gehofft hat.",
+    "bsp": "Die Enttäuschung der Unternehmen ist riesig.",
+    "dates": [
+      "2026-11-29"
+    ],
+    "sq": "zhgënjimi",
+    "tr": "hayal kırıklığı",
+    "uk": "розчарування",
+    "ar": "خيبة الأمل",
+    "fa": "ناامیدی",
+    "es": "la decepción",
+    "fr": "la déception",
+    "it": "la delusione"
+  },
+  {
+    "de": "das Familienunternehmen",
+    "en": "family business",
+    "erk": "Eine Firma, die einer Familie gehört und oft von ihr geführt wird.",
+    "bsp": "Viele Familienunternehmen sind mit der Regierung unzufrieden.",
+    "dates": [
+      "2026-11-29"
+    ],
+    "sq": "biznes familjar",
+    "tr": "aile şirketi",
+    "uk": "сімейне підприємство",
+    "ar": "شركة عائلية",
+    "fa": "شرکت خانوادگی",
+    "es": "la empresa familiar",
+    "fr": "l'entreprise familiale",
+    "it": "l'azienda di famiglia"
+  },
+  {
+    "de": "die Schulnote",
+    "en": "school grade, mark",
+    "erk": "Eine Bewertung von 1 (sehr gut) bis 6 (ungenügend), wie in der Schule.",
+    "bsp": "Die Firmen geben der Regierung nur noch die Schulnote 4,5.",
+    "dates": [
+      "2026-11-29"
+    ],
+    "sq": "nota (në shkollë)",
+    "tr": "okul notu",
+    "uk": "шкільна оцінка",
+    "ar": "الدرجة المدرسية",
+    "fa": "نمره (مدرسه)",
+    "es": "la nota escolar",
+    "fr": "la note (scolaire)",
+    "it": "il voto (scolastico)"
+  },
+  {
+    "de": "etwas zurückfahren",
+    "en": "to scale back, to cut back",
+    "erk": "Etwas reduzieren, weniger davon machen.",
+    "bsp": "Viele Firmen fahren ihre Investitionen in Deutschland zurück.",
+    "dates": [
+      "2026-11-29"
+    ],
+    "sq": "pakësoj diçka",
+    "tr": "bir şeyi azaltmak, kısmak",
+    "uk": "скорочувати щось",
+    "ar": "يقلّص شيئًا",
+    "fa": "کاهش دادن چیزی",
+    "es": "reducir algo",
+    "fr": "réduire quelque chose",
+    "it": "ridurre qualcosa"
+  },
+  {
+    "de": "das Ladenöffnungsgesetz",
+    "en": "shop opening hours law",
+    "erk": "Ein Gesetz, das regelt, wann Geschäfte öffnen dürfen.",
+    "bsp": "Das Ladenöffnungsgesetz erlaubt höchstens acht offene Sonntage im Jahr.",
+    "dates": [
+      "2026-11-29"
+    ],
+    "sq": "ligji për orarin e dyqaneve",
+    "tr": "mağaza açılış saatleri yasası",
+    "uk": "закон про години роботи магазинів",
+    "ar": "قانون ساعات عمل المتاجر",
+    "fa": "قانون ساعات کار مغازه‌ها",
+    "es": "la ley de horarios comerciales",
+    "fr": "la loi sur les horaires d'ouverture des magasins",
+    "it": "la legge sugli orari dei negozi"
+  },
+  {
+    "de": "der Anlass",
+    "en": "occasion, reason",
+    "erk": "Ein Ereignis oder ein Grund, warum etwas stattfindet.",
+    "bsp": "Für einen verkaufsoffenen Sonntag braucht es einen Anlass.",
+    "dates": [
+      "2026-11-29"
+    ],
+    "sq": "rasti, arsyeja",
+    "tr": "vesile, sebep",
+    "uk": "привід, нагода",
+    "ar": "مناسبة، سبب",
+    "fa": "مناسبت، دلیل",
+    "es": "la ocasión, el motivo",
+    "fr": "l'occasion, le motif",
+    "it": "l'occasione, il motivo"
+  },
+  {
+    "de": "die Kommune",
+    "en": "municipality, local authority",
+    "erk": "Eine Stadt oder Gemeinde mit eigener Verwaltung.",
+    "bsp": "Die Kommune legt fest, welche Straßen öffnen dürfen.",
+    "dates": [
+      "2026-11-29"
+    ],
+    "sq": "komuna",
+    "tr": "belediye",
+    "uk": "громада, муніципалітет",
+    "ar": "البلدية",
+    "fa": "شهرداری",
+    "es": "el municipio",
+    "fr": "la commune",
+    "it": "il comune"
+  },
+  {
+    "de": "der Einkaufsbummel",
+    "en": "shopping stroll",
+    "erk": "Ein gemütlicher Spaziergang durch Geschäfte, ohne Eile.",
+    "bsp": "Nach dem Weihnachtsmarkt machen wir einen Einkaufsbummel.",
+    "dates": [
+      "2026-11-29"
+    ],
+    "sq": "shëtitje për pazar",
+    "tr": "alışveriş gezintisi",
+    "uk": "прогулянка магазинами",
+    "ar": "جولة تسوّق",
+    "fa": "گشت‌وگذار برای خرید",
+    "es": "el paseo de compras",
+    "fr": "la virée shopping",
+    "it": "il giro per negozi"
+  },
+  {
+    "de": "die Tätlichkeit",
+    "en": "act of violence (violent conduct)",
+    "erk": "Im Sport: Ein Spieler greift einen anderen absichtlich körperlich an.",
+    "bsp": "Kimmich sah wegen einer Tätlichkeit die Rote Karte.",
+    "dates": [
+      "2026-11-29"
+    ],
+    "sq": "sulm fizik",
+    "tr": "fiili saldırı",
+    "uk": "насильницькі дії",
+    "ar": "اعتداء جسدي",
+    "fa": "درگیری فیزیکی",
+    "es": "la agresión",
+    "fr": "le geste violent",
+    "it": "la condotta violenta"
+  },
+  {
+    "de": "in Unterzahl",
+    "en": "a man down, with fewer players",
+    "erk": "Mit weniger Spielern auf dem Platz als der Gegner.",
+    "bsp": "Die Bayern spielten die ganze zweite Halbzeit in Unterzahl.",
+    "dates": [
+      "2026-11-29"
+    ],
+    "sq": "me një lojtar më pak",
+    "tr": "eksik oyuncuyla",
+    "uk": "у меншості",
+    "ar": "بنقص عددي",
+    "fa": "با یک بازیکن کمتر",
+    "es": "en inferioridad numérica",
+    "fr": "en infériorité numérique",
+    "it": "in inferiorità numerica"
+  },
+  {
+    "de": "die Sperre",
+    "en": "suspension, ban",
+    "erk": "Ein Spieler darf für einige Spiele nicht mitspielen.",
+    "bsp": "Kimmich rechnet mit einer Sperre.",
+    "dates": [
+      "2026-11-29"
+    ],
+    "sq": "pezullimi",
+    "tr": "men cezası",
+    "uk": "дискваліфікація",
+    "ar": "الإيقاف",
+    "fa": "محرومیت",
+    "es": "la sanción, la suspensión",
+    "fr": "la suspension",
+    "it": "la squalifica"
+  },
+  {
+    "de": "der Abschlag",
+    "en": "deduction, reduction",
+    "erk": "Ein Betrag, der abgezogen wird – zum Beispiel weniger Rente, wenn man früher aufhört zu arbeiten.",
+    "bsp": "Wer mit 64 in Rente geht, muss einen Abschlag akzeptieren.",
+    "dates": [
+      "2026-11-30"
+    ],
+    "sq": "zbritje",
+    "tr": "kesinti",
+    "uk": "відрахування, зменшення",
+    "ar": "خصم، اقتطاع",
+    "fa": "کسر، کاهش",
+    "es": "deducción, reducción",
+    "fr": "décote, réduction",
+    "it": "decurtazione, riduzione"
+  },
+  {
+    "de": "abschlagsfrei",
+    "en": "without deductions",
+    "erk": "Ohne Abzug: Man bekommt die volle Summe.",
+    "bsp": "Nach 45 Beitragsjahren kann man bisher abschlagsfrei in Rente gehen.",
+    "dates": [
+      "2026-11-30"
+    ],
+    "sq": "pa zbritje",
+    "tr": "kesintisiz",
+    "uk": "без відрахувань",
+    "ar": "بدون خصم",
+    "fa": "بدون کسر",
+    "es": "sin deducciones",
+    "fr": "sans décote",
+    "it": "senza decurtazioni"
+  },
+  {
+    "de": "das Beitragsjahr",
+    "en": "year of contributions",
+    "erk": "Ein Jahr, in dem man in die Rentenversicherung eingezahlt hat.",
+    "bsp": "Meine Mutter hat 42 Beitragsjahre, ihr fehlen noch drei.",
+    "dates": [
+      "2026-11-30"
+    ],
+    "sq": "vit kontributi",
+    "tr": "prim ödeme yılı",
+    "uk": "рік страхового стажу",
+    "ar": "سنة اشتراك",
+    "fa": "سال پرداخت حق بیمه",
+    "es": "año de cotización",
+    "fr": "année de cotisation",
+    "it": "anno di contribuzione"
+  },
+  {
+    "de": "anrechnen (auf)",
+    "en": "to count (towards), to credit",
+    "erk": "Etwas wird mitgezählt, wenn man eine Summe oder eine Zeit berechnet.",
+    "bsp": "Die Ausbildung wird auf die Betriebszugehörigkeit angerechnet.",
+    "dates": [
+      "2026-11-30"
+    ],
+    "sq": "llogaris (në)",
+    "tr": "saymak, hesaba katmak",
+    "uk": "зараховувати (до)",
+    "ar": "يحتسب (ضمن)",
+    "fa": "به حساب آوردن",
+    "es": "computar, contar (para)",
+    "fr": "prendre en compte, comptabiliser",
+    "it": "computare, conteggiare"
+  },
+  {
+    "de": "die Lebenserwartung",
+    "en": "life expectancy",
+    "erk": "Wie viele Jahre Menschen im Durchschnitt leben.",
+    "bsp": "Weil die Lebenserwartung steigt, bekommen Menschen heute länger Rente als früher.",
+    "dates": [
+      "2026-11-30"
+    ],
+    "sq": "jetëgjatësia",
+    "tr": "ortalama yaşam süresi",
+    "uk": "очікувана тривалість життя",
+    "ar": "متوسط العمر المتوقع",
+    "fa": "امید به زندگی",
+    "es": "esperanza de vida",
+    "fr": "espérance de vie",
+    "it": "aspettativa di vita"
+  },
+  {
+    "de": "die Last",
+    "en": "burden",
+    "erk": "Etwas Schweres, das jemand tragen muss – oft Kosten oder Pflichten.",
+    "bsp": "Die Lasten der Reform sollten fair zwischen Alt und Jung verteilt werden.",
+    "dates": [
+      "2026-11-30"
+    ],
+    "sq": "barrë",
+    "tr": "yük",
+    "uk": "тягар",
+    "ar": "عبء",
+    "fa": "بار، فشار",
+    "es": "carga",
+    "fr": "charge, fardeau",
+    "it": "onere, peso"
   }
 ]

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 28. November 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:22px;
+  }
+  .badge{
+    display:inline-block;
+    padding:8px 16px;
+    border-radius:999px;
+    font-size:0.85rem;
+    font-weight:600;
+  }
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-bottom:28px;
+  }
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{
+    font-size:1.5rem;
+    font-weight:700;
+    color:var(--heading);
+    margin:0 0 20px 0;
+  }
+
+  .card{
+    position:relative;
+    background:var(--card-bg);
+    border-radius:20px;
+    padding:32px 34px;
+  }
+  .card p{
+    font-size:1.02rem;
+    line-height:1.75;
+    margin:0 0 20px 0;
+  }
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;
+    right:24px;
+    bottom:-20px;
+    width:44px;
+    height:44px;
+    border-radius:50%;
+    background:#ffffff;
+    border:1px solid var(--border-soft);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    color:#8c8778;
+    font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{
+    color:var(--label-grey);
+    font-size:0.72rem;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    font-weight:700;
+  }
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{
+    padding:14px 0;
+    border-bottom:1px solid #e9e3d2;
+  }
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    color:var(--label-grey);
+    font-weight:700;
+    margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{
+    margin-top:34px;
+    font-size:0.8rem;
+    color:#a39d8c;
+    font-style:italic;
+  }
+
+  .art-kicker{
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    font-size:0.72rem;
+    color:var(--label-grey);
+    font-weight:700;
+    margin:0 0 6px 0;
+  }
+  .art-title{
+    font-size:1.12rem;
+    font-weight:700;
+    color:var(--heading);
+    margin:0 0 14px 0;
+    line-height:1.4;
+  }
+  .card + .card{margin-top:30px;}
+  th.group{padding-top:20px;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Sonntag, 29. November 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+
+<section id="lese" class="panel active"><div class="label">Wochenend-Ausgabe</div><h2 class="heading">Note 4,5 für die Regierung, Einkaufen am ersten Advent, Rot für Kimmich</h2>
+<div class="card"><h3 class="art-kicker">Wirtschaft</h3><h4 class="art-title">Familienunternehmen enttäuscht: Die Regierung bekommt nur noch eine 4,5</h4><p>Viele Unternehmen in Deutschland sind unzufrieden mit der Bundesregierung. Das zeigt eine Umfrage des ifo Instituts im Auftrag der Stiftung Familienunternehmen und Politik, über die die Nachrichtenagentur dpa am Samstag berichtet hat. 90 Prozent der befragten Firmen sagen: Die Regierung setzt ihre Ankündigungen zu langsam um.</p><p>Besonders deutlich zeigt sich die Enttäuschung bei der Schulnote. Nach den ersten 100 Tagen der Regierung gaben die Unternehmen noch eine 3,0. Heute geben sie nur noch eine 4,5 – in der Schule wäre das fast schon „mangelhaft“.</p><p>Ein großes Thema ist die Bürokratie. Drei Viertel der Firmen glauben nicht, dass es bis zum Ende der Legislaturperiode einen spürbaren Bürokratieabbau gibt. Dabei ist genau das für sie besonders wichtig. Es gibt aber auch Lob: Dass die Stromsteuer für alle sinken soll, finden die Unternehmen gut.</p><p>Rainer Kirchdörfer, Vorstand der Stiftung, findet deutliche Worte. Die Enttäuschung sei riesig, sagt er. Die Politik tue zu wenig, und viele Firmen würden ihre Investitionen in Deutschland zurückfahren. Am wichtigsten seien jetzt bessere Bedingungen für private Investitionen.</p><p>Zum Hintergrund: Anfang Juli hatte die schwarz-rote Koalition aus CDU/CSU und SPD ein Paket für „Aufschwung und Beschäftigung“ angekündigt. Darin geht es um den Arbeitsmarkt, die Sozialsysteme und weniger Bürokratie. Viele wichtige Punkte sind aber bis heute nicht umgesetzt.</p></div>
+<div class="card"><h3 class="art-kicker">Freizeit</h3><h4 class="art-title">Erster Advent: In 61 Orten in NRW sind heute die Geschäfte offen</h4><p>Heute ist der erste Advent – und in Nordrhein-Westfalen ist er für viele Menschen auch ein Einkaufstag. In 61 Städten und Gemeinden gibt es heute einen verkaufsoffenen Sonntag, zum Beispiel in Düsseldorf, Bonn, Essen, Paderborn, Neuss und Wuppertal. In fast allen Orten haben die Geschäfte von 13 bis 18 Uhr geöffnet.</p><p>Normalerweise bleiben die Läden in Deutschland am Sonntag geschlossen. Das Ladenöffnungsgesetz in NRW erlaubt Ausnahmen nur selten: an höchstens acht Sonn- oder Feiertagen im Jahr, und nie an zwei direkt hintereinander. Außerdem dürfen die Geschäfte erst ab 13 Uhr und höchstens fünf Stunden öffnen.</p><p>Und noch etwas ist wichtig: Es braucht einen Anlass, also ein öffentliches Interesse. In der Adventszeit ist das meistens ein Weihnachtsmarkt in der Nähe der Geschäfte. Die Kommune legt genau fest, welche Straßen und Viertel öffnen dürfen. Deshalb sind in großen Städten oft nur einzelne Stadtteile dabei – in Essen zum Beispiel Steele, Werden und Borbeck, in Bonn Bad Godesberg und Duisdorf. In Düsseldorf öffnen die Stadtmitte, die Altstadt und die Carlstadt.</p><p>Wer heute keine Zeit hat, bekommt bald eine zweite Chance: Am 6. Dezember, dem zweiten Advent, folgen laut aktuellen Terminübersichten unter anderem Köln, Aachen, Bielefeld und Dortmund. Für viele Familien ist das ideal: erst über den Weihnachtsmarkt, dann ein entspannter Einkaufsbummel – ohne den Stress eines vollen Samstags.</p></div>
+<div class="card"><h3 class="art-kicker">Sport</h3><h4 class="art-title">Rot für Kimmich: Bayern nur 0:0 in Hamburg</h4><p>Der FC Bayern hat am Samstag die Tabellenspitze verpasst. Beim Hamburger SV kamen die Münchner am 11. Spieltag nicht über ein 0:0 hinaus. Mit einem Sieg wären sie an Borussia Dortmund vorbeigezogen.</p><p>Kurz vor der Pause veränderte sich das Spiel. In der 44. Minute sah Bayern-Kapitän Joshua Kimmich die Rote Karte. Nach einer Provokation hatte er HSV-Spieler Alexander Rössing-Lelesiit an den Haaren gezogen – eine Tätlichkeit. Die ganze zweite Halbzeit spielten die Bayern deshalb in Unterzahl. Sie hatten zwar rund 70 Prozent Ballbesitz, aber kaum echte Chancen. Der HSV kam dem Siegtor sogar näher: In der 78. Minute schoss Martin Adeline nur knapp vorbei.</p><p>Nach dem Spiel zeigte sich Kimmich selbstkritisch. Die Rote Karte sei sehr dumm gewesen und völlig verdient, sagte er. Er rechnet mit einer Sperre. Trainer Vincent Kompany hatte ohnehin Personalsorgen: Harry Kane, Manuel Neuer und Jamal Musiala fehlten. Am Ende verletzte sich auch noch Konrad Laimer am Sprunggelenk. „Es sieht im Moment nicht gut aus“, sagte Kompany.</p><p>Die Bayern sind damit seit drei Spielen ohne Sieg. In der Tabelle hat Dortmund 24 Punkte, Bayern 23 – der BVB hat aber ein Spiel weniger. Heute um 19:30 Uhr empfängt Dortmund Bayer Leverkusen. Mit einem Sieg wäre der Vorsprung vier Punkte groß.</p><div class="next-btn" onclick="goNext()">↓</div></div>
+</section>
+<section id="vokabular" class="panel"><div class="label">Vokabular</div><h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card"><table><tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+<tr><th class="group" colspan="4">Wirtschaft</th></tr>
+<tr><td>die Bürokratie <span class="rep">(Wiederholung)</span></td><td>bureaucracy, red tape</td><td>Viele Regeln, Formulare und Verfahren bei Ämtern und Firmen.</td><td>Drei Viertel der Firmen erwarten keinen spürbaren Abbau der Bürokratie.</td></tr>
+<tr><td>die Enttäuschung</td><td>disappointment</td><td>Das Gefühl, wenn etwas schlechter ist, als man gehofft hat.</td><td>Die Enttäuschung der Unternehmen ist riesig.</td></tr>
+<tr><td>das Familienunternehmen</td><td>family business</td><td>Eine Firma, die einer Familie gehört und oft von ihr geführt wird.</td><td>Viele Familienunternehmen sind mit der Regierung unzufrieden.</td></tr>
+<tr><td>die Schulnote</td><td>school grade, mark</td><td>Eine Bewertung von 1 (sehr gut) bis 6 (ungenügend), wie in der Schule.</td><td>Die Firmen geben der Regierung nur noch die Schulnote 4,5.</td></tr>
+<tr><td>etwas zurückfahren</td><td>to scale back, to cut back</td><td>Etwas reduzieren, weniger davon machen.</td><td>Viele Firmen fahren ihre Investitionen in Deutschland zurück.</td></tr>
+<tr><th class="group" colspan="4">Freizeit</th></tr>
+<tr><td>verkaufsoffen <span class="rep">(Wiederholung)</span></td><td>with shops open (Sunday)</td><td>So, dass die Geschäfte ausnahmsweise auch am Sonntag öffnen dürfen.</td><td>In 61 Orten in NRW gibt es heute einen verkaufsoffenen Sonntag.</td></tr>
+<tr><td>das Ladenöffnungsgesetz</td><td>shop opening hours law</td><td>Ein Gesetz, das regelt, wann Geschäfte öffnen dürfen.</td><td>Das Ladenöffnungsgesetz erlaubt höchstens acht offene Sonntage im Jahr.</td></tr>
+<tr><td>der Anlass</td><td>occasion, reason</td><td>Ein Ereignis oder ein Grund, warum etwas stattfindet.</td><td>Für einen verkaufsoffenen Sonntag braucht es einen Anlass.</td></tr>
+<tr><td>die Kommune</td><td>municipality, local authority</td><td>Eine Stadt oder Gemeinde mit eigener Verwaltung.</td><td>Die Kommune legt fest, welche Straßen öffnen dürfen.</td></tr>
+<tr><td>der Einkaufsbummel</td><td>shopping stroll</td><td>Ein gemütlicher Spaziergang durch Geschäfte, ohne Eile.</td><td>Nach dem Weihnachtsmarkt machen wir einen Einkaufsbummel.</td></tr>
+<tr><th class="group" colspan="4">Sport</th></tr>
+<tr><td>die Tabellenspitze <span class="rep">(Wiederholung)</span></td><td>top of the table</td><td>Die ersten Plätze in der Tabelle.</td><td>Der FC Bayern hat die Tabellenspitze verpasst.</td></tr>
+<tr><td>die Tätlichkeit</td><td>act of violence (violent conduct)</td><td>Im Sport: Ein Spieler greift einen anderen absichtlich körperlich an.</td><td>Kimmich sah wegen einer Tätlichkeit die Rote Karte.</td></tr>
+<tr><td>in Unterzahl</td><td>a man down, with fewer players</td><td>Mit weniger Spielern auf dem Platz als der Gegner.</td><td>Die Bayern spielten die ganze zweite Halbzeit in Unterzahl.</td></tr>
+<tr><td>die Sperre</td><td>suspension, ban</td><td>Ein Spieler darf für einige Spiele nicht mitspielen.</td><td>Kimmich rechnet mit einer Sperre.</td></tr>
+</table><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="ausdruecke" class="panel"><div class="label">Ausdrücke</div><h2 class="heading">Nützliche Ausdrücke</h2><div class="card"><ul class="expr"><li><b>„deutliche Worte finden“</b> — Klar und direkt sagen, was man denkt, auch wenn es unangenehm ist.<br><i>Der Vorstand der Stiftung findet deutliche Worte.</i></li><li><b>„Zum Hintergrund: …“</b> — So erklärt man kurz, was vorher passiert ist und warum etwas wichtig ist.<br><i>Zum Hintergrund: Im Juli hatte die Koalition ein Paket angekündigt.</i></li><li><b>„Es braucht …“</b> — Etwas ist nötig. Sehr häufig in gesprochener Sprache.<br><i>Für einen offenen Sonntag braucht es einen Anlass.</i></li><li><b>„eine zweite Chance bekommen“</b> — Man kann etwas später noch einmal versuchen.<br><i>Wer heute keine Zeit hat, bekommt am 6. Dezember eine zweite Chance.</i></li><li><b>„nicht über … hinauskommen“</b> — Nicht mehr erreichen als ein bestimmtes Ergebnis.<br><i>Die Bayern kamen nicht über ein 0:0 hinaus.</i></li><li><b>„sich selbstkritisch zeigen“</b> — Die eigenen Fehler offen zugeben.<br><i>Nach dem Spiel zeigte sich Kimmich selbstkritisch.</i></li></ul><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="grammatik" class="panel"><div class="label">Grammatik</div><h2 class="heading">Grammatikbewusstsein</h2><div class="card"><div class="grammar-block"><p><b>Indirekte Rede mit Konjunktiv I: „Die Enttäuschung sei riesig.“</b> Zeitungen geben so wieder, was jemand gesagt hat – ohne zu sagen, ob es stimmt. Die Formen: „er/sie sei“, „er/sie tue“, „sie seien“. Für die Vergangenheit: „Die Rote Karte <i>sei</i> dumm <i>gewesen</i>.“ Wenn der Konjunktiv I genauso aussieht wie der Indikativ (z. B. „sie fahren“), nimmt man „würden“: „Viele Firmen <i>würden</i> ihre Investitionen zurückfahren.“ Typischer Fehler: „Er sagt, die Enttäuschung ist riesig“ ist im Gespräch okay – in einem Bericht oder einer E-Mail an die Chefin wirkt „sei“ aber professioneller und neutraler.</p></div><div class="grammar-block"><p><b>Konjunktiv II der Vergangenheit: „Mit einem Sieg wären sie vorbeigezogen.“</b> So spricht man über etwas, das hätte passieren können, aber nicht passiert ist. Form: „wäre/hätte“ + Partizip II. Verben der Bewegung oder Veränderung nehmen „wäre“: „Sie <i>wären</i> vorbeigezogen“, „Ich <i>wäre</i> gekommen.“ Die meisten anderen Verben nehmen „hätte“: „Mit mehr Zeit <i>hätte</i> ich eingekauft.“ Typischer Fehler: „Sie hätten vorbeigezogen“ – bei Verben mit „sein“ im Perfekt steht auch hier „wäre“.</p></div><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="uebung" class="panel"><div class="label">Übung</div><h2 class="heading">Mini-Übung</h2><div class="card"><div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Wie viele der befragten Firmen sagen, dass die Regierung ihre Ankündigungen zu langsam umsetzt?</li><li>Was finden die Unternehmen an der Politik der Regierung gut?</li><li>An wie vielen Sonn- oder Feiertagen im Jahr dürfen Geschäfte in NRW höchstens öffnen?</li><li>Was braucht es für einen verkaufsoffenen Sonntag?</li><li>Warum sah Joshua Kimmich die Rote Karte?</li><li>Wie ist die Lage an der Tabellenspitze nach dem Samstag?</li></ol></div><div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Gib in indirekter Rede mit Konjunktiv I wieder, was eine Kollegin, ein Freund oder deine Chefin neulich gesagt hat.</li><li>Schreibe einen Satz mit „wäre/hätte“ + Partizip II: Was wäre letzte Woche anders gelaufen, wenn …?</li><li>Benutze „Es braucht …“: Was braucht es, damit du dich bei der Arbeit oder im Kurs wohlfühlst?</li><li>Schreibe einen Satz mit „nicht über … hinauskommen“ – über Sport, ein Projekt oder deine Sprachkenntnisse.</li></ol></div><div class="uebung-block"><h3>Sprechanlass</h3><p>Erzähle in fünf Sätzen: Gehst du an einem verkaufsoffenen Sonntag einkaufen, oder bleibt der Sonntag für dich ein Ruhetag? Sollten Geschäfte in Deutschland sonntags öfter öffnen dürfen? Wie ist das in deinem Heimatland? Benutze „Anlass“ und „Einkaufsbummel“.</p></div><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<p class="source">Quellen, Stand 29. November 2026: <a href="https://www.ariva.de/news/enttaeuschung-in-der-wirtschaft-ueber-bundesregierung-12223378">ariva / dpa-AFX: Enttäuschung in der Wirtschaft über Bundesregierung, 28. November</a>; <a href="https://gewinnermagazin.de/tages-nachrichten-wirtschaft-mittelstand-28-11-2026/">Gewinnermagazin: Tages-Nachrichten Wirtschaft &amp; Mittelstand, 28. November</a>; <a href="https://nrw-news.de/verkaufsoffener-sonntag-in-nrw-am-29-11-2026-shopping-staedte/">nrw-news: Verkaufsoffener Sonntag in NRW am 29.11.2026, 28. November</a>; <a href="https://sport.orf.at/stories/3165564/">ORF Sport: Rot für Kimmich bringt Bayern in Bedrängnis, 28. November</a>; <a href="https://www.ad-hoc-news.de/politik/fc-bayern-spielt-beim-hsv-0-0-und-verliert-kimmich-durch-rot/70565593">ad-hoc-news / dpa: FC Bayern spielt beim HSV 0:0, 28. November</a>; <a href="https://www.gmx.net/magazine/sport/fussball/bundesliga/fc-bayern/normal-art-42994600">GMX: „Normal ist es gar nicht so meine Art“</a>; <a href="https://www.t-online.de/sport/ergebnisse-tabelle/fussball/bundesliga/ergebnisse/sdc_fmdo-22/bundesliga-aktueller-spieltag.html">t-online: Bundesliga Ergebnisse und Tabelle</a>. Für B1/B2 vereinfacht. Die Liste der offenen Orte stammt aus einer Terminübersicht; vor dem Besuch lohnt ein Blick auf die Seite der eigenen Stadt. Tabellenstände vor dem Sonntagsspiel Dortmund – Leverkusen.</p></div>
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

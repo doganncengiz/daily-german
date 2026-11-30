@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 30. November 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;}
+  .badge{display:inline-block;padding:8px 16px;border-radius:999px;font-size:0.85rem;font-weight:600;}
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;}
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{font-size:1.5rem;font-weight:700;color:var(--heading);margin:0 0 20px 0;}
+
+  .card{position:relative;background:var(--card-bg);border-radius:20px;padding:32px 34px;}
+  .card p{font-size:1.02rem;line-height:1.75;margin:0 0 20px 0;}
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;right:24px;bottom:-20px;width:44px;height:44px;
+    border-radius:50%;background:#ffffff;border:1px solid var(--border-soft);
+    display:flex;align-items:center;justify-content:center;
+    cursor:pointer;color:#8c8778;font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{color:var(--label-grey);font-size:0.72rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;}
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{padding:14px 0;border-bottom:1px solid #e9e3d2;}
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;text-transform:uppercase;letter-spacing:.1em;
+    color:var(--label-grey);font-weight:700;margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{margin-top:34px;font-size:0.8rem;color:#a39d8c;font-style:italic;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Montag, 30. November 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+  <section id="lese" class="panel active">
+    <div class="label">Lesetext · Vorbereitet am 30. November</div>
+    <h2 class="heading">Höhere Abschläge, Rente ab 64: Schweitzers Rentenreform sorgt für Streit</h2>
+    <div class="card">
+      <p>Es soll „eine der größten Rentenreformen in der jüngeren Geschichte unseres Landes“ werden – so sagt es Arbeitsminister Alexander Schweitzer (SPD). Am Freitag hat er seinen <b>Entwurf</b> vorgestellt, ein Papier mit rund 287 Seiten. Seitdem wird darüber heftig gestritten, und heute legen auch bekannte Ökonomen nach.</p><p>Der wichtigste Punkt: Die <b>abschlagsfreie</b> Rente nach 45 <b>Beitragsjahren</b>, oft „Rente mit 63“ genannt, bleibt – aber nicht für alle. Zeiten mit Arbeitslosengeld, Krankengeld oder Minijobs sollen nicht mehr auf die 45 Jahre <b>angerechnet</b> werden. Kindererziehung und Pflege zählen weiter. Laut Schweitzer verlieren dadurch etwa 27 Prozent der bisher Berechtigten diesen Weg in die Rente.</p><p>Wer nach 35 Jahren früher aufhört, muss mit höheren <b>Abschlägen</b> rechnen. Ab Juli 2028 sollen es 0,4 statt 0,3 Prozent pro Monat sein. Wer drei Jahre früher geht, bekommt dann lebenslang 14,4 Prozent weniger Rente – heute sind es 10,8 Prozent. Für alle, die 1968 oder später geboren sind, steigt das frühestmögliche Alter dafür von 63 auf 64. Für diese Jahrgänge soll das Rentenalter außerdem an die <b>Lebenserwartung</b> gekoppelt werden. Neu ist auch eine Zusatzrente am Kapitalmarkt: Ab 2028 zahlen Beschäftigte und Arbeitgeber zusätzlich 0,5 Prozent vom Lohn ein, ab 2031 dann 2 Prozent.</p><p>Die Reform ist sehr <b>umstritten</b>. In der Koalition gibt es noch keine Einigung. „Eine Verständigung darauf gibt es nicht“, sagt Kanzleramtschefin Warken (CDU). Den Gewerkschaften gehen die Kürzungen zu weit. DIW-Präsident Marcel Fratzscher nennt den Plan „sozial kontraproduktiv“, weil er vor allem Menschen mit kleinen Renten treffe. Andere Ökonomen kritisieren etwas anderes: Der Entwurf lege die <b>Lasten</b> zu sehr auf die junge Generation.</p><p>Wie geht es weiter? Das Kabinett könnte im Dezember entscheiden, der Bundestag wohl erst Anfang 2027. Bis dahin gilt das alte Recht. Für Beschäftigte heißt das: Wer kurz vor der Rente steht, sollte jetzt genau prüfen, wie viele Beitragsjahre er wirklich hat.</p>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="vokabular" class="panel">
+    <div class="label">Vokabular</div>
+    <h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card">
+      <table>
+        <tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+        <tr><td>der Entwurf <span class="rep">(Wiederholung)</span></td><td>draft, first version</td><td>Eine erste Fassung, die noch überarbeitet wird – bei Gesetzen oft vom Ministerium.</td><td>Der Entwurf geht jetzt in die Abstimmung mit den anderen Ministerien.</td></tr><tr><td>der Abschlag</td><td>deduction, reduction</td><td>Ein Betrag, der abgezogen wird – zum Beispiel weniger Rente, wenn man früher aufhört zu arbeiten.</td><td>Wer mit 64 in Rente geht, muss einen Abschlag akzeptieren.</td></tr><tr><td>abschlagsfrei</td><td>without deductions</td><td>Ohne Abzug: Man bekommt die volle Summe.</td><td>Nach 45 Beitragsjahren kann man bisher abschlagsfrei in Rente gehen.</td></tr><tr><td>das Beitragsjahr</td><td>year of contributions</td><td>Ein Jahr, in dem man in die Rentenversicherung eingezahlt hat.</td><td>Meine Mutter hat 42 Beitragsjahre, ihr fehlen noch drei.</td></tr><tr><td>anrechnen (auf)</td><td>to count (towards), to credit</td><td>Etwas wird mitgezählt, wenn man eine Summe oder eine Zeit berechnet.</td><td>Die Ausbildung wird auf die Betriebszugehörigkeit angerechnet.</td></tr><tr><td>die Lebenserwartung</td><td>life expectancy</td><td>Wie viele Jahre Menschen im Durchschnitt leben.</td><td>Weil die Lebenserwartung steigt, bekommen Menschen heute länger Rente als früher.</td></tr><tr><td>umstritten <span class="rep">(Wiederholung)</span></td><td>controversial</td><td>Wenn Menschen sehr unterschiedlicher Meinung über etwas sind.</td><td>Die Pflicht zur Zusatzrente ist auch bei den Arbeitgebern umstritten.</td></tr><tr><td>die Last</td><td>burden</td><td>Etwas Schweres, das jemand tragen muss – oft Kosten oder Pflichten.</td><td>Die Lasten der Reform sollten fair zwischen Alt und Jung verteilt werden.</td></tr>
+      </table>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="ausdruecke" class="panel">
+    <div class="label">Ausdrücke</div>
+    <h2 class="heading">Nützliche Ausdrücke</h2>
+    <div class="card">
+      <ul class="expr">
+        <li><b>„… legt nach.“</b> — Jemand bringt zusätzliche Argumente, Kritik oder Angebote, nachdem schon etwas gesagt wurde.<br><i>Der Kunde war schon unzufrieden, und heute hat er per E-Mail noch einmal nachgelegt.</i></li><li><b>„… aber nicht für alle.“</b> — Eine Regel gilt weiter, doch nur für einen Teil der Menschen. Gut, um eine Einschränkung kurz anzuhängen.<br><i>Homeoffice bleibt möglich – aber nicht für alle Abteilungen.</i></li><li><b>„mit etwas rechnen müssen“</b> — Man sollte erwarten, dass etwas (meist Unangenehmes) passiert.<br><i>Wegen der Baustelle müssen Pendler diese Woche mit Verspätungen rechnen.</i></li><li><b>„Das geht mir zu weit.“</b> — Etwas ist mehr, als man akzeptieren kann. Höflich, aber klar.<br><i>Dass wir am Wochenende erreichbar sein sollen, geht mir ehrlich gesagt zu weit.</i></li><li><b>„Wie geht es weiter?“</b> — Frage nach den nächsten Schritten. Typisch am Ende von Meetings und Nachrichten.<br><i>Gut, das Problem ist klar. Wie geht es jetzt weiter?</i></li>
+      </ul>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="grammatik" class="panel">
+    <div class="label">Grammatik</div>
+    <h2 class="heading">Grammatikbewusstsein</h2>
+    <div class="card">
+      <div class="grammar-block"><p><b>Indirekte Rede mit Konjunktiv I:</b> „Fratzscher nennt den Plan sozial kontraproduktiv, weil er vor allem Menschen mit kleinen Renten <b>treffe</b>.“ – „Der Entwurf <b>lege</b> die Lasten zu sehr auf die junge Generation.“ Mit <b>treffe</b> und <b>lege</b> zeigt die Zeitung: Das ist die Meinung dieser Person, nicht die Meinung der Redaktion. Bildung: Verbstamm + -e (er <b>habe</b>, er <b>sei</b>, er <b>komme</b>). Im Alltag sagen die meisten einfach „…, dass er Menschen mit kleinen Renten trifft“ oder benutzen „würde“. Typischer Fehler: „Er sagt, er ist krank sei.“ – nur ein Verb: „Er sagt, er <b>sei</b> krank.“</p></div><div class="grammar-block"><p><b>„Wer …, (der) …“ – eine allgemeine Person:</b> „<b>Wer</b> drei Jahre früher <b>geht</b>, <b>bekommt</b> lebenslang 14,4 Prozent weniger.“ „Wer“ bedeutet hier „jede Person, die …“. Der Wer-Satz ist ein Nebensatz (Verb am Ende), danach kommt sofort das Verb des Hauptsatzes. Typischer Fehler: „Wer früher geht, er bekommt weniger.“ – das „er“ ist zu viel. Möglich ist nur „der“ zur Betonung: „Wer zu spät kommt, <b>den</b> bestraft das Leben.“</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="uebung" class="panel"><div class="label">Übung</div><h2 class="heading">Mini-Übung</h2><div class="card"><div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Was ändert sich bei der Rente nach 45 Beitragsjahren?</li><li>Wie viel weniger Rente bekommt man nach dem Entwurf, wenn man drei Jahre früher aufhört?</li><li>Was kritisiert Marcel Fratzscher?</li></ol></div><div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Schreibe einen Satz mit „Wer …, …“ über eine Regel in deiner Firma oder in deinem Alltag.</li><li>Gib wieder, was eine Kollegin oder ein Kollege gesagt hat – in indirekter Rede mit Konjunktiv I (z. B. „Sie sagt, sie habe …“).</li><li>Schreibe einen Satz mit „mit etwas rechnen müssen“ über eine Änderung, die bald kommt.</li></ol></div><div class="uebung-block"><h3>Sprechanlass</h3><p>Bis zu welchem Alter möchtest du arbeiten? Findest du es fair, das Rentenalter an die Lebenserwartung zu koppeln? Sprich vier bis fünf Sätze und benutze „der Abschlag“, „die Lebenserwartung“ und „umstritten“.</p></div></div></section>
+  <p class="source">Quellen (Stand: 30. November 2026, früher Morgen): <a href="https://www.zdfheute.de/politik/rente-mit-63-koalition-schweitzer-vorschlag-100.html">ZDFheute: Schweitzer legt eigenen Vorschlag zu „Rente mit 63“ vor</a> (27.11.; Arbeitslosengeld, Krankengeld, Minijobs zählen nicht mehr, Kindererziehung und Pflege schon; Zitate Schweitzer, Warken); <a href="https://www.boersen-zeitung.de/konjunktur-politik/schweitzers-rentenplaene-fruehrente-bleibt-abschlaege-steigen">Börsen-Zeitung/Reuters: Frührente bleibt, Abschläge steigen</a> (rund 27 % verlieren den Zugang; 0,4 statt 0,3 % pro Monat ab Juli 2028; 14,4 statt 10,8 %; 64 statt 63 ab Jahrgang 1968; Lebenserwartung; Kapitalrente 0,5 % ab 2028, 2 % ab 2031); <a href="https://www.zdfheute.de/wirtschaft/rente-konzept-schweitzer-fratzscher-100.html">ZDFheute: Ökonomen kritisieren Schweitzers Rentenkonzept</a> (Fratzscher, Rocholl/Reddig); <a href="https://www.cash-online.de/a/rentenstreit-warum-schweitzers-vorstoss-die-koalition-spaltet-732032/">cash.: Rentenstreit</a> (rund 287 Seiten; Kabinett im Dezember, Bundestag Anfang 2027; bis dahin gilt das alte Recht). Für B1/B2 vereinfacht.</p>
+</div>
+
+
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

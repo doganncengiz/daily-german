@@ -22,18 +22,18 @@ The end goal (not yet fully reached — see Gaps below): every lesson page
 should let a student read the text *and* do an exercise with instant
 feedback, not just read.
 
-## Status snapshot (2026-11-28)
+## Status snapshot (2026-11-30)
 
-- 130 lessons exist (2026-07-09 → 2026-11-28), all as HTML in `lektionen/`.
+- 132 lessons exist (2026-07-09 → 2026-11-30), all as HTML in `lektionen/`.
   The first 14 (07-09 → 07-23) started as plain `.md` and were backfilled
   into the standard HTML lesson format by `convert_md_lessons.py` — see
   Build pipeline. Both the `.md` source and the generated `.html` are kept.
 - There is intentionally no lesson for 2026-11-14/15. The user decided on
   2026-11-17 to skip that weekend, so it should not be backfilled.
-- **77 lessons** (2026-09-10 → 2026-11-28) have a real exercise
+- **79 lessons** (2026-09-10 → 2026-11-30) have a real exercise
   (multiple-choice + a "Lösungen" answers tab). The other 53 have five tabs
   but no graded exercise — see Gaps.
-- `vocab.json` has 949 entries. Six target languages cover all 130 lessons;
+- `vocab.json` has 966 entries. Six target languages cover all 132 lessons;
   Spanish, French, and Italian begin with the 2026-09-17 lesson and continue
   forward. The July gap was closed on 2026-09-16 by adding 91 deduplicated
   entries with merged date arrays.
@@ -43,6 +43,15 @@ feedback, not just read.
   and a mistake-weighted ten-question game with a saved best score and best
   streak. Its source data lives in `praepositionsverben.json`;
   `build_prep_verbs.py` generates the page.
+- A **Sprechen B2** exam-prep page (added 2026-11-28, class exam is in
+  January 2027) covers "Sprechen Teil 1A – Über ein Thema sprechen" of the
+  Deutsch-Test für den Beruf B2: exam format, general Redemittel, and for
+  each of the 8 official topics phrase groups, vocabulary, sample examiner
+  questions and typical mistakes. Source data: `sprechen_themen.json`;
+  `build_sprechen.py` generates `website/sprechen-b2.html`. See Data schemas.
+  The phrases were written by Claude and reviewed once by Codex on
+  2026-11-30 (brief: `CODEX_SPRECHEN.md`); the two example talks per topic
+  were added after that review. Nothing has been checked by a teacher yet.
 - Existing translations are machine-generated and **not yet checked by
   native speakers**. `PROMPTS.md` has a ready-to-use ChatGPT prompt for a
   first-pass QA sweep.
@@ -166,13 +175,15 @@ very next build with no extra step.
 
 ```
 lektionen/                      all source lesson files, see below
-vocab.json                      master dictionary: vocab from all 130 lessons
+vocab.json                      master dictionary: vocab from all 132 lessons
 praepositionsverben.json        154 verb/preposition entries imported from the teacher workbook
 uebungen/                       dated exercise data, kept out of the project root
-  uebung_YYYY-MM-DD.json        exercise content for one lesson (77 exist so far)
+  uebung_YYYY-MM-DD.json        exercise content for one lesson (79 exist so far)
 build_site.py                   orchestrator: builds website/index.html + copies lessons, then calls the five scripts below
 build_dict.py                   generates website/woerterbuch.html from vocab.json
 build_prep_verbs.py             generates website/verben-mit-praepositionen.html (reference + 10-question game)
+sprechen_themen.json            B2 speaking-exam phrase bank: general Redemittel + the 8 official Teil 1A topics
+build_sprechen.py               generates website/sprechen-b2.html from sprechen_themen.json
 patch_vocab_lang.py             injects the language dropdown into each lesson's vocab table (mutates website/*.html)
 patch_uebung.py                 converts a lesson's exercise into a/b/c multiple choice + adds a Lösungen tab (mutates website/*.html), only for lessons with a matching uebungen/uebung_*.json
 patch_audio.py                  inserts an <audio> player into every Lesetext card that has a matching audio/*.mp3 (mutates website/*.html) — see below
@@ -191,7 +202,7 @@ material/                       background reference only — NOT wired into the
 ### `lektionen/` — source lesson files
 
 ```
-German_Lesson_YYYY-MM-DD.html   one per lesson, 130 total (2026-07-09 → 2026-11-28)
+German_Lesson_YYYY-MM-DD.html   one per lesson, 132 total (2026-07-09 → 2026-11-30)
 German_Lesson_YYYY-MM-DD.md     the 14 earliest lessons (07-09..07-23) in their original
                                  plain-Markdown form, kept alongside the .html generated
                                  from them — treat the .md as the source of truth for
@@ -271,6 +282,7 @@ This regenerates everything under `website/`:
 4. Calls `build_dict.py` → `website/woerterbuch.html`.
 5. Calls `build_prep_verbs.py` → generates the searchable prepositional-verbs
    reference and its random ten-question game.
+   It then calls `build_sprechen.py` → `website/sprechen-b2.html`.
 6. Calls `patch_vocab_lang.py` → adds the language dropdown to every lesson's
    vocab table in `website/`.
 7. Calls `patch_uebung.py` → adds the MCQ exercise + Lösungen tab to any
@@ -369,6 +381,33 @@ given this came from a bulk Excel import, there could be other
 example/verb mismatches not yet caught — same caveat as the unreviewed
 `vocab.json` translations.
 
+**`sprechen_themen.json`** — phrase bank for the B2 speaking exam:
+```json
+{
+  "allgemein": [ { "titel": "...", "hinweis": "...", "phrasen": [["de", "en", "tr"]] } ],
+  "themen": [ {
+    "nr": 1, "kurz": "Arbeitgeber", "aufgabe": "official task text", "tipp": "...",
+    "gruppen": [ { "titel": "Branche", "phrasen": [["de", "en", "tr"]] } ],
+    "wortschatz": [["de", "en", "tr"]],
+    "fragen": ["sample examiner question (Teil 1B), German only"],
+    "fehler": [["falsch", "richtig", "short German reason"]],
+    "beispiele": [ { "titel": "Beispiel A · ...", "teile": [["Einstieg", "talk text with *reused Redemittel* in asterisks"]] } ]
+  } ]
+}
+```
+Phrases and vocabulary are `[German, English, Turkish]` triples. `gruppen`
+follow the hint points in brackets of the official task, framed by an
+"Einstieg" and a "Schluss" group. `beispiele` holds two short model talks
+per topic (125–170 words, German only), split into the same sections;
+text between `*asterisks*` is a phrase taken from the bank and is rendered
+bold, the rest is the speaker's own content. The `aufgabe` texts, the exam format and
+the four assessment criteria on the page are taken from telc's official
+Übungstest 1 (Deutsch-Test für den Beruf B2); everything else is our own
+wording. The page's language select offers only "Nur Deutsch", English and
+Turkish; it reads the shared `dg-lang` key and shows English when another
+language is saved, without overwriting it. The last opened topic is kept in
+`localStorage["dg-sprechen-thema"]`.
+
 ## Design system / hard constraints
 
 These are load-bearing — breaking any of them breaks the site for students on
@@ -403,7 +442,7 @@ Design prompt; keep both in sync if either changes.)
 
 Roughly in priority order for reaching the "read + do an exercise" goal:
 
-1. **53 of 130 lessons have no exercise.** Only 2026-09-10 through 2026-11-28
+1. **53 of 132 lessons have no exercise.** Only 2026-09-10 through 2026-11-30
    have an `uebungen/uebung_*.json`. Backfilling older lessons (or accepting that
    exercises start from Sep 10 onward) is an open decision, not made yet.
 2. **887 existing vocab translations are unreviewed machine output.**

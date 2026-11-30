@@ -45,7 +45,10 @@ BACK_LINK = (
     '<span style="color:#cfc8b4;margin:0 8px;">&middot;</span>'
     '<a href="verben-mit-praepositionen.html" '
     'style="color:#8c8778;text-decoration:none;">'
-    'Verben + Präpositionen</a></p>'
+    'Verben + Präpositionen</a>'
+    '<span style="color:#cfc8b4;margin:0 8px;">&middot;</span>'
+    '<a href="sprechen-b2.html" style="color:#8c8778;text-decoration:none;">'
+    'Sprechen B2</a></p>'
 )
 VIEWPORT = '<meta name="viewport" content="width=device-width, initial-scale=1">'
 
@@ -166,6 +169,13 @@ index = f"""<!DOCTYPE html>
   a.prep .pd{{display:block;font-size:0.85rem;color:#5e7f8d;line-height:1.6;}}
   a.prep .label{{color:#6e95a5;}}
   a.prep:hover .pt{{text-decoration:underline;}}
+  a.sprech{{display:block;background:#f8ece4;border-radius:20px;
+    padding:22px 26px;text-decoration:none;margin-bottom:14px;}}
+  a.sprech .st{{display:block;font-size:1.12rem;font-weight:700;
+    color:#7a4a35;margin:4px 0 6px;}}
+  a.sprech .sd{{display:block;font-size:0.85rem;color:#a07460;line-height:1.6;}}
+  a.sprech .label{{color:#a9806c;}}
+  a.sprech:hover .st{{text-decoration:underline;}}
   .month{{text-transform:uppercase;letter-spacing:.12em;font-size:0.76rem;
     color:var(--label-grey);font-weight:700;margin:26px 0 10px;}}
   ul.lessons{{list-style:none;padding:0;margin:0;}}
@@ -215,6 +225,13 @@ index = f"""<!DOCTYPE html>
     &middot; zufälliges 10er-Spiel mit sofortigem Feedback</span>
   </a>
 
+  <a class="sprech" href="sprechen-b2.html">
+    <span class="label">Sprechen B2 · Prüfungsvorbereitung</span>
+    <span class="st">Über ein Thema sprechen: Redemittel für alle 8 Themen</span>
+    <span class="sd">Ablauf von Teil 1A–1C &middot; Bausteine für jeden Vortrag
+    &middot; je zwei Beispielvorträge, Wortschatz und Prüferfragen pro Thema</span>
+  </a>
+
   {latest_block}
 
   <span class="label">Archiv</span>
@@ -232,7 +249,7 @@ index = f"""<!DOCTYPE html>
 # regenerate the dictionary too, if its generator sits alongside this script
 import subprocess
 _here = Path(__file__).parent
-for _helper in ("build_dict.py", "build_prep_verbs.py", "patch_vocab_lang.py", "patch_uebung.py", "patch_audio.py"):
+for _helper in ("build_dict.py", "build_prep_verbs.py", "build_sprechen.py", "patch_vocab_lang.py", "patch_uebung.py", "patch_audio.py"):
     _p = _here / _helper
     if _p.exists():
         subprocess.run([sys.executable, str(_p), str(OUT)], check=True)

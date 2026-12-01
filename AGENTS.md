@@ -406,7 +406,13 @@ the four assessment criteria on the page are taken from telc's official
 wording. The page's language select offers only "Nur Deutsch", English and
 Turkish; it reads the shared `dg-lang` key and shows English when another
 language is saved, without overwriting it. The last opened topic is kept in
-`localStorage["dg-sprechen-thema"]`.
+`localStorage["dg-sprechen-thema"]`. Navigation is three numbered parts
+(1 Prüfung verstehen, 2 Sätze für jedes Thema, 3 Die 8 Themen; last one
+opened is kept in `localStorage["dg-sprechen-view"]`), each ending in a
+"Weiter" button. Inside a topic only one section shows at a time
+(Bausteine, Beispielvorträge, Wortschatz, Prüferfragen, Typische Fehler)
+via sticky sub-tabs — keep that rather than one long scroll: the user
+could not find things on the first, flat version.
 
 ## Design system / hard constraints
 

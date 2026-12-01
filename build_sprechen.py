@@ -18,7 +18,6 @@ phrase_count = (
     sum(len(g["phrasen"]) for g in data["allgemein"])
     + sum(len(g["phrasen"]) for t in data["themen"] for g in t["gruppen"])
 )
-example_count = sum(len(t.get("beispiele", [])) for t in data["themen"])
 payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
 template = r'''<!DOCTYPE html>
@@ -42,19 +41,39 @@ template = r'''<!DOCTYPE html>
   .back{font-size:.85rem;margin:0 0 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;}
   .back a{color:#8c8778;text-decoration:none;}
   .back span{color:#cfc8b4;}
-  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;}
-  .badge{display:inline-block;padding:8px 16px;border-radius:999px;
-    font-size:.85rem;font-weight:600;background:var(--accent-strong);color:var(--accent);}
   h1{font-size:1.65rem;line-height:1.25;color:var(--heading);margin:0 0 8px;}
   .intro{font-size:.98rem;line-height:1.7;color:#55514a;margin:0 0 20px;}
 
-  .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 18px;}
-  .mode-tabs{display:flex;flex-wrap:wrap;gap:8px;flex:1 1 auto;}
-  .mode-tabs button,.chip{border:1px solid var(--border);border-radius:999px;
+  .top{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin:0 0 16px;}
+  .top .back{margin:0;}
+  .lang{display:flex;align-items:center;gap:8px;font-size:.85rem;color:var(--muted);font-weight:600;}
+  .lang select{background:#fff;border:1px solid var(--border);color:var(--body);
+    border-radius:999px;padding:8px 14px;font-weight:600;cursor:pointer;}
+  .nav3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 22px;}
+  .nav3 button{display:flex;gap:12px;align-items:flex-start;text-align:left;border:2px solid var(--border);
+    border-radius:16px;padding:14px 16px;background:#fff;color:var(--body);cursor:pointer;}
+  .nav3 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--accent-strong);
+    color:var(--accent);font-weight:800;display:grid;place-items:center;}
+  .nav3 b{display:block;color:var(--heading);font-size:1rem;line-height:1.3;}
+  .nav3 small{display:block;color:var(--muted);font-size:.8rem;line-height:1.45;margin-top:3px;}
+  .nav3 button.active{border-color:var(--accent);background:var(--accent-bg);}
+  .nav3 button.active .num{background:var(--accent);color:#fff;}
+  .chip{border:1px solid var(--border);border-radius:999px;
     padding:10px 17px;background:#fff;color:var(--accent);font-weight:700;cursor:pointer;}
-  .mode-tabs button.active,.chip.active{background:var(--accent);border-color:var(--accent);color:#fff;}
-  .bar select{background:#fff;border:1px solid var(--border);color:var(--body);
-    border-radius:999px;padding:10px 16px;font-weight:600;cursor:pointer;}
+  .chip.active{background:var(--accent);border-color:var(--accent);color:#fff;}
+  .pick{font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;color:var(--accent-soft);
+    font-weight:700;margin:0 0 8px;}
+  .subtabs{display:flex;gap:2px;overflow-x:auto;border-bottom:2px solid var(--border);margin:0 0 14px;
+    position:sticky;top:0;background:var(--page-bg);z-index:2;padding-top:6px;}
+  .subtabs button{flex:none;border:none;background:none;padding:10px 12px;font-weight:700;color:var(--muted);
+    cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px;white-space:nowrap;}
+  .subtabs button.active{color:var(--accent);border-bottom-color:var(--accent);}
+  .subtabs small{font-weight:600;opacity:.75;margin-left:4px;}
+  .next{display:flex;justify-content:flex-end;margin-top:18px;}
+  .next button{border:1px solid var(--accent);border-radius:999px;padding:11px 18px;
+    background:var(--accent);color:#fff;font-weight:700;cursor:pointer;text-align:left;}
+  .toc{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px;}
+  .toc .chip{padding:6px 12px;font-size:.84rem;font-weight:600;}
   button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #e6c9b8;outline-offset:2px;}
   .view{display:none;}.view.active{display:block;}
 
@@ -116,30 +135,32 @@ template = r'''<!DOCTYPE html>
     .card{padding:20px 18px;border-radius:16px;}
     .steps{grid-template-columns:1fr 1fr;}
     dl.vocab{grid-template-columns:1fr;}
-    .mode-tabs button{padding:9px 13px;}
+    .nav3{grid-template-columns:1fr;gap:8px;}
+    .nav3 button{padding:12px 14px;}
   }
   @media(max-width:420px){.steps{grid-template-columns:1fr;}}
 </style>
 </head>
 <body>
 <main class="wrap">
-  <p class="back"><a href="index.html">&larr; Alle Lektionen</a><span>&middot;</span><a href="woerterbuch.html">Wörterbuch</a><span>&middot;</span><a href="verben-mit-praepositionen.html">Verben + Präpositionen</a></p>
-  <div class="meta-row"><span class="badge">8 Themen</span><span class="badge">__COUNT__ Redemittel</span><span class="badge">__EXAMPLES__ Beispielvorträge</span><span class="badge">Deutsch-Test für den Beruf B2</span></div>
-  <h1>Sprechen B2 – Über ein Thema sprechen</h1>
-  <p class="intro">Vorbereitung auf <b>Sprechen Teil 1A</b>: Du sprichst etwa zwei Minuten frei über ein berufliches Thema. Hier findest du den Ablauf der Prüfung, Redemittel für jeden Vortrag und fertige Bausteine und je zwei Beispielvorträge für alle acht Themen. Lies sie, wähle deine Lieblingssätze aus und baue daraus deinen eigenen Vortrag.</p>
-
-  <div class="bar">
-    <nav class="mode-tabs" aria-label="Bereich wählen">
-      <button type="button" class="active" data-view="pruefung">Prüfung &amp; Aufbau</button>
-      <button type="button" data-view="allgemein">Allgemeine Redemittel</button>
-      <button type="button" data-view="themen">Die 8 Themen</button>
-    </nav>
-    <select id="langSelect" aria-label="Sprache der Übersetzung">
-      <option value="de">Nur Deutsch</option>
-      <option value="en" selected>English</option>
-      <option value="tr">Türkçe</option>
-    </select>
+  <div class="top">
+    <p class="back"><a href="index.html">&larr; Alle Lektionen</a><span>&middot;</span><a href="woerterbuch.html">Wörterbuch</a><span>&middot;</span><a href="verben-mit-praepositionen.html">Verben + Präpositionen</a></p>
+    <label class="lang">Übersetzung
+      <select id="langSelect">
+        <option value="de">Nur Deutsch</option>
+        <option value="en" selected>English</option>
+        <option value="tr">Türkçe</option>
+      </select>
+    </label>
   </div>
+  <h1>Sprechen B2 – Über ein Thema sprechen</h1>
+  <p class="intro">In <b>Sprechen Teil 1A</b> (Deutsch-Test für den Beruf B2) sprichst du etwa zwei Minuten frei über ein berufliches Thema. Diese Seite hat drei Teile – geh sie beim ersten Mal der Reihe nach durch:</p>
+
+  <nav class="nav3" id="nav3" aria-label="Teil der Seite wählen">
+    <button type="button" class="active" data-view="pruefung"><span class="num">1</span><span><b>Prüfung verstehen</b><small>Ablauf, Bauplan für zwei Minuten, Bewertung</small></span></button>
+    <button type="button" data-view="allgemein"><span class="num">2</span><span><b>Sätze für jedes Thema</b><small>Einstieg, Überleitung, Meinung, Schluss, Zeit gewinnen</small></span></button>
+    <button type="button" data-view="themen"><span class="num">3</span><span><b>Die 8 Themen</b><small>Pro Thema: Bausteine, 2 Beispielvorträge, Wortschatz, Prüferfragen</small></span></button>
+  </nav>
 
   <section id="pruefung" class="view active">
     <div class="card accent">
@@ -195,14 +216,19 @@ template = r'''<!DOCTYPE html>
         <li><b>Kein Schluss.</b> Mit „Das ist alles“ aufzuhören verschenkt den letzten Eindruck.</li>
       </ul>
     </div>
+    <div class="next"><button type="button" data-view="allgemein" data-scroll>Weiter zu 2: Sätze für jedes Thema &rarr;</button></div>
   </section>
 
   <section id="allgemein" class="view">
     <p class="hint">Diese Sätze funktionieren bei jedem der acht Themen. Such dir aus jeder Gruppe ein bis zwei aus, die zu dir passen, und benutze immer dieselben – dann kommen sie in der Prüfung automatisch.</p>
+    <p class="pick">Direkt zu einer Gruppe</p>
+    <div class="toc" id="allgemeinToc"></div>
     <div id="allgemeinBox"></div>
+    <div class="next"><button type="button" data-view="themen" data-scroll>Weiter zu 3: Die 8 Themen &rarr;</button></div>
   </section>
 
   <section id="themen" class="view">
+    <p class="pick">Thema wählen</p>
     <div class="chips" id="chips" role="tablist" aria-label="Thema wählen"></div>
     <div id="themaBox"></div>
   </section>
@@ -214,6 +240,7 @@ template = r'''<!DOCTYPE html>
 const DATA = __DATA__;
 const LANG_KEY = "dg-lang";
 const TOPIC_KEY = "dg-sprechen-thema";
+const VIEW_KEY = "dg-sprechen-view";
 const langSelectEl = document.getElementById("langSelect");
 const OFFERED = ["de","en","tr"];
 
@@ -225,8 +252,8 @@ function tx(item){const lang=langSelectEl.value;return lang==="tr"?item[2]:item[
 function phraseList(items){
   return `<ul class="phrases">${items.map(p=>`<li><div class="de">${esc(p[0])}</div><div class="tx">${esc(tx(p))}</div></li>`).join("")}</ul>`;
 }
-function groupCard(group){
-  return `<div class="card"><h3>${esc(group.titel)}</h3>${group.hinweis?`<p class="hint">${esc(group.hinweis)}</p>`:""}${phraseList(group.phrasen)}</div>`;
+function groupCard(group,label,id){
+  return `<div class="card"${id?` id="${id}"`:""}>${label?`<span class="label">${esc(label)}</span>`:""}<h3>${esc(group.titel)}</h3>${group.hinweis?`<p class="hint">${esc(group.hinweis)}</p>`:""}${phraseList(group.phrasen)}</div>`;
 }
 
 // Example talks mark reused Redemittel with *asterisks*; escape first, then bold them.
@@ -234,48 +261,82 @@ function mark(text){return esc(text).replace(/\*(.+?)\*/g,"<b>$1</b>");}
 function words(ex){return ex.teile.map(p=>p[1].replace(/\*/g,"")).join(" ").split(/\s+/).length;}
 function exampleCard(t){
   if(!t.beispiele||!t.beispiele.length)return "";
-  return `<div class="card"><h3>Beispielvorträge</h3><p class="hint">Abschnitt für Abschnitt aus den Bausteinen oben gebaut. <b>Fett</b> = Redemittel aus der Liste, normal = eigener Inhalt. Die Beispiele sind bewusst kurz (ca. 1½ Minuten): Ersetze den Inhalt durch deine eigene Geschichte und ergänze pro Abschnitt ein Detail, dann bist du bei zwei Minuten.</p>${t.beispiele.map((ex,i)=>`<details class="ex"${i===0?" open":""}><summary>${esc(ex.titel)}<small>${words(ex)} Wörter</small></summary>${ex.teile.map(p=>`<div class="part"><small>${esc(p[0])}</small><p>${mark(p[1])}</p></div>`).join("")}</details>`).join("")}</div>`;
+  return `<div class="card"><h3>Beispielvorträge</h3><p class="hint">Abschnitt für Abschnitt aus den Bausteinen gebaut. <b>Fett</b> = Redemittel aus der Liste, normal = eigener Inhalt. Die Beispiele sind bewusst kurz (ca. 1½ Minuten): Ersetze den Inhalt durch deine eigene Geschichte und ergänze pro Abschnitt ein Detail, dann bist du bei zwei Minuten.</p>${t.beispiele.map((ex,i)=>`<details class="ex"${i===0?" open":""}><summary>${esc(ex.titel)}<small>${words(ex)} Wörter</small></summary>${ex.teile.map(p=>`<div class="part"><small>${esc(p[0])}</small><p>${mark(p[1])}</p></div>`).join("")}</details>`).join("")}</div>`;
 }
 
 function renderAllgemein(){
-  document.getElementById("allgemeinBox").innerHTML=DATA.allgemein.map(groupCard).join("");
+  document.getElementById("allgemeinToc").innerHTML=DATA.allgemein.map((g,i)=>`<button type="button" class="chip" data-goto="allg-${i}">${esc(g.titel)}</button>`).join("");
+  document.getElementById("allgemeinBox").innerHTML=DATA.allgemein.map((g,i)=>groupCard(g,"",`allg-${i}`)).join("");
+  document.querySelectorAll("#allgemeinToc [data-goto]").forEach(b=>b.addEventListener("click",()=>{
+    document.getElementById(b.dataset.goto).scrollIntoView({behavior:"smooth",block:"start"});
+  }));
 }
 
 let current=1;
 try{const n=Number(localStorage.getItem(TOPIC_KEY));if(DATA.themen.some(t=>t.nr===n))current=n;}catch(e){}
+// Inside a topic only one section is shown at a time, in study order.
+const SECTIONS=[["bausteine","Bausteine"],["beispiele","Beispielvorträge"],["wortschatz","Wortschatz"],["fragen","Prüferfragen"],["fehler","Typische Fehler"]];
+let section="bausteine";
+function goTopic(nr,scroll){
+  current=nr;
+  try{localStorage.setItem(TOPIC_KEY,String(current));}catch(e){}
+  renderChips();renderThema();
+  if(scroll)document.getElementById("chips").scrollIntoView({behavior:"smooth",block:"start"});
+}
 function renderChips(){
   document.getElementById("chips").innerHTML=DATA.themen.map(t=>`<button type="button" role="tab" aria-selected="${t.nr===current}" class="chip${t.nr===current?" active":""}" data-nr="${t.nr}">${t.nr}. ${esc(t.kurz)}</button>`).join("");
-  document.querySelectorAll("#chips .chip").forEach(b=>b.addEventListener("click",()=>{
-    current=Number(b.dataset.nr);
-    try{localStorage.setItem(TOPIC_KEY,String(current));}catch(e){}
-    renderChips();renderThema();
-  }));
+  document.querySelectorAll("#chips .chip").forEach(b=>b.addEventListener("click",()=>goTopic(Number(b.dataset.nr),false)));
+}
+function sectionCount(t,key){
+  if(key==="bausteine")return t.gruppen.reduce((n,g)=>n+g.phrasen.length,0);
+  if(key==="beispiele")return (t.beispiele||[]).length;
+  return t[key].length;
+}
+function sectionHtml(t){
+  if(section==="bausteine")return `<p class="hint">Die Bausteine stehen in der Reihenfolge deines Vortrags. Nimm aus jedem ein bis zwei Sätze und füll die Lücken (…) mit deinem eigenen Inhalt.</p>`+t.gruppen.map((g,i)=>groupCard(g,`Baustein ${i+1} von ${t.gruppen.length}`)).join("");
+  if(section==="beispiele")return exampleCard(t);
+  if(section==="wortschatz")return `<div class="card"><h3>Wortschatz</h3><dl class="vocab">${t.wortschatz.map(w=>`<div><dt>${esc(w[0])}</dt><dd class="tx">${esc(tx(w))}</dd></div>`).join("")}</dl></div>`;
+  if(section==="fragen")return `<div class="card"><h3>Mögliche Prüferfragen (Teil 1B)</h3><p class="hint">Beantworte jede Frage laut in zwei bis drei Sätzen.</p><ul class="plain">${t.fragen.map(q=>`<li>${esc(q)}</li>`).join("")}</ul></div>`;
+  return `<div class="card"><h3>Typische Fehler</h3>${t.fehler.map(f=>`<div class="mistake"><div class="bad">${esc(f[0])}</div><div class="good">${esc(f[1])}</div><div class="why">${esc(f[2])}</div></div>`).join("")}</div>`;
 }
 function renderThema(){
   const t=DATA.themen.find(x=>x.nr===current);
+  const at=SECTIONS.findIndex(s=>s[0]===section);
+  const last=at===SECTIONS.length-1;
+  const nextTopic=DATA.themen[(DATA.themen.indexOf(t)+1)%DATA.themen.length];
+  const nextLabel=last?`Nächstes Thema: ${nextTopic.nr}. ${esc(nextTopic.kurz)} →`:`Weiter: ${SECTIONS[at+1][1]} →`;
   document.getElementById("themaBox").innerHTML=
     `<div class="card accent"><span class="label">Thema ${t.nr} · Aufgabe</span><p class="task">${esc(t.aufgabe)}</p><div class="tip"><b>Tipp:</b> ${esc(t.tipp)}</div></div>`
-    + t.gruppen.map(groupCard).join("")
-    + exampleCard(t)
-    + `<div class="card"><h3>Wortschatz</h3><dl class="vocab">${t.wortschatz.map(w=>`<div><dt>${esc(w[0])}</dt><dd class="tx">${esc(tx(w))}</dd></div>`).join("")}</dl></div>`
-    + `<div class="card"><h3>Mögliche Prüferfragen (Teil 1B)</h3><p class="hint">Beantworte jede Frage laut in zwei bis drei Sätzen.</p><ul class="plain">${t.fragen.map(q=>`<li>${esc(q)}</li>`).join("")}</ul></div>`
-    + `<div class="card"><h3>Typische Fehler</h3>${t.fehler.map(f=>`<div class="mistake"><div class="bad">${esc(f[0])}</div><div class="good">${esc(f[1])}</div><div class="why">${esc(f[2])}</div></div>`).join("")}</div>`;
+    + `<div class="subtabs" id="subtabs" role="tablist" aria-label="Abschnitt des Themas">${SECTIONS.map(s=>`<button type="button" role="tab" aria-selected="${s[0]===section}" class="${s[0]===section?"active":""}" data-sec="${s[0]}">${s[1]}<small>${sectionCount(t,s[0])}</small></button>`).join("")}</div>`
+    + sectionHtml(t)
+    + `<div class="next"><button type="button" id="nextBtn">${nextLabel}</button></div>`;
+  document.querySelectorAll("#subtabs [data-sec]").forEach(b=>b.addEventListener("click",()=>{section=b.dataset.sec;renderThema();}));
+  document.getElementById("nextBtn").addEventListener("click",()=>{
+    if(last){section=SECTIONS[0][0];goTopic(nextTopic.nr,true);}
+    else{section=SECTIONS[at+1][0];renderThema();document.getElementById("subtabs").scrollIntoView({behavior:"smooth",block:"start"});}
+  });
 }
 function renderAll(){
   document.body.classList.toggle("no-tx",langSelectEl.value==="de");
   renderAllgemein();renderChips();renderThema();
 }
 langSelectEl.addEventListener("change",()=>{try{localStorage.setItem(LANG_KEY,langSelectEl.value);}catch(e){}renderAll();});
-document.querySelectorAll("[data-view]").forEach(button=>button.addEventListener("click",()=>{
-  document.querySelectorAll("[data-view]").forEach(b=>b.classList.toggle("active",b===button));
-  document.querySelectorAll(".view").forEach(view=>view.classList.toggle("active",view.id===button.dataset.view));
-}));
+// The three numbered parts; the last one opened is remembered for the next visit.
+const VIEWS=["pruefung","allgemein","themen"];
+function setView(id,scroll){
+  document.querySelectorAll("#nav3 button").forEach(b=>{const on=b.dataset.view===id;b.classList.toggle("active",on);b.setAttribute("aria-current",on?"step":"false");});
+  document.querySelectorAll(".view").forEach(view=>view.classList.toggle("active",view.id===id));
+  try{localStorage.setItem(VIEW_KEY,id);}catch(e){}
+  if(scroll)document.getElementById("nav3").scrollIntoView({behavior:"smooth",block:"start"});
+}
+document.querySelectorAll("[data-view]").forEach(b=>b.addEventListener("click",()=>setView(b.dataset.view,b.hasAttribute("data-scroll"))));
+try{const v=localStorage.getItem(VIEW_KEY);if(VIEWS.includes(v))setView(v,false);}catch(e){}
 renderAll();
 </script>
 </body>
 </html>
 '''
 
-html = template.replace("__COUNT__", str(phrase_count)).replace("__EXAMPLES__", str(example_count)).replace("__DATA__", payload)
+html = template.replace("__DATA__", payload)
 (OUT / "sprechen-b2.html").write_text(html, encoding="utf-8")
 print(f"sprechen-b2.html -> {OUT}  ({len(data['themen'])} topics, {phrase_count} phrases)")

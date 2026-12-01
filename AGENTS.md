@@ -384,18 +384,23 @@ example/verb mismatches not yet caught — same caveat as the unreviewed
 **`sprechen_themen.json`** — phrase bank for the B2 speaking exam:
 ```json
 {
-  "allgemein": [ { "titel": "...", "hinweis": "...", "phrasen": [["de", "en", "tr"]] } ],
+  "allgemein": [ { "titel": "...", "hinweis": "...", "phrasen": [PHRASE] } ],
   "themen": [ {
     "nr": 1, "kurz": "Arbeitgeber", "aufgabe": "official task text", "tipp": "...",
-    "gruppen": [ { "titel": "Branche", "phrasen": [["de", "en", "tr"]] } ],
-    "wortschatz": [["de", "en", "tr"]],
+    "gruppen": [ { "titel": "Branche", "phrasen": [PHRASE] } ],
+    "wortschatz": [PHRASE],
     "fragen": ["sample examiner question (Teil 1B), German only"],
     "fehler": [["falsch", "richtig", "short German reason"]],
     "beispiele": [ { "titel": "Beispiel A · ...", "teile": [["Einstieg", "talk text with *reused Redemittel* in asterisks"]] } ]
   } ]
 }
 ```
-Phrases and vocabulary are `[German, English, Turkish]` triples. `gruppen`
+`PHRASE` is one object per phrase or vocabulary entry:
+`{"de": "...", "en": "...", "tr": "...", "sq": "...", "uk": "...", "ar": "...", "fa": "..."}`
+(changed from `[de, en, tr]` triples on 2026-12-01). `…` marks a gap the
+student fills; every translation keeps the same number of gaps as `de`.
+The sq/uk/ar/fa translations were machine-written by Claude on 2026-12-01
+and not checked by native speakers; the page says so in its footnote. `gruppen`
 follow the hint points in brackets of the official task, framed by an
 "Einstieg" and a "Schluss" group. `beispiele` holds two short model talks
 per topic (125–170 words, German only), split into the same sections;
@@ -403,9 +408,10 @@ text between `*asterisks*` is a phrase taken from the bank and is rendered
 bold, the rest is the speaker's own content. The `aufgabe` texts, the exam format and
 the four assessment criteria on the page are taken from telc's official
 Übungstest 1 (Deutsch-Test für den Beruf B2); everything else is our own
-wording. The page's language select offers only "Nur Deutsch", English and
-Turkish; it reads the shared `dg-lang` key and shows English when another
-language is saved, without overwriting it. The last opened topic is kept in
+wording. The page's language select offers "Nur Deutsch", English, Turkish,
+Albanian, Ukrainian, Arabic and Persian (ar/fa render `dir="rtl"`); it
+reads the shared `dg-lang` key and shows English when es/fr/it is saved,
+without overwriting it. The last opened topic is kept in
 `localStorage["dg-sprechen-thema"]`. Navigation is three numbered parts
 (1 Prüfung verstehen, 2 Sätze für jedes Thema, 3 Die 8 Themen; last one
 opened is kept in `localStorage["dg-sprechen-view"]`), each ending in a

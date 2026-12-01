@@ -101,6 +101,7 @@ template = r'''<!DOCTYPE html>
   ul.phrases li:first-child{border-top:none;padding-top:4px;}
   .de{font-size:1rem;line-height:1.55;color:var(--heading);font-weight:600;}
   .tx{font-size:.86rem;line-height:1.5;color:var(--muted);margin-top:3px;}
+  .tx[dir=rtl]{font-size:1rem;line-height:1.7;}
   body.no-tx .tx{display:none;}
 
   .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;}
@@ -150,6 +151,10 @@ template = r'''<!DOCTYPE html>
         <option value="de">Nur Deutsch</option>
         <option value="en" selected>English</option>
         <option value="tr">Türkçe</option>
+        <option value="sq">Shqip</option>
+        <option value="uk">Українська</option>
+        <option value="ar">العربية</option>
+        <option value="fa">فارسی</option>
       </select>
     </label>
   </div>
@@ -233,7 +238,7 @@ template = r'''<!DOCTYPE html>
     <div id="themaBox"></div>
   </section>
 
-  <p class="note">Ablauf, Themen und Bewertungskriterien nach dem offiziellen Übungstest 1 „Deutsch-Test für den Beruf B2“ (telc gGmbH / BAMF). Die Redemittel, Beispielvorträge, Prüferfragen und Fehlerbeispiele sind eigene Formulierungen für diesen Kurs und noch nicht von einer Lehrkraft gegengelesen; die Prüferfragen sind Beispiele, keine offiziellen Fragen.</p>
+  <p class="note">Ablauf, Themen und Bewertungskriterien nach dem offiziellen Übungstest 1 „Deutsch-Test für den Beruf B2“ (telc gGmbH / BAMF). Die Redemittel, Beispielvorträge, Prüferfragen und Fehlerbeispiele sind eigene Formulierungen für diesen Kurs und noch nicht von einer Lehrkraft gegengelesen; die Prüferfragen sind Beispiele, keine offiziellen Fragen. Die Übersetzungen sind maschinell erstellt und nicht von Muttersprachlern geprüft – im Zweifel gilt der deutsche Satz.</p>
 </main>
 
 <script>
@@ -242,15 +247,17 @@ const LANG_KEY = "dg-lang";
 const TOPIC_KEY = "dg-sprechen-thema";
 const VIEW_KEY = "dg-sprechen-view";
 const langSelectEl = document.getElementById("langSelect");
-const OFFERED = ["de","en","tr"];
+const OFFERED = ["de","en","tr","sq","uk","ar","fa"];
+const RTL = ["ar","fa"];
 
 function esc(value){return String(value).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);}
-// Shared "dg-lang" key: this page only has English and Turkish translations,
-// so any other saved language falls back to English without overwriting it.
+// Shared "dg-lang" key: a saved language this page does not offer (es/fr/it)
+// falls back to English without overwriting it.
 try{const saved=localStorage.getItem(LANG_KEY);langSelectEl.value=OFFERED.includes(saved)?saved:"en";}catch(e){}
-function tx(item){const lang=langSelectEl.value;return lang==="tr"?item[2]:item[1];}
+function tx(item){return item[langSelectEl.value]||item.en;}
+function txDir(){return RTL.includes(langSelectEl.value)?' dir="rtl" lang="'+langSelectEl.value+'"':"";}
 function phraseList(items){
-  return `<ul class="phrases">${items.map(p=>`<li><div class="de">${esc(p[0])}</div><div class="tx">${esc(tx(p))}</div></li>`).join("")}</ul>`;
+  return `<ul class="phrases">${items.map(p=>`<li><div class="de">${esc(p.de)}</div><div class="tx"${txDir()}>${esc(tx(p))}</div></li>`).join("")}</ul>`;
 }
 function groupCard(group,label,id){
   return `<div class="card"${id?` id="${id}"`:""}>${label?`<span class="label">${esc(label)}</span>`:""}<h3>${esc(group.titel)}</h3>${group.hinweis?`<p class="hint">${esc(group.hinweis)}</p>`:""}${phraseList(group.phrasen)}</div>`;
@@ -295,7 +302,7 @@ function sectionCount(t,key){
 function sectionHtml(t){
   if(section==="bausteine")return `<p class="hint">Die Bausteine stehen in der Reihenfolge deines Vortrags. Nimm aus jedem ein bis zwei Sätze und füll die Lücken (…) mit deinem eigenen Inhalt.</p>`+t.gruppen.map((g,i)=>groupCard(g,`Baustein ${i+1} von ${t.gruppen.length}`)).join("");
   if(section==="beispiele")return exampleCard(t);
-  if(section==="wortschatz")return `<div class="card"><h3>Wortschatz</h3><dl class="vocab">${t.wortschatz.map(w=>`<div><dt>${esc(w[0])}</dt><dd class="tx">${esc(tx(w))}</dd></div>`).join("")}</dl></div>`;
+  if(section==="wortschatz")return `<div class="card"><h3>Wortschatz</h3><dl class="vocab">${t.wortschatz.map(w=>`<div><dt>${esc(w.de)}</dt><dd class="tx"${txDir()}>${esc(tx(w))}</dd></div>`).join("")}</dl></div>`;
   if(section==="fragen")return `<div class="card"><h3>Mögliche Prüferfragen (Teil 1B)</h3><p class="hint">Beantworte jede Frage laut in zwei bis drei Sätzen.</p><ul class="plain">${t.fragen.map(q=>`<li>${esc(q)}</li>`).join("")}</ul></div>`;
   return `<div class="card"><h3>Typische Fehler</h3>${t.fehler.map(f=>`<div class="mistake"><div class="bad">${esc(f[0])}</div><div class="good">${esc(f[1])}</div><div class="why">${esc(f[2])}</div></div>`).join("")}</div>`;
 }

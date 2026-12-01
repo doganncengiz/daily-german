@@ -314,7 +314,7 @@
           "de": "Im Vergleich zu … ist …",
           "en": "Compared with …, …",
           "tr": "… ile karşılaştırıldığında …",
-          "sq": "Në krahasim me …, …",
+          "sq": "Në krahasim me …, është …",
           "uk": "Порівняно з …, …",
           "ar": "بالمقارنة مع …، فإن …",
           "fa": "در مقایسه با …، … است."
@@ -479,7 +479,7 @@
           "sq": "Të them të drejtën, nuk kam menduar ende për këtë, por kështu në çast do të thosha se …",
           "uk": "Чесно кажучи, я про це ще не думав(-ла), але перше, що спадає на думку: …",
           "ar": "بصراحة لم أفكر في ذلك من قبل، لكن أول ما يخطر ببالي هو أن …",
-          "fa": "راستش را بخواهید تا حالا به این موضوع فکر نکرده‌ام، اما بدون مقدمه می‌گویم …"
+          "fa": "راستش را بخواهید تا حالا به این موضوع فکر نکرده‌ام، اما اولین چیزی که به ذهنم می‌رسد این است که …"
         },
         {
           "de": "Habe ich Sie richtig verstanden: Sie möchten wissen, ob …?",
@@ -513,7 +513,7 @@
           "en": "If I could decide again, I would …",
           "tr": "Yeniden karar verebilseydim, … yapardım.",
           "sq": "Po të mund të vendosja edhe një herë, do të …",
-          "uk": "Якби мені довелося вирішувати ще раз, я б …",
+          "uk": "Якби я міг/могла вирішити ще раз, я б …",
           "ar": "لو استطعت أن أقرر من جديد، لكنت …",
           "fa": "اگر می‌توانستم دوباره تصمیم بگیرم، …"
         }
@@ -585,9 +585,9 @@
               "de": "Ich möchte Ihnen die Firma … vorstellen, bei der ich … Jahre lang gearbeitet habe.",
               "en": "I would like to introduce the company …, where I worked for … years.",
               "tr": "Size … yıl boyunca çalıştığım … şirketini tanıtmak istiyorum.",
-              "sq": "Do të doja t'ju prezantoja firmën …, ku kam punuar për … vjet.",
-              "uk": "Я хочу представити Вам компанію …, у якій я пропрацював(-ла) … років.",
-              "ar": "أود أن أقدم لكم شركة …، التي عملت فيها لمدة … سنوات.",
+              "sq": "Do të doja t'ju prezantoja firmën …, ku kam punuar për … vit/vjet.",
+              "uk": "Я хочу представити Вам компанію …, у якій я пропрацював(-ла) … рік/роки/років.",
+              "ar": "أود أن أقدم لكم شركة …، وقد بلغ عدد سنوات عملي فيها …",
               "fa": "می‌خواهم شرکت … را به شما معرفی کنم که … سال در آن کار کرده‌ام."
             },
             {
@@ -609,9 +609,9 @@
               "en": "… is a medium-sized company in the … sector.",
               "tr": "…, … sektöründe faaliyet gösteren orta ölçekli bir şirkettir.",
               "sq": "… është një ndërmarrje e mesme në sektorin e …",
-              "uk": "… — це підприємство середнього розміру з галузі ….",
+              "uk": "… — це підприємство середнього розміру в галузі …",
               "ar": "… شركة متوسطة الحجم تعمل في قطاع …",
-              "fa": "… یک شرکت متوسط در صنعت … است."
+              "fa": "… یک شرکت متوسط در بخش … است."
             },
             {
               "de": "Das Unternehmen ist im Bereich … tätig.",
@@ -629,7 +629,7 @@
               "sq": "Firma u themelua në vitin … dhe e ka selinë qendrore në …",
               "uk": "Компанію було засновано в … році, а її головний офіс розташований у …",
               "ar": "تأسست الشركة عام … ويقع مقرها الرئيسي في …",
-              "fa": "این شرکت در سال … تأسیس شده و دفتر مرکزی آن در این شهر است: …"
+              "fa": "این شرکت در سال … تأسیس شده و دفتر مرکزی آن در … است."
             },
             {
               "de": "Insgesamt sind dort rund … Mitarbeiterinnen und Mitarbeiter beschäftigt.",
@@ -699,7 +699,7 @@
               "de": "Die Abteilung … ist dafür zuständig, … zu …",
               "en": "The … department is responsible for …",
               "tr": "… departmanı … yapmaktan sorumludur.",
-              "sq": "Departamenti … ka për detyrë të … …",
+              "sq": "Departamenti … ka për detyrë që … të …",
               "uk": "Відділ … відповідає за те, щоб … …",
               "ar": "قسم … مسؤول عن أن … …",
               "fa": "بخش … مسئول این است که … را …"
@@ -806,7 +806,7 @@
           "sq": "ndërmarrje e mesme / koncern",
           "uk": "середнє підприємство / концерн",
           "ar": "شركة متوسطة الحجم / مجموعة شركات كبرى",
-          "fa": "شرکت متوسط / شرکت بزرگ چندبخشی"
+          "fa": "شرکت متوسط / گروه بزرگ شرکت‌ها"
         },
         {
           "de": "der Hauptsitz · die Niederlassung, -en",
@@ -875,8 +875,8 @@
           "de": "flache Hierarchien",
           "en": "flat hierarchies",
           "tr": "yatay hiyerarşi",
-          "sq": "hierarki të sheshta",
-          "uk": "пласкі ієрархії",
+          "sq": "hierarki me pak nivele drejtuese",
+          "uk": "ієрархія з невеликою кількістю рівнів управління",
           "ar": "هيكل إداري قليل المستويات",
           "fa": "سلسله‌مراتب کم‌لایه"
         }
@@ -922,7 +922,7 @@
             ],
             [
               "Abteilungen und ihre Aufgaben",
-              "*Das Unternehmen besteht aus mehreren Abteilungen, zum Beispiel* Entwicklung, Vertrieb und Kundenservice. *Die Abteilung* Kundenservice *ist dafür zuständig,* Fragen der Praxen schnell *zu* beantworten. *Ich war in der Abteilung* Entwicklung *tätig und für* die Terminplanung *verantwortlich.*"
+              "Das Unternehmen besteht aus mehreren Abteilungen, zum Beispiel Entwicklung, Vertrieb und Kundenservice. *Die Abteilung* Kundenservice *ist dafür zuständig,* Fragen der Praxen schnell *zu* beantworten. *Ich war in der Abteilung* Entwicklung *tätig und für* die Terminplanung *verantwortlich.*"
             ],
             [
               "Besonderheiten",
@@ -947,7 +947,7 @@
             ],
             [
               "Produkte und Dienstleistungen",
-              "*Das Unternehmen stellt* Küchen und Büromöbel aus Massivholz *her und vertreibt sie* in Süddeutschland und in der Schweiz. Außerdem bietet die Firma ihren Kunden an, alte Möbel zu reparieren."
+              "*Das Unternehmen stellt* Küchen und Büromöbel aus Massivholz her und vertreibt sie in Süddeutschland und in der Schweiz. Außerdem bietet die Firma ihren Kunden an, alte Möbel zu reparieren."
             ],
             [
               "Abteilungen und ihre Aufgaben",
@@ -1143,7 +1143,7 @@
               "en": "Problems should be addressed directly before they grow.",
               "tr": "Sorunlar büyümeden önce doğrudan dile getirilmeli.",
               "sq": "Problemet duhen ngritur drejtpërdrejt, para se të bëhen më të mëdha.",
-              "uk": "Про проблеми слід говорити відразу, доки вони не розрослися.",
+              "uk": "Про проблеми слід говорити прямо, перш ніж вони стануть більшими.",
               "ar": "ينبغي طرح المشكلات مباشرة قبل أن تكبر.",
               "fa": "مشکلات باید مستقیم مطرح شوند، پیش از آنکه بزرگ‌تر شوند."
             },
@@ -1749,7 +1749,7 @@
             ],
             [
               "Stationen",
-              "*Nach dem Schulabschluss habe ich* eine Ausbildung als Krankenpflegerin gemacht. *Anschließend habe ich mehrere Jahre* in einem Krankenhaus in Tirana *gearbeitet.* *Nachdem ich nach Deutschland gekommen war, musste ich* zuerst meinen Abschluss anerkennen lassen."
+              "*Nach dem Schulabschluss habe ich* eine Ausbildung als Krankenpflegerin gemacht. *Anschließend habe ich mehrere Jahre als* Krankenpflegerin in einem Krankenhaus in Tirana *gearbeitet.* Nachdem ich nach Deutschland gekommen war, musste ich zuerst meinen Abschluss anerkennen lassen."
             ],
             [
               "Wichtige Personen",
@@ -1824,7 +1824,7 @@
               "tr": "Mesleki olarak beni en çok etkileyen kişi …",
               "sq": "Personi që ka lënë më shumë gjurmë tek unë në aspektin profesional është …",
               "uk": "Людина, яка найбільше вплинула на мене в професійному плані, — це …",
-              "ar": "الشخص الذي أثر في مهنيا أكثر من غيره هو …",
+              "ar": "الشخص الذي أثّر فيّ مهنيا أكثر من غيره هو …",
               "fa": "کسی که از نظر شغلی بیشترین تأثیر را بر من گذاشته است، … است."
             }
           ]
@@ -1845,9 +1845,9 @@
               "de": "Wir haben … Jahre lang eng zusammengearbeitet.",
               "en": "We worked closely together for … years.",
               "tr": "… yıl boyunca yakın çalıştık.",
-              "sq": "Kemi punuar ngushtë së bashku për … vjet.",
-              "uk": "Ми … років тісно працювали разом.",
-              "ar": "عملنا معا بشكل وثيق لمدة … سنوات.",
+              "sq": "Kemi punuar ngushtë së bashku për … vit/vjet.",
+              "uk": "Ми … рік/роки/років тісно працювали разом.",
+              "ar": "بلغ عدد سنوات تعاوننا الوثيق …",
               "fa": "ما … سال همکاری نزدیکی با هم داشتیم."
             },
             {
@@ -2110,7 +2110,7 @@
             ],
             [
               "Beziehung zu dieser Person",
-              "Selin *war meine erste Teamleiterin bei* einer Versicherung in Köln. *Sie hat mich damals eingearbeitet.* *Wir haben* drei *Jahre lang eng zusammengearbeitet.*"
+              "Selin *war meine erste Teamleiterin bei* einer großen Versicherung in Köln. *Sie hat mich damals eingearbeitet.* *Wir haben* drei *Jahre lang eng zusammengearbeitet.*"
             ],
             [
               "Eigenschaften",
@@ -2135,7 +2135,7 @@
             ],
             [
               "Beziehung zu dieser Person",
-              "Er ist Elektriker und hat vor zwanzig Jahren seinen eigenen Betrieb gegründet. *Ich kenne ihn* natürlich *seit* meiner Kindheit, *und wir stehen bis heute in Kontakt.* Als Schüler habe ich in den Ferien oft bei ihm gearbeitet."
+              "Er ist Elektriker und hat vor zwanzig Jahren seinen eigenen Betrieb gegründet. *Ich kenne ihn seit* meiner frühen Kindheit, *und wir stehen bis heute in Kontakt.* Als Schüler habe ich in den Ferien oft bei ihm im Betrieb gearbeitet."
             ],
             [
               "Eigenschaften",
@@ -2216,9 +2216,9 @@
               "de": "Es lohnt sich außerdem, sich initiativ zu bewerben.",
               "en": "It is also worth sending a speculative application.",
               "tr": "Ayrıca ilan olmadan doğrudan başvurmak da işe yarar.",
-              "sq": "Përveç kësaj, ia vlen të dërgosh një aplikim me nismën tënde.",
-              "uk": "Крім того, варто подавати заявки з власної ініціативи.",
-              "ar": "ومن المجدي أيضا أن يتقدم المرء بطلب توظيف بمبادرة منه.",
+              "sq": "Përveç kësaj, ia vlen të dërgosh një aplikim për punë edhe pa një shpallje për vend të lirë.",
+              "uk": "Крім того, варто подавати заявки на роботу й без оголошеної вакансії.",
+              "ar": "ومن المجدي أيضا تقديم طلب توظيف حتى من دون وجود إعلان عن وظيفة شاغرة.",
               "fa": "علاوه بر این، می‌ارزد که بدون وجود آگهی استخدام هم درخواست کار فرستاد."
             }
           ]
@@ -2272,7 +2272,7 @@
               "en": "A complete application includes a cover letter, a CV and certificates.",
               "tr": "Eksiksiz bir başvuru; ön yazı, özgeçmiş ve belgelerden oluşur.",
               "sq": "Një aplikim i plotë përmban një letër motivimi, një jetëshkrim dhe dëshmitë.",
-              "uk": "Повний пакет документів для заявки складається із супровідного листа, резюме та свідоцтв.",
+              "uk": "Повний пакет документів для заявки складається із супровідного листа, резюме та документів про освіту й характеристик із попередніх місць роботи.",
               "ar": "يتكون طلب التوظيف الكامل من خطاب تقديم وسيرة ذاتية وشهادات.",
               "fa": "درخواست کار کامل شامل نامهٔ درخواست، شرح سوابق و گواهی‌نامه‌ها است."
             },
@@ -2370,9 +2370,9 @@
           "de": "die Initiativbewerbung, -en",
           "en": "speculative application",
           "tr": "ilansız, doğrudan başvuru",
-          "sq": "aplikim me nismën tënde",
-          "uk": "заявка з власної ініціативи",
-          "ar": "طلب توظيف بمبادرة شخصية",
+          "sq": "aplikim për punë pa një shpallje për vend të lirë",
+          "uk": "заявка на роботу без оголошеної вакансії",
+          "ar": "طلب توظيف من دون وجود إعلان عن وظيفة شاغرة",
           "fa": "درخواست کار بدون آگهی استخدام"
         },
         {
@@ -2398,7 +2398,7 @@
           "en": "certificate, reference",
           "tr": "belge, diploma, referans yazısı",
           "sq": "dëshmi, certifikatë",
-          "uk": "свідоцтво, характеристика з місця роботи",
+          "uk": "документ про освіту, характеристика з місця роботи",
           "ar": "الشهادة، شهادة الخبرة",
           "fa": "گواهی‌نامه، گواهی کار"
         },
@@ -2497,7 +2497,7 @@
             ],
             [
               "Angebote finden",
-              "*Die meisten Stellen werden heutzutage in Online-Jobbörsen* *ausgeschrieben.* *Viele Stellen werden über persönliche Kontakte vergeben, deshalb ist ein gutes Netzwerk wichtig.* Oft hört man von Verwandten oder früheren Kollegen, dass eine Firma jemanden sucht."
+              "Die meisten Stellen werden heutzutage in Online-Jobbörsen ausgeschrieben. *Viele Stellen werden über persönliche Kontakte vergeben, deshalb ist ein gutes Netzwerk wichtig.* Oft hört man von Verwandten oder früheren Kollegen, dass eine Firma jemanden sucht."
             ],
             [
               "Erstkontakt",
@@ -2528,7 +2528,7 @@
               "de": "Bei einem Bewerbungsgespräch entscheidet oft schon der erste Eindruck. Ich spreche über …",
               "en": "In a job interview, the first impression is often decisive. I am going to talk about …",
               "tr": "Bir iş görüşmesinde çoğu zaman ilk izlenim belirleyicidir. … hakkında konuşacağım.",
-              "sq": "Në një intervistë pune, shpesh vendos që përshtypja e parë. Do të flas për …",
+              "sq": "Në një intervistë pune, shpesh përshtypja e parë është vendimtare. Do të flas për …",
               "uk": "На співбесіді часто все вирішує вже перше враження. Я розповім про …",
               "ar": "في مقابلة العمل كثيرا ما يكون الانطباع الأول هو الحاسم. سأتحدث عن …",
               "fa": "در مصاحبهٔ شغلی اغلب همان برداشت اول تعیین‌کننده است. من دربارهٔ … صحبت می‌کنم."
@@ -2580,7 +2580,7 @@
               "tr": "Teknik mesleklerde çoğu zaman bir de teknik görev çözmek gerekir.",
               "sq": "Në profesionet teknike shpesh duhet të zgjidhësh edhe një detyrë profesionale.",
               "uk": "У технічних професіях часто потрібно ще й виконати фахове завдання.",
-              "ar": "في المهن التقنية كثيرا ما يجب على المرء أيضا أن يحل مهمة تخصصية.",
+              "ar": "في المهن التقنية كثيرا ما يجب على المرء أيضا أن ينجز مهمة تخصصية.",
               "fa": "در شغل‌های فنی اغلب باید یک تمرین تخصصی را هم حل کرد."
             }
           ]
@@ -2676,7 +2676,7 @@
               "tr": "Sık sık güçlü ve zayıf yönleriniz sorulur.",
               "sq": "Shpesh pyesin për pikat e tua të forta dhe të dobëta.",
               "uk": "Часто запитують про сильні та слабкі сторони.",
-              "ar": "كثيرا ما يسأل المرء عن نقاط قوته ونقاط ضعفه.",
+              "ar": "كثيرا ما تُطرح على المرء أسئلة عن نقاط قوته ونقاط ضعفه.",
               "fa": "اغلب دربارهٔ نقاط قوت و ضعف شما سؤال می‌شود."
             },
             {
@@ -2922,7 +2922,7 @@
               "en": "I chose … because I deal with it professionally.",
               "tr": "…'yı seçtim, çünkü mesleğim gereği onunla ilgileniyorum.",
               "sq": "Zgjodha …, sepse kam të bëj me të në punën time.",
-              "uk": "Я обрав(-ла) …, тому що маю з цим справу по роботі.",
+              "uk": "Я обрав(-ла) …, тому що маю з цим справу в роботі.",
               "ar": "اخترت … لأنني أتعامل معه في عملي.",
               "fa": "من … را انتخاب کرده‌ام، چون در کارم با آن سروکار دارم."
             }
@@ -3054,9 +3054,9 @@
               "en": "Despite these disadvantages, I think the advantages outweigh them.",
               "tr": "Bu dezavantajlara rağmen bence avantajları ağır basıyor.",
               "sq": "Pavarësisht këtyre të metave, sipas mendimit tim mbizotërojnë përparësitë.",
-              "uk": "Попри ці недоліки, переваг, на мою думку, більше.",
+              "uk": "Попри ці недоліки, переваги, на мою думку, переважають.",
               "ar": "على الرغم من هذه العيوب، فإن المزايا في رأيي أكبر منها.",
-              "fa": "با وجود این عیب‌ها، به نظر من مزیت‌های آن بیشتر است."
+              "fa": "با وجود این عیب‌ها، به نظر من مزیت‌های آن بر عیب‌هایش می‌چربد."
             }
           ]
         },
@@ -3202,7 +3202,7 @@
           "de": "die Konkurrenz / der Wettbewerb",
           "en": "competition",
           "tr": "rekabet, rakipler",
-          "sq": "konkurrencë / garë në treg",
+          "sq": "konkurrentët / konkurrenca në treg",
           "uk": "конкуренти / конкуренція",
           "ar": "المنافسون / المنافسة",
           "fa": "رقبا / رقابت"
@@ -3267,7 +3267,7 @@
             ],
             [
               "Vor- und Nachteile",
-              "*Für das Produkt spricht, dass* es sehr leise ist. *Ein Nachteil ist, dass* es die Ecken nicht richtig erreicht. *Trotz dieser Nachteile überwiegen meiner Meinung nach die Vorteile.*"
+              "*Für das Produkt spricht, dass* es sehr leise ist. Ein Nachteil ist, dass es die Ecken nicht richtig erreicht. *Trotz dieser Nachteile überwiegen meiner Meinung nach die Vorteile.*"
             ],
             [
               "Erfolg",
@@ -3292,7 +3292,7 @@
             ],
             [
               "Nutzen für Kunden",
-              "*Damit sparen die Kunden vor allem Zeit.* *Der größte Nutzen besteht darin, dass* man keine schweren Einkäufe mehr tragen muss. Das ist besonders für ältere Menschen und Familien mit kleinen Kindern praktisch."
+              "Damit sparen die Kunden vor allem Zeit. *Der größte Nutzen besteht darin, dass* man keine schweren Einkäufe mehr tragen muss. Das ist besonders für ältere Menschen und Familien mit kleinen Kindern praktisch."
             ],
             [
               "Vor- und Nachteile",
@@ -3304,7 +3304,7 @@
             ],
             [
               "Schluss",
-              "*Ich bin gespannt, wie es sich in den nächsten Jahren weiterentwickelt.*"
+              "Ich bin gespannt, wie sich der Service in den nächsten Jahren weiterentwickelt."
             ]
           ]
         }
@@ -3398,7 +3398,7 @@
               "tr": "Rakiplerden farklı olarak ben … yapardım.",
               "sq": "Ndryshe nga konkurrenca, unë do të …",
               "uk": "На відміну від конкурентів, я б …",
-              "ar": "على خلاف المنافسين، سوف …",
+              "ar": "على خلاف المنافسين، كنت سأقوم بما يلي: …",
               "fa": "برخلاف رقبا، من …"
             },
             {
@@ -3416,8 +3416,8 @@
               "tr": "Beni rakiplerden ayıran özellik … olurdu.",
               "sq": "Veçoria ime dalluese unike do të ishte …",
               "uk": "Моєю унікальною конкурентною перевагою було б …",
-              "ar": "الميزة التي أنفرد بها ستكون …",
-              "fa": "مزیت منحصربه‌فرد من … می‌بود."
+              "ar": "ميزتي التنافسية الفريدة ستكون …",
+              "fa": "مزیت منحصربه‌فرد من در برابر رقبا … می‌بود."
             }
           ]
         },
@@ -3430,7 +3430,7 @@
               "tr": "Hedef kitlem özellikle vakti az olan çalışanlar olurdu.",
               "sq": "Grupi im i synuar do të ishin kryesisht njerëzit në punë që kanë pak kohë.",
               "uk": "Моєю цільовою аудиторією були б передусім люди, які працюють і мають мало часу.",
-              "ar": "فئتي المستهدفة ستكون قبل كل شيء العاملين الذين لديهم وقت قليل.",
+              "ar": "فئتي المستهدفة ستكون قبل كل شيء من العاملين الذين لديهم وقت قليل.",
               "fa": "گروه هدف من بیشتر افراد شاغلی می‌بودند که وقت کمی دارند."
             },
             {
@@ -3647,11 +3647,11 @@
             ],
             [
               "Besonderheiten",
-              "*Das Besondere an meiner Idee wäre, dass* die Gäste jede Woche ein neues Land probieren könnten. *So etwas gibt es in meiner Stadt bisher noch nicht.*"
+              "*Das Besondere an meiner Idee wäre, dass* die Gäste jede Woche Frühstück aus einem anderen Land probieren könnten. *So etwas gibt es in meiner Stadt bisher noch nicht.*"
             ],
             [
               "Zielgruppe",
-              "*Meine Zielgruppe wären vor allem* Familien und Studierende, die am Wochenende gern lange frühstücken. *Ich würde meine Kunden hauptsächlich über soziale Medien erreichen.*"
+              "Meine Zielgruppe wären vor allem Familien und Studierende, die am Wochenende gern lange frühstücken. *Ich würde meine Kunden hauptsächlich über soziale Medien erreichen.*"
             ],
             [
               "Finanzierung und Risiko",

@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "Was meint der Text mit dem „Flickenteppich“?",
+      "o": [
+        "In manchen Städten ging die Anmeldung online, in anderen nicht.",
+        "Alle Städte nutzten schon denselben Online-Dienst aus Hamburg.",
+        "In ganz Deutschland musste man immer persönlich ins Bürgeramt."
+      ],
+      "c": 0,
+      "why": "Laut Text konnte man sich bisher nur in manchen Städten online anmelden, in anderen nicht – das ist der Flickenteppich. Denselben Dienst sollen alle erst jetzt nutzen, und „immer persönlich“ stimmt nicht, weil es schon Online-Angebote gab."
+    },
+    {
+      "q": "Wie viele Menschen haben schon jetzt Zugang zur Online-Anmeldung?",
+      "o": [
+        "Rund 3.800 Menschen.",
+        "Rund 74,2 Millionen Menschen.",
+        "Rund 344.000 Menschen pro Jahr."
+      ],
+      "c": 1,
+      "why": "Mehr als 3.800 Meldebehörden sind angeschlossen, und damit haben rund 74,2 Millionen Menschen Zugang. 3.800 ist die Zahl der Behörden, 344.000 sind die Stunden, die man pro Jahr sparen könnte."
+    },
+    {
+      "q": "Wer muss auch in Zukunft einen Termin vereinbaren?",
+      "o": [
+        "Alle Mieterinnen und Mieter, weil der Vermieter zustimmen muss.",
+        "Wer in eine Stadt zieht, deren Meldebehörde schon angeschlossen ist.",
+        "Wer aus dem Ausland zuzieht oder nur einen elektronischen Aufenthaltstitel hat."
+      ],
+      "c": 2,
+      "why": "Der Text nennt genau diese Gruppen als Ausnahme. Mieter laden die Wohnungsgeberbestätigung einfach hoch, und in angeschlossenen Städten funktioniert die Online-Anmeldung ja gerade."
+    }
+  ],
+  "schreib": [
+    "Jede Rechnung <b>wird</b> zuerst von der Buchhaltung <b>geprüft</b> und dann vom Chef <b>freigegeben</b>. <span class=\"hint\">Passiv: „werden“ + Partizip II am Ende – „wird geprüft“, nicht „wird prüfen“. Die Person kommt mit „von“ + Dativ.</span>",
+    "Ich habe <b>mich</b> letzte Woche online <b>umgemeldet</b>, um nicht wieder auf einen Termin warten <b>zu</b> müssen. <span class=\"hint\">Das „mich“ nicht vergessen, und bei „um … zu“: „um mich umzumelden“ – „zu“ steht zwischen „um“ und „melden“.</span>",
+    "Wer im Lager arbeitet, trägt Sicherheitsschuhe. <b>Für alle anderen gilt:</b> Bequeme Schuhe reichen. <span class=\"hint\">Nach dem Doppelpunkt kommt ein ganzer Satz mit Verb an Position 2.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Bei meinem letzten Umzug habe ich mich … angemeldet.",
+      "Am schwierigsten war für mich …",
+      "Zum Glück musste ich nicht …",
+      "Ich würde den Online-Dienst (nicht) nutzen, weil …",
+      "Ein Nachteil ist allerdings, dass …"
+    ],
+    "modell": "Bei meinem letzten Umzug nach Köln habe ich mich ganz klassisch im Bürgeramt angemeldet. Am schwierigsten war für mich der Termin: Ich habe drei Wochen gewartet und hätte fast die <b>Frist</b> von zwei Wochen verpasst. Zum Glück war die Sachbearbeiterin sehr freundlich. Beim nächsten Mal würde ich den Online-Dienst nutzen, weil ich mir so einen <b>Behördengang</b> spare. Die Wohnungsgeberbestätigung kann ich einfach mit dem Handy <b>hochladen</b>. Ein Nachteil ist allerdings, dass ich meine PIN für den Ausweis erst wiederfinden muss."
+  }
+}

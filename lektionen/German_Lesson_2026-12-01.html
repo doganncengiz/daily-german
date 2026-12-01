@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 1. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;}
+  .badge{display:inline-block;padding:8px 16px;border-radius:999px;font-size:0.85rem;font-weight:600;}
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;}
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{font-size:1.5rem;font-weight:700;color:var(--heading);margin:0 0 20px 0;}
+
+  .card{position:relative;background:var(--card-bg);border-radius:20px;padding:32px 34px;}
+  .card p{font-size:1.02rem;line-height:1.75;margin:0 0 20px 0;}
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;right:24px;bottom:-20px;width:44px;height:44px;
+    border-radius:50%;background:#ffffff;border:1px solid var(--border-soft);
+    display:flex;align-items:center;justify-content:center;
+    cursor:pointer;color:#8c8778;font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{color:var(--label-grey);font-size:0.72rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;}
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{padding:14px 0;border-bottom:1px solid #e9e3d2;}
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;text-transform:uppercase;letter-spacing:.1em;
+    color:var(--label-grey);font-weight:700;margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{margin-top:34px;font-size:0.8rem;color:#a39d8c;font-style:italic;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Dienstag, 1. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+  <section id="lese" class="panel active">
+    <div class="label">Lesetext · Vorbereitet am 1. Dezember</div>
+    <h2 class="heading">Ummelden ohne Wartezimmer: Die Online-Anmeldung soll ab heute überall Standard sein</h2>
+    <div class="card">
+      <p>Wer umzieht, kennt das Problem: Innerhalb von zwei Wochen muss man sich bei der Stadt <b>ummelden</b> – aber einen Termin im Bürgeramt bekommt man in vielen Städten erst nach Wochen. Ab heute soll dieser <b>Behördengang</b> deutlich einfacher werden. Voraussichtlich ab dem 1. Dezember ist die elektronische Wohnsitzanmeldung in ganz Deutschland <b>verbindlich</b>. Das Bundeskabinett hat dafür am 4. November eine Verordnung beschlossen.</p><p>Bisher gab es einen <b>Flickenteppich</b>: In manchen Städten konnte man sich online anmelden, in anderen nicht. Jetzt sollen alle <b>Meldebehörden</b> denselben Dienst nutzen. Er wurde in Hamburg entwickelt und läuft über das Portal wohnsitzanmeldung.gov.de. Digitalminister Karsten Wildberger (CDU) spricht vom „verbindlichen Standard in ganz Deutschland“. Schon jetzt sind mehr als 3.800 Meldebehörden angeschlossen, damit haben rund 74,2 Millionen Menschen Zugang. Aber noch macht nicht jede Gemeinde mit, und eine feste <b>Frist</b> für die übrigen gibt es nicht.</p><p>Was braucht man? Einen Personalausweis mit Online-Funktion und die sechsstellige PIN, ein Smartphone mit NFC und der kostenlosen AusweisApp sowie ein Konto bei der BundID. Außerdem muss man die <b>Wohnungsgeberbestätigung</b> des Vermieters als Foto oder Scan <b>hochladen</b>. Die Behörde prüft den Antrag, danach kommt eine E-Mail. Die neue Adresse wird direkt auf den Chip im Ausweis geschrieben, den Aufkleber schickt die Bundesdruckerei per Post. Der Dienst selbst kostet nichts.</p><p>Es gibt allerdings Grenzen. Einen Nebenwohnsitz kann man online nicht anmelden. Auch wer aus dem Ausland nach Deutschland zieht oder nur einen elektronischen Aufenthaltstitel hat, muss weiterhin einen Termin vereinbaren. Eine englische Version ist geplant, aber noch ohne Datum. Für alle anderen gilt: Die Online-Anmeldung ist freiwillig, die Frist von zwei Wochen bleibt. Laut der Begründung der Verordnung sparen die Bürgerinnen und Bürger so jedes Jahr rund 344.000 Stunden – wenn alle Behörden mitmachen.</p>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="vokabular" class="panel">
+    <div class="label">Vokabular</div>
+    <h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card">
+      <table>
+        <tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+        <tr><td>sich ummelden</td><td>to register a change of address</td><td>Der Stadt mitteilen, dass man jetzt an einer neuen Adresse wohnt.</td><td>Nach dem Umzug habe ich mich sofort umgemeldet.</td></tr><tr><td>der Behördengang</td><td>trip to a government office</td><td>Ein Termin oder Besuch bei einem Amt, zum Beispiel im Bürgeramt.</td><td>Für den neuen Pass ist leider noch ein Behördengang nötig.</td></tr><tr><td>verbindlich <span class="rep">(Wiederholung)</span></td><td>binding, mandatory</td><td>So, dass man sich daran halten muss – es ist keine Empfehlung mehr.</td><td>Die neuen Regeln für die Zeiterfassung sind ab Januar verbindlich.</td></tr><tr><td>der Flickenteppich</td><td>patchwork (of different rules)</td><td>Viele unterschiedliche Lösungen nebeneinander, die nicht zusammenpassen.</td><td>Bei den Kita-Gebühren gibt es in Deutschland einen echten Flickenteppich.</td></tr><tr><td>die Meldebehörde</td><td>registration office</td><td>Das Amt, bei dem man seinen Wohnsitz an- oder abmeldet.</td><td>Die Meldebehörde hat meinen Antrag schon am nächsten Tag geprüft.</td></tr><tr><td>die Frist <span class="rep">(Wiederholung)</span></td><td>deadline, time limit</td><td>Die Zeit, bis zu der man etwas erledigt haben muss.</td><td>Die Frist für die Anmeldung endet zwei Wochen nach dem Einzug.</td></tr><tr><td>die Wohnungsgeberbestätigung</td><td>landlord's confirmation of move-in</td><td>Ein Formular vom Vermieter: Es bestätigt, dass man in die Wohnung eingezogen ist.</td><td>Ohne die Wohnungsgeberbestätigung kann ich mich nicht anmelden.</td></tr><tr><td>hochladen</td><td>to upload</td><td>Eine Datei vom Handy oder Computer auf eine Website oder einen Server schicken.</td><td>Bitte laden Sie die Rechnung bis Freitag im Portal hoch.</td></tr>
+      </table>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="ausdruecke" class="panel">
+    <div class="label">Ausdrücke</div>
+    <h2 class="heading">Nützliche Ausdrücke</h2>
+    <div class="card">
+      <ul class="expr">
+        <li><b>„Wer …, kennt das Problem: …“</b> — Ein typischer Einstieg: Man beschreibt eine Situation, die viele Menschen selbst erlebt haben.<br><i>Wer mit der S-Bahn pendelt, kennt das Problem: Morgens ist jeder Zug voll.</i></li><li><b>„einen Termin vereinbaren“</b> — Mit jemandem eine feste Zeit für ein Treffen oder einen Besuch ausmachen. Im Amt und in der Arztpraxis sehr häufig.<br><i>Ich möchte gern einen Termin für nächste Woche vereinbaren.</i></li><li><b>„Es gibt allerdings Grenzen.“</b> — Etwas ist gut, aber nicht perfekt. „Allerdings“ leitet eine Einschränkung ein.<br><i>Die neue Software spart viel Zeit. Es gibt allerdings Grenzen: Große Dateien schafft sie nicht.</i></li><li><b>„Für alle anderen gilt: …“</b> — Nach den Ausnahmen kommt die normale Regel.<br><i>Wer Spätschicht hat, kommt um 14 Uhr. Für alle anderen gilt: Beginn um 8 Uhr.</i></li><li><b>„(bei etwas) mitmachen“</b> — An einer Aktion oder einem System teilnehmen.<br><i>Unsere Abteilung macht beim neuen Jobticket auch mit.</i></li>
+      </ul>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="grammatik" class="panel">
+    <div class="label">Grammatik</div>
+    <h2 class="heading">Grammatikbewusstsein</h2>
+    <div class="card">
+      <div class="grammar-block"><p><b>Passiv – wenn der Vorgang wichtiger ist als die Person:</b> „Der Dienst <b>wurde</b> in Hamburg <b>entwickelt</b>.“ – „Die neue Adresse <b>wird</b> direkt auf den Chip <b>geschrieben</b>.“ Wer genau schreibt, ist hier egal; wichtig ist, was passiert. Bildung: <b>werden</b> + Partizip II am Satzende (Präsens: wird geschrieben, Präteritum: wurde entwickelt). Will man die Person nennen, benutzt man „von“ + Dativ: „Der Antrag wird <b>von der Meldebehörde</b> geprüft.“ Typischer Fehler: „Der Dienst wurde in Hamburg entwickeln.“ – im Passiv steht immer das Partizip II, nicht der Infinitiv.</p></div><div class="grammar-block"><p><b>„sich ummelden“ – reflexiv und trennbar zugleich:</b> Präsens: „Ich <b>melde mich</b> morgen <b>um</b>.“ Mit Modalverb: „Man muss <b>sich</b> innerhalb von zwei Wochen <b>ummelden</b>.“ Perfekt: „Ich habe <b>mich umgemeldet</b>.“ Mit zu: „Ich brauche keinen Termin, um <b>mich umzumelden</b>.“ – das „zu“ steht zwischen Präfix und Verb. Typische Fehler: „Ich habe umgemeldet“ (das „mich“ fehlt) und „um mich zu ummelden“ (richtig: „umzumelden“).</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="uebung" class="panel"><div class="label">Übung</div><h2 class="heading">Mini-Übung</h2><div class="card"><div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Was meint der Text mit dem „Flickenteppich“?</li><li>Wie viele Menschen haben schon jetzt Zugang zur Online-Anmeldung?</li><li>Wer muss auch in Zukunft einen Termin vereinbaren?</li></ol></div><div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Beschreibe einen Ablauf in deiner Firma oder bei einem Amt mit zwei Sätzen im Passiv (z. B. „Der Antrag wird … geprüft.“).</li><li>Schreibe einen Satz mit „sich ummelden“ – im Perfekt oder mit „um … zu“.</li><li>Schreibe einen Satz mit „Für alle anderen gilt: …“ über eine Regel bei deiner Arbeit.</li></ol></div><div class="uebung-block"><h3>Sprechanlass</h3><p>Wie hast du dich nach deinem letzten Umzug angemeldet? Was war einfach, was war schwierig? Würdest du den Online-Dienst nutzen? Sprich vier bis fünf Sätze und benutze „der Behördengang“, „die Frist“ und „hochladen“.</p></div></div></section>
+  <p class="source">Quellen (Stand: 1. Dezember 2026, früher Morgen): <a href="https://www.finanznachrichten.de/nachrichten-2026-11/70032438-elektronische-wohnsitzanmeldung-ein-dienst-fuer-alle-ueberall-in-deutschland-bundeskabinett-beschliesst-it-komponentenverordnung-fuer-bundesweites-on-007.htm">Pressemitteilung Hamburg/BMDS: Elektronische Wohnsitzanmeldung – ein Dienst für alle</a> (Kabinettsbeschluss 4.11.; Zitat Wildberger, „Flickenteppich“; Hamburger Lösung; mehr als 3.800 Meldebehörden, 74,2 Mio. Menschen; wohnsitzanmeldung.gov.de); <a href="https://www.ad-hoc-news.de/wirtschaft/digitale-ummeldung-ab-1-dezember-muessen-alle-meldebehoerden-mitmachen/70541205">ad-hoc-news: Digitale Ummeldung ab 1. Dezember</a> (voraussichtlich 1.12.; kostenlos, freiwillig; Zwei-Wochen-Frist bleibt; BundID); <a href="https://blog.grams-it.com/2026/11/05/elektronische-wohnsitzanmeldung-pflicht-mit-luecken/">Grams IT: Elektronische Wohnsitzanmeldung – Pflicht mit Lücken</a> (Voraussetzungen, Ablauf, Chip und Aufkleber; kein Nebenwohnsitz, kein Zuzug aus dem Ausland, kein eAT; englische Version geplant; keine Frist für Kommunen; 344.000 Stunden pro Jahr laut Verordnungsbegründung); <a href="https://www.berliner-kurier.de/article/dezember-2026-aenderungen-fristen-10634152">Berliner Kurier: Das ändert sich im Dezember</a>. Für B1/B2 vereinfacht.</p>
+</div>
+
+
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

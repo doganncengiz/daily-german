@@ -7130,7 +7130,8 @@
     "bsp": "Man kann in der Regel mit zwei Monaten Frist wechseln.",
     "dates": [
       "2026-09-21",
-      "2026-11-02"
+      "2026-11-02",
+      "2026-12-01"
     ],
     "sq": "afati",
     "tr": "süre, ihbar süresi",
@@ -10905,7 +10906,8 @@
     "bsp": "An verbindliche Regeln müssen sich alle halten.",
     "dates": [
       "2026-10-22",
-      "2026-11-12"
+      "2026-11-12",
+      "2026-12-01"
     ],
     "sq": "i detyrueshëm",
     "tr": "bağlayıcı",
@@ -15625,5 +15627,107 @@
     "es": "carga",
     "fr": "charge, fardeau",
     "it": "onere, peso"
+  },
+  {
+    "de": "sich ummelden",
+    "en": "to register a change of address",
+    "erk": "Der Stadt mitteilen, dass man jetzt an einer neuen Adresse wohnt.",
+    "bsp": "Nach dem Umzug habe ich mich sofort umgemeldet.",
+    "dates": [
+      "2026-12-01"
+    ],
+    "sq": "regjistroj adresën e re",
+    "tr": "adres değişikliğini bildirmek",
+    "uk": "перереєструватися за новою адресою",
+    "ar": "تسجيل تغيير العنوان",
+    "fa": "ثبت کردن آدرس جدید",
+    "es": "registrar el cambio de domicilio",
+    "fr": "déclarer son changement d'adresse",
+    "it": "registrare il cambio di residenza"
+  },
+  {
+    "de": "der Behördengang",
+    "en": "trip to a government office",
+    "erk": "Ein Termin oder Besuch bei einem Amt, zum Beispiel im Bürgeramt.",
+    "bsp": "Für den neuen Pass ist leider noch ein Behördengang nötig.",
+    "dates": [
+      "2026-12-01"
+    ],
+    "sq": "vajtje në zyrë shtetërore",
+    "tr": "resmî daireye gitme",
+    "uk": "похід до державної установи",
+    "ar": "مراجعة دائرة حكومية",
+    "fa": "مراجعه به اداره دولتی",
+    "es": "trámite en una oficina pública",
+    "fr": "démarche administrative au guichet",
+    "it": "visita in un ufficio pubblico"
+  },
+  {
+    "de": "der Flickenteppich",
+    "en": "patchwork (of different rules)",
+    "erk": "Viele unterschiedliche Lösungen nebeneinander, die nicht zusammenpassen.",
+    "bsp": "Bei den Kita-Gebühren gibt es in Deutschland einen echten Flickenteppich.",
+    "dates": [
+      "2026-12-01"
+    ],
+    "sq": "përzierje rregullash të ndryshme",
+    "tr": "yamalı bohça (farklı kurallar)",
+    "uk": "клаптикова ковдра (різні правила)",
+    "ar": "خليط غير متجانس",
+    "fa": "ناهماهنگی، وصله‌پینه",
+    "es": "mosaico de normas distintas",
+    "fr": "patchwork, mosaïque disparate",
+    "it": "mosaico disomogeneo"
+  },
+  {
+    "de": "die Meldebehörde",
+    "en": "registration office",
+    "erk": "Das Amt, bei dem man seinen Wohnsitz an- oder abmeldet.",
+    "bsp": "Die Meldebehörde hat meinen Antrag schon am nächsten Tag geprüft.",
+    "dates": [
+      "2026-12-01"
+    ],
+    "sq": "zyra e regjistrimit të banimit",
+    "tr": "nüfus kayıt dairesi",
+    "uk": "орган реєстрації місця проживання",
+    "ar": "مكتب تسجيل السكان",
+    "fa": "اداره ثبت محل سکونت",
+    "es": "oficina de empadronamiento",
+    "fr": "bureau de déclaration de résidence",
+    "it": "ufficio anagrafe"
+  },
+  {
+    "de": "die Wohnungsgeberbestätigung",
+    "en": "landlord's confirmation of move-in",
+    "erk": "Ein Formular vom Vermieter: Es bestätigt, dass man in die Wohnung eingezogen ist.",
+    "bsp": "Ohne die Wohnungsgeberbestätigung kann ich mich nicht anmelden.",
+    "dates": [
+      "2026-12-01"
+    ],
+    "sq": "vërtetimi i pronarit të banesës",
+    "tr": "ev sahibi onay belgesi",
+    "uk": "підтвердження від орендодавця",
+    "ar": "تأكيد المؤجر",
+    "fa": "تأییدیه صاحبخانه",
+    "es": "certificado del arrendador",
+    "fr": "attestation du logeur",
+    "it": "attestazione del locatore"
+  },
+  {
+    "de": "hochladen",
+    "en": "to upload",
+    "erk": "Eine Datei vom Handy oder Computer auf eine Website oder einen Server schicken.",
+    "bsp": "Bitte laden Sie die Rechnung bis Freitag im Portal hoch.",
+    "dates": [
+      "2026-12-01"
+    ],
+    "sq": "ngarkoj",
+    "tr": "yüklemek",
+    "uk": "завантажувати (на сайт)",
+    "ar": "رفع ملف",
+    "fa": "بارگذاری کردن",
+    "es": "subir (un archivo)",
+    "fr": "téléverser",
+    "it": "caricare (un file)"
   }
 ]

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 2. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;}
+  .badge{display:inline-block;padding:8px 16px;border-radius:999px;font-size:0.85rem;font-weight:600;}
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;}
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{font-size:1.5rem;font-weight:700;color:var(--heading);margin:0 0 20px 0;}
+
+  .card{position:relative;background:var(--card-bg);border-radius:20px;padding:32px 34px;}
+  .card p{font-size:1.02rem;line-height:1.75;margin:0 0 20px 0;}
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;right:24px;bottom:-20px;width:44px;height:44px;
+    border-radius:50%;background:#ffffff;border:1px solid var(--border-soft);
+    display:flex;align-items:center;justify-content:center;
+    cursor:pointer;color:#8c8778;font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{color:var(--label-grey);font-size:0.72rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;}
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{padding:14px 0;border-bottom:1px solid #e9e3d2;}
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;text-transform:uppercase;letter-spacing:.1em;
+    color:var(--label-grey);font-weight:700;margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{margin-top:34px;font-size:0.8rem;color:#a39d8c;font-style:italic;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Mittwoch, 2. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+  <section id="lese" class="panel active">
+    <div class="label">Lesetext · Vorbereitet am 2. Dezember</div>
+    <h2 class="heading">Spritpreisdeckel: Das Kabinett will heute Höchstpreise für Benzin und Diesel beschließen</h2>
+    <div class="card">
+      <p>Tanken soll in Deutschland bald nicht mehr beliebig teuer werden dürfen. Das Bundeskabinett will heute voraussichtlich einen <b>Spritpreisdeckel</b> auf den Weg bringen. Nach Informationen der Nachrichtenagentur dpa hat sich die Regierung gestern über die Ausgestaltung geeinigt; Details sind noch nicht bekannt. Geplant sind eine Verordnung und Gesetzesänderungen, denen auch Bundestag und Bundesrat zustimmen müssen.</p><p>Der Hintergrund: Ende Dezember <b>läuft</b> der <b>Tankrabatt</b> von rund 17 Cent pro Liter <b>aus</b>. Danach soll der Deckel gelten. So sehen die bisherigen Pläne aus: Von Montag bis Freitag berechnet eine Stelle beim Bundeskartellamt einen <b>Höchstpreis</b> für Super E5, Super E10 und Diesel. Grundlage ist der <b>Großhandelspreis</b>. Dazu kommen Steuern und <b>Abgaben</b> und ein fester Aufschlag für die Tankstelle – laut Entwurf 15 bis 20 Cent pro Liter. Die ersten Höchstpreise soll es am 4. Januar geben. Tankstellen dürfen diesen Preis nicht <b>überschreiten</b>, sonst drohen Bußgelder von bis zu 100.000 Euro. Billiger verkaufen dürfen sie natürlich weiterhin.</p><p>Wird Tanken dadurch günstiger? Wahrscheinlich kaum. Das Wirtschaftsministerium von Katherina Reiche (CDU) sagt selbst: Der Deckel sei keine Entlastungsmaßnahme, er könne nur bei <b>Preisspitzen</b> dämpfend wirken. Auch der ADAC warnt vor zu hohen Erwartungen. Der Energieexperte Steffen Bukold nannte den Entwurf Ende November sogar „<b>zahnlos</b>“. Kritik gibt es außerdem an einer Ausnahme: Autobahntankstellen, die oft besonders teuer sind, sollen nicht unter den Deckel fallen. Grünen-Chef Felix Banaszak findet das „absurd“.</p><p>In der Koalition war der Plan lange umstritten. SPD-geführte Ministerien wie das Finanzministerium wollten Änderungen am Entwurf. Ob und was sich geändert hat, zeigt sich erst heute nach der Kabinettssitzung. Der Deckel soll zunächst nur bis Ende März 2027 gelten und kann danach verlängert werden. Für Autofahrerinnen und Autofahrer bleibt deshalb ein alter Tipp aktuell: Preise vergleichen. Seit April dürfen Tankstellen ihre Preise nur noch einmal am Tag erhöhen, um 12 Uhr – kurz davor ist Tanken laut ADAC im Schnitt am günstigsten.</p>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="vokabular" class="panel">
+    <div class="label">Vokabular</div>
+    <h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card">
+      <table>
+        <tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+        <tr><td>der Spritpreisdeckel</td><td>fuel price cap</td><td>Eine staatliche Grenze: Benzin und Diesel dürfen nicht mehr kosten als einen bestimmten Preis.</td><td>Der Spritpreisdeckel soll ab Januar für Benzin und Diesel gelten.</td></tr><tr><td>der Tankrabatt <span class="rep">(Wiederholung)</span></td><td>fuel tax cut (at the pump)</td><td>Eine staatliche Steuersenkung, damit Benzin und Diesel für eine Zeit billiger werden.</td><td>Ohne den Tankrabatt wäre der Liter Diesel deutlich teurer.</td></tr><tr><td>auslaufen <span class="rep">(Wiederholung)</span></td><td>to expire, to run out</td><td>Eine Regel oder ein Vertrag gilt nur bis zu einem bestimmten Datum und endet dann.</td><td>Das Sonderangebot läuft am Freitag aus.</td></tr><tr><td>der Höchstpreis</td><td>maximum price</td><td>Der höchste Preis, den ein Geschäft für etwas verlangen darf.</td><td>Für die Tickets gilt ein Höchstpreis von 50 Euro.</td></tr><tr><td>der Großhandelspreis</td><td>wholesale price</td><td>Der Preis, den Geschäfte oder Tankstellen selbst bezahlen, wenn sie große Mengen einkaufen.</td><td>Wenn der Großhandelspreis steigt, wird der Kaffee auch im Supermarkt teurer.</td></tr><tr><td>die Abgabe</td><td>levy, charge (paid to the state)</td><td>Geld, das man an den Staat zahlen muss, ähnlich wie eine Steuer.</td><td>Auf Strom zahlt man in Deutschland viele Steuern und Abgaben.</td></tr><tr><td>überschreiten</td><td>to exceed</td><td>Über eine Grenze gehen; mehr sein, als erlaubt ist.</td><td>Die Kosten dürfen das Budget nicht überschreiten.</td></tr><tr><td>die Preisspitze</td><td>price peak, price spike</td><td>Ein kurzer Moment, in dem der Preis besonders hoch ist.</td><td>Vor den Ferien gibt es an den Tankstellen oft eine Preisspitze.</td></tr><tr><td>zahnlos</td><td>toothless, ineffective</td><td>Ohne echte Wirkung: Eine Regel klingt streng, ändert aber fast nichts.</td><td>Ohne Kontrollen bleibt das neue Gesetz zahnlos.</td></tr>
+      </table>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="ausdruecke" class="panel">
+    <div class="label">Ausdrücke</div>
+    <h2 class="heading">Nützliche Ausdrücke</h2>
+    <div class="card">
+      <ul class="expr">
+        <li><b>„etwas auf den Weg bringen“</b> — Etwas offiziell starten, damit es später Wirklichkeit wird. Typisch für Politik und Projekte.<br><i>Die Geschäftsführung hat gestern das neue Schichtmodell auf den Weg gebracht.</i></li><li><b>„Dazu kommen …“ / „Dazu kommt …“</b> — So nennt man weitere Punkte oder Kosten, die man addieren muss.<br><i>Die Miete beträgt 800 Euro. Dazu kommen 150 Euro Nebenkosten.</i></li><li><b>„vor zu hohen Erwartungen warnen“</b> — Sagen, dass man nicht zu viel erwarten soll.<br><i>Die Teamleiterin warnt vor zu hohen Erwartungen: Die neue Software löst nicht jedes Problem.</i></li><li><b>„unter etwas (Akk.) fallen“</b> — Zu einer Gruppe gehören, für die eine Regel gilt.<br><i>Minijobs fallen nicht unter diese Regelung.</i></li><li><b>„Es zeigt sich erst …, ob …“</b> — Man weiß etwas jetzt noch nicht; die Antwort kommt später.<br><i>Es zeigt sich erst im Januar, ob die neuen Preise wirklich niedriger sind.</i></li>
+      </ul>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="grammatik" class="panel">
+    <div class="label">Grammatik</div>
+    <h2 class="heading">Grammatikbewusstsein</h2>
+    <div class="card">
+      <div class="grammar-block"><p><b>„nicht dürfen“ oder „nicht müssen“? – ein großer Unterschied:</b> „Tankstellen <b>dürfen</b> diesen Preis <b>nicht</b> überschreiten.“ = Es ist verboten. „Tankstellen <b>müssen nicht</b> den Höchstpreis verlangen.“ = Es ist nicht nötig, sie können auch billiger verkaufen. Im Text steht auch die positive Form: „Billiger verkaufen <b>dürfen</b> sie weiterhin.“ = Es ist erlaubt. Typischer Fehler (oft aus dem Englischen „must not“): „Sie müssen hier nicht rauchen“, wenn man ein Verbot meint – richtig ist: „Sie <b>dürfen</b> hier <b>nicht</b> rauchen.“</p></div><div class="grammar-block"><p><b>Relativsatz mit Dativ – „denen“:</b> „Gesetzesänderungen, <b>denen</b> auch Bundestag und Bundesrat <b>zustimmen</b> müssen“. Das Verb „zustimmen“ braucht den Dativ (Wem stimmt man zu?), deshalb steht das Relativpronomen im Dativ: <b>dem</b> (maskulin/neutral), <b>der</b> (feminin), <b>denen</b> (Plural). Weitere Beispiele: „Der Kollege, <b>dem</b> ich geholfen habe, …“ – „Die Kundin, <b>der</b> das Auto gehört, …“ Das Verb steht im Relativsatz am Ende. Typischer Fehler: „Änderungen, die der Bundestag zustimmen muss“ – richtig: „<b>denen</b> der Bundestag zustimmen muss“.</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="uebung" class="panel"><div class="label">Übung</div><h2 class="heading">Mini-Übung</h2><div class="card"><div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Was passiert Ende Dezember?</li><li>Woraus besteht der Höchstpreis nach den bisherigen Plänen?</li><li>Was sagt das Wirtschaftsministerium selbst über den Deckel?</li></ol></div><div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Schreibe zwei Sätze über Regeln an deinem Arbeitsplatz: einen mit „nicht dürfen“ (Verbot) und einen mit „nicht müssen“ (nicht nötig).</li><li>Schreibe einen Satz mit einem Relativpronomen im Dativ (dem / der / denen), zum Beispiel mit „zustimmen“, „helfen“ oder „gehören“.</li><li>Schreibe zwei Sätze über Kosten in deinem Alltag und benutze „Dazu kommen …“ oder „Dazu kommt …“.</li></ol></div><div class="uebung-block"><h3>Sprechanlass</h3><p>Wie wichtig sind die Benzinpreise für dich? Wie kommst du zur Arbeit? Findest du es richtig, dass der Staat einen Höchstpreis festlegt? Sprich vier bis fünf Sätze und benutze „der Höchstpreis“, „auslaufen“ und „Preise vergleichen“.</p></div></div></section>
+  <p class="source">Quellen (Stand: 2. Dezember 2026, Vormittag – vor der Kabinettssitzung): <a href="https://www.ariva.de/news/kabinett-beschliesst-voraussichtlich-spritpreisdeckel-12227097">dpa-AFX/ARIVA: Kabinett beschließt voraussichtlich Spritpreisdeckel</a> (Kabinett am 2.12.; Verordnung und Gesetzesänderungen, Zustimmung von Bundestag und Bundesrat; Höchstpreise Montag bis Freitag für E5, E10 und Diesel ab 4. Januar; Position des Wirtschaftsministeriums; Änderungswünsche SPD-geführter Ministerien); <a href="https://newstime.joyn.de/themen/politik/spritpreisdeckel-bundesregierung-einigung-225587">Joyn/dpa: Bundesregierung einigt sich</a> (Einigung am 1.12., Details offen); <a href="https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/benzin-und-diesel/spritpreisdeckel/">ADAC: Spritpreisdeckel ab 2027</a> (Tankrabatt rund 17 Cent, Ende Dezember; Markttransparenzstelle beim Bundeskartellamt; Aufschläge 15–20 Cent laut Entwurf; Bußgelder bis 100.000 Euro; zunächst bis 31. März 2027; Autobahntankstellen ausgenommen; 12-Uhr-Regel seit April); <a href="https://www.heise.de/news/Entwurf-fuer-Spritpreisdeckel-bekommt-harsche-Kritik-11537057.html">heise/dpa: Entwurf bekommt harsche Kritik</a> (Bukold: „zahnlos“); <a href="https://www.geblitzt.de/news/wirkungsloses-gesetz-oekonomen-und-opposition-kritisieren-spritpreisdeckel/">geblitzt.de: Ökonomen und Opposition kritisieren Spritpreisdeckel</a> (Banaszak: „absurd“). Die Details stammen aus dem bisherigen Entwurf und können sich mit dem Kabinettsbeschluss noch ändern. Für B1/B2 vereinfacht.</p>
+</div>
+
+
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

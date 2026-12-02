@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "Was passiert Ende Dezember?",
+      "o": [
+        "Der Spritpreisdeckel läuft aus und wird nicht verlängert.",
+        "Der Tankrabatt von rund 17 Cent pro Liter läuft aus.",
+        "Die 12-Uhr-Regel für Preiserhöhungen endet."
+      ],
+      "c": 1,
+      "why": "Ende Dezember läuft der Tankrabatt von rund 17 Cent pro Liter aus; danach soll der Deckel gelten. Der Deckel selbst soll erst im Januar starten, und die 12-Uhr-Regel gilt seit April weiter."
+    },
+    {
+      "q": "Woraus besteht der Höchstpreis nach den bisherigen Plänen?",
+      "o": [
+        "Aus dem Durchschnittspreis aller Tankstellen vom Vortag minus 17 Cent.",
+        "Aus einem festen Preis, den das Kabinett einmal im Jahr festlegt.",
+        "Aus dem Großhandelspreis, Steuern und Abgaben und einem festen Aufschlag für die Tankstelle."
+      ],
+      "c": 2,
+      "why": "Grundlage ist der Großhandelspreis; dazu kommen Steuern und Abgaben und ein fester Aufschlag von 15 bis 20 Cent pro Liter. Der Preis wird von Montag bis Freitag neu berechnet, nicht einmal im Jahr, und die 17 Cent sind der alte Tankrabatt."
+    },
+    {
+      "q": "Was sagt das Wirtschaftsministerium selbst über den Deckel?",
+      "o": [
+        "Er ist keine Entlastungsmaßnahme und kann nur bei Preisspitzen dämpfend wirken.",
+        "Er macht Tanken für alle dauerhaft deutlich billiger.",
+        "Er ist „zahnlos“ und sollte deshalb nicht kommen."
+      ],
+      "c": 0,
+      "why": "Das Ministerium sagt selbst, der Deckel sei keine Entlastungsmaßnahme, er könne nur bei Preisspitzen dämpfend wirken. „Zahnlos“ ist die Kritik des Energieexperten Steffen Bukold, nicht die Meinung des Ministeriums."
+    }
+  ],
+  "schreib": [
+    "Im Lager <b>dürfen</b> wir <b>nicht</b> ohne Helm arbeiten. Am Freitag <b>müssen</b> wir aber <b>nicht</b> bis 17 Uhr bleiben. <span class=\"hint\">„nicht dürfen“ = verboten, „nicht müssen“ = nicht nötig. Das zweite Verb steht im Infinitiv am Satzende.</span>",
+    "Das ist der Kollege, <b>dem</b> ich gestern bei der Abrechnung <b>geholfen habe</b>. <span class=\"hint\">„helfen“ braucht den Dativ: dem (maskulin/neutral), der (feminin), denen (Plural). Das Verb steht am Ende des Relativsatzes.</span>",
+    "Mein Handyvertrag kostet 20 Euro im Monat. <b>Dazu kommen</b> 15 Euro für das Internet zu Hause. <span class=\"hint\">„Dazu“ steht auf Position 1, das Verb auf Position 2: „Dazu kommt“ + Singular, „Dazu kommen“ + Plural.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Für mich sind die Benzinpreise (nicht so) wichtig, weil …",
+      "Zur Arbeit fahre ich meistens mit …",
+      "Ich finde es richtig / falsch, dass der Staat …",
+      "Wenn der Tankrabatt ausläuft, …",
+      "Deshalb vergleiche ich …"
+    ],
+    "modell": "Für mich sind die Benzinpreise sehr wichtig, weil ich jeden Tag 30 Kilometer zur Arbeit fahre. Mit dem Bus würde ich fast doppelt so lange brauchen. Ich finde es grundsätzlich richtig, dass der Staat einen <b>Höchstpreis</b> festlegt, aber ich glaube nicht, dass Tanken dadurch viel billiger wird. Wenn der Tankrabatt Ende Dezember <b>ausläuft</b>, zahle ich wahrscheinlich sogar mehr als jetzt. Deshalb werde ich weiter die <b>Preise vergleichen</b> und möglichst kurz vor 12 Uhr tanken."
+  }
+}

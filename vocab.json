@@ -8463,7 +8463,8 @@
     "bsp": "Seit dem 1. Oktober gilt in Deutschland der Tankrabatt.",
     "dates": [
       "2026-10-03",
-      "2026-10-14"
+      "2026-10-14",
+      "2026-12-02"
     ],
     "sq": "zbritja e taksës së karburantit",
     "tr": "akaryakıt vergi indirimi",
@@ -14716,7 +14717,8 @@
     "erk": "Ein Vertrag oder eine Regel gilt nur bis zu einem bestimmten Datum und endet dann.",
     "bsp": "Mein Arbeitsvertrag läuft im März aus – ich hoffe, er wird verlängert.",
     "dates": [
-      "2026-11-23"
+      "2026-11-23",
+      "2026-12-02"
     ],
     "sq": "skadon",
     "tr": "süresi dolmak",
@@ -15729,5 +15731,124 @@
     "es": "subir (un archivo)",
     "fr": "téléverser",
     "it": "caricare (un file)"
+  },
+  {
+    "de": "der Spritpreisdeckel",
+    "en": "fuel price cap",
+    "erk": "Eine staatliche Grenze: Benzin und Diesel dürfen nicht mehr kosten als einen bestimmten Preis.",
+    "bsp": "Der Spritpreisdeckel soll ab Januar für Benzin und Diesel gelten.",
+    "dates": [
+      "2026-12-02"
+    ],
+    "sq": "kufiri i çmimit të karburantit",
+    "tr": "akaryakıt fiyat tavanı",
+    "uk": "стеля цін на пальне",
+    "ar": "سقف أسعار الوقود",
+    "fa": "سقف قیمت سوخت",
+    "es": "el tope al precio de los carburantes",
+    "fr": "le plafonnement du prix des carburants",
+    "it": "il tetto al prezzo dei carburanti"
+  },
+  {
+    "de": "der Höchstpreis",
+    "en": "maximum price",
+    "erk": "Der höchste Preis, den ein Geschäft für etwas verlangen darf.",
+    "bsp": "Für die Tickets gilt ein Höchstpreis von 50 Euro.",
+    "dates": [
+      "2026-12-02"
+    ],
+    "sq": "çmimi maksimal",
+    "tr": "azami fiyat, tavan fiyat",
+    "uk": "максимальна ціна",
+    "ar": "السعر الأقصى",
+    "fa": "حداکثر قیمت",
+    "es": "el precio máximo",
+    "fr": "le prix maximum",
+    "it": "il prezzo massimo"
+  },
+  {
+    "de": "der Großhandelspreis",
+    "en": "wholesale price",
+    "erk": "Der Preis, den Geschäfte oder Tankstellen selbst bezahlen, wenn sie große Mengen einkaufen.",
+    "bsp": "Wenn der Großhandelspreis steigt, wird der Kaffee auch im Supermarkt teurer.",
+    "dates": [
+      "2026-12-02"
+    ],
+    "sq": "çmimi i shumicës",
+    "tr": "toptan fiyat",
+    "uk": "оптова ціна",
+    "ar": "سعر الجملة",
+    "fa": "قیمت عمده‌فروشی",
+    "es": "el precio al por mayor",
+    "fr": "le prix de gros",
+    "it": "il prezzo all'ingrosso"
+  },
+  {
+    "de": "die Abgabe",
+    "en": "levy, charge (paid to the state)",
+    "erk": "Geld, das man an den Staat zahlen muss, ähnlich wie eine Steuer.",
+    "bsp": "Auf Strom zahlt man in Deutschland viele Steuern und Abgaben.",
+    "dates": [
+      "2026-12-02"
+    ],
+    "sq": "taksa, detyrimi",
+    "tr": "harç, kesinti",
+    "uk": "збір, відрахування",
+    "ar": "رسم (يُدفع للدولة)",
+    "fa": "عوارض",
+    "es": "la tasa, el gravamen",
+    "fr": "la taxe, le prélèvement",
+    "it": "il contributo, l'onere"
+  },
+  {
+    "de": "überschreiten",
+    "en": "to exceed",
+    "erk": "Über eine Grenze gehen; mehr sein, als erlaubt ist.",
+    "bsp": "Die Kosten dürfen das Budget nicht überschreiten.",
+    "dates": [
+      "2026-12-02"
+    ],
+    "sq": "tejkaloj",
+    "tr": "aşmak",
+    "uk": "перевищувати",
+    "ar": "يتجاوز",
+    "fa": "فراتر رفتن از",
+    "es": "superar, exceder",
+    "fr": "dépasser",
+    "it": "superare"
+  },
+  {
+    "de": "die Preisspitze",
+    "en": "price peak, price spike",
+    "erk": "Ein kurzer Moment, in dem der Preis besonders hoch ist.",
+    "bsp": "Vor den Ferien gibt es an den Tankstellen oft eine Preisspitze.",
+    "dates": [
+      "2026-12-02"
+    ],
+    "sq": "kulmi i çmimit",
+    "tr": "fiyat zirvesi, ani fiyat artışı",
+    "uk": "ціновий пік",
+    "ar": "ذروة الأسعار",
+    "fa": "اوج قیمت",
+    "es": "el pico de precios",
+    "fr": "le pic de prix",
+    "it": "il picco dei prezzi"
+  },
+  {
+    "de": "zahnlos",
+    "en": "toothless, ineffective",
+    "erk": "Ohne echte Wirkung: Eine Regel klingt streng, ändert aber fast nichts.",
+    "bsp": "Ohne Kontrollen bleibt das neue Gesetz zahnlos.",
+    "dates": [
+      "2026-12-02"
+    ],
+    "sq": "pa dhëmbë, i paefektshëm",
+    "tr": "dişsiz, etkisiz",
+    "uk": "беззубий, недієвий",
+    "ar": "بلا أنياب، غير فعّال",
+    "fa": "بی‌دندان، بی‌اثر",
+    "es": "sin dientes, ineficaz",
+    "fr": "sans mordant, inefficace",
+    "it": "senza denti, inefficace"
   }
 ]

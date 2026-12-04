@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "Was muss der Mutterverein nach der 50+1-Regel behalten?",
+      "o": [
+        "Alle Anteile – Investoren dürfen keine Anteile an der Kapitalgesellschaft kaufen.",
+        "Die Mehrheit der Stimmrechte, also mindestens 50 Prozent plus eine Stimme.",
+        "Genau die Hälfte der Stimmrechte, damit Verein und Investoren gleich viel Einfluss haben."
+      ],
+      "c": 1,
+      "why": "Der Mutterverein muss die Mehrheit der Stimmrechte behalten: mindestens 50 Prozent plus eine Stimme. Investoren dürfen laut Text durchaus Anteile kaufen, und genau 50 Prozent wären keine Mehrheit – die „plus eine Stimme“ ist der entscheidende Punkt."
+    },
+    {
+      "q": "Was hat das Bundeskartellamt im August entschieden?",
+      "o": [
+        "Die Regel ist grundsätzlich mit dem Wettbewerbsrecht vereinbar, muss aber konsequent und ohne Unterschiede angewendet werden.",
+        "Die Regel verstößt gegen das Wettbewerbsrecht und muss bis Mitte 2027 abgeschafft werden.",
+        "Leverkusen und Wolfsburg dürfen ihre Ausnahme ohne Einschränkung behalten."
+      ],
+      "c": 0,
+      "why": "Das Kartellamt hält 50+1 grundsätzlich für vereinbar, verlangt aber eine Anwendung „ohne Unterschiede“. Mitte 2027 ist die Frist für den Kompromiss der Liga, nicht für eine Abschaffung – und gerade die Ausnahmen für Leverkusen und Wolfsburg sind das Problem."
+    },
+    {
+      "q": "Worüber stimmen die Klubs heute in Frankfurt ab?",
+      "o": [
+        "Darüber, ob Investoren ab sofort die Mehrheit in einem Klub übernehmen dürfen.",
+        "Darüber, ob Leverkusen und Wolfsburg ihre Lizenz verlieren.",
+        "Über ein unverbindliches Bekenntnis zur 50+1-Regel, also ein Meinungsbild."
+      ],
+      "c": 2,
+      "why": "Heute gibt es nur ein Meinungsbild ohne rechtliche Bindung; eine endgültige Entscheidung soll es noch nicht geben. Den Lizenzentzug für Leverkusen und Wolfsburg fordert das Fanbündnis „Unsere Kurve“ – darüber wird aber nicht abgestimmt."
+    }
+  ],
+  "schreib": [
+    "In unserer Firma <b>müssen</b> alle Urlaubsanträge bis Ende Januar <b>eingereicht werden</b>. <span class=\"hint\">Am Ende stehen Partizip II + „werden“ – nicht „worden“, das gehört zum Perfekt Passiv.</span>",
+    "Meine Kollegin sagt, das Projekt <b>sei</b> fast fertig und sie <b>könne</b> es am Freitag präsentieren. <span class=\"hint\">Bei „wir“ und „sie“ (Plural) sieht der Konjunktiv I wie der Indikativ aus – dann nimmt man den Konjunktiv II: „Sie sagen, sie hätten keine Zeit.“</span>",
+    "Bei uns im Team <b>hat</b> am Ende die Abteilungsleiterin <b>das letzte Wort</b>. Zu Hause <b>hat</b> beim Essen eher mein Mann <b>das Sagen</b>. <span class=\"hint\">Immer mit bestimmtem Artikel: „das letzte Wort“, nicht „ein letztes Wort haben“.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Für mich ist entscheidend, dass …",
+      "Einerseits …, andererseits …",
+      "Ich kann verstehen, dass …, aber …",
+      "Bei uns in … ist das ganz anders: …",
+      "Am Ende sollten … das letzte Wort haben."
+    ],
+    "modell": "Ich finde die 50+1-Regel eigentlich gut. Für mich ist entscheidend, dass die <b>Vereinsmitglieder</b> <b>das letzte Wort haben</b> und nicht ein einzelner <b>Geldgeber</b>. Einerseits brauchen die Klubs Geld, wenn sie international mithalten wollen. Andererseits sollte die <b>Mehrheit</b> der <b>Stimmrechte</b> beim Verein bleiben – sonst entscheidet am Ende nur das Geld. In England ist das ganz anders: Dort gehören viele Klubs reichen Eigentümern, und die Fans können kaum mitbestimmen. Das möchte ich in Deutschland nicht."
+  }
+}

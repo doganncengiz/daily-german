@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 3. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;}
+  .badge{display:inline-block;padding:8px 16px;border-radius:999px;font-size:0.85rem;font-weight:600;}
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;}
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{font-size:1.5rem;font-weight:700;color:var(--heading);margin:0 0 20px 0;}
+
+  .card{position:relative;background:var(--card-bg);border-radius:20px;padding:32px 34px;}
+  .card p{font-size:1.02rem;line-height:1.75;margin:0 0 20px 0;}
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;right:24px;bottom:-20px;width:44px;height:44px;
+    border-radius:50%;background:#ffffff;border:1px solid var(--border-soft);
+    display:flex;align-items:center;justify-content:center;
+    cursor:pointer;color:#8c8778;font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{color:var(--label-grey);font-size:0.72rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;}
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{padding:14px 0;border-bottom:1px solid #e9e3d2;}
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;text-transform:uppercase;letter-spacing:.1em;
+    color:var(--label-grey);font-weight:700;margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{margin-top:34px;font-size:0.8rem;color:#a39d8c;font-style:italic;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Donnerstag, 3. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+  <section id="lese" class="panel active">
+    <div class="label">Lesetext · Vorbereitet am 3. Dezember</div>
+    <h2 class="heading">Wer hat das letzte Wort? Die 36 Profiklubs beraten heute in Frankfurt über die 50+1-Regel</h2>
+    <div class="card">
+      <p>Im deutschen Profifußball geht es heute nicht um Tore, sondern um eine Grundsatzfrage: Wer hat in einem Klub das letzte Wort – die <b>Vereinsmitglieder</b> oder die <b>Geldgeber</b>? Die 36 Vereine der Bundesliga und der 2. Bundesliga treffen sich in Frankfurt am Main zur Mitgliederversammlung des Ligaverbands. Auf der Tagesordnung steht die sogenannte 50+1-Regel.</p><p>Die Regel ist eine deutsche Besonderheit. Viele Klubs haben ihre Profiabteilung in eine Kapitalgesellschaft <b>ausgegliedert</b>, zum Beispiel in eine GmbH. Dann dürfen auch Investoren Anteile kaufen. Der Mutterverein muss aber die <b>Mehrheit</b> der <b>Stimmrechte</b> behalten: mindestens 50 Prozent plus eine Stimme. So soll verhindert werden, dass ein einzelner Geldgeber allein über den Verein bestimmt.</p><p>Warum ist das gerade jetzt ein Thema? Im August hat das Bundeskartellamt entschieden: Die Regel ist grundsätzlich mit dem Wettbewerbsrecht <b>vereinbar</b> – aber nur, wenn sie konsequent und ohne Unterschiede angewendet wird. Genau das ist das Problem. Bayer 04 Leverkusen und der VfL Wolfsburg haben seit Langem eine Ausnahme: Dort haben die Konzerne Bayer und Volkswagen das Sagen. Bei RB Leipzig kritisiert das Amt, dass neue Mitglieder kaum mitbestimmen können.</p><p>Eine endgültige Entscheidung soll es heute noch nicht geben. Die Klubs stimmen über ein <b>Bekenntnis</b> zur 50+1-Regel ab. Das ist nur ein <b>Meinungsbild</b> und rechtlich nicht verbindlich. Es soll dem Ligapräsidium aber den Auftrag geben, bis spätestens Mitte 2027 einen Kompromiss vorzulegen.</p><p>Einfach wird das nicht. Leverkusens Klubchef Fernando Carro sagt, der Mutterkonzern könne nicht auf der Grundlage einer unverbindlichen Empfehlung „<b>enteignet</b>“ werden. Werder Bremens Geschäftsführer Klaus Filbry warnt vor einem langen <b>Rechtsstreit</b>. Das Fanbündnis „Unsere Kurve“ geht in die andere Richtung: Es fordert, dass Leverkusen und Wolfsburg keine Lizenz mehr bekommen, solange Bayer und VW die Kontrolle haben. Für viele Fans ist 50+1 mehr als ein Paragraf – es ist das Versprechen, dass der Fußball den Mitgliedern gehört.</p>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="vokabular" class="panel">
+    <div class="label">Vokabular</div>
+    <h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card">
+      <table>
+        <tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+        <tr><td>das Vereinsmitglied <span class="rep">(Wiederholung)</span></td><td>club member</td><td>Eine Person, die in einem Verein angemeldet ist und meistens einen Beitrag bezahlt.</td><td>Als Vereinsmitglied darf man auf der Versammlung abstimmen.</td></tr><tr><td>der Geldgeber</td><td>financial backer, investor</td><td>Eine Person oder Firma, die Geld gibt, zum Beispiel für ein Projekt oder einen Verein.</td><td>Ohne neue Geldgeber kann das Start-up nicht weitermachen.</td></tr><tr><td>ausgliedern</td><td>to spin off, to separate out</td><td>Einen Teil einer Organisation herausnehmen und als eigene Firma weiterführen.</td><td>Die Firma hat ihre IT-Abteilung in eine eigene GmbH ausgegliedert.</td></tr><tr><td>die Mehrheit <span class="rep">(Wiederholung)</span></td><td>majority</td><td>Mehr als die Hälfte einer Gruppe.</td><td>Die Mehrheit im Team war für das neue Schichtmodell.</td></tr><tr><td>das Stimmrecht</td><td>voting right</td><td>Das Recht, bei einer Wahl oder Abstimmung mitzumachen.</td><td>Nur Mitglieder ab 16 Jahren haben auf der Versammlung ein Stimmrecht.</td></tr><tr><td>vereinbar (mit + Dat.)</td><td>compatible (with)</td><td>Zwei Dinge passen zusammen und widersprechen sich nicht.</td><td>Ist der neue Job mit deiner Familie vereinbar?</td></tr><tr><td>das Bekenntnis (zu + Dat.)</td><td>commitment (to), declaration of support</td><td>Man sagt offiziell und deutlich, dass man für etwas ist.</td><td>Die Firma gab ein klares Bekenntnis zum Standort Deutschland ab.</td></tr><tr><td>das Meinungsbild</td><td>straw poll, snapshot of opinion</td><td>Eine Abstimmung, die zeigt, was die Mehrheit denkt, aber noch nichts entscheidet.</td><td>Vor der Entscheidung wollte die Chefin ein Meinungsbild im Team.</td></tr><tr><td>enteignen</td><td>to expropriate</td><td>Jemandem sein Eigentum wegnehmen, meistens durch den Staat oder ein Gesetz.</td><td>Für den Bau der Autobahn wurden einige Bauern enteignet.</td></tr><tr><td>der Rechtsstreit</td><td>legal dispute</td><td>Ein Streit, den am Ende ein Gericht entscheiden muss.</td><td>Der Rechtsstreit mit dem Vermieter hat zwei Jahre gedauert.</td></tr>
+      </table>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="ausdruecke" class="panel">
+    <div class="label">Ausdrücke</div>
+    <h2 class="heading">Nützliche Ausdrücke</h2>
+    <div class="card">
+      <ul class="expr">
+        <li><b>„das letzte Wort haben“</b> — Am Ende entscheiden dürfen, wenn andere unterschiedlicher Meinung sind.<br><i>Bei der Urlaubsplanung hat bei uns die Teamleiterin das letzte Wort.</i></li><li><b>„das Sagen haben“</b> — Die Macht haben, bestimmen können. Etwas umgangssprachlicher als „bestimmen“.<br><i>In der Filiale hat eigentlich der Chef das Sagen, aber alle fragen zuerst Frau Yılmaz.</i></li><li><b>„auf der Tagesordnung stehen“</b> — Ein Thema wird in einer Sitzung besprochen. Typisch für Meetings und Politik.<br><i>Bei der Teambesprechung am Montag steht das neue Urlaubsportal auf der Tagesordnung.</i></li><li><b>„Genau das ist das Problem.“</b> — So zeigt man im Gespräch, wo die eigentliche Schwierigkeit liegt.<br><i>Alle wollen das Projekt, aber niemand hat Zeit. Genau das ist das Problem.</i></li><li><b>„X ist mehr als …“</b> — X hat eine größere Bedeutung, als man zuerst denkt.<br><i>Für meine Oma ist der Wochenmarkt mehr als ein Einkauf – dort trifft sie ihre Freundinnen.</i></li>
+      </ul>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="grammatik" class="panel">
+    <div class="label">Grammatik</div>
+    <h2 class="heading">Grammatikbewusstsein</h2>
+    <div class="card">
+      <div class="grammar-block"><p><b>Passiv mit Modalverb – „soll verhindert werden“:</b> „So <b>soll verhindert werden</b>, dass ein einzelner Geldgeber allein bestimmt.“ Das Modalverb (soll, muss, kann, darf) steht an Position 2 und wird konjugiert; am Ende stehen Partizip II + <b>werden</b> im Infinitiv. Im Nebensatz rückt das Modalverb ganz nach hinten: „…, weil die Regel konsequent <b>angewendet werden muss</b>.“ Typischer Fehler: „Die Regel muss angewendet worden.“ – „worden“ gehört zum Perfekt Passiv. Richtig: „Die Regel muss angewendet <b>werden</b>.“</p></div><div class="grammar-block"><p><b>Indirekte Rede mit Konjunktiv I – „könne“:</b> „Carro sagt, der Mutterkonzern <b>könne</b> nicht enteignet werden.“ Mit dem Konjunktiv I zeigt eine Zeitung: Das ist Carros Meinung, nicht unsere. Man bildet ihn vom Infinitivstamm + -e: er könn<b>e</b>, sie hab<b>e</b>, es müss<b>e</b>; „sein“ ist unregelmäßig: er <b>sei</b>. Wenn der Konjunktiv I wie der Indikativ aussieht (vor allem bei „wir“ und „sie“ Plural), nimmt man den Konjunktiv II: „Die Fans sagen, sie <b>hätten</b> genug.“ Im Alltag sagt man oft einfach „dass“ + Indikativ: „Er sagt, dass er keine Zeit hat.“ – das ist auch korrekt.</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="uebung" class="panel"><div class="label">Übung</div><h2 class="heading">Mini-Übung</h2><div class="card"><div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Was muss der Mutterverein nach der 50+1-Regel behalten?</li><li>Was hat das Bundeskartellamt im August entschieden?</li><li>Worüber stimmen die Klubs heute in Frankfurt ab?</li></ol></div><div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Schreibe einen Satz über eine Regel an deinem Arbeitsplatz mit Passiv und Modalverb (zum Beispiel „muss … werden“ oder „darf nicht … werden“).</li><li>Gib in indirekter Rede wieder, was eine Kollegin oder ein Kollege gesagt hat. Benutze den Konjunktiv I (zum Beispiel „sei“, „habe“, „könne“).</li><li>Schreibe zwei Sätze darüber, wer in deinem Team, deiner Familie oder deinem Verein entscheidet. Benutze „das letzte Wort haben“ oder „das Sagen haben“.</li></ol></div><div class="uebung-block"><h3>Sprechanlass</h3><p>Sollen Investoren im Fußball mehr Einfluss bekommen, oder sollen die Mitglieder das letzte Wort haben? Wie ist das in deinem Heimatland? Sprich vier bis fünf Sätze und benutze „die Mehrheit“, „der Geldgeber“ und „das letzte Wort haben“.</p></div></div></section>
+  <p class="source">Quellen (Stand: 3. Dezember 2026, Morgen – vor der Versammlung): <a href="https://www.ariva.de/news/bundesliga-sucht-loesung-aus-dilemma-bei-50-1-regel-12228593">dpa-AFX/ARIVA: Bundesliga sucht Lösung aus Dilemma bei 50+1-Regel</a> (Versammlung der 36 Klubs am 3.12. in Frankfurt; 50 Prozent plus eine Stimme; Kartellamt im August: „konsequent und ohne Unterschiede“; Ausnahmen für Leverkusen und Wolfsburg; Kritik an RB Leipzig); <a href="https://aktiencheck.de/artikel/50-plus-1-regel-abstimmung-bundesliga-investoren-2026-12-03">aktiencheck.de: Liga stimmt über die Investoren-Bremse ab</a> (unverbindliches Bekenntnis als Meinungsbild; Auftrag für einen Kompromiss bis spätestens zum ersten Halbjahr 2027; Zitate Carro und Filbry; Forderung von „Unsere Kurve“); <a href="https://achtzehnvierunddreissig.de/2026/10/20/50-plus-1-wolfsburg-frankfurt-beschluss-2026/">achtzehnvierunddreissig: Frankfurt stimmt für 50+1</a> (Hintergrund zur Kartellamtsentscheidung vom 12. August 2026). Das Ergebnis der Abstimmung stand bei Redaktionsschluss noch nicht fest. Für B1/B2 vereinfacht.</p>
+</div>
+
+
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

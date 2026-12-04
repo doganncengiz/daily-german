@@ -1417,13 +1417,17 @@
     "erk": "Der Wechsel von fossilen zu erneuerbaren Energiequellen.",
     "bsp": "Der Solarausbau ist ein wichtiger Teil der Energiewende.",
     "dates": [
-      "2026-08-21"
+      "2026-08-21",
+      "2026-12-04"
     ],
     "sq": "tranzicioni energjetik",
     "tr": "enerji dönüşümü",
     "uk": "енергетичний перехід",
     "ar": "التحول في مجال الطاقة",
-    "fa": "گذار انرژی"
+    "fa": "گذار انرژی",
+    "es": "transición energética",
+    "fr": "transition énergétique",
+    "it": "transizione energetica"
   },
   {
     "de": "entgegenwirken",
@@ -7958,7 +7962,8 @@
     "bsp": "Zum ersten Mal nutzt die Mehrheit der Unternehmen KI.",
     "dates": [
       "2026-09-29",
-      "2026-10-22"
+      "2026-10-22",
+      "2026-12-03"
     ],
     "sq": "shumica",
     "tr": "çoğunluk",
@@ -10220,7 +10225,8 @@
     "erk": "Ein wichtiger Schritt auf dem Weg zu einem Ziel.",
     "bsp": "UniCredit nennt die Entscheidung einen Meilenstein.",
     "dates": [
-      "2026-10-17"
+      "2026-10-17",
+      "2026-12-04"
     ],
     "sq": "hap i rëndësishëm, moment kyç",
     "tr": "dönüm noktası, kilometre taşı",
@@ -14752,7 +14758,8 @@
     "erk": "Eine Person, die in einem Verein angemeldet ist und meistens einen Beitrag bezahlt.",
     "bsp": "Als Vereinsmitglied darf man auf der Versammlung abstimmen.",
     "dates": [
-      "2026-11-23"
+      "2026-11-23",
+      "2026-12-03"
     ],
     "sq": "anëtar i klubit",
     "tr": "kulüp üyesi",
@@ -15850,5 +15857,277 @@
     "es": "sin dientes, ineficaz",
     "fr": "sans mordant, inefficace",
     "it": "senza denti, inefficace"
+  },
+  {
+    "de": "der Geldgeber",
+    "en": "financial backer, investor",
+    "erk": "Eine Person oder Firma, die Geld gibt, zum Beispiel für ein Projekt oder einen Verein.",
+    "bsp": "Ohne neue Geldgeber kann das Start-up nicht weitermachen.",
+    "dates": [
+      "2026-12-03"
+    ],
+    "sq": "financuesi, investitori",
+    "tr": "finansör, yatırımcı",
+    "uk": "спонсор, інвестор",
+    "ar": "المموّل، الجهة الداعمة ماليًا",
+    "fa": "سرمایه‌گذار، تأمین‌کننده مالی",
+    "es": "el financiador, el inversor",
+    "fr": "le bailleur de fonds, l'investisseur",
+    "it": "il finanziatore, l'investitore"
+  },
+  {
+    "de": "ausgliedern",
+    "en": "to spin off, to separate out",
+    "erk": "Einen Teil einer Organisation herausnehmen und als eigene Firma weiterführen.",
+    "bsp": "Die Firma hat ihre IT-Abteilung in eine eigene GmbH ausgegliedert.",
+    "dates": [
+      "2026-12-03"
+    ],
+    "sq": "ndaj (në një shoqëri më vete)",
+    "tr": "ayrı bir şirkete devretmek, ayırmak",
+    "uk": "виокремлювати (в окрему компанію)",
+    "ar": "فصل (في شركة مستقلة)",
+    "fa": "جدا کردن (به‌صورت شرکتی مستقل)",
+    "es": "escindir, externalizar",
+    "fr": "filialiser, externaliser",
+    "it": "scorporare"
+  },
+  {
+    "de": "das Stimmrecht",
+    "en": "voting right",
+    "erk": "Das Recht, bei einer Wahl oder Abstimmung mitzumachen.",
+    "bsp": "Nur Mitglieder ab 16 Jahren haben auf der Versammlung ein Stimmrecht.",
+    "dates": [
+      "2026-12-03"
+    ],
+    "sq": "e drejta e votës",
+    "tr": "oy hakkı",
+    "uk": "право голосу",
+    "ar": "حق التصويت",
+    "fa": "حق رأی",
+    "es": "el derecho de voto",
+    "fr": "le droit de vote",
+    "it": "il diritto di voto"
+  },
+  {
+    "de": "vereinbar (mit + Dat.)",
+    "en": "compatible (with)",
+    "erk": "Zwei Dinge passen zusammen und widersprechen sich nicht.",
+    "bsp": "Ist der neue Job mit deiner Familie vereinbar?",
+    "dates": [
+      "2026-12-03"
+    ],
+    "sq": "i pajtueshëm (me)",
+    "tr": "(ile) bağdaşır, uyumlu",
+    "uk": "сумісний (з)",
+    "ar": "متوافق (مع)",
+    "fa": "سازگار (با)",
+    "es": "compatible (con)",
+    "fr": "compatible (avec)",
+    "it": "compatibile (con)"
+  },
+  {
+    "de": "das Bekenntnis (zu + Dat.)",
+    "en": "commitment (to), declaration of support",
+    "erk": "Man sagt offiziell und deutlich, dass man für etwas ist.",
+    "bsp": "Die Firma gab ein klares Bekenntnis zum Standort Deutschland ab.",
+    "dates": [
+      "2026-12-03"
+    ],
+    "sq": "deklarata e mbështetjes (për)",
+    "tr": "(-e) bağlılık beyanı",
+    "uk": "заява про підтримку (чогось)",
+    "ar": "إعلان التأييد (لـ)، الالتزام (بـ)",
+    "fa": "اعلام حمایت (از)، پایبندی (به)",
+    "es": "el compromiso (con)",
+    "fr": "l'engagement (envers)",
+    "it": "l'impegno (verso)"
+  },
+  {
+    "de": "das Meinungsbild",
+    "en": "straw poll, snapshot of opinion",
+    "erk": "Eine Abstimmung, die zeigt, was die Mehrheit denkt, aber noch nichts entscheidet.",
+    "bsp": "Vor der Entscheidung wollte die Chefin ein Meinungsbild im Team.",
+    "dates": [
+      "2026-12-03"
+    ],
+    "sq": "votim paraprak, pasqyrë e mendimeve",
+    "tr": "eğilim yoklaması",
+    "uk": "попереднє голосування, зріз думок",
+    "ar": "استطلاع أولي للرأي",
+    "fa": "رأی‌گیری مقدماتی، نظرسنجی",
+    "es": "el sondeo de opinión",
+    "fr": "le vote indicatif",
+    "it": "il sondaggio indicativo"
+  },
+  {
+    "de": "enteignen",
+    "en": "to expropriate",
+    "erk": "Jemandem sein Eigentum wegnehmen, meistens durch den Staat oder ein Gesetz.",
+    "bsp": "Für den Bau der Autobahn wurden einige Bauern enteignet.",
+    "dates": [
+      "2026-12-03"
+    ],
+    "sq": "shpronësoj",
+    "tr": "kamulaştırmak",
+    "uk": "експропріювати, позбавляти власності",
+    "ar": "نزع الملكية",
+    "fa": "مصادره کردن، سلب مالکیت کردن",
+    "es": "expropiar",
+    "fr": "exproprier",
+    "it": "espropriare"
+  },
+  {
+    "de": "der Rechtsstreit",
+    "en": "legal dispute",
+    "erk": "Ein Streit, den am Ende ein Gericht entscheiden muss.",
+    "bsp": "Der Rechtsstreit mit dem Vermieter hat zwei Jahre gedauert.",
+    "dates": [
+      "2026-12-03"
+    ],
+    "sq": "mosmarrëveshja gjyqësore",
+    "tr": "hukuki anlaşmazlık, dava",
+    "uk": "судовий спір",
+    "ar": "نزاع قضائي",
+    "fa": "دعوای حقوقی",
+    "es": "el litigio",
+    "fr": "le litige",
+    "it": "la controversia legale"
+  },
+  {
+    "de": "in Betrieb gehen",
+    "en": "to go into operation",
+    "erk": "Eine Anlage oder Maschine fängt offiziell an zu arbeiten.",
+    "bsp": "Die neue Kantine geht im Januar in Betrieb.",
+    "dates": [
+      "2026-12-04"
+    ],
+    "sq": "vihet në funksion",
+    "tr": "faaliyete geçmek, devreye girmek",
+    "uk": "почати працювати, бути введеним в експлуатацію",
+    "ar": "يبدأ التشغيل",
+    "fa": "راه‌اندازی شدن",
+    "es": "entrar en funcionamiento",
+    "fr": "entrer en service",
+    "it": "entrare in funzione"
+  },
+  {
+    "de": "die Stromautobahn",
+    "en": "power superhighway, major transmission line",
+    "erk": "Eine sehr große Stromleitung, die viel Strom über eine lange Strecke transportiert.",
+    "bsp": "Ohne neue Stromautobahnen kommt der Windstrom nicht in den Süden.",
+    "dates": [
+      "2026-12-04"
+    ],
+    "sq": "linjë e madhe e transmetimit të energjisë",
+    "tr": "büyük elektrik iletim hattı",
+    "uk": "магістральна лінія електропередачі",
+    "ar": "خط رئيسي لنقل الكهرباء",
+    "fa": "خط اصلی انتقال برق",
+    "es": "gran línea de transmisión eléctrica",
+    "fr": "autoroute de l'électricité",
+    "it": "elettrodotto ad alta capacità"
+  },
+  {
+    "de": "ausgelastet",
+    "en": "at full capacity",
+    "erk": "Etwas wird so stark genutzt, dass nichts mehr dazupasst.",
+    "bsp": "Unsere Werkstatt ist bis Februar voll ausgelastet.",
+    "dates": [
+      "2026-12-04"
+    ],
+    "sq": "plotësisht i ngarkuar",
+    "tr": "tam kapasite dolu",
+    "uk": "повністю завантажений",
+    "ar": "يعمل بكامل طاقته",
+    "fa": "با تمام ظرفیت",
+    "es": "a plena capacidad",
+    "fr": "saturé, à pleine capacité",
+    "it": "al massimo della capacità"
+  },
+  {
+    "de": "der Mast (die Masten)",
+    "en": "pylon, mast",
+    "erk": "Ein hoher Turm aus Stahl, an dem zum Beispiel Stromleitungen hängen.",
+    "bsp": "Hinter unserem Dorf stehen drei große Masten auf dem Feld.",
+    "dates": [
+      "2026-12-04"
+    ],
+    "sq": "shtyllë",
+    "tr": "direk, elektrik direği",
+    "uk": "опора, щогла",
+    "ar": "برج كهرباء، عمود",
+    "fa": "دکل",
+    "es": "torre eléctrica, poste",
+    "fr": "pylône",
+    "it": "traliccio"
+  },
+  {
+    "de": "umrüsten",
+    "en": "to convert, to retrofit",
+    "erk": "Etwas, das es schon gibt, technisch so ändern, dass es eine neue Aufgabe erfüllt.",
+    "bsp": "Die Stadt rüstet alle Straßenlaternen auf LED um.",
+    "dates": [
+      "2026-12-04"
+    ],
+    "sq": "përshtat, modernizoj",
+    "tr": "dönüştürmek, uyarlamak",
+    "uk": "переобладнати",
+    "ar": "يعدّل، يحوّل",
+    "fa": "تغییر دادن، نوسازی کردن",
+    "es": "reconvertir, adaptar",
+    "fr": "convertir, réaménager",
+    "it": "riconvertire, adattare"
+  },
+  {
+    "de": "die Trasse",
+    "en": "route (of a power line, road or railway)",
+    "erk": "Der Weg, auf dem eine Stromleitung, Straße oder Bahnstrecke durch das Land läuft.",
+    "bsp": "Die neue Trasse führt nicht mehr direkt am Wohngebiet vorbei.",
+    "dates": [
+      "2026-12-04"
+    ],
+    "sq": "rruga e linjës, trase",
+    "tr": "güzergâh",
+    "uk": "траса",
+    "ar": "مسار (الخط)",
+    "fa": "مسیر (خط)",
+    "es": "trazado",
+    "fr": "tracé",
+    "it": "tracciato"
+  },
+  {
+    "de": "das Erdkabel",
+    "en": "underground cable",
+    "erk": "Ein Stromkabel, das unter der Erde liegt und nicht an Masten hängt.",
+    "bsp": "Im Neubaugebiet liegen alle Leitungen als Erdkabel unter der Straße.",
+    "dates": [
+      "2026-12-04"
+    ],
+    "sq": "kabllo nëntokësore",
+    "tr": "yeraltı kablosu",
+    "uk": "підземний кабель",
+    "ar": "كابل أرضي",
+    "fa": "کابل زیرزمینی",
+    "es": "cable subterráneo",
+    "fr": "câble souterrain",
+    "it": "cavo interrato"
+  },
+  {
+    "de": "abregeln",
+    "en": "to curtail, to turn down",
+    "erk": "Eine Anlage weniger leisten lassen, als sie eigentlich könnte.",
+    "bsp": "Bei starkem Wind müssen manche Windräder abgeregelt werden.",
+    "dates": [
+      "2026-12-04"
+    ],
+    "sq": "ul fuqinë",
+    "tr": "gücünü düşürmek, kısmak",
+    "uk": "обмежувати потужність",
+    "ar": "يخفّض الإنتاج",
+    "fa": "کم کردن تولید",
+    "es": "reducir la producción",
+    "fr": "brider, réduire la production",
+    "it": "ridurre la produzione"
   }
 ]

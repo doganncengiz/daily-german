@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "Welche Orte verbindet die Leitung Ultranet?",
+      "o": [
+        "Emden in Niedersachsen und Meerbusch in Nordrhein-Westfalen.",
+        "Meerbusch-Osterath in Nordrhein-Westfalen und Philippsburg in Baden-Württemberg.",
+        "Düsseldorf und einen kurzen Abschnitt in Hessen."
+      ],
+      "c": 1,
+      "why": "Ultranet verbindet auf rund 340 Kilometern Meerbusch-Osterath mit Philippsburg. Emden–Meerbusch ist die Strecke von A-Nord, und Hessen wird nur genannt, weil dort auf einem kurzen Abschnitt viele neue Masten gebaut wurden."
+    },
+    {
+      "q": "Was ist an Ultranet technisch neu?",
+      "o": [
+        "Gleichstrom und Wechselstrom hängen zum ersten Mal an denselben Masten.",
+        "Die ganze Leitung liegt als Erdkabel unter der Erde.",
+        "Auf der ganzen Strecke wurden neue Masten gebaut."
+      ],
+      "c": 0,
+      "why": "Neu ist die Hybridleitung: Gleich- und Wechselstrom an denselben Masten. Als Erdkabel werden die anderen Projekte (SuedLink, SuedOstLink) verlegt, und neue Masten gab es nur auf einem kurzen Abschnitt – sonst wurden bestehende Leitungen umgerüstet."
+    },
+    {
+      "q": "Warum könnten die Kosten für die Stromkunden in Zukunft sinken?",
+      "o": [
+        "Weil die Leitung A-Nord schon in diesem Jahr fertig wird.",
+        "Weil im Süden künftig mehr Kraftwerke einspringen können.",
+        "Weil die Netzbetreiber seltener eingreifen müssen, also weniger Windräder abregeln und weniger Kraftwerke einschalten."
+      ],
+      "c": 2,
+      "why": "Die Kosten entstehen, wenn Netzbetreiber bei vollen Leitungen eingreifen; mit Ultranet ist das seltener nötig. A-Nord soll erst im kommenden Jahr fertig werden, und das Einspringen von Kraftwerken ist gerade das, was Geld kostet."
+    }
+  ],
+  "schreib": [
+    "<b>Statt</b> jeden Tag mit dem Auto <b>zu fahren</b>, nehme ich seit dem Sommer das Deutschlandticket. <span class=\"hint\">Das „zu“ steht direkt vor dem Infinitiv am Ende; bei trennbaren Verben in der Mitte: „statt ein<b>zu</b>kaufen“.</span>",
+    "Ich wohne in Duisburg, <b>wo</b> man den Rhein und die Industrie überall sieht. In der Halle, <b>in der</b> ich arbeite, stehen zwölf Maschinen. <span class=\"hint\">„wo“ passt nach Orten. Für Personen nie „wo“: „die Kollegin, die …“, nicht „die Kollegin, wo …“.</span>",
+    "Letzte Woche war unsere Kollegin krank, deshalb <b>ist</b> Ahmet für sie <b>eingesprungen</b>. Die neue Kasse <b>war</b> leider <b>noch nicht so weit</b>, also haben wir mit der alten gearbeitet. <span class=\"hint\">„einspringen“ bildet das Perfekt mit „sein“: „er ist eingesprungen“, nicht „er hat eingesprungen“.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Im Alltag merke ich das vor allem bei …",
+      "Seit … ist … spürbar teurer/billiger geworden.",
+      "Bei uns in … ist man noch nicht so weit: …",
+      "Ich finde gut, dass …, aber …",
+      "Am Ende zahlen alle mit, deshalb …"
+    ],
+    "modell": "Im Alltag merke ich die <b>Energiewende</b> vor allem bei der Stromrechnung. Seit zwei Jahren ist der Strom bei uns <b>spürbar</b> teurer geworden, und ich achte jetzt mehr darauf, wie viel ich verbrauche. Auf dem Weg zur Arbeit sehe ich viele Windräder und große <b>Masten</b>. In meinem Heimatland ist man <b>noch nicht so weit</b>: Dort kommt der meiste Strom noch aus Gas und Kohle. Ich finde gut, dass Deutschland neue <b>Stromautobahnen</b> baut, aber es dauert alles sehr lange."
+  }
+}

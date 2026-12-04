@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 4. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;}
+  .badge{display:inline-block;padding:8px 16px;border-radius:999px;font-size:0.85rem;font-weight:600;}
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;}
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{font-size:1.5rem;font-weight:700;color:var(--heading);margin:0 0 20px 0;}
+
+  .card{position:relative;background:var(--card-bg);border-radius:20px;padding:32px 34px;}
+  .card p{font-size:1.02rem;line-height:1.75;margin:0 0 20px 0;}
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;right:24px;bottom:-20px;width:44px;height:44px;
+    border-radius:50%;background:#ffffff;border:1px solid var(--border-soft);
+    display:flex;align-items:center;justify-content:center;
+    cursor:pointer;color:#8c8778;font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{color:var(--label-grey);font-size:0.72rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;}
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{padding:14px 0;border-bottom:1px solid #e9e3d2;}
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;text-transform:uppercase;letter-spacing:.1em;
+    color:var(--label-grey);font-weight:700;margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{margin-top:34px;font-size:0.8rem;color:#a39d8c;font-style:italic;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Freitag, 4. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+  <section id="lese" class="panel active">
+    <div class="label">Lesetext · Vorbereitet am 4. Dezember</div>
+    <h2 class="heading">340 Kilometer für den Windstrom: Die erste Nord-Süd-Stromautobahn geht heute in Betrieb</h2>
+    <div class="card">
+      <p>Heute ist ein wichtiger Tag für die <b>Energiewende</b>: In Meerbusch bei Düsseldorf geht die Stromleitung „Ultranet“ symbolisch <b>in Betrieb</b>. Sie ist die erste der großen Nord-Süd-<b>Stromautobahnen</b> in Deutschland, die fertig wird. Die Leitung ist rund 340 Kilometer lang und verbindet Meerbusch-Osterath in Nordrhein-Westfalen mit Philippsburg in Baden-Württemberg. Gebaut haben sie die Netzbetreiber Amprion und TransnetBW.</p><p>Warum braucht Deutschland solche Leitungen? Im Norden und auf dem Meer weht viel Wind, dort wird viel Ökostrom produziert. Gebraucht wird er aber auch im Süden und Westen, wo viele Industriebetriebe stehen. Das bestehende Netz im Rheinland ist oft schon voll <b>ausgelastet</b>. Ultranet soll deshalb wie ein Bypass funktionieren: Die Leitung soll vor allem Windstrom am Engpass vorbei nach Süden übertragen – rund 2.000 Megawatt.</p><p>Technisch ist das Projekt eine Premiere. Ultranet transportiert Gleichstrom, denn damit kann man große Mengen Energie über weite Strecken schicken. Neu ist: Zum ersten Mal hängen Gleichstrom und Wechselstrom an denselben <b>Masten</b>. Statt eine komplett neue <b>Trasse</b> zu bauen, haben die Netzbetreiber größtenteils bestehende Leitungen <b>umgerüstet</b>. Oft mussten nur Isolatoren getauscht oder Masten erhöht werden. Nur auf einem kurzen Abschnitt in Hessen wurden viele neue Masten gebaut.</p><p>Die anderen drei großen Gleichstromprojekte sind noch nicht so weit. Die Leitung A-Nord von Emden nach Meerbusch, rund 300 Kilometer lang, soll im kommenden Jahr fertig werden. SuedLink und SuedOstLink sind noch im Bau. Anders als Ultranet werden sie als <b>Erdkabel</b> unter der Erde verlegt.</p><p>Das betrifft auch die Stromkunden. Bisher müssen die Netzbetreiber oft eingreifen, wenn eine Leitung zu voll ist: Im Norden werden Windräder <b>abgeregelt</b>, im Süden springen Kraftwerke ein. Diese Kosten zahlen am Ende alle über ihre Stromrechnung mit. Klaus Müller, der Präsident der Bundesnetzagentur, spricht deshalb von einem „wichtigen <b>Meilenstein</b> der Energiewende“. Er erwartet, dass diese Kosten nun spürbar sinken.</p>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="vokabular" class="panel">
+    <div class="label">Vokabular</div>
+    <h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card">
+      <table>
+        <tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+        <tr><td>die Energiewende <span class="rep">(Wiederholung)</span></td><td>energy transition</td><td>Der Wechsel von Kohle, Öl und Gas zu Energie aus Wind, Sonne und Wasser.</td><td>Neue Stromleitungen sind ein wichtiger Teil der Energiewende.</td></tr><tr><td>in Betrieb gehen</td><td>to go into operation</td><td>Eine Anlage oder Maschine fängt offiziell an zu arbeiten.</td><td>Die neue Kantine geht im Januar in Betrieb.</td></tr><tr><td>die Stromautobahn</td><td>power superhighway, major transmission line</td><td>Eine sehr große Stromleitung, die viel Strom über eine lange Strecke transportiert.</td><td>Ohne neue Stromautobahnen kommt der Windstrom nicht in den Süden.</td></tr><tr><td>ausgelastet</td><td>at full capacity</td><td>Etwas wird so stark genutzt, dass nichts mehr dazupasst.</td><td>Unsere Werkstatt ist bis Februar voll ausgelastet.</td></tr><tr><td>der Mast (die Masten)</td><td>pylon, mast</td><td>Ein hoher Turm aus Stahl, an dem zum Beispiel Stromleitungen hängen.</td><td>Hinter unserem Dorf stehen drei große Masten auf dem Feld.</td></tr><tr><td>umrüsten</td><td>to convert, to retrofit</td><td>Etwas, das es schon gibt, technisch so ändern, dass es eine neue Aufgabe erfüllt.</td><td>Die Stadt rüstet alle Straßenlaternen auf LED um.</td></tr><tr><td>die Trasse</td><td>route (of a power line, road or railway)</td><td>Der Weg, auf dem eine Stromleitung, Straße oder Bahnstrecke durch das Land läuft.</td><td>Die neue Trasse führt nicht mehr direkt am Wohngebiet vorbei.</td></tr><tr><td>das Erdkabel</td><td>underground cable</td><td>Ein Stromkabel, das unter der Erde liegt und nicht an Masten hängt.</td><td>Im Neubaugebiet liegen alle Leitungen als Erdkabel unter der Straße.</td></tr><tr><td>abregeln</td><td>to curtail, to turn down</td><td>Eine Anlage weniger leisten lassen, als sie eigentlich könnte.</td><td>Bei starkem Wind müssen manche Windräder abgeregelt werden.</td></tr><tr><td>der Meilenstein <span class="rep">(Wiederholung)</span></td><td>milestone</td><td>Ein wichtiger Schritt auf dem Weg zu einem Ziel.</td><td>Der erste Kunde war ein Meilenstein für unser kleines Start-up.</td></tr>
+      </table>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="ausdruecke" class="panel">
+    <div class="label">Ausdrücke</div>
+    <h2 class="heading">Nützliche Ausdrücke</h2>
+    <div class="card">
+      <ul class="expr">
+        <li><b>„noch nicht so weit sein“</b> — Etwas ist noch nicht fertig oder bereit. Sehr häufig im Büro.<br><i>Die neue Software ist noch nicht so weit – wir testen bis Januar.</i></li><li><b>„(für jemanden) einspringen“</b> — Kurzfristig eine Aufgabe übernehmen, weil jemand anderes fehlt.<br><i>Als Lena krank war, ist Marco für sie in der Frühschicht eingesprungen.</i></li><li><b>„eine Premiere sein“</b> — Etwas passiert zum ersten Mal.<br><i>Die Präsentation auf Englisch war für mich eine Premiere.</i></li><li><b>„Am Ende zahlen alle mit.“</b> — Die Kosten tragen nicht nur die Verursacher, sondern alle zusammen.<br><i>Wenn die Firma teure Fehler macht, zahlen am Ende alle Kunden mit.</i></li><li><b>„Das betrifft auch …“</b> — So zeigt man, dass ein Thema für eine weitere Gruppe wichtig ist.<br><i>Die neue Parkregel betrifft auch die Besucher, nicht nur die Mitarbeiter.</i></li>
+      </ul>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="grammatik" class="panel">
+    <div class="label">Grammatik</div>
+    <h2 class="heading">Grammatikbewusstsein</h2>
+    <div class="card">
+      <div class="grammar-block"><p><b>„statt … zu + Infinitiv“:</b> „<b>Statt</b> eine komplett neue Trasse <b>zu bauen</b>, haben die Netzbetreiber bestehende Leitungen umgerüstet.“ Man nennt zuerst die Möglichkeit, die man <i>nicht</i> wählt; der Infinitiv mit „zu“ steht am Ende. Bei trennbaren Verben steht „zu“ in der Mitte: statt neue Masten auf<b>zu</b>stellen, statt an<b>zu</b>rufen. Wenn die zwei Teile verschiedene Subjekte haben, braucht man „statt dass“: „<b>Statt dass</b> der Chef entscheidet, stimmt das Team ab.“ Typischer Fehler: „Statt eine neue Trasse bauen, …“ – ohne „zu“ ist der Satz falsch.</p></div><div class="grammar-block"><p><b>Relativsatz mit „wo“:</b> „Gebraucht wird der Strom im Süden und Westen, <b>wo</b> viele Industriebetriebe stehen.“ Nach Orten (Ländern, Städten, Regionen, „dort“, „überall“) ist „wo“ ganz normal und richtig, das Verb steht am Ende. Bei einem Nomen mit Artikel kann man auch „in dem / in der“ sagen: „die Halle, <b>in der</b> die Konverter stehen“. Typischer Fehler: „wo“ für Zeit oder Personen – „der Tag, wo …“ hört man im Alltag oft, schriftlich ist „der Tag, <b>an dem</b> …“ besser. „Der Kollege, wo …“ ist immer falsch: richtig ist „der Kollege, <b>der</b> …“.</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="uebung" class="panel"><div class="label">Übung</div><h2 class="heading">Mini-Übung</h2><div class="card"><div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Welche Orte verbindet die Leitung Ultranet?</li><li>Was ist an Ultranet technisch neu?</li><li>Warum könnten die Kosten für die Stromkunden in Zukunft sinken?</li></ol></div><div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Schreibe einen Satz mit „statt … zu + Infinitiv“ über deine Arbeit oder deinen Alltag (zum Beispiel: Was machst du anders als früher?).</li><li>Beschreibe einen Ort, den du gut kennst, mit einem Relativsatz mit „wo“ oder „in dem / in der“.</li><li>Schreibe zwei Sätze über eine Situation im Job, in der jemand eingesprungen ist oder etwas noch nicht so weit war.</li></ol></div><div class="uebung-block"><h3>Sprechanlass</h3><p>Merkst du die Energiewende in deinem Alltag – beim Strompreis, bei Windrädern, beim Auto oder bei der Heizung? Wie ist das in deinem Heimatland? Sprich vier bis fünf Sätze und benutze „die Energiewende“, „spürbar“ und „noch nicht so weit sein“.</p></div></div></section>
+  <p class="source">Quellen (Stand: 4. Dezember 2026, Morgen – vor der Feier in Meerbusch): <a href="https://www.ariva.de/news/erste-nord-sued-stromautobahn-ultranet-geht-in-betrieb-12230203">dpa-AFX/ARIVA: Erste Nord-Süd-Stromautobahn „Ultranet“ geht in Betrieb</a> (symbolischer Start am 4.12. in Meerbusch; rund 340 km Meerbusch-Osterath–Philippsburg; Amprion und TransnetBW; vor allem Windstrom; Hybridleitung; erste von vier großen Gleichstromprojekten; A-Nord rund 300 km, im kommenden Jahr; SuedLink und SuedOstLink im Bau, als Erdkabel; Zitat Klaus Müller); <a href="https://www.stuttgarter-zeitung.de/wirtschaft/meilenstein-der-energiewende-erste-nord-sued-stromautobahn-ultranet-geht-in-betrieb-79816694.html">Stuttgarter Zeitung: „Meilenstein der Energiewende“</a> (Müller: Redispatch-Kosten sollen spürbar sinken); <a href="https://www.amprion.net/Netzausbau/Unsere-Projekte/Ultranet/">Amprion: Ultranet – Projektbeschreibung</a> (rund 2.000 Megawatt; erstmals Gleich- und Wechselstrom auf denselben Masten; Bypass am ausgelasteten Netz im Rheinland vorbei; bestehende Masten größtenteils umgerüstet, neue Masten vor allem zwischen Ried und Wallstadt in Hessen). Für B1/B2 vereinfacht.</p>
+</div>
+
+
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

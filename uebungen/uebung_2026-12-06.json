@@ -1,0 +1,80 @@
+{
+  "mc": [
+    {
+      "q": "Bis wann bekommen Menschen mit Pflegegrad 1 den Entlastungsbetrag weiter?",
+      "o": [
+        "Nur bis zum 1. Januar 2027.",
+        "Bis einschließlich 30. Juni 2028.",
+        "Ohne zeitliche Grenze, für immer."
+      ],
+      "c": 1,
+      "why": "Laut Einigung gibt es die 131 Euro <b>bis einschließlich 30. Juni 2028</b>. Der 1. Januar 2027 war der ursprüngliche Plan, nach dem der Betrag schon wegfallen sollte, und „für immer“ steht nicht im Text – im Titel heißt es ausdrücklich „vorerst“."
+    },
+    {
+      "q": "Wie bewertet die Caritas die Einigung?",
+      "o": [
+        "Es gebe keine Verschlechterungen, aber auch keine Verbesserungen.",
+        "Das Paket reiche für 2027, aber nicht länger.",
+        "Harte Umbrüche seien damit vermieden worden."
+      ],
+      "c": 0,
+      "why": "Die Caritas sagt: <b>keine Verschlechterungen, aber auch keine Verbesserungen</b>. „Reicht für 2027, aber nicht länger“ ist die Meinung von Oliver Blatt vom GKV-Spitzenverband, und die „harten Umbrüche“ kommen aus dem Zitat von Minister Linnemann."
+    },
+    {
+      "q": "Wie viele Menschen engagieren sich in Deutschland freiwillig?",
+      "o": [
+        "Mehr als 470.000.",
+        "Rund 41 Prozent der Bevölkerung.",
+        "Rund 27 Millionen."
+      ],
+      "c": 2,
+      "why": "Laut Stiftung und ZDF sind es <b>rund 27 Millionen</b> Menschen. 470.000 sind nur die Ehrenamtlichen beim DRK, und 41 Prozent sind die Menschen <i>ohne</i> Ehrenamt, die sich ein Engagement vorstellen können."
+    },
+    {
+      "q": "Was fordert das Deutsche Rote Kreuz?",
+      "o": [
+        "Eine neue App für alle Ehrenamtlichen.",
+        "Die gleichen Rechte wie Feuerwehr und THW, zum Beispiel bei der Freistellung vom Job.",
+        "Weniger Bürokratie, weil 57,4 Prozent der Leitungskräfte mehr Aufwand melden."
+      ],
+      "c": 1,
+      "why": "Das DRK will, dass Helfer im Bevölkerungsschutz <b>die gleichen Rechte wie Feuerwehr und THW</b> bekommen. Die App „Engagier dich“ ist ein Tipp aus dem Text, keine DRK-Forderung, und die 57,4 Prozent stammen aus einer Studie der Stiftung."
+    },
+    {
+      "q": "Wie endete das Spiel RB Leipzig gegen Mainz 05?",
+      "o": [
+        "Leipzig verlor zu Hause mit 1:3.",
+        "Leipzig gewann mit 3:1.",
+        "Mainz gewann knapp mit 2:1."
+      ],
+      "c": 0,
+      "why": "Mainz siegte <b>3:1 in Leipzig</b> – die erste Heimniederlage der Leipziger. 3:1 gewann Leverkusen gegen Gladbach, und 2:1 (bzw. 1:2) war das Ergebnis von Union gegen den HSV."
+    },
+    {
+      "q": "Was passiert, wenn Dortmund heute auf Schalke gewinnt?",
+      "o": [
+        "Leverkusen wird Tabellenführer.",
+        "Dortmund hat dann genauso viele Punkte wie Freiburg.",
+        "Dortmund ist wieder Tabellenführer."
+      ],
+      "c": 2,
+      "why": "Mit einem Sieg <b>wäre der BVB wieder Tabellenführer</b>: 24 plus 3 sind 27 Punkte, einer mehr als Bayern. Leverkusen hat mit 25 Punkten weniger als Bayern, und gleich viele Punkte wie Freiburg (24) hat Dortmund schon jetzt."
+    }
+  ],
+  "schreib": [
+    "<b>Fertig ist</b> unser neues Projekt noch nicht, aber wir sind auf einem guten Weg. <span class=\"hint\">Nach dem betonten Wort folgt sofort das Verb: „Fertig ist unser Projekt“, nicht „Fertig unser Projekt ist“.</span>",
+    "<b>Mit</b> mehr Zeit <b>würde</b> ich jeden Samstag im Sportverein Kinder trainieren. <span class=\"hint\">Nach „mit“ steht der Dativ, und für eine Bedingung, die (noch) nicht real ist, nimmt man „würde“ oder „wäre/hätte“.</span>",
+    "Ich <b>könnte mir vorstellen</b>, bei der Tafel Lebensmittel <b>zu verteilen</b>. <span class=\"hint\">„sich vorstellen“ hat hier den Dativ: „ich kann <i>mir</i> vorstellen“ – nicht „mich“. Das „zu“ steht direkt vor dem Infinitiv am Ende.</span>",
+    "Im Team <b>haben</b> wir <b>uns</b> endlich <b>auf</b> einen neuen Termin für das Meeting <b>geeinigt</b>. <span class=\"hint\">„sich einigen auf“ + Akkusativ: „auf einen neuen Termin“. Das Reflexivpronomen nicht vergessen.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Ich engagiere mich seit … als …",
+      "In meinem Heimatland war ich …",
+      "Ehrlich gesagt fehlt mir im Moment die Zeit, aber …",
+      "Ich könnte mir gut vorstellen, …",
+      "Wenn die Rahmenbedingungen besser wären, würde ich …"
+    ],
+    "modell": "In meinem Heimatland in der Ukraine habe ich als Studentin in einem Tierheim geholfen, das war mein erstes <b>Ehrenamt</b>. Hier in Deutschland arbeite ich Vollzeit, und ehrlich gesagt fehlt mir im Moment die Zeit. Ich könnte mir aber gut vorstellen, mich in einem Sprachcafé zu <b>engagieren</b>, weil ich selbst weiß, wie schwer der Anfang in einem neuen Land ist. Was mich bisher abhält, sind eher die <b>Rahmenbedingungen</b>: Die Treffen sind oft unter der Woche am Nachmittag, und da bin ich noch im Büro. Mit einem Termin am Samstag würde ich sofort mitmachen."
+  }
+}

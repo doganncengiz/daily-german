@@ -1,0 +1,80 @@
+{
+  "mc": [
+    {
+      "q": "Um wie viel Prozent soll die deutsche Wirtschaft laut OECD im Jahr 2027 wachsen?",
+      "o": [
+        "Um 1,1 Prozent.",
+        "Um 1,0 Prozent.",
+        "Um 3,4 Prozent."
+      ],
+      "c": 1,
+      "why": "Die OECD erwartet für 2027 ein Plus von <b>1,0 Prozent</b>. 1,1 Prozent war die alte Prognose vom September und ist die neue Prognose für 2028; 3,4 Prozent ist die erwartete Inflation, nicht das Wachstum."
+    },
+    {
+      "q": "Was schlägt die OECD unter anderem vor?",
+      "o": [
+        "Minijobs auf Schüler und Studierende zu begrenzen.",
+        "Das Sondervermögen für die Infrastruktur zu streichen.",
+        "Mehr Schulden ohne Reformen zu machen."
+      ],
+      "c": 0,
+      "why": "Die OECD will <b>Minijobs auf Schüler und Studierende begrenzen</b>. Das Sondervermögen nennt der Text als gute Nachricht, und vor mehr Schulden ohne Reformen warnt Robert Grundke ausdrücklich."
+    },
+    {
+      "q": "Wann stellen die Kinder ihre Stiefel vor die Tür?",
+      "o": [
+        "Am Morgen des 6. Dezember.",
+        "Am 24. Dezember.",
+        "Am Abend des 5. Dezember."
+      ],
+      "c": 2,
+      "why": "Die Stiefel kommen <b>am Vorabend</b>, also heute Abend am 5. Dezember, vor die Tür. Am Morgen des 6. sind sie schon gefüllt, und am 24. Dezember bringt der Weihnachtsmann die großen Geschenke."
+    },
+    {
+      "q": "Warum ist der 6. Dezember in diesem Jahr auch der zweite Advent?",
+      "o": [
+        "Weil der erste Advent am 29. November war.",
+        "Weil der Nikolaustag immer auf den zweiten Advent fällt.",
+        "Weil der 6. Dezember ein gesetzlicher Feiertag ist."
+      ],
+      "c": 0,
+      "why": "Der erste Advent war am <b>29. November</b>, eine Woche später ist der zweite. Das passt nur in diesem Jahr so zusammen, und laut Text ist der 6. Dezember kein Feiertag, sondern ein Gedenktag."
+    },
+    {
+      "q": "Warum stand Sven Ulreich im Tor?",
+      "o": [
+        "Weil Manuel Neuer nach einer Roten Karte gesperrt war.",
+        "Weil Manuel Neuer am Fuß verletzt ist und Jonas Urbig fehlt.",
+        "Weil Trainer Kompany ihn als neue Nummer eins ausgewählt hat."
+      ],
+      "c": 1,
+      "why": "Ulreich musste <b>einspringen</b>, weil Neuer verletzt ist und auch Urbig fehlt. Gesperrt war Joshua Kimmich nach seiner Roten Karte, und Ulreich ist laut Text eigentlich nur die Nummer drei."
+    },
+    {
+      "q": "Wie ist die Lage in der Tabelle nach dem Freitagsspiel?",
+      "o": [
+        "Dortmund führt mit zwei Punkten Vorsprung.",
+        "Bayern und Dortmund haben gleich viele Punkte.",
+        "Bayern führt mit 26 Punkten, Dortmund kann am Sonntag zurück an die Spitze."
+      ],
+      "c": 2,
+      "why": "Bayern ist mit <b>26 Punkten vorübergehend Tabellenführer</b>, zwei Punkte vor Dortmund. Die zwei Punkte Vorsprung hat also Bayern, nicht Dortmund, und gleich viele Punkte haben die beiden nicht."
+    }
+  ],
+  "schreib": [
+    "Mein Kollege <b>soll</b> schon eine neue Stelle <b>gefunden haben</b>, aber er hat noch nichts gesagt. <span class=\"hint\">Für die Vergangenheit: „sollen“ + Partizip II + „haben/sein“ am Ende – nicht „soll gefunden hat“.</span>",
+    "Ich komme <b>nicht</b> aus Russland, <b>sondern</b> aus der Ukraine. <span class=\"hint\">Bei einer Korrektur nach „nicht“ oder „kein“ steht „sondern“, nicht „aber“.</span>",
+    "Im nächsten Jahr <b>rechne</b> ich <b>mit</b> höheren Preisen für Strom und Lebensmittel. <span class=\"hint\">„rechnen mit“ + Dativ: „mit höheren Preisen“, nicht „mit höhere Preise“.</span>",
+    "Letzte Woche bin ich für eine kranke Kollegin <b>eingesprungen</b> und habe ihre Spätschicht übernommen. <span class=\"hint\">„einspringen“ ist trennbar und bildet das Perfekt mit „sein“: „ich bin eingesprungen“.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Bei uns gibt es einen ähnlichen Brauch: …",
+      "Am Vorabend …",
+      "Die Geschenke bringt bei uns nicht …, sondern …",
+      "Was mir in Deutschland im Dezember besonders gefällt, ist …",
+      "Ehrlich gesagt kannte ich den Nikolaustag vorher gar nicht."
+    ],
+    "modell": "In der Türkei gibt es keinen Nikolaustag wie in Deutschland, obwohl der heilige Nikolaus aus Myra kommt – das liegt im Süden der Türkei. Bei uns bringt man Kindern eher zu Silvester kleine Geschenke, also nicht am 6. Dezember, <b>sondern</b> am 31. Dezember. Seit ich in Deutschland lebe, mag ich den <b>Brauch</b> mit den Stiefeln sehr: Am <b>Vorabend</b> stellt meine Tochter ihre Schuhe vor die Tür, und am Morgen ist sie total glücklich über Mandarinen und Schokolade. Dass der 6. Dezember nur ein <b>Gedenktag</b> und kein Feiertag ist, wusste ich am Anfang nicht. Was mir im Dezember besonders gefällt, sind die Weihnachtsmärkte – auch wenn man dort viel Geld ausgeben kann."
+  }
+}

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 5. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:22px;
+  }
+  .badge{
+    display:inline-block;
+    padding:8px 16px;
+    border-radius:999px;
+    font-size:0.85rem;
+    font-weight:600;
+  }
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-bottom:28px;
+  }
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{
+    font-size:1.5rem;
+    font-weight:700;
+    color:var(--heading);
+    margin:0 0 20px 0;
+  }
+
+  .card{
+    position:relative;
+    background:var(--card-bg);
+    border-radius:20px;
+    padding:32px 34px;
+  }
+  .card p{
+    font-size:1.02rem;
+    line-height:1.75;
+    margin:0 0 20px 0;
+  }
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;
+    right:24px;
+    bottom:-20px;
+    width:44px;
+    height:44px;
+    border-radius:50%;
+    background:#ffffff;
+    border:1px solid var(--border-soft);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    color:#8c8778;
+    font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{
+    color:var(--label-grey);
+    font-size:0.72rem;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    font-weight:700;
+  }
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{
+    padding:14px 0;
+    border-bottom:1px solid #e9e3d2;
+  }
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    color:var(--label-grey);
+    font-weight:700;
+    margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{
+    margin-top:34px;
+    font-size:0.8rem;
+    color:#a39d8c;
+    font-style:italic;
+  }
+
+  .art-kicker{
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    font-size:0.72rem;
+    color:var(--label-grey);
+    font-weight:700;
+    margin:0 0 6px 0;
+  }
+  .art-title{
+    font-size:1.12rem;
+    font-weight:700;
+    color:var(--heading);
+    margin:0 0 14px 0;
+    line-height:1.4;
+  }
+  .card + .card{margin-top:30px;}
+  th.group{padding-top:20px;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Samstag, 5. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+
+<section id="lese" class="panel active"><div class="label">Wochenend-Ausgabe</div><h2 class="heading">OECD erwartet nur 1,0 Prozent, morgen ist Nikolaus, Ulreich hält Bayern oben</h2>
+<div class="card"><h3 class="art-kicker">Wirtschaft</h3><h4 class="art-title">OECD: Wenig Wachstum – und eine Liste mit Hausaufgaben für Berlin</h4><p>Die deutsche Wirtschaft kommt weiterhin nur langsam voran. Das ist die Botschaft des neuen Wirtschaftsausblicks der OECD, den die Organisation am Freitag in Paris vorgestellt hat. Für 2027 erwartet sie, dass das Bruttoinlandsprodukt in Deutschland um 1,0 Prozent zulegt – 0,1 Prozentpunkte weniger als noch im September. Für 2028 rechnet die OECD mit 1,1 Prozent.</p><p>Ein Grund für die verhaltene Prognose sind die hohen Energiepreise. Die Inflation soll im nächsten Jahr sogar auf 3,4 Prozent steigen. Dazu kommen Risiken: Viele Haushalte haben ihre Ersparnisse schon aufgebraucht, und die Gasspeicher in der EU sind für diese Jahreszeit so leer wie seit über 15 Jahren nicht mehr.</p><p>Es gibt aber auch gute Nachrichten: Die Löhne steigen, und die Exporte erholen sich – auch dank des KI-Booms. Außerdem investiert der Staat mit einem Sondervermögen von bis zu 500 Milliarden Euro in die öffentliche Infrastruktur.</p><p>Geld allein reicht aber nicht, meint die OECD. Deutschland soll Hürden für den Wettbewerb abbauen und den Verwaltungsaufwand für Firmen weiter reduzieren. Außerdem soll sich Arbeit mehr lohnen. Konkret schlägt die OECD vor, das Ehegattensplitting zu reformieren und Minijobs auf Schüler und Studierende zu begrenzen. OECD-Experte Robert Grundke warnt: Mehr Schulden ohne Reformen könnten die Preise zusätzlich nach oben treiben.</p></div>
+<div class="card"><h3 class="art-kicker">Freizeit</h3><h4 class="art-title">Stiefel vor die Tür: Morgen ist Nikolaus – und zweiter Advent</h4><p>Heute Abend stellen in vielen Familien in Deutschland die Kinder ihre Stiefel vor die Tür. Denn morgen, am 6. Dezember, ist Nikolaustag. In diesem Jahr fällt er auf einen Sonntag – und zugleich auf den zweiten Advent, weil der erste Advent am 29. November war.</p><p>Der Brauch ist einfach: Am Vorabend putzen die Kinder ihre Schuhe oder Stiefel. In der Nacht füllt sie der Nikolaus mit Nüssen, Mandarinen, Schokolade oder Lebkuchen. Ein gesetzlicher Feiertag ist der 6. Dezember allerdings nicht, sondern ein kirchlicher Gedenktag. An einem Wochentag wären Schulen und Büros also ganz normal geöffnet.</p><p>Hinter dem Fest steht eine historische Person: Nikolaus war im 4. Jahrhundert Bischof von Myra, einer Stadt in der heutigen Türkei. Über sein Leben weiß man wenig sicher, aber es gibt viele Legenden. Die bekannteste: Er soll drei armen jungen Frauen heimlich in der Nacht Gold geschenkt haben. Das Gold landete in Schuhen und Strümpfen, die zum Trocknen bereitstanden – daher kommt der Stiefel-Brauch.</p><p>Der Nikolaus kommt oft nicht allein. Sein Begleiter heißt in Nord- und Mitteldeutschland Knecht Ruprecht, in Altbayern und Österreich Krampus und in der Schweiz Schmutzli. Mit dem Weihnachtsmann sollte man ihn übrigens nicht verwechseln: Der Nikolaus trägt Bischofsmütze und Stab, der Weihnachtsmann einen roten Mantel – und er bringt die großen Geschenke erst am 24. Dezember.</p></div>
+<div class="card"><h3 class="art-kicker">Sport</h3><h4 class="art-title">Ulreich hält die Null: Bayern springt an die Spitze</h4><p>Mit zehn Ausfällen ist der FC Bayern am Freitagabend in den 12. Spieltag gestartet – und hat trotzdem gewonnen. Gegen den SC Paderborn siegten die Münchner in der ausverkauften Allianz Arena mit 1:0. Das Tor erzielte Michael Olise schon in der 11. Minute, nach einem Fehler der Paderborner im Spielaufbau und einer Vorlage von Lennart Karl.</p><p>Der Held des Abends stand aber im Tor: Sven Ulreich. Der 38-Jährige ist eigentlich nur die Nummer drei. Weil Manuel Neuer am Fuß verletzt ist und auch Jonas Urbig fehlt, musste er einspringen. Paderborn war oft gefährlich: In der 13. Minute traf Tom Baack nur die Latte, später zeigte Ulreich mehrere starke Paraden gegen Steffen Tigges und Rayan Philippe. Kapitän Jonathan Tah nannte seine Leistung „überragend“. Trainer Vincent Kompany sagte: „Ich weiß nicht, ob das jeder könnte.“</p><p>Neben Neuer fehlten unter anderem Harry Kane, Jamal Musiala und Joshua Kimmich, der nach seiner Roten Karte in Hamburg gesperrt war.</p><p>Mit dem Sieg ist Bayern mit 26 Punkten vorübergehend Tabellenführer, zwei Punkte vor Borussia Dortmund. Der BVB kann aber schon morgen zurück an die Spitze: Dann spielt er im Revierderby bei Schalke 04. Für Dortmund war es keine gute Woche – unter der Woche schied die Mannschaft im DFB-Pokal gegen Eintracht Frankfurt aus.</p><div class="next-btn" onclick="goNext()">↓</div></div>
+</section>
+<section id="vokabular" class="panel"><div class="label">Vokabular</div><h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card"><table><tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+<tr><th class="group" colspan="4">Wirtschaft</th></tr>
+<tr><td>verhalten <span class="rep">(Wiederholung)</span></td><td>subdued, restrained</td><td>Nicht sehr stark, eher vorsichtig.</td><td>Die OECD gibt für Deutschland nur eine verhaltene Prognose ab.</td></tr>
+<tr><td>zulegen</td><td>to grow, to increase</td><td>Größer werden, mehr werden, wachsen.</td><td>Die Wirtschaft soll 2027 nur um 1,0 Prozent zulegen.</td></tr>
+<tr><td>die Ersparnisse</td><td>savings</td><td>Geld, das man gespart und noch nicht ausgegeben hat (meist im Plural).</td><td>Viele Haushalte haben ihre Ersparnisse schon aufgebraucht.</td></tr>
+<tr><td>die Hürde</td><td>hurdle, obstacle</td><td>Ein Problem, das man überwinden muss, bevor man weiterkommt.</td><td>Deutschland soll Hürden für den Wettbewerb abbauen.</td></tr>
+<tr><td>der Verwaltungsaufwand</td><td>administrative burden, red tape</td><td>Die Arbeit und Zeit, die man für Formulare, Regeln und Ämter braucht.</td><td>Die OECD fordert, den Verwaltungsaufwand für Firmen zu reduzieren.</td></tr>
+<tr><th class="group" colspan="4">Freizeit</th></tr>
+<tr><td>der Gedenktag <span class="rep">(Wiederholung)</span></td><td>day of remembrance, commemoration day</td><td>Ein Tag, an dem man an eine Person oder ein Ereignis erinnert.</td><td>Der 6. Dezember ist kein Feiertag, sondern ein kirchlicher Gedenktag.</td></tr>
+<tr><td>der Brauch</td><td>custom, tradition</td><td>Etwas, das Menschen zu einem bestimmten Anlass schon lange auf die gleiche Weise machen.</td><td>Der Brauch mit den Stiefeln geht auf eine alte Legende zurück.</td></tr>
+<tr><td>der Vorabend</td><td>the evening before</td><td>Der Abend vor einem besonderen Tag.</td><td>Am Vorabend putzen die Kinder ihre Stiefel.</td></tr>
+<tr><td>der Begleiter</td><td>companion</td><td>Eine Person, die mit jemandem zusammen kommt oder unterwegs ist.</td><td>Der Begleiter des Nikolaus heißt in Norddeutschland Knecht Ruprecht.</td></tr>
+<tr><th class="group" colspan="4">Sport</th></tr>
+<tr><td>einspringen <span class="rep">(Wiederholung)</span></td><td>to step in, to fill in</td><td>Kurzfristig die Aufgabe von einer anderen Person übernehmen.</td><td>Weil Neuer und Urbig fehlen, musste Ulreich einspringen.</td></tr>
+<tr><td>die Parade</td><td>(goalkeeper's) save</td><td>Im Fußball: Der Torwart hält einen gefährlichen Schuss.</td><td>Mit mehreren starken Paraden hielt Ulreich die Null.</td></tr>
+<tr><td>der Spielaufbau</td><td>build-up play</td><td>Wie eine Mannschaft den Ball von hinten nach vorne spielt.</td><td>Paderborn machte einen Fehler im Spielaufbau.</td></tr>
+<tr><td>vorübergehend</td><td>temporarily</td><td>Nur für eine kurze Zeit, nicht für immer.</td><td>Bayern ist vorübergehend Tabellenführer.</td></tr>
+</table><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="ausdruecke" class="panel"><div class="label">Ausdrücke</div><h2 class="heading">Nützliche Ausdrücke</h2><div class="card"><ul class="expr"><li><b>„nur langsam vorankommen“</b> — Es gibt Fortschritt, aber wenig. Passt zu Projekten, zur Wirtschaft und zum Deutschlernen.<br><i>Die deutsche Wirtschaft kommt weiterhin nur langsam voran.</i></li><li><b>„mit etwas rechnen“</b> — Etwas erwarten. Sehr häufig im Job: „Wir rechnen mit Verspätungen.“<br><i>Für 2028 rechnet die OECD mit 1,1 Prozent.</i></li><li><b>„Es gibt aber auch gute Nachrichten: …“</b> — So leitet man nach schlechten Nachrichten etwas Positives ein, auch in Meetings.<br><i>Es gibt aber auch gute Nachrichten: Die Löhne steigen.</i></li><li><b>„sich lohnen“</b> — Etwas bringt genug Nutzen, der Aufwand ist es wert.<br><i>Außerdem soll sich Arbeit mehr lohnen.</i></li><li><b>„jemanden/etwas mit … verwechseln“</b> — Zwei Dinge oder Personen für dasselbe halten.<br><i>Mit dem Weihnachtsmann sollte man den Nikolaus nicht verwechseln.</i></li><li><b>„der Held / die Heldin des Abends“</b> — Die Person, die an einem Abend am meisten beeindruckt hat. Gern auch mit Humor: „Du bist die Heldin des Tages!“<br><i>Der Held des Abends stand im Tor.</i></li></ul><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="grammatik" class="panel"><div class="label">Grammatik</div><h2 class="heading">Grammatikbewusstsein</h2><div class="card"><div class="grammar-block"><p><b>„sollen“ für Gehörtes: „Er soll drei Frauen Gold geschenkt haben.“</b> Mit „sollen“ sagt man nicht nur, was jemand tun muss, sondern auch: Das sagen andere, ich weiß es nicht sicher. Für die Gegenwart oder Zukunft: „Die Inflation <i>soll</i> auf 3,4 Prozent <i>steigen</i>.“ Für die Vergangenheit: „sollen“ + Partizip II + „haben/sein“: „Er <i>soll</i> Gold <i>geschenkt haben</i>.“ – „Der Zug <i>soll</i> pünktlich <i>angekommen sein</i>.“ Typischer Fehler: „Er soll Gold geschenkt hat.“ Am Ende steht immer der Infinitiv: „geschenkt haben“.</p></div><div class="grammar-block"><p><b>„nicht …, sondern …“: „Er ist kein Feiertag, sondern ein Gedenktag.“</b> Wenn man etwas korrigiert – also das Erste falsch ist und das Zweite richtig –, nimmt man „sondern“, nicht „aber“. Vorher steht immer eine Verneinung („nicht“ oder „kein“). Vergleiche: „Das Büro ist <i>nicht</i> klein, <i>aber</i> dunkel.“ (beides stimmt) – „Das Büro ist <i>nicht</i> in Köln, <i>sondern</i> in Bonn.“ (Korrektur). Typischer Fehler: „Ich komme nicht aus Polen, aber aus der Ukraine.“ Richtig ist hier „sondern“.</p></div><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="uebung" class="panel"><div class="label">Übung</div><h2 class="heading">Mini-Übung</h2><div class="card"><div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Um wie viel Prozent soll die deutsche Wirtschaft laut OECD im Jahr 2027 wachsen?</li><li>Was schlägt die OECD unter anderem vor?</li><li>Wann stellen die Kinder ihre Stiefel vor die Tür?</li><li>Warum ist der 6. Dezember in diesem Jahr auch der zweite Advent?</li><li>Warum stand Sven Ulreich im Tor?</li><li>Wie ist die Lage in der Tabelle nach dem Freitagsspiel?</li></ol></div><div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Schreibe mit „sollen“ einen Satz über etwas, das du gehört oder gelesen, aber nicht selbst überprüft hast.</li><li>Benutze „nicht …, sondern …“: Korrigiere ein typisches Missverständnis über dein Heimatland oder deinen Beruf.</li><li>Schreibe einen Satz mit „mit etwas rechnen“: Womit rechnest du im nächsten Jahr – bei der Arbeit, bei den Preisen oder beim Deutschlernen?</li><li>Benutze „einspringen“: Erzähle von einer Situation, in der du für jemanden eingesprungen bist – oder jemand für dich.</li></ol></div><div class="uebung-block"><h3>Sprechanlass</h3><p>Erzähle in fünf Sätzen: Gibt es in deinem Heimatland einen Brauch wie den Nikolaustag? Wer bringt den Kindern Geschenke, und wann? Was gefällt dir an den Bräuchen im Dezember in Deutschland? Benutze „Brauch“, „Vorabend“ und „Gedenktag“.</p></div><div class="next-btn" onclick="goNext()">↓</div></div></section>
+
+<p class="source">Quellen, Stand 5. Dezember 2026: <a href="https://www.ariva.de/news/oecd-erwartet-nur-verhaltenes-wachstum-in-deutschland-12230633">ariva / dpa-AFX: OECD erwartet nur verhaltenes Wachstum in Deutschland, 4. Dezember</a>; <a href="https://www.onvista.de/news/2026/12-04-oecd-senkt-wachstumsprognosen-fuer-deutschland-und-mahnt-reformen-an-0-20-26586855">onvista / Reuters: OECD senkt Wachstumsprognosen für Deutschland – und mahnt Reformen an, 4. Dezember</a>; <a href="https://terminkalender.net/nikolaustag/">terminkalender.net: Nikolaustag am 6. Dezember</a>; <a href="https://www.drohnen.de/103133/wann-ist-nikolaus-2026/">drohnen.de: Wann ist Nikolaus 2026?</a>; <a href="https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fc-bayern-sc-paderborn-12-spieltag-100.html">ZDFheute: FC Bayern gewinnt 1:0 gegen Paderborn, 4. Dezember</a>; <a href="https://sport.sky.de/fussball/fc-bayern-vs-paderborn/spielbericht/563412">Sky Sport: Spielbericht FC Bayern – Paderborn, 4. Dezember</a>; <a href="https://neunzigplus.de/bundesliga/bayern-paderborn-1-0-ulreich-olise-kompany-kettemann/">neunzigplus: Ulreich hält den Sieg fest, 5. Dezember</a>; <a href="https://www.feverpitch.de/12-bundesliga-spieltag-2026-27/">Fever Pit'ch: 12. Bundesliga-Spieltag, 4. Dezember</a>. Für B1/B2 vereinfacht. Die Inflationsprognose von 3,4 Prozent für 2027 stammt aus dem Reuters-Bericht. Die 26 Punkte der Bayern sind aus dem Tabellenstand vor dem Spieltag (23) plus drei Punkte berechnet; das Lebensjahr und Todesjahr des heiligen Nikolaus sind historisch nicht sicher belegt.</p></div>
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

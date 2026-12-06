@@ -9451,7 +9451,8 @@
     "erk": "Ein Spieler schießt den Ball ins Tor der eigenen Mannschaft.",
     "bsp": "Durch ein Eigentor gelang Hoffenheim das 1:1.",
     "dates": [
-      "2026-10-10"
+      "2026-10-10",
+      "2026-12-06"
     ],
     "sq": "autogol",
     "tr": "kendi kalesine gol",
@@ -9777,7 +9778,8 @@
     "erk": "Der Staat gibt mehr Geld aus, als er einnimmt.",
     "bsp": "Das Defizit des Bundes hat sich mehr als verdoppelt.",
     "dates": [
-      "2026-10-13"
+      "2026-10-13",
+      "2026-12-06"
     ],
     "sq": "deficiti",
     "tr": "açık, bütçe açığı",
@@ -11946,7 +11948,8 @@
     "erk": "Kurzfristig die Arbeit eines anderen übernehmen.",
     "bsp": "Anton ist für Maren eingesprungen.",
     "dates": [
-      "2026-10-30"
+      "2026-10-30",
+      "2026-12-05"
     ],
     "sq": "zëvendësoj në momentin e fundit",
     "tr": "son anda yerine bakmak",
@@ -12048,7 +12051,8 @@
     "erk": "Die allgemeinen Umstände, unter denen etwas stattfindet.",
     "bsp": "Die Rahmenbedingungen reichen für eine Besserung nicht aus.",
     "dates": [
-      "2026-10-31"
+      "2026-10-31",
+      "2026-12-06"
     ],
     "sq": "kushtet e përgjithshme",
     "tr": "genel koşullar",
@@ -12647,7 +12651,8 @@
     "erk": "Nicht sehr stark, eher vorsichtig.",
     "bsp": "Die Nachfrage nach neuen Autos bleibt verhalten.",
     "dates": [
-      "2026-11-04"
+      "2026-11-04",
+      "2026-12-05"
     ],
     "sq": "i përmbajtur, i dobët",
     "tr": "çekingen, zayıf",
@@ -12987,7 +12992,8 @@
     "erk": "Ein Tag, an dem man an eine Person oder ein Ereignis erinnert. Meistens ist es kein freier Tag.",
     "bsp": "Der Martinstag ist ein Gedenktag, kein Feiertag.",
     "dates": [
-      "2026-11-07"
+      "2026-11-07",
+      "2026-12-05"
     ],
     "sq": "dita përkujtimore",
     "tr": "anma günü",
@@ -16129,5 +16135,345 @@
     "es": "reducir la producción",
     "fr": "brider, réduire la production",
     "it": "ridurre la produzione"
+  },
+  {
+    "de": "zulegen",
+    "en": "to grow, to increase",
+    "erk": "Größer werden, mehr werden, wachsen.",
+    "bsp": "Die Wirtschaft soll 2027 nur um 1,0 Prozent zulegen.",
+    "dates": [
+      "2026-12-05"
+    ],
+    "sq": "rritet, shtohet",
+    "tr": "artmak, büyümek",
+    "uk": "зростати, збільшуватися",
+    "ar": "يرتفع، ينمو",
+    "fa": "رشد کردن، افزایش یافتن",
+    "es": "crecer, aumentar",
+    "fr": "progresser, augmenter",
+    "it": "crescere, aumentare"
+  },
+  {
+    "de": "die Ersparnisse",
+    "en": "savings",
+    "erk": "Geld, das man gespart und noch nicht ausgegeben hat (meist im Plural).",
+    "bsp": "Viele Haushalte haben ihre Ersparnisse schon aufgebraucht.",
+    "dates": [
+      "2026-12-05"
+    ],
+    "sq": "kursimet",
+    "tr": "birikimler, tasarruflar",
+    "uk": "заощадження",
+    "ar": "المدخرات",
+    "fa": "پس‌انداز",
+    "es": "los ahorros",
+    "fr": "les économies",
+    "it": "i risparmi"
+  },
+  {
+    "de": "die Hürde",
+    "en": "hurdle, obstacle",
+    "erk": "Ein Problem, das man überwinden muss, bevor man weiterkommt.",
+    "bsp": "Deutschland soll Hürden für den Wettbewerb abbauen.",
+    "dates": [
+      "2026-12-05"
+    ],
+    "sq": "pengesë",
+    "tr": "engel",
+    "uk": "перешкода",
+    "ar": "عقبة",
+    "fa": "مانع",
+    "es": "el obstáculo",
+    "fr": "l'obstacle",
+    "it": "l'ostacolo"
+  },
+  {
+    "de": "der Verwaltungsaufwand",
+    "en": "administrative burden, red tape",
+    "erk": "Die Arbeit und Zeit, die man für Formulare, Regeln und Ämter braucht.",
+    "bsp": "Die OECD fordert, den Verwaltungsaufwand für Firmen zu reduzieren.",
+    "dates": [
+      "2026-12-05"
+    ],
+    "sq": "barra administrative",
+    "tr": "idari yük, bürokratik iş yükü",
+    "uk": "адміністративне навантаження",
+    "ar": "العبء الإداري",
+    "fa": "بار اداری",
+    "es": "la carga administrativa",
+    "fr": "la charge administrative",
+    "it": "gli oneri amministrativi"
+  },
+  {
+    "de": "der Brauch",
+    "en": "custom, tradition",
+    "erk": "Etwas, das Menschen zu einem bestimmten Anlass schon lange auf die gleiche Weise machen.",
+    "bsp": "Der Brauch mit den Stiefeln geht auf eine alte Legende zurück.",
+    "dates": [
+      "2026-12-05"
+    ],
+    "sq": "zakon, traditë",
+    "tr": "gelenek, âdet",
+    "uk": "звичай",
+    "ar": "عادة، تقليد",
+    "fa": "رسم، سنت",
+    "es": "la costumbre",
+    "fr": "la coutume",
+    "it": "l'usanza"
+  },
+  {
+    "de": "der Vorabend",
+    "en": "the evening before",
+    "erk": "Der Abend vor einem besonderen Tag.",
+    "bsp": "Am Vorabend putzen die Kinder ihre Stiefel.",
+    "dates": [
+      "2026-12-05"
+    ],
+    "sq": "mbrëmja e mëparshme",
+    "tr": "bir önceki akşam, arife",
+    "uk": "вечір напередодні",
+    "ar": "عشية، الليلة السابقة",
+    "fa": "شب قبل",
+    "es": "la víspera",
+    "fr": "la veille",
+    "it": "la vigilia"
+  },
+  {
+    "de": "der Begleiter",
+    "en": "companion",
+    "erk": "Eine Person, die mit jemandem zusammen kommt oder unterwegs ist.",
+    "bsp": "Der Begleiter des Nikolaus heißt in Norddeutschland Knecht Ruprecht.",
+    "dates": [
+      "2026-12-05"
+    ],
+    "sq": "shoqëruesi",
+    "tr": "eşlikçi, refakatçi",
+    "uk": "супутник",
+    "ar": "المرافق",
+    "fa": "همراه",
+    "es": "el acompañante",
+    "fr": "le compagnon",
+    "it": "l'accompagnatore"
+  },
+  {
+    "de": "die Parade",
+    "en": "(goalkeeper's) save",
+    "erk": "Im Fußball: Der Torwart hält einen gefährlichen Schuss.",
+    "bsp": "Mit mehreren starken Paraden hielt Ulreich die Null.",
+    "dates": [
+      "2026-12-05"
+    ],
+    "sq": "pritje e portierit",
+    "tr": "kurtarış",
+    "uk": "сейв (відбитий удар)",
+    "ar": "تصدٍّ من حارس المرمى",
+    "fa": "مهار توپ توسط دروازه‌بان",
+    "es": "la parada",
+    "fr": "l'arrêt (du gardien)",
+    "it": "la parata"
+  },
+  {
+    "de": "der Spielaufbau",
+    "en": "build-up play",
+    "erk": "Wie eine Mannschaft den Ball von hinten nach vorne spielt.",
+    "bsp": "Paderborn machte einen Fehler im Spielaufbau.",
+    "dates": [
+      "2026-12-05"
+    ],
+    "sq": "ndërtimi i lojës",
+    "tr": "oyun kurulumu",
+    "uk": "побудова атаки",
+    "ar": "بناء اللعب",
+    "fa": "شروع حمله از عقب",
+    "es": "la salida de balón",
+    "fr": "la relance",
+    "it": "la costruzione del gioco"
+  },
+  {
+    "de": "vorübergehend",
+    "en": "temporarily",
+    "erk": "Nur für eine kurze Zeit, nicht für immer.",
+    "bsp": "Bayern ist vorübergehend Tabellenführer.",
+    "dates": [
+      "2026-12-05"
+    ],
+    "sq": "përkohësisht",
+    "tr": "geçici olarak",
+    "uk": "тимчасово",
+    "ar": "مؤقتاً",
+    "fa": "موقتاً",
+    "es": "temporalmente",
+    "fr": "temporairement",
+    "it": "temporaneamente"
+  },
+  {
+    "de": "wegfallen",
+    "en": "to be dropped, to no longer apply",
+    "erk": "Etwas gibt es ab einem bestimmten Zeitpunkt nicht mehr.",
+    "bsp": "Der Entlastungsbetrag sollte ab 2027 wegfallen.",
+    "dates": [
+      "2026-12-06"
+    ],
+    "sq": "të hiqet, të mos vlejë më",
+    "tr": "kaldırılmak, ortadan kalkmak",
+    "uk": "скасовуватися, відпадати",
+    "ar": "يُلغى، لم يعد موجوداً",
+    "fa": "حذف شدن، دیگر وجود نداشتن",
+    "es": "suprimirse, dejar de existir",
+    "fr": "être supprimé",
+    "it": "venire meno, essere eliminato"
+  },
+  {
+    "de": "die Einschränkung",
+    "en": "restriction, limitation",
+    "erk": "Eine Regel, die etwas kleiner oder weniger frei macht.",
+    "bsp": "Die Verhinderungspflege bleibt, allerdings mit Einschränkungen.",
+    "dates": [
+      "2026-12-06"
+    ],
+    "sq": "kufizim",
+    "tr": "kısıtlama",
+    "uk": "обмеження",
+    "ar": "تقييد",
+    "fa": "محدودیت",
+    "es": "la restricción",
+    "fr": "la restriction",
+    "it": "la limitazione"
+  },
+  {
+    "de": "der/die Angehörige",
+    "en": "relative, family member",
+    "erk": "Eine Person aus der eigenen Familie.",
+    "bsp": "Viele Angehörige pflegen ihre Eltern zu Hause.",
+    "dates": [
+      "2026-12-06"
+    ],
+    "sq": "i afërm, e afërme",
+    "tr": "yakın, aile üyesi",
+    "uk": "родич, родичка",
+    "ar": "قريب من العائلة",
+    "fa": "عضو خانواده، خویشاوند",
+    "es": "el/la familiar",
+    "fr": "le proche, le membre de la famille",
+    "it": "il/la familiare"
+  },
+  {
+    "de": "aufatmen",
+    "en": "to breathe a sigh of relief",
+    "erk": "Erleichtert sein, weil eine Sorge kleiner geworden ist.",
+    "bsp": "Für die Krankenkassen ist das kein Grund zum Aufatmen.",
+    "dates": [
+      "2026-12-06"
+    ],
+    "sq": "të lehtësohet",
+    "tr": "rahat bir nefes almak",
+    "uk": "зітхнути з полегшенням",
+    "ar": "يتنفس الصعداء",
+    "fa": "نفس راحت کشیدن",
+    "es": "respirar aliviado",
+    "fr": "pousser un soupir de soulagement",
+    "it": "tirare un sospiro di sollievo"
+  },
+  {
+    "de": "sich engagieren",
+    "en": "to get involved, to volunteer",
+    "erk": "Sich aktiv und mit Zeit für eine Sache oder andere Menschen einsetzen.",
+    "bsp": "Rund 27 Millionen Menschen engagieren sich freiwillig.",
+    "dates": [
+      "2026-12-06"
+    ],
+    "sq": "të angazhohet",
+    "tr": "gönüllü olarak katkıda bulunmak",
+    "uk": "долучатися, займатися волонтерством",
+    "ar": "يتطوع، يشارك بنشاط",
+    "fa": "مشارکت کردن، داوطلبانه کار کردن",
+    "es": "comprometerse, colaborar como voluntario",
+    "fr": "s'engager",
+    "it": "impegnarsi"
+  },
+  {
+    "de": "das Ehrenamt",
+    "en": "volunteer position, voluntary work",
+    "erk": "Eine Aufgabe, die man freiwillig und ohne Lohn übernimmt.",
+    "bsp": "Für viele ist das Ehrenamt ein fester Teil der Freizeit.",
+    "dates": [
+      "2026-12-06"
+    ],
+    "sq": "punë vullnetare",
+    "tr": "gönüllü görev",
+    "uk": "волонтерська робота",
+    "ar": "العمل التطوعي",
+    "fa": "کار داوطلبانه",
+    "es": "el voluntariado",
+    "fr": "le bénévolat",
+    "it": "il volontariato"
+  },
+  {
+    "de": "die Anfeindung",
+    "en": "hostility, verbal attack",
+    "erk": "Wenn jemand einen anderen Menschen beschimpft oder feindlich behandelt.",
+    "bsp": "Rund 43 Prozent berichten von Anfeindungen.",
+    "dates": [
+      "2026-12-06"
+    ],
+    "sq": "armiqësi, sulm me fjalë",
+    "tr": "düşmanca davranış, saldırı",
+    "uk": "ворожість, нападки",
+    "ar": "عداء، تهجّم",
+    "fa": "رفتار خصمانه، حمله لفظی",
+    "es": "la hostilidad",
+    "fr": "l'hostilité",
+    "it": "l'ostilità"
+  },
+  {
+    "de": "die Heimniederlage",
+    "en": "home defeat",
+    "erk": "Ein verlorenes Spiel im eigenen Stadion.",
+    "bsp": "Für Leipzig war es die erste Heimniederlage der Saison.",
+    "dates": [
+      "2026-12-06"
+    ],
+    "sq": "humbje në stadiumin e vet",
+    "tr": "iç saha yenilgisi",
+    "uk": "домашня поразка",
+    "ar": "هزيمة على أرضه",
+    "fa": "شکست در زمین خودی",
+    "es": "la derrota en casa",
+    "fr": "la défaite à domicile",
+    "it": "la sconfitta in casa"
+  },
+  {
+    "de": "das Debüt",
+    "en": "debut, first appearance",
+    "erk": "Das erste Mal, dass jemand in einer neuen Rolle auftritt.",
+    "bsp": "Jess Thorup verlor sein Debüt als Union-Trainer.",
+    "dates": [
+      "2026-12-06"
+    ],
+    "sq": "debutim",
+    "tr": "ilk çıkış, ilk maç",
+    "uk": "дебют",
+    "ar": "الظهور الأول",
+    "fa": "اولین حضور",
+    "es": "el debut",
+    "fr": "les débuts",
+    "it": "il debutto"
+  },
+  {
+    "de": "der Elfmeter",
+    "en": "penalty (kick)",
+    "erk": "Ein Schuss aus elf Metern, nachdem im Strafraum ein Foul passiert ist.",
+    "bsp": "Unions Torwart hielt den zweiten Elfmeter.",
+    "dates": [
+      "2026-12-06"
+    ],
+    "sq": "penallti",
+    "tr": "penaltı",
+    "uk": "пенальті",
+    "ar": "ركلة جزاء",
+    "fa": "پنالتی",
+    "es": "el penalti",
+    "fr": "le penalty",
+    "it": "il calcio di rigore"
   }
 ]

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 6. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:22px;
+  }
+  .badge{
+    display:inline-block;
+    padding:8px 16px;
+    border-radius:999px;
+    font-size:0.85rem;
+    font-weight:600;
+  }
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-bottom:28px;
+  }
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{
+    font-size:1.5rem;
+    font-weight:700;
+    color:var(--heading);
+    margin:0 0 20px 0;
+  }
+
+  .card{
+    position:relative;
+    background:var(--card-bg);
+    border-radius:20px;
+    padding:32px 34px;
+  }
+  .card p{
+    font-size:1.02rem;
+    line-height:1.75;
+    margin:0 0 20px 0;
+  }
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;
+    right:24px;
+    bottom:-20px;
+    width:44px;
+    height:44px;
+    border-radius:50%;
+    background:#ffffff;
+    border:1px solid var(--border-soft);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    color:#8c8778;
+    font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{
+    color:var(--label-grey);
+    font-size:0.72rem;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    font-weight:700;
+  }
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{
+    padding:14px 0;
+    border-bottom:1px solid #e9e3d2;
+  }
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    color:var(--label-grey);
+    font-weight:700;
+    margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{
+    margin-top:34px;
+    font-size:0.8rem;
+    color:#a39d8c;
+    font-style:italic;
+  }
+
+  .art-kicker{
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    font-size:0.72rem;
+    color:var(--label-grey);
+    font-weight:700;
+    margin:0 0 6px 0;
+  }
+  .art-title{
+    font-size:1.12rem;
+    font-weight:700;
+    color:var(--heading);
+    margin:0 0 14px 0;
+    line-height:1.4;
+  }
+  .card + .card{margin-top:30px;}
+  th.group{padding-top:20px;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Sonntag, 6. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+
+<section id="lese" class="panel active"><div class="label">Wochenend-Ausgabe</div><h2 class="heading">Pflegereform entschärft, 27 Millionen im Ehrenamt, heute Revierderby</h2>
+<div class="card"><h3 class="art-kicker">Wirtschaft</h3><h4 class="art-title">Pflegereform: Die Koalition rudert zurück – Pflegegrad 1 bleibt vorerst</h4><p>In Deutschland gibt es laut ZDF über sechs Millionen Pflegebedürftige – entsprechend groß war die Aufregung. Die Pflegereform der Bundesregierung wird nun weniger hart als geplant. Darauf haben sich die Fraktionen von Union und SPD am Freitag geeinigt. Ursprünglich sollte der Entlastungsbetrag für Menschen mit Pflegegrad 1 schon ab dem 1. Januar 2027 wegfallen. Jetzt bekommen sie die 131 Euro im Monat und 42 Euro für Pflegemittel bis einschließlich 30. Juni 2028 weiter. Auch die Verhinderungspflege bleibt erhalten, allerdings mit Einschränkungen. Das ist Geld für eine Vertretung, wenn pflegende Angehörige selbst krank sind oder eine Pause brauchen.</p><p>Ganz ohne Preis ist der Kompromiss nicht: Die geplante Erhöhung des Pflegegelds in den Pflegegraden 2 bis 5 fällt etwas geringer aus. Und für Kinderlose steigt der Zuschlag zur Pflegeversicherung ab 2027 auf 0,9 Prozent. Gesundheitsminister Carsten Linnemann (CDU) lobte die Einigung: „Harte Umbrüche müssen vermieden werden, und gleichzeitig muss der finanzielle Rahmen bewahrt bleiben.“</p><p>Das Grundproblem bleibt aber. Laut der Nachrichtenagentur AFP steuert die Pflegeversicherung im kommenden Jahr auf ein Defizit von 7,6 Milliarden Euro zu. Für Oliver Blatt vom GKV-Spitzenverband ist das Paket deshalb „kein Grund zum Aufatmen“: Es reiche für 2027, aber nicht länger. Die Caritas kritisiert, es gebe zwar keine Verschlechterungen, aber auch keine Verbesserungen. Beschlossen ist das Gesetz noch nicht – der Bundestag soll noch vor Weihnachten abstimmen.</p></div>
+<div class="card"><h3 class="art-kicker">Freizeit</h3><h4 class="art-title">Tag des Ehrenamts: Fast 27 Millionen Menschen helfen freiwillig</h4><p>Gestern, am 5. Dezember, war der Internationale Tag des Ehrenamts. Für viele Menschen in Deutschland ist das Ehrenamt ein fester Teil der Freizeit: Rund 27 Millionen engagieren sich freiwillig, melden die Deutsche Stiftung für Engagement und Ehrenamt und das ZDF. Sie trainieren Kinder im Sportverein, helfen in der Nachbarschaft, sind bei der Wasserwacht oder organisieren das Vereinsfest.</p><p>Wie viel Zeit das kosten kann, zeigt ein Beispiel aus dem ZDF: Die 24-jährige Cora Mattes engagiert sich beim Sportverein TuS Gottmadingen – rund 15 Stunden pro Woche.</p><p>Allein das Deutsche Rote Kreuz hat mehr als 470.000 Ehrenamtliche. DRK-Präsident Hermann Gröhe sagte: „Sie verdienen unsere Anerkennung – nicht nur heute, sondern jeden Tag.“ Das DRK fordert aber auch bessere Rahmenbedingungen. Helferinnen und Helfer im Bevölkerungsschutz sollen bundesweit die gleichen Rechte bekommen wie die Freiwillige Feuerwehr und das THW, zum Beispiel bei der Freistellung vom Job. In einer DRK-Studie berichteten außerdem rund 43 Prozent der Haupt- und Ehrenamtlichen von Anfeindungen.</p><p>Auch die Bürokratie bremst: Laut einer Studie der Stiftung melden 57,4 Prozent der Leitungskräfte in gemeinnützigen Organisationen mehr Aufwand. Trotzdem gibt es Hoffnung. Nach Angaben der Aktion Mensch können sich 41 Prozent der Menschen ohne Ehrenamt vorstellen, sich zu engagieren. Passende Angebote findet man zum Beispiel in der neuen App „Engagier dich“.</p></div>
+<div class="card"><h3 class="art-kicker">Sport</h3><h4 class="art-title">Mainz siegt in Leipzig, Thorup verliert sein Debüt – heute ist Revierderby</h4><p>Der Samstag des 12. Spieltags brachte einige Überraschungen. Die größte: RB Leipzig verlor zu Hause mit 1:3 gegen Mainz 05 – laut ran die erste Heimniederlage der Leipziger in dieser Bundesliga-Saison. Phillip Tietz brachte Mainz schon in der 3. Minute in Führung, Rocco Reitz glich in der 10. Minute aus. Entschieden wurde das Spiel erst spät: In der 83. Minute traf Jae-sung Lee, zwei Minuten später unterlief Max Finkgräfe ein Eigentor. Leipzigs Trainer Martín Demichelis hatte nach dem Pokalspiel acht Spieler ausgetauscht.</p><p>Bitter war der Tag auch für Union Berlin. Im ersten Spiel unter dem neuen Trainer Jess Thorup verlor Union 1:2 gegen den Hamburger SV. Fábio Vieira traf in der 17. Minute per Elfmeter, Andrej Ilić glich kurz danach aus. Einen zweiten Elfmeter von Vieira hielt Unions Torwart Frederik Rønnow. Doch in der 90. Minute schoss Nicolás Capaldo den HSV noch zum Sieg. Union hat nach zwölf Spielen erst einen Sieg und sieben Punkte.</p><p>Oben bleibt es spannend: Leverkusen gewann 3:1 gegen Mönchengladbach und liegt mit 25 Punkten nur einen Punkt hinter Bayern. Freiburg spielte nur 1:1 gegen Hoffenheim und hat 24 Punkte – genauso viele wie Dortmund, das aber ein Spiel weniger hat. Heute um 15:30 Uhr spielt Borussia Dortmund im Revierderby bei Schalke 04. Mit einem Sieg wäre der BVB wieder Tabellenführer.</p><div class="next-btn" onclick="goNext()">↓</div></div>
+</section>
+<section id="vokabular" class="panel"><div class="label">Vokabular</div><h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card"><table><tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+<tr><th class="group" colspan="4">Wirtschaft</th></tr>
+<tr><td>das Defizit <span class="rep">(Wiederholung)</span></td><td>deficit</td><td>Man gibt mehr Geld aus, als man einnimmt.</td><td>Die Pflegeversicherung steuert 2027 auf ein Defizit von 7,6 Milliarden Euro zu.</td></tr>
+<tr><td>wegfallen</td><td>to be dropped, to no longer apply</td><td>Etwas gibt es ab einem bestimmten Zeitpunkt nicht mehr.</td><td>Der Entlastungsbetrag sollte ab 2027 wegfallen.</td></tr>
+<tr><td>die Einschränkung</td><td>restriction, limitation</td><td>Eine Regel, die etwas kleiner oder weniger frei macht.</td><td>Die Verhinderungspflege bleibt, allerdings mit Einschränkungen.</td></tr>
+<tr><td>der/die Angehörige</td><td>relative, family member</td><td>Eine Person aus der eigenen Familie.</td><td>Viele Angehörige pflegen ihre Eltern zu Hause.</td></tr>
+<tr><td>aufatmen</td><td>to breathe a sigh of relief</td><td>Erleichtert sein, weil eine Sorge kleiner geworden ist.</td><td>Für die Krankenkassen ist das kein Grund zum Aufatmen.</td></tr>
+<tr><th class="group" colspan="4">Freizeit</th></tr>
+<tr><td>die Rahmenbedingungen <span class="rep">(Wiederholung)</span></td><td>general conditions, framework</td><td>Die allgemeinen Umstände, unter denen etwas stattfindet.</td><td>Das DRK fordert bessere Rahmenbedingungen für Ehrenamtliche.</td></tr>
+<tr><td>sich engagieren</td><td>to get involved, to volunteer</td><td>Sich aktiv und mit Zeit für eine Sache oder andere Menschen einsetzen.</td><td>Rund 27 Millionen Menschen engagieren sich freiwillig.</td></tr>
+<tr><td>das Ehrenamt</td><td>volunteer position, voluntary work</td><td>Eine Aufgabe, die man freiwillig und ohne Lohn übernimmt.</td><td>Für viele ist das Ehrenamt ein fester Teil der Freizeit.</td></tr>
+<tr><td>die Anfeindung</td><td>hostility, verbal attack</td><td>Wenn jemand einen anderen Menschen beschimpft oder feindlich behandelt.</td><td>Rund 43 Prozent berichten von Anfeindungen.</td></tr>
+<tr><th class="group" colspan="4">Sport</th></tr>
+<tr><td>das Eigentor <span class="rep">(Wiederholung)</span></td><td>own goal</td><td>Ein Spieler schießt den Ball ins Tor der eigenen Mannschaft.</td><td>Zwei Minuten später unterlief Finkgräfe ein Eigentor.</td></tr>
+<tr><td>die Heimniederlage</td><td>home defeat</td><td>Ein verlorenes Spiel im eigenen Stadion.</td><td>Für Leipzig war es die erste Heimniederlage der Saison.</td></tr>
+<tr><td>das Debüt</td><td>debut, first appearance</td><td>Das erste Mal, dass jemand in einer neuen Rolle auftritt.</td><td>Jess Thorup verlor sein Debüt als Union-Trainer.</td></tr>
+<tr><td>der Elfmeter</td><td>penalty (kick)</td><td>Ein Schuss aus elf Metern, nachdem im Strafraum ein Foul passiert ist.</td><td>Unions Torwart hielt den zweiten Elfmeter.</td></tr>
+</table><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="ausdruecke" class="panel"><div class="label">Ausdrücke</div><h2 class="heading">Nützliche Ausdrücke</h2><div class="card"><ul class="expr"><li><b>„sich auf etwas einigen“</b> — Nach einer Diskussion zu einer gemeinsamen Lösung kommen. Typisch in der Politik und im Team-Meeting.<br><i>Darauf haben sich Union und SPD am Freitag geeinigt.</i></li><li><b>„auf etwas zusteuern“</b> — Sich langsam, aber sicher in eine Richtung bewegen – oft zu einem Problem.<br><i>Die Pflegeversicherung steuert auf ein Defizit von 7,6 Milliarden Euro zu.</i></li><li><b>„Das ist kein Grund zum Aufatmen.“</b> — Die Lage ist etwas besser, aber das Problem ist nicht gelöst. Auch im Job: „Die Zahlen sind besser, aber kein Grund zum Aufatmen.“<br><i>Für Oliver Blatt ist das Paket kein Grund zum Aufatmen.</i></li><li><b>„ein fester Teil von …“</b> — Etwas gehört regelmäßig dazu, man kann es sich nicht wegdenken.<br><i>Für viele ist das Ehrenamt ein fester Teil der Freizeit.</i></li><li><b>„sich vorstellen können, etwas zu tun“</b> — Bereit sein, etwas vielleicht zu machen. Sehr nützlich im Vorstellungsgespräch.<br><i>41 Prozent können sich vorstellen, sich zu engagieren.</i></li><li><b>„Es bleibt spannend.“</b> — Das Ergebnis ist noch offen. Passt zu Sport, Wahlen und Projekten.<br><i>Oben bleibt es spannend: Leverkusen liegt nur einen Punkt hinter Bayern.</i></li></ul><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="grammatik" class="panel"><div class="label">Grammatik</div><h2 class="heading">Grammatikbewusstsein</h2><div class="card"><div class="grammar-block"><p><b>Das Wichtigste nach vorne: „Beschlossen ist das Gesetz noch nicht.“</b> Im Deutschen muss Position 1 nicht das Subjekt sein. Wer etwas betonen will, stellt es an den Anfang – das Verb bleibt trotzdem auf Position 2. Normal: „Das Gesetz <i>ist</i> noch nicht beschlossen.“ Betont: „<i>Beschlossen ist</i> das Gesetz noch nicht.“ Genauso: „<i>Ganz ohne Preis ist</i> der Kompromiss nicht.“ – „<i>Bitter war</i> der Tag auch für Union.“ Typischer Fehler: „Beschlossen das Gesetz ist noch nicht.“ Nach dem betonten Wort kommt sofort das Verb, erst dann das Subjekt.</p></div><div class="grammar-block"><p><b>„Mit einem Sieg wäre der BVB Tabellenführer.“ – Bedingung ohne „wenn“.</b> Statt eines ganzen Nebensatzes („Wenn der BVB gewinnt, ist er Tabellenführer“) reicht oft „mit/ohne“ + Dativ und Konjunktiv II: „<i>Mit</i> mehr Zeit <i>würde</i> ich ein Ehrenamt übernehmen.“ – „<i>Ohne</i> Ehrenamtliche <i>gäbe</i> es viele Vereine nicht.“ Das klingt kurz und natürlich, besonders in der Zeitung und im Gespräch. Typischer Fehler: „Mit einem Sieg ist er Tabellenführer gewesen.“ Für etwas, das noch nicht passiert ist, nimmt man „wäre“ oder „würde“.</p></div><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="uebung" class="panel"><div class="label">Übung</div><h2 class="heading">Mini-Übung</h2><div class="card"><div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Bis wann bekommen Menschen mit Pflegegrad 1 den Entlastungsbetrag weiter?</li><li>Wie bewertet die Caritas die Einigung?</li><li>Wie viele Menschen engagieren sich in Deutschland freiwillig?</li><li>Was fordert das Deutsche Rote Kreuz?</li><li>Wie endete das Spiel RB Leipzig gegen Mainz 05?</li><li>Was passiert, wenn Dortmund heute auf Schalke gewinnt?</li></ol></div><div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Stell das Wichtigste an den Anfang: Schreibe einen Satz wie „Beschlossen ist das Gesetz noch nicht“ über ein Projekt bei deiner Arbeit oder in deinem Kurs.</li><li>Benutze „mit“ oder „ohne“ + Konjunktiv II: Was würdest du mit mehr Zeit oder mehr Geld machen?</li><li>Schreibe einen Satz mit „sich vorstellen können, … zu …“: Welches Ehrenamt könntest du dir vorstellen?</li><li>Benutze „sich auf etwas einigen“: Worauf hast du dich zuletzt mit Kollegen, Freunden oder deiner Familie geeinigt?</li></ol></div><div class="uebung-block"><h3>Sprechanlass</h3><p>Erzähle in fünf Sätzen: Hast du schon einmal ein Ehrenamt gemacht – in Deutschland oder in deinem Heimatland? Wenn nicht: Wofür würdest du dich gern engagieren, und was hält dich bisher davon ab? Benutze „sich engagieren“, „das Ehrenamt“ und „die Rahmenbedingungen“.</p></div><div class="next-btn" onclick="goNext()">↓</div></div></section>
+
+<p class="source">Quellen, Stand 6. Dezember 2026: <a href="https://www.zdfheute.de/politik/deutschland/pflegereform-aenderungen-koalition-spd-linnemann-100.html">ZDFheute: Pflegereform wird entschärft, 4. Dezember</a>; <a href="https://de.nachrichten.yahoo.com/union-spd-einigen-%C3%A4nderungen-pflegereform-140013587.html">Yahoo Nachrichten / AFP: Union und SPD einigen sich auf Änderungen bei Pflegereform, 4. Dezember</a>; <a href="https://www.buerger-geld.org/news/pflege/aenderungen-bei-pflegereform-2027-verhinderungspflege-und-entlastungsbetrag-bleiben-pflegegeld-wird-erhoeht">Bürger &amp; Geld: Änderungen bei Pflegereform 2027, 4. Dezember</a>; <a href="https://www.zdfheute.de/sport/tag-des-ehrenamts-freiwilliges-engagement-freiwilligendienst-100.html">ZDFheute: Tag des Ehrenamts, 2. Dezember</a>; <a href="https://www.deutsche-stiftung-engagement-und-ehrenamt.de/pressemeldungen/wer-sich-engagiert-halt-die-demokratie-zusammen/">DSEE: Wer sich engagiert, hält die Demokratie zusammen, 4. Dezember</a>; <a href="https://bsaktuell.de/gesellschaft/tag-des-ehrenamts-drk-wuerdigt-mehr-als-470-000-engagierte-und-fordert-bessere-bedingungen/375396">BSAktuell: DRK würdigt mehr als 470.000 Engagierte, 4. Dezember</a>; <a href="https://ran.joyn.de/sports/ticker/ma12194014-rb-leipzig-1-fsv-mainz-05">ran: Liveticker RB Leipzig – Mainz 05</a>; <a href="https://ran.joyn.de/sports/ticker/ma12194065-1-fc-union-berlin-hamburger-sv">ran: Liveticker Union Berlin – Hamburger SV</a>; <a href="https://ran.joyn.de/sports/fussball/bundesliga/tabelle">ran: Bundesliga-Tabelle</a>. Für B1/B2 vereinfacht. Die Zahl von 27 Millionen Engagierten nennen ZDF und DSEE ohne Jahresangabe; Tabellenstand vor den Sonntagsspielen.</p></div>
+
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

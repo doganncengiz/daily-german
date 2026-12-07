@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "Was ändert sich zwischen Hamburg und München?",
+      "o": [
+        "Der Halbstundentakt kommt zurück.",
+        "Drei ICE-Sprinter pro Tag und Richtung fahren mit Halt nur in Hannover und Nürnberg.",
+        "Die Zahl der Sprinter steigt von einem auf drei pro Richtung."
+      ],
+      "c": 1,
+      "why": "Zwischen Hamburg und München fahren drei Sprinter pro Tag und Richtung, die nur in Hannover und Nürnberg halten. Der Halbstundentakt kommt zwischen Hamburg und Berlin zurück, und „von einem auf drei“ gilt für die Strecke Berlin–Stuttgart."
+    },
+    {
+      "q": "Warum wird die IC-Linie von Münster und Dortmund über Siegen nach Frankfurt eingestellt?",
+      "o": [
+        "Wegen Bauarbeiten zwischen Kassel und Braunschweig.",
+        "Weil die neuen Fahrzeuge zu spät geliefert werden.",
+        "Unter anderem wegen der geringen Nachfrage."
+      ],
+      "c": 2,
+      "why": "Die Bahn nennt unter anderem die geringe Nachfrage als Grund. Die Bauarbeiten betreffen den ICE Frankfurt–Berlin über Kassel und Braunschweig, und die verspäteten Fahrzeuge sind der Grund für den späteren Start des Rheingau-Loreley-Express."
+    },
+    {
+      "q": "Wie sieht es auf der rechten Rheinstrecke nach der Generalsanierung aus?",
+      "o": [
+        "Die Strecke ist wieder befahrbar, aber die Züge kommen nur schrittweise zurück – am Anfang fahren noch Ersatzbusse.",
+        "Alle Züge fahren sofort wieder normal, Ersatzbusse braucht man nicht mehr.",
+        "Die Strecke bleibt bis zum 20. Dezember komplett gesperrt."
+      ],
+      "c": 0,
+      "why": "Laut Text ist die Strecke wieder befahrbar, die Züge kommen aber schrittweise zurück und am Anfang fahren noch Ersatzbusse – „sofort normal“ ist also falsch. Der 20. Dezember ist nur der Starttermin des Rheingau-Loreley-Express, keine Sperrung der Strecke."
+    }
+  ],
+  "schreib": [
+    "Mein Bus fährt abends <b>nur noch</b> jede Stunde, deshalb bin ich gestern <b>erst</b> um halb zehn zu Hause angekommen. <span class=\"hint\">„nur noch“ = weniger als früher; „erst“ = später als erwartet. „Ich bin nur um halb zehn angekommen“ wäre hier falsch.</span>",
+    "In unserer Firma ändert sich viel, <b>weil</b> die alten Computer im Januar <b>ausgetauscht werden</b>. <span class=\"hint\">Im Nebensatz steht „werden“ ganz am Ende, nach dem Partizip – nicht „weil die Computer werden ausgetauscht“.</span>",
+    "Vor deiner Fahrt nach Hamburg <b>lohnt sich ein Blick in</b> die App: Am Wochenende gibt es <b>unter anderem</b> Bauarbeiten bei Hannover. <span class=\"hint\">„Es lohnt sich ein Blick in …“ braucht den Akkusativ: in <b>die</b> App, in <b>den</b> Fahrplan.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Ich bin Pendler/Pendlerin und fahre jeden Tag mit …",
+      "Leider gibt es keine Direktverbindung, ich muss in … umsteigen.",
+      "Was gut funktioniert: …",
+      "Was mich ärgert, ist …",
+      "Für mich ist das eine große Belastung, weil …"
+    ],
+    "modell": "Ich bin <b>Pendlerin</b> und fahre jeden Tag von Hanau nach Frankfurt zur Arbeit. Zum Glück gibt es eine <b>Direktverbindung</b>, und die S-Bahn fährt morgens im <b>Halbstundentakt</b>. Was mich ärgert, sind die vielen <b>Verspätungen</b> – letzte Woche bin ich zweimal erst nach neun Uhr im Büro angekommen. Das ist für mich eine echte <b>Belastung</b>, weil ich danach länger bleiben muss. In meinem Heimatland bin ich fast nur mit dem Auto gefahren, hier ist die Bahn trotzdem praktischer."
+  }
+}

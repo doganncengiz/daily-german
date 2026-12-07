@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 7. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;}
+  .badge{display:inline-block;padding:8px 16px;border-radius:999px;font-size:0.85rem;font-weight:600;}
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;}
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{font-size:1.5rem;font-weight:700;color:var(--heading);margin:0 0 20px 0;}
+
+  .card{position:relative;background:var(--card-bg);border-radius:20px;padding:32px 34px;}
+  .card p{font-size:1.02rem;line-height:1.75;margin:0 0 20px 0;}
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;right:24px;bottom:-20px;width:44px;height:44px;
+    border-radius:50%;background:#ffffff;border:1px solid var(--border-soft);
+    display:flex;align-items:center;justify-content:center;
+    cursor:pointer;color:#8c8778;font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{color:var(--label-grey);font-size:0.72rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;}
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{padding:14px 0;border-bottom:1px solid #e9e3d2;}
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;text-transform:uppercase;letter-spacing:.1em;
+    color:var(--label-grey);font-weight:700;margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{margin-top:34px;font-size:0.8rem;color:#a39d8c;font-style:italic;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Montag, 7. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+  <section id="lese" class="panel active">
+    <div class="label">Lesetext · Vorbereitet am 7. Dezember</div>
+    <h2 class="heading">Neuer Fahrplan ab Sonntag: Mehr Sprinter, aber nicht überall mehr Züge</h2>
+    <div class="card">
+      <p>Am kommenden Sonntag, dem 13. Dezember, ist bei der Deutschen Bahn wieder <b>Fahrplanwechsel</b>. Wie jedes Jahr ändern sich dann viele Abfahrtszeiten. Für <b>Pendler</b> lohnt sich also ein Blick in die App, bevor sie am Montag zur Arbeit fahren.</p><p>Im Fernverkehr gibt es einige Verbesserungen. Zwischen Hamburg und München fahren dann drei ICE-Sprinter pro Tag und Richtung. Sie halten nur in Hannover und Nürnberg und sollen die Strecke in rund fünf Stunden und 20 Minuten schaffen – etwa 20 Minuten schneller als bisher. Zwischen Berlin und Stuttgart steigt die Zahl der Sprinter von einem auf drei pro Richtung, und zwischen Hamburg und Berlin kommt der <b>Halbstundentakt</b> zurück. Gute Nachrichten auch für Urlauber: Aus Frankfurt und Fulda gibt es wieder eine tägliche <b>Direktverbindung</b> an die Ostsee nach Warnemünde. Und die Preise bleiben stabil: Der Flexpreis im Fernverkehr und die Preise für die BahnCard 25, 50 und 100 ändern sich nicht.</p><p>Es gibt aber auch Verlierer. Zwischen Frankfurt und Berlin fährt der ICE über Kassel und Braunschweig wegen Bauarbeiten nur noch alle zwei Stunden. Die IC-Linie von Münster und Dortmund über Siegen nach Frankfurt wird ganz eingestellt. Als Grund nennt die Bahn unter anderem die geringe <b>Nachfrage</b>.</p><p>In Hessen ist die rechte Rheinstrecke nach der <b>Generalsanierung</b> wieder <b>befahrbar</b>. Die Züge kommen aber nur schrittweise zurück, am Anfang fahren noch <b>Ersatzbusse</b>. Der Rheingau-Loreley-Express startet sogar erst am 20. Dezember, weil die neuen Fahrzeuge zu spät geliefert werden.</p><p>Zufrieden sind nicht alle. „Die Einschränkungen durch Verspätungen und Ausfälle sind für viele Fahrgäste eine große <b>Belastung</b>“, sagt Marian Volmer, Geschäftsführer des Nordhessischen Verkehrsverbunds. Über die Probleme spricht heute auch Hessens Wirtschaftsminister Kaweh Mansoori: Am Nachmittag trifft er Bahnchefin Evelyn Palla zu einem Bahngipfel.</p>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="vokabular" class="panel">
+    <div class="label">Vokabular</div>
+    <h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card">
+      <table>
+        <tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+        <tr><td>der Fahrplanwechsel</td><td>timetable change</td><td>Der Tag, an dem bei Bus und Bahn ein neuer Fahrplan beginnt.</td><td>Nach dem Fahrplanwechsel fährt mein Bus fünf Minuten früher.</td></tr><tr><td>der Pendler / die Pendlerin <span class="rep">(Wiederholung)</span></td><td>commuter</td><td>Eine Person, die regelmäßig zwischen Wohnort und Arbeitsort hin- und herfährt.</td><td>Viele Pendler aus dem Umland fahren jeden Tag nach Frankfurt.</td></tr><tr><td>der Halbstundentakt</td><td>half-hourly service</td><td>Ein Zug oder Bus fährt regelmäßig alle 30 Minuten.</td><td>Am Wochenende fährt die S-Bahn bei uns nur im Halbstundentakt.</td></tr><tr><td>die Direktverbindung</td><td>direct connection</td><td>Man kommt ohne Umsteigen von einem Ort zum anderen.</td><td>Von Köln gibt es eine Direktverbindung nach Paris.</td></tr><tr><td>die Nachfrage <span class="rep">(Wiederholung)</span></td><td>demand</td><td>Wie viele Menschen etwas kaufen oder nutzen wollen.</td><td>Vor Weihnachten ist die Nachfrage nach Zugtickets besonders hoch.</td></tr><tr><td>die Generalsanierung</td><td>complete overhaul</td><td>Eine Strecke oder ein Gebäude wird für längere Zeit gesperrt und fast komplett erneuert.</td><td>Während der Generalsanierung fahren auf der Strecke monatelang keine Züge.</td></tr><tr><td>befahrbar</td><td>passable, open to traffic</td><td>Eine Straße oder Strecke kann man benutzen: Autos oder Züge können wieder darauf fahren.</td><td>Nach dem Schneesturm war die Autobahn erst am Abend wieder befahrbar.</td></tr><tr><td>der Ersatzbus</td><td>replacement bus</td><td>Ein Bus, der fährt, wenn ein Zug auf einer Strecke nicht fahren kann.</td><td>Wegen der Baustelle musste ich in Mainz in den Ersatzbus umsteigen.</td></tr><tr><td>die Belastung</td><td>burden, strain</td><td>Etwas, das für jemanden schwer, anstrengend oder stressig ist.</td><td>Die lange Fahrt zur Arbeit ist für ihn eine große Belastung.</td></tr>
+      </table>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="ausdruecke" class="panel">
+    <div class="label">Ausdrücke</div>
+    <h2 class="heading">Nützliche Ausdrücke</h2>
+    <div class="card">
+      <ul class="expr">
+        <li><b>„Es lohnt sich ein Blick in …“</b> — Ein freundlicher Tipp: Schau dir das an, es hilft dir. Typisch in Zeitungen und E-Mails.<br><i>Vor dem Urlaub lohnt sich ein Blick in die Bahn-App – vielleicht gibt es Baustellen.</i></li><li><b>„Es gibt aber auch Verlierer.“</b> — Man zeigt die andere Seite einer guten Nachricht: Nicht alle profitieren.<br><i>Die neue Regel spart Zeit. Es gibt aber auch Verlierer: Die Spätschicht muss länger bleiben.</i></li><li><b>„Gute Nachrichten für …“</b> — So leitet man eine positive Information für eine bestimmte Gruppe ein.<br><i>Gute Nachrichten für alle Radfahrer: Der neue Radweg ist ab Montag offen.</i></li><li><b>„nur noch alle zwei Stunden / nur noch zweimal pro Woche“</b> — Früher gab es mehr, jetzt weniger.<br><i>Unser Bäcker hat sonntags nur noch bis 11 Uhr offen.</i></li><li><b>„unter anderem“ (u. a.)</b> — Es gibt mehrere Gründe oder Beispiele, man nennt nur einen Teil.<br><i>Ich habe gekündigt, unter anderem wegen des langen Arbeitswegs.</i></li>
+      </ul>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="grammatik" class="panel">
+    <div class="label">Grammatik</div>
+    <h2 class="heading">Grammatikbewusstsein</h2>
+    <div class="card">
+      <div class="grammar-block"><p><b>„nur noch“ oder „erst“?</b> „Der ICE fährt <b>nur noch</b> alle zwei Stunden.“ – „nur noch“ heißt: früher mehr, jetzt weniger. „Der Rheingau-Loreley-Express startet <b>erst</b> am 20. Dezember.“ – „erst“ heißt: später als geplant oder erwartet. Beide Wörter übersetzt man im Englischen oft mit „only“, deshalb verwechseln Lernende sie leicht. Typischer Fehler: „Mein Zug kommt nur um 9 Uhr an.“ Gemeint ist eine Verspätung, also: „Mein Zug kommt <b>erst</b> um 9 Uhr an.“ Bei Mengen und Zahlen passt „nur“: „Ich habe <b>nur</b> zehn Minuten Pause.“</p></div><div class="grammar-block"><p><b>Passiv Präsens im Nebensatz:</b> „…, weil die neuen Fahrzeuge zu spät <b>geliefert werden</b>.“ Das Passiv bildet man mit „werden“ + Partizip II. Im Nebensatz mit „weil“, „dass“ oder „wenn“ steht „werden“ ganz am Ende, nach dem Partizip. Im Hauptsatz steht es an Position 2: „Die IC-Linie <b>wird</b> ganz <b>eingestellt</b>.“ Typischer Fehler: „…, weil die Fahrzeuge werden zu spät geliefert.“ – das Verb steht im Nebensatz nicht an Position 2.</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="uebung" class="panel"><div class="label">Übung</div><h2 class="heading">Mini-Übung</h2><div class="card"><div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Was ändert sich zwischen Hamburg und München?</li><li>Warum wird die IC-Linie von Münster und Dortmund über Siegen nach Frankfurt eingestellt?</li><li>Wie sieht es auf der rechten Rheinstrecke nach der Generalsanierung aus?</li></ol></div><div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Schreibe einen Satz mit „nur noch“ und einen Satz mit „erst“ über deinen Arbeitsweg oder deinen Alltag.</li><li>Schreibe einen Satz mit „weil“ und dem Passiv Präsens über etwas, das sich bei deiner Arbeit oder in deiner Stadt ändert.</li><li>Gib einer Kollegin einen Tipp für ihre Reise: Benutze „Es lohnt sich ein Blick in …“ und „unter anderem“.</li></ol></div><div class="uebung-block"><h3>Sprechanlass</h3><p>Wie kommst du zur Arbeit oder zum Deutschkurs – mit Bahn, Bus, Auto oder Fahrrad? Was funktioniert gut, was ärgert dich? Sprich vier bis fünf Sätze und benutze „Pendler/Pendlerin“, „die Direktverbindung“ und „eine Belastung sein“.</p></div></div></section>
+  <p class="source">Quellen (Stand: 7. Dezember 2026, Morgen): <a href="https://newstime.joyn.de/themen/panorama/fernverkehr-bahn-fahrplanwechsel2026-227569">Newstime: Bahn-Fahrplanwechsel am 13. Dezember – was sich für Reisende ändert</a> (drei ICE-Sprinter Hamburg–München mit Halt in Hannover und Nürnberg, rund 5 Std. 20 Min., etwa 20 Minuten schneller; Berlin–Stuttgart von einem auf drei Sprinter; Halbstundentakt Hamburg–Berlin; Flexpreis und BahnCard-Preise unverändert; Frankfurt–Berlin über Kassel/Braunschweig nur alle zwei Stunden; IC Münster/Dortmund–Siegen–Frankfurt eingestellt, u. a. wegen geringer Nachfrage); <a href="https://www.ariva.de/news/fahrplanwechsel-das-sind-die-neuerungen-in-hessen-12232178">dpa-AFX/ARIVA: Fahrplanwechsel – das sind die Neuerungen in Hessen</a> (rechte Rheinstrecke nach Generalsanierung, stufenweiser Neustart, Ersatzbusse; RE19 ab 20.12. wegen verspäteter Neufahrzeuge; ICE-Direktverbindung nach Warnemünde; Zitat Marian Volmer, NVV); <a href="https://www.ariva.de/news/tagesvorschau-termine-am-7-dezember-2026-12232162">dpa-AFX/ARIVA: Tagesvorschau 7. Dezember 2026</a> (Bahngipfel im hessischen Wirtschaftsministerium mit Kaweh Mansoori, Evelyn Palla und Philipp Nagl). Für B1/B2 vereinfacht.</p>
+</div>
+
+
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

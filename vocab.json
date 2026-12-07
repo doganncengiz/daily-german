@@ -3113,7 +3113,8 @@
     "dates": [
       "2026-09-03",
       "2026-09-09",
-      "2026-10-12"
+      "2026-10-12",
+      "2026-12-07"
     ],
     "sq": "udhëtari i përditshëm",
     "tr": "(işe) günlük gidip gelen kişi",
@@ -5347,7 +5348,8 @@
     "dates": [
       "2026-07-11",
       "2026-09-19",
-      "2026-11-04"
+      "2026-11-04",
+      "2026-12-07"
     ],
     "sq": "kërkesa",
     "tr": "talep",
@@ -16475,5 +16477,124 @@
     "es": "el penalti",
     "fr": "le penalty",
     "it": "il calcio di rigore"
+  },
+  {
+    "de": "der Fahrplanwechsel",
+    "en": "timetable change",
+    "erk": "Der Tag, an dem bei Bus und Bahn ein neuer Fahrplan beginnt.",
+    "bsp": "Nach dem Fahrplanwechsel fährt mein Bus fünf Minuten früher.",
+    "dates": [
+      "2026-12-07"
+    ],
+    "sq": "ndryshimi i orarit",
+    "tr": "tarife değişikliği",
+    "uk": "зміна розкладу",
+    "ar": "تغيير جدول المواعيد",
+    "fa": "تغییر جدول زمانی حرکت",
+    "es": "el cambio de horario",
+    "fr": "le changement d'horaires",
+    "it": "il cambio d'orario"
+  },
+  {
+    "de": "der Halbstundentakt",
+    "en": "half-hourly service",
+    "erk": "Ein Zug oder Bus fährt regelmäßig alle 30 Minuten.",
+    "bsp": "Am Wochenende fährt die S-Bahn bei uns nur im Halbstundentakt.",
+    "dates": [
+      "2026-12-07"
+    ],
+    "sq": "çdo gjysmë ore",
+    "tr": "yarım saatte bir sefer",
+    "uk": "курсування щопівгодини",
+    "ar": "رحلة كل نصف ساعة",
+    "fa": "هر نیم ساعت یک بار",
+    "es": "el servicio cada media hora",
+    "fr": "la cadence à la demi-heure",
+    "it": "la frequenza ogni mezz'ora"
+  },
+  {
+    "de": "die Direktverbindung",
+    "en": "direct connection",
+    "erk": "Man kommt ohne Umsteigen von einem Ort zum anderen.",
+    "bsp": "Von Köln gibt es eine Direktverbindung nach Paris.",
+    "dates": [
+      "2026-12-07"
+    ],
+    "sq": "lidhja direkte",
+    "tr": "direkt bağlantı, aktarmasız sefer",
+    "uk": "пряме сполучення",
+    "ar": "رحلة مباشرة",
+    "fa": "مسیر مستقیم",
+    "es": "la conexión directa",
+    "fr": "la liaison directe",
+    "it": "il collegamento diretto"
+  },
+  {
+    "de": "die Generalsanierung",
+    "en": "complete overhaul",
+    "erk": "Eine Strecke oder ein Gebäude wird für längere Zeit gesperrt und fast komplett erneuert.",
+    "bsp": "Während der Generalsanierung fahren auf der Strecke monatelang keine Züge.",
+    "dates": [
+      "2026-12-07"
+    ],
+    "sq": "rinovimi i plotë",
+    "tr": "kapsamlı yenileme",
+    "uk": "капітальний ремонт",
+    "ar": "تجديد شامل",
+    "fa": "بازسازی کامل",
+    "es": "la renovación integral",
+    "fr": "la rénovation complète",
+    "it": "il risanamento completo"
+  },
+  {
+    "de": "befahrbar",
+    "en": "passable, open to traffic",
+    "erk": "Eine Straße oder Strecke kann man benutzen: Autos oder Züge können wieder darauf fahren.",
+    "bsp": "Nach dem Schneesturm war die Autobahn erst am Abend wieder befahrbar.",
+    "dates": [
+      "2026-12-07"
+    ],
+    "sq": "i kalueshëm",
+    "tr": "geçilebilir, trafiğe açık",
+    "uk": "придатний для проїзду",
+    "ar": "صالح للسير",
+    "fa": "قابل عبور",
+    "es": "transitable",
+    "fr": "praticable, ouvert à la circulation",
+    "it": "percorribile"
+  },
+  {
+    "de": "der Ersatzbus",
+    "en": "replacement bus",
+    "erk": "Ein Bus, der fährt, wenn ein Zug auf einer Strecke nicht fahren kann.",
+    "bsp": "Wegen der Baustelle musste ich in Mainz in den Ersatzbus umsteigen.",
+    "dates": [
+      "2026-12-07"
+    ],
+    "sq": "autobusi zëvendësues",
+    "tr": "yedek otobüs (tren yerine)",
+    "uk": "замінний автобус",
+    "ar": "حافلة بديلة",
+    "fa": "اتوبوس جایگزین",
+    "es": "el autobús de sustitución",
+    "fr": "le bus de remplacement",
+    "it": "il bus sostitutivo"
+  },
+  {
+    "de": "die Belastung",
+    "en": "burden, strain",
+    "erk": "Etwas, das für jemanden schwer, anstrengend oder stressig ist.",
+    "bsp": "Die lange Fahrt zur Arbeit ist für ihn eine große Belastung.",
+    "dates": [
+      "2026-12-07"
+    ],
+    "sq": "barra, ngarkesa",
+    "tr": "yük, külfet",
+    "uk": "навантаження, тягар",
+    "ar": "عبء",
+    "fa": "فشار، بار",
+    "es": "la carga",
+    "fr": "la charge, le fardeau",
+    "it": "il peso, l'onere"
   }
 ]

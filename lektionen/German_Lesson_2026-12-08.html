@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 8. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;}
+  .badge{display:inline-block;padding:8px 16px;border-radius:999px;font-size:0.85rem;font-weight:600;}
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;}
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{font-size:1.5rem;font-weight:700;color:var(--heading);margin:0 0 20px 0;}
+
+  .card{position:relative;background:var(--card-bg);border-radius:20px;padding:32px 34px;}
+  .card p{font-size:1.02rem;line-height:1.75;margin:0 0 20px 0;}
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;right:24px;bottom:-20px;width:44px;height:44px;
+    border-radius:50%;background:#ffffff;border:1px solid var(--border-soft);
+    display:flex;align-items:center;justify-content:center;
+    cursor:pointer;color:#8c8778;font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{color:var(--label-grey);font-size:0.72rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;}
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{padding:14px 0;border-bottom:1px solid #e9e3d2;}
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;text-transform:uppercase;letter-spacing:.1em;
+    color:var(--label-grey);font-weight:700;margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{margin-top:34px;font-size:0.8rem;color:#a39d8c;font-style:italic;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Dienstag, 8. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+  <section id="lese" class="panel active">
+    <div class="label">Lesetext · Vorbereitet am 8. Dezember</div>
+    <h2 class="heading">Geschenke per Prompt: Jeder Vierte würde den Weihnachtseinkauf einer KI überlassen</h2>
+    <div class="card">
+      <p>Noch gut zwei Wochen bis Heiligabend – und viele Menschen suchen noch nach dem passenden Geschenk. Immer öfter hilft dabei künstliche Intelligenz. Das zeigt eine aktuelle <b>Umfrage</b> des Digitalverbands Bitkom. Bitkom Research hat dafür 1.004 Menschen ab 16 Jahren in Deutschland telefonisch befragt.</p><p>Mehr als ein Drittel der Befragten (35 Prozent) holt sich bei KI-Programmen schon <b>Anregungen</b> für Weihnachtsgeschenke. Bei den Männern ist der <b>Anteil</b> mit 38 Prozent etwas höher als bei den Frauen mit 31 Prozent. Knapp ein Viertel (23 Prozent) nutzt KI, um Produkte und Preise zu vergleichen. Und 26 Prozent würden der KI sogar die ganze Suche und Bestellung <b>überlassen</b> – Frauen (29 Prozent) übrigens häufiger als Männer (23 Prozent).</p><p>Es gibt aber auch Skepsis. Sieben von zehn Befragten (69 Prozent) sind überzeugt, dass sie selbst besser wissen als eine KI, worüber sich andere freuen. 35 Prozent hätten ein Problem damit, wenn ein Geschenk für sie von einer KI ausgesucht würde. Und 29 Prozent möchten zumindest wissen, ob eine KI an der Auswahl <b>beteiligt</b> war.</p><p>„KI kann die Suche nach Weihnachtsgeschenken deutlich <b>erleichtern</b>“, sagt Marvin Pawelczyk, KI-Experte beim Bitkom. Sie liefere schnell einen Überblick und neue Ideen, passend zu Interessen und Budget, und spare so Zeit und Stress. „Die gesamte Suche abzugeben, scheint für einige <b>verlockend</b>.“ Aber in aller Regel ersetze auch der beste Prompt nicht das persönliche <b>Gespür</b> dafür, worüber sich Freunde und Familie wirklich freuen.</p><p>Wer online bestellt – mit oder ohne KI –, sollte die Lieferzeiten im Blick behalten. Und falls das Geschenk am Ende doch nicht gefällt: Bei den meisten Online-Käufen haben Verbraucher ein <b>Widerrufsrecht</b> von 14 Tagen.</p>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="vokabular" class="panel">
+    <div class="label">Vokabular</div>
+    <h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card">
+      <table>
+        <tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+        <tr><td>die Umfrage <span class="rep">(Wiederholung)</span></td><td>survey, poll</td><td>Man stellt vielen Menschen die gleichen Fragen, um ihre Meinung zu erfahren.</td><td>Laut einer Umfrage arbeiten viele Beschäftigte gern im Homeoffice.</td></tr><tr><td>die Anregung</td><td>suggestion, inspiration</td><td>Eine Idee oder ein Tipp, der einem hilft, selbst etwas zu planen oder zu machen.</td><td>Im Internet hole ich mir oft Anregungen für neue Rezepte.</td></tr><tr><td>der Anteil <span class="rep">(Wiederholung)</span></td><td>share, proportion</td><td>Ein Teil von einer ganzen Gruppe oder Menge, oft in Prozent.</td><td>Der Anteil der Kunden, die online bezahlen, steigt jedes Jahr.</td></tr><tr><td>jemandem etwas überlassen</td><td>to leave something to someone</td><td>Man macht etwas nicht selbst, sondern lässt eine andere Person (oder ein Programm) entscheiden oder handeln.</td><td>Die Planung der Weihnachtsfeier überlasse ich dieses Jahr meiner Kollegin.</td></tr><tr><td>beteiligt sein (an + Dativ)</td><td>to be involved (in)</td><td>Man macht bei etwas mit oder hat einen Teil dazu beigetragen.</td><td>An dem Projekt waren drei Abteilungen beteiligt.</td></tr><tr><td>erleichtern</td><td>to make easier</td><td>Etwas macht eine Aufgabe einfacher oder weniger anstrengend.</td><td>Die neue Software erleichtert uns die Planung der Schichten.</td></tr><tr><td>verlockend</td><td>tempting</td><td>So attraktiv, dass man es gern machen oder haben möchte – auch wenn es vielleicht keine gute Idee ist.</td><td>Das Angebot klingt verlockend, aber ich habe gerade kein Geld dafür.</td></tr><tr><td>das Gespür</td><td>feel, instinct, sense</td><td>Ein gutes Gefühl dafür, was richtig ist oder was andere Menschen brauchen.</td><td>Unsere Teamleiterin hat ein gutes Gespür für die Stimmung im Team.</td></tr><tr><td>das Widerrufsrecht</td><td>right of withdrawal (right to cancel a purchase)</td><td>Das Recht, einen Kauf – zum Beispiel im Internet – innerhalb einer Frist rückgängig zu machen.</td><td>Ich habe die Jacke zurückgeschickt, weil ich noch ein Widerrufsrecht hatte.</td></tr>
+      </table>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="ausdruecke" class="panel">
+    <div class="label">Ausdrücke</div>
+    <h2 class="heading">Nützliche Ausdrücke</h2>
+    <div class="card">
+      <ul class="expr">
+        <li><b>„Immer öfter …“</b> — Etwas passiert häufiger als früher. Typisch für Trends in Zeitungen und im Gespräch.<br><i>Immer öfter arbeiten wir freitags von zu Hause.</i></li><li><b>„sich Anregungen holen (bei / für …)“</b> — Man sucht Ideen, ohne alles zu kopieren.<br><i>Für meine Präsentation habe ich mir Anregungen bei einer Kollegin geholt.</i></li><li><b>„Sieben von zehn … / knapp ein Viertel / mehr als ein Drittel“</b> — So beschreibt man Zahlen aus Umfragen, ohne nur Prozent zu sagen.<br><i>Knapp ein Viertel unserer Kunden bestellt inzwischen über die App.</i></li><li><b>„in aller Regel“</b> — fast immer, normalerweise. Etwas formeller als „meistens“.<br><i>In aller Regel bekommen Sie die Antwort innerhalb von zwei Tagen.</i></li><li><b>„etwas im Blick behalten“</b> — auf etwas achten, es nicht vergessen.<br><i>Bitte behalte die Deadline am Freitag im Blick.</i></li>
+      </ul>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="grammatik" class="panel">
+    <div class="label">Grammatik</div>
+    <h2 class="heading">Grammatikbewusstsein</h2>
+    <div class="card">
+      <div class="grammar-block"><p><b>Indirekte Rede mit Konjunktiv I:</b> „Sie <b>liefere</b> schnell einen Überblick … und <b>spare</b> so Zeit und Stress.“ – „Aber in aller Regel <b>ersetze</b> auch der beste Prompt nicht das persönliche Gespür.“ Zeitungen benutzen den Konjunktiv I, wenn sie wiedergeben, was eine andere Person gesagt hat. So zeigt der Text: Das ist seine Meinung, nicht die der Zeitung. Die Form ist einfach: Stamm + -e (er liefer<b>e</b>, sie spar<b>e</b>, er hab<b>e</b>, sie sei). Im Alltag sagt man meistens „Er sagt, dass KI Zeit spart.“ – das ist auch richtig. Typischer Fehler: Lernende schreiben „er liefert“ und „er liefere“ durcheinander in einem Satz. In der indirekten Rede bleibt man bei einer Form.</p></div><div class="grammar-block"><p><b>Konjunktiv II für Hypothesen:</b> „26 Prozent <b>würden</b> der KI die ganze Suche <b>überlassen</b>.“ – „35 Prozent <b>hätten</b> ein Problem damit, wenn ein Geschenk von einer KI ausgesucht <b>würde</b>.“ Die Befragten haben das noch nicht gemacht – es geht um eine Vorstellung. Bei den meisten Verben nimmt man „würde“ + Infinitiv, bei „haben“ und „sein“ lieber „hätte“ und „wäre“. Typischer Fehler: „Ich würde ein Problem haben“ ist nicht falsch, klingt aber schwerfällig – natürlicher ist „Ich hätte ein Problem“.</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="uebung" class="panel"><div class="label">Übung</div><h2 class="heading">Mini-Übung</h2><div class="card"><div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Wie viele Befragte würden die ganze Suche und Bestellung einer KI überlassen?</li><li>Welchen Unterschied zwischen Männern und Frauen zeigt die Umfrage?</li><li>Was sagt Marvin Pawelczyk über KI und Geschenke?</li></ol></div><div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Gib wieder, was eine Kollegin oder ein Experte gesagt hat: Schreibe einen Satz in indirekter Rede mit Konjunktiv I.</li><li>Was würdest du einer KI überlassen – und was nicht? Schreibe einen Satz mit „würde“ und einen mit „hätte“ oder „wäre“.</li><li>Beschreibe ein Ergebnis aus einer Umfrage (echt oder ausgedacht) mit „der Anteil“ und „knapp ein Viertel“, „mehr als ein Drittel“ oder „sieben von zehn“.</li></ol></div><div class="uebung-block"><h3>Sprechanlass</h3><p>Wie suchst du Geschenke aus – im Geschäft, online oder vielleicht schon mit KI? Würdest du einer KI die ganze Suche überlassen? Sprich vier bis fünf Sätze und benutze „sich Anregungen holen“, „überlassen“ und „das Gespür“.</p></div></div></section>
+  <p class="source">Quellen (Stand: 8. Dezember 2026, Morgen): <a href="https://www.bitkom.org/Presse/Presseinformation/Jede-und-jeder-Vierte-wuerde-die-Weihnachtsgeschenke-einer-KI-ueberlassen">Bitkom: Jede und jeder Vierte würde die Weihnachtsgeschenke einer KI überlassen</a> (27.11.2026; 1.004 Personen ab 16 Jahren, telefonisch, KW 41–46; 35 % Anregungen durch KI, Männer 38 %, Frauen 31 %; 26 % würden Suche und Bestellung abgeben, Frauen 29 %, Männer 23 %; 23 % Produkt- und Preisvergleich; 69 % halten sich für besser als KI; 35 % hätten ein Problem, 29 % möchten es wissen; Zitate Marvin Pawelczyk); <a href="https://www.netz-trends.de/ki-weihnachtsgeschenke-bitkom-umfrage-2026/">Netz Trends: KI-Geschenke – 26 Prozent würden Suche und Bestellung der KI überlassen</a> (28.11.2026). Widerrufsrecht von 14 Tagen: gesetzliche Regel für die meisten Online-Käufe in der EU. Für B1/B2 vereinfacht.</p>
+</div>
+
+
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

@@ -404,7 +404,8 @@
       "2026-09-23",
       "2026-09-28",
       "2026-10-02",
-      "2026-10-25"
+      "2026-10-25",
+      "2026-12-08"
     ],
     "sq": "pjesa, përqindja",
     "tr": "pay, oran",
@@ -5162,7 +5163,8 @@
       "2026-07-11",
       "2026-09-29",
       "2026-10-16",
-      "2026-10-18"
+      "2026-10-18",
+      "2026-12-08"
     ],
     "sq": "anketa",
     "tr": "anket",
@@ -16596,5 +16598,124 @@
     "es": "la carga",
     "fr": "la charge, le fardeau",
     "it": "il peso, l'onere"
+  },
+  {
+    "de": "die Anregung",
+    "en": "suggestion, inspiration",
+    "erk": "Eine Idee oder ein Tipp, der einem hilft, selbst etwas zu planen oder zu machen.",
+    "bsp": "Im Internet hole ich mir oft Anregungen für neue Rezepte.",
+    "dates": [
+      "2026-12-08"
+    ],
+    "sq": "ideja, frymëzimi",
+    "tr": "fikir, ilham",
+    "uk": "ідея, натхнення",
+    "ar": "فكرة، اقتراح",
+    "fa": "ایده، پیشنهاد",
+    "es": "idea, inspiración",
+    "fr": "idée, inspiration",
+    "it": "spunto, idea"
+  },
+  {
+    "de": "jemandem etwas überlassen",
+    "en": "to leave something to someone",
+    "erk": "Man macht etwas nicht selbst, sondern lässt eine andere Person (oder ein Programm) entscheiden oder handeln.",
+    "bsp": "Die Planung der Weihnachtsfeier überlasse ich dieses Jahr meiner Kollegin.",
+    "dates": [
+      "2026-12-08"
+    ],
+    "sq": "t'ia lësh dikujt diçka",
+    "tr": "bir şeyi birine bırakmak",
+    "uk": "доручити комусь щось, залишити комусь щось",
+    "ar": "ترك شيء لشخص ما",
+    "fa": "چیزی را به کسی سپردن",
+    "es": "dejar algo en manos de alguien",
+    "fr": "laisser quelque chose à quelqu'un",
+    "it": "lasciare qualcosa a qualcuno"
+  },
+  {
+    "de": "beteiligt sein (an + Dativ)",
+    "en": "to be involved (in)",
+    "erk": "Man macht bei etwas mit oder hat einen Teil dazu beigetragen.",
+    "bsp": "An dem Projekt waren drei Abteilungen beteiligt.",
+    "dates": [
+      "2026-12-08"
+    ],
+    "sq": "të marrësh pjesë (në)",
+    "tr": "(bir şeye) katılmış olmak, dahil olmak",
+    "uk": "брати участь (у), бути причетним (до)",
+    "ar": "أن يكون مشاركًا (في)",
+    "fa": "در چیزی شرکت داشتن",
+    "es": "participar (en), estar involucrado (en)",
+    "fr": "participer (à), être impliqué (dans)",
+    "it": "essere coinvolto (in), partecipare (a)"
+  },
+  {
+    "de": "erleichtern",
+    "en": "to make easier",
+    "erk": "Etwas macht eine Aufgabe einfacher oder weniger anstrengend.",
+    "bsp": "Die neue Software erleichtert uns die Planung der Schichten.",
+    "dates": [
+      "2026-12-08"
+    ],
+    "sq": "lehtësoj",
+    "tr": "kolaylaştırmak",
+    "uk": "полегшувати",
+    "ar": "يسهّل",
+    "fa": "آسان کردن",
+    "es": "facilitar",
+    "fr": "faciliter",
+    "it": "facilitare"
+  },
+  {
+    "de": "verlockend",
+    "en": "tempting",
+    "erk": "So attraktiv, dass man es gern machen oder haben möchte – auch wenn es vielleicht keine gute Idee ist.",
+    "bsp": "Das Angebot klingt verlockend, aber ich habe gerade kein Geld dafür.",
+    "dates": [
+      "2026-12-08"
+    ],
+    "sq": "tërheqës, joshës",
+    "tr": "cazip",
+    "uk": "привабливий, спокусливий",
+    "ar": "مغرٍ",
+    "fa": "وسوسه‌انگیز",
+    "es": "tentador",
+    "fr": "tentant",
+    "it": "allettante"
+  },
+  {
+    "de": "das Gespür",
+    "en": "feel, instinct, sense",
+    "erk": "Ein gutes Gefühl dafür, was richtig ist oder was andere Menschen brauchen.",
+    "bsp": "Unsere Teamleiterin hat ein gutes Gespür für die Stimmung im Team.",
+    "dates": [
+      "2026-12-08"
+    ],
+    "sq": "ndjesia, intuita",
+    "tr": "sezgi, his",
+    "uk": "чуття, інтуїція",
+    "ar": "الحس، الإحساس",
+    "fa": "حس، شمّ (برای چیزی)",
+    "es": "intuición, olfato",
+    "fr": "intuition, flair",
+    "it": "intuito, fiuto"
+  },
+  {
+    "de": "das Widerrufsrecht",
+    "en": "right of withdrawal (right to cancel a purchase)",
+    "erk": "Das Recht, einen Kauf – zum Beispiel im Internet – innerhalb einer Frist rückgängig zu machen.",
+    "bsp": "Ich habe die Jacke zurückgeschickt, weil ich noch ein Widerrufsrecht hatte.",
+    "dates": [
+      "2026-12-08"
+    ],
+    "sq": "e drejta e tërheqjes nga blerja",
+    "tr": "cayma hakkı",
+    "uk": "право на відмову від покупки",
+    "ar": "حق الانسحاب (إلغاء الشراء)",
+    "fa": "حق انصراف از خرید",
+    "es": "derecho de desistimiento",
+    "fr": "droit de rétractation",
+    "it": "diritto di recesso"
   }
 ]

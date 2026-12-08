@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "Wie viele Befragte würden die ganze Suche und Bestellung einer KI überlassen?",
+      "o": [
+        "35 Prozent",
+        "23 Prozent",
+        "26 Prozent"
+      ],
+      "c": 2,
+      "why": "Laut Umfrage würden 26 Prozent der KI die ganze Suche und Bestellung überlassen. 35 Prozent holen sich nur Anregungen bei KI, und 23 Prozent nutzen KI, um Produkte und Preise zu vergleichen."
+    },
+    {
+      "q": "Welchen Unterschied zwischen Männern und Frauen zeigt die Umfrage?",
+      "o": [
+        "Männer holen sich häufiger Anregungen bei KI, Frauen würden häufiger die ganze Bestellung abgeben.",
+        "Frauen holen sich häufiger Anregungen bei KI als Männer.",
+        "Männer würden der KI häufiger die ganze Suche überlassen als Frauen."
+      ],
+      "c": 0,
+      "why": "Bei den Anregungen liegen die Männer vorn (38 zu 31 Prozent), bei der ganzen Suche und Bestellung die Frauen (29 zu 23 Prozent). Die beiden anderen Antworten drehen diese Zahlen um."
+    },
+    {
+      "q": "Was sagt Marvin Pawelczyk über KI und Geschenke?",
+      "o": [
+        "KI ersetzt inzwischen das persönliche Gespür für Geschenke.",
+        "KI spart Zeit und Stress, aber auch der beste Prompt ersetzt meistens nicht das persönliche Gespür.",
+        "Man sollte bei Geschenken lieber gar keine KI benutzen."
+      ],
+      "c": 1,
+      "why": "Er sagt, KI könne die Suche deutlich erleichtern und spare Zeit und Stress – aber der beste Prompt ersetze in aller Regel nicht das persönliche Gespür. Er rät also nicht von KI ab, und er sagt das Gegenteil von „KI ersetzt das Gespür“."
+    }
+  ],
+  "schreib": [
+    "Meine Kollegin hat gesagt, der neue Drucker <b>sei</b> schon kaputt und sie <b>habe</b> die IT informiert. <span class=\"hint\">Im Konjunktiv I endet die 3. Person auf -e (habe, komme, liefere); „sein“ wird zu „sei“. Nicht mischen: „sie hat die IT informiert“ und „sie habe“ im selben Satz.</span>",
+    "Die Suche nach einem Hotel <b>würde</b> ich gern einer KI <b>überlassen</b>, aber bei Geschenken <b>hätte</b> ich ein schlechtes Gefühl. <span class=\"hint\">Bei „haben“ und „sein“ klingt „hätte“ und „wäre“ natürlicher als „würde haben“ oder „würde sein“.</span>",
+    "In unserer Firmenumfrage ist <b>der Anteil</b> der Beschäftigten im Homeoffice gestiegen: <b>knapp ein Viertel</b> arbeitet jetzt zwei Tage pro Woche von zu Hause. <span class=\"hint\">„Ein Viertel“ ist Singular – deshalb „arbeitet“, nicht „arbeiten“. Bei „sieben von zehn“ steht das Verb im Plural.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Meistens kaufe ich Geschenke …",
+      "Anregungen hole ich mir bei …",
+      "Die ganze Suche würde ich einer KI (nicht) überlassen, weil …",
+      "Für mich ist wichtig, dass …",
+      "Ich glaube, eine KI hat kein Gespür dafür, …"
+    ],
+    "modell": "Meistens kaufe ich Geschenke online, weil ich nach der Arbeit wenig Zeit habe. <b>Anregungen</b> hole ich mir manchmal schon bei einer KI – zum Beispiel, wenn ich für meinen Schwiegervater etwas unter 30 Euro suche. Die ganze Suche und Bestellung würde ich aber keiner KI <b>überlassen</b>. Ich glaube, eine KI hat kein <b>Gespür</b> dafür, worüber sich meine Familie wirklich freut. Und ich hätte ein komisches Gefühl, wenn meine Schwester wüsste, dass ein Programm ihr Geschenk ausgesucht hat."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "Wie viele Arbeitstage gibt es 2027 im Durchschnitt?",
+      "o": [
+        "252,8",
+        "251,8",
+        "246,9"
+      ],
+      "c": 1,
+      "why": "Laut Statistischem Bundesamt sind es 2027 im Durchschnitt 251,8 Arbeitstage. 252,8 Tage gab es nur 2004, und 246,9 ist der niedrigste Wert – aus dem Jahr 1991."
+    },
+    {
+      "q": "Warum gibt es 2027 mehr Arbeitstage als 2026?",
+      "o": [
+        "Weil ein gesetzlicher Feiertag abgeschafft wurde.",
+        "Weil die Bundesländer neue Arbeitszeiten eingeführt haben.",
+        "Weil mehrere Feiertage auf einen Samstag oder Sonntag fallen."
+      ],
+      "c": 2,
+      "why": "Der 1. Mai und der 25. Dezember fallen auf einen Samstag, der 3. Oktober auf einen Sonntag. Der Text sagt ausdrücklich: „Abgeschafft wurde kein Feiertag“. Von neuen Arbeitszeiten in den Bundesländern ist keine Rede – die Länder werden nur erwähnt, weil sie unterschiedliche Feiertage haben."
+    },
+    {
+      "q": "Warum ist ein Feiertag zwischen Heiligabend und Neujahr für die Wirtschaft weniger wichtig?",
+      "o": [
+        "Weil es zwischen den Jahren in vielen Branchen ohnehin ruhig ist.",
+        "Weil das BIP in dieser Zeit um 1,1 Prozent wächst.",
+        "Weil Beschäftigte dann einen Ersatztag am Montag bekommen."
+      ],
+      "c": 0,
+      "why": "Zwischen den Jahren wird in vielen Branchen ohnehin wenig gearbeitet, deshalb fehlt ein Feiertag dort kaum. Die 1,1 Prozent sind die Wachstumsprognose der Bundesregierung für das ganze Jahr 2027, und einen Ersatz am Montag gibt es laut Text in Deutschland nicht."
+    }
+  ],
+  "schreib": [
+    "Mein Geburtstag <b>fällt</b> 2027 <b>auf einen Sonntag</b>, deshalb feiere ich schon am Samstag mit meinen Freunden. <span class=\"hint\">Nach „fallen auf“ steht der Akkusativ: „auf einen Sonntag“, nicht „auf einem Sonntag“. Ohne „fallen“ heißt es „am Sonntag“.</span>",
+    "Mit dem Fahrrad bin ich <b>um zehn Minuten schneller als</b> mit dem Bus. <span class=\"hint\">Der Unterschied kommt mit „um“ + Zahl, die Vergleichsgröße mit „als“. Im Schriftlichen nicht „schneller wie“.</span>",
+    "<b>Zwischen den Jahren</b> ist in unserer Firma wenig los, weil die meisten Kunden <b>ohnehin</b> Urlaub haben – <b>im Schnitt</b> sind nur fünf Leute im Büro. <span class=\"hint\">„Zwischen den Jahren“ steht ohne Artikel davor und meint nur die Zeit zwischen Weihnachten und Neujahr, nicht irgendeine Zeit zwischen zwei Jahren.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Nächstes Jahr fällt … auf einen …",
+      "Ich versuche, Brückentage zu nutzen, zum Beispiel …",
+      "Im Schnitt nehme ich … Urlaubstage am Stück.",
+      "Meinen Urlaub spreche ich immer früh mit … ab.",
+      "Zwischen den Jahren arbeite ich / habe ich frei, weil …"
+    ],
+    "modell": "Ich habe schon in den Kalender für 2027 geschaut, und leider <b>fallen</b> der 1. Mai und Weihnachten <b>auf einen Samstag</b>. Das finde ich ein bisschen schade. <b>Im Schnitt</b> nehme ich zwei Wochen Urlaub am Stück, meistens im Sommer. Außerdem nutze ich gern <b>Brückentage</b> – Christi Himmelfahrt ist zum Glück immer ein Donnerstag, da nehme ich den Freitag frei. In unserem Team <b>sprechen</b> wir den Urlaub schon im Januar <b>ab</b>, damit nicht alle gleichzeitig fehlen. <b>Zwischen den Jahren</b> arbeite ich meistens, weil es im Büro <b>ohnehin</b> ruhig ist."
+  }
+}

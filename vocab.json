@@ -11265,7 +11265,8 @@
     "bsp": "Deutschland liegt unter dem EU-Durchschnitt.",
     "dates": [
       "2026-10-25",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-12-09"
     ],
     "tr": "ortalama",
     "sq": "mesatarja",
@@ -13260,7 +13261,8 @@
     "fr": "point de pourcentage",
     "it": "punto percentuale",
     "dates": [
-      "2026-11-09"
+      "2026-11-09",
+      "2026-12-09"
     ]
   },
   {
@@ -16717,5 +16719,107 @@
     "es": "derecho de desistimiento",
     "fr": "droit de rétractation",
     "it": "diritto di recesso"
+  },
+  {
+    "de": "das laufende Jahr",
+    "en": "the current year",
+    "erk": "Das Jahr, in dem wir gerade sind und das noch nicht vorbei ist.",
+    "bsp": "Im laufenden Jahr haben wir schon drei neue Kolleginnen eingestellt.",
+    "dates": [
+      "2026-12-09"
+    ],
+    "sq": "viti në vazhdim",
+    "tr": "içinde bulunulan yıl",
+    "uk": "поточний рік",
+    "ar": "العام الجاري",
+    "fa": "سال جاری",
+    "es": "el año en curso",
+    "fr": "l'année en cours",
+    "it": "l'anno in corso"
+  },
+  {
+    "de": "fallen auf (+ Akk.)",
+    "en": "to fall on (a day)",
+    "erk": "Ein Termin oder Feiertag liegt an einem bestimmten Tag.",
+    "bsp": "Mein Geburtstag fällt nächstes Jahr auf einen Montag.",
+    "dates": [
+      "2026-12-09"
+    ],
+    "sq": "bie në (një ditë)",
+    "tr": "(bir güne) denk gelmek",
+    "uk": "припадати на (день)",
+    "ar": "يصادف (يومًا معيّنًا)",
+    "fa": "افتادن به (یک روز)",
+    "es": "caer en (un día)",
+    "fr": "tomber un (jour)",
+    "it": "cadere di (un giorno)"
+  },
+  {
+    "de": "das Bruttoinlandsprodukt (BIP)",
+    "en": "gross domestic product (GDP)",
+    "erk": "Der Wert aller Waren und Dienstleistungen, die ein Land in einem Jahr produziert.",
+    "bsp": "Das Bruttoinlandsprodukt ist im letzten Quartal leicht gestiegen.",
+    "dates": [
+      "2026-12-09"
+    ],
+    "sq": "prodhimi i brendshëm bruto (PBB)",
+    "tr": "gayrisafi yurt içi hasıla (GSYH)",
+    "uk": "валовий внутрішній продукт (ВВП)",
+    "ar": "الناتج المحلي الإجمالي",
+    "fa": "تولید ناخالص داخلی",
+    "es": "producto interior bruto (PIB)",
+    "fr": "produit intérieur brut (PIB)",
+    "it": "prodotto interno lordo (PIL)"
+  },
+  {
+    "de": "das Wachstum",
+    "en": "growth",
+    "erk": "Wenn etwas größer wird – in der Wirtschaft: wenn das BIP steigt.",
+    "bsp": "Viele Firmen hoffen 2027 auf mehr Wachstum.",
+    "dates": [
+      "2026-12-09"
+    ],
+    "sq": "rritja",
+    "tr": "büyüme",
+    "uk": "зростання",
+    "ar": "النمو",
+    "fa": "رشد",
+    "es": "el crecimiento",
+    "fr": "la croissance",
+    "it": "la crescita"
+  },
+  {
+    "de": "Einfluss haben auf (+ Akk.)",
+    "en": "to have an influence on, to affect",
+    "erk": "Etwas verändert eine andere Sache oder wirkt auf sie.",
+    "bsp": "Das Wetter hat großen Einfluss auf meine Laune.",
+    "dates": [
+      "2026-12-09"
+    ],
+    "sq": "ka ndikim në",
+    "tr": "üzerinde etkisi olmak",
+    "uk": "мати вплив на",
+    "ar": "له تأثير على",
+    "fa": "تأثیر داشتن بر",
+    "es": "tener influencia en",
+    "fr": "avoir de l'influence sur",
+    "it": "avere influenza su"
+  },
+  {
+    "de": "die Wirtschaftsleistung",
+    "en": "economic output",
+    "erk": "Alles, was eine Wirtschaft in einer Zeit produziert; oft als BIP gemessen.",
+    "bsp": "Die Wirtschaftsleistung Deutschlands ist kaum gewachsen.",
+    "dates": [
+      "2026-12-09"
+    ],
+    "sq": "prodhimi ekonomik",
+    "tr": "ekonomik çıktı",
+    "uk": "економічний обсяг виробництва",
+    "ar": "الناتج الاقتصادي",
+    "fa": "تولید اقتصادی",
+    "es": "la producción económica",
+    "fr": "la production économique",
+    "it": "la produzione economica"
   }
 ]

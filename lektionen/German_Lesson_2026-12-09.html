@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 9. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;}
+  .badge{display:inline-block;padding:8px 16px;border-radius:999px;font-size:0.85rem;font-weight:600;}
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;}
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{font-size:1.5rem;font-weight:700;color:var(--heading);margin:0 0 20px 0;}
+
+  .card{position:relative;background:var(--card-bg);border-radius:20px;padding:32px 34px;}
+  .card p{font-size:1.02rem;line-height:1.75;margin:0 0 20px 0;}
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;right:24px;bottom:-20px;width:44px;height:44px;
+    border-radius:50%;background:#ffffff;border:1px solid var(--border-soft);
+    display:flex;align-items:center;justify-content:center;
+    cursor:pointer;color:#8c8778;font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{color:var(--label-grey);font-size:0.72rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;}
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{padding:14px 0;border-bottom:1px solid #e9e3d2;}
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;text-transform:uppercase;letter-spacing:.1em;
+    color:var(--label-grey);font-weight:700;margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{margin-top:34px;font-size:0.8rem;color:#a39d8c;font-style:italic;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Mittwoch, 9. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+  <section id="lese" class="panel active">
+    <div class="label">Lesetext · Vorbereitet am 9. Dezember</div>
+    <h2 class="heading">251,8 Arbeitstage: 2027 fallen gleich mehrere Feiertage aufs Wochenende</h2>
+    <div class="card">
+      <p>Für viele Beschäftigte ist es keine schöne Nachricht: Im kommenden Jahr wird in Deutschland etwas mehr gearbeitet. Wie das Statistische Bundesamt in Wiesbaden am Dienstag mitteilte, gibt es 2027 im <b>Durchschnitt</b> 251,8 Arbeitstage. Das sind 1,3 Tage mehr als im <b>laufenden Jahr</b>. Die Zahl hat eine Stelle nach dem Komma, weil jedes Bundesland seine eigenen Feiertage hat.</p><p>Abgeschafft wurde kein Feiertag – der Grund ist einfach der Kalender. Der Tag der Arbeit am 1. Mai und der erste Weihnachtstag am 25. Dezember <b>fallen</b> 2027 jeweils <b>auf</b> einen Samstag, der Tag der Deutschen Einheit am 3. Oktober auf einen Sonntag. Wer von Montag bis Freitag arbeitet, hat Pech: Einen Ersatz am Montag gibt es dafür in Deutschland nicht.</p><p>Ganz neu ist so ein Jahr nicht. Auch 2010 und 2021 kamen im Schnitt auf 251,8 Arbeitstage. Nur 2004 gab es mit 252,8 Tagen noch mehr. Die wenigsten Arbeitstage hatte 1991: durchschnittlich 246,9.</p><p>Für die Wirtschaft sind zusätzliche Arbeitstage eher gut. Nach Angaben der Statistiker liegt das <b>Bruttoinlandsprodukt</b> (BIP) mit jedem zusätzlichen Arbeitstag um etwa 0,1 <b>Prozentpunkte</b> höher. Die Bundesregierung erwartet für 2027 ein <b>Wachstum</b> von 1,1 Prozent. Allerdings ist nicht jeder Tag gleich wichtig. Zwischen den Jahren, also zwischen Heiligabend und Neujahr, ist es in vielen Branchen ohnehin ruhig. Ein Feiertag am Wochenende hat dann weniger <b>Einfluss auf</b> die <b>Wirtschaftsleistung</b>, als wenn der 1. Mai oder der 3. Oktober auf ein Wochenende fallen.</p><p>Und was heißt das für Sie? Wer gern mit Brückentagen plant, hat 2027 weniger Auswahl. Christi Himmelfahrt fällt aber wie jedes Jahr auf einen Donnerstag. Am besten schauen Sie früh in den Kalender und sprechen Ihren Urlaub rechtzeitig mit dem Team ab.</p>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="vokabular" class="panel">
+    <div class="label">Vokabular</div>
+    <h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card">
+      <table>
+        <tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+        <tr><td>der Durchschnitt <span class="rep">(Wiederholung)</span></td><td>average</td><td>Der mittlere Wert: Man addiert alle Zahlen und teilt durch ihre Anzahl. „Im Durchschnitt“ = „im Schnitt“.</td><td>Im Durchschnitt fahre ich 25 Minuten zur Arbeit.</td></tr><tr><td>der Prozentpunkt <span class="rep">(Wiederholung)</span></td><td>percentage point</td><td>Der Abstand zwischen zwei Prozentzahlen: Von 2 auf 3 Prozent sind es 1 Prozentpunkt.</td><td>Die Arbeitslosenquote ist um 0,2 Prozentpunkte gestiegen.</td></tr><tr><td>das laufende Jahr</td><td>the current year</td><td>Das Jahr, in dem wir gerade sind und das noch nicht vorbei ist.</td><td>Im laufenden Jahr haben wir schon drei neue Kolleginnen eingestellt.</td></tr><tr><td>fallen auf (+ Akk.)</td><td>to fall on (a day)</td><td>Ein Termin oder Feiertag liegt an einem bestimmten Tag.</td><td>Mein Geburtstag fällt nächstes Jahr auf einen Montag.</td></tr><tr><td>das Bruttoinlandsprodukt (BIP)</td><td>gross domestic product (GDP)</td><td>Der Wert aller Waren und Dienstleistungen, die ein Land in einem Jahr produziert.</td><td>Das Bruttoinlandsprodukt ist im letzten Quartal leicht gestiegen.</td></tr><tr><td>das Wachstum</td><td>growth</td><td>Wenn etwas größer wird – in der Wirtschaft: wenn das BIP steigt.</td><td>Viele Firmen hoffen 2027 auf mehr Wachstum.</td></tr><tr><td>Einfluss haben auf (+ Akk.)</td><td>to have an influence on, to affect</td><td>Etwas verändert eine andere Sache oder wirkt auf sie.</td><td>Das Wetter hat großen Einfluss auf meine Laune.</td></tr><tr><td>die Wirtschaftsleistung</td><td>economic output</td><td>Alles, was eine Wirtschaft in einer Zeit produziert; oft als BIP gemessen.</td><td>Die Wirtschaftsleistung Deutschlands ist kaum gewachsen.</td></tr>
+      </table>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="ausdruecke" class="panel">
+    <div class="label">Ausdrücke</div>
+    <h2 class="heading">Nützliche Ausdrücke</h2>
+    <div class="card">
+      <ul class="expr">
+        <li><b>„Wie … mitteilte, …“</b> — Typischer Satzanfang in Nachrichten, wenn man eine Information einer Quelle zuordnet.<br><i>Wie die Personalabteilung mitteilte, gibt es ab Januar neue Arbeitszeiten.</i></li><li><b>„im Schnitt“</b> — umgangssprachlich für „im Durchschnitt“. Hört man im Büro ständig.<br><i>Im Schnitt bekommen wir 40 Kundenanfragen am Tag.</i></li><li><b>„zwischen den Jahren“</b> — die Tage zwischen Weihnachten und Neujahr. Viele Firmen arbeiten dann nur mit halber Besetzung.<br><i>Zwischen den Jahren ist unser Büro geschlossen.</i></li><li><b>„ohnehin“</b> — so oder so, sowieso. Etwas gehobener als „sowieso“.<br><i>Das Meeting können wir absagen, ich bin am Freitag ohnehin im Urlaub.</i></li><li><b>„etwas (mit jemandem) absprechen“</b> — etwas gemeinsam planen und sich einigen.<br><i>Ich spreche meinen Urlaub immer früh mit meinem Team ab.</i></li>
+      </ul>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="grammatik" class="panel">
+    <div class="label">Grammatik</div>
+    <h2 class="heading">Grammatikbewusstsein</h2>
+    <div class="card">
+      <div class="grammar-block"><p><b>„fallen auf“ + Akkusativ – aber „am“ + Dativ:</b> „Der 1. Mai <b>fällt auf einen Samstag</b>.“ Nach „fallen auf“ steht der Akkusativ, denn es ist eine Richtung: Der Feiertag „landet“ auf diesem Tag. Ohne „fallen“ sagt man einfach: „Der 1. Mai ist <b>am Samstag</b>.“ (am = an dem, Dativ). Typischer Fehler: „Der Feiertag fällt auf <b>einem</b> Samstag.“ Richtig ist „auf <b>einen</b> Samstag“ – und bei „Wochenende“ entsprechend „aufs (= auf das) Wochenende“.</p></div><div class="grammar-block"><p><b>Unterschiede mit „um“ ausdrücken:</b> „Das BIP liegt <b>um</b> etwa 0,1 Prozentpunkte <b>höher</b>.“ – „Das sind 1,3 Tage <b>mehr als</b> im laufenden Jahr.“ Wenn man sagt, wie groß ein Unterschied ist, benutzt man „um“ + Zahl + Komparativ: „um 5 Euro teurer“, „um zwei Stunden später“. Die Vergleichsgröße kommt mit „als“: „mehr als im laufenden Jahr“. Typischer Fehler: „mit 0,1 Prozentpunkten höher“ oder „mehr wie letztes Jahr“. Im Alltag hört man „wie“ oft – im Schriftlichen ist nach einem Komparativ aber „als“ richtig.</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="uebung" class="panel"><div class="label">Übung</div><h2 class="heading">Mini-Übung</h2><div class="card"><div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Wie viele Arbeitstage gibt es 2027 im Durchschnitt?</li><li>Warum gibt es 2027 mehr Arbeitstage als 2026?</li><li>Warum ist ein Feiertag zwischen Heiligabend und Neujahr für die Wirtschaft weniger wichtig?</li></ol></div><div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Auf welchen Wochentag fällt 2027 ein Tag, der dir wichtig ist (Geburtstag, Feiertag, Jahrestag)? Schreibe einen Satz mit „fallen auf“ + Akkusativ.</li><li>Vergleiche zwei Zahlen aus deinem Alltag (Preis, Fahrzeit, Arbeitsstunden). Benutze „um“ + Zahl + Komparativ und „als“.</li><li>Beschreibe, wie es bei deiner Arbeit oder in deinem Alltag „zwischen den Jahren“ aussieht. Benutze „im Schnitt“ oder „ohnehin“.</li></ol></div><div class="uebung-block"><h3>Sprechanlass</h3><p>Wie planst du deine freien Tage für 2027? Nutzt du Brückentage, und wie sprichst du deinen Urlaub im Team ab? Sprich vier bis fünf Sätze und benutze „fallen auf“, „im Schnitt“ und „absprechen“.</p></div></div></section>
+  <p class="source">Quellen (Stand: 9. Dezember 2026, Morgen): <a href="https://www.tagesspiegel.de/wirtschaft/dpa-feiertage-fallen-aufs-wochenende-deutsche-mussen-im-kommenden-jahr-einen-tag-mehr-arbeiten-als-2026-16380045.html">Tagesspiegel/dpa: Feiertage fallen aufs Wochenende – Deutsche müssen im kommenden Jahr einen Tag mehr arbeiten als 2026</a> (8.12.2026; Statistisches Bundesamt: 251,8 Arbeitstage 2027, 1,3 mehr als 2026; 2010 und 2021 ebenfalls 251,8, 2004 mit 252,8 mehr, 1991 am wenigsten mit 246,9; 1. Mai und 25. Dezember am Wochenende; ein zusätzlicher Arbeitstag ≈ +0,1 Prozentpunkte BIP; Wachstumsprognose der Bundesregierung 1,1 %). Wochentage (3. Oktober 2027 Sonntag, Christi Himmelfahrt 6. Mai 2027 Donnerstag) nach dem Kalender. Für B1/B2 vereinfacht.</p>
+</div>
+
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

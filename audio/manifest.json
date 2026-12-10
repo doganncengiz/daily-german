@@ -740,6 +740,30 @@
     "2026-12-09-0.mp3": {
       "fingerprint": "dbe1d32f798e18bdda2b00b98a985abbdc230339454f00bda5cb738102af667a",
       "voice": "thorsten-high"
+    },
+    "sprechen-t2-1.mp3": {
+      "fingerprint": "16bbd6da3ad0684477c21a8acddbcede829a42f6d731b6ebb38a75fe309991b4",
+      "voice": "azure:klarissa+ralf"
+    },
+    "sprechen-t2-2.mp3": {
+      "fingerprint": "571cc45498ca3ed5a122cffab7557c7e4aab55011ffd01b32b2fdf5abcdcabac",
+      "voice": "azure:christoph+seraphina"
+    },
+    "sprechen-t2-5.mp3": {
+      "fingerprint": "f7b7bce035f5f38873c691d73714b25e19bff17fcbae571ed331814f4ea310c6",
+      "voice": "azure:klarissa+ralf"
+    },
+    "sprechen-t3-1.mp3": {
+      "fingerprint": "fea1f819bd38c8b4732b88bbfc61f97921ff2180d8f3fa3cf1dff07179316b33",
+      "voice": "azure:katja+conrad"
+    },
+    "sprechen-t3-3.mp3": {
+      "fingerprint": "3f741a7b9596b86deb42b3be0e4c548fad946f937d707dc32d07434d23a0fa11",
+      "voice": "azure:seraphina+florian"
+    },
+    "sprechen-t3-9.mp3": {
+      "fingerprint": "ac0b4bcd16dcb6751160df078330d6b22d9bf3002c8e356b3b82e8f2b6f30436",
+      "voice": "azure:katja+conrad"
     }
   }
 }

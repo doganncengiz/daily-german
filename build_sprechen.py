@@ -23,6 +23,9 @@ teil23 = json.loads((GEN / "sprechen_teil23.json").read_text(encoding="utf-8"))
 phrase_count += sum(len(g["phrasen"]) for k in ("teil2", "teil3") for g in teil23[k]["redemittel"])
 data["teil2"] = teil23["teil2"]
 data["teil3"] = teil23["teil3"]
+# Dialogue narration made by generate_sprechen_audio.py; build_site.py copies
+# audio/*.mp3 into website/audio/. Only files that exist get a player.
+data["audio"] = sorted(f.name for f in (GEN / "audio").glob("sprechen-*.mp3"))
 payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
 template = r'''<!DOCTYPE html>
@@ -164,6 +167,7 @@ template = r'''<!DOCTYPE html>
   .turn p b{color:var(--heading);font-weight:650;}
   .toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px;}
   .empty{color:var(--muted);font-style:italic;}
+  audio.dlg{display:block;width:100%;margin:8px 0 4px;}
 
   @media(max-width:720px){
     body{padding:20px 12px 70px;}
@@ -494,8 +498,10 @@ function renderRedemittel(k){
   }));
 }
 function dialogWords(ex){return ex.dialog.map(t=>t[1].replace(/\*/g,"")).join(" ").split(/\s+/).length;}
-function dialogCard(ex){
-  return `<div class="card"><h3>${esc(ex.titel)} <small class="hint">${dialogWords(ex)} Wörter</small></h3><p class="hint"><b>Fett</b> = Redemittel aus Schritt 2. Lest das Gespräch zu zweit laut, dann tauscht die Rollen – und danach sprecht frei mit eurem eigenen Inhalt.</p><div class="dialog">${ex.dialog.map(t=>`<div class="turn ${t[0]==="B"?"B":"A"}"><span class="who">${esc(t[0])}</span><p>${mark(t[1])}</p></div>`).join("")}</div></div>`;
+function dialogCard(ex,k){
+  const file=`sprechen-t${k.slice(-1)}-${ex.aufgabe}.mp3`;
+  const player=DATA.audio.includes(file)?`<audio class="dlg" controls preload="none" src="audio/${file}"></audio>`:"";
+  return `<div class="card"><h3>${esc(ex.titel)} <small class="hint">${dialogWords(ex)} Wörter</small></h3>${player}<p class="hint"><b>Fett</b> = Redemittel aus Schritt 2. Lest das Gespräch zu zweit laut, dann tauscht die Rollen – und danach sprecht frei mit eurem eigenen Inhalt.</p><div class="dialog">${ex.dialog.map(t=>`<div class="turn ${t[0]==="B"?"B":"A"}"><span class="who">${esc(t[0])}</span><p>${mark(t[1])}</p></div>`).join("")}</div></div>`;
 }
 const CARD_KEY={teil2:"dg-sprechen-t2",teil3:"dg-sprechen-t3"};
 const cardNr={teil2:1,teil3:1};
@@ -527,7 +533,7 @@ function renderAufgaben(k){
     if(a.wortschatz&&a.wortschatz.length)html+=`<div class="card"><h3>Wortschatz zu dieser Aufgabe</h3><dl class="vocab">${a.wortschatz.map(w=>`<div><dt>${esc(w.de)}</dt><dd class="tx"${txDir()}>${esc(tx(w))}</dd></div>`).join("")}</dl></div>`;
   }
   const exs=part.beispiele.filter(e=>e.aufgabe===a.nr);
-  if(exs.length)html+=exs.map(dialogCard).join("");
+  if(exs.length)html+=exs.map(ex=>dialogCard(ex,k)).join("");
   else if(withEx.size)html+=`<p class="hint">Zu dieser ${t2?"Karte":"Aufgabe"} gibt es kein Beispielgespräch. Beispiele gibt es bei ${[...withEx].sort((x,y)=>x-y).map(n=>`<a href="#" data-card="${n}">Nr. ${n}</a>`).join(", ")}.</p>`;
   const next=list[(list.indexOf(a)+1)%list.length];
   if(list.length>1)html+=`<div class="next"><button type="button" data-card="${next.nr}" data-scroll>Nächste ${t2?"Karte":"Aufgabe"}: ${next.nr}. ${esc(name(next))} &rarr;</button></div>`;

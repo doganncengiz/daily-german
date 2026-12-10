@@ -1,0 +1,1906 @@
+{
+  "teil2": {
+    "redemittel": [
+      {
+        "titel": "Gespräch eröffnen",
+        "hinweis": "Greif die Frage auf der Karte auf und sprich deine Kollegin oder deinen Kollegen direkt an.",
+        "phrasen": [
+          {
+            "de": "Auf meiner Karte steht die Frage: …",
+            "en": "The question on my card is: …",
+            "tr": "Kartımda şu soru var: …",
+            "sq": "Në kartën time është pyetja: …",
+            "uk": "На моїй картці таке запитання: …",
+            "ar": "السؤال المكتوب على بطاقتي هو: …",
+            "fa": "روی کارت من این سؤال نوشته شده است: …"
+          },
+          {
+            "de": "Mich würde interessieren, wie du das siehst.",
+            "en": "I'd be interested to hear how you see it.",
+            "tr": "Senin bu konuda ne düşündüğünü merak ediyorum.",
+            "sq": "Do të më interesonte të dija si e sheh ti këtë.",
+            "uk": "Мені було б цікаво почути, як ти на це дивишся.",
+            "ar": "يهمني أن أعرف كيف ترى هذا الأمر.",
+            "fa": "دوست دارم بدانم تو چه نظری دربارهٔ این موضوع داری."
+          },
+          {
+            "de": "Sag mal, wie ist das bei dir?",
+            "en": "Tell me, what's it like for you?",
+            "tr": "Söylesene, sende durum nasıl?",
+            "sq": "Më thuaj, si është te ti?",
+            "uk": "Скажи, а як у тебе з цим?",
+            "ar": "قل لي، كيف هو الأمر بالنسبة إليك؟",
+            "fa": "راستی، برای تو چطور است؟"
+          },
+          {
+            "de": "Darf ich fragen, wie Sie das machen?",
+            "en": "May I ask how you do that?",
+            "tr": "Bunu nasıl yaptığınızı sorabilir miyim?",
+            "sq": "A mund t'ju pyes si e bëni ju këtë?",
+            "uk": "Можна запитати, як Ви це робите?",
+            "ar": "هل يمكنني أن أسأل كيف تفعلون ذلك؟",
+            "fa": "می‌توانم بپرسم شما این کار را چطور انجام می‌دهید؟"
+          }
+        ]
+      },
+      {
+        "titel": "Von sich erzählen",
+        "hinweis": "Erzähl kurz von deinem Alltag und nenne ein konkretes Beispiel.",
+        "phrasen": [
+          {
+            "de": "Bei mir ist es so: …",
+            "en": "For me, it's like this: …",
+            "tr": "Bende durum şöyle: …",
+            "sq": "Te unë është kështu: …",
+            "uk": "У мене це так: …",
+            "ar": "الأمر عندي كالتالي: …",
+            "fa": "برای من این‌طور است: …"
+          },
+          {
+            "de": "Normalerweise …",
+            "en": "Usually, …",
+            "tr": "Genellikle …",
+            "sq": "Zakonisht …",
+            "uk": "Зазвичай …",
+            "ar": "عادة …",
+            "fa": "معمولاً …"
+          },
+          {
+            "de": "Früher war das bei mir anders.",
+            "en": "It used to be different for me.",
+            "tr": "Eskiden bende durum farklıydı.",
+            "sq": "Më parë, te unë ishte ndryshe.",
+            "uk": "Раніше в мене було інакше.",
+            "ar": "كان الأمر مختلفا عندي في السابق.",
+            "fa": "قبلاً برای من فرق می‌کرد."
+          },
+          {
+            "de": "Ich habe die Erfahrung gemacht, dass …",
+            "en": "I've found that …",
+            "tr": "Deneyimlerime göre …",
+            "sq": "Nga përvoja kam vënë re se …",
+            "uk": "З власного досвіду я знаю, що …",
+            "ar": "تعلمت من تجربتي أن …",
+            "fa": "تجربهٔ من نشان داده است که …"
+          }
+        ]
+      },
+      {
+        "titel": "Nachfragen und Interesse zeigen",
+        "hinweis": "Frag nach Einzelheiten, statt sofort das Thema zu wechseln.",
+        "phrasen": [
+          {
+            "de": "Ach echt? Wie kam es dazu?",
+            "en": "Oh really? How did that happen?",
+            "tr": "Gerçekten mi? Nasıl oldu bu?",
+            "sq": "Vërtet? Si ndodhi kjo?",
+            "uk": "Справді? Як так сталося?",
+            "ar": "حقا؟ كيف حدث ذلك؟",
+            "fa": "واقعاً؟ چطور این‌طور شد؟"
+          },
+          {
+            "de": "Wie machst du das genau?",
+            "en": "How exactly do you do that?",
+            "tr": "Bunu tam olarak nasıl yapıyorsun?",
+            "sq": "Si e bën saktësisht këtë?",
+            "uk": "Як саме ти це робиш?",
+            "ar": "كيف تفعل ذلك بالضبط؟",
+            "fa": "دقیقاً چطور این کار را انجام می‌دهی؟"
+          },
+          {
+            "de": "Und wie gefällt dir das?",
+            "en": "And how do you like it?",
+            "tr": "Peki, bundan memnun musun?",
+            "sq": "Po si të duket kjo?",
+            "uk": "І як тобі це подобається?",
+            "ar": "وهل يعجبك ذلك؟",
+            "fa": "و از آن راضی هستی؟"
+          },
+          {
+            "de": "Was meinst du damit genau?",
+            "en": "What exactly do you mean by that?",
+            "tr": "Bununla tam olarak ne demek istiyorsun?",
+            "sq": "Çfarë do të thuash saktësisht me këtë?",
+            "uk": "Що саме ти маєш на увазі?",
+            "ar": "ماذا تقصد بذلك بالضبط؟",
+            "fa": "دقیقاً منظورت از این حرف چیست؟"
+          }
+        ]
+      },
+      {
+        "titel": "Auf den Partner eingehen",
+        "hinweis": "Bezieh dich auf das Gesagte und ergänze deine eigene Erfahrung.",
+        "phrasen": [
+          {
+            "de": "Das kenne ich auch.",
+            "en": "I know that feeling too.",
+            "tr": "Bunu ben de yaşıyorum.",
+            "sq": "Edhe unë e njoh këtë situatë.",
+            "uk": "Мені це теж знайомо.",
+            "ar": "هذا مألوف لي أيضا.",
+            "fa": "من هم این وضعیت را تجربه کرده‌ام."
+          },
+          {
+            "de": "Da bin ich ganz deiner Meinung.",
+            "en": "I completely agree with you on that.",
+            "tr": "Bu konuda seninle tamamen aynı fikirdeyim.",
+            "sq": "Për këtë jam plotësisht dakord me ty.",
+            "uk": "Тут я цілком з тобою погоджуюся.",
+            "ar": "أتفق معك تماما في ذلك.",
+            "fa": "در این مورد کاملاً با تو موافقم."
+          },
+          {
+            "de": "Bei mir ist das ein bisschen anders.",
+            "en": "It's a little different for me.",
+            "tr": "Bende durum biraz farklı.",
+            "sq": "Te unë është pak më ndryshe.",
+            "uk": "У мене це трохи інакше.",
+            "ar": "الأمر مختلف قليلا عندي.",
+            "fa": "برای من کمی فرق می‌کند."
+          },
+          {
+            "de": "Das kann ich gut verstehen.",
+            "en": "I can really understand that.",
+            "tr": "Bunu çok iyi anlayabiliyorum.",
+            "sq": "Këtë e kuptoj shumë mirë.",
+            "uk": "Я добре це розумію.",
+            "ar": "أتفهم ذلك جيدا.",
+            "fa": "این را خوب درک می‌کنم."
+          }
+        ]
+      },
+      {
+        "titel": "Eine Meinung oder einen Wunsch äußern",
+        "hinweis": "Sag, was dir wichtig ist, und begründe es kurz.",
+        "phrasen": [
+          {
+            "de": "Mir ist wichtig, dass …",
+            "en": "It's important to me that …",
+            "tr": "Benim için önemli olan şu: …",
+            "sq": "Për mua është e rëndësishme që …",
+            "uk": "Для мене важливо, щоб …",
+            "ar": "من المهم بالنسبة إلي أن …",
+            "fa": "برای من مهم است که …"
+          },
+          {
+            "de": "Ich fände es schön, wenn …",
+            "en": "I'd like it if …",
+            "tr": "Şöyle olsa güzel olurdu: …",
+            "sq": "Do të më pëlqente sikur …",
+            "uk": "Мені було б приємно, якби …",
+            "ar": "سيكون من الجميل لو …",
+            "fa": "خوشحال می‌شدم اگر …"
+          },
+          {
+            "de": "Für mich wäre das nichts, weil …",
+            "en": "That wouldn't be for me because …",
+            "tr": "Bu bana göre olmazdı, çünkü …",
+            "sq": "Kjo nuk do të ishte për mua, sepse …",
+            "uk": "Мені б це не підійшло, тому що …",
+            "ar": "هذا لا يناسبني، لأن …",
+            "fa": "این برای من مناسب نیست، چون …"
+          },
+          {
+            "de": "Am liebsten würde ich …",
+            "en": "What I'd like most is to …",
+            "tr": "En çok yapmak istediğim şey şu: …",
+            "sq": "Më së shumti do të doja të …",
+            "uk": "Найбільше я хотів би / хотіла б …",
+            "ar": "أكثر ما أود فعله هو …",
+            "fa": "بیشتر از همه دوست دارم …"
+          }
+        ]
+      },
+      {
+        "titel": "Das Gespräch am Laufen halten",
+        "hinweis": "Gib die Frage zurück oder lade zu einem weiteren Beispiel ein.",
+        "phrasen": [
+          {
+            "de": "Und wie ist das bei dir?",
+            "en": "And what's it like for you?",
+            "tr": "Peki, sende durum nasıl?",
+            "sq": "Po te ti si është?",
+            "uk": "А як із цим у тебе?",
+            "ar": "وكيف هو الأمر بالنسبة إليك؟",
+            "fa": "و برای تو چطور است؟"
+          },
+          {
+            "de": "Hast du das auch schon erlebt?",
+            "en": "Have you experienced that too?",
+            "tr": "Sen de bunu yaşadın mı?",
+            "sq": "A të ka ndodhur edhe ty kjo?",
+            "uk": "Ти теж із цим стикався / стикалася?",
+            "ar": "هل مررت بهذا أيضا؟",
+            "fa": "تو هم چنین تجربه‌ای داشته‌ای؟"
+          },
+          {
+            "de": "Was würdest du lieber machen?",
+            "en": "What would you rather do?",
+            "tr": "Sen ne yapmayı tercih ederdin?",
+            "sq": "Çfarë do të preferoje të bëje?",
+            "uk": "А що ти волів би / воліла б робити?",
+            "ar": "ماذا تفضل أن تفعل؟",
+            "fa": "تو ترجیح می‌دهی چه کار کنی؟"
+          },
+          {
+            "de": "Erzähl mal ein bisschen mehr davon.",
+            "en": "Tell me a bit more about it.",
+            "tr": "Biraz daha anlatsana.",
+            "sq": "Më trego pak më shumë për këtë.",
+            "uk": "Розкажи про це трохи більше.",
+            "ar": "حدثني أكثر قليلا عن ذلك.",
+            "fa": "کمی بیشتر برایم تعریف کن."
+          }
+        ]
+      },
+      {
+        "titel": "Zeit gewinnen und um Erklärung bitten",
+        "hinweis": "Bitte bei Bedarf um eine Erklärung und führe das Gespräch dann weiter.",
+        "phrasen": [
+          {
+            "de": "Lass mich kurz überlegen.",
+            "en": "Let me think for a moment.",
+            "tr": "Biraz düşüneyim.",
+            "sq": "Më lër të mendohem pak.",
+            "uk": "Дай мені трохи подумати.",
+            "ar": "دعني أفكر قليلا.",
+            "fa": "بگذار کمی فکر کنم."
+          },
+          {
+            "de": "Darüber habe ich noch nicht viel nachgedacht.",
+            "en": "I haven't given that much thought yet.",
+            "tr": "Bunu henüz pek düşünmedim.",
+            "sq": "Për këtë nuk kam menduar ende shumë.",
+            "uk": "Я ще не дуже про це замислювався / замислювалася.",
+            "ar": "لم أفكر في ذلك كثيرا بعد.",
+            "fa": "هنوز زیاد به این موضوع فکر نکرده‌ام."
+          },
+          {
+            "de": "Kannst du die Frage bitte noch einmal sagen?",
+            "en": "Could you say the question again, please?",
+            "tr": "Soruyu lütfen bir kez daha söyler misin?",
+            "sq": "A mund ta thuash pyetjen edhe një herë, të lutem?",
+            "uk": "Можеш, будь ласка, повторити запитання?",
+            "ar": "هل يمكنك إعادة السؤال من فضلك؟",
+            "fa": "می‌توانی لطفاً سؤال را یک بار دیگر بگویی؟"
+          },
+          {
+            "de": "Mir fällt gerade das Wort nicht ein.",
+            "en": "I can't think of the word right now.",
+            "tr": "Şu an kelime aklıma gelmiyor.",
+            "sq": "Nuk po më kujtohet fjala tani.",
+            "uk": "Зараз не можу згадати це слово.",
+            "ar": "لا تحضرني الكلمة الآن.",
+            "fa": "الان آن کلمه یادم نمی‌آید."
+          }
+        ]
+      },
+      {
+        "titel": "Zur zweiten Frage überleiten und abschließen",
+        "hinweis": "Leite als Person A die zweite Runde ein und beende das Gespräch freundlich.",
+        "phrasen": [
+          {
+            "de": "Auf meiner Karte geht es um …",
+            "en": "My card is about …",
+            "tr": "Benim kartımdaki konu şu: …",
+            "sq": "Karta ime flet për …",
+            "uk": "На моїй картці йдеться про …",
+            "ar": "تتناول بطاقتي موضوع …",
+            "fa": "موضوع کارت من … است."
+          },
+          {
+            "de": "Ich habe noch eine andere Frage: …",
+            "en": "I have another question: …",
+            "tr": "Bir sorum daha var: …",
+            "sq": "Kam edhe një pyetje tjetër: …",
+            "uk": "У мене є ще одне запитання: …",
+            "ar": "لدي سؤال آخر: …",
+            "fa": "یک سؤال دیگر هم دارم: …"
+          },
+          {
+            "de": "Das klingt nach einem guten Plan.",
+            "en": "That sounds like a good plan.",
+            "tr": "Kulağa iyi bir plan gibi geliyor.",
+            "sq": "Ky duket një plan i mirë.",
+            "uk": "Це звучить як гарний план.",
+            "ar": "تبدو هذه خطة جيدة.",
+            "fa": "به نظر برنامهٔ خوبی می‌آید."
+          },
+          {
+            "de": "Danke für den Tipp!",
+            "en": "Thanks for the tip!",
+            "tr": "Önerin için teşekkürler!",
+            "sq": "Faleminderit për këshillën!",
+            "uk": "Дякую за пораду!",
+            "ar": "شكرا على النصيحة!",
+            "fa": "ممنون از راهنمایی‌ات!"
+          }
+        ]
+      }
+    ],
+    "aufgaben": [
+      {
+        "nr": 1,
+        "thema": "Arbeitszeiten und Wochenende",
+        "offiziell": true,
+        "frage1": "Ich hätte gern flexible Arbeitszeiten. Wann musst du morgens anfangen?",
+        "frage2": "Hast du Pläne für das Wochenende, guckst du Fußball?"
+      },
+      {
+        "nr": 2,
+        "thema": "Arbeitsweg und Mittagspause",
+        "offiziell": false,
+        "frage1": "Ich fahre neuerdings mit dem Rad zur Arbeit. Wie kommst du hierher?",
+        "frage2": "Ich bringe mein Mittagessen meistens mit. Wo isst du in der Pause?"
+      },
+      {
+        "nr": 3,
+        "thema": "Urlaub und Weiterbildung",
+        "offiziell": false,
+        "frage1": "Ich möchte im Sommer zwei Wochen verreisen. Wann nimmst du am liebsten Urlaub?",
+        "frage2": "Ich würde gern einen Computerkurs besuchen. Was möchtest du beruflich noch lernen?"
+      },
+      {
+        "nr": 4,
+        "thema": "Sport und Kinderbetreuung",
+        "offiziell": false,
+        "frage1": "Nach der Arbeit gehe ich gern schwimmen. Welchen Sport machst du?",
+        "frage2": "Meine Nachbarin sucht eine Betreuung für ihr Kind. Wer passt bei euch auf die Kinder auf, wenn ihr arbeitet?"
+      },
+      {
+        "nr": 5,
+        "thema": "Homeoffice und Betriebsfeier",
+        "offiziell": false,
+        "frage1": "Zu Hause kann ich mich oft besser konzentrieren. Wie findest du Homeoffice?",
+        "frage2": "Unsere Betriebsfeier ist dieses Jahr an einem Freitag. Was würdest du dort gern machen?"
+      },
+      {
+        "nr": 6,
+        "thema": "Arbeitszeiten und Wohnen",
+        "offiziell": false,
+        "frage1": "Meine Frühschicht beginnt um sechs Uhr. Welche Arbeitszeiten passen am besten zu dir?",
+        "frage2": "Ich möchte näher am Zentrum wohnen. Was gefällt dir an deinem Wohnviertel?"
+      },
+      {
+        "nr": 7,
+        "thema": "Teamausflug und Freizeit",
+        "offiziell": false,
+        "frage1": "Ich wünsche mir einen gemeinsamen Ausflug mit dem Team. Wohin würdest du gern fahren?",
+        "frage2": "Am Wochenende probiere ich gern neue Rezepte aus. Was machst du zum Entspannen?"
+      },
+      {
+        "nr": 8,
+        "thema": "Kantine und Urlaub",
+        "offiziell": false,
+        "frage1": "In unserer Kantine gibt es jetzt vegetarische Gerichte. Was isst du mittags gern?",
+        "frage2": "Ich bleibe dieses Jahr im Urlaub zu Hause. Wie erholst du dich am besten?"
+      },
+      {
+        "nr": 9,
+        "thema": "Weiterbildung und Arbeitsweg",
+        "offiziell": false,
+        "frage1": "Ich lerne lieber gemeinsam mit anderen als allein. Wie lernst du am besten?",
+        "frage2": "Mein Bus ist morgens oft sehr voll. Wie lange brauchst du morgens zur Arbeit?"
+      },
+      {
+        "nr": 10,
+        "thema": "Kinderbetreuung und Arbeitszeiten",
+        "offiziell": false,
+        "frage1": "Die Kita meiner Tochter schließt heute früher. Wer könnte bei dir spontan helfen?",
+        "frage2": "Ich würde gern an vier Tagen länger arbeiten. Wie würdest du deine Arbeitswoche gestalten?"
+      },
+      {
+        "nr": 11,
+        "thema": "Wohnen und Sport",
+        "offiziell": false,
+        "frage1": "In meinem Viertel gibt es kaum Grünflächen. Was brauchst du in deiner Nähe?",
+        "frage2": "Ich suche jemanden zum gemeinsamen Joggen. Trainierst du lieber allein oder mit anderen?"
+      },
+      {
+        "nr": 12,
+        "thema": "Kollegium und Wochenende",
+        "offiziell": false,
+        "frage1": "Bei uns sitzen neue Kollegen anfangs oft allein. Wie lernst du neue Kollegen kennen?",
+        "frage2": "Für Samstag ist Regen angekündigt. Was unternimmst du gern bei schlechtem Wetter?"
+      }
+    ],
+    "beispiele": [
+      {
+        "titel": "Beispiel · Arbeitszeiten und Wochenende",
+        "aufgabe": 1,
+        "dialog": [
+          [
+            "B",
+            "Ich hätte gern flexible Arbeitszeiten. Wann musst du morgens anfangen? Die Frühschicht beginnt um sieben, deshalb klingelt mein Wecker früh."
+          ],
+          [
+            "A",
+            "*Bei mir ist es so: Ich fange meistens um halb acht an.* Dafür habe ich nachmittags früh frei und kann meine Tochter abholen."
+          ],
+          [
+            "B",
+            "*Das kann ich gut verstehen.* Ich habe keine Kinder, aber morgens brauche ich einfach etwas länger. Könntest du deinen Arbeitsbeginn bei Bedarf verschieben?"
+          ],
+          [
+            "A",
+            "Manchmal schon, wenn ich vorher mit meiner Kollegin tausche. Letzten Dienstag hatte ich einen Termin beim Zahnarzt, und sie hat die erste Stunde übernommen."
+          ],
+          [
+            "B",
+            "*Das kenne ich auch.* Wir helfen uns ebenfalls, nur spontan ist es schwierig. Eine feste Kernzeit wäre praktisch, solange morgens genug Leute da sind."
+          ],
+          [
+            "A",
+            "Stimmt, ganz ohne Absprachen geht es nicht. *Auf meiner Karte geht es um das Wochenende.* Hast du Pläne für das Wochenende, guckst du Fußball?"
+          ],
+          [
+            "B",
+            "Eigentlich wollte ich am Samstag mit meinem Bruder ins Stadion. Leider haben wir keine Karten bekommen. Jetzt überlegen wir, das Spiel bei ihm anzusehen."
+          ],
+          [
+            "A",
+            "*Was würdest du lieber machen?* Zu Hause ist es bestimmt gemütlicher, aber im Stadion ist die Stimmung natürlich ganz anders. Ich war erst einmal dort."
+          ],
+          [
+            "B",
+            "Am liebsten wäre ich im Stadion dabei. Aber mein Bruder kocht hervorragend, deshalb freue ich mich trotzdem auf den Fernsehabend. Interessierst du dich überhaupt für Fußball?"
+          ],
+          [
+            "A",
+            "Nicht besonders, ehrlich gesagt. Meine Tochter spielt aber im Verein, und bei ihren Spielen schaue ich gern zu. Am Sonntag hat sie wieder ein Spiel."
+          ],
+          [
+            "B",
+            "Ach schön, dann bist du ja doch regelmäßig auf dem Fußballplatz! Spielt sie schon lange, oder hat sie erst vor Kurzem damit angefangen?"
+          ],
+          [
+            "A",
+            "Seit einem halben Jahr. Sie hat dort schnell Freundinnen gefunden. Danach gehen wir meistens noch zusammen auf den Spielplatz, wenn das Wetter mitmacht."
+          ],
+          [
+            "B",
+            "*Das klingt nach einem guten Plan.* Dann wünsche ich ihr viel Erfolg! Ich erzähle dir am Montag, ob sich unser Fernsehabend gelohnt hat."
+          ],
+          [
+            "A",
+            "Mach das, ich bin gespannt. Und wenn ihr doch noch Karten bekommt, zieht euch warm an. Beim letzten Spiel habe ich ziemlich gefroren."
+          ]
+        ]
+      },
+      {
+        "titel": "Beispiel · Arbeitsweg und Mittagspause",
+        "aufgabe": 2,
+        "dialog": [
+          [
+            "B",
+            "Ich fahre neuerdings mit dem Rad zur Arbeit. Wie kommst du hierher? Heute war ich nach zwanzig Minuten da und richtig wach."
+          ],
+          [
+            "A",
+            "Ich nehme meistens die Straßenbahn. Von meiner Wohnung aus muss ich nicht umsteigen. Nur die letzten zehn Minuten gehe ich zu Fuß bis hierher."
+          ],
+          [
+            "B",
+            "*Und wie gefällt dir das?* Ich fand die volle Bahn früher ziemlich anstrengend. Auf dem Rad kann ich wenigstens mein eigenes Tempo bestimmen."
+          ],
+          [
+            "A",
+            "*Bei mir ist das ein bisschen anders.* Ich fahre gegen die Hauptverkehrsrichtung und bekomme oft einen Sitzplatz. Dann lese ich unterwegs ein paar Seiten."
+          ],
+          [
+            "B",
+            "Das klingt angenehm. Meine Strecke führt jetzt durch den Park. Seit ich den Weg entdeckt habe, fahre ich viel lieber. Bei Regen werde ich aber nass."
+          ],
+          [
+            "A",
+            "Hast du hier einen Platz für deine nassen Sachen? Neben dem Eingang ist ein Trockenraum. Den könntest du nutzen."
+          ],
+          [
+            "B",
+            "*Danke für den Tipp!* Den hatte ich noch gar nicht entdeckt. Bisher hänge ich meine Jacke über den Stuhl. Das ist nicht ideal."
+          ],
+          [
+            "A",
+            "*Ich habe noch eine andere Frage: Wo isst du in der Pause?* Ich bringe mein Mittagessen meistens mit und suche mir draußen einen ruhigen Platz."
+          ],
+          [
+            "B",
+            "Ich gehe oft in die Kantine, weil ich abends selten vorkoche. Gestern gab es eine leckere Suppe. Isst du dein mitgebrachtes Essen dann kalt?"
+          ],
+          [
+            "A",
+            "Meistens sind es Salate oder belegte Brote. Wenn vom Abendessen etwas übrig bleibt, wärme ich es auf. Die Mikrowelle steht in unserer kleinen Küche."
+          ],
+          [
+            "B",
+            "*Wie machst du das genau?* Bereitest du die Salate morgens vor? Dafür hätte ich vor der Fahrt bestimmt keine Geduld, besonders bei der Frühschicht."
+          ],
+          [
+            "A",
+            "Nein, ich schneide abends etwas mehr Gemüse und packe es gleich ein. Das dauert kaum länger. Nur das Dressing gebe ich erst mittags dazu."
+          ],
+          [
+            "B",
+            "Das probiere ich aus. Morgen könnte ich Nudelsalat mitbringen. Hast du Lust, zusammen draußen zu essen? Für morgen ist zum Glück gutes Wetter angekündigt."
+          ],
+          [
+            "A",
+            "Gern, ich mache gegen halb eins Pause. Wir könnten die Bank hinter dem Gebäude nehmen. Dort ist es ruhiger als direkt am Eingang."
+          ]
+        ]
+      },
+      {
+        "titel": "Beispiel · Homeoffice und Betriebsfeier",
+        "aufgabe": 5,
+        "dialog": [
+          [
+            "B",
+            "Zu Hause kann ich mich oft besser konzentrieren. Wie findest du Homeoffice? Bei Berichten hilft mir die Ruhe, weil niemand vorbeikommt."
+          ],
+          [
+            "A",
+            "Für solche Aufgaben finde ich es gut. Bei neuen Projekten bin ich lieber hier, weil sich Fragen im direkten Gespräch schneller klären lassen."
+          ],
+          [
+            "B",
+            "*Da bin ich ganz deiner Meinung.* Als ich neu war, hätte ich nicht allein zu Hause arbeiten wollen. Wie oft bist du hier?"
+          ],
+          [
+            "A",
+            "Meistens vier Tage. Mittwochs arbeite ich zu Hause und spare mir den langen Arbeitsweg. Allerdings fehlt mir dann manchmal der Austausch in der Pause."
+          ],
+          [
+            "B",
+            "*Das kenne ich auch.* Ich telefoniere mittags gelegentlich mit einer Kollegin. Zufällige Treffen in der Küche fehlen mir trotzdem."
+          ],
+          [
+            "A",
+            "Vielleicht könnten wir unsere Bürotage besser abstimmen. *Auf meiner Karte geht es um unsere Betriebsfeier.* Sie ist dieses Jahr an einem Freitag. Was würdest du dort gern machen?"
+          ],
+          [
+            "B",
+            "Ein gemeinsames Essen wäre schön, aber bitte nicht wieder so spät. Letztes Jahr war ich schon müde, bevor es überhaupt etwas zu essen gab."
+          ],
+          [
+            "A",
+            "Ja, das ging mir genauso. Ich könnte mir zuerst einen kleinen Spaziergang und danach ein Buffet vorstellen. Dann kann jeder selbst entscheiden, wann er isst."
+          ],
+          [
+            "B",
+            "*Das klingt nach einem guten Plan.* Beim Spaziergang kommt man auch mit Leuten aus anderen Abteilungen ins Gespräch. Würdest du zusätzlich Musik oder Spiele organisieren?"
+          ],
+          [
+            "A",
+            "Musik gern, aber nicht zu laut. *Mir ist wichtig, dass wir uns noch unterhalten können.* Bei Spielen sollten alle selbst entscheiden dürfen, ob sie mitmachen."
+          ],
+          [
+            "B",
+            "Unbedingt. Vor der ganzen Gruppe etwas vorzuführen wäre mir unangenehm. Ein freiwilliges Quiz an den Tischen fände ich dagegen lustig. Welche Themen würdest du nehmen?"
+          ],
+          [
+            "A",
+            "Vielleicht Fragen über unsere Stadt oder über Musik. Berufliche Themen haben wir während der Woche schon genug. Wir könnten auch Bilder zeigen."
+          ],
+          [
+            "B",
+            "Schöne Idee! Ich habe noch Fotos vom letzten Teamausflug. Einige davon würden gut passen. Soll ich beim nächsten Treffen fragen, wer uns unterstützen möchte?"
+          ],
+          [
+            "A",
+            "Gern, dann bringe ich ein paar Quizfragen mit. Wir sammeln Ideen und schauen, was den anderen gefällt. Das wird bestimmt ein netter Abend."
+          ]
+        ]
+      }
+    ],
+    "fehler": [
+      [
+        "Ich fahre mit dem Bus, weil mein Auto ist kaputt.",
+        "Ich fahre mit dem Bus, weil mein Auto kaputt ist.",
+        "Im Nebensatz mit „weil“ steht das konjugierte Verb am Ende."
+      ],
+      [
+        "Obwohl ich bin müde, gehe ich schwimmen.",
+        "Obwohl ich müde bin, gehe ich schwimmen.",
+        "Im Nebensatz mit „obwohl“ steht das konjugierte Verb am Ende."
+      ],
+      [
+        "Wie kommst du zur Arbeit? Fahren Sie mit dem Bus?",
+        "Wie kommst du zur Arbeit? Fährst du mit dem Bus?",
+        "Bleib bei derselben Anrede; auch durchgängiges Siezen ist möglich."
+      ],
+      [
+        "Ich bin einverstanden mit dir: Radfahren macht Spaß.",
+        "Da bin ich deiner Meinung: Radfahren macht Spaß.",
+        "Bei einer gemeinsamen Meinung ist „deiner Meinung sein“ natürlicher; „mit etwas einverstanden sein“ passt zu einem Vorschlag."
+      ],
+      [
+        "Machst du Sport? – Ja.",
+        "Machst du Sport? – Ja, ich schwimme zweimal pro Woche. Und du?",
+        "Eine reine Ja-Antwort hält das Gespräch nicht in Gang; ergänze eine Einzelheit und eine Gegenfrage."
+      ],
+      [
+        "Ich freue mich auf dem Wochenende.",
+        "Ich freue mich auf das Wochenende.",
+        "„Sich auf etwas freuen“ steht mit Akkusativ."
+      ],
+      [
+        "Am Samstag ich besuche meine Schwester.",
+        "Am Samstag besuche ich meine Schwester.",
+        "Im Aussagesatz steht das konjugierte Verb an zweiter Position."
+      ],
+      [
+        "Ich stehe um sechs auf und ich anrufe meine Mutter.",
+        "Ich stehe um sechs auf und rufe meine Mutter an.",
+        "„Anrufen“ ist trennbar: Im Hauptsatz steht „an“ am Ende."
+      ]
+    ]
+  },
+  "teil3": {
+    "redemittel": [
+      {
+        "titel": "Das Problem zusammenfassen",
+        "hinweis": "Benenne das Problem und kläre, was zuerst passieren muss.",
+        "phrasen": [
+          {
+            "de": "Wir müssen eine Lösung finden, weil …",
+            "en": "We need to find a solution because …",
+            "tr": "Bir çözüm bulmamız gerekiyor, çünkü …",
+            "sq": "Duhet të gjejmë një zgjidhje, sepse …",
+            "uk": "Нам потрібно знайти рішення, тому що …",
+            "ar": "علينا إيجاد حل، لأن …",
+            "fa": "باید راه‌حلی پیدا کنیم، چون …"
+          },
+          {
+            "de": "Das dringendste Problem ist …",
+            "en": "The most urgent problem is …",
+            "tr": "En acil sorun şu: …",
+            "sq": "Problemi më urgjent është …",
+            "uk": "Найнагальніша проблема — це …",
+            "ar": "المشكلة الأكثر إلحاحا هي …",
+            "fa": "فوری‌ترین مشکل … است."
+          },
+          {
+            "de": "Lass uns zuerst klären, was passiert ist.",
+            "en": "Let's first clarify what happened.",
+            "tr": "Önce ne olduğunu netleştirelim.",
+            "sq": "Le të sqarojmë fillimisht çfarë ka ndodhur.",
+            "uk": "Давай спочатку з’ясуємо, що сталося.",
+            "ar": "دعنا نوضح أولا ما حدث.",
+            "fa": "بیا اول روشن کنیم چه اتفاقی افتاده است."
+          },
+          {
+            "de": "Wir sollten jetzt Schritt für Schritt vorgehen.",
+            "en": "We should take this step by step now.",
+            "tr": "Şimdi adım adım ilerlemeliyiz.",
+            "sq": "Tani duhet të veprojmë hap pas hapi.",
+            "uk": "Зараз нам варто діяти крок за кроком.",
+            "ar": "ينبغي أن نتصرف الآن خطوة بخطوة.",
+            "fa": "الان بهتر است قدم‌به‌قدم پیش برویم."
+          }
+        ]
+      },
+      {
+        "titel": "Einen Vorschlag machen",
+        "hinweis": "Schlag eine konkrete Maßnahme vor und erkläre ihren Nutzen.",
+        "phrasen": [
+          {
+            "de": "Ich schlage vor, dass wir …",
+            "en": "I suggest that we …",
+            "tr": "Önerim şu: …",
+            "sq": "Propozoj që ne …",
+            "uk": "Я пропоную, щоб ми …",
+            "ar": "أقترح أن نقوم بـ …",
+            "fa": "پیشنهاد می‌کنم که ما …"
+          },
+          {
+            "de": "Wie wäre es, wenn wir …?",
+            "en": "How about we …?",
+            "tr": "Şöyle yapsak nasıl olur: …?",
+            "sq": "Si do të ishte sikur ne …?",
+            "uk": "Як щодо того, щоб ми …?",
+            "ar": "ما رأيك لو قمنا بـ …؟",
+            "fa": "چطور است اگر ما …؟"
+          },
+          {
+            "de": "Wir könnten zunächst …",
+            "en": "We could start by …",
+            "tr": "İlk olarak şöyle yapabiliriz: …",
+            "sq": "Fillimisht mund të …",
+            "uk": "Для початку ми могли б …",
+            "ar": "يمكننا في البداية أن …",
+            "fa": "می‌توانیم ابتدا …"
+          },
+          {
+            "de": "Wäre es möglich, …?",
+            "en": "Would it be possible to …?",
+            "tr": "Şu mümkün olur mu: …?",
+            "sq": "A do të ishte e mundur të …?",
+            "uk": "Чи можна було б …?",
+            "ar": "هل من الممكن أن …؟",
+            "fa": "آیا امکان دارد …؟"
+          }
+        ]
+      },
+      {
+        "titel": "Begründet zustimmen",
+        "hinweis": "Zeig, welchen Vorteil du im Vorschlag deines Gegenübers siehst.",
+        "phrasen": [
+          {
+            "de": "Das halte ich für sinnvoll.",
+            "en": "I think that makes sense.",
+            "tr": "Bunu mantıklı buluyorum.",
+            "sq": "Këtë e shoh si të arsyeshme.",
+            "uk": "Вважаю це доцільним.",
+            "ar": "أرى أن هذا مناسب.",
+            "fa": "به نظرم این کار منطقی است."
+          },
+          {
+            "de": "Damit bin ich einverstanden.",
+            "en": "I agree with that.",
+            "tr": "Buna katılıyorum.",
+            "sq": "Me këtë jam dakord.",
+            "uk": "Із цим я погоджуюся.",
+            "ar": "أنا موافق على ذلك.",
+            "fa": "با این موافقم."
+          },
+          {
+            "de": "Das hätte den Vorteil, dass …",
+            "en": "That would have the advantage that …",
+            "tr": "Bunun avantajı şu olurdu: …",
+            "sq": "Kjo do të kishte përparësinë që …",
+            "uk": "Перевагою було б те, що …",
+            "ar": "ستكون ميزة ذلك أن …",
+            "fa": "مزیتش این خواهد بود که …"
+          },
+          {
+            "de": "Dein Vorschlag lässt sich schnell umsetzen.",
+            "en": "Your suggestion can be implemented quickly.",
+            "tr": "Önerin hızlıca uygulanabilir.",
+            "sq": "Propozimi yt mund të zbatohet shpejt.",
+            "uk": "Твою пропозицію можна швидко втілити.",
+            "ar": "يمكن تنفيذ اقتراحك بسرعة.",
+            "fa": "پیشنهادت را می‌توان سریع اجرا کرد."
+          }
+        ]
+      },
+      {
+        "titel": "Bedenken äußern und höflich widersprechen",
+        "hinweis": "Nenne einen konkreten Einwand und bleib dabei respektvoll.",
+        "phrasen": [
+          {
+            "de": "Ich verstehe deinen Vorschlag, aber …",
+            "en": "I understand your suggestion, but …",
+            "tr": "Önerini anlıyorum, ama …",
+            "sq": "E kuptoj propozimin tënd, por …",
+            "uk": "Я розумію твою пропозицію, але …",
+            "ar": "أتفهم اقتراحك، لكن …",
+            "fa": "پیشنهادت را می‌فهمم، اما …"
+          },
+          {
+            "de": "Ich bin nicht sicher, ob …",
+            "en": "I'm not sure whether …",
+            "tr": "Şu konuda emin değilim: …",
+            "sq": "Nuk jam i sigurt nëse …",
+            "uk": "Я не впевнений / не впевнена, чи …",
+            "ar": "لست متأكدا مما إذا كان …",
+            "fa": "مطمئن نیستم که آیا …"
+          },
+          {
+            "de": "Dabei sollten wir bedenken, dass …",
+            "en": "We should bear in mind that …",
+            "tr": "Bu noktada şunu göz önünde bulundurmalıyız: …",
+            "sq": "Duhet të kemi parasysh se …",
+            "uk": "При цьому варто врахувати, що …",
+            "ar": "ينبغي أن نضع في اعتبارنا أن …",
+            "fa": "باید در نظر داشته باشیم که …"
+          },
+          {
+            "de": "Das könnte schwierig werden, weil …",
+            "en": "That could be difficult because …",
+            "tr": "Bu zor olabilir, çünkü …",
+            "sq": "Kjo mund të jetë e vështirë, sepse …",
+            "uk": "Це може бути складно, тому що …",
+            "ar": "قد يكون ذلك صعبا، لأن …",
+            "fa": "این ممکن است دشوار شود، چون …"
+          }
+        ]
+      },
+      {
+        "titel": "Eine Alternative oder einen Kompromiss anbieten",
+        "hinweis": "Verbinde deinen Einwand mit einem umsetzbaren Gegenvorschlag.",
+        "phrasen": [
+          {
+            "de": "Stattdessen könnten wir …",
+            "en": "Instead, we could …",
+            "tr": "Bunun yerine şöyle yapabiliriz: …",
+            "sq": "Në vend të kësaj mund të …",
+            "uk": "Натомість ми могли б …",
+            "ar": "بدلا من ذلك يمكننا أن …",
+            "fa": "به جای آن می‌توانیم …"
+          },
+          {
+            "de": "Vielleicht finden wir einen Mittelweg.",
+            "en": "Perhaps we can find a compromise.",
+            "tr": "Belki bir orta yol bulabiliriz.",
+            "sq": "Ndoshta mund të gjejmë një rrugë të mesme.",
+            "uk": "Можливо, ми знайдемо компроміс.",
+            "ar": "ربما نجد حلا وسطا.",
+            "fa": "شاید بتوانیم راه میانه‌ای پیدا کنیم."
+          },
+          {
+            "de": "Dann machen wir zuerst … und danach …",
+            "en": "Then we'll do … first and … afterwards.",
+            "tr": "O zaman önce … yaparız, ardından …",
+            "sq": "Atëherë bëjmë fillimisht … dhe pastaj …",
+            "uk": "Тоді спочатку зробимо …, а потім …",
+            "ar": "إذن نقوم أولا بـ … وبعد ذلك بـ …",
+            "fa": "پس اول … را انجام می‌دهیم و بعد …"
+          },
+          {
+            "de": "Falls das nicht klappt, …",
+            "en": "If that doesn't work, …",
+            "tr": "Bu işe yaramazsa …",
+            "sq": "Nëse kjo nuk funksionon, …",
+            "uk": "Якщо це не спрацює, …",
+            "ar": "إذا لم ينجح ذلك، …",
+            "fa": "اگر این کار جواب نداد، …"
+          }
+        ]
+      },
+      {
+        "titel": "Nachfragen und klären",
+        "hinweis": "Kläre offene Fragen, bevor ihr eine Entscheidung trefft.",
+        "phrasen": [
+          {
+            "de": "Habe ich dich richtig verstanden: …?",
+            "en": "Have I understood you correctly: …?",
+            "tr": "Seni doğru mu anladım: …?",
+            "sq": "A të kuptova drejt: …?",
+            "uk": "Чи правильно я тебе зрозумів / зрозуміла: …?",
+            "ar": "هل فهمتك بشكل صحيح: …؟",
+            "fa": "آیا درست متوجه شدم: …؟"
+          },
+          {
+            "de": "Wer müsste darüber informiert werden?",
+            "en": "Who would need to be informed about this?",
+            "tr": "Bu konuda kime bilgi vermek gerekir?",
+            "sq": "Kush duhet të informohet për këtë?",
+            "uk": "Кого потрібно було б про це повідомити?",
+            "ar": "من ينبغي إبلاغه بهذا الأمر؟",
+            "fa": "چه کسی باید از این موضوع مطلع شود؟"
+          },
+          {
+            "de": "Bis wann brauchen wir eine Antwort?",
+            "en": "By when do we need an answer?",
+            "tr": "Ne zamana kadar yanıt almamız gerekiyor?",
+            "sq": "Deri kur na duhet një përgjigje?",
+            "uk": "До якого часу нам потрібна відповідь?",
+            "ar": "متى نحتاج إلى إجابة كحد أقصى؟",
+            "fa": "تا چه زمانی به پاسخ نیاز داریم؟"
+          },
+          {
+            "de": "Was machen wir, wenn …?",
+            "en": "What will we do if …?",
+            "tr": "Şu durumda ne yaparız: …?",
+            "sq": "Çfarë bëjmë nëse …?",
+            "uk": "Що робитимемо, якщо …?",
+            "ar": "ماذا نفعل إذا …؟",
+            "fa": "چه کار کنیم اگر …؟"
+          }
+        ]
+      },
+      {
+        "titel": "Aufgaben und Fristen verteilen",
+        "hinweis": "Vereinbart ausdrücklich, wer welche Aufgabe bis wann übernimmt.",
+        "phrasen": [
+          {
+            "de": "Ich kümmere mich um …",
+            "en": "I'll take care of …",
+            "tr": "Şu işle ben ilgilenirim: …",
+            "sq": "Unë merrem me …",
+            "uk": "Я подбаю про …",
+            "ar": "سأتولى أمر …",
+            "fa": "من به … رسیدگی می‌کنم."
+          },
+          {
+            "de": "Kannst du bis … die … informieren?",
+            "en": "Can you inform the … by …?",
+            "tr": "…'e kadar …'e haber verebilir misin?",
+            "sq": "A mund të informosh … deri në …?",
+            "uk": "Можеш повідомити … до …?",
+            "ar": "هل يمكنك حتى … إبلاغ …؟",
+            "fa": "می‌توانی تا … به … اطلاع بدهی؟"
+          },
+          {
+            "de": "Ich übernehme das Telefonat.",
+            "en": "I'll handle the phone call.",
+            "tr": "Telefon görüşmesini ben üstlenirim.",
+            "sq": "Unë e marr përsipër telefonatën.",
+            "uk": "Я візьму на себе телефонну розмову.",
+            "ar": "سأتولى المكالمة الهاتفية.",
+            "fa": "من تماس تلفنی را انجام می‌دهم."
+          },
+          {
+            "de": "Wir sprechen uns um … noch einmal.",
+            "en": "We'll speak again at …",
+            "tr": "… saatinde tekrar konuşalım.",
+            "sq": "Flasim përsëri në orën …",
+            "uk": "Поговорімо ще раз о …",
+            "ar": "سنتحدث مرة أخرى في الساعة …",
+            "fa": "ساعت … دوباره صحبت می‌کنیم."
+          }
+        ]
+      },
+      {
+        "titel": "Langfristig verbessern",
+        "hinweis": "Überlegt, wie ihr ähnliche Probleme künftig verhindern könnt.",
+        "phrasen": [
+          {
+            "de": "Langfristig sollten wir …",
+            "en": "In the long term, we should …",
+            "tr": "Uzun vadede şunu yapmalıyız: …",
+            "sq": "Në plan afatgjatë duhet të …",
+            "uk": "У довгостроковій перспективі нам варто …",
+            "ar": "على المدى الطويل ينبغي أن …",
+            "fa": "در بلندمدت بهتر است …"
+          },
+          {
+            "de": "Damit das nicht wieder passiert, …",
+            "en": "To prevent this from happening again, …",
+            "tr": "Bunun tekrar yaşanmaması için …",
+            "sq": "Që kjo të mos ndodhë përsëri, …",
+            "uk": "Щоб це не повторилося, …",
+            "ar": "حتى لا يتكرر ذلك، …",
+            "fa": "برای اینکه این اتفاق تکرار نشود، …"
+          },
+          {
+            "de": "Wir sollten regelmäßig prüfen, ob …",
+            "en": "We should regularly check whether …",
+            "tr": "Şunu düzenli olarak kontrol etmeliyiz: …",
+            "sq": "Duhet të kontrollojmë rregullisht nëse …",
+            "uk": "Нам варто регулярно перевіряти, чи …",
+            "ar": "ينبغي أن نتحقق بانتظام مما إذا كان …",
+            "fa": "باید مرتب بررسی کنیم که آیا …"
+          },
+          {
+            "de": "Eine kurze Checkliste könnte uns helfen.",
+            "en": "A short checklist could help us.",
+            "tr": "Kısa bir kontrol listesi bize yardımcı olabilir.",
+            "sq": "Një listë e shkurtër kontrolli mund të na ndihmojë.",
+            "uk": "Нам міг би допомогти короткий контрольний список.",
+            "ar": "قد تساعدنا قائمة تحقق قصيرة.",
+            "fa": "یک فهرست کوتاه برای کنترل کارها می‌تواند به ما کمک کند."
+          }
+        ]
+      },
+      {
+        "titel": "Das Ergebnis zusammenfassen",
+        "hinweis": "Fasse eure Vereinbarung zusammen und sichere die Zustimmung.",
+        "phrasen": [
+          {
+            "de": "Dann halten wir fest: …",
+            "en": "Then let's note our agreement: …",
+            "tr": "O zaman şöyle kararlaştıralım: …",
+            "sq": "Atëherë le ta përmbledhim marrëveshjen: …",
+            "uk": "Тоді зафіксуймо нашу домовленість: …",
+            "ar": "إذن لنسجل ما اتفقنا عليه: …",
+            "fa": "پس توافقمان را این‌طور ثبت کنیم: …"
+          },
+          {
+            "de": "Du übernimmst …, und ich kümmere mich um …",
+            "en": "You'll handle …, and I'll take care of …",
+            "tr": "… işini sen üstleniyorsun, … işiyle de ben ilgileniyorum.",
+            "sq": "Ti merr përsipër …, ndërsa unë merrem me …",
+            "uk": "Ти береш на себе …, а я подбаю про …",
+            "ar": "أنت تتولى …، وأنا أهتم بـ …",
+            "fa": "تو … را به عهده می‌گیری و من به … رسیدگی می‌کنم."
+          },
+          {
+            "de": "Sind wir uns einig?",
+            "en": "Are we agreed?",
+            "tr": "Anlaştık mı?",
+            "sq": "A jemi dakord?",
+            "uk": "Ми домовилися?",
+            "ar": "هل اتفقنا؟",
+            "fa": "توافق داریم؟"
+          },
+          {
+            "de": "Gut, dann machen wir es so.",
+            "en": "Good, then that's what we'll do.",
+            "tr": "Tamam, o zaman böyle yapalım.",
+            "sq": "Mirë, atëherë veprojmë kështu.",
+            "uk": "Добре, тоді так і зробимо.",
+            "ar": "حسنا، إذن سنفعل ذلك.",
+            "fa": "خوب، پس همین کار را می‌کنیم."
+          }
+        ]
+      }
+    ],
+    "aufgaben": [
+      {
+        "nr": 1,
+        "kurz": "Shampoo im Friseursalon",
+        "offiziell": true,
+        "situation": "Sie arbeiten in einem Friseursalon und verwenden dort seit einiger Zeit ein neues Shampoo. Es haben sich aber schon drei Kundinnen über allergische Reaktionen beschwert.",
+        "aufgabe": "Überlegen Sie zusammen mit Ihrer Gesprächspartnerin oder Ihrem Gesprächspartner, wie Sie in dieser Situation angemessen reagieren.",
+        "stichpunkte": [
+          "Shampoo: was tun?",
+          "Kundinnen: wie kontaktieren? was anbieten?",
+          "Lieferanten: wie kontaktieren? was fordern?",
+          "langfristig: welches Shampoo? welcher Lieferant?",
+          "…?"
+        ],
+        "wortschatz": [
+          {
+            "de": "die allergische Reaktion",
+            "en": "allergic reaction",
+            "tr": "alerjik reaksiyon",
+            "sq": "reaksioni alergjik",
+            "uk": "алергічна реакція",
+            "ar": "رد الفعل التحسسي",
+            "fa": "واکنش آلرژیک"
+          },
+          {
+            "de": "die Beschwerde",
+            "en": "complaint",
+            "tr": "şikâyet",
+            "sq": "ankesa",
+            "uk": "скарга",
+            "ar": "الشكوى",
+            "fa": "شکایت"
+          },
+          {
+            "de": "die Rückerstattung",
+            "en": "refund",
+            "tr": "para iadesi",
+            "sq": "rimbursimi",
+            "uk": "повернення коштів",
+            "ar": "استرداد المبلغ",
+            "fa": "بازپرداخت"
+          },
+          {
+            "de": "Produkte nicht mehr verwenden",
+            "en": "to stop using products",
+            "tr": "ürünleri artık kullanmamak",
+            "sq": "të heqësh produktet nga përdorimi",
+            "uk": "вилучати продукти з використання",
+            "ar": "إيقاف استخدام المنتجات",
+            "fa": "محصولات را از چرخهٔ مصرف خارج کردن"
+          },
+          {
+            "de": "den Lieferanten kontaktieren",
+            "en": "to contact the supplier",
+            "tr": "tedarikçiyle iletişime geçmek",
+            "sq": "të kontaktosh furnizuesin",
+            "uk": "зв’язуватися з постачальником",
+            "ar": "التواصل مع المورد",
+            "fa": "با تأمین‌کننده تماس گرفتن"
+          }
+        ]
+      },
+      {
+        "nr": 2,
+        "kurz": "Beschwerde im Pflegeheim",
+        "offiziell": false,
+        "situation": "Sie arbeiten in einem Pflegeheim. Mehrere Angehörige haben sich beschwert, weil persönliche Kleidungsstücke der Bewohnerinnen und Bewohner nach der Wäsche fehlen.",
+        "aufgabe": "Überlegen Sie zusammen mit Ihrer Gesprächspartnerin oder Ihrem Gesprächspartner, wie Sie in dieser Situation angemessen reagieren.",
+        "stichpunkte": [
+          "Fehlende Kleidung: sofort suchen?",
+          "Bewohner und Angehörige: wie informieren?",
+          "Wäscherei und Leitung: wer klärt den Ablauf?",
+          "langfristig: Kennzeichnung? Kontrolle?",
+          "…?"
+        ],
+        "wortschatz": [
+          {
+            "de": "das Kleidungsstück",
+            "en": "item of clothing",
+            "tr": "giysi",
+            "sq": "veshja",
+            "uk": "предмет одягу",
+            "ar": "قطعة الملابس",
+            "fa": "تکهٔ لباس"
+          },
+          {
+            "de": "die Wäscherei",
+            "en": "laundry service",
+            "tr": "çamaşırhane",
+            "sq": "lavanderia",
+            "uk": "пральня",
+            "ar": "المغسلة",
+            "fa": "رخت‌شوی‌خانه"
+          },
+          {
+            "de": "die Kennzeichnung",
+            "en": "labelling",
+            "tr": "işaretleme",
+            "sq": "shënimi identifikues",
+            "uk": "маркування",
+            "ar": "وضع العلامات التعريفية",
+            "fa": "علامت‌گذاری"
+          },
+          {
+            "de": "die Angehörigen (Pl.)",
+            "en": "relatives",
+            "tr": "yakınlar",
+            "sq": "familjarët",
+            "uk": "родичі",
+            "ar": "الأقارب",
+            "fa": "بستگان"
+          },
+          {
+            "de": "vermisste Kleidung suchen",
+            "en": "to look for missing clothes",
+            "tr": "kaybolan giysileri aramak",
+            "sq": "të kërkosh rrobat e humbura",
+            "uk": "шукати зниклий одяг",
+            "ar": "البحث عن الملابس المفقودة",
+            "fa": "دنبال لباس‌های گم‌شده گشتن"
+          }
+        ]
+      },
+      {
+        "nr": 3,
+        "kurz": "Falsche Lieferung im Lager",
+        "offiziell": false,
+        "situation": "Sie arbeiten im Lager eines Möbelhandels. Statt der bestellten Bürostühle wurden andere Modelle geliefert. Die Kunden erwarten ihre Ware schon morgen.",
+        "aufgabe": "Überlegen Sie zusammen mit Ihrer Gesprächspartnerin oder Ihrem Gesprächspartner, wie Sie in dieser Situation angemessen reagieren.",
+        "stichpunkte": [
+          "Lieferung: sofort prüfen? getrennt lagern?",
+          "Kunden: wie informieren? Alternativen?",
+          "Lieferant: wer kontaktiert ihn? was fordern?",
+          "langfristig: Wareneingang kontrollieren?",
+          "…?"
+        ],
+        "wortschatz": [
+          {
+            "de": "die Falschlieferung",
+            "en": "incorrect delivery",
+            "tr": "yanlış teslimat",
+            "sq": "dërgesa e gabuar",
+            "uk": "помилкова поставка",
+            "ar": "التوريد الخاطئ",
+            "fa": "تحویل کالای اشتباه"
+          },
+          {
+            "de": "der Lieferschein",
+            "en": "delivery note",
+            "tr": "sevk irsaliyesi",
+            "sq": "fletëdorëzimi",
+            "uk": "товарна накладна",
+            "ar": "إشعار التسليم",
+            "fa": "برگهٔ تحویل کالا"
+          },
+          {
+            "de": "der Wareneingang",
+            "en": "goods receipt",
+            "tr": "mal kabulü",
+            "sq": "pranimi i mallrave",
+            "uk": "приймання товарів",
+            "ar": "استلام البضائع",
+            "fa": "دریافت کالا"
+          },
+          {
+            "de": "eine Ersatzlieferung anfordern",
+            "en": "to request a replacement delivery",
+            "tr": "yerine doğru ürünün gönderilmesini istemek",
+            "sq": "të kërkosh një dërgesë zëvendësuese",
+            "uk": "вимагати поставку на заміну",
+            "ar": "طلب شحنة بديلة",
+            "fa": "درخواست ارسال کالای جایگزین کردن"
+          },
+          {
+            "de": "die Ware getrennt lagern",
+            "en": "to store the goods separately",
+            "tr": "malı ayrı depolamak",
+            "sq": "të magazinosh mallin veçmas",
+            "uk": "зберігати товар окремо",
+            "ar": "تخزين البضاعة بشكل منفصل",
+            "fa": "کالا را جداگانه انبار کردن"
+          }
+        ]
+      },
+      {
+        "nr": 4,
+        "kurz": "Personalausfall im Restaurant",
+        "offiziell": false,
+        "situation": "Sie arbeiten in einem Restaurant. Für heute Abend sind alle Tische reserviert, aber zwei Servicekräfte haben sich kurzfristig krankgemeldet.",
+        "aufgabe": "Überlegen Sie zusammen mit Ihrer Gesprächspartnerin oder Ihrem Gesprächspartner, wie Sie in dieser Situation angemessen reagieren.",
+        "stichpunkte": [
+          "Service: sofort neu organisieren?",
+          "Gäste: Wartezeiten? Information?",
+          "Restaurantleitung: wen um Unterstützung bitten?",
+          "langfristig: Vertretungsplan?",
+          "…?"
+        ],
+        "wortschatz": [
+          {
+            "de": "der Personalausfall",
+            "en": "staff absence",
+            "tr": "personel eksikliği",
+            "sq": "mungesa e personelit",
+            "uk": "відсутність працівників",
+            "ar": "غياب الموظفين",
+            "fa": "غیبت کارکنان"
+          },
+          {
+            "de": "die Aushilfe",
+            "en": "temporary helper",
+            "tr": "geçici yardımcı personel",
+            "sq": "punonjësi ndihmës i përkohshëm",
+            "uk": "тимчасовий працівник",
+            "ar": "العامل المؤقت",
+            "fa": "نیروی کمکی موقت"
+          },
+          {
+            "de": "die Wartezeit",
+            "en": "waiting time",
+            "tr": "bekleme süresi",
+            "sq": "koha e pritjes",
+            "uk": "час очікування",
+            "ar": "مدة الانتظار",
+            "fa": "زمان انتظار"
+          },
+          {
+            "de": "den Dienstplan anpassen",
+            "en": "to adjust the duty roster",
+            "tr": "vardiya çizelgesini düzenlemek",
+            "sq": "të përshtatësh planin e turneve",
+            "uk": "коригувати графік змін",
+            "ar": "تعديل جدول المناوبات",
+            "fa": "برنامهٔ شیفت‌ها را تنظیم کردن"
+          },
+          {
+            "de": "Aufgaben neu verteilen",
+            "en": "to redistribute tasks",
+            "tr": "görevleri yeniden dağıtmak",
+            "sq": "të rishpërndash detyrat",
+            "uk": "перерозподіляти завдання",
+            "ar": "إعادة توزيع المهام",
+            "fa": "وظایف را دوباره تقسیم کردن"
+          }
+        ]
+      },
+      {
+        "nr": 5,
+        "kurz": "IT-Ausfall im Büro",
+        "offiziell": false,
+        "situation": "Sie arbeiten im Büro eines Versandunternehmens. Seit heute Morgen funktioniert das Programm für die Auftragsbearbeitung nicht mehr, und immer mehr Kunden rufen an.",
+        "aufgabe": "Überlegen Sie zusammen mit Ihrer Gesprächspartnerin oder Ihrem Gesprächspartner, wie Sie in dieser Situation angemessen reagieren.",
+        "stichpunkte": [
+          "Aufträge: vorläufig wie erfassen?",
+          "Kunden: was mitteilen?",
+          "IT und Leitung: wer meldet die Störung?",
+          "langfristig: Notfallablauf? Schulung?",
+          "…?"
+        ],
+        "wortschatz": [
+          {
+            "de": "die Störung",
+            "en": "malfunction",
+            "tr": "arıza",
+            "sq": "defekti",
+            "uk": "несправність",
+            "ar": "العطل",
+            "fa": "اختلال"
+          },
+          {
+            "de": "die Auftragsbearbeitung",
+            "en": "order processing",
+            "tr": "sipariş işleme",
+            "sq": "përpunimi i porosive",
+            "uk": "опрацювання замовлень",
+            "ar": "معالجة الطلبات",
+            "fa": "پردازش سفارش‌ها"
+          },
+          {
+            "de": "der Notfallablauf",
+            "en": "emergency procedure",
+            "tr": "acil durum işleyişi",
+            "sq": "procedura e emergjencës",
+            "uk": "порядок дій у надзвичайній ситуації",
+            "ar": "إجراءات الطوارئ",
+            "fa": "روال اضطراری"
+          },
+          {
+            "de": "einen Auftrag erfassen",
+            "en": "to record an order",
+            "tr": "siparişi kaydetmek",
+            "sq": "të regjistrosh një porosi",
+            "uk": "реєструвати замовлення",
+            "ar": "تسجيل طلب",
+            "fa": "سفارش را ثبت کردن"
+          },
+          {
+            "de": "eine Störung melden",
+            "en": "to report a malfunction",
+            "tr": "arıza bildirmek",
+            "sq": "të raportosh një defekt",
+            "uk": "повідомляти про несправність",
+            "ar": "الإبلاغ عن عطل",
+            "fa": "اختلال را گزارش کردن"
+          }
+        ]
+      },
+      {
+        "nr": 6,
+        "kurz": "Neue Kollegin in der Kita",
+        "offiziell": false,
+        "situation": "Sie arbeiten in einer Kita. Eine neue Kollegin kennt die Abholregeln noch nicht und hat gestern ein Kind beinahe einer nicht abholberechtigten Person übergeben.",
+        "aufgabe": "Überlegen Sie zusammen mit Ihrer Gesprächspartnerin oder Ihrem Gesprächspartner, wie Sie in dieser Situation angemessen reagieren.",
+        "stichpunkte": [
+          "Abholung: sofort wie absichern?",
+          "Eltern und neue Kollegin: was besprechen?",
+          "Kitaleitung: wer informiert sie?",
+          "langfristig: Einarbeitung? Checkliste?",
+          "…?"
+        ],
+        "wortschatz": [
+          {
+            "de": "die Abholberechtigung",
+            "en": "authorisation to collect a child",
+            "tr": "çocuğu teslim alma yetkisi",
+            "sq": "autorizimi për të marrë fëmijën",
+            "uk": "дозвіл забирати дитину",
+            "ar": "تفويض لاستلام الطفل",
+            "fa": "اجازهٔ تحویل گرفتن کودک"
+          },
+          {
+            "de": "die Einarbeitung",
+            "en": "induction into a job",
+            "tr": "işe alıştırma",
+            "sq": "orientimi në punë",
+            "uk": "введення в роботу",
+            "ar": "التدريب عند بدء العمل",
+            "fa": "آموزش اولیهٔ کار"
+          },
+          {
+            "de": "die Bezugsperson",
+            "en": "trusted caregiver",
+            "tr": "çocuğun güvendiği bakım veren kişi",
+            "sq": "personi i afërt që kujdeset për fëmijën",
+            "uk": "близька людина, яка піклується про дитину",
+            "ar": "الشخص المقرب المسؤول عن رعاية الطفل",
+            "fa": "فرد مورد اعتماد کودک برای مراقبت"
+          },
+          {
+            "de": "die Identität prüfen",
+            "en": "to check someone's identity",
+            "tr": "kimliğini kontrol etmek",
+            "sq": "të verifikosh identitetin",
+            "uk": "перевіряти особу",
+            "ar": "التحقق من الهوية",
+            "fa": "هویت را بررسی کردن"
+          },
+          {
+            "de": "eine Kollegin einarbeiten",
+            "en": "to train a new female colleague",
+            "tr": "yeni bir kadın meslektaşı işe alıştırmak",
+            "sq": "të orientosh një kolege të re në punë",
+            "uk": "вводити нову колегу в роботу",
+            "ar": "تدريب زميلة جديدة على العمل",
+            "fa": "به همکار زن تازه‌وارد آموزش کار دادن"
+          }
+        ]
+      },
+      {
+        "nr": 7,
+        "kurz": "Doppelt vergebener Kundentermin",
+        "offiziell": false,
+        "situation": "Sie arbeiten in einem Handwerksbetrieb. Für morgen früh wurden zwei Kunden gleichzeitig Termine zugesagt, aber nur ein Montageteam ist verfügbar.",
+        "aufgabe": "Überlegen Sie zusammen mit Ihrer Gesprächspartnerin oder Ihrem Gesprächspartner, wie Sie in dieser Situation angemessen reagieren.",
+        "stichpunkte": [
+          "Termine: Dringlichkeit prüfen?",
+          "Kunden: wen kontaktieren? Ersatztermin?",
+          "Einsatzleitung: wer stimmt den Plan ab?",
+          "langfristig: gemeinsame Terminübersicht?",
+          "…?"
+        ],
+        "wortschatz": [
+          {
+            "de": "die Terminüberschneidung",
+            "en": "scheduling conflict",
+            "tr": "randevu çakışması",
+            "sq": "mbivendosja e takimeve",
+            "uk": "накладання зустрічей у часі",
+            "ar": "تعارض المواعيد",
+            "fa": "تداخل زمانی قرارها"
+          },
+          {
+            "de": "die Dringlichkeit",
+            "en": "urgency",
+            "tr": "aciliyet",
+            "sq": "urgjenca",
+            "uk": "терміновість",
+            "ar": "درجة الاستعجال",
+            "fa": "فوریت"
+          },
+          {
+            "de": "der Ersatztermin",
+            "en": "alternative appointment",
+            "tr": "alternatif randevu",
+            "sq": "takimi zëvendësues",
+            "uk": "інша дата зустрічі",
+            "ar": "الموعد البديل",
+            "fa": "وقت جایگزین"
+          },
+          {
+            "de": "einen Termin verschieben",
+            "en": "to reschedule an appointment",
+            "tr": "randevuyu başka zamana almak",
+            "sq": "të shtysh një takim",
+            "uk": "переносити зустріч",
+            "ar": "تغيير موعد",
+            "fa": "زمان قرار را تغییر دادن"
+          },
+          {
+            "de": "den Einsatzplan abstimmen",
+            "en": "to coordinate the work schedule",
+            "tr": "görevlendirme planını koordine etmek",
+            "sq": "të bashkërendosh planin e punës",
+            "uk": "узгоджувати план виїздів",
+            "ar": "تنسيق خطة العمل",
+            "fa": "برنامهٔ مأموریت‌های کاری را هماهنگ کردن"
+          }
+        ]
+      },
+      {
+        "nr": 8,
+        "kurz": "Konflikt im Supermarkt",
+        "offiziell": false,
+        "situation": "Sie arbeiten in einem Supermarkt. Zwei Kollegen streiten während des Auffüllens der Regale immer wieder laut miteinander, und mehrere Kunden haben sich darüber beschwert.",
+        "aufgabe": "Überlegen Sie zusammen mit Ihrer Gesprächspartnerin oder Ihrem Gesprächspartner, wie Sie in dieser Situation angemessen reagieren.",
+        "stichpunkte": [
+          "Streit: sofort unterbrechen?",
+          "Kunden und Kollegen: wie ansprechen?",
+          "Marktleitung: wer holt Unterstützung?",
+          "langfristig: Aufgabenverteilung? Gesprächsregeln?",
+          "…?"
+        ],
+        "wortschatz": [
+          {
+            "de": "der Konflikt",
+            "en": "conflict",
+            "tr": "anlaşmazlık",
+            "sq": "konflikti",
+            "uk": "конфлікт",
+            "ar": "الخلاف",
+            "fa": "اختلاف"
+          },
+          {
+            "de": "die Aufgabenverteilung",
+            "en": "division of tasks",
+            "tr": "görev dağılımı",
+            "sq": "ndarja e detyrave",
+            "uk": "розподіл завдань",
+            "ar": "توزيع المهام",
+            "fa": "تقسیم وظایف"
+          },
+          {
+            "de": "die Gesprächsregel",
+            "en": "rule for discussion",
+            "tr": "konuşma kuralı",
+            "sq": "rregulli i bisedës",
+            "uk": "правило спілкування",
+            "ar": "قاعدة الحوار",
+            "fa": "قاعدهٔ گفت‌وگو"
+          },
+          {
+            "de": "einen Streit unterbrechen",
+            "en": "to interrupt an argument",
+            "tr": "tartışmayı durdurmak",
+            "sq": "të ndërpresësh një grindje",
+            "uk": "переривати сварку",
+            "ar": "إيقاف مشاجرة",
+            "fa": "بحث و دعوا را متوقف کردن"
+          },
+          {
+            "de": "eine Vereinbarung treffen",
+            "en": "to reach an agreement",
+            "tr": "anlaşmaya varmak",
+            "sq": "të arrish një marrëveshje",
+            "uk": "досягати домовленості",
+            "ar": "التوصل إلى اتفاق",
+            "fa": "به توافق رسیدن"
+          }
+        ]
+      },
+      {
+        "nr": 9,
+        "kurz": "Negative Bewertung des Hotels",
+        "offiziell": false,
+        "situation": "Sie arbeiten in einem Hotel. Ein Gast hat online eine negative Bewertung veröffentlicht, weil sein Zimmer bei der Ankunft noch schmutzig war.",
+        "aufgabe": "Überlegen Sie zusammen mit Ihrer Gesprächspartnerin oder Ihrem Gesprächspartner, wie Sie in dieser Situation angemessen reagieren.",
+        "stichpunkte": [
+          "Zimmerreinigung: sofort kontrollieren?",
+          "Gast: kontaktieren? Entgegenkommen?",
+          "Hauswirtschaft und Hotelleitung: wer klärt den Vorfall?",
+          "langfristig: Zimmerfreigabe? Qualitätskontrolle?",
+          "…?"
+        ],
+        "wortschatz": [
+          {
+            "de": "die Online-Bewertung",
+            "en": "online review",
+            "tr": "çevrim içi değerlendirme",
+            "sq": "vlerësimi në internet",
+            "uk": "відгук в інтернеті",
+            "ar": "التقييم عبر الإنترنت",
+            "fa": "نظر اینترنتی"
+          },
+          {
+            "de": "die Zimmerfreigabe",
+            "en": "approval of a room for occupancy",
+            "tr": "odanın kullanıma hazır olduğunun onaylanması",
+            "sq": "miratimi i dhomës si e gatshme për përdorim",
+            "uk": "підтвердження готовності номера до заселення",
+            "ar": "اعتماد جاهزية الغرفة للإشغال",
+            "fa": "تأیید آماده بودن اتاق برای پذیرش مهمان"
+          },
+          {
+            "de": "die Nachreinigung",
+            "en": "additional cleaning to correct deficiencies",
+            "tr": "eksikleri gidermek için yeniden temizlik",
+            "sq": "pastrimi shtesë për të korrigjuar mangësitë",
+            "uk": "повторне прибирання для усунення недоліків",
+            "ar": "إعادة التنظيف لمعالجة النواقص",
+            "fa": "نظافت مجدد برای رفع کاستی‌ها"
+          },
+          {
+            "de": "sich bei einem Gast entschuldigen",
+            "en": "to apologise to a guest",
+            "tr": "bir misafirden özür dilemek",
+            "sq": "t'i kërkosh falje një mysafiri",
+            "uk": "перепрошувати гостя",
+            "ar": "الاعتذار لضيف",
+            "fa": "از مهمان عذرخواهی کردن"
+          },
+          {
+            "de": "eine Beschwerde ernst nehmen",
+            "en": "to take a complaint seriously",
+            "tr": "şikâyeti ciddiye almak",
+            "sq": "ta marrësh seriozisht një ankesë",
+            "uk": "серйозно ставитися до скарги",
+            "ar": "أخذ الشكوى على محمل الجد",
+            "fa": "شکایت را جدی گرفتن"
+          }
+        ]
+      },
+      {
+        "nr": 10,
+        "kurz": "Unklare Übergabe im IT-Kundenservice",
+        "offiziell": false,
+        "situation": "Sie arbeiten im Kundenservice eines IT-Dienstleisters. Ein Firmenkunde hat mehrfach wegen desselben Problems angerufen, aber wegen unvollständiger Übergaben hat sich bisher niemand darum gekümmert.",
+        "aufgabe": "Überlegen Sie zusammen mit Ihrer Gesprächspartnerin oder Ihrem Gesprächspartner, wie Sie in dieser Situation angemessen reagieren.",
+        "stichpunkte": [
+          "Offener Fall: sofort Zuständigkeit festlegen?",
+          "Kunde: wie informieren? Rückruf wann?",
+          "Teamleitung: wer bespricht die Übergaben?",
+          "langfristig: Dokumentation? Vertretung?",
+          "…?"
+        ],
+        "wortschatz": [
+          {
+            "de": "die Übergabe",
+            "en": "handover",
+            "tr": "iş devri",
+            "sq": "dorëzimi i detyrës",
+            "uk": "передавання справ",
+            "ar": "تسليم المهام",
+            "fa": "تحویل کار"
+          },
+          {
+            "de": "die Zuständigkeit",
+            "en": "responsibility",
+            "tr": "sorumluluk alanı",
+            "sq": "përgjegjësia",
+            "uk": "сфера відповідальності",
+            "ar": "نطاق المسؤولية",
+            "fa": "حوزهٔ مسئولیت"
+          },
+          {
+            "de": "der Rückruf",
+            "en": "return phone call",
+            "tr": "geri arama",
+            "sq": "telefonata e kthimit",
+            "uk": "зворотний дзвінок",
+            "ar": "معاودة الاتصال",
+            "fa": "تماس مجدد در پاسخ به تماس قبلی"
+          },
+          {
+            "de": "einen Vorgang dokumentieren",
+            "en": "to document a case",
+            "tr": "bir işlemi belgelemek",
+            "sq": "të dokumentosh një çështje",
+            "uk": "документувати перебіг справи",
+            "ar": "توثيق حالة",
+            "fa": "روند رسیدگی به پرونده را ثبت کردن"
+          },
+          {
+            "de": "eine Vertretung festlegen",
+            "en": "to designate a substitute",
+            "tr": "vekil olacak kişiyi belirlemek",
+            "sq": "të caktosh një zëvendësues",
+            "uk": "призначати особу на заміну",
+            "ar": "تحديد شخص بديل",
+            "fa": "جانشین تعیین کردن"
+          }
+        ]
+      }
+    ],
+    "beispiele": [
+      {
+        "titel": "Beispiel · Shampoo im Friseursalon",
+        "aufgabe": 1,
+        "dialog": [
+          [
+            "A",
+            "Drei Kundinnen haben sich nach der Haarwäsche über allergische Reaktionen beschwert. *Ich schlage vor, dass wir das neue Shampoo ab sofort nicht mehr verwenden.* Wir sollten die Salonleitung gleich informieren."
+          ],
+          [
+            "B",
+            "*Damit bin ich einverstanden.* Ich stelle die Flaschen getrennt ins Lager und kennzeichne sie deutlich. Auch die Kolleginnen müssen wissen, dass sie das Produkt vorerst nicht verwenden dürfen."
+          ],
+          [
+            "A",
+            "*Ich kümmere mich um die Infos fürs Team.* Anschließend würde ich die drei Kundinnen anrufen, mich entschuldigen und fragen, wie es ihnen inzwischen geht. Wir sollten ihre Beschwerden ernst nehmen."
+          ],
+          [
+            "B",
+            "Ja, und vielleicht bieten wir ihnen beim nächsten Termin eine kostenlose Haarwäsche mit einem anderen Shampoo an. So merken sie, dass uns ihre Zufriedenheit wirklich wichtig ist."
+          ],
+          [
+            "A",
+            "*Ich verstehe deinen Vorschlag, aber wir wissen nicht, welches Produkt sie vertragen.* Eine weitere Behandlung würde ich deshalb nicht gleich anbieten. Eine Rückerstattung der Haarwäsche wäre aus meiner Sicht besser."
+          ],
+          [
+            "B",
+            "Gut, dann fragen wir die Salonleitung nach der Rückerstattung und versprechen vorher nichts. Wir können den Kundinnen zuhören, ohne die Ursache selbst zu beurteilen oder ihnen eine Behandlung zu empfehlen."
+          ],
+          [
+            "A",
+            "Genau. *Ich übernehme das Telefonat.* Ich notiere, wann die Reaktionen aufgetreten sind und welches Produkt verwendet wurde. Danach halte ich die Rückmeldungen für die Leitung fest."
+          ],
+          [
+            "B",
+            "Währenddessen kontaktiere ich den Lieferanten. Ich nenne ihm die Produktbezeichnung und die Chargennummer und bitte um eine schriftliche Stellungnahme. Außerdem frage ich nach Rücknahme und Erstattung der übrigen Flaschen."
+          ],
+          [
+            "A",
+            "*Bis wann brauchen wir eine Antwort?* Für morgen sind mehrere Haarwäschen gebucht. Wir müssen heute klären, welches andere Produkt wir verwenden können und ob davon genug da ist."
+          ],
+          [
+            "B",
+            "Ich bitte um Rückmeldung bis heute Nachmittag. Bis dahin prüfen wir unseren Bestand mit der Leitung. Ohne ihre Entscheidung bestellen wir nicht einfach eine große Menge als Ersatz."
+          ],
+          [
+            "A",
+            "*Das halte ich für sinnvoll.* *Langfristig sollten wir Produkte und Rückmeldungen besser dokumentieren.* So können wir bei einer weiteren Beschwerde nachvollziehen, welches Shampoo bei welchem Termin benutzt wurde."
+          ],
+          [
+            "B",
+            "Ja, und bei der Auswahl sollten wir nicht nur auf den Preis schauen. Wir brauchen verständliche Produktinformationen und einen Lieferanten, der bei Beschwerden zuverlässig und schnell reagiert."
+          ],
+          [
+            "A",
+            "Sollen wir gleich den Lieferanten wechseln? Ich wäre dafür, erst seine Antwort abzuwarten und parallel ein zweites Angebot einzuholen. Dann können wir die Bedingungen in Ruhe vergleichen."
+          ],
+          [
+            "B",
+            "Einverstanden, ich hole das Vergleichsangebot bis Freitag ein. *Eine kurze Checkliste könnte uns helfen.* Darin sammeln wir Produktinformationen, Lieferbedingungen und unsere Erfahrungen für die nächste Besprechung."
+          ],
+          [
+            "A",
+            "*Dann halten wir fest: Ich informiere jetzt Team und Leitung und rufe danach die Kundinnen an.* Du sperrst den Bestand, kontaktierst heute den Lieferanten und besorgst das Vergleichsangebot."
+          ],
+          [
+            "B",
+            "Genau, und um sechzehn Uhr besprechen wir die Rückmeldungen mit der Leitung und entscheiden über Erstattungen und Ersatzprodukte. *Gut, dann machen wir es so.* Ich beginne direkt im Lager."
+          ]
+        ]
+      },
+      {
+        "titel": "Beispiel · Falsche Lieferung im Lager",
+        "aufgabe": 3,
+        "dialog": [
+          [
+            "A",
+            "Die Stühle sind angekommen, aber es sind die falschen Modelle. Morgen sollen die Kunden ihre Bestellungen erhalten. *Lass uns zuerst klären, was passiert ist.* Hast du den Lieferschein schon geprüft?"
+          ],
+          [
+            "B",
+            "Ja, darauf stehen die richtigen Artikelnummern, auf den Kartons aber andere. Ich habe zwei Kartons geöffnet und verglichen. Die Lieferung müssen wir getrennt lagern, damit nichts versehentlich ausgeliefert wird."
+          ],
+          [
+            "A",
+            "*Das halte ich für sinnvoll.* Ich kennzeichne die Kartons und mache Fotos für die Reklamation. Danach würde ich die Kunden anrufen und ihnen die gelieferten Modelle als Ersatz anbieten."
+          ],
+          [
+            "B",
+            "*Dabei sollten wir bedenken, dass die Kunden bestimmte Stühle bestellt haben.* Wir sollten ihnen zuerst sagen, was passiert ist. Vielleicht möchten sie lieber warten, statt ein anderes Modell zu bekommen."
+          ],
+          [
+            "A",
+            "Stimmt, einfach austauschen geht nicht. Dann klären wir zunächst mit dem Lieferanten, wie schnell er die richtigen Stühle schicken kann. Mit einem konkreten Termin können die Kunden besser entscheiden."
+          ],
+          [
+            "B",
+            "*Ich übernehme das Telefonat.* Ich fordere eine Ersatzlieferung für morgen früh und frage, wann die falsche Ware abgeholt wird. Die Fotos und Artikelnummern brauche ich dafür gleich."
+          ],
+          [
+            "A",
+            "Die schicke ich dir in zehn Minuten. Wenn morgen früh nicht möglich ist, könnten wir unsere verfügbaren Modelle anbieten. Preisunterschiede müssten wir allerdings vorher mit der Verkaufsleitung klären."
+          ],
+          [
+            "B",
+            "*Falls das nicht klappt, vereinbaren wir mit den Kunden einen neuen Liefertermin.* Eine Zusage sollten wir erst machen, wenn der Lieferant sie bestätigt hat. Sonst enttäuschen wir die Kunden erneut."
+          ],
+          [
+            "A",
+            "Genau. Ich prüfe während deines Telefonats unseren Bestand und bespreche die Alternativen mit der Verkaufsleitung. Bis wann kannst du mir sagen, ob die Ersatzlieferung morgen wirklich möglich ist?"
+          ],
+          [
+            "B",
+            "Ich rufe sofort an und frage ausdrücklich nach einer Bestätigung bis elf Uhr. Falls niemand erreichbar ist, schicke ich die Reklamation schriftlich und informiere unsere Lagerleitung über die Verzögerung."
+          ],
+          [
+            "A",
+            "Dann rufe ich die betroffenen Kunden spätestens um zwölf Uhr an, auch wenn noch keine endgültige Antwort vorliegt. Ich erkläre den Stand und vereinbare bei Bedarf einen weiteren Rückruf."
+          ],
+          [
+            "B",
+            "Gut. Für die Zukunft sollten wir Stichproben direkt beim Wareneingang machen. Heute haben wir den Fehler erst entdeckt, als wir die Ware für morgen zusammenstellen wollten. Das war zu spät."
+          ],
+          [
+            "A",
+            "*Eine kurze Checkliste könnte uns helfen.* Darauf gehören Artikelnummer, Stückzahl und sichtbare Schäden. Allerdings sollten wir auch festlegen, wer die Prüfung übernimmt, sonst bleibt die Liste einfach liegen."
+          ],
+          [
+            "B",
+            "Ich bespreche das morgen mit der Lagerleitung. Pro Lieferung sollte eine Person verantwortlich sein und das Ergebnis dokumentieren. Bei Abweichungen sperren wir die betroffene Ware bis zur Klärung."
+          ],
+          [
+            "A",
+            "*Dann halten wir fest: Du kontaktierst jetzt den Lieferanten und klärst Ersatzlieferung sowie Abholung.* Ich kennzeichne die Ware, sende die Fotos und informiere nach Rücksprache mit dem Verkauf die Kunden."
+          ],
+          [
+            "B",
+            "Ja, um elf Uhr vergleichen wir unsere Ergebnisse. Morgen bringe ich den Vorschlag zur Wareneingangskontrolle in die Besprechung ein. *Gut, dann machen wir es so.* Ich rufe jetzt an."
+          ]
+        ]
+      },
+      {
+        "titel": "Beispiel · Negative Bewertung des Hotels",
+        "aufgabe": 9,
+        "dialog": [
+          [
+            "A",
+            "Ein Gast hat geschrieben, sein Zimmer sei bei der Ankunft noch schmutzig gewesen. *Wir müssen eine Lösung finden, weil viele künftige Gäste so eine Bewertung lesen.* Ist er noch hier?"
+          ],
+          [
+            "B",
+            "Ja, er reist morgen ab. Ich würde ihn zuerst persönlich ansprechen und mich entschuldigen. Wir sollten genau erfahren, was nicht sauber war, und eine sofortige Nachreinigung anbieten."
+          ],
+          [
+            "A",
+            "*Damit bin ich einverstanden.* Vielleicht sollten wir auch direkt unter der Bewertung ausführlich erklären, welche Reinigungskraft gestern zuständig war. Dann sieht der Gast, dass wir die Ursache schon untersuchen."
+          ],
+          [
+            "B",
+            "*Ich verstehe deinen Vorschlag, aber Namen von Beschäftigten gehören nicht in eine öffentliche Antwort.* Außerdem kennen wir die Ursache noch gar nicht. Wir sollten zuerst intern nachfragen und sachlich bleiben."
+          ],
+          [
+            "A",
+            "Du hast recht. Dann antworten wir später kurz und höflich, ohne jemanden verantwortlich zu machen. Zuerst braucht der Gast ein sauberes Zimmer. Wer kann die Reinigung jetzt übernehmen?"
+          ],
+          [
+            "B",
+            "Ich frage bei der Hauswirtschaft nach und lasse das Zimmer nach der Reinigung kontrollieren. Falls der Gast gerade Ruhe braucht, stimmen wir vorher mit ihm einen passenden Zeitpunkt ab."
+          ],
+          [
+            "A",
+            "*Was machen wir, wenn er nicht mehr in diesem Zimmer bleiben möchte?* Wir haben heute noch ein freies Zimmer. Das könnten wir anbieten, sobald geprüft ist, ob es bezugsfertig ist."
+          ],
+          [
+            "B",
+            "*Das halte ich für sinnvoll.* Über einen Preisnachlass sollte die Hotelleitung entscheiden. Ich würde nichts versprechen, bevor wir mit ihr gesprochen haben. Vielleicht ist ein Zimmerwechsel für ihn schon hilfreich."
+          ],
+          [
+            "A",
+            "Gut, ich spreche jetzt mit dem Gast und frage, welche Lösung ihm lieber wäre. Danach informiere ich die Leitung über seine Rückmeldung und kläre, welches Entgegenkommen wir anbieten dürfen."
+          ],
+          [
+            "B",
+            "Inzwischen spreche ich mit der Hauswirtschaft über beide Zimmer. Ich frage auch nach der gestrigen Freigabe. Vielleicht wurde das erste Zimmer im System als fertig markiert, bevor die Kontrolle stattgefunden hatte."
+          ],
+          [
+            "A",
+            "Das müssen wir prüfen, ohne gleich jemanden zu beschuldigen. Für die Zukunft brauchen wir eine eindeutige Rückmeldung zwischen Reinigung und Rezeption. Eine mündliche Information allein geht im Stress leicht verloren."
+          ],
+          [
+            "B",
+            "*Eine kurze Checkliste könnte uns helfen.* Die Reinigung bestätigt ihre Arbeit, und nach der Kontrolle wird das Zimmer freigegeben. Die Rezeption darf vorher keinen Schlüssel ausgeben."
+          ],
+          [
+            "A",
+            "Ja, das besprechen wir morgen mit beiden Teams. Wer schreibt die öffentliche Antwort? Ich könnte einen kurzen Entwurf machen, in dem wir uns entschuldigen und die Beschwerde ernst nehmen."
+          ],
+          [
+            "B",
+            "Mach das bitte nach dem Gespräch mit dem Gast. Die Leitung sollte den Entwurf vor der Veröffentlichung prüfen. Wir erwähnen keine persönlichen Angaben und fordern den Gast nicht auf, seine Bewertung zu löschen."
+          ],
+          [
+            "A",
+            "*Dann halten wir fest: Ich spreche jetzt mit dem Gast und der Leitung und schreibe anschließend den Antwortentwurf.* Du organisierst Reinigung und Kontrolle und klärst den Ablauf der gestrigen Zimmerfreigabe."
+          ],
+          [
+            "B",
+            "Genau. In einer Stunde treffen wir uns wieder an der Rezeption. Morgen schlagen wir die Checkliste in der Teambesprechung vor und vereinbaren, wer sie pflegt. *Gut, dann machen wir es so.*"
+          ]
+        ]
+      }
+    ],
+    "fehler": [
+      [
+        "Ich schlage vor, dass wir sollen den Kunden anrufen.",
+        "Ich schlage vor, dass wir den Kunden anrufen.",
+        "Nach „dass“ steht das Verb am Ende; „sollen“ ist für diesen Vorschlag nicht nötig."
+      ],
+      [
+        "Das Gerät ist kaputt, deshalb wir brauchen Ersatz.",
+        "Das Gerät ist kaputt, deshalb brauchen wir Ersatz.",
+        "Nach „deshalb“ folgt hier direkt das konjugierte Verb."
+      ],
+      [
+        "Das ist keine gute Idee.",
+        "Ich verstehe deinen Vorschlag, aber dafür fehlt uns heute die Zeit.",
+        "Begründe deinen Einwand höflich, statt den Vorschlag pauschal abzuwerten."
+      ],
+      [
+        "Ich habe eine Idee: Wir können alles neu bestellen.",
+        "Dein Vorschlag wäre schnell umsetzbar. Wäre eine neue Bestellung auch möglich?",
+        "Reagiere auf die Idee deines Gegenübers, bevor du einen eigenen Vorschlag machst."
+      ],
+      [
+        "Jemand sollte die Kundin informieren.",
+        "Ich rufe die Kundin heute bis zwölf Uhr an.",
+        "Eine konkrete Zuständigkeit und eine Frist machen die Vereinbarung umsetzbar."
+      ],
+      [
+        "Wir müssen eine Lösung finden für das Problem langfristig.",
+        "Wir müssen langfristig eine Lösung für das Problem finden.",
+        "Die Ergänzungen stehen hier zwischen dem Modalverb „müssen“ und dem Infinitiv „finden“."
+      ],
+      [
+        "Ich kümmere mich für die Bestellung.",
+        "Ich kümmere mich um die Bestellung.",
+        "„Sich kümmern“ steht mit „um“ und Akkusativ."
+      ],
+      [
+        "Wir sollten den Lieferant kontaktieren.",
+        "Wir sollten den Lieferanten kontaktieren.",
+        "„Lieferant“ gehört zur n-Deklination: im Akkusativ „den Lieferanten“."
+      ]
+    ]
+  }
+}

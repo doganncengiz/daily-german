@@ -52,6 +52,13 @@ feedback, not just read.
   The phrases were written by Claude and reviewed once by Codex on
   2026-11-30 (brief: `CODEX_SPRECHEN.md`); the two example talks per topic
   were added after that review. Nothing has been checked by a teacher yet.
+  On 2026-12-09 the page got **Teil 2 (Mit Kolleginnen und Kollegen
+  sprechen) and Teil 3 (Lösungswege diskutieren)**: a Teil 1/2/3 switch
+  on top, each Teil with the same three numbered steps (Prüfung verstehen,
+  Redemittel, Übungsaufgaben with model dialogues). Source:
+  `sprechen_teil23.json`. Its two `"offiziell": true` tasks are copied from
+  the official Übungstest 1 (pp. 28–29); the format text follows pp. 26 and
+  44–45. All other content is written by Codex (brief: `CODEX_SPRECHEN_3.md`).
 - Existing translations are machine-generated and **not yet checked by
   native speakers**. `PROMPTS.md` has a ready-to-use ChatGPT prompt for a
   first-pass QA sweep.
@@ -183,7 +190,8 @@ build_site.py                   orchestrator: builds website/index.html + copies
 build_dict.py                   generates website/woerterbuch.html from vocab.json
 build_prep_verbs.py             generates website/verben-mit-praepositionen.html (reference + 10-question game)
 sprechen_themen.json            B2 speaking-exam phrase bank: general Redemittel + the 8 official Teil 1A topics
-build_sprechen.py               generates website/sprechen-b2.html from sprechen_themen.json
+sprechen_teil23.json            B2 speaking exam Teil 2 and 3: Redemittel, practice tasks, model dialogues
+build_sprechen.py               generates website/sprechen-b2.html from both sprechen_*.json files
 patch_vocab_lang.py             injects the language dropdown into each lesson's vocab table (mutates website/*.html)
 patch_uebung.py                 converts a lesson's exercise into a/b/c multiple choice + adds a Lösungen tab (mutates website/*.html), only for lessons with a matching uebungen/uebung_*.json
 patch_audio.py                  inserts an <audio> player into every Lesetext card that has a matching audio/*.mp3 (mutates website/*.html) — see below
@@ -419,6 +427,22 @@ opened is kept in `localStorage["dg-sprechen-view"]`), each ending in a
 (Bausteine, Beispielvorträge, Wortschatz, Prüferfragen, Typische Fehler)
 via sticky sub-tabs — keep that rather than one long scroll: the user
 could not find things on the first, flat version.
+
+**`sprechen_teil23.json`** — Teil 2 and 3 of the speaking exam:
+```json
+{
+  "teil2": { "redemittel": [ { "titel", "hinweis", "phrasen": [PHRASE] } ],
+             "aufgaben":  [ { "nr", "thema", "offiziell", "frage1", "frage2" } ],
+             "beispiele": [ { "titel", "aufgabe": nr, "dialog": [["A", "text with *Redemittel*"], ["B", "..."]] } ],
+             "fehler":    [ ["falsch", "richtig", "reason"] ] },
+  "teil3": { same, but aufgaben are
+             { "nr", "kurz", "offiziell", "situation", "aufgabe", "stichpunkte": [...], "wortschatz": [PHRASE] } }
+}
+```
+`PHRASE` as above (7 languages). Tasks and dialogues are German only.
+Never edit the `"offiziell": true` entries (official telc wording). The
+page keeps the last Teil/step in `dg-sprechen-view` and the chosen card per
+Teil in `dg-sprechen-t2` / `dg-sprechen-t3`.
 
 ## Design system / hard constraints
 

@@ -227,9 +227,9 @@ index = f"""<!DOCTYPE html>
 
   <a class="sprech" href="sprechen-b2.html">
     <span class="label">Sprechen B2 · Prüfungsvorbereitung</span>
-    <span class="st">Über ein Thema sprechen: Redemittel für alle 8 Themen</span>
-    <span class="sd">Ablauf von Teil 1A–1C &middot; Bausteine für jeden Vortrag
-    &middot; je zwei Beispielvorträge, Wortschatz und Prüferfragen pro Thema</span>
+    <span class="st">Mündliche Prüfung Teil 1, 2 und 3: Redemittel und Übungsaufgaben</span>
+    <span class="sd">Teil 1: Bausteine und Beispielvorträge für alle 8 Themen
+    &middot; Teil 2: Fragekarten für das Pausengespräch &middot; Teil 3: Problemlösungs-Aufgaben mit Beispielgesprächen</span>
   </a>
 
   {latest_block}

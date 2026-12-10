@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Generate the B2 speaking-exam phrase bank (Sprechen Teil 1A, DTB B2).
+"""Generate the B2 speaking-exam page (Sprechen Teil 1, 2 and 3, DTB B2).
 
-Reads sprechen_themen.json and writes <out>/sprechen-b2.html: exam format,
-general Redemittel, and one phrase set per official topic.
+Reads sprechen_themen.json (Teil 1: general Redemittel and one phrase set
+per official topic) and sprechen_teil23.json (Teil 2 and 3: Redemittel,
+practice tasks, model dialogues) and writes <out>/sprechen-b2.html.
 """
 
 import json
@@ -18,6 +19,10 @@ phrase_count = (
     sum(len(g["phrasen"]) for g in data["allgemein"])
     + sum(len(g["phrasen"]) for t in data["themen"] for g in t["gruppen"])
 )
+teil23 = json.loads((GEN / "sprechen_teil23.json").read_text(encoding="utf-8"))
+phrase_count += sum(len(g["phrasen"]) for k in ("teil2", "teil3") for g in teil23[k]["redemittel"])
+data["teil2"] = teil23["teil2"]
+data["teil3"] = teil23["teil3"]
 payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
 template = r'''<!DOCTYPE html>
@@ -25,7 +30,7 @@ template = r'''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sprechen B2 – Über ein Thema sprechen — Deutsch täglich</title>
+<title>Sprechen B2 – Mündliche Prüfung — Deutsch täglich</title>
 <style>
   :root{color-scheme:light;
     --page-bg:#fff;--card-bg:#f6f2e9;--accent-bg:#f8ece4;--accent-strong:#f1dccf;
@@ -131,6 +136,35 @@ template = r'''<!DOCTYPE html>
   .note{margin-top:24px;font-size:.8rem;color:#8b877f;font-style:italic;line-height:1.7;}
   .note a{color:inherit;}
 
+  .teilnav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:0 0 14px;
+    border:2px solid var(--accent);border-radius:14px;overflow:hidden;}
+  .teilnav button{border:none;border-left:2px solid var(--accent);background:#fff;color:var(--accent);
+    padding:11px 10px;cursor:pointer;text-align:center;line-height:1.3;}
+  .teilnav button:first-child{border-left:none;}
+  .teilnav b{display:block;font-size:1.02rem;}
+  .teilnav small{display:block;font-size:.78rem;color:var(--muted);font-weight:600;}
+  .teilnav button.active{background:var(--accent);color:#fff;}
+  .teilnav button.active small{color:#f1dccf;}
+  .teil{display:none;}.teil.active{display:block;}
+  .karte{background:#e9e6df;border-radius:6px;padding:16px 20px;margin:10px 0 0;font-size:1.12rem;
+    line-height:1.55;color:var(--heading);}
+  .karte small{display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;
+    color:var(--muted);font-weight:700;margin-bottom:6px;}
+  .karte ul{margin:0;padding:0;list-style:none;}
+  .karte li{padding:8px 0;border-top:1px solid #d4d0c6;}
+  .karte li:first-child{border-top:none;padding-top:0;}
+  .badge{display:inline-block;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em;
+    background:var(--accent);color:#fff;border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:2px;}
+  .dialog{margin:10px 0 0;}
+  .turn{display:flex;gap:10px;padding:7px 0;}
+  .turn .who{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;
+    font-weight:800;font-size:.85rem;background:var(--accent-strong);color:var(--accent);margin-top:2px;}
+  .turn.B .who{background:#dfe8e3;color:#3f5b4c;}
+  .turn p{margin:0;line-height:1.65;color:#55514a;}
+  .turn p b{color:var(--heading);font-weight:650;}
+  .toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px;}
+  .empty{color:var(--muted);font-style:italic;}
+
   @media(max-width:720px){
     body{padding:20px 12px 70px;}
     .card{padding:20px 18px;border-radius:16px;}
@@ -138,6 +172,7 @@ template = r'''<!DOCTYPE html>
     dl.vocab{grid-template-columns:1fr;}
     .nav3{grid-template-columns:1fr;gap:8px;}
     .nav3 button{padding:12px 14px;}
+    .teilnav small{display:none;}
   }
   @media(max-width:420px){.steps{grid-template-columns:1fr;}}
 </style>
@@ -158,10 +193,17 @@ template = r'''<!DOCTYPE html>
       </select>
     </label>
   </div>
-  <h1>Sprechen B2 – Über ein Thema sprechen</h1>
-  <p class="intro">In <b>Sprechen Teil 1A</b> (Deutsch-Test für den Beruf B2) sprichst du etwa zwei Minuten frei über ein berufliches Thema. Diese Seite hat drei Teile – geh sie beim ersten Mal der Reihe nach durch:</p>
+  <h1>Sprechen B2 – Mündliche Prüfung</h1>
+  <p class="intro">Die mündliche Prüfung im <b>Deutsch-Test für den Beruf B2</b> hat drei Teile und dauert etwa 16 Minuten, zu zweit und ohne Vorbereitungszeit. Wähl zuerst den Prüfungsteil, dann geh die drei Schritte darunter beim ersten Mal der Reihe nach durch.</p>
 
-  <nav class="nav3" id="nav3" aria-label="Teil der Seite wählen">
+  <nav class="teilnav" id="teilnav" aria-label="Prüfungsteil wählen">
+    <button type="button" class="active" data-teil="teil1"><b>Teil 1</b><small>Über ein Thema sprechen</small></button>
+    <button type="button" data-teil="teil2"><b>Teil 2</b><small>Mit Kollegen sprechen</small></button>
+    <button type="button" data-teil="teil3"><b>Teil 3</b><small>Lösungswege diskutieren</small></button>
+  </nav>
+
+  <div class="teil active" id="teil1">
+  <nav class="nav3" aria-label="Schritt in Teil 1 wählen">
     <button type="button" class="active" data-view="pruefung"><span class="num">1</span><span><b>Prüfung verstehen</b><small>Ablauf, Bauplan für zwei Minuten, Bewertung</small></span></button>
     <button type="button" data-view="allgemein"><span class="num">2</span><span><b>Sätze für jedes Thema</b><small>Einstieg, Überleitung, Meinung, Schluss, Zeit gewinnen</small></span></button>
     <button type="button" data-view="themen"><span class="num">3</span><span><b>Die 8 Themen</b><small>Pro Thema: Bausteine, 2 Beispielvorträge, Wortschatz, Prüferfragen</small></span></button>
@@ -176,7 +218,7 @@ template = r'''<!DOCTYPE html>
         <div class="step"><small>ca. 2 Min.</small><b>Teil 1A</b><span>Du sprichst frei über dein Thema.</span></div>
         <div class="step"><small>ca. 2 Min.</small><b>Teil 1B</b><span>Die Prüferin / der Prüfer stellt dir vertiefende Fragen.</span></div>
         <div class="step"><small>ca. ½ Min.</small><b>Teil 1C</b><span>Deine Partnerin / dein Partner erklärt einen Punkt aus deinen Antworten – und du später einen aus ihren.</span></div>
-        <div class="step"><small>danach</small><b>Teil 2 und 3</b><span>Gespräch unter Kollegen (ca. 3 Min.) und Lösungswege diskutieren (ca. 4 Min.).</span></div>
+        <div class="step"><small>danach</small><b>Teil 2 und 3</b><span>Mit Kollegen sprechen (ca. 3 Min.) und Lösungswege diskutieren (ca. 4–5 Min.) – oben umschalten.</span></div>
       </div>
     </div>
 
@@ -237,8 +279,120 @@ template = r'''<!DOCTYPE html>
     <div class="chips" id="chips" role="tablist" aria-label="Thema wählen"></div>
     <div id="themaBox"></div>
   </section>
+  </div>
 
-  <p class="note">Ablauf, Themen und Bewertungskriterien nach dem offiziellen Übungstest 1 „Deutsch-Test für den Beruf B2“ (telc gGmbH / BAMF). Die Redemittel, Beispielvorträge, Prüferfragen und Fehlerbeispiele sind eigene Formulierungen für diesen Kurs und noch nicht von einer Lehrkraft gegengelesen; die Prüferfragen sind Beispiele, keine offiziellen Fragen. Die Übersetzungen sind maschinell erstellt und nicht von Muttersprachlern geprüft – im Zweifel gilt der deutsche Satz.</p>
+  <div class="teil" id="teil2">
+  <nav class="nav3" aria-label="Schritt in Teil 2 wählen">
+    <button type="button" class="active" data-view="t2-pruefung"><span class="num">1</span><span><b>Prüfung verstehen</b><small>Ablauf, Gesprächstechnik, Bewertung</small></span></button>
+    <button type="button" data-view="t2-redemittel"><span class="num">2</span><span><b>Redemittel</b><small>Reagieren, nachfragen, erzählen, typische Fehler</small></span></button>
+    <button type="button" data-view="t2-aufgaben"><span class="num">3</span><span><b>Übungskarten</b><small>Fragekarten und Beispielgespräche</small></span></button>
+  </nav>
+
+  <section id="t2-pruefung" class="view">
+    <div class="card accent">
+      <span class="label">So läuft Teil 2 ab</span>
+      <h2>Ein lockeres Pausengespräch – ca. 3 Minuten für euch beide</h2>
+      <p>Ihr spielt zwei Kolleginnen oder Kollegen, die sich in der Pause unterhalten. Es gibt <b>zwei Fragekarten</b>; sie sind in der Du-Form geschrieben, ihr dürft euch aber auch siezen.</p>
+      <div class="steps">
+        <div class="step"><small>Start</small><b>Karte 1</b><span>B bekommt Frage 1 und liest sie vor oder sagt sie mit eigenen Worten.</span></div>
+        <div class="step"><small>ca. 1½ Min.</small><b>Runde 1</b><span>A antwortet, ihr sprecht beide über das Thema.</span></div>
+        <div class="step"><small>dann</small><b>Karte 2</b><span>A bekommt Frage 2 und beginnt die zweite Runde.</span></div>
+        <div class="step"><small>ca. 1½ Min.</small><b>Runde 2</b><span>B antwortet, ihr sprecht wieder beide.</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="label">Strategie</span>
+      <h2>Ein Gespräch, kein Interview</h2>
+      <p>Jeder Beitrag hat drei kleine Schritte: <b>reagieren</b> („Ach, echt?“), <b>von dir erzählen</b> (ein, zwei Sätze mit Beispiel) und <b>den Ball zurückgeben</b> (eine Gegenfrage). So bleibt das Gespräch in Bewegung und ihr sprecht beide ungefähr gleich viel.</p>
+      <p>Schau deine Gesprächspartnerin oder deinen Gesprächspartner an, nicht die Prüfenden. Die Prüfenden greifen nur ein, wenn das Gespräch stockt.</p>
+    </div>
+
+    <div class="card">
+      <span class="label">Bewertung</span>
+      <h2>Was in Teil 2 zählt</h2>
+      <ul class="plain">
+        <li><b>Situation und Ton:</b> Es ist ein informelles Gespräch unter Kollegen. Locker und freundlich ist richtig, zu förmlich wirkt unpassend. Bleib bei einer Anrede – du oder Sie.</li>
+        <li><b>Auf die andere Person eingehen:</b> Nimm auf, was sie sagt, und frag nach. Zwei Monologe nacheinander sind kein Gespräch.</li>
+        <li><b>Flüssig sprechen:</b> Kurze, natürliche Sätze sind besser als lange, die abbrechen. Wenn dir ein Wort fehlt, umschreib es.</li>
+      </ul>
+      <p class="hint" style="margin-top:12px;">Kommunikative Aufgabenbewältigung wird für Teil 2 einzeln bewertet; Aussprache, formale Richtigkeit und Spektrum gelten für die ganze Prüfung.</p>
+    </div>
+    <div class="next"><button type="button" data-view="t2-redemittel" data-scroll>Weiter zu 2: Redemittel &rarr;</button></div>
+  </section>
+
+  <section id="t2-redemittel" class="view">
+    <p class="hint">Such dir aus jeder Gruppe ein bis zwei Sätze aus und benutze immer dieselben – dann kommen sie in der Prüfung automatisch.</p>
+    <p class="pick">Direkt zu einer Gruppe</p>
+    <div class="toc" id="t2Toc"></div>
+    <div id="t2Box"></div>
+    <div class="next"><button type="button" data-view="t2-aufgaben" data-scroll>Weiter zu 3: Übungskarten &rarr;</button></div>
+  </section>
+
+  <section id="t2-aufgaben" class="view">
+    <div id="t2Aufgaben"></div>
+  </section>
+  </div>
+
+  <div class="teil" id="teil3">
+  <nav class="nav3" aria-label="Schritt in Teil 3 wählen">
+    <button type="button" class="active" data-view="t3-pruefung"><span class="num">1</span><span><b>Prüfung verstehen</b><small>Ablauf, Fahrplan, Bewertung</small></span></button>
+    <button type="button" data-view="t3-redemittel"><span class="num">2</span><span><b>Redemittel</b><small>Vorschlagen, widersprechen, Aufgaben verteilen</small></span></button>
+    <button type="button" data-view="t3-aufgaben"><span class="num">3</span><span><b>Übungsaufgaben</b><small>Situationen, Wortschatz, Beispielgespräche</small></span></button>
+  </nav>
+
+  <section id="t3-pruefung" class="view">
+    <div class="card accent">
+      <span class="label">So läuft Teil 3 ab</span>
+      <h2>Gemeinsam ein Problem am Arbeitsplatz lösen – ca. 4–5 Minuten</h2>
+      <p>Ihr bekommt ein Aufgabenblatt mit einer <b>Situation</b> (z. B. Kundenbeschwerde, falsche Lieferung, neue Kollegin einarbeiten), einer <b>Aufgabe</b> und einigen <b>Stichpunkten</b>. Ihr sollt:</p>
+      <div class="steps">
+        <div class="step"><small>jetzt</small><b>Sofort-Lösungen</b><span>Was tun wir in dieser Situation?</span></div>
+        <div class="step"><small>später</small><b>Langfristig</b><span>Wie verhindern wir das Problem in Zukunft?</span></div>
+        <div class="step"><small>gemeinsam</small><b>Eingehen</b><span>Eigene Ideen einbringen und auf die Vorschläge der anderen Person reagieren.</span></div>
+        <div class="step"><small>am Ende</small><b>Wer macht was?</b><span>Klären, was zu tun ist und wer welche Aufgabe übernimmt.</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="label">Fahrplan</span>
+      <h2>Die Stichpunkte sind eure Gliederung</h2>
+      <ol class="plain">
+        <li><b>Einstieg:</b> Eine Person fasst das Problem in einem Satz zusammen und macht einen ersten Vorschlag.</li>
+        <li><b>Pro Stichpunkt:</b> Vorschlag → Reaktion (zustimmen, Bedenken, Alternative) → kurze Einigung. Dann zum nächsten Stichpunkt überleiten.</li>
+        <li><b>„…?“:</b> Der letzte Stichpunkt ist offen – hier könnt ihr eine eigene Idee einbringen.</li>
+        <li><b>Schluss:</b> Ergebnis zusammenfassen: Wer macht was, bis wann?</li>
+      </ol>
+      <p class="hint" style="margin-top:12px;">Ihr müsst nicht sofort einer Meinung sein. Ein höflicher Einwand mit Begründung und danach ein Kompromiss zeigt mehr Sprache als „Ja, gute Idee“ nach jedem Vorschlag.</p>
+    </div>
+
+    <div class="card">
+      <span class="label">Bewertung</span>
+      <h2>Was in Teil 3 zählt</h2>
+      <ul class="plain">
+        <li><b>Aufgabe erfüllen:</b> Sofort-Lösungen <i>und</i> langfristige Verbesserungen besprechen und am Ende die Aufgaben verteilen.</li>
+        <li><b>Ton am Arbeitsplatz:</b> höflich, aber direkt. „Das ist keine gute Idee“ klingt hart; „Ich weiß nicht, ob das reicht, weil …“ klingt kollegial.</li>
+        <li><b>Zusammenarbeit:</b> Nimm Vorschläge auf („Wenn wir das machen, dann …“), statt nur eigene Ideen aufzuzählen.</li>
+      </ul>
+      <p class="hint" style="margin-top:12px;">Kommunikative Aufgabenbewältigung wird für Teil 3 einzeln bewertet; Aussprache, formale Richtigkeit und Spektrum gelten für die ganze Prüfung.</p>
+    </div>
+    <div class="next"><button type="button" data-view="t3-redemittel" data-scroll>Weiter zu 2: Redemittel &rarr;</button></div>
+  </section>
+
+  <section id="t3-redemittel" class="view">
+    <p class="hint">Die Gruppen stehen in der Reihenfolge eines Gesprächs: vom Einstieg über Vorschläge und Einwände bis zur Aufgabenverteilung.</p>
+    <p class="pick">Direkt zu einer Gruppe</p>
+    <div class="toc" id="t3Toc"></div>
+    <div id="t3Box"></div>
+    <div class="next"><button type="button" data-view="t3-aufgaben" data-scroll>Weiter zu 3: Übungsaufgaben &rarr;</button></div>
+  </section>
+
+  <section id="t3-aufgaben" class="view">
+    <div id="t3Aufgaben"></div>
+  </section>
+  </div>
+
+  <p class="note">Ablauf, Themen, Bewertungskriterien und die mit „offiziell“ markierten Aufgaben in Teil 2 und 3 nach dem offiziellen Übungstest 1 „Deutsch-Test für den Beruf B2“ (telc gGmbH / BAMF). Die übrigen Übungsaufgaben, die Redemittel, Beispielvorträge, Beispielgespräche, Prüferfragen und Fehlerbeispiele sind eigene Formulierungen für diesen Kurs und noch nicht von einer Lehrkraft gegengelesen; die Prüferfragen sind Beispiele, keine offiziellen Fragen. Die Übersetzungen sind maschinell erstellt und nicht von Muttersprachlern geprüft – im Zweifel gilt der deutsche Satz.</p>
 </main>
 
 <script>
@@ -323,21 +477,93 @@ function renderThema(){
     else{section=SECTIONS[at+1][0];renderThema();document.getElementById("subtabs").scrollIntoView({behavior:"smooth",block:"start"});}
   });
 }
+// ---- Teil 2 and 3: Redemittel, practice cards, model dialogues ----
+function fehlerCard(list){
+  if(!list.length)return "";
+  return `<div class="card" id="${list===DATA.teil2.fehler?"t2-fehler":"t3-fehler"}"><h3>Typische Fehler</h3>${list.map(f=>`<div class="mistake"><div class="bad">${esc(f[0])}</div><div class="good">${esc(f[1])}</div><div class="why">${esc(f[2])}</div></div>`).join("")}</div>`;
+}
+function renderRedemittel(k){
+  const part=DATA[k], pre=k==="teil2"?"t2":"t3";
+  const toc=document.getElementById(pre+"Toc"), box=document.getElementById(pre+"Box");
+  if(!part.redemittel.length){toc.innerHTML="";box.innerHTML=`<div class="card"><p class="empty">Die Redemittel für diesen Teil werden gerade erstellt.</p></div>`;return;}
+  toc.innerHTML=part.redemittel.map((g,i)=>`<button type="button" class="chip" data-goto="${pre}-g${i}">${esc(g.titel)}</button>`).join("")
+    +(part.fehler.length?`<button type="button" class="chip" data-goto="${pre}-fehler">Typische Fehler</button>`:"");
+  box.innerHTML=part.redemittel.map((g,i)=>groupCard(g,"",`${pre}-g${i}`)).join("")+fehlerCard(part.fehler);
+  toc.querySelectorAll("[data-goto]").forEach(b=>b.addEventListener("click",()=>{
+    document.getElementById(b.dataset.goto).scrollIntoView({behavior:"smooth",block:"start"});
+  }));
+}
+function dialogWords(ex){return ex.dialog.map(t=>t[1].replace(/\*/g,"")).join(" ").split(/\s+/).length;}
+function dialogCard(ex){
+  return `<div class="card"><h3>${esc(ex.titel)} <small class="hint">${dialogWords(ex)} Wörter</small></h3><p class="hint"><b>Fett</b> = Redemittel aus Schritt 2. Lest das Gespräch zu zweit laut, dann tauscht die Rollen – und danach sprecht frei mit eurem eigenen Inhalt.</p><div class="dialog">${ex.dialog.map(t=>`<div class="turn ${t[0]==="B"?"B":"A"}"><span class="who">${esc(t[0])}</span><p>${mark(t[1])}</p></div>`).join("")}</div></div>`;
+}
+const CARD_KEY={teil2:"dg-sprechen-t2",teil3:"dg-sprechen-t3"};
+const cardNr={teil2:1,teil3:1};
+["teil2","teil3"].forEach(k=>{try{const n=Number(localStorage.getItem(CARD_KEY[k]));if(DATA[k].aufgaben.some(a=>a.nr===n))cardNr[k]=n;}catch(e){}});
+function goCard(k,nr,scroll){
+  cardNr[k]=nr;
+  try{localStorage.setItem(CARD_KEY[k],String(nr));}catch(e){}
+  renderAufgaben(k);
+  if(scroll)document.getElementById(k==="teil2"?"t2Aufgaben":"t3Aufgaben").scrollIntoView({behavior:"smooth",block:"start"});
+}
+function renderAufgaben(k){
+  const part=DATA[k], t2=k==="teil2", box=document.getElementById(t2?"t2Aufgaben":"t3Aufgaben");
+  const list=part.aufgaben, a=list.find(x=>x.nr===cardNr[k])||list[0];
+  const withEx=new Set(part.beispiele.map(e=>e.aufgabe));
+  const name=x=>t2?x.thema:x.kurz;
+  let html=`<p class="pick">${t2?"Karte":"Aufgabe"} wählen</p><div class="chips" role="tablist">${list.map(x=>`<button type="button" role="tab" aria-selected="${x.nr===a.nr}" class="chip${x.nr===a.nr?" active":""}" data-card="${x.nr}">${x.nr}. ${esc(name(x))}${withEx.has(x.nr)?" ▸":""}</button>`).join("")}</div>`;
+  if(list.length>1)html+=`<div class="toolbar"><button type="button" class="chip" id="${k}Random">Zufällige ${t2?"Karte":"Aufgabe"} wie in der Prüfung</button><span class="hint" style="margin:0">▸ = mit Beispielgespräch</span></div>`;
+  const badge=a.offiziell?`<span class="badge">offiziell</span>`:"";
+  if(t2){
+    html+=`<div class="card accent"><span class="label">Karte ${a.nr} · ${esc(a.thema)}${badge}</span>`
+      +`<div class="karte"><small>Frage 1 · Teilnehmer/in B beginnt</small>${esc(a.frage1)}</div>`
+      +`<div class="karte"><small>Frage 2 · Teilnehmer/in A beginnt</small>${esc(a.frage2)}</div>`
+      +`<div class="tip" style="margin-top:14px"><b>So übt ihr:</b> Stellt eine Stoppuhr auf drei Minuten. B liest Frage 1 vor, nach etwa anderthalb Minuten liest A Frage 2 vor. Jeder Beitrag: reagieren – von dir erzählen – Gegenfrage.</div></div>`;
+  }else{
+    html+=`<div class="card accent"><span class="label">Aufgabe ${a.nr} · ${esc(a.kurz)}${badge}</span>`
+      +`<p><b>Situation</b><br>${esc(a.situation)}</p><p><b>Aufgabe</b><br><i>${esc(a.aufgabe)}</i></p>`
+      +`<div class="karte"><small>Diese Stichpunkte helfen Ihnen</small><ul>${a.stichpunkte.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`
+      +`<div class="tip" style="margin-top:14px"><b>So übt ihr:</b> Stoppuhr auf vier bis fünf Minuten. Geht die Stichpunkte der Reihe nach durch, widersprecht mindestens einmal höflich und verteilt am Ende die Aufgaben.</div></div>`;
+    if(a.wortschatz&&a.wortschatz.length)html+=`<div class="card"><h3>Wortschatz zu dieser Aufgabe</h3><dl class="vocab">${a.wortschatz.map(w=>`<div><dt>${esc(w.de)}</dt><dd class="tx"${txDir()}>${esc(tx(w))}</dd></div>`).join("")}</dl></div>`;
+  }
+  const exs=part.beispiele.filter(e=>e.aufgabe===a.nr);
+  if(exs.length)html+=exs.map(dialogCard).join("");
+  else if(withEx.size)html+=`<p class="hint">Zu dieser ${t2?"Karte":"Aufgabe"} gibt es kein Beispielgespräch. Beispiele gibt es bei ${[...withEx].sort((x,y)=>x-y).map(n=>`<a href="#" data-card="${n}">Nr. ${n}</a>`).join(", ")}.</p>`;
+  const next=list[(list.indexOf(a)+1)%list.length];
+  if(list.length>1)html+=`<div class="next"><button type="button" data-card="${next.nr}" data-scroll>Nächste ${t2?"Karte":"Aufgabe"}: ${next.nr}. ${esc(name(next))} &rarr;</button></div>`;
+  box.innerHTML=html;
+  box.querySelectorAll("[data-card]").forEach(b=>b.addEventListener("click",ev=>{ev.preventDefault();goCard(k,Number(b.dataset.card),b.hasAttribute("data-scroll")||b.tagName==="A");}));
+  const rnd=document.getElementById(k+"Random");
+  if(rnd)rnd.addEventListener("click",()=>{const others=list.filter(x=>x.nr!==a.nr);goCard(k,others[Math.floor(Math.random()*others.length)].nr,false);});
+}
+
 function renderAll(){
   document.body.classList.toggle("no-tx",langSelectEl.value==="de");
   renderAllgemein();renderChips();renderThema();
+  renderRedemittel("teil2");renderRedemittel("teil3");renderAufgaben("teil2");renderAufgaben("teil3");
 }
 langSelectEl.addEventListener("change",()=>{try{localStorage.setItem(LANG_KEY,langSelectEl.value);}catch(e){}renderAll();});
-// The three numbered parts; the last one opened is remembered for the next visit.
-const VIEWS=["pruefung","allgemein","themen"];
+// Three exam parts (Teil 1–3), each with three numbered steps. The last step
+// opened is remembered per Teil; VIEW_KEY keeps the last one overall, which
+// also tells which Teil to open on the next visit.
+const TEILE={teil1:["pruefung","allgemein","themen"],teil2:["t2-pruefung","t2-redemittel","t2-aufgaben"],teil3:["t3-pruefung","t3-redemittel","t3-aufgaben"]};
+const lastView={teil1:"pruefung",teil2:"t2-pruefung",teil3:"t3-pruefung"};
+function teilOf(id){return Object.keys(TEILE).find(k=>TEILE[k].includes(id));}
 function setView(id,scroll){
-  document.querySelectorAll("#nav3 button").forEach(b=>{const on=b.dataset.view===id;b.classList.toggle("active",on);b.setAttribute("aria-current",on?"step":"false");});
+  const teil=teilOf(id);
+  lastView[teil]=id;
+  document.querySelectorAll("#teilnav button").forEach(b=>{const on=b.dataset.teil===teil;b.classList.toggle("active",on);b.setAttribute("aria-selected",on);});
+  document.querySelectorAll(".teil").forEach(el=>el.classList.toggle("active",el.id===teil));
+  const nav=document.querySelector("#"+teil+" .nav3");
+  nav.querySelectorAll("button").forEach(b=>{const on=b.dataset.view===id;b.classList.toggle("active",on);b.setAttribute("aria-current",on?"step":"false");});
   document.querySelectorAll(".view").forEach(view=>view.classList.toggle("active",view.id===id));
   try{localStorage.setItem(VIEW_KEY,id);}catch(e){}
-  if(scroll)document.getElementById("nav3").scrollIntoView({behavior:"smooth",block:"start"});
+  if(scroll)nav.scrollIntoView({behavior:"smooth",block:"start"});
 }
 document.querySelectorAll("[data-view]").forEach(b=>b.addEventListener("click",()=>setView(b.dataset.view,b.hasAttribute("data-scroll"))));
-try{const v=localStorage.getItem(VIEW_KEY);if(VIEWS.includes(v))setView(v,false);}catch(e){}
+document.querySelectorAll("#teilnav [data-teil]").forEach(b=>b.addEventListener("click",()=>setView(lastView[b.dataset.teil],false)));
+setView("pruefung",false);
+try{const v=localStorage.getItem(VIEW_KEY);if(teilOf(v))setView(v,false);}catch(e){}
 renderAll();
 </script>
 </body>

@@ -1,0 +1,185 @@
+{
+ "id": "a2-reflexive-verben",
+ "level": "A2",
+ "titel": "Reflexive Verben",
+ "regel": {
+  "en": "A Reflexivpronomen refers back to the subject. Its form depends on person and case; use Dativ when an additional Akkusativ object requires it: ich → mich/mir; du → dich/dir; er/sie/es → sich; wir → uns; ihr → euch.",
+  "tr": "Reflexivpronomen özneye geri gönderme yapar. Biçimi kişi ve hâle bağlıdır; yapı başka bir Akkusativ nesnesi içeriyorsa gerektiğinde Dativ kullanılır: ich → mich/mir; du → dich/dir; er/sie/es → sich; wir → uns; ihr → euch.",
+  "sq": "Një Reflexivpronomen i referohet kryefjalës. Forma varet nga veta dhe rasa; me një kundrinor tjetër në Akkusativ përdoret Dativ kur e kërkon ndërtimi: ich → mich/mir; du → dich/dir; er/sie/es → sich; wir → uns; ihr → euch.",
+  "uk": "Reflexivpronomen стосується підмета. Його форма залежить від особи й відмінка; з додатковим об’єктом у Akkusativ за потреби вживайте Dativ: ich → mich/mir; du → dich/dir; er/sie/es → sich; wir → uns; ihr → euch.",
+  "ar": "يعود Reflexivpronomen إلى الفاعل. تعتمد صيغته على الشخص والحالة؛ ومع مفعول إضافي في Akkusativ نستخدم Dativ عندما يتطلب التركيب ذلك: ich → mich/mir; du → dich/dir; er/sie/es → sich; wir → uns; ihr → euch.",
+  "fa": "Reflexivpronomen به فاعل برمی‌گردد. شکل آن به شخص وحالت بستگی دارد؛ در ساختارهای لازم با مفعول Akkusativ اضافی، Dativ به کار می‌رود: ich → mich/mir; du → dich/dir; er/sie/es → sich; wir → uns; ihr → euch."
+ },
+ "fragen": [
+  {
+   "satz": "Ich beeile ___ heute.",
+   "richtig": "mich",
+   "falsch": [
+    "mir",
+    "dich",
+    "sich"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is sich beeilen; ich → mich, Akkusativ. The matching form is mich.",
+    "tr": "Buradaki dilbilgisi yapısı: sich beeilen; ich → mich, Akkusativ. Buna uyan biçim mich olur.",
+    "sq": "Modeli gramatikor këtu është sich beeilen; ich → mich, Akkusativ. Forma që përputhet është mich.",
+    "uk": "Граматична модель тут: sich beeilen; ich → mich, Akkusativ. Відповідна форма — mich.",
+    "ar": "النمط النحوي هنا هو sich beeilen; ich → mich, Akkusativ. الصيغة المناسبة هي mich.",
+    "fa": "الگوی دستوری اینجا چنین است: sich beeilen; ich → mich, Akkusativ. شکل مناسب mich است."
+   }
+  },
+  {
+   "satz": "Du erholst ___ am Wochenende.",
+   "richtig": "dich",
+   "falsch": [
+    "dir",
+    "mich",
+    "sich"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is sich erholen; du → dich, Akkusativ. The matching form is dich.",
+    "tr": "Buradaki dilbilgisi yapısı: sich erholen; du → dich, Akkusativ. Buna uyan biçim dich olur.",
+    "sq": "Modeli gramatikor këtu është sich erholen; du → dich, Akkusativ. Forma që përputhet është dich.",
+    "uk": "Граматична модель тут: sich erholen; du → dich, Akkusativ. Відповідна форма — dich.",
+    "ar": "النمط النحوي هنا هو sich erholen; du → dich, Akkusativ. الصيغة المناسبة هي dich.",
+    "fa": "الگوی دستوری اینجا چنین است: sich erholen; du → dich, Akkusativ. شکل مناسب dich است."
+   }
+  },
+  {
+   "satz": "Mia ruht ___ nach dem Sport aus.",
+   "richtig": "sich",
+   "falsch": [
+    "ihr",
+    "mich",
+    "dich"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is sich ausruhen; Mia → sich, Akkusativ. The matching form is sich.",
+    "tr": "Buradaki dilbilgisi yapısı: sich ausruhen; Mia → sich, Akkusativ. Buna uyan biçim sich olur.",
+    "sq": "Modeli gramatikor këtu është sich ausruhen; Mia → sich, Akkusativ. Forma që përputhet është sich.",
+    "uk": "Граматична модель тут: sich ausruhen; Mia → sich, Akkusativ. Відповідна форма — sich.",
+    "ar": "النمط النحوي هنا هو sich ausruhen; Mia → sich, Akkusativ. الصيغة المناسبة هي sich.",
+    "fa": "الگوی دستوری اینجا چنین است: sich ausruhen; Mia → sich, Akkusativ. شکل مناسب sich است."
+   }
+  },
+  {
+   "satz": "Wir beeilen ___ nicht.",
+   "richtig": "uns",
+   "falsch": [
+    "euch",
+    "sich",
+    "mich"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is sich beeilen; wir → uns. The matching form is uns.",
+    "tr": "Buradaki dilbilgisi yapısı: sich beeilen; wir → uns. Buna uyan biçim uns olur.",
+    "sq": "Modeli gramatikor këtu është sich beeilen; wir → uns. Forma që përputhet është uns.",
+    "uk": "Граматична модель тут: sich beeilen; wir → uns. Відповідна форма — uns.",
+    "ar": "النمط النحوي هنا هو sich beeilen; wir → uns. الصيغة المناسبة هي uns.",
+    "fa": "الگوی دستوری اینجا چنین است: sich beeilen; wir → uns. شکل مناسب uns است."
+   }
+  },
+  {
+   "satz": "Ihr kennt ___ hier gut aus.",
+   "richtig": "euch",
+   "falsch": [
+    "uns",
+    "sich",
+    "dich"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is sich auskennen; ihr → euch. The matching form is euch.",
+    "tr": "Buradaki dilbilgisi yapısı: sich auskennen; ihr → euch. Buna uyan biçim euch olur.",
+    "sq": "Modeli gramatikor këtu është sich auskennen; ihr → euch. Forma që përputhet është euch.",
+    "uk": "Граматична модель тут: sich auskennen; ihr → euch. Відповідна форма — euch.",
+    "ar": "النمط النحوي هنا هو sich auskennen; ihr → euch. الصيغة المناسبة هي euch.",
+    "fa": "الگوی دستوری اینجا چنین است: sich auskennen; ihr → euch. شکل مناسب euch است."
+   }
+  },
+  {
+   "satz": "Die Kinder erholen ___ im Urlaub.",
+   "richtig": "sich",
+   "falsch": [
+    "ihnen",
+    "uns",
+    "euch"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is sich erholen; sie (Plural) → sich. The matching form is sich.",
+    "tr": "Buradaki dilbilgisi yapısı: sich erholen; sie (Plural) → sich. Buna uyan biçim sich olur.",
+    "sq": "Modeli gramatikor këtu është sich erholen; sie (Plural) → sich. Forma që përputhet është sich.",
+    "uk": "Граматична модель тут: sich erholen; sie (Plural) → sich. Відповідна форма — sich.",
+    "ar": "النمط النحوي هنا هو sich erholen; sie (Plural) → sich. الصيغة المناسبة هي sich.",
+    "fa": "الگوی دستوری اینجا چنین است: sich erholen; sie (Plural) → sich. شکل مناسب sich است."
+   }
+  },
+  {
+   "satz": "Ich wasche ___ die Hände.",
+   "richtig": "mir",
+   "falsch": [
+    "mich",
+    "dich",
+    "sich"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is sich die Hände waschen; die Hände = Akkusativ, ich → mir (Dativ). The matching form is mir.",
+    "tr": "Buradaki dilbilgisi yapısı: sich die Hände waschen; die Hände = Akkusativ, ich → mir (Dativ). Buna uyan biçim mir olur.",
+    "sq": "Modeli gramatikor këtu është sich die Hände waschen; die Hände = Akkusativ, ich → mir (Dativ). Forma që përputhet është mir.",
+    "uk": "Граматична модель тут: sich die Hände waschen; die Hände = Akkusativ, ich → mir (Dativ). Відповідна форма — mir.",
+    "ar": "النمط النحوي هنا هو sich die Hände waschen; die Hände = Akkusativ, ich → mir (Dativ). الصيغة المناسبة هي mir.",
+    "fa": "الگوی دستوری اینجا چنین است: sich die Hände waschen; die Hände = Akkusativ, ich → mir (Dativ). شکل مناسب mir است."
+   }
+  },
+  {
+   "satz": "Du putzt ___ die Zähne.",
+   "richtig": "dir",
+   "falsch": [
+    "dich",
+    "mich",
+    "sich"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is sich die Zähne putzen; die Zähne = Akkusativ, du → dir (Dativ). The matching form is dir.",
+    "tr": "Buradaki dilbilgisi yapısı: sich die Zähne putzen; die Zähne = Akkusativ, du → dir (Dativ). Buna uyan biçim dir olur.",
+    "sq": "Modeli gramatikor këtu është sich die Zähne putzen; die Zähne = Akkusativ, du → dir (Dativ). Forma që përputhet është dir.",
+    "uk": "Граматична модель тут: sich die Zähne putzen; die Zähne = Akkusativ, du → dir (Dativ). Відповідна форма — dir.",
+    "ar": "النمط النحوي هنا هو sich die Zähne putzen; die Zähne = Akkusativ, du → dir (Dativ). الصيغة المناسبة هي dir.",
+    "fa": "الگوی دستوری اینجا چنین است: sich die Zähne putzen; die Zähne = Akkusativ, du → dir (Dativ). شکل مناسب dir است."
+   }
+  },
+  {
+   "satz": "Ich irre ___ selten.",
+   "richtig": "mich",
+   "falsch": [
+    "mir",
+    "dich",
+    "sich"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is sich irren; ich → mich, Akkusativ. The matching form is mich.",
+    "tr": "Buradaki dilbilgisi yapısı: sich irren; ich → mich, Akkusativ. Buna uyan biçim mich olur.",
+    "sq": "Modeli gramatikor këtu është sich irren; ich → mich, Akkusativ. Forma që përputhet është mich.",
+    "uk": "Граматична модель тут: sich irren; ich → mich, Akkusativ. Відповідна форма — mich.",
+    "ar": "النمط النحوي هنا هو sich irren; ich → mich, Akkusativ. الصيغة المناسبة هي mich.",
+    "fa": "الگوی دستوری اینجا چنین است: sich irren; ich → mich, Akkusativ. شکل مناسب mich است."
+   }
+  },
+  {
+   "satz": "Ihr bedankt ___ für die Einladung.",
+   "richtig": "euch",
+   "falsch": [
+    "uns",
+    "sich",
+    "dich"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is sich bedanken; ihr → euch. The matching form is euch.",
+    "tr": "Buradaki dilbilgisi yapısı: sich bedanken; ihr → euch. Buna uyan biçim euch olur.",
+    "sq": "Modeli gramatikor këtu është sich bedanken; ihr → euch. Forma që përputhet është euch.",
+    "uk": "Граматична модель тут: sich bedanken; ihr → euch. Відповідна форма — euch.",
+    "ar": "النمط النحوي هنا هو sich bedanken; ihr → euch. الصيغة المناسبة هي euch.",
+    "fa": "الگوی دستوری اینجا چنین است: sich bedanken; ihr → euch. شکل مناسب euch است."
+   }
+  }
+ ]
+}

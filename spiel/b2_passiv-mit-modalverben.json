@@ -1,0 +1,185 @@
+{
+ "id": "b2-passiv-mit-modalverben",
+ "level": "B2",
+ "titel": "Passiv mit Modalverben",
+ "regel": {
+  "en": "Passiv with a Modalverb uses the Modalverb as the conjugated verb. At the end, put Partizip II followed by the Infinitiv werden: Modalverb + Partizip II + werden: Der Brief muss geschrieben werden.",
+  "tr": "Modalverb içeren Passiv yapısında çekimli fiil Modalverb olur. Sonda önce Partizip II, sonra Infinitiv werden gelir: Modalverb + Partizip II + werden: Der Brief muss geschrieben werden.",
+  "sq": "Në Passiv me Modalverb, Modalverb është folja e zgjedhuar. Në fund vendoset Partizip II dhe pastaj Infinitiv werden: Modalverb + Partizip II + werden: Der Brief muss geschrieben werden.",
+  "uk": "У Passiv з Modalverb саме Modalverb є змінюваним дієсловом. Наприкінці стоїть Partizip II, а потім Infinitiv werden: Modalverb + Partizip II + werden: Der Brief muss geschrieben werden.",
+  "ar": "في Passiv مع Modalverb يكون Modalverb هو الفعل المصرّف. يأتي في النهاية Partizip II ثم Infinitiv werden: Modalverb + Partizip II + werden: Der Brief muss geschrieben werden.",
+  "fa": "در Passiv همراه Modalverb، خود Modalverb صرف می‌شود. در پایان Partizip II وسپس Infinitiv werden می‌آید: Modalverb + Partizip II + werden: Der Brief muss geschrieben werden."
+ },
+ "fragen": [
+  {
+   "satz": "Das Formular muss heute ___.",
+   "richtig": "ausgefüllt werden",
+   "falsch": [
+    "ausgefüllt wird",
+    "ausfüllen werden",
+    "ausgefüllt worden"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Passiv mit müssen: Partizip II ausgefüllt + werden. The matching form is ausgefüllt werden.",
+    "tr": "Buradaki dilbilgisi yapısı: Passiv mit müssen: Partizip II ausgefüllt + werden. Buna uyan biçim ausgefüllt werden olur.",
+    "sq": "Modeli gramatikor këtu është Passiv mit müssen: Partizip II ausgefüllt + werden. Forma që përputhet është ausgefüllt werden.",
+    "uk": "Граматична модель тут: Passiv mit müssen: Partizip II ausgefüllt + werden. Відповідна форма — ausgefüllt werden.",
+    "ar": "النمط النحوي هنا هو Passiv mit müssen: Partizip II ausgefüllt + werden. الصيغة المناسبة هي ausgefüllt werden.",
+    "fa": "الگوی دستوری اینجا چنین است: Passiv mit müssen: Partizip II ausgefüllt + werden. شکل مناسب ausgefüllt werden است."
+   }
+  },
+  {
+   "satz": "Morgen sollen die Fenster ___ werden.",
+   "richtig": "geputzt",
+   "falsch": [
+    "putzen",
+    "putzt",
+    "putzte"
+   ],
+   "erklaerung": {
+    "en": "The required construction is Passiv mit Modalverb: sollen + Partizip II geputzt + werden. This gives geputzt.",
+    "tr": "Gereken yapı: Passiv mit Modalverb: sollen + Partizip II geputzt + werden. Bu nedenle geputzt kullanılır.",
+    "sq": "Ndërtimi i kërkuar është Passiv mit Modalverb: sollen + Partizip II geputzt + werden. Prandaj përdoret geputzt.",
+    "uk": "Потрібна конструкція: Passiv mit Modalverb: sollen + Partizip II geputzt + werden. Тому вживаємо geputzt.",
+    "ar": "التركيب المطلوب هو Passiv mit Modalverb: sollen + Partizip II geputzt + werden. لذلك نستخدم geputzt.",
+    "fa": "ساختار لازم چنین است: Passiv mit Modalverb: sollen + Partizip II geputzt + werden. بنابراین از geputzt استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Das Fahrrad ___ hier repariert werden.",
+   "richtig": "kann",
+   "falsch": [
+    "können",
+    "kannst",
+    "könnt"
+   ],
+   "erklaerung": {
+    "en": "The required construction is das Fahrrad (Singular) + kann + repariert werden. This gives kann.",
+    "tr": "Gereken yapı: das Fahrrad (Singular) + kann + repariert werden. Bu nedenle kann kullanılır.",
+    "sq": "Ndërtimi i kërkuar është das Fahrrad (Singular) + kann + repariert werden. Prandaj përdoret kann.",
+    "uk": "Потрібна конструкція: das Fahrrad (Singular) + kann + repariert werden. Тому вживаємо kann.",
+    "ar": "التركيب المطلوب هو das Fahrrad (Singular) + kann + repariert werden. لذلك نستخدم kann.",
+    "fa": "ساختار لازم چنین است: das Fahrrad (Singular) + kann + repariert werden. بنابراین از kann استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Auf dem Schild steht, dass die Tür nicht ___.",
+   "richtig": "blockiert werden darf",
+   "falsch": [
+    "darf blockiert werden",
+    "blockieren werden darf",
+    "blockiert worden darf"
+   ],
+   "erklaerung": {
+    "en": "The required construction is Nebensatz: Partizip II + werden + Modalverb → blockiert werden darf. This gives blockiert werden darf.",
+    "tr": "Gereken yapı: Nebensatz: Partizip II + werden + Modalverb → blockiert werden darf. Bu nedenle blockiert werden darf kullanılır.",
+    "sq": "Ndërtimi i kërkuar është Nebensatz: Partizip II + werden + Modalverb → blockiert werden darf. Prandaj përdoret blockiert werden darf.",
+    "uk": "Потрібна конструкція: Nebensatz: Partizip II + werden + Modalverb → blockiert werden darf. Тому вживаємо blockiert werden darf.",
+    "ar": "التركيب المطلوب هو Nebensatz: Partizip II + werden + Modalverb → blockiert werden darf. لذلك نستخدم blockiert werden darf.",
+    "fa": "ساختار لازم چنین است: Nebensatz: Partizip II + werden + Modalverb → blockiert werden darf. بنابراین از blockiert werden darf استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Der Kuchen ___ noch gebacken werden.",
+   "richtig": "muss",
+   "falsch": [
+    "müssen",
+    "musst",
+    "müsst"
+   ],
+   "erklaerung": {
+    "en": "The required construction is der Kuchen (Singular) + muss + gebacken werden. This gives muss.",
+    "tr": "Gereken yapı: der Kuchen (Singular) + muss + gebacken werden. Bu nedenle muss kullanılır.",
+    "sq": "Ndërtimi i kërkuar është der Kuchen (Singular) + muss + gebacken werden. Prandaj përdoret muss.",
+    "uk": "Потрібна конструкція: der Kuchen (Singular) + muss + gebacken werden. Тому вживаємо muss.",
+    "ar": "التركيب المطلوب هو der Kuchen (Singular) + muss + gebacken werden. لذلك نستخدم muss.",
+    "fa": "ساختار لازم چنین است: der Kuchen (Singular) + muss + gebacken werden. بنابراین از muss استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Die Bestellung sollte gestern geliefert ___.",
+   "richtig": "werden",
+   "falsch": [
+    "worden",
+    "wurde",
+    "werde"
+   ],
+   "erklaerung": {
+    "en": "The required construction is Modalverb + geliefert + Infinitiv werden. This gives werden.",
+    "tr": "Gereken yapı: Modalverb + geliefert + Infinitiv werden. Bu nedenle werden kullanılır.",
+    "sq": "Ndërtimi i kërkuar është Modalverb + geliefert + Infinitiv werden. Prandaj përdoret werden.",
+    "uk": "Потрібна конструкція: Modalverb + geliefert + Infinitiv werden. Тому вживаємо werden.",
+    "ar": "التركيب المطلوب هو Modalverb + geliefert + Infinitiv werden. لذلك نستخدم werden.",
+    "fa": "ساختار لازم چنین است: Modalverb + geliefert + Infinitiv werden. بنابراین از werden استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wir wussten, dass die Bücher online ___.",
+   "richtig": "bestellt werden konnten",
+   "falsch": [
+    "konnten bestellt werden",
+    "bestellt wurden konnten",
+    "bestellen werden konnten"
+   ],
+   "erklaerung": {
+    "en": "The required construction is Nebensatz: bestellt + werden + konnten. This gives bestellt werden konnten.",
+    "tr": "Gereken yapı: Nebensatz: bestellt + werden + konnten. Bu nedenle bestellt werden konnten kullanılır.",
+    "sq": "Ndërtimi i kërkuar është Nebensatz: bestellt + werden + konnten. Prandaj përdoret bestellt werden konnten.",
+    "uk": "Потрібна конструкція: Nebensatz: bestellt + werden + konnten. Тому вживаємо bestellt werden konnten.",
+    "ar": "التركيب المطلوب هو Nebensatz: bestellt + werden + konnten. لذلك نستخدم bestellt werden konnten.",
+    "fa": "ساختار لازم چنین است: Nebensatz: bestellt + werden + konnten. بنابراین از bestellt werden konnten استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Das Paket durfte dort ___ werden.",
+   "richtig": "abgegeben",
+   "falsch": [
+    "abgeben",
+    "abgibt",
+    "abgab"
+   ],
+   "erklaerung": {
+    "en": "The required construction is Passiv mit durfte: Partizip II abgegeben + werden. This gives abgegeben.",
+    "tr": "Gereken yapı: Passiv mit durfte: Partizip II abgegeben + werden. Bu nedenle abgegeben kullanılır.",
+    "sq": "Ndërtimi i kërkuar është Passiv mit durfte: Partizip II abgegeben + werden. Prandaj përdoret abgegeben.",
+    "uk": "Потрібна конструкція: Passiv mit durfte: Partizip II abgegeben + werden. Тому вживаємо abgegeben.",
+    "ar": "التركيب المطلوب هو Passiv mit durfte: Partizip II abgegeben + werden. لذلك نستخدم abgegeben.",
+    "fa": "ساختار لازم چنین است: Passiv mit durfte: Partizip II abgegeben + werden. بنابراین از abgegeben استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Bevor die Gäste kamen, ___ der Raum aufgeräumt werden.",
+   "richtig": "musste",
+   "falsch": [
+    "mussten",
+    "musstest",
+    "musstet"
+   ],
+   "erklaerung": {
+    "en": "The required construction is der Raum (Singular), Präteritum: musste + aufgeräumt werden. This gives musste.",
+    "tr": "Gereken yapı: der Raum (Singular), Präteritum: musste + aufgeräumt werden. Bu nedenle musste kullanılır.",
+    "sq": "Ndërtimi i kërkuar është der Raum (Singular), Präteritum: musste + aufgeräumt werden. Prandaj përdoret musste.",
+    "uk": "Потрібна конструкція: der Raum (Singular), Präteritum: musste + aufgeräumt werden. Тому вживаємо musste.",
+    "ar": "التركيب المطلوب هو der Raum (Singular), Präteritum: musste + aufgeräumt werden. لذلك نستخدم musste.",
+    "fa": "ساختار لازم چنین است: der Raum (Singular), Präteritum: musste + aufgeräumt werden. بنابراین از musste استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wann soll die Rechnung ___?",
+   "richtig": "bezahlt werden",
+   "falsch": [
+    "bezahlt wird",
+    "bezahlen werden",
+    "bezahlt worden"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Passiv mit sollen: Partizip II bezahlt + werden. The matching form is bezahlt werden.",
+    "tr": "Buradaki dilbilgisi yapısı: Passiv mit sollen: Partizip II bezahlt + werden. Buna uyan biçim bezahlt werden olur.",
+    "sq": "Modeli gramatikor këtu është Passiv mit sollen: Partizip II bezahlt + werden. Forma që përputhet është bezahlt werden.",
+    "uk": "Граматична модель тут: Passiv mit sollen: Partizip II bezahlt + werden. Відповідна форма — bezahlt werden.",
+    "ar": "النمط النحوي هنا هو Passiv mit sollen: Partizip II bezahlt + werden. الصيغة المناسبة هي bezahlt werden.",
+    "fa": "الگوی دستوری اینجا چنین است: Passiv mit sollen: Partizip II bezahlt + werden. شکل مناسب bezahlt werden است."
+   }
+  }
+ ]
+}

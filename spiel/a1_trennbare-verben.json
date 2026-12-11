@@ -1,0 +1,185 @@
+{
+ "id": "a1-trennbare-verben",
+ "level": "A1",
+ "titel": "Trennbare Verben",
+ "regel": {
+  "en": "In a main clause a separable prefix moves to the end. Conjugate the verb in second position: aufstehen → ich stehe auf; einkaufen → wir kaufen ein.",
+  "tr": "Ana cümlede ayrılabilen ön ek sona gider. Fiilin çekimli bölümü ikinci konumdadır: aufstehen → ich stehe auf; einkaufen → wir kaufen ein.",
+  "sq": "Në fjalinë kryesore parashtesa e ndashme kalon në fund. Folja e zgjedhuar është në pozicionin e dytë: aufstehen → ich stehe auf; einkaufen → wir kaufen ein.",
+  "uk": "У головному реченні відокремлюваний префікс переходить у кінець. Змінювана частина дієслова стоїть на другому місці: aufstehen → ich stehe auf; einkaufen → wir kaufen ein.",
+  "ar": "في الجملة الرئيسية تنتقل السابقة القابلة للفصل إلى النهاية. يأتي الجزء المصرّف من الفعل في الموقع الثاني: aufstehen → ich stehe auf; einkaufen → wir kaufen ein.",
+  "fa": "در جملهٔ اصلی پیشوند جداشدنی به پایان می‌رود. بخش صرف‌شدهٔ فعل در جایگاه دوم می‌آید: aufstehen → ich stehe auf; einkaufen → wir kaufen ein."
+ },
+ "fragen": [
+  {
+   "satz": "Ich ___ um sieben Uhr auf.",
+   "richtig": "stehe",
+   "falsch": [
+    "aufstehe",
+    "stehen",
+    "stehst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is aufstehen → ich stehe … auf. The matching form is stehe.",
+    "tr": "Buradaki dilbilgisi yapısı: aufstehen → ich stehe … auf. Buna uyan biçim stehe olur.",
+    "sq": "Modeli gramatikor këtu është aufstehen → ich stehe … auf. Forma që përputhet është stehe.",
+    "uk": "Граматична модель тут: aufstehen → ich stehe … auf. Відповідна форма — stehe.",
+    "ar": "النمط النحوي هنا هو aufstehen → ich stehe … auf. الصيغة المناسبة هي stehe.",
+    "fa": "الگوی دستوری اینجا چنین است: aufstehen → ich stehe … auf. شکل مناسب stehe است."
+   }
+  },
+  {
+   "satz": "Du ___ heute ein.",
+   "richtig": "kaufst",
+   "falsch": [
+    "einkaufst",
+    "kaufen",
+    "kaufe"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is einkaufen → du kaufst … ein. The matching form is kaufst.",
+    "tr": "Buradaki dilbilgisi yapısı: einkaufen → du kaufst … ein. Buna uyan biçim kaufst olur.",
+    "sq": "Modeli gramatikor këtu është einkaufen → du kaufst … ein. Forma që përputhet është kaufst.",
+    "uk": "Граматична модель тут: einkaufen → du kaufst … ein. Відповідна форма — kaufst.",
+    "ar": "النمط النحوي هنا هو einkaufen → du kaufst … ein. الصيغة المناسبة هي kaufst.",
+    "fa": "الگوی دستوری اینجا چنین است: einkaufen → du kaufst … ein. شکل مناسب kaufst است."
+   }
+  },
+  {
+   "satz": "Mia ___ ihre Oma an.",
+   "richtig": "ruft",
+   "falsch": [
+    "anruft",
+    "rufen",
+    "rufst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is anrufen → Mia ruft … an. The matching form is ruft.",
+    "tr": "Buradaki dilbilgisi yapısı: anrufen → Mia ruft … an. Buna uyan biçim ruft olur.",
+    "sq": "Modeli gramatikor këtu është anrufen → Mia ruft … an. Forma që përputhet është ruft.",
+    "uk": "Граматична модель тут: anrufen → Mia ruft … an. Відповідна форма — ruft.",
+    "ar": "النمط النحوي هنا هو anrufen → Mia ruft … an. الصيغة المناسبة هي ruft.",
+    "fa": "الگوی دستوری اینجا چنین است: anrufen → Mia ruft … an. شکل مناسب ruft است."
+   }
+  },
+  {
+   "satz": "Wir ___ heute mit.",
+   "richtig": "kommen",
+   "falsch": [
+    "mitkommen",
+    "kommt",
+    "kommst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is mitkommen → wir kommen … mit. The matching form is kommen.",
+    "tr": "Buradaki dilbilgisi yapısı: mitkommen → wir kommen … mit. Buna uyan biçim kommen olur.",
+    "sq": "Modeli gramatikor këtu është mitkommen → wir kommen … mit. Forma që përputhet është kommen.",
+    "uk": "Граматична модель тут: mitkommen → wir kommen … mit. Відповідна форма — kommen.",
+    "ar": "النمط النحوي هنا هو mitkommen → wir kommen … mit. الصيغة المناسبة هي kommen.",
+    "fa": "الگوی دستوری اینجا چنین است: mitkommen → wir kommen … mit. شکل مناسب kommen است."
+   }
+  },
+  {
+   "satz": "Ihr ___ die Tür zu.",
+   "richtig": "macht",
+   "falsch": [
+    "zumacht",
+    "machen",
+    "mache"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is zumachen → ihr macht … zu. The matching form is macht.",
+    "tr": "Buradaki dilbilgisi yapısı: zumachen → ihr macht … zu. Buna uyan biçim macht olur.",
+    "sq": "Modeli gramatikor këtu është zumachen → ihr macht … zu. Forma që përputhet është macht.",
+    "uk": "Граматична модель тут: zumachen → ihr macht … zu. Відповідна форма — macht.",
+    "ar": "النمط النحوي هنا هو zumachen → ihr macht … zu. الصيغة المناسبة هي macht.",
+    "fa": "الگوی دستوری اینجا چنین است: zumachen → ihr macht … zu. شکل مناسب macht است."
+   }
+  },
+  {
+   "satz": "Der Kurs ___ um neun Uhr an.",
+   "richtig": "fängt",
+   "falsch": [
+    "anfängt",
+    "fangen",
+    "fängst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is anfangen → der Kurs fängt … an. The matching form is fängt.",
+    "tr": "Buradaki dilbilgisi yapısı: anfangen → der Kurs fängt … an. Buna uyan biçim fängt olur.",
+    "sq": "Modeli gramatikor këtu është anfangen → der Kurs fängt … an. Forma që përputhet është fängt.",
+    "uk": "Граматична модель тут: anfangen → der Kurs fängt … an. Відповідна форма — fängt.",
+    "ar": "النمط النحوي هنا هو anfangen → der Kurs fängt … an. الصيغة المناسبة هي fängt.",
+    "fa": "الگوی دستوری اینجا چنین است: anfangen → der Kurs fängt … an. شکل مناسب fängt است."
+   }
+  },
+  {
+   "satz": "Ich ___ die Jacke an.",
+   "richtig": "ziehe",
+   "falsch": [
+    "anziehe",
+    "zieht",
+    "ziehst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is anziehen → ich ziehe … an. The matching form is ziehe.",
+    "tr": "Buradaki dilbilgisi yapısı: anziehen → ich ziehe … an. Buna uyan biçim ziehe olur.",
+    "sq": "Modeli gramatikor këtu është anziehen → ich ziehe … an. Forma që përputhet është ziehe.",
+    "uk": "Граматична модель тут: anziehen → ich ziehe … an. Відповідна форма — ziehe.",
+    "ar": "النمط النحوي هنا هو anziehen → ich ziehe … an. الصيغة المناسبة هي ziehe.",
+    "fa": "الگوی دستوری اینجا چنین است: anziehen → ich ziehe … an. شکل مناسب ziehe است."
+   }
+  },
+  {
+   "satz": "Du ___ das Fenster auf.",
+   "richtig": "machst",
+   "falsch": [
+    "aufmachst",
+    "machen",
+    "mache"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is aufmachen → du machst … auf. The matching form is machst.",
+    "tr": "Buradaki dilbilgisi yapısı: aufmachen → du machst … auf. Buna uyan biçim machst olur.",
+    "sq": "Modeli gramatikor këtu është aufmachen → du machst … auf. Forma që përputhet është machst.",
+    "uk": "Граматична модель тут: aufmachen → du machst … auf. Відповідна форма — machst.",
+    "ar": "النمط النحوي هنا هو aufmachen → du machst … auf. الصيغة المناسبة هي machst.",
+    "fa": "الگوی دستوری اینجا چنین است: aufmachen → du machst … auf. شکل مناسب machst است."
+   }
+  },
+  {
+   "satz": "Wir ___ die Küche auf.",
+   "richtig": "räumen",
+   "falsch": [
+    "aufräumen",
+    "räumt",
+    "räume"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is aufräumen → wir räumen … auf. The matching form is räumen.",
+    "tr": "Buradaki dilbilgisi yapısı: aufräumen → wir räumen … auf. Buna uyan biçim räumen olur.",
+    "sq": "Modeli gramatikor këtu është aufräumen → wir räumen … auf. Forma që përputhet është räumen.",
+    "uk": "Граматична модель тут: aufräumen → wir räumen … auf. Відповідна форма — räumen.",
+    "ar": "النمط النحوي هنا هو aufräumen → wir räumen … auf. الصيغة المناسبة هي räumen.",
+    "fa": "الگوی دستوری اینجا چنین است: aufräumen → wir räumen … auf. شکل مناسب räumen است."
+   }
+  },
+  {
+   "satz": "Ihr ___ den Kuchen mit.",
+   "richtig": "bringt",
+   "falsch": [
+    "mitbringt",
+    "bringen",
+    "bringe"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is mitbringen → ihr bringt … mit. The matching form is bringt.",
+    "tr": "Buradaki dilbilgisi yapısı: mitbringen → ihr bringt … mit. Buna uyan biçim bringt olur.",
+    "sq": "Modeli gramatikor këtu është mitbringen → ihr bringt … mit. Forma që përputhet është bringt.",
+    "uk": "Граматична модель тут: mitbringen → ihr bringt … mit. Відповідна форма — bringt.",
+    "ar": "النمط النحوي هنا هو mitbringen → ihr bringt … mit. الصيغة المناسبة هي bringt.",
+    "fa": "الگوی دستوری اینجا چنین است: mitbringen → ihr bringt … mit. شکل مناسب bringt است."
+   }
+  }
+ ]
+}

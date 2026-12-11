@@ -1,0 +1,185 @@
+{
+ "id": "b1-da-und-wo-woerter",
+ "level": "B1",
+ "titel": "da- und wo-Wörter",
+ "regel": {
+  "en": "da-words refer to things or whole statements; wo-words ask about them. Use the preposition required by the verb and add r before a vowel: auf → darauf/worauf; mit → damit/womit; an → daran/woran.",
+  "tr": "da sözcükleri nesnelere veya tüm ifadelere gönderme yapar; wo sözcükleri bunları sorar. Fiilin gerektirdiği edatı kullanın; ünlüden önce r eklenir: auf → darauf/worauf; mit → damit/womit; an → daran/woran.",
+  "sq": "Fjalët me da- i referohen gjërave ose thënieve të plota; fjalët me wo- pyesin për to. Përdorni parafjalën që kërkon folja dhe shtoni r para një zanoreje: auf → darauf/worauf; mit → damit/womit; an → daran/woran.",
+  "uk": "Слова з da- посилаються на речі або цілі висловлювання; слова з wo- запитують про них. Використовуйте потрібний дієслову прийменник і додавайте r перед голосною: auf → darauf/worauf; mit → damit/womit; an → daran/woran.",
+  "ar": "تشير كلمات da- إلى الأشياء أو الجمل كاملةً، وتسأل عنها كلمات wo-. استخدم حرف الجر الذي يتطلبه الفعل، وأضف r قبل حرف العلة: auf → darauf/worauf; mit → damit/womit; an → daran/woran.",
+  "fa": "واژه‌های da- به چیزها یا کل جمله اشاره می‌کنند وواژه‌های wo- دربارهٔ آن‌ها می‌پرسند. حرف اضافهٔ لازم فعل را به کار ببرید وپیش از واکه r اضافه کنید: auf → darauf/worauf; mit → damit/womit; an → daran/woran."
+ },
+ "fragen": [
+  {
+   "satz": "„___ wartest du?“ – „Auf den Bus.“",
+   "richtig": "Worauf",
+   "falsch": [
+    "Woran",
+    "Wofür",
+    "Woraus"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is warten auf → worauf. Here it requires Worauf.",
+    "tr": "Sabit ifade şöyledir: warten auf → worauf. Burada Worauf gerekir.",
+    "sq": "Shprehja e qëndrueshme është warten auf → worauf. Këtu kërkohet Worauf.",
+    "uk": "Усталений вислів: warten auf → worauf. Тут потрібне Worauf.",
+    "ar": "التعبير الثابت هو warten auf → worauf. هنا يلزم استخدام Worauf.",
+    "fa": "عبارت ثابت چنین است: warten auf → worauf. اینجا Worauf لازم است."
+   }
+  },
+  {
+   "satz": "„___ interessierst du dich?“ – „Für Technik.“",
+   "richtig": "Wofür",
+   "falsch": [
+    "Woran",
+    "Womit",
+    "Worum"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is sich interessieren für → wofür. Here it requires Wofür.",
+    "tr": "Sabit ifade şöyledir: sich interessieren für → wofür. Burada Wofür gerekir.",
+    "sq": "Shprehja e qëndrueshme është sich interessieren für → wofür. Këtu kërkohet Wofür.",
+    "uk": "Усталений вислів: sich interessieren für → wofür. Тут потрібне Wofür.",
+    "ar": "التعبير الثابت هو sich interessieren für → wofür. هنا يلزم استخدام Wofür.",
+    "fa": "عبارت ثابت چنین است: sich interessieren für → wofür. اینجا Wofür لازم است."
+   }
+  },
+  {
+   "satz": "„___ träumst du?“ – „Von einer Reise.“",
+   "richtig": "Wovon",
+   "falsch": [
+    "Woran",
+    "Wofür",
+    "Woraus"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is träumen von → wovon. Here it requires Wovon.",
+    "tr": "Sabit ifade şöyledir: träumen von → wovon. Burada Wovon gerekir.",
+    "sq": "Shprehja e qëndrueshme është träumen von → wovon. Këtu kërkohet Wovon.",
+    "uk": "Усталений вислів: träumen von → wovon. Тут потрібне Wovon.",
+    "ar": "التعبير الثابت هو träumen von → wovon. هنا يلزم استخدام Wovon.",
+    "fa": "عبارت ثابت چنین است: träumen von → wovon. اینجا Wovon لازم است."
+   }
+  },
+  {
+   "satz": "„___ beschäftigst du dich?“ – „Mit Musik.“",
+   "richtig": "Womit",
+   "falsch": [
+    "Wofür",
+    "Woran",
+    "Worum"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is sich beschäftigen mit → womit. Here it requires Womit.",
+    "tr": "Sabit ifade şöyledir: sich beschäftigen mit → womit. Burada Womit gerekir.",
+    "sq": "Shprehja e qëndrueshme është sich beschäftigen mit → womit. Këtu kërkohet Womit.",
+    "uk": "Усталений вислів: sich beschäftigen mit → womit. Тут потрібне Womit.",
+    "ar": "التعبير الثابت هو sich beschäftigen mit → womit. هنا يلزم استخدام Womit.",
+    "fa": "عبارت ثابت چنین است: sich beschäftigen mit → womit. اینجا Womit لازم است."
+   }
+  },
+  {
+   "satz": "„___ hängt das ab?“ – „Vom Wetter.“",
+   "richtig": "Wovon",
+   "falsch": [
+    "Woran",
+    "Wofür",
+    "Worüber"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is abhängen von → wovon. Here it requires Wovon.",
+    "tr": "Sabit ifade şöyledir: abhängen von → wovon. Burada Wovon gerekir.",
+    "sq": "Shprehja e qëndrueshme është abhängen von → wovon. Këtu kërkohet Wovon.",
+    "uk": "Усталений вислів: abhängen von → wovon. Тут потрібне Wovon.",
+    "ar": "التعبير الثابت هو abhängen von → wovon. هنا يلزم استخدام Wovon.",
+    "fa": "عبارت ثابت چنین است: abhängen von → wovon. اینجا Wovon لازم است."
+   }
+  },
+  {
+   "satz": "Der Bus kommt bald. Ich warte ___.",
+   "richtig": "darauf",
+   "falsch": [
+    "daran",
+    "daraus",
+    "dafür"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is warten auf den Bus → darauf. Here it requires darauf.",
+    "tr": "Sabit ifade şöyledir: warten auf den Bus → darauf. Burada darauf gerekir.",
+    "sq": "Shprehja e qëndrueshme është warten auf den Bus → darauf. Këtu kërkohet darauf.",
+    "uk": "Усталений вислів: warten auf den Bus → darauf. Тут потрібне darauf.",
+    "ar": "التعبير الثابت هو warten auf den Bus → darauf. هنا يلزم استخدام darauf.",
+    "fa": "عبارت ثابت چنین است: warten auf den Bus → darauf. اینجا darauf لازم است."
+   }
+  },
+  {
+   "satz": "Musik ist spannend. Ich interessiere mich ___.",
+   "richtig": "dafür",
+   "falsch": [
+    "daran",
+    "damit",
+    "darum"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is sich interessieren für Musik → dafür. Here it requires dafür.",
+    "tr": "Sabit ifade şöyledir: sich interessieren für Musik → dafür. Burada dafür gerekir.",
+    "sq": "Shprehja e qëndrueshme është sich interessieren für Musik → dafür. Këtu kërkohet dafür.",
+    "uk": "Усталений вислів: sich interessieren für Musik → dafür. Тут потрібне dafür.",
+    "ar": "التعبير الثابت هو sich interessieren für Musik → dafür. هنا يلزم استخدام dafür.",
+    "fa": "عبارت ثابت چنین است: sich interessieren für Musik → dafür. اینجا dafür لازم است."
+   }
+  },
+  {
+   "satz": "Eine Reise ans Meer wäre schön. Ich träume ___.",
+   "richtig": "davon",
+   "falsch": [
+    "daran",
+    "dafür",
+    "daraus"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is träumen von einer Reise → davon. Here it requires davon.",
+    "tr": "Sabit ifade şöyledir: träumen von einer Reise → davon. Burada davon gerekir.",
+    "sq": "Shprehja e qëndrueshme është träumen von einer Reise → davon. Këtu kërkohet davon.",
+    "uk": "Усталений вислів: träumen von einer Reise → davon. Тут потрібне davon.",
+    "ar": "التعبير الثابت هو träumen von einer Reise → davon. هنا يلزم استخدام davon.",
+    "fa": "عبارت ثابت چنین است: träumen von einer Reise → davon. اینجا davon لازم است."
+   }
+  },
+  {
+   "satz": "Das neue Programm ist interessant. Ich beschäftige mich ___.",
+   "richtig": "damit",
+   "falsch": [
+    "daran",
+    "dafür",
+    "darum"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is sich beschäftigen mit dem Programm → damit. Here it requires damit.",
+    "tr": "Sabit ifade şöyledir: sich beschäftigen mit dem Programm → damit. Burada damit gerekir.",
+    "sq": "Shprehja e qëndrueshme është sich beschäftigen mit dem Programm → damit. Këtu kërkohet damit.",
+    "uk": "Усталений вислів: sich beschäftigen mit dem Programm → damit. Тут потрібне damit.",
+    "ar": "التعبير الثابت هو sich beschäftigen mit dem Programm → damit. هنا يلزم استخدام damit.",
+    "fa": "عبارت ثابت چنین است: sich beschäftigen mit dem Programm → damit. اینجا damit لازم است."
+   }
+  },
+  {
+   "satz": "Das Wetter entscheidet über unseren Ausflug. Alles hängt ___ ab.",
+   "richtig": "davon",
+   "falsch": [
+    "daran",
+    "dafür",
+    "darüber"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is abhängen vom Wetter → davon. Here it requires davon.",
+    "tr": "Sabit ifade şöyledir: abhängen vom Wetter → davon. Burada davon gerekir.",
+    "sq": "Shprehja e qëndrueshme është abhängen vom Wetter → davon. Këtu kërkohet davon.",
+    "uk": "Усталений вислів: abhängen vom Wetter → davon. Тут потрібне davon.",
+    "ar": "التعبير الثابت هو abhängen vom Wetter → davon. هنا يلزم استخدام davon.",
+    "fa": "عبارت ثابت چنین است: abhängen vom Wetter → davon. اینجا davon لازم است."
+   }
+  }
+ ]
+}

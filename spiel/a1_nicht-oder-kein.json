@@ -1,0 +1,185 @@
+{
+ "id": "a1-nicht-oder-kein",
+ "level": "A1",
+ "titel": "nicht oder kein",
+ "regel": {
+  "en": "kein negates an indefinite noun or a noun without an article. nicht negates adjectives, verbs and other phrases; kein changes its ending with the noun: kein Geld / keine Zeit / nicht teuer.",
+  "tr": "kein belirsiz veya artikelsiz bir ismi olumsuz yapar. nicht sıfatları, fiilleri ve diğer ifadeleri olumsuz yapar; kein isme göre ek alır: kein Geld / keine Zeit / nicht teuer.",
+  "sq": "kein mohon një emër të pashquar ose pa nyjë. nicht mohon mbiemra, folje dhe shprehje të tjera; kein ndryshon mbaresën sipas emrit: kein Geld / keine Zeit / nicht teuer.",
+  "uk": "kein заперечує неозначений іменник або іменник без артикля. nicht заперечує прикметники, дієслова та інші вислови; закінчення kein залежить від іменника: kein Geld / keine Zeit / nicht teuer.",
+  "ar": "تنفي kein اسمًا نكرة أو اسمًا بلا أداة. تنفي nicht الصفات والأفعال والعبارات الأخرى؛ وتتغير نهاية kein حسب الاسم: kein Geld / keine Zeit / nicht teuer.",
+  "fa": "kein اسم نامعین یا بدون حرف تعریف را منفی می‌کند. nicht صفت‌ها، فعل‌ها وعبارت‌های دیگر را منفی می‌کند؛ پسوند kein با اسم تغییر می‌کند: kein Geld / keine Zeit / nicht teuer."
+ },
+ "fragen": [
+  {
+   "satz": "Das Brot ist ___ teuer.",
+   "richtig": "nicht",
+   "falsch": [
+    "kein",
+    "keine",
+    "keinen"
+   ],
+   "erklaerung": {
+    "en": "Here the negative form follows this pattern: Adjektiv: nicht teuer. Use nicht with the noun or phrase shown.",
+    "tr": "Buradaki olumsuzluk yapısı: Adjektiv: nicht teuer. Verilen isim veya ifadeyle nicht kullanılır.",
+    "sq": "Këtu forma mohuese ndjek këtë model: Adjektiv: nicht teuer. Me emrin ose shprehjen e dhënë përdoret nicht.",
+    "uk": "Тут заперечення має таку модель: Adjektiv: nicht teuer. З наведеним іменником або висловом уживаємо nicht.",
+    "ar": "يتبع النفي هنا النمط التالي: Adjektiv: nicht teuer. نستخدم nicht مع الاسم أو العبارة المعطاة.",
+    "fa": "ساختار نفی اینجا چنین است: Adjektiv: nicht teuer. با اسم یا عبارت داده‌شده از nicht استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich habe ___ Hund.",
+   "richtig": "keinen",
+   "falsch": [
+    "kein",
+    "keinem",
+    "keine"
+   ],
+   "erklaerung": {
+    "en": "Here the negative form follows this pattern: der Hund, Akkusativ: keinen Hund. Use keinen with the noun or phrase shown.",
+    "tr": "Buradaki olumsuzluk yapısı: der Hund, Akkusativ: keinen Hund. Verilen isim veya ifadeyle keinen kullanılır.",
+    "sq": "Këtu forma mohuese ndjek këtë model: der Hund, Akkusativ: keinen Hund. Me emrin ose shprehjen e dhënë përdoret keinen.",
+    "uk": "Тут заперечення має таку модель: der Hund, Akkusativ: keinen Hund. З наведеним іменником або висловом уживаємо keinen.",
+    "ar": "يتبع النفي هنا النمط التالي: der Hund, Akkusativ: keinen Hund. نستخدم keinen مع الاسم أو العبارة المعطاة.",
+    "fa": "ساختار نفی اینجا چنین است: der Hund, Akkusativ: keinen Hund. با اسم یا عبارت داده‌شده از keinen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wir haben ___ Zeit.",
+   "richtig": "keine",
+   "falsch": [
+    "kein",
+    "keinen",
+    "keiner"
+   ],
+   "erklaerung": {
+    "en": "Here the negative form follows this pattern: die Zeit, Akkusativ: keine Zeit. Use keine with the noun or phrase shown.",
+    "tr": "Buradaki olumsuzluk yapısı: die Zeit, Akkusativ: keine Zeit. Verilen isim veya ifadeyle keine kullanılır.",
+    "sq": "Këtu forma mohuese ndjek këtë model: die Zeit, Akkusativ: keine Zeit. Me emrin ose shprehjen e dhënë përdoret keine.",
+    "uk": "Тут заперечення має таку модель: die Zeit, Akkusativ: keine Zeit. З наведеним іменником або висловом уживаємо keine.",
+    "ar": "يتبع النفي هنا النمط التالي: die Zeit, Akkusativ: keine Zeit. نستخدم keine مع الاسم أو العبارة المعطاة.",
+    "fa": "ساختار نفی اینجا چنین است: die Zeit, Akkusativ: keine Zeit. با اسم یا عبارت داده‌شده از keine استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Mia kommt heute ___.",
+   "richtig": "nicht",
+   "falsch": [
+    "kein",
+    "keine",
+    "keinen"
+   ],
+   "erklaerung": {
+    "en": "Here the negative form follows this pattern: Verb: kommt nicht. Use nicht with the noun or phrase shown.",
+    "tr": "Buradaki olumsuzluk yapısı: Verb: kommt nicht. Verilen isim veya ifadeyle nicht kullanılır.",
+    "sq": "Këtu forma mohuese ndjek këtë model: Verb: kommt nicht. Me emrin ose shprehjen e dhënë përdoret nicht.",
+    "uk": "Тут заперечення має таку модель: Verb: kommt nicht. З наведеним іменником або висловом уживаємо nicht.",
+    "ar": "يتبع النفي هنا النمط التالي: Verb: kommt nicht. نستخدم nicht مع الاسم أو العبارة المعطاة.",
+    "fa": "ساختار نفی اینجا چنین است: Verb: kommt nicht. با اسم یا عبارت داده‌شده از nicht استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Das ist ___ Auto, sondern ein Fahrrad.",
+   "richtig": "kein",
+   "falsch": [
+    "keinen",
+    "keine",
+    "keinem"
+   ],
+   "erklaerung": {
+    "en": "Here the negative form follows this pattern: das Auto, Nominativ: kein Auto. Use kein with the noun or phrase shown.",
+    "tr": "Buradaki olumsuzluk yapısı: das Auto, Nominativ: kein Auto. Verilen isim veya ifadeyle kein kullanılır.",
+    "sq": "Këtu forma mohuese ndjek këtë model: das Auto, Nominativ: kein Auto. Me emrin ose shprehjen e dhënë përdoret kein.",
+    "uk": "Тут заперечення має таку модель: das Auto, Nominativ: kein Auto. З наведеним іменником або висловом уживаємо kein.",
+    "ar": "يتبع النفي هنا النمط التالي: das Auto, Nominativ: kein Auto. نستخدم kein مع الاسم أو العبارة المعطاة.",
+    "fa": "ساختار نفی اینجا چنین است: das Auto, Nominativ: kein Auto. با اسم یا عبارت داده‌شده از kein استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich trinke ___ Kaffee.",
+   "richtig": "keinen",
+   "falsch": [
+    "kein",
+    "keinem",
+    "keiner"
+   ],
+   "erklaerung": {
+    "en": "Here the negative form follows this pattern: der Kaffee, Akkusativ: keinen Kaffee. Use keinen with the noun or phrase shown.",
+    "tr": "Buradaki olumsuzluk yapısı: der Kaffee, Akkusativ: keinen Kaffee. Verilen isim veya ifadeyle keinen kullanılır.",
+    "sq": "Këtu forma mohuese ndjek këtë model: der Kaffee, Akkusativ: keinen Kaffee. Me emrin ose shprehjen e dhënë përdoret keinen.",
+    "uk": "Тут заперечення має таку модель: der Kaffee, Akkusativ: keinen Kaffee. З наведеним іменником або висловом уживаємо keinen.",
+    "ar": "يتبع النفي هنا النمط التالي: der Kaffee, Akkusativ: keinen Kaffee. نستخدم keinen مع الاسم أو العبارة المعطاة.",
+    "fa": "ساختار نفی اینجا چنین است: der Kaffee, Akkusativ: keinen Kaffee. با اسم یا عبارت داده‌شده از keinen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Bitte mach die Tür ___ zu!",
+   "richtig": "nicht",
+   "falsch": [
+    "kein",
+    "keine",
+    "keinen"
+   ],
+   "erklaerung": {
+    "en": "nicht negates the action here: die Tür nicht zumachen. kein is used with nouns, not before this separable verb prefix.",
+    "tr": "Burada eylem nicht ile olumsuz yapılır: die Tür nicht zumachen. kein isimlerle kullanılır, ayrılabilen fiilin ön ekinden önce değil.",
+    "sq": "Këtu nicht mohon veprimin: die Tür nicht zumachen. kein përdoret me emra, jo para kësaj parashtese të ndashme të foljes.",
+    "uk": "Тут nicht заперечує дію: die Tür nicht zumachen. kein уживається з іменниками, а не перед відокремлюваним префіксом дієслова.",
+    "ar": "تنفي nicht الفعل هنا: die Tür nicht zumachen. تُستخدم kein مع الأسماء وليس قبل هذه السابقة المنفصلة للفعل.",
+    "fa": "اینجا nicht کار را منفی می‌کند: die Tür nicht zumachen. kein با اسم می‌آید، نه پیش از این پیشوند جداشدنی فعل."
+   }
+  },
+  {
+   "satz": "Hier ist ___ Platz frei.",
+   "richtig": "kein",
+   "falsch": [
+    "keinen",
+    "keine",
+    "keinem"
+   ],
+   "erklaerung": {
+    "en": "Here the negative form follows this pattern: der Platz, Nominativ: kein Platz. Use kein with the noun or phrase shown.",
+    "tr": "Buradaki olumsuzluk yapısı: der Platz, Nominativ: kein Platz. Verilen isim veya ifadeyle kein kullanılır.",
+    "sq": "Këtu forma mohuese ndjek këtë model: der Platz, Nominativ: kein Platz. Me emrin ose shprehjen e dhënë përdoret kein.",
+    "uk": "Тут заперечення має таку модель: der Platz, Nominativ: kein Platz. З наведеним іменником або висловом уживаємо kein.",
+    "ar": "يتبع النفي هنا النمط التالي: der Platz, Nominativ: kein Platz. نستخدم kein مع الاسم أو العبارة المعطاة.",
+    "fa": "ساختار نفی اینجا چنین است: der Platz, Nominativ: kein Platz. با اسم یا عبارت داده‌شده از kein استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Das sind ___ Bücher, sondern Hefte.",
+   "richtig": "keine",
+   "falsch": [
+    "kein",
+    "keinen",
+    "keiner"
+   ],
+   "erklaerung": {
+    "en": "Here the negative form follows this pattern: die Bücher, Nominativ Plural: keine Bücher. Use keine with the noun or phrase shown.",
+    "tr": "Buradaki olumsuzluk yapısı: die Bücher, Nominativ Plural: keine Bücher. Verilen isim veya ifadeyle keine kullanılır.",
+    "sq": "Këtu forma mohuese ndjek këtë model: die Bücher, Nominativ Plural: keine Bücher. Me emrin ose shprehjen e dhënë përdoret keine.",
+    "uk": "Тут заперечення має таку модель: die Bücher, Nominativ Plural: keine Bücher. З наведеним іменником або висловом уживаємо keine.",
+    "ar": "يتبع النفي هنا النمط التالي: die Bücher, Nominativ Plural: keine Bücher. نستخدم keine مع الاسم أو العبارة المعطاة.",
+    "fa": "ساختار نفی اینجا چنین است: die Bücher, Nominativ Plural: keine Bücher. با اسم یا عبارت داده‌شده از keine استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich brauche ___ Tasche.",
+   "richtig": "keine",
+   "falsch": [
+    "kein",
+    "keinen",
+    "keinem"
+   ],
+   "erklaerung": {
+    "en": "Here the negative form follows this pattern: die Tasche, Akkusativ: keine Tasche. Use keine with the noun or phrase shown.",
+    "tr": "Buradaki olumsuzluk yapısı: die Tasche, Akkusativ: keine Tasche. Verilen isim veya ifadeyle keine kullanılır.",
+    "sq": "Këtu forma mohuese ndjek këtë model: die Tasche, Akkusativ: keine Tasche. Me emrin ose shprehjen e dhënë përdoret keine.",
+    "uk": "Тут заперечення має таку модель: die Tasche, Akkusativ: keine Tasche. З наведеним іменником або висловом уживаємо keine.",
+    "ar": "يتبع النفي هنا النمط التالي: die Tasche, Akkusativ: keine Tasche. نستخدم keine مع الاسم أو العبارة المعطاة.",
+    "fa": "ساختار نفی اینجا چنین است: die Tasche, Akkusativ: keine Tasche. با اسم یا عبارت داده‌شده از keine استفاده می‌کنیم."
+   }
+  }
+ ]
+}

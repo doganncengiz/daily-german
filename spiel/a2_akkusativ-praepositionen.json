@@ -1,0 +1,185 @@
+{
+ "id": "a2-akkusativ-praepositionen",
+ "level": "A2",
+ "titel": "Akkusativ-Präpositionen",
+ "regel": {
+  "en": "These prepositions require Akkusativ: durch, für, gegen, ohne, um + Akkusativ. Match the article to the gender and number of the noun.",
+  "tr": "Bu edatlar Akkusativ gerektirir: durch, für, gegen, ohne, um + Akkusativ. Artikeli ismin cinsiyetine ve sayısına göre seçin.",
+  "sq": "Këto parafjalë kërkojnë Akkusativ: durch, für, gegen, ohne, um + Akkusativ. Përshtateni nyjën me gjininë dhe numrin e emrit.",
+  "uk": "Ці прийменники вимагають Akkusativ: durch, für, gegen, ohne, um + Akkusativ. Узгодьте артикль із родом і числом іменника.",
+  "ar": "تتطلب هذه الحروف Akkusativ: durch, für, gegen, ohne, um + Akkusativ. اختر الأداة وفق جنس الاسم وعدده.",
+  "fa": "این حروف اضافه به Akkusativ نیاز دارند: durch, für, gegen, ohne, um + Akkusativ. حرف تعریف را با جنس وشمار اسم هماهنگ کنید."
+ },
+ "fragen": [
+  {
+   "satz": "Wir gehen durch ___ Park.",
+   "richtig": "den",
+   "falsch": [
+    "dem",
+    "der",
+    "des"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are durch + Akkusativ; der Park. Therefore use den.",
+    "tr": "Gereken hâl ve isim biçimi: durch + Akkusativ; der Park. Bu yüzden den kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë durch + Akkusativ; der Park. Prandaj përdoret den.",
+    "uk": "Потрібний відмінок і форма іменника: durch + Akkusativ; der Park. Тому вживаємо den.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما durch + Akkusativ; der Park. لذلك نستخدم den.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: durch + Akkusativ; der Park. بنابراین از den استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Das Geschenk ist für ___ Bruder.",
+   "richtig": "meinen",
+   "falsch": [
+    "meinem",
+    "mein",
+    "meiner"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are für + Akkusativ; der Bruder. Therefore use meinen.",
+    "tr": "Gereken hâl ve isim biçimi: für + Akkusativ; der Bruder. Bu yüzden meinen kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë für + Akkusativ; der Bruder. Prandaj përdoret meinen.",
+    "uk": "Потрібний відмінок і форма іменника: für + Akkusativ; der Bruder. Тому вживаємо meinen.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما für + Akkusativ; der Bruder. لذلك نستخدم meinen.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: für + Akkusativ; der Bruder. بنابراین از meinen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Sie fährt ohne ___ Helm.",
+   "richtig": "einen",
+   "falsch": [
+    "einem",
+    "ein",
+    "einer"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are ohne + Akkusativ; der Helm. Therefore use einen.",
+    "tr": "Gereken hâl ve isim biçimi: ohne + Akkusativ; der Helm. Bu yüzden einen kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë ohne + Akkusativ; der Helm. Prandaj përdoret einen.",
+    "uk": "Потрібний відмінок і форма іменника: ohne + Akkusativ; der Helm. Тому вживаємо einen.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما ohne + Akkusativ; der Helm. لذلك نستخدم einen.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: ohne + Akkusativ; der Helm. بنابراین از einen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Der Ball rollt gegen ___ Wand.",
+   "richtig": "die",
+   "falsch": [
+    "der",
+    "den",
+    "dem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are gegen + Akkusativ; die Wand. Therefore use die.",
+    "tr": "Gereken hâl ve isim biçimi: gegen + Akkusativ; die Wand. Bu yüzden die kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë gegen + Akkusativ; die Wand. Prandaj përdoret die.",
+    "uk": "Потрібний відмінок і форма іменника: gegen + Akkusativ; die Wand. Тому вживаємо die.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما gegen + Akkusativ; die Wand. لذلك نستخدم die.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: gegen + Akkusativ; die Wand. بنابراین از die استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wir sitzen um ___ Tisch.",
+   "richtig": "den",
+   "falsch": [
+    "dem",
+    "der",
+    "des"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are um + Akkusativ; der Tisch. Therefore use den.",
+    "tr": "Gereken hâl ve isim biçimi: um + Akkusativ; der Tisch. Bu yüzden den kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë um + Akkusativ; der Tisch. Prandaj përdoret den.",
+    "uk": "Потрібний відмінок і форма іменника: um + Akkusativ; der Tisch. Тому вживаємо den.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما um + Akkusativ; der Tisch. لذلك نستخدم den.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: um + Akkusativ; der Tisch. بنابراین از den استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich gehe ohne ___ Tasche los.",
+   "richtig": "meine",
+   "falsch": [
+    "meiner",
+    "meinem",
+    "meinen"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are ohne + Akkusativ; die Tasche. Therefore use meine.",
+    "tr": "Gereken hâl ve isim biçimi: ohne + Akkusativ; die Tasche. Bu yüzden meine kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë ohne + Akkusativ; die Tasche. Prandaj përdoret meine.",
+    "uk": "Потрібний відмінок і форма іменника: ohne + Akkusativ; die Tasche. Тому вживаємо meine.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما ohne + Akkusativ; die Tasche. لذلك نستخدم meine.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: ohne + Akkusativ; die Tasche. بنابراین از meine استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Die Blumen sind für ___ Mutter.",
+   "richtig": "unsere",
+   "falsch": [
+    "unserer",
+    "unserem",
+    "unseren"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are für + Akkusativ; die Mutter. Therefore use unsere.",
+    "tr": "Gereken hâl ve isim biçimi: für + Akkusativ; die Mutter. Bu yüzden unsere kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë für + Akkusativ; die Mutter. Prandaj përdoret unsere.",
+    "uk": "Потрібний відмінок і форма іменника: für + Akkusativ; die Mutter. Тому вживаємо unsere.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما für + Akkusativ; die Mutter. لذلك نستخدم unsere.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: für + Akkusativ; die Mutter. بنابراین از unsere استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wir fahren durch ___ Tunnel.",
+   "richtig": "einen",
+   "falsch": [
+    "einem",
+    "ein",
+    "einer"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are durch + Akkusativ; der Tunnel. Therefore use einen.",
+    "tr": "Gereken hâl ve isim biçimi: durch + Akkusativ; der Tunnel. Bu yüzden einen kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë durch + Akkusativ; der Tunnel. Prandaj përdoret einen.",
+    "uk": "Потрібний відмінок і форма іменника: durch + Akkusativ; der Tunnel. Тому вживаємо einen.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما durch + Akkusativ; der Tunnel. لذلك نستخدم einen.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: durch + Akkusativ; der Tunnel. بنابراین از einen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Er lehnt das Fahrrad gegen ___ Baum.",
+   "richtig": "den",
+   "falsch": [
+    "dem",
+    "der",
+    "des"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are gegen + Akkusativ; der Baum. Therefore use den.",
+    "tr": "Gereken hâl ve isim biçimi: gegen + Akkusativ; der Baum. Bu yüzden den kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë gegen + Akkusativ; der Baum. Prandaj përdoret den.",
+    "uk": "Потрібний відмінок і форма іменника: gegen + Akkusativ; der Baum. Тому вживаємо den.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما gegen + Akkusativ; der Baum. لذلك نستخدم den.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: gegen + Akkusativ; der Baum. بنابراین از den استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Die Kinder laufen um ___ Haus.",
+   "richtig": "das",
+   "falsch": [
+    "dem",
+    "der",
+    "den"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are um + Akkusativ; das Haus. Therefore use das.",
+    "tr": "Gereken hâl ve isim biçimi: um + Akkusativ; das Haus. Bu yüzden das kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë um + Akkusativ; das Haus. Prandaj përdoret das.",
+    "uk": "Потрібний відмінок і форма іменника: um + Akkusativ; das Haus. Тому вживаємо das.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما um + Akkusativ; das Haus. لذلك نستخدم das.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: um + Akkusativ; das Haus. بنابراین از das استفاده می‌کنیم."
+   }
+  }
+ ]
+}

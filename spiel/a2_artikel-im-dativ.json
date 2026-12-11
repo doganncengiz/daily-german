@@ -1,0 +1,185 @@
+{
+ "id": "a2-artikel-im-dativ",
+ "level": "A2",
+ "titel": "Artikel im Dativ",
+ "regel": {
+  "en": "Dativ is required by verbs such as helfen and by prepositions such as mit. The definite article changes as follows: der/das → dem; die → der; Plural → den + -n.",
+  "tr": "helfen gibi fiiller ve mit gibi edatlar Dativ gerektirir. Belirli artikel şöyle değişir: der/das → dem; die → der; Plural → den + -n.",
+  "sq": "Dativ kërkohet nga folje si helfen dhe parafjalë si mit. Nyja shquese ndryshon kështu: der/das → dem; die → der; Plural → den + -n.",
+  "uk": "Dativ потрібен після дієслів на зразок helfen і прийменників на зразок mit. Означений артикль змінюється так: der/das → dem; die → der; Plural → den + -n.",
+  "ar": "تتطلب أفعال مثل helfen وحروف مثل mit حالة Dativ. تتغير أداة التعريف كما يلي: der/das → dem; die → der; Plural → den + -n.",
+  "fa": "فعل‌هایی مانند helfen وحروف اضافه‌ای مانند mit به Dativ نیاز دارند. حرف تعریف به این صورت تغییر می‌کند: der/das → dem; die → der; Plural → den + -n."
+ },
+ "fragen": [
+  {
+   "satz": "Ich helfe ___ Mann.",
+   "richtig": "dem",
+   "falsch": [
+    "den",
+    "der",
+    "des"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are helfen + Dativ; der Mann → dem Mann. Therefore use dem.",
+    "tr": "Gereken hâl ve isim biçimi: helfen + Dativ; der Mann → dem Mann. Bu yüzden dem kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë helfen + Dativ; der Mann → dem Mann. Prandaj përdoret dem.",
+    "uk": "Потрібний відмінок і форма іменника: helfen + Dativ; der Mann → dem Mann. Тому вживаємо dem.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما helfen + Dativ; der Mann → dem Mann. لذلك نستخدم dem.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: helfen + Dativ; der Mann → dem Mann. بنابراین از dem استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Das Buch gehört ___ Frau.",
+   "richtig": "der",
+   "falsch": [
+    "die",
+    "den",
+    "des"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are gehören + Dativ; die Frau → der Frau. Therefore use der.",
+    "tr": "Gereken hâl ve isim biçimi: gehören + Dativ; die Frau → der Frau. Bu yüzden der kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë gehören + Dativ; die Frau → der Frau. Prandaj përdoret der.",
+    "uk": "Потрібний відмінок і форма іменника: gehören + Dativ; die Frau → der Frau. Тому вживаємо der.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما gehören + Dativ; die Frau → der Frau. لذلك نستخدم der.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: gehören + Dativ; die Frau → der Frau. بنابراین از der استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wir danken ___ Kind.",
+   "richtig": "dem",
+   "falsch": [
+    "das",
+    "den",
+    "des"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are danken + Dativ; das Kind → dem Kind. Therefore use dem.",
+    "tr": "Gereken hâl ve isim biçimi: danken + Dativ; das Kind → dem Kind. Bu yüzden dem kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë danken + Dativ; das Kind → dem Kind. Prandaj përdoret dem.",
+    "uk": "Потрібний відмінок і форма іменника: danken + Dativ; das Kind → dem Kind. Тому вживаємо dem.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما danken + Dativ; das Kind → dem Kind. لذلك نستخدم dem.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: danken + Dativ; das Kind → dem Kind. بنابراین از dem استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich fahre mit ___ Bus.",
+   "richtig": "einem",
+   "falsch": [
+    "einen",
+    "ein",
+    "einer"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are mit + Dativ; der Bus → einem Bus. Therefore use einem.",
+    "tr": "Gereken hâl ve isim biçimi: mit + Dativ; der Bus → einem Bus. Bu yüzden einem kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë mit + Dativ; der Bus → einem Bus. Prandaj përdoret einem.",
+    "uk": "Потрібний відмінок і форма іменника: mit + Dativ; der Bus → einem Bus. Тому вживаємо einem.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما mit + Dativ; der Bus → einem Bus. لذلك نستخدم einem.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: mit + Dativ; der Bus → einem Bus. بنابراین از einem استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Sie spricht mit ___ Freundin.",
+   "richtig": "einer",
+   "falsch": [
+    "eine",
+    "einem",
+    "einen"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are mit + Dativ; die Freundin → einer Freundin. Therefore use einer.",
+    "tr": "Gereken hâl ve isim biçimi: mit + Dativ; die Freundin → einer Freundin. Bu yüzden einer kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë mit + Dativ; die Freundin → einer Freundin. Prandaj përdoret einer.",
+    "uk": "Потрібний відмінок і форма іменника: mit + Dativ; die Freundin → einer Freundin. Тому вживаємо einer.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما mit + Dativ; die Freundin → einer Freundin. لذلك نستخدم einer.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: mit + Dativ; die Freundin → einer Freundin. بنابراین از einer استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wir spielen mit ___ Kindern.",
+   "richtig": "den",
+   "falsch": [
+    "die",
+    "der",
+    "das"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are mit + Dativ Plural → den Kindern. Therefore use den.",
+    "tr": "Gereken hâl ve isim biçimi: mit + Dativ Plural → den Kindern. Bu yüzden den kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë mit + Dativ Plural → den Kindern. Prandaj përdoret den.",
+    "uk": "Потрібний відмінок і форма іменника: mit + Dativ Plural → den Kindern. Тому вживаємо den.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما mit + Dativ Plural → den Kindern. لذلك نستخدم den.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: mit + Dativ Plural → den Kindern. بنابراین از den استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Er wohnt bei ___ Onkel.",
+   "richtig": "seinem",
+   "falsch": [
+    "seinen",
+    "sein",
+    "seiner"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are bei + Dativ; der Onkel → seinem Onkel. Therefore use seinem.",
+    "tr": "Gereken hâl ve isim biçimi: bei + Dativ; der Onkel → seinem Onkel. Bu yüzden seinem kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë bei + Dativ; der Onkel → seinem Onkel. Prandaj përdoret seinem.",
+    "uk": "Потрібний відмінок і форма іменника: bei + Dativ; der Onkel → seinem Onkel. Тому вживаємо seinem.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما bei + Dativ; der Onkel → seinem Onkel. لذلك نستخدم seinem.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: bei + Dativ; der Onkel → seinem Onkel. بنابراین از seinem استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich gehe zu ___ Nachbarin.",
+   "richtig": "meiner",
+   "falsch": [
+    "meine",
+    "meinen",
+    "meinem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are zu + Dativ; die Nachbarin → meiner Nachbarin. Therefore use meiner.",
+    "tr": "Gereken hâl ve isim biçimi: zu + Dativ; die Nachbarin → meiner Nachbarin. Bu yüzden meiner kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë zu + Dativ; die Nachbarin → meiner Nachbarin. Prandaj përdoret meiner.",
+    "uk": "Потрібний відмінок і форма іменника: zu + Dativ; die Nachbarin → meiner Nachbarin. Тому вживаємо meiner.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما zu + Dativ; die Nachbarin → meiner Nachbarin. لذلك نستخدم meiner.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: zu + Dativ; die Nachbarin → meiner Nachbarin. بنابراین از meiner استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Die Jacke passt ___ Mädchen.",
+   "richtig": "dem",
+   "falsch": [
+    "das",
+    "den",
+    "des"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are passen + Dativ; das Mädchen → dem Mädchen. Therefore use dem.",
+    "tr": "Gereken hâl ve isim biçimi: passen + Dativ; das Mädchen → dem Mädchen. Bu yüzden dem kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë passen + Dativ; das Mädchen → dem Mädchen. Prandaj përdoret dem.",
+    "uk": "Потрібний відмінок і форма іменника: passen + Dativ; das Mädchen → dem Mädchen. Тому вживаємо dem.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما passen + Dativ; das Mädchen → dem Mädchen. لذلك نستخدم dem.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: passen + Dativ; das Mädchen → dem Mädchen. بنابراین از dem استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wir fahren mit ___ Freunden.",
+   "richtig": "unseren",
+   "falsch": [
+    "unsere",
+    "unserer",
+    "unserem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are mit + Dativ Plural → unseren Freunden. Therefore use unseren.",
+    "tr": "Gereken hâl ve isim biçimi: mit + Dativ Plural → unseren Freunden. Bu yüzden unseren kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë mit + Dativ Plural → unseren Freunden. Prandaj përdoret unseren.",
+    "uk": "Потрібний відмінок і форма іменника: mit + Dativ Plural → unseren Freunden. Тому вживаємо unseren.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما mit + Dativ Plural → unseren Freunden. لذلك نستخدم unseren.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: mit + Dativ Plural → unseren Freunden. بنابراین از unseren استفاده می‌کنیم."
+   }
+  }
+ ]
+}

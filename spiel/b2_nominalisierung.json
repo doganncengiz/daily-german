@@ -1,0 +1,185 @@
+{
+ "id": "b2-nominalisierung",
+ "level": "B2",
+ "titel": "Nominalisierung",
+ "regel": {
+  "en": "Nominalisierung turns verbs or adjectives into nouns, which are capitalized. Nominalized Infinitiv forms are neuter; nominalized adjectives retain adjective endings: lesen → das Lesen; gut → das Gute; angestellt → der/die Angestellte.",
+  "tr": "Nominalisierung fiilleri veya sıfatları isme dönüştürür; büyük harfle yazılırlar. İsimleşmiş Infinitiv nötrdür; isimleşmiş sıfatlar sıfat eklerini korur: lesen → das Lesen; gut → das Gute; angestellt → der/die Angestellte.",
+  "sq": "Nominalisierung i kthen foljet ose mbiemrat në emra, të shkruar me shkronjë të madhe. Infinitiv i emërzuar është asnjanës; mbiemrat e emërzuar ruajnë mbaresat mbiemërore: lesen → das Lesen; gut → das Gute; angestellt → der/die Angestellte.",
+  "uk": "Nominalisierung перетворює дієслова або прикметники на іменники з великої літери. Іменники від Infinitiv мають середній рід, а від прикметників зберігають прикметникові закінчення: lesen → das Lesen; gut → das Gute; angestellt → der/die Angestellte.",
+  "ar": "تحوّل Nominalisierung الأفعال أو الصفات إلى أسماء تُكتب بحرف كبير. يكون Infinitiv المحوّل إلى اسم محايدًا، وتحتفظ الصفات المحوّلة إلى أسماء بنهاياتها: lesen → das Lesen; gut → das Gute; angestellt → der/die Angestellte.",
+  "fa": "Nominalisierung فعل‌ها یا صفت‌ها را به اسم تبدیل می‌کند که با حرف بزرگ نوشته می‌شوند. Infinitiv اسم‌شده خنثی است وصفت اسم‌شده پسوند صفت را حفظ می‌کند: lesen → das Lesen; gut → das Gute; angestellt → der/die Angestellte."
+ },
+ "fragen": [
+  {
+   "satz": "Das laute ___ stört beim Lesen.",
+   "richtig": "Telefonieren",
+   "falsch": [
+    "Telefoniert",
+    "Telefoniere",
+    "Telefonierst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Nominalisierung: telefonieren → das Telefonieren. The matching form is Telefonieren.",
+    "tr": "Buradaki dilbilgisi yapısı: Nominalisierung: telefonieren → das Telefonieren. Buna uyan biçim Telefonieren olur.",
+    "sq": "Modeli gramatikor këtu është Nominalisierung: telefonieren → das Telefonieren. Forma që përputhet është Telefonieren.",
+    "uk": "Граматична модель тут: Nominalisierung: telefonieren → das Telefonieren. Відповідна форма — Telefonieren.",
+    "ar": "النمط النحوي هنا هو Nominalisierung: telefonieren → das Telefonieren. الصيغة المناسبة هي Telefonieren.",
+    "fa": "الگوی دستوری اینجا چنین است: Nominalisierung: telefonieren → das Telefonieren. شکل مناسب Telefonieren است."
+   }
+  },
+  {
+   "satz": "Beim ___ höre ich gern Musik.",
+   "richtig": "Kochen",
+   "falsch": [
+    "Kocht",
+    "Koche",
+    "Kochst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is bei dem + nominalisierter Infinitiv: das Kochen. The matching form is Kochen.",
+    "tr": "Buradaki dilbilgisi yapısı: bei dem + nominalisierter Infinitiv: das Kochen. Buna uyan biçim Kochen olur.",
+    "sq": "Modeli gramatikor këtu është bei dem + nominalisierter Infinitiv: das Kochen. Forma që përputhet është Kochen.",
+    "uk": "Граматична модель тут: bei dem + nominalisierter Infinitiv: das Kochen. Відповідна форма — Kochen.",
+    "ar": "النمط النحوي هنا هو bei dem + nominalisierter Infinitiv: das Kochen. الصيغة المناسبة هي Kochen.",
+    "fa": "الگوی دستوری اینجا چنین است: bei dem + nominalisierter Infinitiv: das Kochen. شکل مناسب Kochen است."
+   }
+  },
+  {
+   "satz": "Nach dem ___ trockne ich das Geschirr ab.",
+   "richtig": "Spülen",
+   "falsch": [
+    "Spült",
+    "Spüle",
+    "Spülst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is nach dem + nominalisierter Infinitiv: das Spülen. The matching form is Spülen.",
+    "tr": "Buradaki dilbilgisi yapısı: nach dem + nominalisierter Infinitiv: das Spülen. Buna uyan biçim Spülen olur.",
+    "sq": "Modeli gramatikor këtu është nach dem + nominalisierter Infinitiv: das Spülen. Forma që përputhet është Spülen.",
+    "uk": "Граматична модель тут: nach dem + nominalisierter Infinitiv: das Spülen. Відповідна форма — Spülen.",
+    "ar": "النمط النحوي هنا هو nach dem + nominalisierter Infinitiv: das Spülen. الصيغة المناسبة هي Spülen.",
+    "fa": "الگوی دستوری اینجا چنین است: nach dem + nominalisierter Infinitiv: das Spülen. شکل مناسب Spülen است."
+   }
+  },
+  {
+   "satz": "Zum ___ braucht man Ruhe.",
+   "richtig": "Lernen",
+   "falsch": [
+    "Lernt",
+    "Lerne",
+    "Lernst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is zu dem + nominalisierter Infinitiv: das Lernen. The matching form is Lernen.",
+    "tr": "Buradaki dilbilgisi yapısı: zu dem + nominalisierter Infinitiv: das Lernen. Buna uyan biçim Lernen olur.",
+    "sq": "Modeli gramatikor këtu është zu dem + nominalisierter Infinitiv: das Lernen. Forma që përputhet është Lernen.",
+    "uk": "Граматична модель тут: zu dem + nominalisierter Infinitiv: das Lernen. Відповідна форма — Lernen.",
+    "ar": "النمط النحوي هنا هو zu dem + nominalisierter Infinitiv: das Lernen. الصيغة المناسبة هي Lernen.",
+    "fa": "الگوی دستوری اینجا چنین است: zu dem + nominalisierter Infinitiv: das Lernen. شکل مناسب Lernen است."
+   }
+  },
+  {
+   "satz": "Ich wünsche dir alles ___.",
+   "richtig": "Gute",
+   "falsch": [
+    "Guten",
+    "Guter",
+    "Gutes"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is nominalisiertes Adjektiv: alles Gute. The matching form is Gute.",
+    "tr": "Buradaki dilbilgisi yapısı: nominalisiertes Adjektiv: alles Gute. Buna uyan biçim Gute olur.",
+    "sq": "Modeli gramatikor këtu është nominalisiertes Adjektiv: alles Gute. Forma që përputhet është Gute.",
+    "uk": "Граматична модель тут: nominalisiertes Adjektiv: alles Gute. Відповідна форма — Gute.",
+    "ar": "النمط النحوي هنا هو nominalisiertes Adjektiv: alles Gute. الصيغة المناسبة هي Gute.",
+    "fa": "الگوی دستوری اینجا چنین است: nominalisiertes Adjektiv: alles Gute. شکل مناسب Gute است."
+   }
+  },
+  {
+   "satz": "Im Kurs lernen wir etwas ___.",
+   "richtig": "Neues",
+   "falsch": [
+    "Neue",
+    "Neuen",
+    "Neuer"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is nominalisiertes Adjektiv: etwas Neues, neutral. The matching form is Neues.",
+    "tr": "Buradaki dilbilgisi yapısı: nominalisiertes Adjektiv: etwas Neues, neutral. Buna uyan biçim Neues olur.",
+    "sq": "Modeli gramatikor këtu është nominalisiertes Adjektiv: etwas Neues, neutral. Forma që përputhet është Neues.",
+    "uk": "Граматична модель тут: nominalisiertes Adjektiv: etwas Neues, neutral. Відповідна форма — Neues.",
+    "ar": "النمط النحوي هنا هو nominalisiertes Adjektiv: etwas Neues, neutral. الصيغة المناسبة هي Neues.",
+    "fa": "الگوی دستوری اینجا چنین است: nominalisiertes Adjektiv: etwas Neues, neutral. شکل مناسب Neues است."
+   }
+  },
+  {
+   "satz": "Die ___ an der Kasse hilft mir.",
+   "richtig": "Angestellte",
+   "falsch": [
+    "Angestellten",
+    "Angestellter",
+    "Angestelltes"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is die + nominalisiertes Adjektiv, Nominativ feminin → die Angestellte. The matching form is Angestellte.",
+    "tr": "Buradaki dilbilgisi yapısı: die + nominalisiertes Adjektiv, Nominativ feminin → die Angestellte. Buna uyan biçim Angestellte olur.",
+    "sq": "Modeli gramatikor këtu është die + nominalisiertes Adjektiv, Nominativ feminin → die Angestellte. Forma që përputhet është Angestellte.",
+    "uk": "Граматична модель тут: die + nominalisiertes Adjektiv, Nominativ feminin → die Angestellte. Відповідна форма — Angestellte.",
+    "ar": "النمط النحوي هنا هو die + nominalisiertes Adjektiv, Nominativ feminin → die Angestellte. الصيغة المناسبة هي Angestellte.",
+    "fa": "الگوی دستوری اینجا چنین است: die + nominalisiertes Adjektiv, Nominativ feminin → die Angestellte. شکل مناسب Angestellte است."
+   }
+  },
+  {
+   "satz": "Ein ___ zeigt uns den Weg.",
+   "richtig": "Einheimischer",
+   "falsch": [
+    "Einheimische",
+    "Einheimischen",
+    "Einheimischem"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is ein + nominalisiertes Adjektiv, Nominativ maskulin → ein Einheimischer. The matching form is Einheimischer.",
+    "tr": "Buradaki dilbilgisi yapısı: ein + nominalisiertes Adjektiv, Nominativ maskulin → ein Einheimischer. Buna uyan biçim Einheimischer olur.",
+    "sq": "Modeli gramatikor këtu është ein + nominalisiertes Adjektiv, Nominativ maskulin → ein Einheimischer. Forma që përputhet është Einheimischer.",
+    "uk": "Граматична модель тут: ein + nominalisiertes Adjektiv, Nominativ maskulin → ein Einheimischer. Відповідна форма — Einheimischer.",
+    "ar": "النمط النحوي هنا هو ein + nominalisiertes Adjektiv, Nominativ maskulin → ein Einheimischer. الصيغة المناسبة هي Einheimischer.",
+    "fa": "الگوی دستوری اینجا چنین است: ein + nominalisiertes Adjektiv, Nominativ maskulin → ein Einheimischer. شکل مناسب Einheimischer است."
+   }
+  },
+  {
+   "satz": "Wir sprechen mit einem ___.",
+   "richtig": "Reisenden",
+   "falsch": [
+    "Reisende",
+    "Reisender",
+    "Reisendes"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is mit einem + Dativ: einem Reisenden. The matching form is Reisenden.",
+    "tr": "Buradaki dilbilgisi yapısı: mit einem + Dativ: einem Reisenden. Buna uyan biçim Reisenden olur.",
+    "sq": "Modeli gramatikor këtu është mit einem + Dativ: einem Reisenden. Forma që përputhet është Reisenden.",
+    "uk": "Граматична модель тут: mit einem + Dativ: einem Reisenden. Відповідна форма — Reisenden.",
+    "ar": "النمط النحوي هنا هو mit einem + Dativ: einem Reisenden. الصيغة المناسبة هي Reisenden.",
+    "fa": "الگوی دستوری اینجا چنین است: mit einem + Dativ: einem Reisenden. شکل مناسب Reisenden است."
+   }
+  },
+  {
+   "satz": "Das ___ fällt mir morgens leicht.",
+   "richtig": "Aufstehen",
+   "falsch": [
+    "Aufsteht",
+    "Aufstehe",
+    "Aufstehst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Nominalisierung: aufstehen → das Aufstehen. The matching form is Aufstehen.",
+    "tr": "Buradaki dilbilgisi yapısı: Nominalisierung: aufstehen → das Aufstehen. Buna uyan biçim Aufstehen olur.",
+    "sq": "Modeli gramatikor këtu është Nominalisierung: aufstehen → das Aufstehen. Forma që përputhet është Aufstehen.",
+    "uk": "Граматична модель тут: Nominalisierung: aufstehen → das Aufstehen. Відповідна форма — Aufstehen.",
+    "ar": "النمط النحوي هنا هو Nominalisierung: aufstehen → das Aufstehen. الصيغة المناسبة هي Aufstehen.",
+    "fa": "الگوی دستوری اینجا چنین است: Nominalisierung: aufstehen → das Aufstehen. شکل مناسب Aufstehen است."
+   }
+  }
+ ]
+}

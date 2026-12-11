@@ -1,0 +1,185 @@
+{
+ "id": "b1-passiv-praesens-praeteritum",
+ "level": "B1",
+ "titel": "Passiv Präsens und Präteritum",
+ "regel": {
+  "en": "Vorgangspassiv focuses on what happens to the subject. Use werden in the required tense and person, followed by Partizip II: Präsens: wird/werden + Partizip II; Präteritum: wurde/wurden + Partizip II.",
+  "tr": "Vorgangspassiv özneye yapılan işleme odaklanır. Gereken zaman ve kişide werden ile Partizip II kullanılır: Präsens: wird/werden + Partizip II; Präteritum: wurde/wurden + Partizip II.",
+  "sq": "Vorgangspassiv përqendrohet te veprimi që i ndodh kryefjalës. Përdorni werden në kohën dhe vetën e duhur, pastaj Partizip II: Präsens: wird/werden + Partizip II; Präteritum: wurde/wurden + Partizip II.",
+  "uk": "Vorgangspassiv зосереджується на дії над підметом. Уживайте werden у потрібному часі й особі разом із Partizip II: Präsens: wird/werden + Partizip II; Präteritum: wurde/wurden + Partizip II.",
+  "ar": "يركز Vorgangspassiv على ما يحدث للفاعل النحوي. نستخدم werden بالزمن والشخص المناسبين مع Partizip II: Präsens: wird/werden + Partizip II; Präteritum: wurde/wurden + Partizip II.",
+  "fa": "Vorgangspassiv بر کاری که روی فاعل دستوری انجام می‌شود تمرکز دارد. werden را در زمان وشخص مناسب همراه Partizip II به کار ببرید: Präsens: wird/werden + Partizip II; Präteritum: wurde/wurden + Partizip II."
+ },
+ "fragen": [
+  {
+   "satz": "Das Fahrrad ___ gerade repariert.",
+   "richtig": "wird",
+   "falsch": [
+    "werden",
+    "wirst",
+    "werdet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Passiv Präsens; das Fahrrad (Singular) → wird repariert. The matching form is wird.",
+    "tr": "Buradaki dilbilgisi yapısı: Passiv Präsens; das Fahrrad (Singular) → wird repariert. Buna uyan biçim wird olur.",
+    "sq": "Modeli gramatikor këtu është Passiv Präsens; das Fahrrad (Singular) → wird repariert. Forma që përputhet është wird.",
+    "uk": "Граматична модель тут: Passiv Präsens; das Fahrrad (Singular) → wird repariert. Відповідна форма — wird.",
+    "ar": "النمط النحوي هنا هو Passiv Präsens; das Fahrrad (Singular) → wird repariert. الصيغة المناسبة هي wird.",
+    "fa": "الگوی دستوری اینجا چنین است: Passiv Präsens; das Fahrrad (Singular) → wird repariert. شکل مناسب wird است."
+   }
+  },
+  {
+   "satz": "Die Fenster ___ gerade geputzt.",
+   "richtig": "werden",
+   "falsch": [
+    "wird",
+    "wirst",
+    "werdet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Passiv Präsens; die Fenster (Plural) → werden geputzt. The matching form is werden.",
+    "tr": "Buradaki dilbilgisi yapısı: Passiv Präsens; die Fenster (Plural) → werden geputzt. Buna uyan biçim werden olur.",
+    "sq": "Modeli gramatikor këtu është Passiv Präsens; die Fenster (Plural) → werden geputzt. Forma që përputhet është werden.",
+    "uk": "Граматична модель тут: Passiv Präsens; die Fenster (Plural) → werden geputzt. Відповідна форма — werden.",
+    "ar": "النمط النحوي هنا هو Passiv Präsens; die Fenster (Plural) → werden geputzt. الصيغة المناسبة هي werden.",
+    "fa": "الگوی دستوری اینجا چنین است: Passiv Präsens; die Fenster (Plural) → werden geputzt. شکل مناسب werden است."
+   }
+  },
+  {
+   "satz": "Ich ___ am Eingang begrüßt.",
+   "richtig": "werde",
+   "falsch": [
+    "wird",
+    "wirst",
+    "werden"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Passiv Präsens; ich → werde begrüßt. The matching form is werde.",
+    "tr": "Buradaki dilbilgisi yapısı: Passiv Präsens; ich → werde begrüßt. Buna uyan biçim werde olur.",
+    "sq": "Modeli gramatikor këtu është Passiv Präsens; ich → werde begrüßt. Forma që përputhet është werde.",
+    "uk": "Граматична модель тут: Passiv Präsens; ich → werde begrüßt. Відповідна форма — werde.",
+    "ar": "النمط النحوي هنا هو Passiv Präsens; ich → werde begrüßt. الصيغة المناسبة هي werde.",
+    "fa": "الگوی دستوری اینجا چنین است: Passiv Präsens; ich → werde begrüßt. شکل مناسب werde است."
+   }
+  },
+  {
+   "satz": "Du ___ zum Fest eingeladen.",
+   "richtig": "wirst",
+   "falsch": [
+    "wird",
+    "werdet",
+    "werden"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Passiv Präsens; du → wirst eingeladen. The matching form is wirst.",
+    "tr": "Buradaki dilbilgisi yapısı: Passiv Präsens; du → wirst eingeladen. Buna uyan biçim wirst olur.",
+    "sq": "Modeli gramatikor këtu është Passiv Präsens; du → wirst eingeladen. Forma që përputhet është wirst.",
+    "uk": "Граматична модель тут: Passiv Präsens; du → wirst eingeladen. Відповідна форма — wirst.",
+    "ar": "النمط النحوي هنا هو Passiv Präsens; du → wirst eingeladen. الصيغة المناسبة هي wirst.",
+    "fa": "الگوی دستوری اینجا چنین است: Passiv Präsens; du → wirst eingeladen. شکل مناسب wirst است."
+   }
+  },
+  {
+   "satz": "Ihr ___ am Bahnhof abgeholt.",
+   "richtig": "werdet",
+   "falsch": [
+    "werden",
+    "wird",
+    "wirst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Passiv Präsens; ihr → werdet abgeholt. The matching form is werdet.",
+    "tr": "Buradaki dilbilgisi yapısı: Passiv Präsens; ihr → werdet abgeholt. Buna uyan biçim werdet olur.",
+    "sq": "Modeli gramatikor këtu është Passiv Präsens; ihr → werdet abgeholt. Forma që përputhet është werdet.",
+    "uk": "Граматична модель тут: Passiv Präsens; ihr → werdet abgeholt. Відповідна форма — werdet.",
+    "ar": "النمط النحوي هنا هو Passiv Präsens; ihr → werdet abgeholt. الصيغة المناسبة هي werdet.",
+    "fa": "الگوی دستوری اینجا چنین است: Passiv Präsens; ihr → werdet abgeholt. شکل مناسب werdet است."
+   }
+  },
+  {
+   "satz": "Der Kuchen ___ gestern gebacken.",
+   "richtig": "wurde",
+   "falsch": [
+    "wurden",
+    "wurdest",
+    "wurdet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Passiv Präteritum; der Kuchen → wurde gebacken. The matching form is wurde.",
+    "tr": "Buradaki dilbilgisi yapısı: Passiv Präteritum; der Kuchen → wurde gebacken. Buna uyan biçim wurde olur.",
+    "sq": "Modeli gramatikor këtu është Passiv Präteritum; der Kuchen → wurde gebacken. Forma që përputhet është wurde.",
+    "uk": "Граматична модель тут: Passiv Präteritum; der Kuchen → wurde gebacken. Відповідна форма — wurde.",
+    "ar": "النمط النحوي هنا هو Passiv Präteritum; der Kuchen → wurde gebacken. الصيغة المناسبة هي wurde.",
+    "fa": "الگوی دستوری اینجا چنین است: Passiv Präteritum; der Kuchen → wurde gebacken. شکل مناسب wurde است."
+   }
+  },
+  {
+   "satz": "Die Bücher ___ letzte Woche geliefert.",
+   "richtig": "wurden",
+   "falsch": [
+    "wurde",
+    "wurdest",
+    "wurdet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Passiv Präteritum; die Bücher → wurden geliefert. The matching form is wurden.",
+    "tr": "Buradaki dilbilgisi yapısı: Passiv Präteritum; die Bücher → wurden geliefert. Buna uyan biçim wurden olur.",
+    "sq": "Modeli gramatikor këtu është Passiv Präteritum; die Bücher → wurden geliefert. Forma që përputhet është wurden.",
+    "uk": "Граматична модель тут: Passiv Präteritum; die Bücher → wurden geliefert. Відповідна форма — wurden.",
+    "ar": "النمط النحوي هنا هو Passiv Präteritum; die Bücher → wurden geliefert. الصيغة المناسبة هي wurden.",
+    "fa": "الگوی دستوری اینجا چنین است: Passiv Präteritum; die Bücher → wurden geliefert. شکل مناسب wurden است."
+   }
+  },
+  {
+   "satz": "Ich ___ gestern freundlich empfangen.",
+   "richtig": "wurde",
+   "falsch": [
+    "wurden",
+    "wurdest",
+    "wurdet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Passiv Präteritum; ich → wurde empfangen. The matching form is wurde.",
+    "tr": "Buradaki dilbilgisi yapısı: Passiv Präteritum; ich → wurde empfangen. Buna uyan biçim wurde olur.",
+    "sq": "Modeli gramatikor këtu është Passiv Präteritum; ich → wurde empfangen. Forma që përputhet është wurde.",
+    "uk": "Граматична модель тут: Passiv Präteritum; ich → wurde empfangen. Відповідна форма — wurde.",
+    "ar": "النمط النحوي هنا هو Passiv Präteritum; ich → wurde empfangen. الصيغة المناسبة هي wurde.",
+    "fa": "الگوی دستوری اینجا چنین است: Passiv Präteritum; ich → wurde empfangen. شکل مناسب wurde است."
+   }
+  },
+  {
+   "satz": "Du ___ gestern angerufen.",
+   "richtig": "wurdest",
+   "falsch": [
+    "wurde",
+    "wurden",
+    "wurdet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Passiv Präteritum; du → wurdest angerufen. The matching form is wurdest.",
+    "tr": "Buradaki dilbilgisi yapısı: Passiv Präteritum; du → wurdest angerufen. Buna uyan biçim wurdest olur.",
+    "sq": "Modeli gramatikor këtu është Passiv Präteritum; du → wurdest angerufen. Forma që përputhet është wurdest.",
+    "uk": "Граматична модель тут: Passiv Präteritum; du → wurdest angerufen. Відповідна форма — wurdest.",
+    "ar": "النمط النحوي هنا هو Passiv Präteritum; du → wurdest angerufen. الصيغة المناسبة هي wurdest.",
+    "fa": "الگوی دستوری اینجا چنین است: Passiv Präteritum; du → wurdest angerufen. شکل مناسب wurdest است."
+   }
+  },
+  {
+   "satz": "Ihr ___ beim Fest fotografiert.",
+   "richtig": "wurdet",
+   "falsch": [
+    "wurden",
+    "wurde",
+    "wurdest"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Passiv Präteritum; ihr → wurdet fotografiert. The matching form is wurdet.",
+    "tr": "Buradaki dilbilgisi yapısı: Passiv Präteritum; ihr → wurdet fotografiert. Buna uyan biçim wurdet olur.",
+    "sq": "Modeli gramatikor këtu është Passiv Präteritum; ihr → wurdet fotografiert. Forma që përputhet është wurdet.",
+    "uk": "Граматична модель тут: Passiv Präteritum; ihr → wurdet fotografiert. Відповідна форма — wurdet.",
+    "ar": "النمط النحوي هنا هو Passiv Präteritum; ihr → wurdet fotografiert. الصيغة المناسبة هي wurdet.",
+    "fa": "الگوی دستوری اینجا چنین است: Passiv Präteritum; ihr → wurdet fotografiert. شکل مناسب wurdet است."
+   }
+  }
+ ]
+}

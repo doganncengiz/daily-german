@@ -1,0 +1,185 @@
+{
+ "id": "b1-als-oder-wenn",
+ "level": "B1",
+ "titel": "als oder wenn",
+ "regel": {
+  "en": "Use als for a single event or period in the past. Use wenn for repeated events and for present or future conditions: einmal früher → als; wiederholt / jetzt / künftig → wenn.",
+  "tr": "Geçmişte bir kez yaşanan olay veya dönem için als kullanılır. Tekrarlanan olaylar ile şimdiki veya gelecekteki koşullar için wenn kullanılır: einmal früher → als; wiederholt / jetzt / künftig → wenn.",
+  "sq": "Përdorni als për një ngjarje ose periudhë të vetme në të kaluarën. Përdorni wenn për ngjarje të përsëritura dhe kushte në të tashmen ose të ardhmen: einmal früher → als; wiederholt / jetzt / künftig → wenn.",
+  "uk": "Уживайте als для одноразової події або періоду в минулому. Уживайте wenn для повторюваних подій та умов у теперішньому чи майбутньому: einmal früher → als; wiederholt / jetzt / künftig → wenn.",
+  "ar": "نستخدم als لحدث أو فترة واحدة في الماضي. نستخدم wenn للأحداث المتكررة وللشروط في الحاضر أو المستقبل: einmal früher → als; wiederholt / jetzt / künftig → wenn.",
+  "fa": "برای رویداد یا دوره‌ای یک‌باره در گذشته از als استفاده می‌کنیم. برای رویدادهای تکراری وشرط‌های حال یا آینده wenn می‌آید: einmal früher → als; wiederholt / jetzt / künftig → wenn."
+ },
+ "fragen": [
+  {
+   "satz": "Ich war zwanzig, ___ ich meine Ausbildung begann.",
+   "richtig": "als",
+   "falsch": [
+    "wenn",
+    "ob",
+    "dass"
+   ],
+   "erklaerung": {
+    "en": "This describes one actual event or period in the past, so use als: als ich meine Ausbildung begann. wenn would express repetition or a condition.",
+    "tr": "Burada geçmişte yaşanmış tek bir olay veya dönem anlatılıyor; bu yüzden als kullanılır: als ich meine Ausbildung begann. wenn tekrar veya koşul bildirirdi.",
+    "sq": "Këtu përshkruhet një ngjarje ose periudhë e vetme reale në të kaluarën, prandaj përdoret als: als ich meine Ausbildung begann. wenn do të shprehte përsëritje ose kusht.",
+    "uk": "Тут описано одну реальну подію або період у минулому, тому вживаємо als: als ich meine Ausbildung begann. wenn виражало б повторення або умову.",
+    "ar": "هذا وصف لحدث أو فترة واحدة فعلية في الماضي، لذا نستخدم als: als ich meine Ausbildung begann. أما wenn فتعبّر عن التكرار أو الشرط.",
+    "fa": "اینجا یک رویداد یا دورهٔ واقعی در گذشته توصیف می‌شود، پس als می‌آید: als ich meine Ausbildung begann. wenn تکرار یا شرط را بیان می‌کرد."
+   }
+  },
+  {
+   "satz": "Ich mache das Fenster zu, ___ es draußen laut wird.",
+   "richtig": "wenn",
+   "falsch": [
+    "als",
+    "ob",
+    "dass"
+   ],
+   "erklaerung": {
+    "en": "This is a repeated situation or a present/future condition, so use wenn: wenn es draußen laut wird. als is reserved for a single past event or period.",
+    "tr": "Bu, tekrarlanan bir durum veya şimdiki/gelecekteki bir koşuldur; wenn kullanılır: wenn es draußen laut wird. als geçmişteki tek olay veya dönem içindir.",
+    "sq": "Kjo është një situatë e përsëritur ose një kusht në të tashmen/të ardhmen, prandaj përdoret wenn: wenn es draußen laut wird. als përdoret për një ngjarje ose periudhë të vetme të kaluar.",
+    "uk": "Це повторювана ситуація або умова в теперішньому/майбутньому, тому вживаємо wenn: wenn es draußen laut wird. als стосується одноразової події чи періоду в минулому.",
+    "ar": "هذا موقف متكرر أو شرط في الحاضر أو المستقبل، لذا نستخدم wenn: wenn es draußen laut wird. تُستخدم als لحدث أو فترة واحدة في الماضي.",
+    "fa": "این موقعیت تکراری یا شرطی در حال یا آینده است، پس wenn می‌آید: wenn es draußen laut wird. als برای رویداد یا دوره‌ای یک‌باره در گذشته است."
+   }
+  },
+  {
+   "satz": "___ Mia die Zusage für ihren Ausbildungsplatz bekam, rief sie sofort ihre Eltern an.",
+   "richtig": "Als",
+   "falsch": [
+    "Wenn",
+    "Ob",
+    "Dass"
+   ],
+   "erklaerung": {
+    "en": "This describes one actual event or period in the past, so use als: als Mia die Zusage bekam. wenn would express repetition or a condition.",
+    "tr": "Burada geçmişte yaşanmış tek bir olay veya dönem anlatılıyor; bu yüzden als kullanılır: als Mia die Zusage bekam. wenn tekrar veya koşul bildirirdi.",
+    "sq": "Këtu përshkruhet një ngjarje ose periudhë e vetme reale në të kaluarën, prandaj përdoret als: als Mia die Zusage bekam. wenn do të shprehte përsëritje ose kusht.",
+    "uk": "Тут описано одну реальну подію або період у минулому, тому вживаємо als: als Mia die Zusage bekam. wenn виражало б повторення або умову.",
+    "ar": "هذا وصف لحدث أو فترة واحدة فعلية في الماضي، لذا نستخدم als: als Mia die Zusage bekam. أما wenn فتعبّر عن التكرار أو الشرط.",
+    "fa": "اینجا یک رویداد یا دورهٔ واقعی در گذشته توصیف می‌شود، پس als می‌آید: als Mia die Zusage bekam. wenn تکرار یا شرط را بیان می‌کرد."
+   }
+  },
+  {
+   "satz": "An Schultagen lese ich an der Haltestelle, ___ der Bus zu spät kommt.",
+   "richtig": "wenn",
+   "falsch": [
+    "als",
+    "ob",
+    "dass"
+   ],
+   "erklaerung": {
+    "en": "This is a repeated situation or a present/future condition, so use wenn: wenn der Bus zu spät kommt. als is reserved for a single past event or period.",
+    "tr": "Bu, tekrarlanan bir durum veya şimdiki/gelecekteki bir koşuldur; wenn kullanılır: wenn der Bus zu spät kommt. als geçmişteki tek olay veya dönem içindir.",
+    "sq": "Kjo është një situatë e përsëritur ose një kusht në të tashmen/të ardhmen, prandaj përdoret wenn: wenn der Bus zu spät kommt. als përdoret për një ngjarje ose periudhë të vetme të kaluar.",
+    "uk": "Це повторювана ситуація або умова в теперішньому/майбутньому, тому вживаємо wenn: wenn der Bus zu spät kommt. als стосується одноразової події чи періоду в минулому.",
+    "ar": "هذا موقف متكرر أو شرط في الحاضر أو المستقبل، لذا نستخدم wenn: wenn der Bus zu spät kommt. تُستخدم als لحدث أو فترة واحدة في الماضي.",
+    "fa": "این موقعیت تکراری یا شرطی در حال یا آینده است، پس wenn می‌آید: wenn der Bus zu spät kommt. als برای رویداد یا دوره‌ای یک‌باره در گذشته است."
+   }
+  },
+  {
+   "satz": "Die Wände waren noch gelb, ___ wir unsere jetzige Wohnung zum ersten Mal betraten.",
+   "richtig": "als",
+   "falsch": [
+    "wenn",
+    "ob",
+    "dass"
+   ],
+   "erklaerung": {
+    "en": "This describes one actual event or period in the past, so use als: als wir die Wohnung zum ersten Mal betraten. wenn would express repetition or a condition.",
+    "tr": "Burada geçmişte yaşanmış tek bir olay veya dönem anlatılıyor; bu yüzden als kullanılır: als wir die Wohnung zum ersten Mal betraten. wenn tekrar veya koşul bildirirdi.",
+    "sq": "Këtu përshkruhet një ngjarje ose periudhë e vetme reale në të kaluarën, prandaj përdoret als: als wir die Wohnung zum ersten Mal betraten. wenn do të shprehte përsëritje ose kusht.",
+    "uk": "Тут описано одну реальну подію або період у минулому, тому вживаємо als: als wir die Wohnung zum ersten Mal betraten. wenn виражало б повторення або умову.",
+    "ar": "هذا وصف لحدث أو فترة واحدة فعلية في الماضي، لذا نستخدم als: als wir die Wohnung zum ersten Mal betraten. أما wenn فتعبّر عن التكرار أو الشرط.",
+    "fa": "اینجا یک رویداد یا دورهٔ واقعی در گذشته توصیف می‌شود، پس als می‌آید: als wir die Wohnung zum ersten Mal betraten. wenn تکرار یا شرط را بیان می‌کرد."
+   }
+  },
+  {
+   "satz": "___ ich morgen am Bahnhof bin, rufe ich dich an.",
+   "richtig": "Wenn",
+   "falsch": [
+    "Als",
+    "Ob",
+    "Dass"
+   ],
+   "erklaerung": {
+    "en": "This is a repeated situation or a present/future condition, so use wenn: wenn ich morgen am Bahnhof bin. als is reserved for a single past event or period.",
+    "tr": "Bu, tekrarlanan bir durum veya şimdiki/gelecekteki bir koşuldur; wenn kullanılır: wenn ich morgen am Bahnhof bin. als geçmişteki tek olay veya dönem içindir.",
+    "sq": "Kjo është një situatë e përsëritur ose një kusht në të tashmen/të ardhmen, prandaj përdoret wenn: wenn ich morgen am Bahnhof bin. als përdoret për një ngjarje ose periudhë të vetme të kaluar.",
+    "uk": "Це повторювана ситуація або умова в теперішньому/майбутньому, тому вживаємо wenn: wenn ich morgen am Bahnhof bin. als стосується одноразової події чи періоду в минулому.",
+    "ar": "هذا موقف متكرر أو شرط في الحاضر أو المستقبل، لذا نستخدم wenn: wenn ich morgen am Bahnhof bin. تُستخدم als لحدث أو فترة واحدة في الماضي.",
+    "fa": "این موقعیت تکراری یا شرطی در حال یا آینده است، پس wenn می‌آید: wenn ich morgen am Bahnhof bin. als برای رویداد یا دوره‌ای یک‌باره در گذشته است."
+   }
+  },
+  {
+   "satz": "Mein Vater holte mich vom Kindergarten ab, ___ ich vier Jahre alt war.",
+   "richtig": "als",
+   "falsch": [
+    "wenn",
+    "ob",
+    "dass"
+   ],
+   "erklaerung": {
+    "en": "This describes one actual event or period in the past, so use als: als ich vier Jahre alt war. wenn would express repetition or a condition.",
+    "tr": "Burada geçmişte yaşanmış tek bir olay veya dönem anlatılıyor; bu yüzden als kullanılır: als ich vier Jahre alt war. wenn tekrar veya koşul bildirirdi.",
+    "sq": "Këtu përshkruhet një ngjarje ose periudhë e vetme reale në të kaluarën, prandaj përdoret als: als ich vier Jahre alt war. wenn do të shprehte përsëritje ose kusht.",
+    "uk": "Тут описано одну реальну подію або період у минулому, тому вживаємо als: als ich vier Jahre alt war. wenn виражало б повторення або умову.",
+    "ar": "هذا وصف لحدث أو فترة واحدة فعلية في الماضي، لذا نستخدم als: als ich vier Jahre alt war. أما wenn فتعبّر عن التكرار أو الشرط.",
+    "fa": "اینجا یک رویداد یا دورهٔ واقعی در گذشته توصیف می‌شود، پس als می‌آید: als ich vier Jahre alt war. wenn تکرار یا شرط را بیان می‌کرد."
+   }
+  },
+  {
+   "satz": "Morgen fahren wir Rad, ___ das Wetter schön ist.",
+   "richtig": "wenn",
+   "falsch": [
+    "als",
+    "ob",
+    "dass"
+   ],
+   "erklaerung": {
+    "en": "This is a repeated situation or a present/future condition, so use wenn: wenn das Wetter schön ist. als is reserved for a single past event or period.",
+    "tr": "Bu, tekrarlanan bir durum veya şimdiki/gelecekteki bir koşuldur; wenn kullanılır: wenn das Wetter schön ist. als geçmişteki tek olay veya dönem içindir.",
+    "sq": "Kjo është një situatë e përsëritur ose një kusht në të tashmen/të ardhmen, prandaj përdoret wenn: wenn das Wetter schön ist. als përdoret për një ngjarje ose periudhë të vetme të kaluar.",
+    "uk": "Це повторювана ситуація або умова в теперішньому/майбутньому, тому вживаємо wenn: wenn das Wetter schön ist. als стосується одноразової події чи періоду в минулому.",
+    "ar": "هذا موقف متكرر أو شرط في الحاضر أو المستقبل، لذا نستخدم wenn: wenn das Wetter schön ist. تُستخدم als لحدث أو فترة واحدة في الماضي.",
+    "fa": "این موقعیت تکراری یا شرطی در حال یا آینده است، پس wenn می‌آید: wenn das Wetter schön ist. als برای رویداد یا دوره‌ای یک‌باره در گذشته است."
+   }
+  },
+  {
+   "satz": "Der Reis verbrannte, ___ zum ersten Mal zusammen kochten.",
+   "richtig": "als wir",
+   "falsch": [
+    "wenn wir",
+    "als uns",
+    "wenn uns"
+   ],
+   "erklaerung": {
+    "en": "This describes one actual event or period in the past, so use als: als wir zum ersten Mal zusammen kochten. wenn would express repetition or a condition.",
+    "tr": "Burada geçmişte yaşanmış tek bir olay veya dönem anlatılıyor; bu yüzden als kullanılır: als wir zum ersten Mal zusammen kochten. wenn tekrar veya koşul bildirirdi.",
+    "sq": "Këtu përshkruhet një ngjarje ose periudhë e vetme reale në të kaluarën, prandaj përdoret als: als wir zum ersten Mal zusammen kochten. wenn do të shprehte përsëritje ose kusht.",
+    "uk": "Тут описано одну реальну подію або період у минулому, тому вживаємо als: als wir zum ersten Mal zusammen kochten. wenn виражало б повторення або умову.",
+    "ar": "هذا وصف لحدث أو فترة واحدة فعلية في الماضي، لذا نستخدم als: als wir zum ersten Mal zusammen kochten. أما wenn فتعبّر عن التكرار أو الشرط.",
+    "fa": "اینجا یک رویداد یا دورهٔ واقعی در گذشته توصیف می‌شود، پس als می‌آید: als wir zum ersten Mal zusammen kochten. wenn تکرار یا شرط را بیان می‌کرد."
+   }
+  },
+  {
+   "satz": "Wir hören gern Musik, ___ gemeinsam kochen.",
+   "richtig": "wenn wir",
+   "falsch": [
+    "als wir",
+    "wenn uns",
+    "als uns"
+   ],
+   "erklaerung": {
+    "en": "This is a repeated situation or a present/future condition, so use wenn: wenn wir gemeinsam kochen. als is reserved for a single past event or period.",
+    "tr": "Bu, tekrarlanan bir durum veya şimdiki/gelecekteki bir koşuldur; wenn kullanılır: wenn wir gemeinsam kochen. als geçmişteki tek olay veya dönem içindir.",
+    "sq": "Kjo është një situatë e përsëritur ose një kusht në të tashmen/të ardhmen, prandaj përdoret wenn: wenn wir gemeinsam kochen. als përdoret për një ngjarje ose periudhë të vetme të kaluar.",
+    "uk": "Це повторювана ситуація або умова в теперішньому/майбутньому, тому вживаємо wenn: wenn wir gemeinsam kochen. als стосується одноразової події чи періоду в минулому.",
+    "ar": "هذا موقف متكرر أو شرط في الحاضر أو المستقبل، لذا نستخدم wenn: wenn wir gemeinsam kochen. تُستخدم als لحدث أو فترة واحدة في الماضي.",
+    "fa": "این موقعیت تکراری یا شرطی در حال یا آینده است، پس wenn می‌آید: wenn wir gemeinsam kochen. als برای رویداد یا دوره‌ای یک‌باره در گذشته است."
+   }
+  }
+ ]
+}

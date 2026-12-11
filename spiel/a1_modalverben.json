@@ -1,0 +1,185 @@
+{
+ "id": "a1-modalverben",
+ "level": "A1",
+ "titel": "Modalverben",
+ "regel": {
+  "en": "Modalverben express ability, necessity, permission or intention. Conjugate the Modalverb for the subject and place the other verb in Infinitiv at the end: Modalverb + Infinitiv: Ich kann schwimmen.",
+  "tr": "Modalverben yetenek, gereklilik, izin veya niyet bildirir. Modalverb özneye göre çekimlenir; diğer fiil sonda Infinitiv olur: Modalverb + Infinitiv: Ich kann schwimmen.",
+  "sq": "Modalverben shprehin aftësi, domosdoshmëri, leje ose synim. Zgjedhojeni Modalverb sipas kryefjalës dhe vendoseni foljen tjetër në Infinitiv në fund: Modalverb + Infinitiv: Ich kann schwimmen.",
+  "uk": "Modalverben виражають здатність, необхідність, дозвіл або намір. Узгодьте Modalverb з підметом, а інше дієслово поставте в Infinitiv наприкінці: Modalverb + Infinitiv: Ich kann schwimmen.",
+  "ar": "تعبّر Modalverben عن القدرة أو الضرورة أو الإذن أو النية. صرّف Modalverb حسب الفاعل، وضع الفعل الآخر في Infinitiv في النهاية: Modalverb + Infinitiv: Ich kann schwimmen.",
+  "fa": "Modalverben توانایی، ضرورت، اجازه یا قصد را بیان می‌کنند. Modalverb را با فاعل صرف کنید وفعل دیگر را در Infinitiv در پایان بگذارید: Modalverb + Infinitiv: Ich kann schwimmen."
+ },
+ "fragen": [
+  {
+   "satz": "Ich ___ gut schwimmen.",
+   "richtig": "kann",
+   "falsch": [
+    "kannst",
+    "können",
+    "könnt"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: ich + können → kann. Use kann, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: ich + können → kann. Başka kişi veya sayı biçimi yerine kann kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: ich + können → kann. Përdoret kann, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: ich + können → kann. Уживаємо kann, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: ich + können → kann. نستخدم kann وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: ich + können → kann. از kann استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Du ___ heute arbeiten.",
+   "richtig": "musst",
+   "falsch": [
+    "muss",
+    "müssen",
+    "müsst"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: du + müssen → musst. Use musst, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: du + müssen → musst. Başka kişi veya sayı biçimi yerine musst kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: du + müssen → musst. Përdoret musst, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: du + müssen → musst. Уживаємо musst, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: du + müssen → musst. نستخدم musst وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: du + müssen → musst. از musst استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Mia ___ hier parken.",
+   "richtig": "darf",
+   "falsch": [
+    "darfst",
+    "dürfen",
+    "dürft"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: Mia + dürfen → darf. Use darf, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: Mia + dürfen → darf. Başka kişi veya sayı biçimi yerine darf kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: Mia + dürfen → darf. Përdoret darf, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: Mia + dürfen → darf. Уживаємо darf, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: Mia + dürfen → darf. نستخدم darf وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: Mia + dürfen → darf. از darf استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Wir ___ Pizza essen.",
+   "richtig": "wollen",
+   "falsch": [
+    "will",
+    "willst",
+    "wollt"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: wir + wollen → wollen. Use wollen, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: wir + wollen → wollen. Başka kişi veya sayı biçimi yerine wollen kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: wir + wollen → wollen. Përdoret wollen, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: wir + wollen → wollen. Уживаємо wollen, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: wir + wollen → wollen. نستخدم wollen وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: wir + wollen → wollen. از wollen استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Ihr ___ leise sprechen.",
+   "richtig": "sollt",
+   "falsch": [
+    "soll",
+    "sollst",
+    "sollen"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: ihr + sollen → sollt. Use sollt, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: ihr + sollen → sollt. Başka kişi veya sayı biçimi yerine sollt kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: ihr + sollen → sollt. Përdoret sollt, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: ihr + sollen → sollt. Уживаємо sollt, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: ihr + sollen → sollt. نستخدم sollt وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: ihr + sollen → sollt. از sollt استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Ich ___ einen Tee trinken.",
+   "richtig": "möchte",
+   "falsch": [
+    "möchtest",
+    "möchten",
+    "möchtet"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: ich → möchte. Use möchte, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: ich → möchte. Başka kişi veya sayı biçimi yerine möchte kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: ich → möchte. Përdoret möchte, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: ich → möchte. Уживаємо möchte, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: ich → möchte. نستخدم möchte وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: ich → möchte. از möchte استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Du ___ gut kochen.",
+   "richtig": "kannst",
+   "falsch": [
+    "kann",
+    "können",
+    "könnt"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: du + können → kannst. Use kannst, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: du + können → kannst. Başka kişi veya sayı biçimi yerine kannst kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: du + können → kannst. Përdoret kannst, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: du + können → kannst. Уживаємо kannst, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: du + können → kannst. نستخدم kannst وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: du + können → kannst. از kannst استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Die Kinder ___ jetzt gehen.",
+   "richtig": "müssen",
+   "falsch": [
+    "muss",
+    "musst",
+    "müsst"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: die Kinder + müssen → müssen. Use müssen, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: die Kinder + müssen → müssen. Başka kişi veya sayı biçimi yerine müssen kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: die Kinder + müssen → müssen. Përdoret müssen, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: die Kinder + müssen → müssen. Уживаємо müssen, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: die Kinder + müssen → müssen. نستخدم müssen وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: die Kinder + müssen → müssen. از müssen استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Ihr ___ hier spielen.",
+   "richtig": "dürft",
+   "falsch": [
+    "darf",
+    "darfst",
+    "dürfen"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: ihr + dürfen → dürft. Use dürft, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: ihr + dürfen → dürft. Başka kişi veya sayı biçimi yerine dürft kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: ihr + dürfen → dürft. Përdoret dürft, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: ihr + dürfen → dürft. Уживаємо dürft, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: ihr + dürfen → dürft. نستخدم dürft وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: ihr + dürfen → dürft. از dürft استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Er ___ Deutsch lernen.",
+   "richtig": "will",
+   "falsch": [
+    "willst",
+    "wollen",
+    "wollt"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: er + wollen → will. Use will, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: er + wollen → will. Başka kişi veya sayı biçimi yerine will kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: er + wollen → will. Përdoret will, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: er + wollen → will. Уживаємо will, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: er + wollen → will. نستخدم will وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: er + wollen → will. از will استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  }
+ ]
+}

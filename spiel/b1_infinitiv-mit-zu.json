@@ -1,0 +1,185 @@
+{
+ "id": "b1-infinitiv-mit-zu",
+ "level": "B1",
+ "titel": "Infinitiv mit zu",
+ "regel": {
+  "en": "After expressions such as versuchen, hoffen and es ist wichtig, use Infinitiv mit zu. With a separable verb, place zu between the prefix and verb: zu lesen; einzukaufen; aufzustehen. After Modalverben and in perception constructions such as jemanden lachen hören, the Infinitiv has no zu.",
+  "tr": "versuchen, hoffen ve es ist wichtig gibi ifadelerden sonra Infinitiv mit zu kullanılır. Ayrılabilen fiillerde zu ön ekle fiil arasına girer: zu lesen; einzukaufen; aufzustehen. Modalverben sonrasında ve jemanden lachen hören gibi algı yapılarında Infinitiv, zu olmadan kullanılır.",
+  "sq": "Pas shprehjeve si versuchen, hoffen dhe es ist wichtig përdoret Infinitiv mit zu. Me foljet e ndashme, zu vendoset mes parashtesës dhe foljes: zu lesen; einzukaufen; aufzustehen. Pas Modalverben dhe në ndërtime perceptimi si jemanden lachen hören, Infinitiv përdoret pa zu.",
+  "uk": "Після versuchen, hoffen та es ist wichtig вживайте Infinitiv mit zu. У відокремлюваних дієсловах zu стоїть між префіксом і дієсловом: zu lesen; einzukaufen; aufzustehen. Після Modalverben та в конструкціях сприйняття на зразок jemanden lachen hören Infinitiv уживається без zu.",
+  "ar": "بعد تعبيرات مثل versuchen وhoffen وes ist wichtig نستخدم Infinitiv mit zu. في الأفعال القابلة للفصل تأتي zu بين السابقة والفعل: zu lesen; einzukaufen; aufzustehen. بعد Modalverben وفي تراكيب الإدراك مثل jemanden lachen hören يأتي Infinitiv دون zu.",
+  "fa": "پس از عبارت‌هایی مانند versuchen، hoffen وes ist wichtig از Infinitiv mit zu استفاده می‌کنیم. در فعل جداشدنی، zu میان پیشوند وفعل قرار می‌گیرد: zu lesen; einzukaufen; aufzustehen. پس از Modalverben ودر ساختارهای ادراک مانند jemanden lachen hören، Infinitiv بدون zu می‌آید."
+ },
+ "fragen": [
+  {
+   "satz": "Ich versuche, jeden Tag Deutsch ___.",
+   "richtig": "zu lernen",
+   "falsch": [
+    "zu lerne",
+    "zu lernt",
+    "zu lernst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Infinitiv mit zu: zu + lernen. The matching form is zu lernen.",
+    "tr": "Buradaki dilbilgisi yapısı: Infinitiv mit zu: zu + lernen. Buna uyan biçim zu lernen olur.",
+    "sq": "Modeli gramatikor këtu është Infinitiv mit zu: zu + lernen. Forma që përputhet është zu lernen.",
+    "uk": "Граматична модель тут: Infinitiv mit zu: zu + lernen. Відповідна форма — zu lernen.",
+    "ar": "النمط النحوي هنا هو Infinitiv mit zu: zu + lernen. الصيغة المناسبة هي zu lernen.",
+    "fa": "الگوی دستوری اینجا چنین است: Infinitiv mit zu: zu + lernen. شکل مناسب zu lernen است."
+   }
+  },
+  {
+   "satz": "Mia möchte bald eine Wohnung ___.",
+   "richtig": "finden",
+   "falsch": [
+    "zu finden",
+    "gefunden",
+    "findet"
+   ],
+   "erklaerung": {
+    "en": "After the Modalverb möchte, use Infinitiv without zu: finden. This differs from hoffen, eine Wohnung zu finden.",
+    "tr": "Modalverb möchte sonrasında zu olmadan Infinitiv kullanılır: finden. Bu yapı hoffen, eine Wohnung zu finden ifadesinden farklıdır.",
+    "sq": "Pas Modalverb möchte përdoret Infinitiv pa zu: finden. Kjo ndryshon nga hoffen, eine Wohnung zu finden.",
+    "uk": "Після Modalverb möchte вживаємо Infinitiv без zu: finden. Це відрізняється від hoffen, eine Wohnung zu finden.",
+    "ar": "بعد Modalverb möchte نستخدم Infinitiv دون zu: finden. وهذا يختلف عن hoffen, eine Wohnung zu finden.",
+    "fa": "پس از Modalverb möchte از Infinitiv بدون zu استفاده می‌کنیم: finden. این با hoffen, eine Wohnung zu finden تفاوت دارد."
+   }
+  },
+  {
+   "satz": "Es ist schön, Freunde ___.",
+   "richtig": "zu treffen",
+   "falsch": [
+    "zu trifft",
+    "zu treffe",
+    "zu triffst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Infinitiv mit zu: zu + treffen. The matching form is zu treffen.",
+    "tr": "Buradaki dilbilgisi yapısı: Infinitiv mit zu: zu + treffen. Buna uyan biçim zu treffen olur.",
+    "sq": "Modeli gramatikor këtu është Infinitiv mit zu: zu + treffen. Forma që përputhet është zu treffen.",
+    "uk": "Граматична модель тут: Infinitiv mit zu: zu + treffen. Відповідна форма — zu treffen.",
+    "ar": "النمط النحوي هنا هو Infinitiv mit zu: zu + treffen. الصيغة المناسبة هي zu treffen.",
+    "fa": "الگوی دستوری اینجا چنین است: Infinitiv mit zu: zu + treffen. شکل مناسب zu treffen است."
+   }
+  },
+  {
+   "satz": "Wir haben vor, morgen ___.",
+   "richtig": "einzukaufen",
+   "falsch": [
+    "zu einkaufen",
+    "einkauft",
+    "einkaufst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is trennbar: ein + zu + kaufen → einzukaufen. The matching form is einzukaufen.",
+    "tr": "Buradaki dilbilgisi yapısı: trennbar: ein + zu + kaufen → einzukaufen. Buna uyan biçim einzukaufen olur.",
+    "sq": "Modeli gramatikor këtu është trennbar: ein + zu + kaufen → einzukaufen. Forma që përputhet është einzukaufen.",
+    "uk": "Граматична модель тут: trennbar: ein + zu + kaufen → einzukaufen. Відповідна форма — einzukaufen.",
+    "ar": "النمط النحوي هنا هو trennbar: ein + zu + kaufen → einzukaufen. الصيغة المناسبة هي einzukaufen.",
+    "fa": "الگوی دستوری اینجا چنین است: trennbar: ein + zu + kaufen → einzukaufen. شکل مناسب einzukaufen است."
+   }
+  },
+  {
+   "satz": "Ich habe vergessen, das Fenster ___.",
+   "richtig": "zuzumachen",
+   "falsch": [
+    "zu zumachen",
+    "zumacht",
+    "zugemacht"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is trennbar: zu + zu + machen → zuzumachen. The matching form is zuzumachen.",
+    "tr": "Buradaki dilbilgisi yapısı: trennbar: zu + zu + machen → zuzumachen. Buna uyan biçim zuzumachen olur.",
+    "sq": "Modeli gramatikor këtu është trennbar: zu + zu + machen → zuzumachen. Forma që përputhet është zuzumachen.",
+    "uk": "Граматична модель тут: trennbar: zu + zu + machen → zuzumachen. Відповідна форма — zuzumachen.",
+    "ar": "النمط النحوي هنا هو trennbar: zu + zu + machen → zuzumachen. الصيغة المناسبة هي zuzumachen.",
+    "fa": "الگوی دستوری اینجا چنین است: trennbar: zu + zu + machen → zuzumachen. شکل مناسب zuzumachen است."
+   }
+  },
+  {
+   "satz": "Sie versucht, früher ___.",
+   "richtig": "aufzustehen",
+   "falsch": [
+    "zu aufstehen",
+    "aufsteht",
+    "aufgestanden"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is trennbar: auf + zu + stehen → aufzustehen. The matching form is aufzustehen.",
+    "tr": "Buradaki dilbilgisi yapısı: trennbar: auf + zu + stehen → aufzustehen. Buna uyan biçim aufzustehen olur.",
+    "sq": "Modeli gramatikor këtu është trennbar: auf + zu + stehen → aufzustehen. Forma që përputhet është aufzustehen.",
+    "uk": "Граматична модель тут: trennbar: auf + zu + stehen → aufzustehen. Відповідна форма — aufzustehen.",
+    "ar": "النمط النحوي هنا هو trennbar: auf + zu + stehen → aufzustehen. الصيغة المناسبة هي aufzustehen.",
+    "fa": "الگوی دستوری اینجا چنین است: trennbar: auf + zu + stehen → aufzustehen. شکل مناسب aufzustehen است."
+   }
+  },
+  {
+   "satz": "Wir hören die Nachbarn im Garten ___.",
+   "richtig": "lachen",
+   "falsch": [
+    "zu lachen",
+    "gelacht",
+    "lacht"
+   ],
+   "erklaerung": {
+    "en": "After hören with a person and their action, use Infinitiv without zu: die Nachbarn lachen hören. lachen names the action we hear.",
+    "tr": "hören ile bir kişiyi ve yaptığı işi belirtirken zu olmadan Infinitiv kullanılır: die Nachbarn lachen hören. lachen duyduğumuz eylemi belirtir.",
+    "sq": "Pas hören, kur jepet një person dhe veprimi i tij, përdoret Infinitiv pa zu: die Nachbarn lachen hören. lachen emërton veprimin që dëgjojmë.",
+    "uk": "Після hören з особою та її дією вживаємо Infinitiv без zu: die Nachbarn lachen hören. lachen називає дію, яку ми чуємо.",
+    "ar": "بعد hören مع شخص وفعل يقوم به نستخدم Infinitiv دون zu: die Nachbarn lachen hören. تحدد lachen الفعل الذي نسمعه.",
+    "fa": "پس از hören با شخص وکار او، Infinitiv بدون zu می‌آید: die Nachbarn lachen hören. lachen کاری را بیان می‌کند که می‌شنویم."
+   }
+  },
+  {
+   "satz": "Es ist wichtig, pünktlich ___.",
+   "richtig": "zu sein",
+   "falsch": [
+    "zu ist",
+    "zu bist",
+    "zu seid"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Infinitiv mit zu: zu + sein. The matching form is zu sein.",
+    "tr": "Buradaki dilbilgisi yapısı: Infinitiv mit zu: zu + sein. Buna uyan biçim zu sein olur.",
+    "sq": "Modeli gramatikor këtu është Infinitiv mit zu: zu + sein. Forma që përputhet është zu sein.",
+    "uk": "Граматична модель тут: Infinitiv mit zu: zu + sein. Відповідна форма — zu sein.",
+    "ar": "النمط النحوي هنا هو Infinitiv mit zu: zu + sein. الصيغة المناسبة هي zu sein.",
+    "fa": "الگوی دستوری اینجا چنین است: Infinitiv mit zu: zu + sein. شکل مناسب zu sein است."
+   }
+  },
+  {
+   "satz": "Ich plane, meine Oma ___.",
+   "richtig": "anzurufen",
+   "falsch": [
+    "zu anrufen",
+    "anruft",
+    "angerufen"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is trennbar: an + zu + rufen → anzurufen. The matching form is anzurufen.",
+    "tr": "Buradaki dilbilgisi yapısı: trennbar: an + zu + rufen → anzurufen. Buna uyan biçim anzurufen olur.",
+    "sq": "Modeli gramatikor këtu është trennbar: an + zu + rufen → anzurufen. Forma që përputhet është anzurufen.",
+    "uk": "Граматична модель тут: trennbar: an + zu + rufen → anzurufen. Відповідна форма — anzurufen.",
+    "ar": "النمط النحوي هنا هو trennbar: an + zu + rufen → anzurufen. الصيغة المناسبة هي anzurufen.",
+    "fa": "الگوی دستوری اینجا چنین است: trennbar: an + zu + rufen → anzurufen. شکل مناسب anzurufen است."
+   }
+  },
+  {
+   "satz": "Er hat Lust, einen Kuchen ___.",
+   "richtig": "zu backen",
+   "falsch": [
+    "zu backt",
+    "zu backe",
+    "zu backst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Infinitiv mit zu: zu + backen. The matching form is zu backen.",
+    "tr": "Buradaki dilbilgisi yapısı: Infinitiv mit zu: zu + backen. Buna uyan biçim zu backen olur.",
+    "sq": "Modeli gramatikor këtu është Infinitiv mit zu: zu + backen. Forma që përputhet është zu backen.",
+    "uk": "Граматична модель тут: Infinitiv mit zu: zu + backen. Відповідна форма — zu backen.",
+    "ar": "النمط النحوي هنا هو Infinitiv mit zu: zu + backen. الصيغة المناسبة هي zu backen.",
+    "fa": "الگوی دستوری اینجا چنین است: Infinitiv mit zu: zu + backen. شکل مناسب zu backen است."
+   }
+  }
+ ]
+}

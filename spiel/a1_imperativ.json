@@ -1,0 +1,185 @@
+{
+ "id": "a1-imperativ",
+ "level": "A1",
+ "titel": "Imperativ",
+ "regel": {
+  "en": "Imperativ gives an instruction or invitation. Use the du form without du, the ihr form without ihr, or the formal form with Sie: du: Komm! / ihr: Kommt! / Sie: Kommen Sie!.",
+  "tr": "Imperativ talimat veya davet bildirir. du ve ihr biçimlerinde zamir kullanılmaz; resmî biçimde Sie kullanılır: du: Komm! / ihr: Kommt! / Sie: Kommen Sie!.",
+  "sq": "Imperativ jep një udhëzim ose ftesë. Përdorni formën du pa du, formën ihr pa ihr ose formën formale me Sie: du: Komm! / ihr: Kommt! / Sie: Kommen Sie!.",
+  "uk": "Imperativ виражає вказівку або запрошення. Форми du та ihr уживаються без займенника, а ввічлива форма — із Sie: du: Komm! / ihr: Kommt! / Sie: Kommen Sie!.",
+  "ar": "يعبّر Imperativ عن توجيه أو دعوة. نستخدم صيغة du دون du، وصيغة ihr دون ihr، والصيغة الرسمية مع Sie: du: Komm! / ihr: Kommt! / Sie: Kommen Sie!.",
+  "fa": "Imperativ دستور یا دعوت را بیان می‌کند. شکل du بدون du وشکل ihr بدون ihr می‌آید؛ شکل رسمی با Sie است: du: Komm! / ihr: Kommt! / Sie: Kommen Sie!."
+ },
+ "fragen": [
+  {
+   "satz": "Mia, ___ bitte die Tür!",
+   "richtig": "öffne",
+   "falsch": [
+    "öffnet",
+    "öffnen",
+    "öffnest"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Imperativ du: öffnen → öffne. The matching form is öffne.",
+    "tr": "Buradaki dilbilgisi yapısı: Imperativ du: öffnen → öffne. Buna uyan biçim öffne olur.",
+    "sq": "Modeli gramatikor këtu është Imperativ du: öffnen → öffne. Forma që përputhet është öffne.",
+    "uk": "Граматична модель тут: Imperativ du: öffnen → öffne. Відповідна форма — öffne.",
+    "ar": "النمط النحوي هنا هو Imperativ du: öffnen → öffne. الصيغة المناسبة هي öffne.",
+    "fa": "الگوی دستوری اینجا چنین است: Imperativ du: öffnen → öffne. شکل مناسب öffne است."
+   }
+  },
+  {
+   "satz": "Kinder, ___ bitte leise!",
+   "richtig": "seid",
+   "falsch": [
+    "sei",
+    "sein",
+    "bist"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Imperativ ihr: sein → seid. The matching form is seid.",
+    "tr": "Buradaki dilbilgisi yapısı: Imperativ ihr: sein → seid. Buna uyan biçim seid olur.",
+    "sq": "Modeli gramatikor këtu është Imperativ ihr: sein → seid. Forma që përputhet është seid.",
+    "uk": "Граматична модель тут: Imperativ ihr: sein → seid. Відповідна форма — seid.",
+    "ar": "النمط النحوي هنا هو Imperativ ihr: sein → seid. الصيغة المناسبة هي seid.",
+    "fa": "الگوی دستوری اینجا چنین است: Imperativ ihr: sein → seid. شکل مناسب seid است."
+   }
+  },
+  {
+   "satz": "Herr Kaya, ___ Sie bitte Platz!",
+   "richtig": "nehmen",
+   "falsch": [
+    "nimm",
+    "nehmt",
+    "nimmt"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Imperativ Sie: nehmen Sie. The matching form is nehmen.",
+    "tr": "Buradaki dilbilgisi yapısı: Imperativ Sie: nehmen Sie. Buna uyan biçim nehmen olur.",
+    "sq": "Modeli gramatikor këtu është Imperativ Sie: nehmen Sie. Forma që përputhet është nehmen.",
+    "uk": "Граматична модель тут: Imperativ Sie: nehmen Sie. Відповідна форма — nehmen.",
+    "ar": "النمط النحوي هنا هو Imperativ Sie: nehmen Sie. الصيغة المناسبة هي nehmen.",
+    "fa": "الگوی دستوری اینجا چنین است: Imperativ Sie: nehmen Sie. شکل مناسب nehmen است."
+   }
+  },
+  {
+   "satz": "Ali, ___ bitte das Buch!",
+   "richtig": "lies",
+   "falsch": [
+    "lest",
+    "lesen",
+    "liest"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Imperativ du: lesen → lies. The matching form is lies.",
+    "tr": "Buradaki dilbilgisi yapısı: Imperativ du: lesen → lies. Buna uyan biçim lies olur.",
+    "sq": "Modeli gramatikor këtu është Imperativ du: lesen → lies. Forma që përputhet është lies.",
+    "uk": "Граматична модель тут: Imperativ du: lesen → lies. Відповідна форма — lies.",
+    "ar": "النمط النحوي هنا هو Imperativ du: lesen → lies. الصيغة المناسبة هي lies.",
+    "fa": "الگوی دستوری اینجا چنین است: Imperativ du: lesen → lies. شکل مناسب lies است."
+   }
+  },
+  {
+   "satz": "Mia und Ali, ___ bitte her!",
+   "richtig": "kommt",
+   "falsch": [
+    "komm",
+    "kommen",
+    "kommst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Imperativ ihr: kommen → kommt. The matching form is kommt.",
+    "tr": "Buradaki dilbilgisi yapısı: Imperativ ihr: kommen → kommt. Buna uyan biçim kommt olur.",
+    "sq": "Modeli gramatikor këtu është Imperativ ihr: kommen → kommt. Forma që përputhet është kommt.",
+    "uk": "Граматична модель тут: Imperativ ihr: kommen → kommt. Відповідна форма — kommt.",
+    "ar": "النمط النحوي هنا هو Imperativ ihr: kommen → kommt. الصيغة المناسبة هي kommt.",
+    "fa": "الگوی دستوری اینجا چنین است: Imperativ ihr: kommen → kommt. شکل مناسب kommt است."
+   }
+  },
+  {
+   "satz": "Frau Wolf, ___ Sie bitte hier!",
+   "richtig": "warten",
+   "falsch": [
+    "warte",
+    "wartet",
+    "wartest"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Imperativ Sie: warten Sie. The matching form is warten.",
+    "tr": "Buradaki dilbilgisi yapısı: Imperativ Sie: warten Sie. Buna uyan biçim warten olur.",
+    "sq": "Modeli gramatikor këtu është Imperativ Sie: warten Sie. Forma që përputhet është warten.",
+    "uk": "Граматична модель тут: Imperativ Sie: warten Sie. Відповідна форма — warten.",
+    "ar": "النمط النحوي هنا هو Imperativ Sie: warten Sie. الصيغة المناسبة هي warten.",
+    "fa": "الگوی دستوری اینجا چنین است: Imperativ Sie: warten Sie. شکل مناسب warten است."
+   }
+  },
+  {
+   "satz": "Ali, ___ bitte ruhig!",
+   "richtig": "sei",
+   "falsch": [
+    "seid",
+    "sein",
+    "bist"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Imperativ du: sein → sei. The matching form is sei.",
+    "tr": "Buradaki dilbilgisi yapısı: Imperativ du: sein → sei. Buna uyan biçim sei olur.",
+    "sq": "Modeli gramatikor këtu është Imperativ du: sein → sei. Forma që përputhet është sei.",
+    "uk": "Граматична модель тут: Imperativ du: sein → sei. Відповідна форма — sei.",
+    "ar": "النمط النحوي هنا هو Imperativ du: sein → sei. الصيغة المناسبة هي sei.",
+    "fa": "الگوی دستوری اینجا چنین است: Imperativ du: sein → sei. شکل مناسب sei است."
+   }
+  },
+  {
+   "satz": "Mia, ___ bitte den Bus!",
+   "richtig": "nimm",
+   "falsch": [
+    "nehmt",
+    "nehmen",
+    "nimmt"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Imperativ du: nehmen → nimm. The matching form is nimm.",
+    "tr": "Buradaki dilbilgisi yapısı: Imperativ du: nehmen → nimm. Buna uyan biçim nimm olur.",
+    "sq": "Modeli gramatikor këtu është Imperativ du: nehmen → nimm. Forma që përputhet është nimm.",
+    "uk": "Граматична модель тут: Imperativ du: nehmen → nimm. Відповідна форма — nimm.",
+    "ar": "النمط النحوي هنا هو Imperativ du: nehmen → nimm. الصيغة المناسبة هي nimm.",
+    "fa": "الگوی دستوری اینجا چنین است: Imperativ du: nehmen → nimm. شکل مناسب nimm است."
+   }
+  },
+  {
+   "satz": "Kinder, ___ bitte eure Hefte auf!",
+   "richtig": "macht",
+   "falsch": [
+    "mach",
+    "machen",
+    "machst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Imperativ ihr: aufmachen → macht … auf. The matching form is macht.",
+    "tr": "Buradaki dilbilgisi yapısı: Imperativ ihr: aufmachen → macht … auf. Buna uyan biçim macht olur.",
+    "sq": "Modeli gramatikor këtu është Imperativ ihr: aufmachen → macht … auf. Forma që përputhet është macht.",
+    "uk": "Граматична модель тут: Imperativ ihr: aufmachen → macht … auf. Відповідна форма — macht.",
+    "ar": "النمط النحوي هنا هو Imperativ ihr: aufmachen → macht … auf. الصيغة المناسبة هي macht.",
+    "fa": "الگوی دستوری اینجا چنین است: Imperativ ihr: aufmachen → macht … auf. شکل مناسب macht است."
+   }
+  },
+  {
+   "satz": "Herr Kaya, ___ Sie bitte langsam!",
+   "richtig": "sprechen",
+   "falsch": [
+    "sprich",
+    "sprecht",
+    "spricht"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Imperativ Sie: sprechen Sie. The matching form is sprechen.",
+    "tr": "Buradaki dilbilgisi yapısı: Imperativ Sie: sprechen Sie. Buna uyan biçim sprechen olur.",
+    "sq": "Modeli gramatikor këtu është Imperativ Sie: sprechen Sie. Forma që përputhet është sprechen.",
+    "uk": "Граматична модель тут: Imperativ Sie: sprechen Sie. Відповідна форма — sprechen.",
+    "ar": "النمط النحوي هنا هو Imperativ Sie: sprechen Sie. الصيغة المناسبة هي sprechen.",
+    "fa": "الگوی دستوری اینجا چنین است: Imperativ Sie: sprechen Sie. شکل مناسب sprechen است."
+   }
+  }
+ ]
+}

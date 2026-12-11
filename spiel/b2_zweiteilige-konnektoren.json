@@ -1,0 +1,185 @@
+{
+ "id": "b2-zweiteilige-konnektoren",
+ "level": "B2",
+ "titel": "Zweiteilige Konnektoren",
+ "regel": {
+  "en": "Paired connectors express alternatives (entweder … oder), addition (sowohl … als auch; nicht nur … sondern auch), negation (weder … noch) or correction (nicht … sondern). zwar … aber and einerseits … andererseits express contrasts; je … desto/umso links two comparisons and requires Komparativ in both parts. The gap can occur in either half of the pair.",
+  "tr": "İkili bağlayıcılar seçenek (entweder … oder), ekleme (sowohl … als auch; nicht nur … sondern auch), olumsuzluk (weder … noch) veya düzeltme (nicht … sondern) bildirir. zwar … aber ve einerseits … andererseits karşıtlık kurar; je … desto/umso iki karşılaştırmayı bağlar ve iki tarafta da Komparativ gerektirir. Boşluk çiftin herhangi bir yarısında olabilir.",
+  "sq": "Lidhëzat në çift shprehin alternativa (entweder … oder), shtesë (sowohl … als auch; nicht nur … sondern auch), mohim (weder … noch) ose korrigjim (nicht … sondern). zwar … aber dhe einerseits … andererseits shprehin kundërshti; je … desto/umso lidh dy krahasime dhe kërkon Komparativ në të dyja pjesët. Boshllëku mund të jetë në cilëndo pjesë të çiftit.",
+  "uk": "Парні сполучники виражають альтернативу (entweder … oder), додавання (sowohl … als auch; nicht nur … sondern auch), заперечення (weder … noch) або виправлення (nicht … sondern). zwar … aber та einerseits … andererseits передають протиставлення; je … desto/umso поєднує два порівняння й потребує Komparativ в обох частинах. Пропуск може бути в будь-якій частині пари.",
+  "ar": "تعبّر الروابط الثنائية عن البدائل (entweder … oder)، أو الإضافة (sowohl … als auch; nicht nur … sondern auch)، أو النفي (weder … noch)، أو التصحيح (nicht … sondern). تعبّر zwar … aber وeinerseits … andererseits عن المقابلة؛ وتربط je … desto/umso بين مقارنتين وتتطلب Komparativ في الجزأين. يمكن أن يقع الفراغ في أي جزء من الزوج.",
+  "fa": "پیوندهای دوتایی انتخاب (entweder … oder)، افزودن (sowohl … als auch; nicht nur … sondern auch)، نفی (weder … noch) یا اصلاح (nicht … sondern) را بیان می‌کنند. zwar … aber وeinerseits … andererseits تضاد را نشان می‌دهند؛ je … desto/umso دو مقایسه را پیوند می‌دهد ودر هر دو بخش Komparativ می‌خواهد. جای خالی می‌تواند در هر یک از دو بخش باشد."
+ },
+ "fragen": [
+  {
+   "satz": "Entweder kochen wir zu Hause, ___ wir gehen ins Restaurant.",
+   "richtig": "oder",
+   "falsch": [
+    "noch",
+    "als auch",
+    "sondern"
+   ],
+   "erklaerung": {
+    "en": "The required construction is entweder … oder + zwei Hauptsätze. This gives oder.",
+    "tr": "Gereken yapı: entweder … oder + zwei Hauptsätze. Bu nedenle oder kullanılır.",
+    "sq": "Ndërtimi i kërkuar është entweder … oder + zwei Hauptsätze. Prandaj përdoret oder.",
+    "uk": "Потрібна конструкція: entweder … oder + zwei Hauptsätze. Тому вживаємо oder.",
+    "ar": "التركيب المطلوب هو entweder … oder + zwei Hauptsätze. لذلك نستخدم oder.",
+    "fa": "ساختار لازم چنین است: entweder … oder + zwei Hauptsätze. بنابراین از oder استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Mia trinkt ___ Kaffee noch Tee.",
+   "richtig": "weder",
+   "falsch": [
+    "entweder",
+    "sowohl",
+    "zwar"
+   ],
+   "erklaerung": {
+    "en": "The required construction is weder … noch. This gives weder.",
+    "tr": "Gereken yapı: weder … noch. Bu nedenle weder kullanılır.",
+    "sq": "Ndërtimi i kërkuar është weder … noch. Prandaj përdoret weder.",
+    "uk": "Потрібна конструкція: weder … noch. Тому вживаємо weder.",
+    "ar": "التركيب المطلوب هو weder … noch. لذلك نستخدم weder.",
+    "fa": "ساختار لازم چنین است: weder … noch. بنابراین از weder استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Sowohl die Küche ___ das Bad müssen renoviert werden.",
+   "richtig": "als auch",
+   "falsch": [
+    "oder",
+    "noch",
+    "sondern"
+   ],
+   "erklaerung": {
+    "en": "The required construction is sowohl … als auch + Subjekt im Plural. This gives als auch.",
+    "tr": "Gereken yapı: sowohl … als auch + Subjekt im Plural. Bu nedenle als auch kullanılır.",
+    "sq": "Ndërtimi i kërkuar është sowohl … als auch + Subjekt im Plural. Prandaj përdoret als auch.",
+    "uk": "Потрібна конструкція: sowohl … als auch + Subjekt im Plural. Тому вживаємо als auch.",
+    "ar": "التركيب المطلوب هو sowohl … als auch + Subjekt im Plural. لذلك نستخدم als auch.",
+    "fa": "ساختار لازم چنین است: sowohl … als auch + Subjekt im Plural. بنابراین از als auch استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Die Nachbarin hat nicht nur den Kuchen gebacken, ___ auch den Tisch gedeckt.",
+   "richtig": "sondern",
+   "falsch": [
+    "als",
+    "noch",
+    "denn"
+   ],
+   "erklaerung": {
+    "en": "The required construction is nicht nur … sondern auch. This gives sondern.",
+    "tr": "Gereken yapı: nicht nur … sondern auch. Bu nedenle sondern kullanılır.",
+    "sq": "Ndërtimi i kërkuar është nicht nur … sondern auch. Prandaj përdoret sondern.",
+    "uk": "Потрібна конструкція: nicht nur … sondern auch. Тому вживаємо sondern.",
+    "ar": "التركيب المطلوب هو nicht nur … sondern auch. لذلك نستخدم sondern.",
+    "fa": "ساختار لازم چنین است: nicht nur … sondern auch. بنابراین از sondern استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Je öfter ich übe, ___ fällt mir die Aussprache.",
+   "richtig": "desto leichter",
+   "falsch": [
+    "desto leicht",
+    "desto leichtesten",
+    "desto leichtem"
+   ],
+   "erklaerung": {
+    "en": "The required construction is je + Komparativ … desto + Komparativ: desto leichter. This gives desto leichter.",
+    "tr": "Gereken yapı: je + Komparativ … desto + Komparativ: desto leichter. Bu nedenle desto leichter kullanılır.",
+    "sq": "Ndërtimi i kërkuar është je + Komparativ … desto + Komparativ: desto leichter. Prandaj përdoret desto leichter.",
+    "uk": "Потрібна конструкція: je + Komparativ … desto + Komparativ: desto leichter. Тому вживаємо desto leichter.",
+    "ar": "التركيب المطلوب هو je + Komparativ … desto + Komparativ: desto leichter. لذلك نستخدم desto leichter.",
+    "fa": "ساختار لازم چنین است: je + Komparativ … desto + Komparativ: desto leichter. بنابراین از desto leichter استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Das Zimmer ist ___ klein, aber es hat einen Balkon.",
+   "richtig": "zwar",
+   "falsch": [
+    "sowohl",
+    "weder",
+    "entweder"
+   ],
+   "erklaerung": {
+    "en": "The required construction is zwar … aber. This gives zwar.",
+    "tr": "Gereken yapı: zwar … aber. Bu nedenle zwar kullanılır.",
+    "sq": "Ndërtimi i kërkuar është zwar … aber. Prandaj përdoret zwar.",
+    "uk": "Потрібна конструкція: zwar … aber. Тому вживаємо zwar.",
+    "ar": "التركيب المطلوب هو zwar … aber. لذلك نستخدم zwar.",
+    "fa": "ساختار لازم چنین است: zwar … aber. بنابراین از zwar استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Einerseits möchte ich mehr Sport machen, ___ brauche ich auch Zeit zum Ausruhen.",
+   "richtig": "andererseits",
+   "falsch": [
+    "als auch",
+    "sondern",
+    "sowohl"
+   ],
+   "erklaerung": {
+    "en": "The required construction is einerseits … andererseits. This gives andererseits.",
+    "tr": "Gereken yapı: einerseits … andererseits. Bu nedenle andererseits kullanılır.",
+    "sq": "Ndërtimi i kërkuar është einerseits … andererseits. Prandaj përdoret andererseits.",
+    "uk": "Потрібна конструкція: einerseits … andererseits. Тому вживаємо andererseits.",
+    "ar": "التركيب المطلوب هو einerseits … andererseits. لذلك نستخدم andererseits.",
+    "fa": "ساختار لازم چنین است: einerseits … andererseits. بنابراین از andererseits استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Das ist nicht mein Fahrrad, ___ das meiner Schwester.",
+   "richtig": "sondern",
+   "falsch": [
+    "als auch",
+    "noch",
+    "denn"
+   ],
+   "erklaerung": {
+    "en": "The required construction is nicht … sondern: Korrektur. This gives sondern.",
+    "tr": "Gereken yapı: nicht … sondern: Korrektur. Bu nedenle sondern kullanılır.",
+    "sq": "Ndërtimi i kërkuar është nicht … sondern: Korrektur. Prandaj përdoret sondern.",
+    "uk": "Потрібна конструкція: nicht … sondern: Korrektur. Тому вживаємо sondern.",
+    "ar": "التركيب المطلوب هو nicht … sondern: Korrektur. لذلك نستخدم sondern.",
+    "fa": "ساختار لازم چنین است: nicht … sondern: Korrektur. بنابراین از sondern استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich möchte ___ im Verein mitmachen, sondern auch bei der Organisation helfen.",
+   "richtig": "nicht nur",
+   "falsch": [
+    "weder",
+    "sowohl",
+    "entweder"
+   ],
+   "erklaerung": {
+    "en": "The required construction is nicht nur … sondern auch. This gives nicht nur.",
+    "tr": "Gereken yapı: nicht nur … sondern auch. Bu nedenle nicht nur kullanılır.",
+    "sq": "Ndërtimi i kërkuar është nicht nur … sondern auch. Prandaj përdoret nicht nur.",
+    "uk": "Потрібна конструкція: nicht nur … sondern auch. Тому вживаємо nicht nur.",
+    "ar": "التركيب المطلوب هو nicht nur … sondern auch. لذلك نستخدم nicht nur.",
+    "fa": "ساختار لازم چنین است: nicht nur … sondern auch. بنابراین از nicht nur استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "___ die Gruppe ist, umso mehr Zeit hat jeder zum Sprechen.",
+   "richtig": "Je kleiner",
+   "falsch": [
+    "Je klein",
+    "Je kleinsten",
+    "Je kleinem"
+   ],
+   "erklaerung": {
+    "en": "The required construction is je + Komparativ … umso + Komparativ: je kleiner. This gives Je kleiner.",
+    "tr": "Gereken yapı: je + Komparativ … umso + Komparativ: je kleiner. Bu nedenle Je kleiner kullanılır.",
+    "sq": "Ndërtimi i kërkuar është je + Komparativ … umso + Komparativ: je kleiner. Prandaj përdoret Je kleiner.",
+    "uk": "Потрібна конструкція: je + Komparativ … umso + Komparativ: je kleiner. Тому вживаємо Je kleiner.",
+    "ar": "التركيب المطلوب هو je + Komparativ … umso + Komparativ: je kleiner. لذلك نستخدم Je kleiner.",
+    "fa": "ساختار لازم چنین است: je + Komparativ … umso + Komparativ: je kleiner. بنابراین از Je kleiner استفاده می‌کنیم."
+   }
+  }
+ ]
+}

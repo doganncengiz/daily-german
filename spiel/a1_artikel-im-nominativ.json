@@ -1,0 +1,185 @@
+{
+ "id": "a1-artikel-im-nominativ",
+ "level": "A1",
+ "titel": "Artikel im Nominativ",
+ "regel": {
+  "en": "The subject takes Nominativ. Learn each noun with its article: der / die / das; Plural: die.",
+  "tr": "Özne Nominativ olur. Her ismi artikeliyle öğrenin: der / die / das; Plural: die.",
+  "sq": "Kryefjala është në Nominativ. Mësojeni çdo emër me nyjën e tij: der / die / das; Plural: die.",
+  "uk": "Підмет стоїть у Nominativ. Вивчайте кожен іменник з артиклем: der / die / das; Plural: die.",
+  "ar": "يأتي الفاعل في Nominativ. تعلّم كل اسم مع أداة تعريفه: der / die / das; Plural: die.",
+  "fa": "فاعل در Nominativ می‌آید. هر اسم را همراه حرف تعریفش یاد بگیرید: der / die / das; Plural: die."
+ },
+ "fragen": [
+  {
+   "satz": "___ Tisch ist rund.",
+   "richtig": "Der",
+   "falsch": [
+    "Die",
+    "Das",
+    "Den"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are der Tisch, Nominativ. Therefore use Der.",
+    "tr": "Gereken hâl ve isim biçimi: der Tisch, Nominativ. Bu yüzden Der kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë der Tisch, Nominativ. Prandaj përdoret Der.",
+    "uk": "Потрібний відмінок і форма іменника: der Tisch, Nominativ. Тому вживаємо Der.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما der Tisch, Nominativ. لذلك نستخدم Der.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: der Tisch, Nominativ. بنابراین از Der استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "___ Lampe ist neu.",
+   "richtig": "Die",
+   "falsch": [
+    "Der",
+    "Das",
+    "Den"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Lampe, Nominativ. Therefore use Die.",
+    "tr": "Gereken hâl ve isim biçimi: die Lampe, Nominativ. Bu yüzden Die kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Lampe, Nominativ. Prandaj përdoret Die.",
+    "uk": "Потрібний відмінок і форма іменника: die Lampe, Nominativ. Тому вживаємо Die.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Lampe, Nominativ. لذلك نستخدم Die.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Lampe, Nominativ. بنابراین از Die استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "___ Fenster ist offen.",
+   "richtig": "Das",
+   "falsch": [
+    "Der",
+    "Die",
+    "Dem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are das Fenster, Nominativ. Therefore use Das.",
+    "tr": "Gereken hâl ve isim biçimi: das Fenster, Nominativ. Bu yüzden Das kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë das Fenster, Nominativ. Prandaj përdoret Das.",
+    "uk": "Потрібний відмінок і форма іменника: das Fenster, Nominativ. Тому вживаємо Das.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما das Fenster, Nominativ. لذلك نستخدم Das.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: das Fenster, Nominativ. بنابراین از Das استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "___ Bus kommt gleich.",
+   "richtig": "Der",
+   "falsch": [
+    "Den",
+    "Die",
+    "Das"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are der Bus, Nominativ. Therefore use Der.",
+    "tr": "Gereken hâl ve isim biçimi: der Bus, Nominativ. Bu yüzden Der kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë der Bus, Nominativ. Prandaj përdoret Der.",
+    "uk": "Потрібний відмінок і форма іменника: der Bus, Nominativ. Тому вживаємо Der.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما der Bus, Nominativ. لذلك نستخدم Der.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: der Bus, Nominativ. بنابراین از Der استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wie schwer ist ___ Tasche?",
+   "richtig": "die",
+   "falsch": [
+    "der",
+    "das",
+    "dem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Tasche, Nominativ. Therefore use die.",
+    "tr": "Gereken hâl ve isim biçimi: die Tasche, Nominativ. Bu yüzden die kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Tasche, Nominativ. Prandaj përdoret die.",
+    "uk": "Потрібний відмінок і форма іменника: die Tasche, Nominativ. Тому вживаємо die.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Tasche, Nominativ. لذلك نستخدم die.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Tasche, Nominativ. بنابراین از die استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Heute ist ___ Brot besonders frisch.",
+   "richtig": "das",
+   "falsch": [
+    "der",
+    "die",
+    "den"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are das Brot, Nominativ. Therefore use das.",
+    "tr": "Gereken hâl ve isim biçimi: das Brot, Nominativ. Bu yüzden das kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë das Brot, Nominativ. Prandaj përdoret das.",
+    "uk": "Потрібний відмінок і форма іменника: das Brot, Nominativ. Тому вживаємо das.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما das Brot, Nominativ. لذلك نستخدم das.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: das Brot, Nominativ. بنابراین از das استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ist ___ Stuhl noch frei?",
+   "richtig": "der",
+   "falsch": [
+    "den",
+    "das",
+    "die"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are der Stuhl, Nominativ. Therefore use der.",
+    "tr": "Gereken hâl ve isim biçimi: der Stuhl, Nominativ. Bu yüzden der kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë der Stuhl, Nominativ. Prandaj përdoret der.",
+    "uk": "Потрібний відмінок і форма іменника: der Stuhl, Nominativ. Тому вживаємо der.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما der Stuhl, Nominativ. لذلك نستخدم der.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: der Stuhl, Nominativ. بنابراین از der استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Das ist ___ Uhr.",
+   "richtig": "die",
+   "falsch": [
+    "der",
+    "das",
+    "dem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Uhr, Nominativ. Therefore use die.",
+    "tr": "Gereken hâl ve isim biçimi: die Uhr, Nominativ. Bu yüzden die kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Uhr, Nominativ. Prandaj përdoret die.",
+    "uk": "Потрібний відмінок і форма іменника: die Uhr, Nominativ. Тому вживаємо die.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Uhr, Nominativ. لذلك نستخدم die.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Uhr, Nominativ. بنابراین از die استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "___ Kind schläft.",
+   "richtig": "Das",
+   "falsch": [
+    "Der",
+    "Die",
+    "Den"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are das Kind, Nominativ. Therefore use Das.",
+    "tr": "Gereken hâl ve isim biçimi: das Kind, Nominativ. Bu yüzden Das kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë das Kind, Nominativ. Prandaj përdoret Das.",
+    "uk": "Потрібний відмінок і форма іменника: das Kind, Nominativ. Тому вживаємо Das.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما das Kind, Nominativ. لذلك نستخدم Das.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: das Kind, Nominativ. بنابراین از Das استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Sind ___ Bücher teuer?",
+   "richtig": "die",
+   "falsch": [
+    "das",
+    "der",
+    "den"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Bücher, Nominativ Plural. Therefore use die.",
+    "tr": "Gereken hâl ve isim biçimi: die Bücher, Nominativ Plural. Bu yüzden die kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Bücher, Nominativ Plural. Prandaj përdoret die.",
+    "uk": "Потрібний відмінок і форма іменника: die Bücher, Nominativ Plural. Тому вживаємо die.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Bücher, Nominativ Plural. لذلك نستخدم die.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Bücher, Nominativ Plural. بنابراین از die استفاده می‌کنیم."
+   }
+  }
+ ]
+}

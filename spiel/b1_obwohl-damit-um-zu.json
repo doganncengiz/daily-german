@@ -1,0 +1,185 @@
+{
+ "id": "b1-obwohl-damit-um-zu",
+ "level": "B1",
+ "titel": "obwohl, damit, um … zu",
+ "regel": {
+  "en": "obwohl expresses a contrast, while damit and um … zu express a purpose. um … zu has no separate subject; damit can introduce a different subject: obwohl + Verb am Ende; damit + Verb am Ende; um … zu + Infinitiv.",
+  "tr": "obwohl karşıtlık, damit ve um … zu amaç bildirir. um … zu ayrı bir özne içermez; damit farklı bir özne alabilir: obwohl + Verb am Ende; damit + Verb am Ende; um … zu + Infinitiv.",
+  "sq": "obwohl shpreh kundërshti, ndërsa damit dhe um … zu shprehin qëllim. um … zu nuk ka kryefjalë të veçantë; damit mund të ketë një kryefjalë tjetër: obwohl + Verb am Ende; damit + Verb am Ende; um … zu + Infinitiv.",
+  "uk": "obwohl виражає протиставлення, а damit та um … zu — мету. um … zu не має окремого підмета; damit може вводити іншого виконавця: obwohl + Verb am Ende; damit + Verb am Ende; um … zu + Infinitiv.",
+  "ar": "تعبّر obwohl عن التناقض، وdamit وum … zu عن الغاية. لا تملك um … zu فاعلًا مستقلًا؛ ويمكن أن تقدم damit فاعلًا مختلفًا: obwohl + Verb am Ende; damit + Verb am Ende; um … zu + Infinitiv.",
+  "fa": "obwohl تضاد وdamit وum … zu هدف را بیان می‌کنند. um … zu فاعل جداگانه ندارد؛ damit می‌تواند فاعل متفاوتی داشته باشد: obwohl + Verb am Ende; damit + Verb am Ende; um … zu + Infinitiv."
+ },
+ "fragen": [
+  {
+   "satz": "Ich gehe spazieren, obwohl ___.",
+   "richtig": "es regnet",
+   "falsch": [
+    "regnet es",
+    "es regnen",
+    "es regnest"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: obwohl + es + regnet. The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: obwohl + es + regnet. Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: obwohl + es + regnet. Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: obwohl + es + regnet. Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: obwohl + es + regnet. الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: obwohl + es + regnet. ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Sie fährt Rad, obwohl ___.",
+   "richtig": "es kalt ist",
+   "falsch": [
+    "es kalt sein",
+    "ist es kalt",
+    "es kalt sind"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: obwohl + es + kalt + ist. The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: obwohl + es + kalt + ist. Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: obwohl + es + kalt + ist. Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: obwohl + es + kalt + ist. Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: obwohl + es + kalt + ist. الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: obwohl + es + kalt + ist. ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Wir nehmen den Bus, obwohl ___.",
+   "richtig": "wir ein Auto haben",
+   "falsch": [
+    "wir ein Auto hast",
+    "haben wir ein Auto",
+    "wir ein Auto hat"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: obwohl + wir + ein Auto + haben. The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: obwohl + wir + ein Auto + haben. Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: obwohl + wir + ein Auto + haben. Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: obwohl + wir + ein Auto + haben. Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: obwohl + wir + ein Auto + haben. الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: obwohl + wir + ein Auto + haben. ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Ich spreche langsam, damit ___.",
+   "richtig": "du mich verstehst",
+   "falsch": [
+    "du verstehst mich",
+    "verstehst du mich",
+    "du mich versteht"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: damit + du + mich + verstehst. The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: damit + du + mich + verstehst. Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: damit + du + mich + verstehst. Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: damit + du + mich + verstehst. Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: damit + du + mich + verstehst. الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: damit + du + mich + verstehst. ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Sie öffnet das Fenster, damit ___.",
+   "richtig": "frische Luft hereinkommt",
+   "falsch": [
+    "frische Luft kommt herein",
+    "kommt frische Luft herein",
+    "frische Luft hereinkommen"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: damit + frische Luft + hereinkommt. The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: damit + frische Luft + hereinkommt. Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: damit + frische Luft + hereinkommt. Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: damit + frische Luft + hereinkommt. Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: damit + frische Luft + hereinkommt. الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: damit + frische Luft + hereinkommt. ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Wir schreiben die Adresse auf, damit ___.",
+   "richtig": "ihr sie findet",
+   "falsch": [
+    "ihr findet sie",
+    "findet ihr sie",
+    "ihr sie finden"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: damit + ihr + sie + findet. The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: damit + ihr + sie + findet. Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: damit + ihr + sie + findet. Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: damit + ihr + sie + findet. Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: damit + ihr + sie + findet. الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: damit + ihr + sie + findet. ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Ich gehe in die Küche, um Tee ___.",
+   "richtig": "zu kochen",
+   "falsch": [
+    "kocht",
+    "koche",
+    "kochen zu"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: um + Tee + zu kochen. The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: um + Tee + zu kochen. Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: um + Tee + zu kochen. Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: um + Tee + zu kochen. Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: um + Tee + zu kochen. الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: um + Tee + zu kochen. ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Wir gehen zum Markt, um für das Abendessen ___.",
+   "richtig": "einzukaufen",
+   "falsch": [
+    "zu einkaufen",
+    "einkauft",
+    "eingekauft"
+   ],
+   "erklaerung": {
+    "en": "The required construction is um … zu; trennbar: ein + zu + kaufen → einzukaufen. This gives einzukaufen.",
+    "tr": "Gereken yapı: um … zu; trennbar: ein + zu + kaufen → einzukaufen. Bu nedenle einzukaufen kullanılır.",
+    "sq": "Ndërtimi i kërkuar është um … zu; trennbar: ein + zu + kaufen → einzukaufen. Prandaj përdoret einzukaufen.",
+    "uk": "Потрібна конструкція: um … zu; trennbar: ein + zu + kaufen → einzukaufen. Тому вживаємо einzukaufen.",
+    "ar": "التركيب المطلوب هو um … zu; trennbar: ein + zu + kaufen → einzukaufen. لذلك نستخدم einzukaufen.",
+    "fa": "ساختار لازم چنین است: um … zu; trennbar: ein + zu + kaufen → einzukaufen. بنابراین از einzukaufen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Um den Zug ___, stehen wir früh auf.",
+   "richtig": "zu erreichen",
+   "falsch": [
+    "erreicht",
+    "erreiche",
+    "erreichen zu"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: um + den Zug + zu erreichen. The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: um + den Zug + zu erreichen. Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: um + den Zug + zu erreichen. Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: um + den Zug + zu erreichen. Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: um + den Zug + zu erreichen. الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: um + den Zug + zu erreichen. ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Ich lerne Deutsch, um mit den Nachbarn sprechen ___.",
+   "richtig": "zu können",
+   "falsch": [
+    "können zu",
+    "zu kann",
+    "zu könnt"
+   ],
+   "erklaerung": {
+    "en": "The required construction is um … sprechen zu können: Infinitiv mit zu beim Modalverb. This gives zu können.",
+    "tr": "Gereken yapı: um … sprechen zu können: Infinitiv mit zu beim Modalverb. Bu nedenle zu können kullanılır.",
+    "sq": "Ndërtimi i kërkuar është um … sprechen zu können: Infinitiv mit zu beim Modalverb. Prandaj përdoret zu können.",
+    "uk": "Потрібна конструкція: um … sprechen zu können: Infinitiv mit zu beim Modalverb. Тому вживаємо zu können.",
+    "ar": "التركيب المطلوب هو um … sprechen zu können: Infinitiv mit zu beim Modalverb. لذلك نستخدم zu können.",
+    "fa": "ساختار لازم چنین است: um … sprechen zu können: Infinitiv mit zu beim Modalverb. بنابراین از zu können استفاده می‌کنیم."
+   }
+  }
+ ]
+}

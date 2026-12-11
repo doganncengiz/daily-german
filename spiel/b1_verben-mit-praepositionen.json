@@ -1,0 +1,185 @@
+{
+ "id": "b1-verben-mit-praepositionen",
+ "level": "B1",
+ "titel": "Verben mit Präpositionen",
+ "regel": {
+  "en": "Learn each verb together with its preposition and case. The verb determines the preposition in these expressions; the preposition determines the form of the noun or pronoun.",
+  "tr": "Bu fiilleri edatları ve gerektirdikleri hâlle birlikte öğrenin. Bu ifadelerde fiil edatı, edat da ismin veya zamirin biçimini belirler.",
+  "sq": "Mësojeni çdo folje bashkë me parafjalën dhe rasën e saj. Në këto shprehje folja përcakton parafjalën, ndërsa parafjala përcakton formën e emrit ose të përemrit.",
+  "uk": "Вивчайте кожне дієслово разом із прийменником і відмінком. У цих висловах дієслово визначає прийменник, а прийменник — форму іменника або займенника.",
+  "ar": "تعلّم كل فعل مع حرف الجر والحالة الإعرابية المرتبطين به. في هذه التعبيرات يحدد الفعل حرف الجر، ويحدد حرف الجر صيغة الاسم أو الضمير.",
+  "fa": "هر فعل را همراه با حرف اضافه و حالت دستوری آن یاد بگیرید. در این عبارت‌ها فعل، حرف اضافه را تعیین می‌کند و حرف اضافه شکل اسم یا ضمیر را مشخص می‌کند."
+ },
+ "fragen": [
+  {
+   "satz": "Ich warte ___ den Bus.",
+   "richtig": "auf",
+   "falsch": [
+    "an",
+    "über",
+    "aus"
+   ],
+   "erklaerung": {
+    "en": "The fixed construction is warten + auf + Akkusativ. Here it gives auf den Bus.",
+    "tr": "Sabit yapı şöyledir: warten + auf + Akkusativ. Bu cümlede auf den Bus kullanılır.",
+    "sq": "Ndërtimi i qëndrueshëm është warten + auf + Akkusativ. Këtu përdoret auf den Bus.",
+    "uk": "Усталена конструкція: warten + auf + Akkusativ. Тут отримуємо auf den Bus.",
+    "ar": "التركيب الثابت هو warten + auf + Akkusativ. نستخدم هنا auf den Bus.",
+    "fa": "ساختار ثابت چنین است: warten + auf + Akkusativ. اینجا از auf den Bus استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Mina interessiert sich ___ moderne Technik.",
+   "richtig": "für",
+   "falsch": [
+    "an",
+    "mit",
+    "um"
+   ],
+   "erklaerung": {
+    "en": "The fixed construction is sich interessieren + für + Akkusativ. Here it gives für moderne Technik.",
+    "tr": "Sabit yapı şöyledir: sich interessieren + für + Akkusativ. Bu cümlede für moderne Technik kullanılır.",
+    "sq": "Ndërtimi i qëndrueshëm është sich interessieren + für + Akkusativ. Këtu përdoret für moderne Technik.",
+    "uk": "Усталена конструкція: sich interessieren + für + Akkusativ. Тут отримуємо für moderne Technik.",
+    "ar": "التركيب الثابت هو sich interessieren + für + Akkusativ. نستخدم هنا für moderne Technik.",
+    "fa": "ساختار ثابت چنین است: sich interessieren + für + Akkusativ. اینجا از für moderne Technik استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Nächste Woche nehme ich ___ einem Deutschkurs teil.",
+   "richtig": "an",
+   "falsch": [
+    "zu",
+    "für",
+    "über"
+   ],
+   "erklaerung": {
+    "en": "The fixed construction is teilnehmen + an + Dativ. Here it gives an einem Deutschkurs.",
+    "tr": "Sabit yapı şöyledir: teilnehmen + an + Dativ. Bu cümlede an einem Deutschkurs kullanılır.",
+    "sq": "Ndërtimi i qëndrueshëm është teilnehmen + an + Dativ. Këtu përdoret an einem Deutschkurs.",
+    "uk": "Усталена конструкція: teilnehmen + an + Dativ. Тут отримуємо an einem Deutschkurs.",
+    "ar": "التركيب الثابت هو teilnehmen + an + Dativ. نستخدم هنا an einem Deutschkurs.",
+    "fa": "ساختار ثابت چنین است: teilnehmen + an + Dativ. اینجا از an einem Deutschkurs استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich bedanke mich ___ meiner Nachbarin für ihre Hilfe.",
+   "richtig": "bei",
+   "falsch": [
+    "an",
+    "über",
+    "zu"
+   ],
+   "erklaerung": {
+    "en": "The fixed construction is sich bedanken + bei + Dativ. Here it gives bei meiner Nachbarin.",
+    "tr": "Sabit yapı şöyledir: sich bedanken + bei + Dativ. Bu cümlede bei meiner Nachbarin kullanılır.",
+    "sq": "Ndërtimi i qëndrueshëm është sich bedanken + bei + Dativ. Këtu përdoret bei meiner Nachbarin.",
+    "uk": "Усталена конструкція: sich bedanken + bei + Dativ. Тут отримуємо bei meiner Nachbarin.",
+    "ar": "التركيب الثابت هو sich bedanken + bei + Dativ. نستخدم هنا bei meiner Nachbarin.",
+    "fa": "ساختار ثابت چنین است: sich bedanken + bei + Dativ. اینجا از bei meiner Nachbarin استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wir träumen ___ einer Reise ans Meer.",
+   "richtig": "von",
+   "falsch": [
+    "über",
+    "an",
+    "für"
+   ],
+   "erklaerung": {
+    "en": "The fixed construction is träumen + von + Dativ. Here it gives von einer Reise.",
+    "tr": "Sabit yapı şöyledir: träumen + von + Dativ. Bu cümlede von einer Reise kullanılır.",
+    "sq": "Ndërtimi i qëndrueshëm është träumen + von + Dativ. Këtu përdoret von einer Reise.",
+    "uk": "Усталена конструкція: träumen + von + Dativ. Тут отримуємо von einer Reise.",
+    "ar": "التركيب الثابت هو träumen + von + Dativ. نستخدم هنا von einer Reise.",
+    "fa": "ساختار ثابت چنین است: träumen + von + Dativ. اینجا از von einer Reise استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Darf ich dich ___ einen Stift bitten?",
+   "richtig": "um",
+   "falsch": [
+    "auf",
+    "an",
+    "mit"
+   ],
+   "erklaerung": {
+    "en": "The fixed construction is bitten + um + Akkusativ. Here it gives um einen Stift.",
+    "tr": "Sabit yapı şöyledir: bitten + um + Akkusativ. Bu cümlede um einen Stift kullanılır.",
+    "sq": "Ndërtimi i qëndrueshëm është bitten + um + Akkusativ. Këtu përdoret um einen Stift.",
+    "uk": "Усталена конструкція: bitten + um + Akkusativ. Тут отримуємо um einen Stift.",
+    "ar": "التركيب الثابت هو bitten + um + Akkusativ. نستخدم هنا um einen Stift.",
+    "fa": "ساختار ثابت چنین است: bitten + um + Akkusativ. اینجا از um einen Stift استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Im Kurs beschäftigen wir uns ___ dem neuen Programm.",
+   "richtig": "mit",
+   "falsch": [
+    "für",
+    "an",
+    "um"
+   ],
+   "erklaerung": {
+    "en": "The fixed construction is sich beschäftigen + mit + Dativ. Here it gives mit dem neuen Programm.",
+    "tr": "Sabit yapı şöyledir: sich beschäftigen + mit + Dativ. Bu cümlede mit dem neuen Programm kullanılır.",
+    "sq": "Ndërtimi i qëndrueshëm është sich beschäftigen + mit + Dativ. Këtu përdoret mit dem neuen Programm.",
+    "uk": "Усталена конструкція: sich beschäftigen + mit + Dativ. Тут отримуємо mit dem neuen Programm.",
+    "ar": "التركيب الثابت هو sich beschäftigen + mit + Dativ. نستخدم هنا mit dem neuen Programm.",
+    "fa": "ساختار ثابت چنین است: sich beschäftigen + mit + Dativ. اینجا از mit dem neuen Programm استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Du kannst dich ___ mich verlassen.",
+   "richtig": "auf",
+   "falsch": [
+    "an",
+    "mit",
+    "zu"
+   ],
+   "erklaerung": {
+    "en": "The fixed construction is sich verlassen + auf + Akkusativ. Here it gives auf mich.",
+    "tr": "Sabit yapı şöyledir: sich verlassen + auf + Akkusativ. Bu cümlede auf mich kullanılır.",
+    "sq": "Ndërtimi i qëndrueshëm është sich verlassen + auf + Akkusativ. Këtu përdoret auf mich.",
+    "uk": "Усталена конструкція: sich verlassen + auf + Akkusativ. Тут отримуємо auf mich.",
+    "ar": "التركيب الثابت هو sich verlassen + auf + Akkusativ. نستخدم هنا auf mich.",
+    "fa": "ساختار ثابت چنین است: sich verlassen + auf + Akkusativ. اینجا از auf mich استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ob wir draußen grillen, hängt ___ dem Wetter ab.",
+   "richtig": "von",
+   "falsch": [
+    "an",
+    "über",
+    "für"
+   ],
+   "erklaerung": {
+    "en": "The fixed construction is abhängen + von + Dativ. Here it gives von dem Wetter.",
+    "tr": "Sabit yapı şöyledir: abhängen + von + Dativ. Bu cümlede von dem Wetter kullanılır.",
+    "sq": "Ndërtimi i qëndrueshëm është abhängen + von + Dativ. Këtu përdoret von dem Wetter.",
+    "uk": "Усталена конструкція: abhängen + von + Dativ. Тут отримуємо von dem Wetter.",
+    "ar": "التركيب الثابت هو abhängen + von + Dativ. نستخدم هنا von dem Wetter.",
+    "fa": "ساختار ثابت چنین است: abhängen + von + Dativ. اینجا از von dem Wetter استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Dieses Buch gehört ___ meiner Sammlung.",
+   "richtig": "zu",
+   "falsch": [
+    "an",
+    "für",
+    "über"
+   ],
+   "erklaerung": {
+    "en": "The fixed construction is gehören + zu + Dativ. Here it gives zu meiner Sammlung.",
+    "tr": "Sabit yapı şöyledir: gehören + zu + Dativ. Bu cümlede zu meiner Sammlung kullanılır.",
+    "sq": "Ndërtimi i qëndrueshëm është gehören + zu + Dativ. Këtu përdoret zu meiner Sammlung.",
+    "uk": "Усталена конструкція: gehören + zu + Dativ. Тут отримуємо zu meiner Sammlung.",
+    "ar": "التركيب الثابت هو gehören + zu + Dativ. نستخدم هنا zu meiner Sammlung.",
+    "fa": "ساختار ثابت چنین است: gehören + zu + Dativ. اینجا از zu meiner Sammlung استفاده می‌کنیم."
+   }
+  }
+ ]
+}

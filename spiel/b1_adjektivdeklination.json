@@ -1,0 +1,185 @@
+{
+ "id": "b1-adjektivdeklination",
+ "level": "B1",
+ "titel": "Adjektivdeklination (alle Artikel)",
+ "regel": {
+  "en": "Adjektivdeklination depends on the article, gender, number and case. Definite articles usually take weak endings, ein-words mixed endings, and nouns without an article strong endings: der gute Tee / ein guter Tee / guter Tee.",
+  "tr": "Adjektivdeklination artikel, cinsiyet, sayı ve hâle bağlıdır. Belirli artikel genellikle zayıf, ein grubu karma, artikelsiz kullanım güçlü ekler gerektirir: der gute Tee / ein guter Tee / guter Tee.",
+  "sq": "Adjektivdeklination varet nga nyja, gjinia, numri dhe rasa. Nyjat shquese zakonisht kërkojnë mbaresa të dobëta, fjalët ein mbaresa të përziera, kurse mungesa e nyjës mbaresa të forta: der gute Tee / ein guter Tee / guter Tee.",
+  "uk": "Adjektivdeklination залежить від артикля, роду, числа й відмінка. Після означеного артикля зазвичай маємо слабкі закінчення, після слів типу ein — мішані, без артикля — сильні: der gute Tee / ein guter Tee / guter Tee.",
+  "ar": "تعتمد Adjektivdeklination على الأداة والجنس والعدد والحالة. تأتي غالبًا نهايات ضعيفة بعد أداة التعريف، ومختلطة بعد كلمات ein، وقوية دون أداة: der gute Tee / ein guter Tee / guter Tee.",
+  "fa": "Adjektivdeklination به حرف تعریف، جنس، شمار وحالت بستگی دارد. پس از حرف تعریف معین معمولاً پسوند ضعیف، پس از گروه ein پسوند مختلط وبدون حرف تعریف پسوند قوی می‌آید: der gute Tee / ein guter Tee / guter Tee."
+ },
+ "fragen": [
+  {
+   "satz": "Ein ___ Kaffee steht auf dem Tisch.",
+   "richtig": "heißer",
+   "falsch": [
+    "heiße",
+    "heißen",
+    "heißes"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are ein Kaffee, Nominativ maskulin → ein heißer Kaffee. Therefore use heißer.",
+    "tr": "Gereken hâl ve isim biçimi: ein Kaffee, Nominativ maskulin → ein heißer Kaffee. Bu yüzden heißer kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë ein Kaffee, Nominativ maskulin → ein heißer Kaffee. Prandaj përdoret heißer.",
+    "uk": "Потрібний відмінок і форма іменника: ein Kaffee, Nominativ maskulin → ein heißer Kaffee. Тому вживаємо heißer.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما ein Kaffee, Nominativ maskulin → ein heißer Kaffee. لذلك نستخدم heißer.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: ein Kaffee, Nominativ maskulin → ein heißer Kaffee. بنابراین از heißer استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich kaufe ein ___ Brot.",
+   "richtig": "frisches",
+   "falsch": [
+    "frische",
+    "frischen",
+    "frischer"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are ein Brot, Akkusativ neutral → ein frisches Brot. Therefore use frisches.",
+    "tr": "Gereken hâl ve isim biçimi: ein Brot, Akkusativ neutral → ein frisches Brot. Bu yüzden frisches kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë ein Brot, Akkusativ neutral → ein frisches Brot. Prandaj përdoret frisches.",
+    "uk": "Потрібний відмінок і форма іменника: ein Brot, Akkusativ neutral → ein frisches Brot. Тому вживаємо frisches.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما ein Brot, Akkusativ neutral → ein frisches Brot. لذلك نستخدم frisches.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: ein Brot, Akkusativ neutral → ein frisches Brot. بنابراین از frisches استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Sie trägt eine ___ Jacke.",
+   "richtig": "blaue",
+   "falsch": [
+    "blauen",
+    "blauer",
+    "blaues"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are eine Jacke, Akkusativ feminin → eine blaue Jacke. Therefore use blaue.",
+    "tr": "Gereken hâl ve isim biçimi: eine Jacke, Akkusativ feminin → eine blaue Jacke. Bu yüzden blaue kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë eine Jacke, Akkusativ feminin → eine blaue Jacke. Prandaj përdoret blaue.",
+    "uk": "Потрібний відмінок і форма іменника: eine Jacke, Akkusativ feminin → eine blaue Jacke. Тому вживаємо blaue.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما eine Jacke, Akkusativ feminin → eine blaue Jacke. لذلك نستخدم blaue.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: eine Jacke, Akkusativ feminin → eine blaue Jacke. بنابراین از blaue استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wir trinken ___ Tee.",
+   "richtig": "grünen",
+   "falsch": [
+    "grüne",
+    "grüner",
+    "grünem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are ohne Artikel, Akkusativ maskulin → grünen Tee. Therefore use grünen.",
+    "tr": "Gereken hâl ve isim biçimi: ohne Artikel, Akkusativ maskulin → grünen Tee. Bu yüzden grünen kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë ohne Artikel, Akkusativ maskulin → grünen Tee. Prandaj përdoret grünen.",
+    "uk": "Потрібний відмінок і форма іменника: ohne Artikel, Akkusativ maskulin → grünen Tee. Тому вживаємо grünen.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما ohne Artikel, Akkusativ maskulin → grünen Tee. لذلك نستخدم grünen.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: ohne Artikel, Akkusativ maskulin → grünen Tee. بنابراین از grünen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Mit ___ Wasser geht es leichter.",
+   "richtig": "warmem",
+   "falsch": [
+    "warmen",
+    "warmes",
+    "warmer"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are mit + Dativ neutral, ohne Artikel → warmem Wasser. Therefore use warmem.",
+    "tr": "Gereken hâl ve isim biçimi: mit + Dativ neutral, ohne Artikel → warmem Wasser. Bu yüzden warmem kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë mit + Dativ neutral, ohne Artikel → warmem Wasser. Prandaj përdoret warmem.",
+    "uk": "Потрібний відмінок і форма іменника: mit + Dativ neutral, ohne Artikel → warmem Wasser. Тому вживаємо warmem.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما mit + Dativ neutral, ohne Artikel → warmem Wasser. لذلك نستخدم warmem.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: mit + Dativ neutral, ohne Artikel → warmem Wasser. بنابراین از warmem استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Der ___ Zug fährt gleich ab.",
+   "richtig": "nächste",
+   "falsch": [
+    "nächsten",
+    "nächster",
+    "nächstes"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are der Zug, Nominativ maskulin → der nächste Zug. Therefore use nächste.",
+    "tr": "Gereken hâl ve isim biçimi: der Zug, Nominativ maskulin → der nächste Zug. Bu yüzden nächste kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë der Zug, Nominativ maskulin → der nächste Zug. Prandaj përdoret nächste.",
+    "uk": "Потрібний відмінок і форма іменника: der Zug, Nominativ maskulin → der nächste Zug. Тому вживаємо nächste.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما der Zug, Nominativ maskulin → der nächste Zug. لذلك نستخدم nächste.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: der Zug, Nominativ maskulin → der nächste Zug. بنابراین از nächste استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich spreche mit einer ___ Kollegin.",
+   "richtig": "netten",
+   "falsch": [
+    "nette",
+    "netter",
+    "nettes"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are mit + Dativ feminin, einer → einer netten Kollegin. Therefore use netten.",
+    "tr": "Gereken hâl ve isim biçimi: mit + Dativ feminin, einer → einer netten Kollegin. Bu yüzden netten kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë mit + Dativ feminin, einer → einer netten Kollegin. Prandaj përdoret netten.",
+    "uk": "Потрібний відмінок і форма іменника: mit + Dativ feminin, einer → einer netten Kollegin. Тому вживаємо netten.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما mit + Dativ feminin, einer → einer netten Kollegin. لذلك نستخدم netten.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: mit + Dativ feminin, einer → einer netten Kollegin. بنابراین از netten استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "___ Äpfel liegen in der Schale.",
+   "richtig": "Rote",
+   "falsch": [
+    "Roten",
+    "Roter",
+    "Rotes"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are ohne Artikel, Nominativ Plural → rote Äpfel. Therefore use Rote.",
+    "tr": "Gereken hâl ve isim biçimi: ohne Artikel, Nominativ Plural → rote Äpfel. Bu yüzden Rote kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë ohne Artikel, Nominativ Plural → rote Äpfel. Prandaj përdoret Rote.",
+    "uk": "Потрібний відмінок і форма іменника: ohne Artikel, Nominativ Plural → rote Äpfel. Тому вживаємо Rote.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما ohne Artikel, Nominativ Plural → rote Äpfel. لذلك نستخدم Rote.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: ohne Artikel, Nominativ Plural → rote Äpfel. بنابراین از Rote استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Die Farbe des ___ Autos gefällt mir.",
+   "richtig": "neuen",
+   "falsch": [
+    "neue",
+    "neues",
+    "neuem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are des Autos, Genitiv neutral → des neuen Autos. Therefore use neuen.",
+    "tr": "Gereken hâl ve isim biçimi: des Autos, Genitiv neutral → des neuen Autos. Bu yüzden neuen kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë des Autos, Genitiv neutral → des neuen Autos. Prandaj përdoret neuen.",
+    "uk": "Потрібний відмінок і форма іменника: des Autos, Genitiv neutral → des neuen Autos. Тому вживаємо neuen.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما des Autos, Genitiv neutral → des neuen Autos. لذلك نستخدم neuen.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: des Autos, Genitiv neutral → des neuen Autos. بنابراین از neuen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich fahre mit meinem ___ Fahrrad.",
+   "richtig": "alten",
+   "falsch": [
+    "alte",
+    "altem",
+    "altes"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are mit + Dativ neutral, meinem → meinem alten Fahrrad. Therefore use alten.",
+    "tr": "Gereken hâl ve isim biçimi: mit + Dativ neutral, meinem → meinem alten Fahrrad. Bu yüzden alten kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë mit + Dativ neutral, meinem → meinem alten Fahrrad. Prandaj përdoret alten.",
+    "uk": "Потрібний відмінок і форма іменника: mit + Dativ neutral, meinem → meinem alten Fahrrad. Тому вживаємо alten.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما mit + Dativ neutral, meinem → meinem alten Fahrrad. لذلك نستخدم alten.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: mit + Dativ neutral, meinem → meinem alten Fahrrad. بنابراین از alten استفاده می‌کنیم."
+   }
+  }
+ ]
+}

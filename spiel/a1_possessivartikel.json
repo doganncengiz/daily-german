@@ -1,0 +1,185 @@
+{
+ "id": "a1-possessivartikel",
+ "level": "A1",
+ "titel": "Possessivartikel",
+ "regel": {
+  "en": "Possessivartikel identify the owner. Their endings agree with the noun, while their stem refers to the owner: ich → mein; du → dein; er/es → sein; sie → ihr; wir → unser; ihr → euer.",
+  "tr": "Possessivartikel sahibini belirtir. Kök sahibine, ek ise ismin cinsiyetine, sayısına ve hâline göre seçilir: ich → mein; du → dein; er/es → sein; sie → ihr; wir → unser; ihr → euer.",
+  "sq": "Possessivartikel tregojnë zotëruesin. Mbaresat përshtaten me emrin, ndërsa tema i referohet zotëruesit: ich → mein; du → dein; er/es → sein; sie → ihr; wir → unser; ihr → euer.",
+  "uk": "Possessivartikel вказують на власника. Основа залежить від власника, а закінчення — від іменника: ich → mein; du → dein; er/es → sein; sie → ihr; wir → unser; ihr → euer.",
+  "ar": "تحدد Possessivartikel المالك. تتوافق النهايات مع الاسم، بينما تشير الصيغة الأساسية إلى المالك: ich → mein; du → dein; er/es → sein; sie → ihr; wir → unser; ihr → euer.",
+  "fa": "Possessivartikel مالک را مشخص می‌کنند. ریشه به مالک اشاره می‌کند وپسوند با اسم هماهنگ می‌شود: ich → mein; du → dein; er/es → sein; sie → ihr; wir → unser; ihr → euer."
+ },
+ "fragen": [
+  {
+   "satz": "Das ist ___ Tasche.",
+   "richtig": "meine",
+   "falsch": [
+    "mein",
+    "meinen",
+    "meinem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Tasche, Nominativ: meine Tasche. Therefore use meine.",
+    "tr": "Gereken hâl ve isim biçimi: die Tasche, Nominativ: meine Tasche. Bu yüzden meine kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Tasche, Nominativ: meine Tasche. Prandaj përdoret meine.",
+    "uk": "Потрібний відмінок і форма іменника: die Tasche, Nominativ: meine Tasche. Тому вживаємо meine.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Tasche, Nominativ: meine Tasche. لذلك نستخدم meine.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Tasche, Nominativ: meine Tasche. بنابراین از meine استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ist das ___ Buch?",
+   "richtig": "dein",
+   "falsch": [
+    "deine",
+    "deinen",
+    "deinem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are das Buch, Nominativ: dein Buch. Therefore use dein.",
+    "tr": "Gereken hâl ve isim biçimi: das Buch, Nominativ: dein Buch. Bu yüzden dein kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë das Buch, Nominativ: dein Buch. Prandaj përdoret dein.",
+    "uk": "Потрібний відмінок і форма іменника: das Buch, Nominativ: dein Buch. Тому вживаємо dein.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما das Buch, Nominativ: dein Buch. لذلك نستخدم dein.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: das Buch, Nominativ: dein Buch. بنابراین از dein استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Hier steht ___ Fahrrad.",
+   "richtig": "sein",
+   "falsch": [
+    "seine",
+    "seinen",
+    "seinem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are das Fahrrad, Nominativ: sein Fahrrad. Therefore use sein.",
+    "tr": "Gereken hâl ve isim biçimi: das Fahrrad, Nominativ: sein Fahrrad. Bu yüzden sein kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë das Fahrrad, Nominativ: sein Fahrrad. Prandaj përdoret sein.",
+    "uk": "Потрібний відмінок і форма іменника: das Fahrrad, Nominativ: sein Fahrrad. Тому вживаємо sein.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما das Fahrrad, Nominativ: sein Fahrrad. لذلك نستخدم sein.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: das Fahrrad, Nominativ: sein Fahrrad. بنابراین از sein استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "___ Schwester wohnt hier.",
+   "richtig": "Ihre",
+   "falsch": [
+    "Ihr",
+    "Ihren",
+    "Ihrem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Schwester, Nominativ: ihre Schwester. Therefore use Ihre.",
+    "tr": "Gereken hâl ve isim biçimi: die Schwester, Nominativ: ihre Schwester. Bu yüzden Ihre kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Schwester, Nominativ: ihre Schwester. Prandaj përdoret Ihre.",
+    "uk": "Потрібний відмінок і форма іменника: die Schwester, Nominativ: ihre Schwester. Тому вживаємо Ihre.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Schwester, Nominativ: ihre Schwester. لذلك نستخدم Ihre.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Schwester, Nominativ: ihre Schwester. بنابراین از Ihre استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "___ Wohnung ist klein.",
+   "richtig": "Unsere",
+   "falsch": [
+    "Unser",
+    "Unseren",
+    "Unserem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Wohnung, Nominativ: unsere Wohnung. Therefore use Unsere.",
+    "tr": "Gereken hâl ve isim biçimi: die Wohnung, Nominativ: unsere Wohnung. Bu yüzden Unsere kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Wohnung, Nominativ: unsere Wohnung. Prandaj përdoret Unsere.",
+    "uk": "Потрібний відмінок і форма іменника: die Wohnung, Nominativ: unsere Wohnung. Тому вживаємо Unsere.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Wohnung, Nominativ: unsere Wohnung. لذلك نستخدم Unsere.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Wohnung, Nominativ: unsere Wohnung. بنابراین از Unsere استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wir sehen ___ Hund im Park.",
+   "richtig": "euren",
+   "falsch": [
+    "euer",
+    "eure",
+    "eurem"
+   ],
+   "erklaerung": {
+    "en": "The required construction is der Hund, Akkusativ → euren Hund. This gives euren.",
+    "tr": "Gereken yapı: der Hund, Akkusativ → euren Hund. Bu nedenle euren kullanılır.",
+    "sq": "Ndërtimi i kërkuar është der Hund, Akkusativ → euren Hund. Prandaj përdoret euren.",
+    "uk": "Потрібна конструкція: der Hund, Akkusativ → euren Hund. Тому вживаємо euren.",
+    "ar": "التركيب المطلوب هو der Hund, Akkusativ → euren Hund. لذلك نستخدم euren.",
+    "fa": "ساختار لازم چنین است: der Hund, Akkusativ → euren Hund. بنابراین از euren استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich suche ___ Schlüssel.",
+   "richtig": "meinen",
+   "falsch": [
+    "mein",
+    "meinem",
+    "meiner"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are der Schlüssel, Akkusativ: meinen Schlüssel. Therefore use meinen.",
+    "tr": "Gereken hâl ve isim biçimi: der Schlüssel, Akkusativ: meinen Schlüssel. Bu yüzden meinen kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë der Schlüssel, Akkusativ: meinen Schlüssel. Prandaj përdoret meinen.",
+    "uk": "Потрібний відмінок і форма іменника: der Schlüssel, Akkusativ: meinen Schlüssel. Тому вживаємо meinen.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما der Schlüssel, Akkusativ: meinen Schlüssel. لذلك نستخدم meinen.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: der Schlüssel, Akkusativ: meinen Schlüssel. بنابراین از meinen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich sehe ___ Bruder.",
+   "richtig": "deinen",
+   "falsch": [
+    "dein",
+    "deinem",
+    "deiner"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are der Bruder, Akkusativ: deinen Bruder. Therefore use deinen.",
+    "tr": "Gereken hâl ve isim biçimi: der Bruder, Akkusativ: deinen Bruder. Bu yüzden deinen kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë der Bruder, Akkusativ: deinen Bruder. Prandaj përdoret deinen.",
+    "uk": "Потрібний відмінок і форма іменника: der Bruder, Akkusativ: deinen Bruder. Тому вживаємо deinen.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما der Bruder, Akkusativ: deinen Bruder. لذلك نستخدم deinen.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: der Bruder, Akkusativ: deinen Bruder. بنابراین از deinen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "___ Kinder spielen draußen.",
+   "richtig": "Seine",
+   "falsch": [
+    "Sein",
+    "Seinen",
+    "Seinem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Kinder, Nominativ Plural: seine Kinder. Therefore use Seine.",
+    "tr": "Gereken hâl ve isim biçimi: die Kinder, Nominativ Plural: seine Kinder. Bu yüzden Seine kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Kinder, Nominativ Plural: seine Kinder. Prandaj përdoret Seine.",
+    "uk": "Потрібний відмінок і форма іменника: die Kinder, Nominativ Plural: seine Kinder. Тому вживаємо Seine.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Kinder, Nominativ Plural: seine Kinder. لذلك نستخدم Seine.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Kinder, Nominativ Plural: seine Kinder. بنابراین از Seine استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wir besuchen ___ Oma.",
+   "richtig": "unsere",
+   "falsch": [
+    "unser",
+    "unseren",
+    "unserem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Oma, Akkusativ: unsere Oma. Therefore use unsere.",
+    "tr": "Gereken hâl ve isim biçimi: die Oma, Akkusativ: unsere Oma. Bu yüzden unsere kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Oma, Akkusativ: unsere Oma. Prandaj përdoret unsere.",
+    "uk": "Потрібний відмінок і форма іменника: die Oma, Akkusativ: unsere Oma. Тому вживаємо unsere.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Oma, Akkusativ: unsere Oma. لذلك نستخدم unsere.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Oma, Akkusativ: unsere Oma. بنابراین از unsere استفاده می‌کنیم."
+   }
+  }
+ ]
+}

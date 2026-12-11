@@ -1,0 +1,185 @@
+{
+ "id": "b2-konnektoren",
+ "level": "B2",
+ "titel": "Konnektoren (dennoch, folglich …)",
+ "regel": {
+  "en": "Adverbial connectors link ideas such as contrast, consequence or addition. When the connector comes first, the conjugated verb follows before the subject: dennoch: Gegensatz; folglich: Folge; außerdem: Ergänzung.",
+  "tr": "Zarf bağlayıcılar karşıtlık, sonuç veya ekleme ilişkisi kurar. Bağlayıcı baştaysa çekimli fiil özneden önce gelir: dennoch: Gegensatz; folglich: Folge; außerdem: Ergänzung.",
+  "sq": "Lidhëzat ndajfoljore lidhin ide si kundërshtia, pasoja ose shtesa. Kur lidhëza vjen e para, folja e zgjedhuar vjen para kryefjalës: dennoch: Gegensatz; folglich: Folge; außerdem: Ergänzung.",
+  "uk": "Прислівникові сполучні слова виражають протиставлення, наслідок або доповнення. Якщо таке слово стоїть першим, дієслово йде перед підметом: dennoch: Gegensatz; folglich: Folge; außerdem: Ergänzung.",
+  "ar": "تربط أدوات الربط الظرفية أفكارًا مثل التناقض أو النتيجة أو الإضافة. إذا جاءت أولًا، يتبعها الفعل المصرّف قبل الفاعل: dennoch: Gegensatz; folglich: Folge; außerdem: Ergänzung.",
+  "fa": "پیوندهای قیدی رابطه‌هایی مانند تضاد، نتیجه یا افزودن را بیان می‌کنند. اگر پیوند در ابتدا باشد، فعل صرف‌شده پیش از فاعل می‌آید: dennoch: Gegensatz; folglich: Folge; außerdem: Ergänzung."
+ },
+ "fragen": [
+  {
+   "satz": "Es regnet. Dennoch ___ spazieren.",
+   "richtig": "gehen wir",
+   "falsch": [
+    "wir gehen",
+    "wir geht",
+    "geht wir"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: dennoch + gehen + wir (Verbposition 2). The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: dennoch + gehen + wir (Verbposition 2). Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: dennoch + gehen + wir (Verbposition 2). Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: dennoch + gehen + wir (Verbposition 2). Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: dennoch + gehen + wir (Verbposition 2). الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: dennoch + gehen + wir (Verbposition 2). ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Der Laden ist geschlossen. Folglich ___ heute nichts kaufen.",
+   "richtig": "können wir",
+   "falsch": [
+    "wir können",
+    "wir kann",
+    "kann wir"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: folglich + können + wir (Verbposition 2). The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: folglich + können + wir (Verbposition 2). Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: folglich + können + wir (Verbposition 2). Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: folglich + können + wir (Verbposition 2). Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: folglich + können + wir (Verbposition 2). الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: folglich + können + wir (Verbposition 2). ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Die Wohnung ist hell. Außerdem ___ einen Balkon.",
+   "richtig": "hat die Wohnung",
+   "falsch": [
+    "die Wohnung hat",
+    "die Wohnung haben",
+    "haben die Wohnung"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: außerdem + hat + die Wohnung (Verbposition 2). The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: außerdem + hat + die Wohnung (Verbposition 2). Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: außerdem + hat + die Wohnung (Verbposition 2). Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: außerdem + hat + die Wohnung (Verbposition 2). Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: außerdem + hat + die Wohnung (Verbposition 2). الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: außerdem + hat + die Wohnung (Verbposition 2). ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Der Bus kommt nicht. Ich ___ deshalb zu Fuß.",
+   "richtig": "gehe",
+   "falsch": [
+    "gehe ich",
+    "geht",
+    "gehen"
+   ],
+   "erklaerung": {
+    "en": "The required construction is Hauptsatz: Ich + gehe + deshalb; Verbposition 2. This gives gehe.",
+    "tr": "Gereken yapı: Hauptsatz: Ich + gehe + deshalb; Verbposition 2. Bu nedenle gehe kullanılır.",
+    "sq": "Ndërtimi i kërkuar është Hauptsatz: Ich + gehe + deshalb; Verbposition 2. Prandaj përdoret gehe.",
+    "uk": "Потрібна конструкція: Hauptsatz: Ich + gehe + deshalb; Verbposition 2. Тому вживаємо gehe.",
+    "ar": "التركيب المطلوب هو Hauptsatz: Ich + gehe + deshalb; Verbposition 2. لذلك نستخدم gehe.",
+    "fa": "ساختار لازم چنین است: Hauptsatz: Ich + gehe + deshalb; Verbposition 2. بنابراین از gehe استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Mia nimmt den Zug. Dagegen ___ mit dem Bus.",
+   "richtig": "fährt Ali",
+   "falsch": [
+    "Ali fährt",
+    "Ali fahren",
+    "fahren Ali"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: dagegen + fährt + Ali (Verbposition 2). The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: dagegen + fährt + Ali (Verbposition 2). Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: dagegen + fährt + Ali (Verbposition 2). Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: dagegen + fährt + Ali (Verbposition 2). Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: dagegen + fährt + Ali (Verbposition 2). الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: dagegen + fährt + Ali (Verbposition 2). ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Du musst dich anmelden. Andernfalls ___ nicht teilnehmen.",
+   "richtig": "kannst du",
+   "falsch": [
+    "du kannst",
+    "du kann",
+    "kann du"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: andernfalls + kannst + du (Verbposition 2). The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: andernfalls + kannst + du (Verbposition 2). Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: andernfalls + kannst + du (Verbposition 2). Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: andernfalls + kannst + du (Verbposition 2). Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: andernfalls + kannst + du (Verbposition 2). الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: andernfalls + kannst + du (Verbposition 2). ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Wir hatten wenig Zeit. Trotzdem ___ alles geschafft.",
+   "richtig": "haben wir",
+   "falsch": [
+    "wir haben",
+    "wir hat",
+    "hat wir"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: trotzdem + haben + wir (Verbposition 2). The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: trotzdem + haben + wir (Verbposition 2). Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: trotzdem + haben + wir (Verbposition 2). Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: trotzdem + haben + wir (Verbposition 2). Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: trotzdem + haben + wir (Verbposition 2). الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: trotzdem + haben + wir (Verbposition 2). ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Erst essen wir; ___ räumen wir die Küche auf.",
+   "richtig": "anschließend",
+   "falsch": [
+    "bevor",
+    "während",
+    "damit"
+   ],
+   "erklaerung": {
+    "en": "The required construction is anschließend + Hauptsatz: anschließend räumen wir … auf. This gives anschließend.",
+    "tr": "Gereken yapı: anschließend + Hauptsatz: anschließend räumen wir … auf. Bu nedenle anschließend kullanılır.",
+    "sq": "Ndërtimi i kërkuar është anschließend + Hauptsatz: anschließend räumen wir … auf. Prandaj përdoret anschließend.",
+    "uk": "Потрібна конструкція: anschließend + Hauptsatz: anschließend räumen wir … auf. Тому вживаємо anschließend.",
+    "ar": "التركيب المطلوب هو anschließend + Hauptsatz: anschließend räumen wir … auf. لذلك نستخدم anschließend.",
+    "fa": "ساختار لازم چنین است: anschließend + Hauptsatz: anschließend räumen wir … auf. بنابراین از anschließend استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Die Zutaten fehlen. Daher ___ noch einkaufen.",
+   "richtig": "muss ich",
+   "falsch": [
+    "ich muss",
+    "ich musst",
+    "musst ich"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: daher + muss + ich (Verbposition 2). The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: daher + muss + ich (Verbposition 2). Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: daher + muss + ich (Verbposition 2). Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: daher + muss + ich (Verbposition 2). Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: daher + muss + ich (Verbposition 2). الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: daher + muss + ich (Verbposition 2). ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Die Gruppe ist klein. Wir ___ somit alle genug Zeit zum Sprechen.",
+   "richtig": "haben",
+   "falsch": [
+    "haben wir",
+    "hat",
+    "habt"
+   ],
+   "erklaerung": {
+    "en": "The required construction is Hauptsatz: Wir + haben + somit; Verbposition 2. This gives haben.",
+    "tr": "Gereken yapı: Hauptsatz: Wir + haben + somit; Verbposition 2. Bu nedenle haben kullanılır.",
+    "sq": "Ndërtimi i kërkuar është Hauptsatz: Wir + haben + somit; Verbposition 2. Prandaj përdoret haben.",
+    "uk": "Потрібна конструкція: Hauptsatz: Wir + haben + somit; Verbposition 2. Тому вживаємо haben.",
+    "ar": "التركيب المطلوب هو Hauptsatz: Wir + haben + somit; Verbposition 2. لذلك نستخدم haben.",
+    "fa": "ساختار لازم چنین است: Hauptsatz: Wir + haben + somit; Verbposition 2. بنابراین از haben استفاده می‌کنیم."
+   }
+  }
+ ]
+}

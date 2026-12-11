@@ -1,0 +1,185 @@
+{
+ "id": "b2-futur-i-und-ii",
+ "level": "B2",
+ "titel": "Futur I und II",
+ "regel": {
+  "en": "Futur I refers to a future event or a supposition. Futur II presents an event as completed by a reference point, or expresses a supposition about the past: Futur I: werden + Infinitiv; Futur II: werden + Partizip II + haben/sein.",
+  "tr": "Futur I gelecekteki olayı veya tahmini bildirir. Futur II bir referans noktasına kadar tamamlanmış olayı ya da geçmişe ilişkin tahmini anlatır: Futur I: werden + Infinitiv; Futur II: werden + Partizip II + haben/sein.",
+  "sq": "Futur I i referohet një ngjarjeje të ardhshme ose një hamendësimi. Futur II e paraqet ngjarjen si të përfunduar deri në një pikë referimi ose shpreh hamendësim për të kaluarën: Futur I: werden + Infinitiv; Futur II: werden + Partizip II + haben/sein.",
+  "uk": "Futur I описує майбутню подію або припущення. Futur II представляє подію як завершену до певного моменту або виражає припущення про минуле: Futur I: werden + Infinitiv; Futur II: werden + Partizip II + haben/sein.",
+  "ar": "يشير Futur I إلى حدث مستقبلي أو افتراض. يعرض Futur II حدثًا مكتملًا بحلول نقطة مرجعية أو يعبّر عن افتراض بشأن الماضي: Futur I: werden + Infinitiv; Futur II: werden + Partizip II + haben/sein.",
+  "fa": "Futur I رویداد آینده یا گمان را بیان می‌کند. Futur II رویدادی را تا نقطه‌ای مشخص پایان‌یافته نشان می‌دهد یا گمانی دربارهٔ گذشته بیان می‌کند: Futur I: werden + Infinitiv; Futur II: werden + Partizip II + haben/sein."
+ },
+ "fragen": [
+  {
+   "satz": "Ich werde morgen ___.",
+   "richtig": "einkaufen",
+   "falsch": [
+    "einkaufe",
+    "einkauft",
+    "einkaufst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Futur I: werde + Infinitiv einkaufen. The matching form is einkaufen.",
+    "tr": "Buradaki dilbilgisi yapısı: Futur I: werde + Infinitiv einkaufen. Buna uyan biçim einkaufen olur.",
+    "sq": "Modeli gramatikor këtu është Futur I: werde + Infinitiv einkaufen. Forma që përputhet është einkaufen.",
+    "uk": "Граматична модель тут: Futur I: werde + Infinitiv einkaufen. Відповідна форма — einkaufen.",
+    "ar": "النمط النحوي هنا هو Futur I: werde + Infinitiv einkaufen. الصيغة المناسبة هي einkaufen.",
+    "fa": "الگوی دستوری اینجا چنین است: Futur I: werde + Infinitiv einkaufen. شکل مناسب einkaufen است."
+   }
+  },
+  {
+   "satz": "Nächstes Jahr ___ wir nach Bonn ziehen.",
+   "richtig": "werden",
+   "falsch": [
+    "werdet",
+    "wird",
+    "wirst"
+   ],
+   "erklaerung": {
+    "en": "The required construction is Futur I: wir werden + ziehen. This gives werden.",
+    "tr": "Gereken yapı: Futur I: wir werden + ziehen. Bu nedenle werden kullanılır.",
+    "sq": "Ndërtimi i kërkuar është Futur I: wir werden + ziehen. Prandaj përdoret werden.",
+    "uk": "Потрібна конструкція: Futur I: wir werden + ziehen. Тому вживаємо werden.",
+    "ar": "التركيب المطلوب هو Futur I: wir werden + ziehen. لذلك نستخدم werden.",
+    "fa": "ساختار لازم چنین است: Futur I: wir werden + ziehen. بنابراین از werden استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Mia wird bald einen neuen Kurs ___.",
+   "richtig": "besuchen",
+   "falsch": [
+    "besucht",
+    "besuchte",
+    "besuchst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Futur I: wird + Infinitiv besuchen. The matching form is besuchen.",
+    "tr": "Buradaki dilbilgisi yapısı: Futur I: wird + Infinitiv besuchen. Buna uyan biçim besuchen olur.",
+    "sq": "Modeli gramatikor këtu është Futur I: wird + Infinitiv besuchen. Forma që përputhet është besuchen.",
+    "uk": "Граматична модель тут: Futur I: wird + Infinitiv besuchen. Відповідна форма — besuchen.",
+    "ar": "النمط النحوي هنا هو Futur I: wird + Infinitiv besuchen. الصيغة المناسبة هي besuchen.",
+    "fa": "الگوی دستوری اینجا چنین است: Futur I: wird + Infinitiv besuchen. شکل مناسب besuchen است."
+   }
+  },
+  {
+   "satz": "Wirst du den Weg ___?",
+   "richtig": "finden",
+   "falsch": [
+    "gefunden",
+    "findet",
+    "findest"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Futur I: wirst + Infinitiv finden. The matching form is finden.",
+    "tr": "Buradaki dilbilgisi yapısı: Futur I: wirst + Infinitiv finden. Buna uyan biçim finden olur.",
+    "sq": "Modeli gramatikor këtu është Futur I: wirst + Infinitiv finden. Forma që përputhet është finden.",
+    "uk": "Граматична модель тут: Futur I: wirst + Infinitiv finden. Відповідна форма — finden.",
+    "ar": "النمط النحوي هنا هو Futur I: wirst + Infinitiv finden. الصيغة المناسبة هي finden.",
+    "fa": "الگوی دستوری اینجا چنین است: Futur I: wirst + Infinitiv finden. شکل مناسب finden است."
+   }
+  },
+  {
+   "satz": "Ihr werdet dort viele Leute ___.",
+   "richtig": "kennenlernen",
+   "falsch": [
+    "kennengelernt",
+    "kennenlernt",
+    "kennenlernst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Futur I: werdet + Infinitiv kennenlernen. The matching form is kennenlernen.",
+    "tr": "Buradaki dilbilgisi yapısı: Futur I: werdet + Infinitiv kennenlernen. Buna uyan biçim kennenlernen olur.",
+    "sq": "Modeli gramatikor këtu është Futur I: werdet + Infinitiv kennenlernen. Forma që përputhet është kennenlernen.",
+    "uk": "Граматична модель тут: Futur I: werdet + Infinitiv kennenlernen. Відповідна форма — kennenlernen.",
+    "ar": "النمط النحوي هنا هو Futur I: werdet + Infinitiv kennenlernen. الصيغة المناسبة هي kennenlernen.",
+    "fa": "الگوی دستوری اینجا چنین است: Futur I: werdet + Infinitiv kennenlernen. شکل مناسب kennenlernen است."
+   }
+  },
+  {
+   "satz": "Ich werde den Text gelesen ___, bevor der Kurs beginnt.",
+   "richtig": "haben",
+   "falsch": [
+    "sein",
+    "hat",
+    "hatte"
+   ],
+   "erklaerung": {
+    "en": "The required construction is Futur II: werden + gelesen + Infinitiv haben. This gives haben.",
+    "tr": "Gereken yapı: Futur II: werden + gelesen + Infinitiv haben. Bu nedenle haben kullanılır.",
+    "sq": "Ndërtimi i kërkuar është Futur II: werden + gelesen + Infinitiv haben. Prandaj përdoret haben.",
+    "uk": "Потрібна конструкція: Futur II: werden + gelesen + Infinitiv haben. Тому вживаємо haben.",
+    "ar": "التركيب المطلوب هو Futur II: werden + gelesen + Infinitiv haben. لذلك نستخدم haben.",
+    "fa": "ساختار لازم چنین است: Futur II: werden + gelesen + Infinitiv haben. بنابراین از haben استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Der Zug wird wohl schon ___.",
+   "richtig": "angekommen sein",
+   "falsch": [
+    "ankommen sein",
+    "angekommen haben",
+    "angekommen ist"
+   ],
+   "erklaerung": {
+    "en": "Futur II can express a supposition about the past: wird wohl schon angekommen sein. ankommen takes sein, and both auxiliaries must have the shown forms.",
+    "tr": "Futur II geçmişe ilişkin bir tahmin bildirebilir: wird wohl schon angekommen sein. ankommen, sein alır; yardımcı fiillerin biçimleri bu yapıya uymalıdır.",
+    "sq": "Futur II mund të shprehë një hamendësim për të kaluarën: wird wohl schon angekommen sein. ankommen merr sein dhe foljet ndihmëse duhet të kenë format e treguara.",
+    "uk": "Futur II може виражати припущення про минуле: wird wohl schon angekommen sein. ankommen потребує sein, а допоміжні дієслова — наведених форм.",
+    "ar": "يمكن أن يعبّر Futur II عن افتراض بشأن الماضي: wird wohl schon angekommen sein. يأخذ ankommen الفعل sein، ويجب أن تأتي الأفعال المساعدة بالصيغة المبينة.",
+    "fa": "Futur II می‌تواند گمانی دربارهٔ گذشته را بیان کند: wird wohl schon angekommen sein. ankommen با sein می‌آید وفعل‌های کمکی باید شکل نشان‌داده‌شده را داشته باشند."
+   }
+  },
+  {
+   "satz": "Wenn die Gäste kommen, werden wir alles ___.",
+   "richtig": "vorbereitet haben",
+   "falsch": [
+    "vorbereiten haben",
+    "vorbereitet sein",
+    "vorbereitet hat"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Futur II: vorbereiten → vorbereitet + haben. The matching form is vorbereitet haben.",
+    "tr": "Buradaki dilbilgisi yapısı: Futur II: vorbereiten → vorbereitet + haben. Buna uyan biçim vorbereitet haben olur.",
+    "sq": "Modeli gramatikor këtu është Futur II: vorbereiten → vorbereitet + haben. Forma që përputhet është vorbereitet haben.",
+    "uk": "Граматична модель тут: Futur II: vorbereiten → vorbereitet + haben. Відповідна форма — vorbereitet haben.",
+    "ar": "النمط النحوي هنا هو Futur II: vorbereiten → vorbereitet + haben. الصيغة المناسبة هي vorbereitet haben.",
+    "fa": "الگوی دستوری اینجا چنین است: Futur II: vorbereiten → vorbereitet + haben. شکل مناسب vorbereitet haben است."
+   }
+  },
+  {
+   "satz": "Wirst du bis dahin nach Hause ___?",
+   "richtig": "zurückgekehrt sein",
+   "falsch": [
+    "zurückkehren sein",
+    "zurückgekehrt haben",
+    "zurückgekehrt bist"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Futur II: zurückkehren → zurückgekehrt + sein. The matching form is zurückgekehrt sein.",
+    "tr": "Buradaki dilbilgisi yapısı: Futur II: zurückkehren → zurückgekehrt + sein. Buna uyan biçim zurückgekehrt sein olur.",
+    "sq": "Modeli gramatikor këtu është Futur II: zurückkehren → zurückgekehrt + sein. Forma që përputhet është zurückgekehrt sein.",
+    "uk": "Граматична модель тут: Futur II: zurückkehren → zurückgekehrt + sein. Відповідна форма — zurückgekehrt sein.",
+    "ar": "النمط النحوي هنا هو Futur II: zurückkehren → zurückgekehrt + sein. الصيغة المناسبة هي zurückgekehrt sein.",
+    "fa": "الگوی دستوری اینجا چنین است: Futur II: zurückkehren → zurückgekehrt + sein. شکل مناسب zurückgekehrt sein است."
+   }
+  },
+  {
+   "satz": "Bis Sonntag ___ ihr den Film gesehen haben.",
+   "richtig": "werdet",
+   "falsch": [
+    "werden",
+    "wird",
+    "wirst"
+   ],
+   "erklaerung": {
+    "en": "The required construction is Futur II: ihr werdet + gesehen haben. This gives werdet.",
+    "tr": "Gereken yapı: Futur II: ihr werdet + gesehen haben. Bu nedenle werdet kullanılır.",
+    "sq": "Ndërtimi i kërkuar është Futur II: ihr werdet + gesehen haben. Prandaj përdoret werdet.",
+    "uk": "Потрібна конструкція: Futur II: ihr werdet + gesehen haben. Тому вживаємо werdet.",
+    "ar": "التركيب المطلوب هو Futur II: ihr werdet + gesehen haben. لذلك نستخدم werdet.",
+    "fa": "ساختار لازم چنین است: Futur II: ihr werdet + gesehen haben. بنابراین از werdet استفاده می‌کنیم."
+   }
+  }
+ ]
+}

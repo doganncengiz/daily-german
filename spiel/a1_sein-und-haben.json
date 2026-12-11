@@ -1,0 +1,185 @@
+{
+ "id": "a1-sein-und-haben",
+ "level": "A1",
+ "titel": "sein und haben",
+ "regel": {
+  "en": "sein describes identity or a state; haben often expresses possession. Both have irregular Präsens forms: sein: bin, bist, ist, sind, seid; haben: habe, hast, hat, haben, habt.",
+  "tr": "sein kimlik veya durum, haben ise sıklıkla sahiplik bildirir. İkisinin de düzensiz Präsens biçimleri vardır: sein: bin, bist, ist, sind, seid; haben: habe, hast, hat, haben, habt.",
+  "sq": "sein shpreh identitet ose gjendje; haben shpesh shpreh zotërim. Të dyja kanë forma të parregullta në Präsens: sein: bin, bist, ist, sind, seid; haben: habe, hast, hat, haben, habt.",
+  "uk": "sein описує особу або стан; haben часто виражає володіння. Обидва мають неправильні форми Präsens: sein: bin, bist, ist, sind, seid; haben: habe, hast, hat, haben, habt.",
+  "ar": "تصف sein الهوية أو الحالة، وتعبّر haben غالبًا عن الملكية. لكل منهما صيغ غير منتظمة في Präsens: sein: bin, bist, ist, sind, seid; haben: habe, hast, hat, haben, habt.",
+  "fa": "sein هویت یا حالت را بیان می‌کند وhaben اغلب مالکیت را. هر دو شکل‌های بی‌قاعده در Präsens دارند: sein: bin, bist, ist, sind, seid; haben: habe, hast, hat, haben, habt."
+ },
+ "fragen": [
+  {
+   "satz": "Ich ___ müde.",
+   "richtig": "bin",
+   "falsch": [
+    "bist",
+    "ist",
+    "sind"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: ich + sein → bin. Use bin, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: ich + sein → bin. Başka kişi veya sayı biçimi yerine bin kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: ich + sein → bin. Përdoret bin, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: ich + sein → bin. Уживаємо bin, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: ich + sein → bin. نستخدم bin وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: ich + sein → bin. از bin استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Du ___ sehr nett.",
+   "richtig": "bist",
+   "falsch": [
+    "bin",
+    "ist",
+    "seid"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: du + sein → bist. Use bist, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: du + sein → bist. Başka kişi veya sayı biçimi yerine bist kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: du + sein → bist. Përdoret bist, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: du + sein → bist. Уживаємо bist, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: du + sein → bist. نستخدم bist وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: du + sein → bist. از bist استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Das Zimmer ___ hell.",
+   "richtig": "ist",
+   "falsch": [
+    "sind",
+    "bin",
+    "seid"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: das Zimmer + sein → ist. Use ist, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: das Zimmer + sein → ist. Başka kişi veya sayı biçimi yerine ist kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: das Zimmer + sein → ist. Përdoret ist, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: das Zimmer + sein → ist. Уживаємо ist, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: das Zimmer + sein → ist. نستخدم ist وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: das Zimmer + sein → ist. از ist استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Wir ___ zu Hause.",
+   "richtig": "sind",
+   "falsch": [
+    "seid",
+    "ist",
+    "bist"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: wir + sein → sind. Use sind, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: wir + sein → sind. Başka kişi veya sayı biçimi yerine sind kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: wir + sein → sind. Përdoret sind, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: wir + sein → sind. Уживаємо sind, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: wir + sein → sind. نستخدم sind وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: wir + sein → sind. از sind استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Ihr ___ pünktlich.",
+   "richtig": "seid",
+   "falsch": [
+    "sind",
+    "ist",
+    "bin"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: ihr + sein → seid. Use seid, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: ihr + sein → seid. Başka kişi veya sayı biçimi yerine seid kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: ihr + sein → seid. Përdoret seid, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: ihr + sein → seid. Уживаємо seid, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: ihr + sein → seid. نستخدم seid وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: ihr + sein → seid. از seid استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Ich ___ einen Hund.",
+   "richtig": "habe",
+   "falsch": [
+    "hat",
+    "hast",
+    "habt"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: ich + haben → habe. Use habe, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: ich + haben → habe. Başka kişi veya sayı biçimi yerine habe kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: ich + haben → habe. Përdoret habe, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: ich + haben → habe. Уживаємо habe, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: ich + haben → habe. نستخدم habe وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: ich + haben → habe. از habe استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Du ___ Zeit.",
+   "richtig": "hast",
+   "falsch": [
+    "hat",
+    "habe",
+    "haben"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: du + haben → hast. Use hast, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: du + haben → hast. Başka kişi veya sayı biçimi yerine hast kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: du + haben → hast. Përdoret hast, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: du + haben → hast. Уживаємо hast, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: du + haben → hast. نستخدم hast وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: du + haben → hast. از hast استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Anna ___ ein Fahrrad.",
+   "richtig": "hat",
+   "falsch": [
+    "hast",
+    "haben",
+    "habt"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: Anna + haben → hat. Use hat, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: Anna + haben → hat. Başka kişi veya sayı biçimi yerine hat kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: Anna + haben → hat. Përdoret hat, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: Anna + haben → hat. Уживаємо hat, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: Anna + haben → hat. نستخدم hat وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: Anna + haben → hat. از hat استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Wir ___ heute frei.",
+   "richtig": "haben",
+   "falsch": [
+    "habt",
+    "hat",
+    "hast"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: wir + haben → haben. Use haben, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: wir + haben → haben. Başka kişi veya sayı biçimi yerine haben kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: wir + haben → haben. Përdoret haben, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: wir + haben → haben. Уживаємо haben, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: wir + haben → haben. نستخدم haben وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: wir + haben → haben. از haben استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Ihr ___ schöne Bücher.",
+   "richtig": "habt",
+   "falsch": [
+    "haben",
+    "hat",
+    "habe"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: ihr + haben → habt. Use habt, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: ihr + haben → habt. Başka kişi veya sayı biçimi yerine habt kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: ihr + haben → habt. Përdoret habt, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: ihr + haben → habt. Уживаємо habt, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: ihr + haben → habt. نستخدم habt وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: ihr + haben → habt. از habt استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "id": "a1-ein-kein",
+ "level": "A1",
+ "titel": "ein / kein",
+ "regel": {
+  "en": "ein introduces an indefinite singular noun; kein negates it. Both follow gender and case: ein Tisch / eine Tasche / ein Buch; kein Tisch / keine Tasche / kein Buch.",
+  "tr": "ein belirsiz tekil bir ismi belirtir; kein onu olumsuz yapar. İkisi de cinsiyet ve hâle göre biçimlenir: ein Tisch / eine Tasche / ein Buch; kein Tisch / keine Tasche / kein Buch.",
+  "sq": "ein paraqet një emër të pashquar në njëjës; kein e mohon atë. Të dyja përshtaten sipas gjinisë dhe rasës: ein Tisch / eine Tasche / ein Buch; kein Tisch / keine Tasche / kein Buch.",
+  "uk": "ein позначає неозначений іменник в однині; kein його заперечує. Обидві форми залежать від роду й відмінка: ein Tisch / eine Tasche / ein Buch; kein Tisch / keine Tasche / kein Buch.",
+  "ar": "تقدم ein اسمًا مفردًا غير محدد، وتنفيه kein. تتغير الصيغتان حسب الجنس والحالة الإعرابية: ein Tisch / eine Tasche / ein Buch; kein Tisch / keine Tasche / kein Buch.",
+  "fa": "ein اسم مفرد نامعین را معرفی می‌کند وkein آن را منفی می‌کند. هر دو با جنس و حالت دستوری هماهنگ می‌شوند: ein Tisch / eine Tasche / ein Buch; kein Tisch / keine Tasche / kein Buch."
+ },
+ "fragen": [
+  {
+   "satz": "Das ist ___ Tisch.",
+   "richtig": "ein",
+   "falsch": [
+    "eine",
+    "einen",
+    "einem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are der Tisch, Nominativ: ein Tisch. Therefore use ein.",
+    "tr": "Gereken hâl ve isim biçimi: der Tisch, Nominativ: ein Tisch. Bu yüzden ein kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë der Tisch, Nominativ: ein Tisch. Prandaj përdoret ein.",
+    "uk": "Потрібний відмінок і форма іменника: der Tisch, Nominativ: ein Tisch. Тому вживаємо ein.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما der Tisch, Nominativ: ein Tisch. لذلك نستخدم ein.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: der Tisch, Nominativ: ein Tisch. بنابراین از ein استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Hier steht ___ Lampe.",
+   "richtig": "eine",
+   "falsch": [
+    "ein",
+    "einen",
+    "einer"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Lampe, Nominativ: eine Lampe. Therefore use eine.",
+    "tr": "Gereken hâl ve isim biçimi: die Lampe, Nominativ: eine Lampe. Bu yüzden eine kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Lampe, Nominativ: eine Lampe. Prandaj përdoret eine.",
+    "uk": "Потрібний відмінок і форма іменника: die Lampe, Nominativ: eine Lampe. Тому вживаємо eine.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Lampe, Nominativ: eine Lampe. لذلك نستخدم eine.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Lampe, Nominativ: eine Lampe. بنابراین از eine استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich lese ___ Buch.",
+   "richtig": "ein",
+   "falsch": [
+    "eine",
+    "einen",
+    "einem"
+   ],
+   "erklaerung": {
+    "en": "The required construction is das Buch, Akkusativ → ein Buch. This gives ein.",
+    "tr": "Gereken yapı: das Buch, Akkusativ → ein Buch. Bu nedenle ein kullanılır.",
+    "sq": "Ndërtimi i kërkuar është das Buch, Akkusativ → ein Buch. Prandaj përdoret ein.",
+    "uk": "Потрібна конструкція: das Buch, Akkusativ → ein Buch. Тому вживаємо ein.",
+    "ar": "التركيب المطلوب هو das Buch, Akkusativ → ein Buch. لذلك نستخدم ein.",
+    "fa": "ساختار لازم چنین است: das Buch, Akkusativ → ein Buch. بنابراین از ein استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Das ist ___ Bus, sondern ein Zug.",
+   "richtig": "kein",
+   "falsch": [
+    "keine",
+    "keinen",
+    "keinem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are der Bus, Nominativ: kein Bus. Therefore use kein.",
+    "tr": "Gereken hâl ve isim biçimi: der Bus, Nominativ: kein Bus. Bu yüzden kein kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë der Bus, Nominativ: kein Bus. Prandaj përdoret kein.",
+    "uk": "Потрібний відмінок і форма іменника: der Bus, Nominativ: kein Bus. Тому вживаємо kein.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما der Bus, Nominativ: kein Bus. لذلك نستخدم kein.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: der Bus, Nominativ: kein Bus. بنابراین از kein استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Hast du eine Uhr? – Nein, ich habe ___ Uhr.",
+   "richtig": "keine",
+   "falsch": [
+    "kein",
+    "keinen",
+    "keinem"
+   ],
+   "erklaerung": {
+    "en": "The required construction is die Uhr, Akkusativ → keine Uhr. This gives keine.",
+    "tr": "Gereken yapı: die Uhr, Akkusativ → keine Uhr. Bu nedenle keine kullanılır.",
+    "sq": "Ndërtimi i kërkuar është die Uhr, Akkusativ → keine Uhr. Prandaj përdoret keine.",
+    "uk": "Потрібна конструкція: die Uhr, Akkusativ → keine Uhr. Тому вживаємо keine.",
+    "ar": "التركيب المطلوب هو die Uhr, Akkusativ → keine Uhr. لذلك نستخدم keine.",
+    "fa": "ساختار لازم چنین است: die Uhr, Akkusativ → keine Uhr. بنابراین از keine استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wir brauchen ___ Hotel; wir schlafen bei Freunden.",
+   "richtig": "kein",
+   "falsch": [
+    "keinen",
+    "keine",
+    "keinem"
+   ],
+   "erklaerung": {
+    "en": "The required construction is das Hotel, Akkusativ → kein Hotel. This gives kein.",
+    "tr": "Gereken yapı: das Hotel, Akkusativ → kein Hotel. Bu nedenle kein kullanılır.",
+    "sq": "Ndërtimi i kërkuar është das Hotel, Akkusativ → kein Hotel. Prandaj përdoret kein.",
+    "uk": "Потрібна конструкція: das Hotel, Akkusativ → kein Hotel. Тому вживаємо kein.",
+    "ar": "التركيب المطلوب هو das Hotel, Akkusativ → kein Hotel. لذلك نستخدم kein.",
+    "fa": "ساختار لازم چنین است: das Hotel, Akkusativ → kein Hotel. بنابراین از kein استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich suche ___ Tasche.",
+   "richtig": "eine",
+   "falsch": [
+    "ein",
+    "einer",
+    "einem"
+   ],
+   "erklaerung": {
+    "en": "The required construction is die Tasche, Akkusativ → eine Tasche. This gives eine.",
+    "tr": "Gereken yapı: die Tasche, Akkusativ → eine Tasche. Bu nedenle eine kullanılır.",
+    "sq": "Ndërtimi i kërkuar është die Tasche, Akkusativ → eine Tasche. Prandaj përdoret eine.",
+    "uk": "Потрібна конструкція: die Tasche, Akkusativ → eine Tasche. Тому вживаємо eine.",
+    "ar": "التركيب المطلوب هو die Tasche, Akkusativ → eine Tasche. لذلك نستخدم eine.",
+    "fa": "ساختار لازم چنین است: die Tasche, Akkusativ → eine Tasche. بنابراین از eine استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Hier ist ___ Platz frei.",
+   "richtig": "ein",
+   "falsch": [
+    "einen",
+    "eine",
+    "einem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are der Platz, Nominativ: ein Platz. Therefore use ein.",
+    "tr": "Gereken hâl ve isim biçimi: der Platz, Nominativ: ein Platz. Bu yüzden ein kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë der Platz, Nominativ: ein Platz. Prandaj përdoret ein.",
+    "uk": "Потрібний відмінок і форма іменника: der Platz, Nominativ: ein Platz. Тому вживаємо ein.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما der Platz, Nominativ: ein Platz. لذلك نستخدم ein.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: der Platz, Nominativ: ein Platz. بنابراین از ein استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Hier arbeiten ___ Ärzte.",
+   "richtig": "keine",
+   "falsch": [
+    "kein",
+    "keinen",
+    "keiner"
+   ],
+   "erklaerung": {
+    "en": "The required construction is die Ärzte, Nominativ Plural → keine Ärzte. This gives keine.",
+    "tr": "Gereken yapı: die Ärzte, Nominativ Plural → keine Ärzte. Bu nedenle keine kullanılır.",
+    "sq": "Ndërtimi i kërkuar është die Ärzte, Nominativ Plural → keine Ärzte. Prandaj përdoret keine.",
+    "uk": "Потрібна конструкція: die Ärzte, Nominativ Plural → keine Ärzte. Тому вживаємо keine.",
+    "ar": "التركيب المطلوب هو die Ärzte, Nominativ Plural → keine Ärzte. لذلك نستخدم keine.",
+    "fa": "ساختار لازم چنین است: die Ärzte, Nominativ Plural → keine Ärzte. بنابراین از keine استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Heute ist ___ Schule; es ist Sonntag.",
+   "richtig": "keine",
+   "falsch": [
+    "kein",
+    "keinen",
+    "keinem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Schule, Nominativ: keine Schule. Therefore use keine.",
+    "tr": "Gereken hâl ve isim biçimi: die Schule, Nominativ: keine Schule. Bu yüzden keine kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Schule, Nominativ: keine Schule. Prandaj përdoret keine.",
+    "uk": "Потрібний відмінок і форма іменника: die Schule, Nominativ: keine Schule. Тому вживаємо keine.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Schule, Nominativ: keine Schule. لذلك نستخدم keine.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Schule, Nominativ: keine Schule. بنابراین از keine استفاده می‌کنیم."
+   }
+  }
+ ]
+}

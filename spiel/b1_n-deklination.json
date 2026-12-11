@@ -1,0 +1,185 @@
+{
+ "id": "b1-n-deklination",
+ "level": "B1",
+ "titel": "n-Deklination",
+ "regel": {
+  "en": "In n-Deklination, masculine nouns add -(e)n outside Nominativ singular. Keep the noun ending even when the article already marks the case: der Kollege → den/dem/des Kollegen; der Student → den/dem/des Studenten.",
+  "tr": "n-Deklination içinde eril isimler Nominativ tekil dışında -(e)n alır. Artikel hâli gösterse de isim eki korunur: der Kollege → den/dem/des Kollegen; der Student → den/dem/des Studenten.",
+  "sq": "Në n-Deklination emrat mashkullorë marrin -(e)n jashtë Nominativ njëjës. Mbaresa e emrit ruhet edhe kur nyja e tregon rasën: der Kollege → den/dem/des Kollegen; der Student → den/dem/des Studenten.",
+  "uk": "У n-Deklination іменники чоловічого роду додають -(e)n поза Nominativ однини. Закінчення потрібне навіть тоді, коли артикль уже показує відмінок: der Kollege → den/dem/des Kollegen; der Student → den/dem/des Studenten.",
+  "ar": "في n-Deklination تأخذ الأسماء المذكرة -(e)n خارج Nominativ المفرد. نحافظ على نهاية الاسم حتى إن كانت الأداة تدل على الحالة: der Kollege → den/dem/des Kollegen; der Student → den/dem/des Studenten.",
+  "fa": "در n-Deklination اسم‌های مذکر خارج از Nominativ مفرد -(e)n می‌گیرند. حتی اگر حرف تعریف حالت را نشان دهد، پسوند اسم لازم است: der Kollege → den/dem/des Kollegen; der Student → den/dem/des Studenten."
+ },
+ "fragen": [
+  {
+   "satz": "Ich sehe den ___ im Café.",
+   "richtig": "Studenten",
+   "falsch": [
+    "Student",
+    "Studentin",
+    "Studentinnen"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are n-Deklination: den Studenten, Akkusativ. Therefore use Studenten.",
+    "tr": "Gereken hâl ve isim biçimi: n-Deklination: den Studenten, Akkusativ. Bu yüzden Studenten kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë n-Deklination: den Studenten, Akkusativ. Prandaj përdoret Studenten.",
+    "uk": "Потрібний відмінок і форма іменника: n-Deklination: den Studenten, Akkusativ. Тому вживаємо Studenten.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما n-Deklination: den Studenten, Akkusativ. لذلك نستخدم Studenten.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: n-Deklination: den Studenten, Akkusativ. بنابراین از Studenten استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wir sprechen mit dem ___.",
+   "richtig": "Kollegen",
+   "falsch": [
+    "Kollege",
+    "Kollegin",
+    "Kolleginnen"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are n-Deklination: dem Kollegen, Dativ. Therefore use Kollegen.",
+    "tr": "Gereken hâl ve isim biçimi: n-Deklination: dem Kollegen, Dativ. Bu yüzden Kollegen kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë n-Deklination: dem Kollegen, Dativ. Prandaj përdoret Kollegen.",
+    "uk": "Потрібний відмінок і форма іменника: n-Deklination: dem Kollegen, Dativ. Тому вживаємо Kollegen.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما n-Deklination: dem Kollegen, Dativ. لذلك نستخدم Kollegen.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: n-Deklination: dem Kollegen, Dativ. بنابراین از Kollegen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Das ist das Fahrrad des ___.",
+   "richtig": "Jungen",
+   "falsch": [
+    "Junge",
+    "Junges",
+    "Junger"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are n-Deklination: des Jungen, Genitiv. Therefore use Jungen.",
+    "tr": "Gereken hâl ve isim biçimi: n-Deklination: des Jungen, Genitiv. Bu yüzden Jungen kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë n-Deklination: des Jungen, Genitiv. Prandaj përdoret Jungen.",
+    "uk": "Потрібний відмінок і форма іменника: n-Deklination: des Jungen, Genitiv. Тому вживаємо Jungen.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما n-Deklination: des Jungen, Genitiv. لذلك نستخدم Jungen.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: n-Deklination: des Jungen, Genitiv. بنابراین از Jungen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich frage den ___ nach dem Weg.",
+   "richtig": "Polizisten",
+   "falsch": [
+    "Polizist",
+    "Polizistin",
+    "Polizistinnen"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are n-Deklination: den Polizisten, Akkusativ. Therefore use Polizisten.",
+    "tr": "Gereken hâl ve isim biçimi: n-Deklination: den Polizisten, Akkusativ. Bu yüzden Polizisten kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë n-Deklination: den Polizisten, Akkusativ. Prandaj përdoret Polizisten.",
+    "uk": "Потрібний відмінок і форма іменника: n-Deklination: den Polizisten, Akkusativ. Тому вживаємо Polizisten.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما n-Deklination: den Polizisten, Akkusativ. لذلك نستخدم Polizisten.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: n-Deklination: den Polizisten, Akkusativ. بنابراین از Polizisten استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Sie dankt dem ___ für die Fotos.",
+   "richtig": "Fotografen",
+   "falsch": [
+    "Fotograf",
+    "Fotografin",
+    "Fotografinnen"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are n-Deklination: dem Fotografen, Dativ. Therefore use Fotografen.",
+    "tr": "Gereken hâl ve isim biçimi: n-Deklination: dem Fotografen, Dativ. Bu yüzden Fotografen kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë n-Deklination: dem Fotografen, Dativ. Prandaj përdoret Fotografen.",
+    "uk": "Потрібний відмінок і форма іменника: n-Deklination: dem Fotografen, Dativ. Тому вживаємо Fotografen.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما n-Deklination: dem Fotografen, Dativ. لذلك نستخدم Fotografen.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: n-Deklination: dem Fotografen, Dativ. بنابراین از Fotografen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Der Chef begrüßt ___.",
+   "richtig": "den Praktikanten",
+   "falsch": [
+    "der Praktikant",
+    "dem Praktikanten",
+    "des Praktikanten"
+   ],
+   "erklaerung": {
+    "en": "The required construction is begrüßen + Akkusativ; n-Deklination → den Praktikanten. This gives den Praktikanten.",
+    "tr": "Gereken yapı: begrüßen + Akkusativ; n-Deklination → den Praktikanten. Bu nedenle den Praktikanten kullanılır.",
+    "sq": "Ndërtimi i kërkuar është begrüßen + Akkusativ; n-Deklination → den Praktikanten. Prandaj përdoret den Praktikanten.",
+    "uk": "Потрібна конструкція: begrüßen + Akkusativ; n-Deklination → den Praktikanten. Тому вживаємо den Praktikanten.",
+    "ar": "التركيب المطلوب هو begrüßen + Akkusativ; n-Deklination → den Praktikanten. لذلك نستخدم den Praktikanten.",
+    "fa": "ساختار لازم چنین است: begrüßen + Akkusativ; n-Deklination → den Praktikanten. بنابراین از den Praktikanten استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wessen Tasche ist das? Die des ___.",
+   "richtig": "Touristen",
+   "falsch": [
+    "Tourist",
+    "Touristin",
+    "Touristinnen"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are n-Deklination: des Touristen, Genitiv. Therefore use Touristen.",
+    "tr": "Gereken hâl ve isim biçimi: n-Deklination: des Touristen, Genitiv. Bu yüzden Touristen kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë n-Deklination: des Touristen, Genitiv. Prandaj përdoret Touristen.",
+    "uk": "Потрібний відмінок і форма іменника: n-Deklination: des Touristen, Genitiv. Тому вживаємо Touristen.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما n-Deklination: des Touristen, Genitiv. لذلك نستخدم Touristen.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: n-Deklination: des Touristen, Genitiv. بنابراین از Touristen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich begrüße den ___ an der Tür.",
+   "richtig": "Herrn",
+   "falsch": [
+    "Herr",
+    "Herren",
+    "Herrin"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are n-Deklination: den Herrn, Akkusativ Singular. Therefore use Herrn.",
+    "tr": "Gereken hâl ve isim biçimi: n-Deklination: den Herrn, Akkusativ Singular. Bu yüzden Herrn kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë n-Deklination: den Herrn, Akkusativ Singular. Prandaj përdoret Herrn.",
+    "uk": "Потрібний відмінок і форма іменника: n-Deklination: den Herrn, Akkusativ Singular. Тому вживаємо Herrn.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما n-Deklination: den Herrn, Akkusativ Singular. لذلك نستخدم Herrn.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: n-Deklination: den Herrn, Akkusativ Singular. بنابراین از Herrn استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Der ___ erklärt den Plan.",
+   "richtig": "Architekt",
+   "falsch": [
+    "Architekten",
+    "Architektin",
+    "Architektinnen"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are Nominativ Singular: der Architekt, ohne -en. Therefore use Architekt.",
+    "tr": "Gereken hâl ve isim biçimi: Nominativ Singular: der Architekt, ohne -en. Bu yüzden Architekt kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë Nominativ Singular: der Architekt, ohne -en. Prandaj përdoret Architekt.",
+    "uk": "Потрібний відмінок і форма іменника: Nominativ Singular: der Architekt, ohne -en. Тому вживаємо Architekt.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما Nominativ Singular: der Architekt, ohne -en. لذلك نستخدم Architekt.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: Nominativ Singular: der Architekt, ohne -en. بنابراین از Architekt استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wir beobachten den ___ im Zoo.",
+   "richtig": "Elefanten",
+   "falsch": [
+    "Elefant",
+    "Elefantin",
+    "Elefantinnen"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are n-Deklination: den Elefanten, Akkusativ. Therefore use Elefanten.",
+    "tr": "Gereken hâl ve isim biçimi: n-Deklination: den Elefanten, Akkusativ. Bu yüzden Elefanten kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë n-Deklination: den Elefanten, Akkusativ. Prandaj përdoret Elefanten.",
+    "uk": "Потрібний відмінок і форма іменника: n-Deklination: den Elefanten, Akkusativ. Тому вживаємо Elefanten.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما n-Deklination: den Elefanten, Akkusativ. لذلك نستخدم Elefanten.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: n-Deklination: den Elefanten, Akkusativ. بنابراین از Elefanten استفاده می‌کنیم."
+   }
+  }
+ ]
+}

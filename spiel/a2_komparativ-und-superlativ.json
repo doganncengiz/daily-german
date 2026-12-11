@@ -1,0 +1,185 @@
+{
+ "id": "a2-komparativ-und-superlativ",
+ "level": "A2",
+ "titel": "Komparativ und Superlativ",
+ "regel": {
+  "en": "Komparativ compares two things, often with als. Superlativ marks the highest degree; learn irregular forms as well: größer als; am größten; gut → besser → am besten.",
+  "tr": "Komparativ iki şeyi genellikle als ile karşılaştırır. Superlativ en yüksek dereceyi bildirir; düzensiz biçimleri de öğrenin: größer als; am größten; gut → besser → am besten.",
+  "sq": "Komparativ krahason dy gjëra, shpesh me als. Superlativ shpreh shkallën më të lartë; mësoni edhe format e parregullta: größer als; am größten; gut → besser → am besten.",
+  "uk": "Komparativ порівнює два об’єкти, часто з als. Superlativ позначає найвищий ступінь; вивчайте також неправильні форми: größer als; am größten; gut → besser → am besten.",
+  "ar": "يقارن Komparativ بين شيئين غالبًا باستخدام als. يعبّر Superlativ عن أعلى درجة؛ تعلّم الصيغ غير المنتظمة أيضًا: größer als; am größten; gut → besser → am besten.",
+  "fa": "Komparativ دو چیز را اغلب با als مقایسه می‌کند. Superlativ بالاترین درجه را نشان می‌دهد؛ شکل‌های بی‌قاعده را هم یاد بگیرید: größer als; am größten; gut → besser → am besten."
+ },
+ "fragen": [
+  {
+   "satz": "Dieser Tisch ist ___ als jener.",
+   "richtig": "größer",
+   "falsch": [
+    "groß",
+    "größte",
+    "großen"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Komparativ: groß → größer + als. The matching form is größer.",
+    "tr": "Buradaki dilbilgisi yapısı: Komparativ: groß → größer + als. Buna uyan biçim größer olur.",
+    "sq": "Modeli gramatikor këtu është Komparativ: groß → größer + als. Forma që përputhet është größer.",
+    "uk": "Граматична модель тут: Komparativ: groß → größer + als. Відповідна форма — größer.",
+    "ar": "النمط النحوي هنا هو Komparativ: groß → größer + als. الصيغة المناسبة هي größer.",
+    "fa": "الگوی دستوری اینجا چنین است: Komparativ: groß → größer + als. شکل مناسب größer است."
+   }
+  },
+  {
+   "satz": "Fährst du mit dem Rad ___ als mit dem Bus?",
+   "richtig": "schneller",
+   "falsch": [
+    "schnell",
+    "schnellste",
+    "schnellen"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Komparativ: schnell → schneller + als. The matching form is schneller.",
+    "tr": "Buradaki dilbilgisi yapısı: Komparativ: schnell → schneller + als. Buna uyan biçim schneller olur.",
+    "sq": "Modeli gramatikor këtu është Komparativ: schnell → schneller + als. Forma që përputhet është schneller.",
+    "uk": "Граматична модель тут: Komparativ: schnell → schneller + als. Відповідна форма — schneller.",
+    "ar": "النمط النحوي هنا هو Komparativ: schnell → schneller + als. الصيغة المناسبة هي schneller.",
+    "fa": "الگوی دستوری اینجا چنین است: Komparativ: schnell → schneller + als. شکل مناسب schneller است."
+   }
+  },
+  {
+   "satz": "Heute ist es ___ als gestern.",
+   "richtig": "wärmer",
+   "falsch": [
+    "warm",
+    "wärmste",
+    "warmen"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Komparativ: warm → wärmer + als. The matching form is wärmer.",
+    "tr": "Buradaki dilbilgisi yapısı: Komparativ: warm → wärmer + als. Buna uyan biçim wärmer olur.",
+    "sq": "Modeli gramatikor këtu është Komparativ: warm → wärmer + als. Forma që përputhet është wärmer.",
+    "uk": "Граматична модель тут: Komparativ: warm → wärmer + als. Відповідна форма — wärmer.",
+    "ar": "النمط النحوي هنا هو Komparativ: warm → wärmer + als. الصيغة المناسبة هي wärmer.",
+    "fa": "الگوی دستوری اینجا چنین است: Komparativ: warm → wärmer + als. شکل مناسب wärmer است."
+   }
+  },
+  {
+   "satz": "Der Tee schmeckt ___ als der Kaffee.",
+   "richtig": "besser",
+   "falsch": [
+    "gut",
+    "beste",
+    "guten"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Komparativ: gut → besser + als. The matching form is besser.",
+    "tr": "Buradaki dilbilgisi yapısı: Komparativ: gut → besser + als. Buna uyan biçim besser olur.",
+    "sq": "Modeli gramatikor këtu është Komparativ: gut → besser + als. Forma që përputhet është besser.",
+    "uk": "Граматична модель тут: Komparativ: gut → besser + als. Відповідна форма — besser.",
+    "ar": "النمط النحوي هنا هو Komparativ: gut → besser + als. الصيغة المناسبة هي besser.",
+    "fa": "الگوی دستوری اینجا چنین است: Komparativ: gut → besser + als. شکل مناسب besser است."
+   }
+  },
+  {
+   "satz": "Ich trinke ___ Tee als Kaffee.",
+   "richtig": "lieber",
+   "falsch": [
+    "gern",
+    "liebste",
+    "lieben"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Komparativ: gern → lieber + als. The matching form is lieber.",
+    "tr": "Buradaki dilbilgisi yapısı: Komparativ: gern → lieber + als. Buna uyan biçim lieber olur.",
+    "sq": "Modeli gramatikor këtu është Komparativ: gern → lieber + als. Forma që përputhet është lieber.",
+    "uk": "Граматична модель тут: Komparativ: gern → lieber + als. Відповідна форма — lieber.",
+    "ar": "النمط النحوي هنا هو Komparativ: gern → lieber + als. الصيغة المناسبة هي lieber.",
+    "fa": "الگوی دستوری اینجا چنین است: Komparativ: gern → lieber + als. شکل مناسب lieber است."
+   }
+  },
+  {
+   "satz": "Diese Tasche kostet am ___.",
+   "richtig": "wenigsten",
+   "falsch": [
+    "weniger",
+    "wenig",
+    "wenige"
+   ],
+   "erklaerung": {
+    "en": "The required construction is Superlativ: wenig → am wenigsten. This gives wenigsten.",
+    "tr": "Gereken yapı: Superlativ: wenig → am wenigsten. Bu nedenle wenigsten kullanılır.",
+    "sq": "Ndërtimi i kërkuar është Superlativ: wenig → am wenigsten. Prandaj përdoret wenigsten.",
+    "uk": "Потрібна конструкція: Superlativ: wenig → am wenigsten. Тому вживаємо wenigsten.",
+    "ar": "التركيب المطلوب هو Superlativ: wenig → am wenigsten. لذلك نستخدم wenigsten.",
+    "fa": "ساختار لازم چنین است: Superlativ: wenig → am wenigsten. بنابراین از wenigsten استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Der ___ Weg führt durch den Park.",
+   "richtig": "kürzeste",
+   "falsch": [
+    "kürzesten",
+    "kürzester",
+    "kürzestem"
+   ],
+   "erklaerung": {
+    "en": "The required construction is der Weg, Nominativ; Superlativ nach bestimmtem Artikel → der kürzeste Weg. This gives kürzeste.",
+    "tr": "Gereken yapı: der Weg, Nominativ; Superlativ nach bestimmtem Artikel → der kürzeste Weg. Bu nedenle kürzeste kullanılır.",
+    "sq": "Ndërtimi i kërkuar është der Weg, Nominativ; Superlativ nach bestimmtem Artikel → der kürzeste Weg. Prandaj përdoret kürzeste.",
+    "uk": "Потрібна конструкція: der Weg, Nominativ; Superlativ nach bestimmtem Artikel → der kürzeste Weg. Тому вживаємо kürzeste.",
+    "ar": "التركيب المطلوب هو der Weg, Nominativ; Superlativ nach bestimmtem Artikel → der kürzeste Weg. لذلك نستخدم kürzeste.",
+    "fa": "ساختار لازم چنین است: der Weg, Nominativ; Superlativ nach bestimmtem Artikel → der kürzeste Weg. بنابراین از kürzeste استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Am ___ schmeckt mir der selbst gebackene Kuchen.",
+   "richtig": "besten",
+   "falsch": [
+    "besser",
+    "gut",
+    "gute"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Superlativ: gut → am besten. The matching form is besten.",
+    "tr": "Buradaki dilbilgisi yapısı: Superlativ: gut → am besten. Buna uyan biçim besten olur.",
+    "sq": "Modeli gramatikor këtu është Superlativ: gut → am besten. Forma që përputhet është besten.",
+    "uk": "Граматична модель тут: Superlativ: gut → am besten. Відповідна форма — besten.",
+    "ar": "النمط النحوي هنا هو Superlativ: gut → am besten. الصيغة المناسبة هي besten.",
+    "fa": "الگوی دستوری اینجا چنین است: Superlativ: gut → am besten. شکل مناسب besten است."
+   }
+  },
+  {
+   "satz": "Für diese Jacke bezahle ich ___ als für meine.",
+   "richtig": "mehr",
+   "falsch": [
+    "viel",
+    "meiste",
+    "meisten"
+   ],
+   "erklaerung": {
+    "en": "The required construction is Komparativ: viel → mehr + als. This gives mehr.",
+    "tr": "Gereken yapı: Komparativ: viel → mehr + als. Bu nedenle mehr kullanılır.",
+    "sq": "Ndërtimi i kërkuar është Komparativ: viel → mehr + als. Prandaj përdoret mehr.",
+    "uk": "Потрібна конструкція: Komparativ: viel → mehr + als. Тому вживаємо mehr.",
+    "ar": "التركيب المطلوب هو Komparativ: viel → mehr + als. لذلك نستخدم mehr.",
+    "fa": "ساختار لازم چنین است: Komparativ: viel → mehr + als. بنابراین از mehr استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wir steigen auf den ___ Berg der Region.",
+   "richtig": "höchsten",
+   "falsch": [
+    "höchste",
+    "höchster",
+    "höchstem"
+   ],
+   "erklaerung": {
+    "en": "The required construction is der Berg, Akkusativ; Superlativ → den höchsten Berg. This gives höchsten.",
+    "tr": "Gereken yapı: der Berg, Akkusativ; Superlativ → den höchsten Berg. Bu nedenle höchsten kullanılır.",
+    "sq": "Ndërtimi i kërkuar është der Berg, Akkusativ; Superlativ → den höchsten Berg. Prandaj përdoret höchsten.",
+    "uk": "Потрібна конструкція: der Berg, Akkusativ; Superlativ → den höchsten Berg. Тому вживаємо höchsten.",
+    "ar": "التركيب المطلوب هو der Berg, Akkusativ; Superlativ → den höchsten Berg. لذلك نستخدم höchsten.",
+    "fa": "ساختار لازم چنین است: der Berg, Akkusativ; Superlativ → den höchsten Berg. بنابراین از höchsten استفاده می‌کنیم."
+   }
+  }
+ ]
+}

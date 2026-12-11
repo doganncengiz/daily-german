@@ -1,0 +1,185 @@
+{
+ "id": "b1-relativsaetze",
+ "level": "B1",
+ "titel": "Relativsätze",
+ "regel": {
+  "en": "A Relativpronomen takes its gender and number from the preceding noun. Its case comes from its role inside the Relativsatz, whose conjugated verb comes last: der Mann, der …; die Frau, der ich helfe; das Buch, das ich lese.",
+  "tr": "Relativpronomen cinsiyet ve sayısını önceki isimden alır. Hâli Relativsatz içindeki görevine bağlıdır; çekimli fiil sonda olur: der Mann, der …; die Frau, der ich helfe; das Buch, das ich lese.",
+  "sq": "Relativpronomen merr gjininë dhe numrin nga emri paraprirës. Rasa varet nga roli brenda Relativsatz, ku folja e zgjedhuar vjen në fund: der Mann, der …; die Frau, der ich helfe; das Buch, das ich lese.",
+  "uk": "Рід і число Relativpronomen залежать від попереднього іменника. Відмінок визначає роль у Relativsatz, де дієслово стоїть наприкінці: der Mann, der …; die Frau, der ich helfe; das Buch, das ich lese.",
+  "ar": "يأخذ Relativpronomen جنسه وعدده من الاسم السابق. تحدد وظيفته داخل Relativsatz حالته الإعرابية، ويأتي الفعل المصرّف في النهاية: der Mann, der …; die Frau, der ich helfe; das Buch, das ich lese.",
+  "fa": "جنس وشمار Relativpronomen از اسم قبلی می‌آید. حالت آن به نقش در Relativsatz بستگی دارد وفعل صرف‌شده در پایان می‌آید: der Mann, der …; die Frau, der ich helfe; das Buch, das ich lese."
+ },
+ "fragen": [
+  {
+   "satz": "Das ist der Mann, ___ neben uns wohnt.",
+   "richtig": "der",
+   "falsch": [
+    "den",
+    "dem",
+    "dessen"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are der Mann; Subjekt im Relativsatz → Nominativ der. Therefore use der.",
+    "tr": "Gereken hâl ve isim biçimi: der Mann; Subjekt im Relativsatz → Nominativ der. Bu yüzden der kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë der Mann; Subjekt im Relativsatz → Nominativ der. Prandaj përdoret der.",
+    "uk": "Потрібний відмінок і форма іменника: der Mann; Subjekt im Relativsatz → Nominativ der. Тому вживаємо der.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما der Mann; Subjekt im Relativsatz → Nominativ der. لذلك نستخدم der.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: der Mann; Subjekt im Relativsatz → Nominativ der. بنابراین از der استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Hier ist die Frau, ___ ich gestern geholfen habe.",
+   "richtig": "der",
+   "falsch": [
+    "die",
+    "den",
+    "deren"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Frau; helfen + Dativ → der. Therefore use der.",
+    "tr": "Gereken hâl ve isim biçimi: die Frau; helfen + Dativ → der. Bu yüzden der kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Frau; helfen + Dativ → der. Prandaj përdoret der.",
+    "uk": "Потрібний відмінок і форма іменника: die Frau; helfen + Dativ → der. Тому вживаємо der.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Frau; helfen + Dativ → der. لذلك نستخدم der.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Frau; helfen + Dativ → der. بنابراین از der استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Das ist das Buch, ___ ich gerade lese.",
+   "richtig": "das",
+   "falsch": [
+    "dem",
+    "der",
+    "dessen"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are das Buch; lesen + Akkusativ → das. Therefore use das.",
+    "tr": "Gereken hâl ve isim biçimi: das Buch; lesen + Akkusativ → das. Bu yüzden das kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë das Buch; lesen + Akkusativ → das. Prandaj përdoret das.",
+    "uk": "Потрібний відмінок і форма іменника: das Buch; lesen + Akkusativ → das. Тому вживаємо das.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما das Buch; lesen + Akkusativ → das. لذلك نستخدم das.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: das Buch; lesen + Akkusativ → das. بنابراین از das استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich suche den Kollegen, ___ du kennst.",
+   "richtig": "den",
+   "falsch": [
+    "der",
+    "dem",
+    "dessen"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are der Kollege; kennen + Akkusativ → den. Therefore use den.",
+    "tr": "Gereken hâl ve isim biçimi: der Kollege; kennen + Akkusativ → den. Bu yüzden den kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë der Kollege; kennen + Akkusativ → den. Prandaj përdoret den.",
+    "uk": "Потрібний відмінок і форма іменника: der Kollege; kennen + Akkusativ → den. Тому вживаємо den.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما der Kollege; kennen + Akkusativ → den. لذلك نستخدم den.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: der Kollege; kennen + Akkusativ → den. بنابراین از den استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Das sind die Kinder, ___ im Garten spielen.",
+   "richtig": "die",
+   "falsch": [
+    "denen",
+    "der",
+    "deren"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Kinder; Subjekt, Nominativ Plural → die. Therefore use die.",
+    "tr": "Gereken hâl ve isim biçimi: die Kinder; Subjekt, Nominativ Plural → die. Bu yüzden die kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Kinder; Subjekt, Nominativ Plural → die. Prandaj përdoret die.",
+    "uk": "Потрібний відмінок і форма іменника: die Kinder; Subjekt, Nominativ Plural → die. Тому вживаємо die.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Kinder; Subjekt, Nominativ Plural → die. لذلك نستخدم die.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Kinder; Subjekt, Nominativ Plural → die. بنابراین از die استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich kenne die Nachbarn, ___ dieses Haus gehört.",
+   "richtig": "denen",
+   "falsch": [
+    "die",
+    "den",
+    "deren"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Nachbarn; gehören + Dativ Plural → denen. Therefore use denen.",
+    "tr": "Gereken hâl ve isim biçimi: die Nachbarn; gehören + Dativ Plural → denen. Bu yüzden denen kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Nachbarn; gehören + Dativ Plural → denen. Prandaj përdoret denen.",
+    "uk": "Потрібний відмінок і форма іменника: die Nachbarn; gehören + Dativ Plural → denen. Тому вживаємо denen.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Nachbarn; gehören + Dativ Plural → denen. لذلك نستخدم denen.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Nachbarn; gehören + Dativ Plural → denen. بنابراین از denen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Das ist der Bäcker, ___ Brot wir gern kaufen.",
+   "richtig": "dessen",
+   "falsch": [
+    "deren",
+    "dem",
+    "den"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are der Bäcker; Genitiv: dessen Brot. Therefore use dessen.",
+    "tr": "Gereken hâl ve isim biçimi: der Bäcker; Genitiv: dessen Brot. Bu yüzden dessen kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë der Bäcker; Genitiv: dessen Brot. Prandaj përdoret dessen.",
+    "uk": "Потрібний відмінок і форма іменника: der Bäcker; Genitiv: dessen Brot. Тому вживаємо dessen.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما der Bäcker; Genitiv: dessen Brot. لذلك نستخدم dessen.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: der Bäcker; Genitiv: dessen Brot. بنابراین از dessen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Hier wohnt die Kollegin, ___ Fahrrad ich repariert habe.",
+   "richtig": "deren",
+   "falsch": [
+    "dessen",
+    "der",
+    "die"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Kollegin; Genitiv: deren Fahrrad. Therefore use deren.",
+    "tr": "Gereken hâl ve isim biçimi: die Kollegin; Genitiv: deren Fahrrad. Bu yüzden deren kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Kollegin; Genitiv: deren Fahrrad. Prandaj përdoret deren.",
+    "uk": "Потрібний відмінок і форма іменника: die Kollegin; Genitiv: deren Fahrrad. Тому вживаємо deren.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Kollegin; Genitiv: deren Fahrrad. لذلك نستخدم deren.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Kollegin; Genitiv: deren Fahrrad. بنابراین از deren استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Das ist das Kind, ___ ich den Ball gegeben habe.",
+   "richtig": "dem",
+   "falsch": [
+    "das",
+    "den",
+    "dessen"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are das Kind; geben + Dativ für Empfänger → dem. Therefore use dem.",
+    "tr": "Gereken hâl ve isim biçimi: das Kind; geben + Dativ für Empfänger → dem. Bu yüzden dem kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë das Kind; geben + Dativ für Empfänger → dem. Prandaj përdoret dem.",
+    "uk": "Потрібний відмінок і форма іменника: das Kind; geben + Dativ für Empfänger → dem. Тому вживаємо dem.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما das Kind; geben + Dativ für Empfänger → dem. لذلك نستخدم dem.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: das Kind; geben + Dativ für Empfänger → dem. بنابراین از dem استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich mag die Musik, ___ du hörst.",
+   "richtig": "die",
+   "falsch": [
+    "der",
+    "denen",
+    "deren"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Musik; hören + Akkusativ → die. Therefore use die.",
+    "tr": "Gereken hâl ve isim biçimi: die Musik; hören + Akkusativ → die. Bu yüzden die kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Musik; hören + Akkusativ → die. Prandaj përdoret die.",
+    "uk": "Потрібний відмінок і форма іменника: die Musik; hören + Akkusativ → die. Тому вживаємо die.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Musik; hören + Akkusativ → die. لذلك نستخدم die.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Musik; hören + Akkusativ → die. بنابراین از die استفاده می‌کنیم."
+   }
+  }
+ ]
+}

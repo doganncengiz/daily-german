@@ -1,0 +1,185 @@
+{
+ "id": "b2-konjunktiv-i",
+ "level": "B2",
+ "titel": "Konjunktiv I (indirekte Rede)",
+ "regel": {
+  "en": "Konjunktiv I is used in indirect reporting to present another person’s statement. Its forms differ from ordinary Präsens, particularly in the third person singular: er sei; sie habe; er komme; sie könne.",
+  "tr": "Konjunktiv I başkasının sözünü dolaylı aktarmak için kullanılır. Özellikle üçüncü tekil kişide normal Präsens biçimlerinden ayrılır: er sei; sie habe; er komme; sie könne.",
+  "sq": "Konjunktiv I përdoret në të folurën e zhdrejtë për të paraqitur thënien e dikujt tjetër. Format ndryshojnë nga Präsens i zakonshëm, veçanërisht në vetën e tretë njëjës: er sei; sie habe; er komme; sie könne.",
+  "uk": "Konjunktiv I вживається в непрямій мові для передачі чужого висловлювання. Його форми відрізняються від звичайного Präsens, особливо в третій особі однини: er sei; sie habe; er komme; sie könne.",
+  "ar": "يستخدم Konjunktiv I في نقل كلام الآخرين بصورة غير مباشرة. تختلف صيغه عن Präsens العادي، خاصةً في الشخص الثالث المفرد: er sei; sie habe; er komme; sie könne.",
+  "fa": "Konjunktiv I برای گزارش غیرمستقیم گفتهٔ شخص دیگری به کار می‌رود. شکل‌های آن به‌ویژه در سوم شخص مفرد با Präsens عادی فرق دارند: er sei; sie habe; er komme; sie könne."
+ },
+ "fragen": [
+  {
+   "satz": "Mia sagt, ihre Schwester ___ heute müde.",
+   "richtig": "sei",
+   "falsch": [
+    "seist",
+    "seien",
+    "seiet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is indirekte Rede, Konjunktiv I: sie (Singular) sei. The matching form is sei.",
+    "tr": "Buradaki dilbilgisi yapısı: indirekte Rede, Konjunktiv I: sie (Singular) sei. Buna uyan biçim sei olur.",
+    "sq": "Modeli gramatikor këtu është indirekte Rede, Konjunktiv I: sie (Singular) sei. Forma që përputhet është sei.",
+    "uk": "Граматична модель тут: indirekte Rede, Konjunktiv I: sie (Singular) sei. Відповідна форма — sei.",
+    "ar": "النمط النحوي هنا هو indirekte Rede, Konjunktiv I: sie (Singular) sei. الصيغة المناسبة هي sei.",
+    "fa": "الگوی دستوری اینجا چنین است: indirekte Rede, Konjunktiv I: sie (Singular) sei. شکل مناسب sei است."
+   }
+  },
+  {
+   "satz": "Ali berichtet, er ___ morgen frei.",
+   "richtig": "habe",
+   "falsch": [
+    "habest",
+    "haben",
+    "habet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is indirekte Rede, Konjunktiv I: er habe. The matching form is habe.",
+    "tr": "Buradaki dilbilgisi yapısı: indirekte Rede, Konjunktiv I: er habe. Buna uyan biçim habe olur.",
+    "sq": "Modeli gramatikor këtu është indirekte Rede, Konjunktiv I: er habe. Forma që përputhet është habe.",
+    "uk": "Граматична модель тут: indirekte Rede, Konjunktiv I: er habe. Відповідна форма — habe.",
+    "ar": "النمط النحوي هنا هو indirekte Rede, Konjunktiv I: er habe. الصيغة المناسبة هي habe.",
+    "fa": "الگوی دستوری اینجا چنین است: indirekte Rede, Konjunktiv I: er habe. شکل مناسب habe است."
+   }
+  },
+  {
+   "satz": "Die Kollegin sagt, ihre Tochter ___ aus Bonn.",
+   "richtig": "komme",
+   "falsch": [
+    "kommest",
+    "kommen",
+    "kommet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is indirekte Rede, Konjunktiv I: sie (Singular) komme. The matching form is komme.",
+    "tr": "Buradaki dilbilgisi yapısı: indirekte Rede, Konjunktiv I: sie (Singular) komme. Buna uyan biçim komme olur.",
+    "sq": "Modeli gramatikor këtu është indirekte Rede, Konjunktiv I: sie (Singular) komme. Forma që përputhet është komme.",
+    "uk": "Граматична модель тут: indirekte Rede, Konjunktiv I: sie (Singular) komme. Відповідна форма — komme.",
+    "ar": "النمط النحوي هنا هو indirekte Rede, Konjunktiv I: sie (Singular) komme. الصيغة المناسبة هي komme.",
+    "fa": "الگوی دستوری اینجا چنین است: indirekte Rede, Konjunktiv I: sie (Singular) komme. شکل مناسب komme است."
+   }
+  },
+  {
+   "satz": "Der Nachbar erklärt, er ___ gut kochen.",
+   "richtig": "könne",
+   "falsch": [
+    "könnest",
+    "können",
+    "könnet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is indirekte Rede, Konjunktiv I: er könne. The matching form is könne.",
+    "tr": "Buradaki dilbilgisi yapısı: indirekte Rede, Konjunktiv I: er könne. Buna uyan biçim könne olur.",
+    "sq": "Modeli gramatikor këtu është indirekte Rede, Konjunktiv I: er könne. Forma që përputhet është könne.",
+    "uk": "Граматична модель тут: indirekte Rede, Konjunktiv I: er könne. Відповідна форма — könne.",
+    "ar": "النمط النحوي هنا هو indirekte Rede, Konjunktiv I: er könne. الصيغة المناسبة هي könne.",
+    "fa": "الگوی دستوری اینجا چنین است: indirekte Rede, Konjunktiv I: er könne. شکل مناسب könne است."
+   }
+  },
+  {
+   "satz": "Mia sagt, ihr Sohn ___ noch einkaufen.",
+   "richtig": "müsse",
+   "falsch": [
+    "müssest",
+    "müssen",
+    "müsset"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is indirekte Rede, Konjunktiv I: ihr Sohn (Singular) müsse. The matching form is müsse.",
+    "tr": "Buradaki dilbilgisi yapısı: indirekte Rede, Konjunktiv I: ihr Sohn (Singular) müsse. Buna uyan biçim müsse olur.",
+    "sq": "Modeli gramatikor këtu është indirekte Rede, Konjunktiv I: ihr Sohn (Singular) müsse. Forma që përputhet është müsse.",
+    "uk": "Граматична модель тут: indirekte Rede, Konjunktiv I: ihr Sohn (Singular) müsse. Відповідна форма — müsse.",
+    "ar": "النمط النحوي هنا هو indirekte Rede, Konjunktiv I: ihr Sohn (Singular) müsse. الصيغة المناسبة هي müsse.",
+    "fa": "الگوی دستوری اینجا چنین است: indirekte Rede, Konjunktiv I: ihr Sohn (Singular) müsse. شکل مناسب müsse است."
+   }
+  },
+  {
+   "satz": "Ali meint, er ___ gern Rad.",
+   "richtig": "fahre",
+   "falsch": [
+    "fahrest",
+    "fahren",
+    "fahret"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is indirekte Rede, Konjunktiv I: er fahre. The matching form is fahre.",
+    "tr": "Buradaki dilbilgisi yapısı: indirekte Rede, Konjunktiv I: er fahre. Buna uyan biçim fahre olur.",
+    "sq": "Modeli gramatikor këtu është indirekte Rede, Konjunktiv I: er fahre. Forma që përputhet është fahre.",
+    "uk": "Граматична модель тут: indirekte Rede, Konjunktiv I: er fahre. Відповідна форма — fahre.",
+    "ar": "النمط النحوي هنا هو indirekte Rede, Konjunktiv I: er fahre. الصيغة المناسبة هي fahre.",
+    "fa": "الگوی دستوری اینجا چنین است: indirekte Rede, Konjunktiv I: er fahre. شکل مناسب fahre است."
+   }
+  },
+  {
+   "satz": "Die Kundin sagt, ihre Mutter ___ in der Nähe.",
+   "richtig": "wohne",
+   "falsch": [
+    "wohnest",
+    "wohnen",
+    "wohnet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is indirekte Rede, Konjunktiv I: sie (Singular) wohne. The matching form is wohne.",
+    "tr": "Buradaki dilbilgisi yapısı: indirekte Rede, Konjunktiv I: sie (Singular) wohne. Buna uyan biçim wohne olur.",
+    "sq": "Modeli gramatikor këtu është indirekte Rede, Konjunktiv I: sie (Singular) wohne. Forma që përputhet është wohne.",
+    "uk": "Граматична модель тут: indirekte Rede, Konjunktiv I: sie (Singular) wohne. Відповідна форма — wohne.",
+    "ar": "النمط النحوي هنا هو indirekte Rede, Konjunktiv I: sie (Singular) wohne. الصيغة المناسبة هي wohne.",
+    "fa": "الگوی دستوری اینجا چنین است: indirekte Rede, Konjunktiv I: sie (Singular) wohne. شکل مناسب wohne است."
+   }
+  },
+  {
+   "satz": "Der Kollege berichtet, er ___ den Text schon gelesen.",
+   "richtig": "habe",
+   "falsch": [
+    "sei",
+    "habest",
+    "habet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is indirekte Rede, Vergangenheit: er habe + gelesen. The matching form is habe.",
+    "tr": "Buradaki dilbilgisi yapısı: indirekte Rede, Vergangenheit: er habe + gelesen. Buna uyan biçim habe olur.",
+    "sq": "Modeli gramatikor këtu është indirekte Rede, Vergangenheit: er habe + gelesen. Forma që përputhet është habe.",
+    "uk": "Граматична модель тут: indirekte Rede, Vergangenheit: er habe + gelesen. Відповідна форма — habe.",
+    "ar": "النمط النحوي هنا هو indirekte Rede, Vergangenheit: er habe + gelesen. الصيغة المناسبة هي habe.",
+    "fa": "الگوی دستوری اینجا چنین است: indirekte Rede, Vergangenheit: er habe + gelesen. شکل مناسب habe است."
+   }
+  },
+  {
+   "satz": "Die Nachbarin sagt, ihr Mann ___ gestern angekommen.",
+   "richtig": "sei",
+   "falsch": [
+    "habe",
+    "seist",
+    "seiet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is indirekte Rede, Vergangenheit: ihr Mann sei + angekommen. The matching form is sei.",
+    "tr": "Buradaki dilbilgisi yapısı: indirekte Rede, Vergangenheit: ihr Mann sei + angekommen. Buna uyan biçim sei olur.",
+    "sq": "Modeli gramatikor këtu është indirekte Rede, Vergangenheit: ihr Mann sei + angekommen. Forma që përputhet është sei.",
+    "uk": "Граматична модель тут: indirekte Rede, Vergangenheit: ihr Mann sei + angekommen. Відповідна форма — sei.",
+    "ar": "النمط النحوي هنا هو indirekte Rede, Vergangenheit: ihr Mann sei + angekommen. الصيغة المناسبة هي sei.",
+    "fa": "الگوی دستوری اینجا چنین است: indirekte Rede, Vergangenheit: ihr Mann sei + angekommen. شکل مناسب sei است."
+   }
+  },
+  {
+   "satz": "Mia sagt, Ali ___ morgen kommen.",
+   "richtig": "werde",
+   "falsch": [
+    "werdest",
+    "werden",
+    "werdet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is indirekte Rede, Zukunft: er werde + kommen. The matching form is werde.",
+    "tr": "Buradaki dilbilgisi yapısı: indirekte Rede, Zukunft: er werde + kommen. Buna uyan biçim werde olur.",
+    "sq": "Modeli gramatikor këtu është indirekte Rede, Zukunft: er werde + kommen. Forma që përputhet është werde.",
+    "uk": "Граматична модель тут: indirekte Rede, Zukunft: er werde + kommen. Відповідна форма — werde.",
+    "ar": "النمط النحوي هنا هو indirekte Rede, Zukunft: er werde + kommen. الصيغة المناسبة هي werde.",
+    "fa": "الگوی دستوری اینجا چنین است: indirekte Rede, Zukunft: er werde + kommen. شکل مناسب werde است."
+   }
+  }
+ ]
+}

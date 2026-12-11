@@ -1,0 +1,185 @@
+{
+ "id": "a2-nebensaetze-weil-dass-wenn",
+ "level": "A2",
+ "titel": "Nebensätze mit weil, dass, wenn",
+ "regel": {
+  "en": "weil gives a reason, dass introduces content, and wenn introduces a condition or repeated situation. In these Nebensätze the conjugated verb comes last: weil/dass/wenn + Subjekt + … + Verb.",
+  "tr": "weil neden, dass içerik, wenn koşul veya tekrarlanan durum bildirir. Bu Nebensätze içinde çekimli fiil sona gelir: weil/dass/wenn + Subjekt + … + Verb.",
+  "sq": "weil jep arsyen, dass paraqet përmbajtjen dhe wenn një kusht ose situatë të përsëritur. Në këto Nebensätze folja e zgjedhuar vjen në fund: weil/dass/wenn + Subjekt + … + Verb.",
+  "uk": "weil виражає причину, dass — зміст, wenn — умову або повторювану ситуацію. У цих Nebensätze змінюване дієслово стоїть наприкінці: weil/dass/wenn + Subjekt + … + Verb.",
+  "ar": "تقدم weil السبب، وdass المحتوى، وwenn شرطًا أو موقفًا متكررًا. في هذه Nebensätze يأتي الفعل المصرّف في النهاية: weil/dass/wenn + Subjekt + … + Verb.",
+  "fa": "weil دلیل، dass محتوا وwenn شرط یا موقعیت تکراری را بیان می‌کند. در این Nebensätze فعل صرف‌شده در پایان می‌آید: weil/dass/wenn + Subjekt + … + Verb."
+ },
+ "fragen": [
+  {
+   "satz": "Ich bleibe zu Hause, weil ___.",
+   "richtig": "ich müde bin",
+   "falsch": [
+    "ich müde sein",
+    "bin ich müde",
+    "ich müde bist"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: weil + ich + müde + bin. The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: weil + ich + müde + bin. Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: weil + ich + müde + bin. Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: weil + ich + müde + bin. Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: weil + ich + müde + bin. الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: weil + ich + müde + bin. ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Mia sagt, dass ___.",
+   "richtig": "Ali heute arbeitet",
+   "falsch": [
+    "Ali arbeitet heute",
+    "arbeitet Ali heute",
+    "Ali heute arbeiten"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: dass + Ali + heute + arbeitet. The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: dass + Ali + heute + arbeitet. Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: dass + Ali + heute + arbeitet. Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: dass + Ali + heute + arbeitet. Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: dass + Ali + heute + arbeitet. الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: dass + Ali + heute + arbeitet. ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Wenn ___, gehe ich spazieren.",
+   "richtig": "das Wetter schön ist",
+   "falsch": [
+    "das Wetter ist schön",
+    "ist das Wetter schön",
+    "das Wetter schön sind"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: wenn + das Wetter + schön + ist. The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: wenn + das Wetter + schön + ist. Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: wenn + das Wetter + schön + ist. Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: wenn + das Wetter + schön + ist. Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: wenn + das Wetter + schön + ist. الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: wenn + das Wetter + schön + ist. ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Wir essen jetzt, weil ___.",
+   "richtig": "wir Hunger haben",
+   "falsch": [
+    "wir Hunger hast",
+    "haben wir Hunger",
+    "wir Hunger habt"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: weil + wir + Hunger + haben. The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: weil + wir + Hunger + haben. Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: weil + wir + Hunger + haben. Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: weil + wir + Hunger + haben. Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: weil + wir + Hunger + haben. الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: weil + wir + Hunger + haben. ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Ich hoffe, dass ___.",
+   "richtig": "du morgen kommst",
+   "falsch": [
+    "du kommst morgen",
+    "kommst du morgen",
+    "du morgen kommt"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: dass + du + morgen + kommst. The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: dass + du + morgen + kommst. Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: dass + du + morgen + kommst. Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: dass + du + morgen + kommst. Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: dass + du + morgen + kommst. الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: dass + du + morgen + kommst. ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Wenn ___, rufe ich dich an.",
+   "richtig": "ich Zeit habe",
+   "falsch": [
+    "ich habe Zeit",
+    "habe ich Zeit",
+    "ich Zeit hast"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: wenn + ich + Zeit + habe. The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: wenn + ich + Zeit + habe. Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: wenn + ich + Zeit + habe. Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: wenn + ich + Zeit + habe. Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: wenn + ich + Zeit + habe. الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: wenn + ich + Zeit + habe. ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Ali fährt mit dem Bus, weil ___.",
+   "richtig": "sein Fahrrad kaputt ist",
+   "falsch": [
+    "sein Fahrrad kaputt bist",
+    "ist sein Fahrrad kaputt",
+    "sein Fahrrad kaputt sind"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: weil + sein Fahrrad + kaputt + ist. The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: weil + sein Fahrrad + kaputt + ist. Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: weil + sein Fahrrad + kaputt + ist. Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: weil + sein Fahrrad + kaputt + ist. Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: weil + sein Fahrrad + kaputt + ist. الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: weil + sein Fahrrad + kaputt + ist. ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Wir wissen, dass ___.",
+   "richtig": "ihr in Bonn wohnt",
+   "falsch": [
+    "ihr wohnt in Bonn",
+    "wohnt ihr in Bonn",
+    "ihr in Bonn wohnen"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: dass + ihr + in Bonn + wohnt. The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: dass + ihr + in Bonn + wohnt. Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: dass + ihr + in Bonn + wohnt. Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: dass + ihr + in Bonn + wohnt. Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: dass + ihr + in Bonn + wohnt. الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: dass + ihr + in Bonn + wohnt. ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Wenn ___, trinken wir Tee.",
+   "richtig": "es draußen kalt ist",
+   "falsch": [
+    "es ist draußen kalt",
+    "ist es draußen kalt",
+    "es draußen kalt sind"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: wenn + es + draußen + kalt + ist. The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: wenn + es + draußen + kalt + ist. Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: wenn + es + draußen + kalt + ist. Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: wenn + es + draußen + kalt + ist. Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: wenn + es + draußen + kalt + ist. الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: wenn + es + draußen + kalt + ist. ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  },
+  {
+   "satz": "Sie freut sich, weil ___.",
+   "richtig": "der Kurs Spaß macht",
+   "falsch": [
+    "der Kurs Spaß machst",
+    "macht der Kurs Spaß",
+    "der Kurs Spaß machen"
+   ],
+   "erklaerung": {
+    "en": "Use this word order: weil + der Kurs + Spaß + macht. The other arrangements do not fit this sentence structure.",
+    "tr": "Bu sözcük sırası kullanılır: weil + der Kurs + Spaß + macht. Diğer sıralamalar bu cümle yapısına uymaz.",
+    "sq": "Përdoret kjo renditje fjalësh: weil + der Kurs + Spaß + macht. Renditjet e tjera nuk përshtaten me këtë strukturë fjalie.",
+    "uk": "Уживаємо такий порядок слів: weil + der Kurs + Spaß + macht. Інші варіанти не відповідають структурі цього речення.",
+    "ar": "نستخدم ترتيب الكلمات التالي: weil + der Kurs + Spaß + macht. الترتيبات الأخرى لا تناسب بنية هذه الجملة.",
+    "fa": "از این ترتیب واژه‌ها استفاده می‌کنیم: weil + der Kurs + Spaß + macht. ترتیب‌های دیگر با ساختار این جمله سازگار نیستند."
+   }
+  }
+ ]
+}

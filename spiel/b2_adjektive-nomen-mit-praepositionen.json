@@ -1,0 +1,185 @@
+{
+ "id": "b2-adjektive-nomen-mit-praepositionen",
+ "level": "B2",
+ "titel": "Adjektive und Nomen mit Präpositionen",
+ "regel": {
+  "en": "Some adjectives and nouns require a fixed preposition and case. Learn them as a unit rather than transferring the preposition from your own language: zufrieden mit + Dativ; stolz auf + Akkusativ; Interesse an + Dativ.",
+  "tr": "Bazı sıfatlar ve isimler sabit edat ve hâl gerektirir. Anadildeki edatı aktarmak yerine bunları bir bütün olarak öğrenin: zufrieden mit + Dativ; stolz auf + Akkusativ; Interesse an + Dativ.",
+  "sq": "Disa mbiemra dhe emra kërkojnë një parafjalë dhe rasë të caktuar. Mësojini si njësi, jo duke marrë parafjalën nga gjuha juaj: zufrieden mit + Dativ; stolz auf + Akkusativ; Interesse an + Dativ.",
+  "uk": "Деякі прикметники й іменники потребують сталого прийменника та відмінка. Вивчайте їх разом, не переносячи прийменник із рідної мови: zufrieden mit + Dativ; stolz auf + Akkusativ; Interesse an + Dativ.",
+  "ar": "تتطلب بعض الصفات والأسماء حرف جر وحالة محددين. تعلّمها كوحدة بدل نقل حرف الجر من لغتك: zufrieden mit + Dativ; stolz auf + Akkusativ; Interesse an + Dativ.",
+  "fa": "برخی صفت‌ها واسم‌ها به حرف اضافه وحالت ثابتی نیاز دارند. آن‌ها را یکجا یاد بگیرید واز انتقال حرف اضافهٔ زبان خود پرهیز کنید: zufrieden mit + Dativ; stolz auf + Akkusativ; Interesse an + Dativ."
+ },
+ "fragen": [
+  {
+   "satz": "Ich bin ___ dem Ergebnis zufrieden.",
+   "richtig": "mit",
+   "falsch": [
+    "für",
+    "an",
+    "um"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is zufrieden mit + Dativ. Here it requires mit.",
+    "tr": "Sabit ifade şöyledir: zufrieden mit + Dativ. Burada mit gerekir.",
+    "sq": "Shprehja e qëndrueshme është zufrieden mit + Dativ. Këtu kërkohet mit.",
+    "uk": "Усталений вислів: zufrieden mit + Dativ. Тут потрібне mit.",
+    "ar": "التعبير الثابت هو zufrieden mit + Dativ. هنا يلزم استخدام mit.",
+    "fa": "عبارت ثابت چنین است: zufrieden mit + Dativ. اینجا mit لازم است."
+   }
+  },
+  {
+   "satz": "Mia ist stolz ___ ihre Fortschritte.",
+   "richtig": "auf",
+   "falsch": [
+    "an",
+    "mit",
+    "von"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is stolz auf + Akkusativ. Here it requires auf.",
+    "tr": "Sabit ifade şöyledir: stolz auf + Akkusativ. Burada auf gerekir.",
+    "sq": "Shprehja e qëndrueshme është stolz auf + Akkusativ. Këtu kërkohet auf.",
+    "uk": "Усталений вислів: stolz auf + Akkusativ. Тут потрібне auf.",
+    "ar": "التعبير الثابت هو stolz auf + Akkusativ. هنا يلزم استخدام auf.",
+    "fa": "عبارت ثابت چنین است: stolz auf + Akkusativ. اینجا auf لازم است."
+   }
+  },
+  {
+   "satz": "Wir sind dankbar ___ deine Hilfe.",
+   "richtig": "für",
+   "falsch": [
+    "an",
+    "mit",
+    "von"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is dankbar für + Akkusativ. Here it requires für.",
+    "tr": "Sabit ifade şöyledir: dankbar für + Akkusativ. Burada für gerekir.",
+    "sq": "Shprehja e qëndrueshme është dankbar für + Akkusativ. Këtu kërkohet für.",
+    "uk": "Усталений вислів: dankbar für + Akkusativ. Тут потрібне für.",
+    "ar": "التعبير الثابت هو dankbar für + Akkusativ. هنا يلزم استخدام für.",
+    "fa": "عبارت ثابت چنین است: dankbar für + Akkusativ. اینجا für لازم است."
+   }
+  },
+  {
+   "satz": "Ali ist ___ moderner Kunst interessiert.",
+   "richtig": "an",
+   "falsch": [
+    "für",
+    "über",
+    "um"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is interessiert an + Dativ. Here it requires an.",
+    "tr": "Sabit ifade şöyledir: interessiert an + Dativ. Burada an gerekir.",
+    "sq": "Shprehja e qëndrueshme është interessiert an + Dativ. Këtu kërkohet an.",
+    "uk": "Усталений вислів: interessiert an + Dativ. Тут потрібне an.",
+    "ar": "التعبير الثابت هو interessiert an + Dativ. هنا يلزم استخدام an.",
+    "fa": "عبارت ثابت چنین است: interessiert an + Dativ. اینجا an لازم است."
+   }
+  },
+  {
+   "satz": "Diese Übung ist ___ Anfänger geeignet.",
+   "richtig": "für",
+   "falsch": [
+    "an",
+    "mit",
+    "von"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is geeignet für + Akkusativ. Here it requires für.",
+    "tr": "Sabit ifade şöyledir: geeignet für + Akkusativ. Burada für gerekir.",
+    "sq": "Shprehja e qëndrueshme është geeignet für + Akkusativ. Këtu kërkohet für.",
+    "uk": "Усталений вислів: geeignet für + Akkusativ. Тут потрібне für.",
+    "ar": "التعبير الثابت هو geeignet für + Akkusativ. هنا يلزم استخدام für.",
+    "fa": "عبارت ثابت چنین است: geeignet für + Akkusativ. اینجا für لازم است."
+   }
+  },
+  {
+   "satz": "Ich habe Interesse ___ diesem Kurs.",
+   "richtig": "an",
+   "falsch": [
+    "für",
+    "über",
+    "um"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is Interesse an + Dativ. Here it requires an.",
+    "tr": "Sabit ifade şöyledir: Interesse an + Dativ. Burada an gerekir.",
+    "sq": "Shprehja e qëndrueshme është Interesse an + Dativ. Këtu kërkohet an.",
+    "uk": "Усталений вислів: Interesse an + Dativ. Тут потрібне an.",
+    "ar": "التعبير الثابت هو Interesse an + Dativ. هنا يلزم استخدام an.",
+    "fa": "عبارت ثابت چنین است: Interesse an + Dativ. اینجا an لازم است."
+   }
+  },
+  {
+   "satz": "Wir haben Lust ___ einen Spaziergang.",
+   "richtig": "auf",
+   "falsch": [
+    "an",
+    "mit",
+    "von"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is Lust auf + Akkusativ. Here it requires auf.",
+    "tr": "Sabit ifade şöyledir: Lust auf + Akkusativ. Burada auf gerekir.",
+    "sq": "Shprehja e qëndrueshme është Lust auf + Akkusativ. Këtu kërkohet auf.",
+    "uk": "Усталений вислів: Lust auf + Akkusativ. Тут потрібне auf.",
+    "ar": "التعبير الثابت هو Lust auf + Akkusativ. هنا يلزم استخدام auf.",
+    "fa": "عبارت ثابت چنین است: Lust auf + Akkusativ. اینجا auf لازم است."
+   }
+  },
+  {
+   "satz": "Die Suche ___ dem richtigen Kurs dauert länger.",
+   "richtig": "nach",
+   "falsch": [
+    "für",
+    "um",
+    "durch"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is Suche nach + Dativ. Here it requires nach.",
+    "tr": "Sabit ifade şöyledir: Suche nach + Dativ. Burada nach gerekir.",
+    "sq": "Shprehja e qëndrueshme është Suche nach + Dativ. Këtu kërkohet nach.",
+    "uk": "Усталений вислів: Suche nach + Dativ. Тут потрібне nach.",
+    "ar": "التعبير الثابت هو Suche nach + Dativ. هنا يلزم استخدام nach.",
+    "fa": "عبارت ثابت چنین است: Suche nach + Dativ. اینجا nach لازم است."
+   }
+  },
+  {
+   "satz": "Die Teilnahme ___ dem Kurs ist kostenlos.",
+   "richtig": "an",
+   "falsch": [
+    "für",
+    "über",
+    "um"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is Teilnahme an + Dativ. Here it requires an.",
+    "tr": "Sabit ifade şöyledir: Teilnahme an + Dativ. Burada an gerekir.",
+    "sq": "Shprehja e qëndrueshme është Teilnahme an + Dativ. Këtu kërkohet an.",
+    "uk": "Усталений вислів: Teilnahme an + Dativ. Тут потрібне an.",
+    "ar": "التعبير الثابت هو Teilnahme an + Dativ. هنا يلزم استخدام an.",
+    "fa": "عبارت ثابت چنین است: Teilnahme an + Dativ. اینجا an لازم است."
+   }
+  },
+  {
+   "satz": "Seine Begeisterung ___ die Musik steckt uns an.",
+   "richtig": "für",
+   "falsch": [
+    "an",
+    "mit",
+    "von"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is Begeisterung für + Akkusativ. Here it requires für.",
+    "tr": "Sabit ifade şöyledir: Begeisterung für + Akkusativ. Burada für gerekir.",
+    "sq": "Shprehja e qëndrueshme është Begeisterung für + Akkusativ. Këtu kërkohet für.",
+    "uk": "Усталений вислів: Begeisterung für + Akkusativ. Тут потрібне für.",
+    "ar": "التعبير الثابت هو Begeisterung für + Akkusativ. هنا يلزم استخدام für.",
+    "fa": "عبارت ثابت چنین است: Begeisterung für + Akkusativ. اینجا für لازم است."
+   }
+  }
+ ]
+}

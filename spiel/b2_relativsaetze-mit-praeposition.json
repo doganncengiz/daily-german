@@ -1,0 +1,185 @@
+{
+ "id": "b2-relativsaetze-mit-praeposition",
+ "level": "B2",
+ "titel": "Relativsätze mit Präposition",
+ "regel": {
+  "en": "In a Relativsatz with a preposition, the preposition determines the case. Gender and number still come from the preceding noun, and the preposition stands before the Relativpronomen: die Frau, mit der …; das Thema, für das …; die Leute, mit denen ….",
+  "tr": "Edatlı Relativsatz içinde hâli edat belirler. Cinsiyet ve sayı önceki isimden gelir; edat Relativpronomen önünde durur: die Frau, mit der …; das Thema, für das …; die Leute, mit denen ….",
+  "sq": "Në një Relativsatz me parafjalë, parafjala përcakton rasën. Gjinia dhe numri vijnë nga emri paraprirës; parafjala qëndron para Relativpronomen: die Frau, mit der …; das Thema, für das …; die Leute, mit denen ….",
+  "uk": "У Relativsatz з прийменником відмінок визначає прийменник. Рід і число залежать від попереднього іменника; прийменник стоїть перед Relativpronomen: die Frau, mit der …; das Thema, für das …; die Leute, mit denen ….",
+  "ar": "في Relativsatz مع حرف جر، يحدد حرف الجر الحالة. يظل الجنس والعدد تابعين للاسم السابق، ويأتي حرف الجر قبل Relativpronomen: die Frau, mit der …; das Thema, für das …; die Leute, mit denen ….",
+  "fa": "در Relativsatz دارای حرف اضافه، حرف اضافه حالت را تعیین می‌کند. جنس وشمار از اسم قبلی می‌آید وحرف اضافه پیش از Relativpronomen قرار می‌گیرد: die Frau, mit der …; das Thema, für das …; die Leute, mit denen …."
+ },
+ "fragen": [
+  {
+   "satz": "Das ist die Kollegin, ___ ich oft spreche.",
+   "richtig": "mit der",
+   "falsch": [
+    "mit die",
+    "mit dem",
+    "mit denen"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are mit + Dativ; die Kollegin → mit der. Therefore use mit der.",
+    "tr": "Gereken hâl ve isim biçimi: mit + Dativ; die Kollegin → mit der. Bu yüzden mit der kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë mit + Dativ; die Kollegin → mit der. Prandaj përdoret mit der.",
+    "uk": "Потрібний відмінок і форма іменника: mit + Dativ; die Kollegin → mit der. Тому вживаємо mit der.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما mit + Dativ; die Kollegin → mit der. لذلك نستخدم mit der.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: mit + Dativ; die Kollegin → mit der. بنابراین از mit der استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Hier sind die Freunde, ___ wir verreisen.",
+   "richtig": "mit denen",
+   "falsch": [
+    "mit den",
+    "mit die",
+    "mit der"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are mit + Dativ Plural; Relativpronomen denen. Therefore use mit denen.",
+    "tr": "Gereken hâl ve isim biçimi: mit + Dativ Plural; Relativpronomen denen. Bu yüzden mit denen kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë mit + Dativ Plural; Relativpronomen denen. Prandaj përdoret mit denen.",
+    "uk": "Потрібний відмінок і форма іменника: mit + Dativ Plural; Relativpronomen denen. Тому вживаємо mit denen.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما mit + Dativ Plural; Relativpronomen denen. لذلك نستخدم mit denen.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: mit + Dativ Plural; Relativpronomen denen. بنابراین از mit denen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Das ist das Thema, ___ ich mich interessiere.",
+   "richtig": "für das",
+   "falsch": [
+    "für dem",
+    "für der",
+    "für denen"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are sich interessieren für + Akkusativ; das Thema → für das. Therefore use für das.",
+    "tr": "Gereken hâl ve isim biçimi: sich interessieren für + Akkusativ; das Thema → für das. Bu yüzden für das kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë sich interessieren für + Akkusativ; das Thema → für das. Prandaj përdoret für das.",
+    "uk": "Потрібний відмінок і форма іменника: sich interessieren für + Akkusativ; das Thema → für das. Тому вживаємо für das.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما sich interessieren für + Akkusativ; das Thema → für das. لذلك نستخدم für das.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: sich interessieren für + Akkusativ; das Thema → für das. بنابراین از für das استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich sehe den Bus, ___ wir warten.",
+   "richtig": "auf den",
+   "falsch": [
+    "auf der",
+    "auf das",
+    "auf denen"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are warten auf + Akkusativ; der Bus → auf den. Therefore use auf den.",
+    "tr": "Gereken hâl ve isim biçimi: warten auf + Akkusativ; der Bus → auf den. Bu yüzden auf den kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë warten auf + Akkusativ; der Bus → auf den. Prandaj përdoret auf den.",
+    "uk": "Потрібний відмінок і форма іменника: warten auf + Akkusativ; der Bus → auf den. Тому вживаємо auf den.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما warten auf + Akkusativ; der Bus → auf den. لذلك نستخدم auf den.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: warten auf + Akkusativ; der Bus → auf den. بنابراین از auf den استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Das ist die Reise, ___ Mia träumt.",
+   "richtig": "von der",
+   "falsch": [
+    "von die",
+    "von dem",
+    "von denen"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are träumen von + Dativ; die Reise → von der. Therefore use von der.",
+    "tr": "Gereken hâl ve isim biçimi: träumen von + Dativ; die Reise → von der. Bu yüzden von der kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë träumen von + Dativ; die Reise → von der. Prandaj përdoret von der.",
+    "uk": "Потрібний відмінок і форма іменника: träumen von + Dativ; die Reise → von der. Тому вживаємо von der.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما träumen von + Dativ; die Reise → von der. لذلك نستخدم von der.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: träumen von + Dativ; die Reise → von der. بنابراین از von der استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Hier ist das Programm, ___ wir uns beschäftigen.",
+   "richtig": "mit dem",
+   "falsch": [
+    "mit das",
+    "mit der",
+    "mit denen"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are sich beschäftigen mit + Dativ; das Programm → mit dem. Therefore use mit dem.",
+    "tr": "Gereken hâl ve isim biçimi: sich beschäftigen mit + Dativ; das Programm → mit dem. Bu yüzden mit dem kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë sich beschäftigen mit + Dativ; das Programm → mit dem. Prandaj përdoret mit dem.",
+    "uk": "Потрібний відмінок і форма іменника: sich beschäftigen mit + Dativ; das Programm → mit dem. Тому вживаємо mit dem.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما sich beschäftigen mit + Dativ; das Programm → mit dem. لذلك نستخدم mit dem.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: sich beschäftigen mit + Dativ; das Programm → mit dem. بنابراین از mit dem استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Das ist der Kurs, ___ ich teilnehme.",
+   "richtig": "an dem",
+   "falsch": [
+    "an das",
+    "an der",
+    "an denen"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are teilnehmen an + Dativ; der Kurs → an dem. Therefore use an dem.",
+    "tr": "Gereken hâl ve isim biçimi: teilnehmen an + Dativ; der Kurs → an dem. Bu yüzden an dem kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë teilnehmen an + Dativ; der Kurs → an dem. Prandaj përdoret an dem.",
+    "uk": "Потрібний відмінок і форма іменника: teilnehmen an + Dativ; der Kurs → an dem. Тому вживаємо an dem.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما teilnehmen an + Dativ; der Kurs → an dem. لذلك نستخدم an dem.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: teilnehmen an + Dativ; der Kurs → an dem. بنابراین از an dem استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich kenne die Nachbarin, ___ du dich bedankt hast.",
+   "richtig": "bei der",
+   "falsch": [
+    "bei die",
+    "bei dem",
+    "bei denen"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are sich bedanken bei + Dativ; die Nachbarin → bei der. Therefore use bei der.",
+    "tr": "Gereken hâl ve isim biçimi: sich bedanken bei + Dativ; die Nachbarin → bei der. Bu yüzden bei der kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë sich bedanken bei + Dativ; die Nachbarin → bei der. Prandaj përdoret bei der.",
+    "uk": "Потрібний відмінок і форма іменника: sich bedanken bei + Dativ; die Nachbarin → bei der. Тому вживаємо bei der.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما sich bedanken bei + Dativ; die Nachbarin → bei der. لذلك نستخدم bei der.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: sich bedanken bei + Dativ; die Nachbarin → bei der. بنابراین از bei der استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Das ist das Werkzeug, ___ ich nicht arbeiten kann.",
+   "richtig": "ohne das",
+   "falsch": [
+    "ohne dem",
+    "ohne der",
+    "ohne denen"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are ohne + Akkusativ; das Werkzeug → ohne das. Therefore use ohne das.",
+    "tr": "Gereken hâl ve isim biçimi: ohne + Akkusativ; das Werkzeug → ohne das. Bu yüzden ohne das kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë ohne + Akkusativ; das Werkzeug → ohne das. Prandaj përdoret ohne das.",
+    "uk": "Потрібний відмінок і форма іменника: ohne + Akkusativ; das Werkzeug → ohne das. Тому вживаємо ohne das.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما ohne + Akkusativ; das Werkzeug → ohne das. لذلك نستخدم ohne das.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: ohne + Akkusativ; das Werkzeug → ohne das. بنابراین از ohne das استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Hier sind die Fotos, ___ wir gesprochen haben.",
+   "richtig": "über die",
+   "falsch": [
+    "über das",
+    "über der",
+    "über dem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are sprechen über + Akkusativ; die Fotos → über die. Therefore use über die.",
+    "tr": "Gereken hâl ve isim biçimi: sprechen über + Akkusativ; die Fotos → über die. Bu yüzden über die kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë sprechen über + Akkusativ; die Fotos → über die. Prandaj përdoret über die.",
+    "uk": "Потрібний відмінок і форма іменника: sprechen über + Akkusativ; die Fotos → über die. Тому вживаємо über die.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما sprechen über + Akkusativ; die Fotos → über die. لذلك نستخدم über die.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: sprechen über + Akkusativ; die Fotos → über die. بنابراین از über die استفاده می‌کنیم."
+   }
+  }
+ ]
+}

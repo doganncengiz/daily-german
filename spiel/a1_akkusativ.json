@@ -1,0 +1,185 @@
+{
+ "id": "a1-akkusativ",
+ "level": "A1",
+ "titel": "Akkusativ (den/einen)",
+ "regel": {
+  "en": "The direct object usually takes Akkusativ. With masculine nouns, der becomes den and ein becomes einen; die, das, eine and ein (neuter) stay unchanged.",
+  "tr": "Doğrudan nesne genellikle Akkusativ olur. Eril isimlerde der → den, ein → einen olur; die, das, eine ve nötr ein değişmez.",
+  "sq": "Kundrinori i drejtë zakonisht është në Akkusativ. Me emrat mashkullorë, der bëhet den dhe ein bëhet einen; die, das, eine dhe ein asnjanës nuk ndryshojnë.",
+  "uk": "Прямий додаток зазвичай стоїть у Akkusativ. З іменниками чоловічого роду der стає den, а ein — einen; die, das, eine та ein середнього роду не змінюються.",
+  "ar": "يأتي المفعول به المباشر عادةً في Akkusativ. مع الأسماء المذكرة تصبح der هي den وتصبح ein هي einen؛ أما die وdas وeine وein للمحايد فلا تتغير.",
+  "fa": "مفعول مستقیم معمولاً در Akkusativ می‌آید. برای اسم‌های مذکر، der به den وein به einen تبدیل می‌شود؛ die، das، eine وein خنثی تغییری نمی‌کنند."
+ },
+ "fragen": [
+  {
+   "satz": "Ich kaufe ___ Apfel.",
+   "richtig": "einen",
+   "falsch": [
+    "ein",
+    "einem",
+    "eine"
+   ],
+   "erklaerung": {
+    "en": "der Apfel is masculine and is the direct object here (Akkusativ): einen Apfel.",
+    "tr": "der Apfel eril bir isimdir ve burada Akkusativ nesnesidir: einen Apfel.",
+    "sq": "der Apfel është emër i gjinisë mashkullore dhe këtu është kundrinor në Akkusativ: einen Apfel.",
+    "uk": "der Apfel — іменник чоловічого роду; тут він є прямим додатком у Akkusativ: einen Apfel.",
+    "ar": "der Apfel اسم مذكر، وهو هنا مفعول به في Akkusativ: einen Apfel.",
+    "fa": "der Apfel اسمی مذکر است و اینجا مفعول مستقیم در Akkusativ است: einen Apfel."
+   }
+  },
+  {
+   "satz": "Mia sucht ___ Schlüssel.",
+   "richtig": "den",
+   "falsch": [
+    "der",
+    "dem",
+    "das"
+   ],
+   "erklaerung": {
+    "en": "der Schlüssel is masculine and is the direct object here (Akkusativ): den Schlüssel.",
+    "tr": "der Schlüssel eril bir isimdir ve burada Akkusativ nesnesidir: den Schlüssel.",
+    "sq": "der Schlüssel është emër i gjinisë mashkullore dhe këtu është kundrinor në Akkusativ: den Schlüssel.",
+    "uk": "der Schlüssel — іменник чоловічого роду; тут він є прямим додатком у Akkusativ: den Schlüssel.",
+    "ar": "der Schlüssel اسم مذكر، وهو هنا مفعول به في Akkusativ: den Schlüssel.",
+    "fa": "der Schlüssel اسمی مذکر است و اینجا مفعول مستقیم در Akkusativ است: den Schlüssel."
+   }
+  },
+  {
+   "satz": "Wir brauchen ___ Tisch.",
+   "richtig": "einen",
+   "falsch": [
+    "ein",
+    "einem",
+    "einer"
+   ],
+   "erklaerung": {
+    "en": "der Tisch is masculine and is the direct object here (Akkusativ): einen Tisch.",
+    "tr": "der Tisch eril bir isimdir ve burada Akkusativ nesnesidir: einen Tisch.",
+    "sq": "der Tisch është emër i gjinisë mashkullore dhe këtu është kundrinor në Akkusativ: einen Tisch.",
+    "uk": "der Tisch — іменник чоловічого роду; тут він є прямим додатком у Akkusativ: einen Tisch.",
+    "ar": "der Tisch اسم مذكر، وهو هنا مفعول به في Akkusativ: einen Tisch.",
+    "fa": "der Tisch اسمی مذکر است و اینجا مفعول مستقیم در Akkusativ است: einen Tisch."
+   }
+  },
+  {
+   "satz": "Ali öffnet ___ Tür.",
+   "richtig": "die",
+   "falsch": [
+    "der",
+    "den",
+    "das"
+   ],
+   "erklaerung": {
+    "en": "die Tür is feminine and is the direct object here (Akkusativ): die Tür.",
+    "tr": "die Tür dişil bir isimdir ve burada Akkusativ nesnesidir: die Tür.",
+    "sq": "die Tür është emër i gjinisë femërore dhe këtu është kundrinor në Akkusativ: die Tür.",
+    "uk": "die Tür — іменник жіночого роду; тут він є прямим додатком у Akkusativ: die Tür.",
+    "ar": "die Tür اسم مؤنث، وهو هنا مفعول به في Akkusativ: die Tür.",
+    "fa": "die Tür اسمی مؤنث است و اینجا مفعول مستقیم در Akkusativ است: die Tür."
+   }
+  },
+  {
+   "satz": "Ich lese ___ Buch.",
+   "richtig": "das",
+   "falsch": [
+    "der",
+    "dem",
+    "den"
+   ],
+   "erklaerung": {
+    "en": "das Buch is neuter and is the direct object here (Akkusativ): das Buch.",
+    "tr": "das Buch nötr bir isimdir ve burada Akkusativ nesnesidir: das Buch.",
+    "sq": "das Buch është emër i gjinisë asnjanëse dhe këtu është kundrinor në Akkusativ: das Buch.",
+    "uk": "das Buch — іменник середнього роду; тут він є прямим додатком у Akkusativ: das Buch.",
+    "ar": "das Buch اسم محايد، وهو هنا مفعول به في Akkusativ: das Buch.",
+    "fa": "das Buch اسمی خنثی است و اینجا مفعول مستقیم در Akkusativ است: das Buch."
+   }
+  },
+  {
+   "satz": "Du trinkst ___ Kaffee.",
+   "richtig": "einen",
+   "falsch": [
+    "ein",
+    "einem",
+    "eine"
+   ],
+   "erklaerung": {
+    "en": "der Kaffee is masculine and is the direct object here (Akkusativ): einen Kaffee.",
+    "tr": "der Kaffee eril bir isimdir ve burada Akkusativ nesnesidir: einen Kaffee.",
+    "sq": "der Kaffee është emër i gjinisë mashkullore dhe këtu është kundrinor në Akkusativ: einen Kaffee.",
+    "uk": "der Kaffee — іменник чоловічого роду; тут він є прямим додатком у Akkusativ: einen Kaffee.",
+    "ar": "der Kaffee اسم مذكر، وهو هنا مفعول به في Akkusativ: einen Kaffee.",
+    "fa": "der Kaffee اسمی مذکر است و اینجا مفعول مستقیم در Akkusativ است: einen Kaffee."
+   }
+  },
+  {
+   "satz": "Sara nimmt ___ Bus.",
+   "richtig": "den",
+   "falsch": [
+    "der",
+    "dem",
+    "die"
+   ],
+   "erklaerung": {
+    "en": "der Bus is masculine and is the direct object here (Akkusativ): den Bus.",
+    "tr": "der Bus eril bir isimdir ve burada Akkusativ nesnesidir: den Bus.",
+    "sq": "der Bus është emër i gjinisë mashkullore dhe këtu është kundrinor në Akkusativ: den Bus.",
+    "uk": "der Bus — іменник чоловічого роду; тут він є прямим додатком у Akkusativ: den Bus.",
+    "ar": "der Bus اسم مذكر، وهو هنا مفعول به في Akkusativ: den Bus.",
+    "fa": "der Bus اسمی مذکر است و اینجا مفعول مستقیم در Akkusativ است: den Bus."
+   }
+  },
+  {
+   "satz": "Wir kaufen ___ Lampe.",
+   "richtig": "eine",
+   "falsch": [
+    "einen",
+    "einer",
+    "ein"
+   ],
+   "erklaerung": {
+    "en": "die Lampe is feminine and is the direct object here (Akkusativ): eine Lampe.",
+    "tr": "die Lampe dişil bir isimdir ve burada Akkusativ nesnesidir: eine Lampe.",
+    "sq": "die Lampe është emër i gjinisë femërore dhe këtu është kundrinor në Akkusativ: eine Lampe.",
+    "uk": "die Lampe — іменник жіночого роду; тут він є прямим додатком у Akkusativ: eine Lampe.",
+    "ar": "die Lampe اسم مؤنث، وهو هنا مفعول به في Akkusativ: eine Lampe.",
+    "fa": "die Lampe اسمی مؤنث است و اینجا مفعول مستقیم در Akkusativ است: eine Lampe."
+   }
+  },
+  {
+   "satz": "Er isst ___ Brot.",
+   "richtig": "ein",
+   "falsch": [
+    "einen",
+    "einem",
+    "eine"
+   ],
+   "erklaerung": {
+    "en": "das Brot is neuter and is the direct object here (Akkusativ): ein Brot.",
+    "tr": "das Brot nötr bir isimdir ve burada Akkusativ nesnesidir: ein Brot.",
+    "sq": "das Brot është emër i gjinisë asnjanëse dhe këtu është kundrinor në Akkusativ: ein Brot.",
+    "uk": "das Brot — іменник середнього роду; тут він є прямим додатком у Akkusativ: ein Brot.",
+    "ar": "das Brot اسم محايد، وهو هنا مفعول به في Akkusativ: ein Brot.",
+    "fa": "das Brot اسمی خنثی است و اینجا مفعول مستقیم در Akkusativ است: ein Brot."
+   }
+  },
+  {
+   "satz": "Ihr seht ___ Hund.",
+   "richtig": "den",
+   "falsch": [
+    "der",
+    "dem",
+    "das"
+   ],
+   "erklaerung": {
+    "en": "der Hund is masculine and is the direct object here (Akkusativ): den Hund.",
+    "tr": "der Hund eril bir isimdir ve burada Akkusativ nesnesidir: den Hund.",
+    "sq": "der Hund është emër i gjinisë mashkullore dhe këtu është kundrinor në Akkusativ: den Hund.",
+    "uk": "der Hund — іменник чоловічого роду; тут він є прямим додатком у Akkusativ: den Hund.",
+    "ar": "der Hund اسم مذكر، وهو هنا مفعول به في Akkusativ: den Hund.",
+    "fa": "der Hund اسمی مذکر است و اینجا مفعول مستقیم در Akkusativ است: den Hund."
+   }
+  }
+ ]
+}

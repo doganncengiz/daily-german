@@ -1,0 +1,185 @@
+{
+ "id": "a2-perfekt-haben-oder-sein",
+ "level": "A2",
+ "titel": "Perfekt mit haben oder sein",
+ "regel": {
+  "en": "Perfekt uses haben/sein im Präsens + Partizip II. Most verbs take haben; intransitive changes of place or state usually take sein.",
+  "tr": "Perfekt yapısı haben/sein im Präsens + Partizip II biçimindedir. Çoğu fiil haben alır; nesnesiz yer veya durum değişimleri genellikle sein alır.",
+  "sq": "Perfekt formohet me haben/sein im Präsens + Partizip II. Shumica e foljeve marrin haben; ndryshimet jokalimtare të vendit ose gjendjes zakonisht marrin sein.",
+  "uk": "Perfekt утворюється за моделлю haben/sein im Präsens + Partizip II. Більшість дієслів мають haben; неперехідна зміна місця або стану зазвичай має sein.",
+  "ar": "يتكون Perfekt من haben/sein im Präsens + Partizip II. تأخذ معظم الأفعال haben؛ وأفعال تغير المكان أو الحالة دون مفعول مباشر تأخذ عادةً sein.",
+  "fa": "Perfekt با haben/sein im Präsens + Partizip II ساخته می‌شود. بیشتر فعل‌ها haben می‌گیرند؛ تغییر مکان یا حالت بدون مفعول مستقیم معمولاً با sein می‌آید."
+ },
+ "fragen": [
+  {
+   "satz": "Ich ___ gestern Brot gekauft.",
+   "richtig": "habe",
+   "falsch": [
+    "bin",
+    "hat",
+    "bist"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Perfekt: kaufen + haben; ich habe gekauft. The matching form is habe.",
+    "tr": "Buradaki dilbilgisi yapısı: Perfekt: kaufen + haben; ich habe gekauft. Buna uyan biçim habe olur.",
+    "sq": "Modeli gramatikor këtu është Perfekt: kaufen + haben; ich habe gekauft. Forma që përputhet është habe.",
+    "uk": "Граматична модель тут: Perfekt: kaufen + haben; ich habe gekauft. Відповідна форма — habe.",
+    "ar": "النمط النحوي هنا هو Perfekt: kaufen + haben; ich habe gekauft. الصيغة المناسبة هي habe.",
+    "fa": "الگوی دستوری اینجا چنین است: Perfekt: kaufen + haben; ich habe gekauft. شکل مناسب habe است."
+   }
+  },
+  {
+   "satz": "Du ___ nach Hause gegangen.",
+   "richtig": "bist",
+   "falsch": [
+    "hast",
+    "ist",
+    "seid"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Perfekt: gehen + sein; du bist gegangen. The matching form is bist.",
+    "tr": "Buradaki dilbilgisi yapısı: Perfekt: gehen + sein; du bist gegangen. Buna uyan biçim bist olur.",
+    "sq": "Modeli gramatikor këtu është Perfekt: gehen + sein; du bist gegangen. Forma që përputhet është bist.",
+    "uk": "Граматична модель тут: Perfekt: gehen + sein; du bist gegangen. Відповідна форма — bist.",
+    "ar": "النمط النحوي هنا هو Perfekt: gehen + sein; du bist gegangen. الصيغة المناسبة هي bist.",
+    "fa": "الگوی دستوری اینجا چنین است: Perfekt: gehen + sein; du bist gegangen. شکل مناسب bist است."
+   }
+  },
+  {
+   "satz": "Mia ___ nach Berlin gereist.",
+   "richtig": "ist",
+   "falsch": [
+    "hat",
+    "sind",
+    "bist"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Perfekt: reisen + sein; Mia ist gereist. The matching form is ist.",
+    "tr": "Buradaki dilbilgisi yapısı: Perfekt: reisen + sein; Mia ist gereist. Buna uyan biçim ist olur.",
+    "sq": "Modeli gramatikor këtu është Perfekt: reisen + sein; Mia ist gereist. Forma që përputhet është ist.",
+    "uk": "Граматична модель тут: Perfekt: reisen + sein; Mia ist gereist. Відповідна форма — ist.",
+    "ar": "النمط النحوي هنا هو Perfekt: reisen + sein; Mia ist gereist. الصيغة المناسبة هي ist.",
+    "fa": "الگوی دستوری اینجا چنین است: Perfekt: reisen + sein; Mia ist gereist. شکل مناسب ist است."
+   }
+  },
+  {
+   "satz": "Wir ___ zusammen gekocht.",
+   "richtig": "haben",
+   "falsch": [
+    "sind",
+    "hat",
+    "seid"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Perfekt: kochen + haben; wir haben gekocht. The matching form is haben.",
+    "tr": "Buradaki dilbilgisi yapısı: Perfekt: kochen + haben; wir haben gekocht. Buna uyan biçim haben olur.",
+    "sq": "Modeli gramatikor këtu është Perfekt: kochen + haben; wir haben gekocht. Forma që përputhet është haben.",
+    "uk": "Граматична модель тут: Perfekt: kochen + haben; wir haben gekocht. Відповідна форма — haben.",
+    "ar": "النمط النحوي هنا هو Perfekt: kochen + haben; wir haben gekocht. الصيغة المناسبة هي haben.",
+    "fa": "الگوی دستوری اینجا چنین است: Perfekt: kochen + haben; wir haben gekocht. شکل مناسب haben است."
+   }
+  },
+  {
+   "satz": "Ihr ___ früh aufgestanden.",
+   "richtig": "seid",
+   "falsch": [
+    "habt",
+    "sind",
+    "bist"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Perfekt: aufstehen + sein; ihr seid aufgestanden. The matching form is seid.",
+    "tr": "Buradaki dilbilgisi yapısı: Perfekt: aufstehen + sein; ihr seid aufgestanden. Buna uyan biçim seid olur.",
+    "sq": "Modeli gramatikor këtu është Perfekt: aufstehen + sein; ihr seid aufgestanden. Forma që përputhet është seid.",
+    "uk": "Граматична модель тут: Perfekt: aufstehen + sein; ihr seid aufgestanden. Відповідна форма — seid.",
+    "ar": "النمط النحوي هنا هو Perfekt: aufstehen + sein; ihr seid aufgestanden. الصيغة المناسبة هي seid.",
+    "fa": "الگوی دستوری اینجا چنین است: Perfekt: aufstehen + sein; ihr seid aufgestanden. شکل مناسب seid است."
+   }
+  },
+  {
+   "satz": "Die Kinder ___ im Garten gespielt.",
+   "richtig": "haben",
+   "falsch": [
+    "sind",
+    "hat",
+    "habt"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Perfekt: spielen + haben; die Kinder haben gespielt. The matching form is haben.",
+    "tr": "Buradaki dilbilgisi yapısı: Perfekt: spielen + haben; die Kinder haben gespielt. Buna uyan biçim haben olur.",
+    "sq": "Modeli gramatikor këtu është Perfekt: spielen + haben; die Kinder haben gespielt. Forma që përputhet është haben.",
+    "uk": "Граматична модель тут: Perfekt: spielen + haben; die Kinder haben gespielt. Відповідна форма — haben.",
+    "ar": "النمط النحوي هنا هو Perfekt: spielen + haben; die Kinder haben gespielt. الصيغة المناسبة هي haben.",
+    "fa": "الگوی دستوری اینجا چنین است: Perfekt: spielen + haben; die Kinder haben gespielt. شکل مناسب haben است."
+   }
+  },
+  {
+   "satz": "Ich ___ zu Hause geblieben.",
+   "richtig": "bin",
+   "falsch": [
+    "habe",
+    "ist",
+    "bist"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Perfekt: bleiben + sein; ich bin geblieben. The matching form is bin.",
+    "tr": "Buradaki dilbilgisi yapısı: Perfekt: bleiben + sein; ich bin geblieben. Buna uyan biçim bin olur.",
+    "sq": "Modeli gramatikor këtu është Perfekt: bleiben + sein; ich bin geblieben. Forma që përputhet është bin.",
+    "uk": "Граматична модель тут: Perfekt: bleiben + sein; ich bin geblieben. Відповідна форма — bin.",
+    "ar": "النمط النحوي هنا هو Perfekt: bleiben + sein; ich bin geblieben. الصيغة المناسبة هي bin.",
+    "fa": "الگوی دستوری اینجا چنین است: Perfekt: bleiben + sein; ich bin geblieben. شکل مناسب bin است."
+   }
+  },
+  {
+   "satz": "Du ___ den Film gesehen.",
+   "richtig": "hast",
+   "falsch": [
+    "bist",
+    "hat",
+    "haben"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Perfekt: sehen + haben; du hast gesehen. The matching form is hast.",
+    "tr": "Buradaki dilbilgisi yapısı: Perfekt: sehen + haben; du hast gesehen. Buna uyan biçim hast olur.",
+    "sq": "Modeli gramatikor këtu është Perfekt: sehen + haben; du hast gesehen. Forma që përputhet është hast.",
+    "uk": "Граматична модель тут: Perfekt: sehen + haben; du hast gesehen. Відповідна форма — hast.",
+    "ar": "النمط النحوي هنا هو Perfekt: sehen + haben; du hast gesehen. الصيغة المناسبة هي hast.",
+    "fa": "الگوی دستوری اینجا چنین است: Perfekt: sehen + haben; du hast gesehen. شکل مناسب hast است."
+   }
+  },
+  {
+   "satz": "Der Bus ___ pünktlich angekommen.",
+   "richtig": "ist",
+   "falsch": [
+    "hat",
+    "sind",
+    "seid"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Perfekt: ankommen + sein; der Bus ist angekommen. The matching form is ist.",
+    "tr": "Buradaki dilbilgisi yapısı: Perfekt: ankommen + sein; der Bus ist angekommen. Buna uyan biçim ist olur.",
+    "sq": "Modeli gramatikor këtu është Perfekt: ankommen + sein; der Bus ist angekommen. Forma që përputhet është ist.",
+    "uk": "Граматична модель тут: Perfekt: ankommen + sein; der Bus ist angekommen. Відповідна форма — ist.",
+    "ar": "النمط النحوي هنا هو Perfekt: ankommen + sein; der Bus ist angekommen. الصيغة المناسبة هي ist.",
+    "fa": "الگوی دستوری اینجا چنین است: Perfekt: ankommen + sein; der Bus ist angekommen. شکل مناسب ist است."
+   }
+  },
+  {
+   "satz": "Ihr ___ die Küche geputzt.",
+   "richtig": "habt",
+   "falsch": [
+    "seid",
+    "hat",
+    "haben"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Perfekt: putzen + haben; ihr habt geputzt. The matching form is habt.",
+    "tr": "Buradaki dilbilgisi yapısı: Perfekt: putzen + haben; ihr habt geputzt. Buna uyan biçim habt olur.",
+    "sq": "Modeli gramatikor këtu është Perfekt: putzen + haben; ihr habt geputzt. Forma që përputhet është habt.",
+    "uk": "Граматична модель тут: Perfekt: putzen + haben; ihr habt geputzt. Відповідна форма — habt.",
+    "ar": "النمط النحوي هنا هو Perfekt: putzen + haben; ihr habt geputzt. الصيغة المناسبة هي habt.",
+    "fa": "الگوی دستوری اینجا چنین است: Perfekt: putzen + haben; ihr habt geputzt. شکل مناسب habt است."
+   }
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "id": "a1-zeitangaben",
+ "level": "A1",
+ "titel": "Zeitangaben (am, um, im)",
+ "regel": {
+  "en": "Use am with weekdays and parts of the day, um with clock times, and im with months and seasons. Learn these time expressions as groups: am Montag / um acht Uhr / im Mai.",
+  "tr": "Günler ve günün bölümleriyle am, saatlerle um, aylar ve mevsimlerle im kullanılır. Bu zaman ifadelerini grup olarak öğrenin: am Montag / um acht Uhr / im Mai.",
+  "sq": "Përdorni am me ditët e javës dhe pjesët e ditës, um me orën dhe im me muajt e stinët. Mësojini këto shprehje kohore si grupe: am Montag / um acht Uhr / im Mai.",
+  "uk": "З днями тижня й частинами дня вживайте am, з годинами — um, з місяцями й порами року — im. Вивчайте ці часові вислови разом: am Montag / um acht Uhr / im Mai.",
+  "ar": "نستخدم am مع أيام الأسبوع وأجزاء اليوم، وum مع الساعة، وim مع الأشهر والفصول. تعلّم هذه التعبيرات الزمنية كوحدات: am Montag / um acht Uhr / im Mai.",
+  "fa": "با روزهای هفته وبخش‌های روز am، با ساعت um وبا ماه‌ها وفصل‌ها im می‌آید. این عبارت‌های زمانی را یکجا یاد بگیرید: am Montag / um acht Uhr / im Mai."
+ },
+ "fragen": [
+  {
+   "satz": "Der Kurs beginnt ___ Montag.",
+   "richtig": "am",
+   "falsch": [
+    "im",
+    "um",
+    "ins"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is am + Montag. Here it requires am.",
+    "tr": "Sabit ifade şöyledir: am + Montag. Burada am gerekir.",
+    "sq": "Shprehja e qëndrueshme është am + Montag. Këtu kërkohet am.",
+    "uk": "Усталений вислів: am + Montag. Тут потрібне am.",
+    "ar": "التعبير الثابت هو am + Montag. هنا يلزم استخدام am.",
+    "fa": "عبارت ثابت چنین است: am + Montag. اینجا am لازم است."
+   }
+  },
+  {
+   "satz": "Wir treffen uns ___ acht Uhr.",
+   "richtig": "um",
+   "falsch": [
+    "am",
+    "im",
+    "ins"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is um + acht Uhr. Here it requires um.",
+    "tr": "Sabit ifade şöyledir: um + acht Uhr. Burada um gerekir.",
+    "sq": "Shprehja e qëndrueshme është um + acht Uhr. Këtu kërkohet um.",
+    "uk": "Усталений вислів: um + acht Uhr. Тут потрібне um.",
+    "ar": "التعبير الثابت هو um + acht Uhr. هنا يلزم استخدام um.",
+    "fa": "عبارت ثابت چنین است: um + acht Uhr. اینجا um لازم است."
+   }
+  },
+  {
+   "satz": "Ich habe ___ Mai Geburtstag.",
+   "richtig": "im",
+   "falsch": [
+    "am",
+    "um",
+    "ins"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is im + Mai. Here it requires im.",
+    "tr": "Sabit ifade şöyledir: im + Mai. Burada im gerekir.",
+    "sq": "Shprehja e qëndrueshme është im + Mai. Këtu kërkohet im.",
+    "uk": "Усталений вислів: im + Mai. Тут потрібне im.",
+    "ar": "التعبير الثابت هو im + Mai. هنا يلزم استخدام im.",
+    "fa": "عبارت ثابت چنین است: im + Mai. اینجا im لازم است."
+   }
+  },
+  {
+   "satz": "___ Sommer schwimmen wir oft.",
+   "richtig": "Im",
+   "falsch": [
+    "Am",
+    "Um",
+    "Ins"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is im + Sommer. Here it requires Im.",
+    "tr": "Sabit ifade şöyledir: im + Sommer. Burada Im gerekir.",
+    "sq": "Shprehja e qëndrueshme është im + Sommer. Këtu kërkohet Im.",
+    "uk": "Усталений вислів: im + Sommer. Тут потрібне Im.",
+    "ar": "التعبير الثابت هو im + Sommer. هنا يلزم استخدام Im.",
+    "fa": "عبارت ثابت چنین است: im + Sommer. اینجا Im لازم است."
+   }
+  },
+  {
+   "satz": "___ Abend lese ich.",
+   "richtig": "Am",
+   "falsch": [
+    "Im",
+    "Um",
+    "Ins"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is am + Abend. Here it requires Am.",
+    "tr": "Sabit ifade şöyledir: am + Abend. Burada Am gerekir.",
+    "sq": "Shprehja e qëndrueshme është am + Abend. Këtu kërkohet Am.",
+    "uk": "Усталений вислів: am + Abend. Тут потрібне Am.",
+    "ar": "التعبير الثابت هو am + Abend. هنا يلزم استخدام Am.",
+    "fa": "عبارت ثابت چنین است: am + Abend. اینجا Am لازم است."
+   }
+  },
+  {
+   "satz": "Der Bus fährt ___ halb neun.",
+   "richtig": "um",
+   "falsch": [
+    "am",
+    "im",
+    "ins"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is um + halb neun. Here it requires um.",
+    "tr": "Sabit ifade şöyledir: um + halb neun. Burada um gerekir.",
+    "sq": "Shprehja e qëndrueshme është um + halb neun. Këtu kërkohet um.",
+    "uk": "Усталений вислів: um + halb neun. Тут потрібне um.",
+    "ar": "التعبير الثابت هو um + halb neun. هنا يلزم استخدام um.",
+    "fa": "عبارت ثابت چنین است: um + halb neun. اینجا um لازم است."
+   }
+  },
+  {
+   "satz": "___ Freitag arbeite ich zu Hause.",
+   "richtig": "Am",
+   "falsch": [
+    "Im",
+    "Um",
+    "Ins"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is am + Freitag. Here it requires Am.",
+    "tr": "Sabit ifade şöyledir: am + Freitag. Burada Am gerekir.",
+    "sq": "Shprehja e qëndrueshme është am + Freitag. Këtu kërkohet Am.",
+    "uk": "Усталений вислів: am + Freitag. Тут потрібне Am.",
+    "ar": "التعبير الثابت هو am + Freitag. هنا يلزم استخدام Am.",
+    "fa": "عبارت ثابت چنین است: am + Freitag. اینجا Am لازم است."
+   }
+  },
+  {
+   "satz": "___ Winter trinke ich viel Tee.",
+   "richtig": "Im",
+   "falsch": [
+    "Am",
+    "Um",
+    "Ins"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is im + Winter. Here it requires Im.",
+    "tr": "Sabit ifade şöyledir: im + Winter. Burada Im gerekir.",
+    "sq": "Shprehja e qëndrueshme është im + Winter. Këtu kërkohet Im.",
+    "uk": "Усталений вислів: im + Winter. Тут потрібне Im.",
+    "ar": "التعبير الثابت هو im + Winter. هنا يلزم استخدام Im.",
+    "fa": "عبارت ثابت چنین است: im + Winter. اینجا Im لازم است."
+   }
+  },
+  {
+   "satz": "Der Film beginnt ___ zwanzig Uhr.",
+   "richtig": "um",
+   "falsch": [
+    "am",
+    "im",
+    "ins"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is um + zwanzig Uhr. Here it requires um.",
+    "tr": "Sabit ifade şöyledir: um + zwanzig Uhr. Burada um gerekir.",
+    "sq": "Shprehja e qëndrueshme është um + zwanzig Uhr. Këtu kërkohet um.",
+    "uk": "Усталений вислів: um + zwanzig Uhr. Тут потрібне um.",
+    "ar": "التعبير الثابت هو um + zwanzig Uhr. هنا يلزم استخدام um.",
+    "fa": "عبارت ثابت چنین است: um + zwanzig Uhr. اینجا um لازم است."
+   }
+  },
+  {
+   "satz": "___ Morgen frühstücken wir zusammen.",
+   "richtig": "Am",
+   "falsch": [
+    "Im",
+    "Um",
+    "Ins"
+   ],
+   "erklaerung": {
+    "en": "The fixed expression is am + Morgen. Here it requires Am.",
+    "tr": "Sabit ifade şöyledir: am + Morgen. Burada Am gerekir.",
+    "sq": "Shprehja e qëndrueshme është am + Morgen. Këtu kërkohet Am.",
+    "uk": "Усталений вислів: am + Morgen. Тут потрібне Am.",
+    "ar": "التعبير الثابت هو am + Morgen. هنا يلزم استخدام Am.",
+    "fa": "عبارت ثابت چنین است: am + Morgen. اینجا Am لازم است."
+   }
+  }
+ ]
+}

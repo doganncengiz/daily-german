@@ -1,0 +1,185 @@
+{
+ "id": "a2-personalpronomen-im-dativ",
+ "level": "A2",
+ "titel": "Personalpronomen im Dativ",
+ "regel": {
+  "en": "Verbs such as helfen, danken and gefallen require Dativ. Replace a noun or person with the matching Dativ pronoun: ich → mir; du → dir; er → ihm; sie → ihr; wir → uns; ihr → euch; sie → ihnen; Sie → Ihnen.",
+  "tr": "helfen, danken ve gefallen gibi fiiller Dativ gerektirir. İsim veya kişinin yerine uygun Dativ zamirini kullanın: ich → mir; du → dir; er → ihm; sie → ihr; wir → uns; ihr → euch; sie → ihnen; Sie → Ihnen.",
+  "sq": "Folje si helfen, danken dhe gefallen kërkojnë Dativ. Zëvendësoni emrin ose personin me përemrin e duhur në Dativ: ich → mir; du → dir; er → ihm; sie → ihr; wir → uns; ihr → euch; sie → ihnen; Sie → Ihnen.",
+  "uk": "Дієслова helfen, danken і gefallen вимагають Dativ. Замініть іменник або особу відповідним займенником Dativ: ich → mir; du → dir; er → ihm; sie → ihr; wir → uns; ihr → euch; sie → ihnen; Sie → Ihnen.",
+  "ar": "تتطلب أفعال مثل helfen وdanken وgefallen حالة Dativ. استبدل الاسم أو الشخص بالضمير المناسب في Dativ: ich → mir; du → dir; er → ihm; sie → ihr; wir → uns; ihr → euch; sie → ihnen; Sie → Ihnen.",
+  "fa": "فعل‌هایی مانند helfen، danken وgefallen به Dativ نیاز دارند. اسم یا شخص را با ضمیر مناسب Dativ جایگزین کنید: ich → mir; du → dir; er → ihm; sie → ihr; wir → uns; ihr → euch; sie → ihnen; Sie → Ihnen."
+ },
+ "fragen": [
+  {
+   "satz": "Kannst du ___ bitte helfen?",
+   "richtig": "mir",
+   "falsch": [
+    "mich",
+    "ich",
+    "mein"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are helfen + Dativ: ich → mir. Therefore use mir.",
+    "tr": "Gereken hâl ve isim biçimi: helfen + Dativ: ich → mir. Bu yüzden mir kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë helfen + Dativ: ich → mir. Prandaj përdoret mir.",
+    "uk": "Потрібний відмінок і форма іменника: helfen + Dativ: ich → mir. Тому вживаємо mir.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما helfen + Dativ: ich → mir. لذلك نستخدم mir.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: helfen + Dativ: ich → mir. بنابراین از mir استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich danke ___ für deine Hilfe.",
+   "richtig": "dir",
+   "falsch": [
+    "dich",
+    "du",
+    "dein"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are danken + Dativ: du → dir. Therefore use dir.",
+    "tr": "Gereken hâl ve isim biçimi: danken + Dativ: du → dir. Bu yüzden dir kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë danken + Dativ: du → dir. Prandaj përdoret dir.",
+    "uk": "Потрібний відмінок і форма іменника: danken + Dativ: du → dir. Тому вживаємо dir.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما danken + Dativ: du → dir. لذلك نستخدم dir.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: danken + Dativ: du → dir. بنابراین از dir استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ali ist hier. Das Buch gehört ___.",
+   "richtig": "ihm",
+   "falsch": [
+    "ihn",
+    "er",
+    "sein"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are gehören + Dativ: Ali → ihm. Therefore use ihm.",
+    "tr": "Gereken hâl ve isim biçimi: gehören + Dativ: Ali → ihm. Bu yüzden ihm kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë gehören + Dativ: Ali → ihm. Prandaj përdoret ihm.",
+    "uk": "Потрібний відмінок і форма іменника: gehören + Dativ: Ali → ihm. Тому вживаємо ihm.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما gehören + Dativ: Ali → ihm. لذلك نستخدم ihm.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: gehören + Dativ: Ali → ihm. بنابراین از ihm استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Mia freut sich. Der Kuchen schmeckt ___.",
+   "richtig": "ihr",
+   "falsch": [
+    "sie",
+    "ihre",
+    "ihren"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are schmecken + Dativ: Mia → ihr. Therefore use ihr.",
+    "tr": "Gereken hâl ve isim biçimi: schmecken + Dativ: Mia → ihr. Bu yüzden ihr kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë schmecken + Dativ: Mia → ihr. Prandaj përdoret ihr.",
+    "uk": "Потрібний відмінок і форма іменника: schmecken + Dativ: Mia → ihr. Тому вживаємо ihr.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما schmecken + Dativ: Mia → ihr. لذلك نستخدم ihr.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: schmecken + Dativ: Mia → ihr. بنابراین از ihr استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Die Jacke gefällt ___.",
+   "richtig": "uns",
+   "falsch": [
+    "wir",
+    "unser",
+    "unsere"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are gefallen + Dativ: wir → uns. Therefore use uns.",
+    "tr": "Gereken hâl ve isim biçimi: gefallen + Dativ: wir → uns. Bu yüzden uns kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë gefallen + Dativ: wir → uns. Prandaj përdoret uns.",
+    "uk": "Потрібний відмінок і форма іменника: gefallen + Dativ: wir → uns. Тому вживаємо uns.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما gefallen + Dativ: wir → uns. لذلك نستخدم uns.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: gefallen + Dativ: wir → uns. بنابراین از uns استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich gebe ___ den Schlüssel.",
+   "richtig": "euch",
+   "falsch": [
+    "du",
+    "euer",
+    "eure"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are geben: Empfänger im Dativ, ihr → euch. Therefore use euch.",
+    "tr": "Gereken hâl ve isim biçimi: geben: Empfänger im Dativ, ihr → euch. Bu yüzden euch kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë geben: Empfänger im Dativ, ihr → euch. Prandaj përdoret euch.",
+    "uk": "Потрібний відмінок і форма іменника: geben: Empfänger im Dativ, ihr → euch. Тому вживаємо euch.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما geben: Empfänger im Dativ, ihr → euch. لذلك نستخدم euch.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: geben: Empfänger im Dativ, ihr → euch. بنابراین از euch استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Die Gäste warten. Ich bringe ___ Tee.",
+   "richtig": "ihnen",
+   "falsch": [
+    "sie",
+    "ihre",
+    "ihren"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are bringen: Empfänger im Dativ, die Gäste → ihnen. Therefore use ihnen.",
+    "tr": "Gereken hâl ve isim biçimi: bringen: Empfänger im Dativ, die Gäste → ihnen. Bu yüzden ihnen kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë bringen: Empfänger im Dativ, die Gäste → ihnen. Prandaj përdoret ihnen.",
+    "uk": "Потрібний відмінок і форма іменника: bringen: Empfänger im Dativ, die Gäste → ihnen. Тому вживаємо ihnen.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما bringen: Empfänger im Dativ, die Gäste → ihnen. لذلك نستخدم ihnen.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: bringen: Empfänger im Dativ, die Gäste → ihnen. بنابراین از ihnen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Frau Kaya, ich helfe ___ gern.",
+   "richtig": "Ihnen",
+   "falsch": [
+    "Sie",
+    "Ihre",
+    "Ihren"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are helfen + Dativ: Sie → Ihnen. Therefore use Ihnen.",
+    "tr": "Gereken hâl ve isim biçimi: helfen + Dativ: Sie → Ihnen. Bu yüzden Ihnen kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë helfen + Dativ: Sie → Ihnen. Prandaj përdoret Ihnen.",
+    "uk": "Потрібний відмінок і форма іменника: helfen + Dativ: Sie → Ihnen. Тому вживаємо Ihnen.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما helfen + Dativ: Sie → Ihnen. لذلك نستخدم Ihnen.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: helfen + Dativ: Sie → Ihnen. بنابراین از Ihnen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Der Hund folgt ___ nach Hause.",
+   "richtig": "mir",
+   "falsch": [
+    "mich",
+    "ich",
+    "mein"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are folgen + Dativ: ich → mir. Therefore use mir.",
+    "tr": "Gereken hâl ve isim biçimi: folgen + Dativ: ich → mir. Bu yüzden mir kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë folgen + Dativ: ich → mir. Prandaj përdoret mir.",
+    "uk": "Потрібний відмінок і форма іменника: folgen + Dativ: ich → mir. Тому вживаємо mir.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما folgen + Dativ: ich → mir. لذلك نستخدم mir.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: folgen + Dativ: ich → mir. بنابراین از mir استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich höre ___ gut zu.",
+   "richtig": "dir",
+   "falsch": [
+    "dich",
+    "du",
+    "dein"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are zuhören + Dativ: du → dir. Therefore use dir.",
+    "tr": "Gereken hâl ve isim biçimi: zuhören + Dativ: du → dir. Bu yüzden dir kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë zuhören + Dativ: du → dir. Prandaj përdoret dir.",
+    "uk": "Потрібний відмінок і форма іменника: zuhören + Dativ: du → dir. Тому вживаємо dir.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما zuhören + Dativ: du → dir. لذلك نستخدم dir.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: zuhören + Dativ: du → dir. بنابراین از dir استفاده می‌کنیم."
+   }
+  }
+ ]
+}

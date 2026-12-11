@@ -1,0 +1,185 @@
+{
+ "id": "a2-praeteritum",
+ "level": "A2",
+ "titel": "Präteritum (war, hatte, Modalverben)",
+ "regel": {
+  "en": "Präteritum describes the past and is common with sein, haben and Modalverben. The verb still agrees with its subject: sein → war; haben → hatte; können → konnte; müssen → musste.",
+  "tr": "Präteritum geçmişi anlatır; sein, haben ve Modalverben ile sık kullanılır. Fiil yine özneye göre çekimlenir: sein → war; haben → hatte; können → konnte; müssen → musste.",
+  "sq": "Präteritum përshkruan të kaluarën dhe përdoret shpesh me sein, haben dhe Modalverben. Folja përshtatet me kryefjalën: sein → war; haben → hatte; können → konnte; müssen → musste.",
+  "uk": "Präteritum описує минуле й часто вживається із sein, haben та Modalverben. Форма дієслова узгоджується з підметом: sein → war; haben → hatte; können → konnte; müssen → musste.",
+  "ar": "يصف Präteritum الماضي ويشيع مع sein وhaben وModalverben. يظل الفعل متوافقًا مع الفاعل: sein → war; haben → hatte; können → konnte; müssen → musste.",
+  "fa": "Präteritum گذشته را بیان می‌کند وبا sein، haben وModalverben رایج است. فعل همچنان با فاعل هماهنگ می‌شود: sein → war; haben → hatte; können → konnte; müssen → musste."
+ },
+ "fragen": [
+  {
+   "satz": "Ich ___ gestern zu Hause.",
+   "richtig": "war",
+   "falsch": [
+    "warst",
+    "waren",
+    "wart"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: Präteritum: ich + sein → war. Use war, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: Präteritum: ich + sein → war. Başka kişi veya sayı biçimi yerine war kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: Präteritum: ich + sein → war. Përdoret war, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: Präteritum: ich + sein → war. Уживаємо war, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: Präteritum: ich + sein → war. نستخدم war وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: Präteritum: ich + sein → war. از war استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Du ___ am Montag frei.",
+   "richtig": "hattest",
+   "falsch": [
+    "hatte",
+    "hatten",
+    "hattet"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: Präteritum: du + haben → hattest. Use hattest, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: Präteritum: du + haben → hattest. Başka kişi veya sayı biçimi yerine hattest kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: Präteritum: du + haben → hattest. Përdoret hattest, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: Präteritum: du + haben → hattest. Уживаємо hattest, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: Präteritum: du + haben → hattest. نستخدم hattest وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: Präteritum: du + haben → hattest. از hattest استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Wir ___ früher in Bonn.",
+   "richtig": "waren",
+   "falsch": [
+    "war",
+    "warst",
+    "wart"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: Präteritum: wir + sein → waren. Use waren, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: Präteritum: wir + sein → waren. Başka kişi veya sayı biçimi yerine waren kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: Präteritum: wir + sein → waren. Përdoret waren, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: Präteritum: wir + sein → waren. Уживаємо waren, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: Präteritum: wir + sein → waren. نستخدم waren وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: Präteritum: wir + sein → waren. از waren استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Ihr ___ gestern keine Zeit.",
+   "richtig": "hattet",
+   "falsch": [
+    "hatten",
+    "hatte",
+    "hattest"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: Präteritum: ihr + haben → hattet. Use hattet, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: Präteritum: ihr + haben → hattet. Başka kişi veya sayı biçimi yerine hattet kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: Präteritum: ihr + haben → hattet. Përdoret hattet, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: Präteritum: ihr + haben → hattet. Уживаємо hattet, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: Präteritum: ihr + haben → hattet. نستخدم hattet وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: Präteritum: ihr + haben → hattet. از hattet استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Mia ___ als Kind gut schwimmen.",
+   "richtig": "konnte",
+   "falsch": [
+    "konntest",
+    "konnten",
+    "konntet"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: Präteritum: Mia + können → konnte. Use konnte, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: Präteritum: Mia + können → konnte. Başka kişi veya sayı biçimi yerine konnte kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: Präteritum: Mia + können → konnte. Përdoret konnte, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: Präteritum: Mia + können → konnte. Уживаємо konnte, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: Präteritum: Mia + können → konnte. نستخدم konnte وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: Präteritum: Mia + können → konnte. از konnte استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Du ___ gestern lange arbeiten.",
+   "richtig": "musstest",
+   "falsch": [
+    "musste",
+    "mussten",
+    "musstet"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: Präteritum: du + müssen → musstest. Use musstest, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: Präteritum: du + müssen → musstest. Başka kişi veya sayı biçimi yerine musstest kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: Präteritum: du + müssen → musstest. Përdoret musstest, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: Präteritum: du + müssen → musstest. Уживаємо musstest, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: Präteritum: du + müssen → musstest. نستخدم musstest وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: Präteritum: du + müssen → musstest. از musstest استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Wir ___ als Kinder lange aufbleiben.",
+   "richtig": "durften",
+   "falsch": [
+    "durfte",
+    "durftest",
+    "durftet"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: Präteritum: wir + dürfen → durften. Use durften, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: Präteritum: wir + dürfen → durften. Başka kişi veya sayı biçimi yerine durften kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: Präteritum: wir + dürfen → durften. Përdoret durften, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: Präteritum: wir + dürfen → durften. Уживаємо durften, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: Präteritum: wir + dürfen → durften. نستخدم durften وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: Präteritum: wir + dürfen → durften. از durften استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Ihr ___ gestern ins Kino gehen.",
+   "richtig": "wolltet",
+   "falsch": [
+    "wollte",
+    "wollten",
+    "wolltest"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: Präteritum: ihr + wollen → wolltet. Use wolltet, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: Präteritum: ihr + wollen → wolltet. Başka kişi veya sayı biçimi yerine wolltet kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: Präteritum: ihr + wollen → wolltet. Përdoret wolltet, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: Präteritum: ihr + wollen → wolltet. Уживаємо wolltet, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: Präteritum: ihr + wollen → wolltet. نستخدم wolltet وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: Präteritum: ihr + wollen → wolltet. از wolltet استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Ich ___ gestern den Kuchen mitbringen.",
+   "richtig": "sollte",
+   "falsch": [
+    "solltest",
+    "sollten",
+    "solltet"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: Präteritum: ich + sollen → sollte. Use sollte, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: Präteritum: ich + sollen → sollte. Başka kişi veya sayı biçimi yerine sollte kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: Präteritum: ich + sollen → sollte. Përdoret sollte, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: Präteritum: ich + sollen → sollte. Уживаємо sollte, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: Präteritum: ich + sollen → sollte. نستخدم sollte وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: Präteritum: ich + sollen → sollte. از sollte استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Die Kinder ___ früher keinen Spinat.",
+   "richtig": "mochten",
+   "falsch": [
+    "mochte",
+    "mochtest",
+    "mochtet"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: Präteritum: sie (Plural) + mögen → mochten. Use mochten, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: Präteritum: sie (Plural) + mögen → mochten. Başka kişi veya sayı biçimi yerine mochten kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: Präteritum: sie (Plural) + mögen → mochten. Përdoret mochten, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: Präteritum: sie (Plural) + mögen → mochten. Уживаємо mochten, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: Präteritum: sie (Plural) + mögen → mochten. نستخدم mochten وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: Präteritum: sie (Plural) + mögen → mochten. از mochten استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  }
+ ]
+}

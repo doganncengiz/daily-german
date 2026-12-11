@@ -1,0 +1,185 @@
+{
+ "id": "b1-plusquamperfekt",
+ "level": "B1",
+ "titel": "Plusquamperfekt",
+ "regel": {
+  "en": "Plusquamperfekt describes an event before another past event. Use haben or sein in Präteritum with Partizip II: hatte/war + Partizip II.",
+  "tr": "Plusquamperfekt başka bir geçmiş olaydan önceki olayı anlatır. haben veya sein, Präteritum biçiminde Partizip II ile kullanılır: hatte/war + Partizip II.",
+  "sq": "Plusquamperfekt përshkruan një ngjarje para një ngjarjeje tjetër të kaluar. Përdorni haben ose sein në Präteritum me Partizip II: hatte/war + Partizip II.",
+  "uk": "Plusquamperfekt описує подію перед іншою минулою подією. Уживайте haben або sein у Präteritum разом із Partizip II: hatte/war + Partizip II.",
+  "ar": "يصف Plusquamperfekt حدثًا سبق حدثًا آخر في الماضي. نستخدم haben أو sein في Präteritum مع Partizip II: hatte/war + Partizip II.",
+  "fa": "Plusquamperfekt رویدادی پیش از رویداد گذشتهٔ دیگری را بیان می‌کند. haben یا sein در Präteritum با Partizip II می‌آید: hatte/war + Partizip II."
+ },
+ "fragen": [
+  {
+   "satz": "Als Mia kam, ___ ich schon gekocht.",
+   "richtig": "hatte",
+   "falsch": [
+    "war",
+    "hattest",
+    "hattet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Plusquamperfekt: kochen + haben; ich hatte gekocht. The matching form is hatte.",
+    "tr": "Buradaki dilbilgisi yapısı: Plusquamperfekt: kochen + haben; ich hatte gekocht. Buna uyan biçim hatte olur.",
+    "sq": "Modeli gramatikor këtu është Plusquamperfekt: kochen + haben; ich hatte gekocht. Forma që përputhet është hatte.",
+    "uk": "Граматична модель тут: Plusquamperfekt: kochen + haben; ich hatte gekocht. Відповідна форма — hatte.",
+    "ar": "النمط النحوي هنا هو Plusquamperfekt: kochen + haben; ich hatte gekocht. الصيغة المناسبة هي hatte.",
+    "fa": "الگوی دستوری اینجا چنین است: Plusquamperfekt: kochen + haben; ich hatte gekocht. شکل مناسب hatte است."
+   }
+  },
+  {
+   "satz": "Als wir ankamen, ___ der Zug schon abgefahren.",
+   "richtig": "war",
+   "falsch": [
+    "hatte",
+    "warst",
+    "wart"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Plusquamperfekt: abfahren + sein; der Zug war abgefahren. The matching form is war.",
+    "tr": "Buradaki dilbilgisi yapısı: Plusquamperfekt: abfahren + sein; der Zug war abgefahren. Buna uyan biçim war olur.",
+    "sq": "Modeli gramatikor këtu është Plusquamperfekt: abfahren + sein; der Zug war abgefahren. Forma që përputhet është war.",
+    "uk": "Граматична модель тут: Plusquamperfekt: abfahren + sein; der Zug war abgefahren. Відповідна форма — war.",
+    "ar": "النمط النحوي هنا هو Plusquamperfekt: abfahren + sein; der Zug war abgefahren. الصيغة المناسبة هي war.",
+    "fa": "الگوی دستوری اینجا چنین است: Plusquamperfekt: abfahren + sein; der Zug war abgefahren. شکل مناسب war است."
+   }
+  },
+  {
+   "satz": "Du ___ schon gegessen, als ich anrief.",
+   "richtig": "hattest",
+   "falsch": [
+    "warst",
+    "hatten",
+    "hattet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Plusquamperfekt: essen + haben; du hattest gegessen. The matching form is hattest.",
+    "tr": "Buradaki dilbilgisi yapısı: Plusquamperfekt: essen + haben; du hattest gegessen. Buna uyan biçim hattest olur.",
+    "sq": "Modeli gramatikor këtu është Plusquamperfekt: essen + haben; du hattest gegessen. Forma që përputhet është hattest.",
+    "uk": "Граматична модель тут: Plusquamperfekt: essen + haben; du hattest gegessen. Відповідна форма — hattest.",
+    "ar": "النمط النحوي هنا هو Plusquamperfekt: essen + haben; du hattest gegessen. الصيغة المناسبة هي hattest.",
+    "fa": "الگوی دستوری اینجا چنین است: Plusquamperfekt: essen + haben; du hattest gegessen. شکل مناسب hattest است."
+   }
+  },
+  {
+   "satz": "Wir ___ schon nach Hause gegangen, als es regnete.",
+   "richtig": "waren",
+   "falsch": [
+    "hatten",
+    "war",
+    "wart"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Plusquamperfekt: gehen + sein; wir waren gegangen. The matching form is waren.",
+    "tr": "Buradaki dilbilgisi yapısı: Plusquamperfekt: gehen + sein; wir waren gegangen. Buna uyan biçim waren olur.",
+    "sq": "Modeli gramatikor këtu është Plusquamperfekt: gehen + sein; wir waren gegangen. Forma që përputhet është waren.",
+    "uk": "Граматична модель тут: Plusquamperfekt: gehen + sein; wir waren gegangen. Відповідна форма — waren.",
+    "ar": "النمط النحوي هنا هو Plusquamperfekt: gehen + sein; wir waren gegangen. الصيغة المناسبة هي waren.",
+    "fa": "الگوی دستوری اینجا چنین است: Plusquamperfekt: gehen + sein; wir waren gegangen. شکل مناسب waren است."
+   }
+  },
+  {
+   "satz": "Ihr ___ das Buch schon gelesen, als der Kurs begann.",
+   "richtig": "hattet",
+   "falsch": [
+    "wart",
+    "hatte",
+    "hattest"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Plusquamperfekt: lesen + haben; ihr hattet gelesen. The matching form is hattet.",
+    "tr": "Buradaki dilbilgisi yapısı: Plusquamperfekt: lesen + haben; ihr hattet gelesen. Buna uyan biçim hattet olur.",
+    "sq": "Modeli gramatikor këtu është Plusquamperfekt: lesen + haben; ihr hattet gelesen. Forma që përputhet është hattet.",
+    "uk": "Граматична модель тут: Plusquamperfekt: lesen + haben; ihr hattet gelesen. Відповідна форма — hattet.",
+    "ar": "النمط النحوي هنا هو Plusquamperfekt: lesen + haben; ihr hattet gelesen. الصيغة المناسبة هي hattet.",
+    "fa": "الگوی دستوری اینجا چنین است: Plusquamperfekt: lesen + haben; ihr hattet gelesen. شکل مناسب hattet است."
+   }
+  },
+  {
+   "satz": "Die Gäste ___ schon angekommen, als das Essen fertig war.",
+   "richtig": "waren",
+   "falsch": [
+    "hatten",
+    "war",
+    "warst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Plusquamperfekt: ankommen + sein; die Gäste waren angekommen. The matching form is waren.",
+    "tr": "Buradaki dilbilgisi yapısı: Plusquamperfekt: ankommen + sein; die Gäste waren angekommen. Buna uyan biçim waren olur.",
+    "sq": "Modeli gramatikor këtu është Plusquamperfekt: ankommen + sein; die Gäste waren angekommen. Forma që përputhet është waren.",
+    "uk": "Граматична модель тут: Plusquamperfekt: ankommen + sein; die Gäste waren angekommen. Відповідна форма — waren.",
+    "ar": "النمط النحوي هنا هو Plusquamperfekt: ankommen + sein; die Gäste waren angekommen. الصيغة المناسبة هي waren.",
+    "fa": "الگوی دستوری اینجا چنین است: Plusquamperfekt: ankommen + sein; die Gäste waren angekommen. شکل مناسب waren است."
+   }
+  },
+  {
+   "satz": "Mia ___ die Karten gekauft, bevor wir ins Kino gingen.",
+   "richtig": "hatte",
+   "falsch": [
+    "war",
+    "hatten",
+    "hattet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Plusquamperfekt: kaufen + haben; Mia hatte gekauft. The matching form is hatte.",
+    "tr": "Buradaki dilbilgisi yapısı: Plusquamperfekt: kaufen + haben; Mia hatte gekauft. Buna uyan biçim hatte olur.",
+    "sq": "Modeli gramatikor këtu është Plusquamperfekt: kaufen + haben; Mia hatte gekauft. Forma që përputhet është hatte.",
+    "uk": "Граматична модель тут: Plusquamperfekt: kaufen + haben; Mia hatte gekauft. Відповідна форма — hatte.",
+    "ar": "النمط النحوي هنا هو Plusquamperfekt: kaufen + haben; Mia hatte gekauft. الصيغة المناسبة هي hatte.",
+    "fa": "الگوی دستوری اینجا چنین است: Plusquamperfekt: kaufen + haben; Mia hatte gekauft. شکل مناسب hatte است."
+   }
+  },
+  {
+   "satz": "Du ___ schon aufgestanden, als der Wecker klingelte.",
+   "richtig": "warst",
+   "falsch": [
+    "hattest",
+    "waren",
+    "wart"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Plusquamperfekt: aufstehen + sein; du warst aufgestanden. The matching form is warst.",
+    "tr": "Buradaki dilbilgisi yapısı: Plusquamperfekt: aufstehen + sein; du warst aufgestanden. Buna uyan biçim warst olur.",
+    "sq": "Modeli gramatikor këtu është Plusquamperfekt: aufstehen + sein; du warst aufgestanden. Forma që përputhet është warst.",
+    "uk": "Граматична модель тут: Plusquamperfekt: aufstehen + sein; du warst aufgestanden. Відповідна форма — warst.",
+    "ar": "النمط النحوي هنا هو Plusquamperfekt: aufstehen + sein; du warst aufgestanden. الصيغة المناسبة هي warst.",
+    "fa": "الگوی دستوری اینجا چنین است: Plusquamperfekt: aufstehen + sein; du warst aufgestanden. شکل مناسب warst است."
+   }
+  },
+  {
+   "satz": "Wir ___ die Küche geputzt, bevor die Gäste kamen.",
+   "richtig": "hatten",
+   "falsch": [
+    "waren",
+    "hatte",
+    "hattet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Plusquamperfekt: putzen + haben; wir hatten geputzt. The matching form is hatten.",
+    "tr": "Buradaki dilbilgisi yapısı: Plusquamperfekt: putzen + haben; wir hatten geputzt. Buna uyan biçim hatten olur.",
+    "sq": "Modeli gramatikor këtu është Plusquamperfekt: putzen + haben; wir hatten geputzt. Forma që përputhet është hatten.",
+    "uk": "Граматична модель тут: Plusquamperfekt: putzen + haben; wir hatten geputzt. Відповідна форма — hatten.",
+    "ar": "النمط النحوي هنا هو Plusquamperfekt: putzen + haben; wir hatten geputzt. الصيغة المناسبة هي hatten.",
+    "fa": "الگوی دستوری اینجا چنین است: Plusquamperfekt: putzen + haben; wir hatten geputzt. شکل مناسب hatten است."
+   }
+  },
+  {
+   "satz": "Ihr ___ schon eingeschlafen, als ich nach Hause kam.",
+   "richtig": "wart",
+   "falsch": [
+    "hattet",
+    "war",
+    "warst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Plusquamperfekt: einschlafen + sein; ihr wart eingeschlafen. The matching form is wart.",
+    "tr": "Buradaki dilbilgisi yapısı: Plusquamperfekt: einschlafen + sein; ihr wart eingeschlafen. Buna uyan biçim wart olur.",
+    "sq": "Modeli gramatikor këtu është Plusquamperfekt: einschlafen + sein; ihr wart eingeschlafen. Forma që përputhet është wart.",
+    "uk": "Граматична модель тут: Plusquamperfekt: einschlafen + sein; ihr wart eingeschlafen. Відповідна форма — wart.",
+    "ar": "النمط النحوي هنا هو Plusquamperfekt: einschlafen + sein; ihr wart eingeschlafen. الصيغة المناسبة هي wart.",
+    "fa": "الگوی دستوری اینجا چنین است: Plusquamperfekt: einschlafen + sein; ihr wart eingeschlafen. شکل مناسب wart است."
+   }
+  }
+ ]
+}

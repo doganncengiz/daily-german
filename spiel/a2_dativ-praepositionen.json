@@ -1,0 +1,185 @@
+{
+ "id": "a2-dativ-praepositionen",
+ "level": "A2",
+ "titel": "Dativ-Präpositionen",
+ "regel": {
+  "en": "aus, bei, mit, nach, seit, von, zu and gegenüber take Dativ. In Dativ, masculine and neuter articles are dem/einem, feminine articles der/einer, and the plural article is den; plural nouns usually add -n. zu dem contracts to zum, and zu der to zur.",
+  "tr": "aus, bei, mit, nach, seit, von, zu ve gegenüber, Dativ gerektirir. Dativ biçimleri eril ve nötrde dem/einem, dişilde der/einer, çoğulda den olur; çoğul isme genellikle -n eklenir. zu dem → zum, zu der → zur olur.",
+  "sq": "aus, bei, mit, nach, seit, von, zu dhe gegenüber kërkojnë Dativ. Nyjat janë dem/einem për gjininë mashkullore dhe asnjanëse, der/einer për gjininë femërore dhe den për shumësin; emrat në shumës zakonisht marrin -n. zu dem shkurtohet në zum dhe zu der në zur.",
+  "uk": "aus, bei, mit, nach, seit, von, zu та gegenüber вимагають Dativ. Артиклі мають форми dem/einem для чоловічого й середнього роду, der/einer для жіночого та den для множини; іменники в множині зазвичай отримують -n. zu dem скорочується до zum, а zu der — до zur.",
+  "ar": "تتطلب aus وbei وmit وnach وseit وvon وzu وgegenüber حالة Dativ. تكون أدوات التعريف والتنكير dem/einem للمذكر والمحايد، وder/einer للمؤنث، وأداة التعريف den للجمع؛ ويضاف عادةً -n إلى الاسم في الجمع. تختصر zu dem إلى zum وzu der إلى zur.",
+  "fa": "حروف اضافهٔ aus، bei، mit، nach، seit، von، zu وgegenüber به Dativ نیاز دارند. حرف تعریف در مذکر و خنثی dem/einem، در مؤنث der/einer و در جمع den است؛ اسم جمع معمولاً -n می‌گیرد. zu dem به zum وzu der به zur کوتاه می‌شود."
+ },
+ "fragen": [
+  {
+   "satz": "Ich fahre jeden Tag mit ___ Fahrrad zur Arbeit.",
+   "richtig": "dem",
+   "falsch": [
+    "den",
+    "das",
+    "der"
+   ],
+   "erklaerung": {
+    "en": "mit takes Dativ; das Fahrrad is neuter: mit dem Fahrrad.",
+    "tr": "mit, Dativ gerektirir; das Fahrrad nötrdür: mit dem Fahrrad.",
+    "sq": "mit kërkon Dativ; das Fahrrad është asnjanës: mit dem Fahrrad.",
+    "uk": "mit вимагає Dativ; das Fahrrad — середнього роду: mit dem Fahrrad.",
+    "ar": "mit تتطلب Dativ؛ das Fahrrad محايد: mit dem Fahrrad.",
+    "fa": "mit به Dativ نیاز دارد؛ das Fahrrad خنثی است: mit dem Fahrrad."
+   }
+  },
+  {
+   "satz": "Nach ___ Unterricht gehen wir zusammen in die Mensa.",
+   "richtig": "dem",
+   "falsch": [
+    "der",
+    "den",
+    "des"
+   ],
+   "erklaerung": {
+    "en": "nach takes Dativ; der Unterricht is masculine: nach dem Unterricht.",
+    "tr": "nach, Dativ gerektirir; der Unterricht erildir: nach dem Unterricht.",
+    "sq": "nach kërkon Dativ; der Unterricht është mashkullor: nach dem Unterricht.",
+    "uk": "nach вимагає Dativ; der Unterricht — чоловічого роду: nach dem Unterricht.",
+    "ar": "nach تتطلب Dativ؛ der Unterricht مذكر: nach dem Unterricht.",
+    "fa": "nach به Dativ نیاز دارد؛ der Unterricht مذکر است: nach dem Unterricht."
+   }
+  },
+  {
+   "satz": "Seit ___ Woche lerne ich jeden Abend Deutsch.",
+   "richtig": "einer",
+   "falsch": [
+    "einem",
+    "eine",
+    "einen"
+   ],
+   "erklaerung": {
+    "en": "seit takes Dativ; die Woche is feminine: seit einer Woche.",
+    "tr": "seit, Dativ gerektirir; die Woche dişildir: seit einer Woche.",
+    "sq": "seit kërkon Dativ; die Woche është femëror: seit einer Woche.",
+    "uk": "seit вимагає Dativ; die Woche — жіночого роду: seit einer Woche.",
+    "ar": "seit تتطلب Dativ؛ die Woche مؤنث: seit einer Woche.",
+    "fa": "seit به Dativ نیاز دارد؛ die Woche مؤنث است: seit einer Woche."
+   }
+  },
+  {
+   "satz": "Am Wochenende bin ich oft bei ___ Eltern.",
+   "richtig": "meinen",
+   "falsch": [
+    "meine",
+    "meinem",
+    "meiner"
+   ],
+   "erklaerung": {
+    "en": "bei takes Dativ; die Eltern is plural: bei meinen Eltern.",
+    "tr": "bei, Dativ gerektirir; die Eltern çoğuldur: bei meinen Eltern.",
+    "sq": "bei kërkon Dativ; die Eltern është në shumës: bei meinen Eltern.",
+    "uk": "bei вимагає Dativ; die Eltern — множина: bei meinen Eltern.",
+    "ar": "bei تتطلب Dativ؛ die Eltern جمع: bei meinen Eltern.",
+    "fa": "bei به Dativ نیاز دارد؛ die Eltern جمع است: bei meinen Eltern."
+   }
+  },
+  {
+   "satz": "Kommst du heute Abend auch ___ Party von Lena?",
+   "richtig": "zur",
+   "falsch": [
+    "zum",
+    "in der",
+    "zu die"
+   ],
+   "erklaerung": {
+    "en": "The destination uses zu + Dativ: die Party → zur Party. zum has the wrong gender, in der gives a location rather than this destination, and zu die lacks Dativ.",
+    "tr": "Hedef için zu + Dativ kullanılır: die Party → zur Party. zum yanlış cinsiyettedir, in der bu hedefi değil bulunulan yeri belirtir, zu die ise Dativ değildir.",
+    "sq": "Për destinacionin përdoret zu + Dativ: die Party → zur Party. zum ka gjininë e gabuar, in der tregon vendndodhje e jo këtë destinacion, ndërsa zu die nuk është Dativ.",
+    "uk": "Для місця призначення вживаємо zu + Dativ: die Party → zur Party. zum має неправильний рід, in der позначає місце перебування, а zu die не має форми Dativ.",
+    "ar": "للوجهة نستخدم zu + Dativ: die Party → zur Party. تحمل zum جنسًا غير مناسب، وتدل in der على مكان الوجود لا هذه الوجهة، أما zu die فليست في Dativ.",
+    "fa": "برای مقصد از zu + Dativ استفاده می‌کنیم: die Party → zur Party. جنس دستوری zum نادرست است، in der محل حضور را نشان می‌دهد نه این مقصد را، وzu die در Dativ نیست."
+   }
+  },
+  {
+   "satz": "Dieses schöne Geschenk ist von ___ Oma.",
+   "richtig": "meiner",
+   "falsch": [
+    "meine",
+    "meinem",
+    "meinen"
+   ],
+   "erklaerung": {
+    "en": "von takes Dativ; die Oma is feminine: von meiner Oma.",
+    "tr": "von, Dativ gerektirir; die Oma dişildir: von meiner Oma.",
+    "sq": "von kërkon Dativ; die Oma është femëror: von meiner Oma.",
+    "uk": "von вимагає Dativ; die Oma — жіночого роду: von meiner Oma.",
+    "ar": "von تتطلب Dativ؛ die Oma مؤنث: von meiner Oma.",
+    "fa": "von به Dativ نیاز دارد؛ die Oma مؤنث است: von meiner Oma."
+   }
+  },
+  {
+   "satz": "Ich komme ___ Türkei und lebe jetzt in Köln.",
+   "richtig": "aus der",
+   "falsch": [
+    "aus dem",
+    "aus den",
+    "aus die"
+   ],
+   "erklaerung": {
+    "en": "Country of origin uses aus + Dativ; Türkei is feminine: aus der Türkei. dem is masculine/neuter, den is plural, and die is not Dativ here.",
+    "tr": "Ülke kökeni aus + Dativ ile belirtilir; Türkei dişildir: aus der Türkei. dem eril/nötr, den çoğuldur; die burada Dativ değildir.",
+    "sq": "Vendi i origjinës shprehet me aus + Dativ; Türkei është femëror: aus der Türkei. dem është mashkullor/asnjanës, den është shumës, ndërsa die këtu nuk është Dativ.",
+    "uk": "Країну походження позначаємо через aus + Dativ; Türkei жіночого роду: aus der Türkei. dem — чоловічий/середній рід, den — множина, а die тут не є Dativ.",
+    "ar": "نعبّر عن بلد المنشأ باستخدام aus + Dativ؛ وTürkei مؤنث: aus der Türkei. تخص dem المذكر والمحايد، وden الجمع، أما die فليست Dativ هنا.",
+    "fa": "کشور مبدأ با aus + Dativ بیان می‌شود؛ Türkei مؤنث است: aus der Türkei. dem برای مذکر و خنثی وden برای جمع است؛ die اینجا Dativ نیست."
+   }
+  },
+  {
+   "satz": "Ich habe seit Tagen Halsschmerzen. Morgen gehe ich ___ Arzt.",
+   "richtig": "zum",
+   "falsch": [
+    "zur",
+    "beim",
+    "nach dem"
+   ],
+   "erklaerung": {
+    "en": "For a visit to a person, use zu + Dativ: der Arzt → zu dem Arzt → zum Arzt. beim describes a location, not the destination of the visit.",
+    "tr": "Bir kişiye gitmek için zu + Dativ kullanılır: der Arzt → zu dem Arzt → zum Arzt. beim, ziyaretin hedefini değil bulunulan yeri belirtir.",
+    "sq": "Për të shkuar te një person përdoret zu + Dativ: der Arzt → zu dem Arzt → zum Arzt. beim tregon vendndodhjen, jo destinacionin e vizitës.",
+    "uk": "Коли йдемо до людини, вживаємо zu + Dativ: der Arzt → zu dem Arzt → zum Arzt. beim позначає місце перебування, а не мету руху під час візиту.",
+    "ar": "لزيارة شخص نستخدم zu + Dativ: der Arzt → zu dem Arzt → zum Arzt. تدل beim على مكان الوجود، لا على وجهة الزيارة.",
+    "fa": "برای رفتن نزد یک شخص از zu + Dativ استفاده می‌کنیم: der Arzt → zu dem Arzt → zum Arzt. beim محل حضور را نشان می‌دهد، نه مقصدِ مراجعه را."
+   }
+  },
+  {
+   "satz": "Die Apotheke ist direkt gegenüber ___ Bahnhof.",
+   "richtig": "dem",
+   "falsch": [
+    "den",
+    "der",
+    "des"
+   ],
+   "erklaerung": {
+    "en": "gegenüber takes Dativ; der Bahnhof is masculine: gegenüber dem Bahnhof.",
+    "tr": "gegenüber, Dativ gerektirir; der Bahnhof erildir: gegenüber dem Bahnhof.",
+    "sq": "gegenüber kërkon Dativ; der Bahnhof është mashkullor: gegenüber dem Bahnhof.",
+    "uk": "gegenüber вимагає Dativ; der Bahnhof — чоловічого роду: gegenüber dem Bahnhof.",
+    "ar": "gegenüber تتطلب Dativ؛ der Bahnhof مذكر: gegenüber dem Bahnhof.",
+    "fa": "gegenüber به Dativ نیاز دارد؛ der Bahnhof مذکر است: gegenüber dem Bahnhof."
+   }
+  },
+  {
+   "satz": "Herr Kaya hat drei Kinder. Am Nachmittag spielt er mit ___ Fußball.",
+   "richtig": "den Kindern",
+   "falsch": [
+    "die Kinder",
+    "den Kinder",
+    "der Kinder"
+   ],
+   "erklaerung": {
+    "en": "mit requires Dativ: plural die Kinder becomes den Kindern. The noun adds -n; den Kinder lacks this ending, while die Kinder and der Kinder have the wrong case.",
+    "tr": "mit, Dativ gerektirir: çoğul die Kinder → den Kindern olur. İsim -n alır; den Kinder bu eki içermez, die Kinder ve der Kinder ise yanlış hâldedir.",
+    "sq": "mit kërkon Dativ: shumësi die Kinder bëhet den Kindern. Emri merr -n; te den Kinder mungon kjo mbaresë, ndërsa die Kinder dhe der Kinder kanë rasën e gabuar.",
+    "uk": "mit вимагає Dativ: множина die Kinder стає den Kindern. Іменник отримує -n; у den Kinder цього закінчення немає, а die Kinder та der Kinder мають неправильний відмінок.",
+    "ar": "تتطلب mit حالة Dativ: يصبح الجمع die Kinder هو den Kindern. يأخذ الاسم -n؛ وهي مفقودة في den Kinder، أما die Kinder وder Kinder ففي حالة إعرابية غير مناسبة.",
+    "fa": "mit به Dativ نیاز دارد: جمع die Kinder به den Kindern تبدیل می‌شود. اسم -n می‌گیرد؛ در den Kinder این پسوند نیست وdie Kinder وder Kinder حالت دستوری نادرستی دارند."
+   }
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "id": "b1-konjunktiv-ii",
+ "level": "B1",
+ "titel": "Konjunktiv II (würde, hätte, wäre)",
+ "regel": {
+  "en": "Konjunktiv II expresses wishes, unreal situations and polite requests. Use würde with Infinitiv, or the special forms of haben and sein: würde + Infinitiv; haben → hätte; sein → wäre.",
+  "tr": "Konjunktiv II dilekleri, gerçek dışı durumları ve nazik istekleri anlatır. Infinitiv ile würde veya haben ve sein özel biçimleri kullanılır: würde + Infinitiv; haben → hätte; sein → wäre.",
+  "sq": "Konjunktiv II shpreh dëshira, situata joreale dhe kërkesa të sjellshme. Përdorni würde me Infinitiv ose format e veçanta të haben dhe sein: würde + Infinitiv; haben → hätte; sein → wäre.",
+  "uk": "Konjunktiv II виражає побажання, нереальні ситуації та ввічливі прохання. Уживайте würde з Infinitiv або спеціальні форми haben і sein: würde + Infinitiv; haben → hätte; sein → wäre.",
+  "ar": "يعبّر Konjunktiv II عن الأمنيات والمواقف غير الواقعية والطلبات المهذبة. نستخدم würde مع Infinitiv أو الصيغ الخاصة لـhaben وsein: würde + Infinitiv; haben → hätte; sein → wäre.",
+  "fa": "Konjunktiv II آرزو، موقعیت غیرواقعی ودرخواست مؤدبانه را بیان می‌کند. würde با Infinitiv یا شکل‌های خاص haben وsein به کار می‌رود: würde + Infinitiv; haben → hätte; sein → wäre."
+ },
+ "fragen": [
+  {
+   "satz": "Ich ___ gern mehr Zeit.",
+   "richtig": "hätte",
+   "falsch": [
+    "hättest",
+    "hätten",
+    "hättet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Konjunktiv II, haben: ich hätte. The matching form is hätte.",
+    "tr": "Buradaki dilbilgisi yapısı: Konjunktiv II, haben: ich hätte. Buna uyan biçim hätte olur.",
+    "sq": "Modeli gramatikor këtu është Konjunktiv II, haben: ich hätte. Forma që përputhet është hätte.",
+    "uk": "Граматична модель тут: Konjunktiv II, haben: ich hätte. Відповідна форма — hätte.",
+    "ar": "النمط النحوي هنا هو Konjunktiv II, haben: ich hätte. الصيغة المناسبة هي hätte.",
+    "fa": "الگوی دستوری اینجا چنین است: Konjunktiv II, haben: ich hätte. شکل مناسب hätte است."
+   }
+  },
+  {
+   "satz": "Du ___ jetzt gern am Meer.",
+   "richtig": "wärst",
+   "falsch": [
+    "wäre",
+    "wären",
+    "wärt"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Konjunktiv II, sein: du wärst. The matching form is wärst.",
+    "tr": "Buradaki dilbilgisi yapısı: Konjunktiv II, sein: du wärst. Buna uyan biçim wärst olur.",
+    "sq": "Modeli gramatikor këtu është Konjunktiv II, sein: du wärst. Forma që përputhet është wärst.",
+    "uk": "Граматична модель тут: Konjunktiv II, sein: du wärst. Відповідна форма — wärst.",
+    "ar": "النمط النحوي هنا هو Konjunktiv II, sein: du wärst. الصيغة المناسبة هي wärst.",
+    "fa": "الگوی دستوری اینجا چنین است: Konjunktiv II, sein: du wärst. شکل مناسب wärst است."
+   }
+  },
+  {
+   "satz": "Wir ___ gern länger bleiben.",
+   "richtig": "würden",
+   "falsch": [
+    "würde",
+    "würdest",
+    "würdet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Konjunktiv II: wir würden + bleiben. The matching form is würden.",
+    "tr": "Buradaki dilbilgisi yapısı: Konjunktiv II: wir würden + bleiben. Buna uyan biçim würden olur.",
+    "sq": "Modeli gramatikor këtu është Konjunktiv II: wir würden + bleiben. Forma që përputhet është würden.",
+    "uk": "Граматична модель тут: Konjunktiv II: wir würden + bleiben. Відповідна форма — würden.",
+    "ar": "النمط النحوي هنا هو Konjunktiv II: wir würden + bleiben. الصيغة المناسبة هي würden.",
+    "fa": "الگوی دستوری اینجا چنین است: Konjunktiv II: wir würden + bleiben. شکل مناسب würden است."
+   }
+  },
+  {
+   "satz": "Ihr ___ mit mehr Zeit entspannter.",
+   "richtig": "wärt",
+   "falsch": [
+    "wäre",
+    "wärst",
+    "wären"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Konjunktiv II, sein: ihr wärt. The matching form is wärt.",
+    "tr": "Buradaki dilbilgisi yapısı: Konjunktiv II, sein: ihr wärt. Buna uyan biçim wärt olur.",
+    "sq": "Modeli gramatikor këtu është Konjunktiv II, sein: ihr wärt. Forma që përputhet është wärt.",
+    "uk": "Граматична модель тут: Konjunktiv II, sein: ihr wärt. Відповідна форма — wärt.",
+    "ar": "النمط النحوي هنا هو Konjunktiv II, sein: ihr wärt. الصيغة المناسبة هي wärt.",
+    "fa": "الگوی دستوری اینجا چنین است: Konjunktiv II, sein: ihr wärt. شکل مناسب wärt است."
+   }
+  },
+  {
+   "satz": "Mia ___ gern ein eigenes Fahrrad.",
+   "richtig": "hätte",
+   "falsch": [
+    "hättest",
+    "hätten",
+    "hättet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Konjunktiv II, haben: Mia hätte. The matching form is hätte.",
+    "tr": "Buradaki dilbilgisi yapısı: Konjunktiv II, haben: Mia hätte. Buna uyan biçim hätte olur.",
+    "sq": "Modeli gramatikor këtu është Konjunktiv II, haben: Mia hätte. Forma që përputhet është hätte.",
+    "uk": "Граматична модель тут: Konjunktiv II, haben: Mia hätte. Відповідна форма — hätte.",
+    "ar": "النمط النحوي هنا هو Konjunktiv II, haben: Mia hätte. الصيغة المناسبة هي hätte.",
+    "fa": "الگوی دستوری اینجا چنین است: Konjunktiv II, haben: Mia hätte. شکل مناسب hätte است."
+   }
+  },
+  {
+   "satz": "___ du mir bitte helfen?",
+   "richtig": "Würdest",
+   "falsch": [
+    "Würde",
+    "Würden",
+    "Würdet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Konjunktiv II: du würdest + helfen. The matching form is Würdest.",
+    "tr": "Buradaki dilbilgisi yapısı: Konjunktiv II: du würdest + helfen. Buna uyan biçim Würdest olur.",
+    "sq": "Modeli gramatikor këtu është Konjunktiv II: du würdest + helfen. Forma që përputhet është Würdest.",
+    "uk": "Граматична модель тут: Konjunktiv II: du würdest + helfen. Відповідна форма — Würdest.",
+    "ar": "النمط النحوي هنا هو Konjunktiv II: du würdest + helfen. الصيغة المناسبة هي Würdest.",
+    "fa": "الگوی دستوری اینجا چنین است: Konjunktiv II: du würdest + helfen. شکل مناسب Würdest است."
+   }
+  },
+  {
+   "satz": "Ich ___ gern zu Fuß gehen.",
+   "richtig": "würde",
+   "falsch": [
+    "würdest",
+    "würden",
+    "würdet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Konjunktiv II: ich würde + gehen. The matching form is würde.",
+    "tr": "Buradaki dilbilgisi yapısı: Konjunktiv II: ich würde + gehen. Buna uyan biçim würde olur.",
+    "sq": "Modeli gramatikor këtu është Konjunktiv II: ich würde + gehen. Forma që përputhet është würde.",
+    "uk": "Граматична модель тут: Konjunktiv II: ich würde + gehen. Відповідна форма — würde.",
+    "ar": "النمط النحوي هنا هو Konjunktiv II: ich würde + gehen. الصيغة المناسبة هي würde.",
+    "fa": "الگوی دستوری اینجا چنین است: Konjunktiv II: ich würde + gehen. شکل مناسب würde است."
+   }
+  },
+  {
+   "satz": "Wir ___ gern in einer größeren Wohnung.",
+   "richtig": "wären",
+   "falsch": [
+    "wäre",
+    "wärst",
+    "wärt"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Konjunktiv II, sein: wir wären. The matching form is wären.",
+    "tr": "Buradaki dilbilgisi yapısı: Konjunktiv II, sein: wir wären. Buna uyan biçim wären olur.",
+    "sq": "Modeli gramatikor këtu është Konjunktiv II, sein: wir wären. Forma që përputhet është wären.",
+    "uk": "Граматична модель тут: Konjunktiv II, sein: wir wären. Відповідна форма — wären.",
+    "ar": "النمط النحوي هنا هو Konjunktiv II, sein: wir wären. الصيغة المناسبة هي wären.",
+    "fa": "الگوی دستوری اینجا چنین است: Konjunktiv II, sein: wir wären. شکل مناسب wären است."
+   }
+  },
+  {
+   "satz": "Ihr ___ dann mehr Platz.",
+   "richtig": "hättet",
+   "falsch": [
+    "hätte",
+    "hättest",
+    "hätten"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Konjunktiv II, haben: ihr hättet. The matching form is hättet.",
+    "tr": "Buradaki dilbilgisi yapısı: Konjunktiv II, haben: ihr hättet. Buna uyan biçim hättet olur.",
+    "sq": "Modeli gramatikor këtu është Konjunktiv II, haben: ihr hättet. Forma që përputhet është hättet.",
+    "uk": "Граматична модель тут: Konjunktiv II, haben: ihr hättet. Відповідна форма — hättet.",
+    "ar": "النمط النحوي هنا هو Konjunktiv II, haben: ihr hättet. الصيغة المناسبة هي hättet.",
+    "fa": "الگوی دستوری اینجا چنین است: Konjunktiv II, haben: ihr hättet. شکل مناسب hättet است."
+   }
+  },
+  {
+   "satz": "Die Kinder ___ gern draußen spielen.",
+   "richtig": "würden",
+   "falsch": [
+    "würde",
+    "würdest",
+    "würdet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Konjunktiv II: sie (Plural) würden + spielen. The matching form is würden.",
+    "tr": "Buradaki dilbilgisi yapısı: Konjunktiv II: sie (Plural) würden + spielen. Buna uyan biçim würden olur.",
+    "sq": "Modeli gramatikor këtu është Konjunktiv II: sie (Plural) würden + spielen. Forma që përputhet është würden.",
+    "uk": "Граматична модель тут: Konjunktiv II: sie (Plural) würden + spielen. Відповідна форма — würden.",
+    "ar": "النمط النحوي هنا هو Konjunktiv II: sie (Plural) würden + spielen. الصيغة المناسبة هي würden.",
+    "fa": "الگوی دستوری اینجا چنین است: Konjunktiv II: sie (Plural) würden + spielen. شکل مناسب würden است."
+   }
+  }
+ ]
+}

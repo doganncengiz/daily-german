@@ -1,0 +1,185 @@
+{
+ "id": "b2-praepositionen-mit-genitiv",
+ "level": "B2",
+ "titel": "Präpositionen mit Genitiv",
+ "regel": {
+  "en": "These prepositions take Genitiv in formal standard German. Masculine and neuter singular nouns usually add -s or -es; the definite articles are des for masculine/neuter and der for feminine/plural. Learn the whole noun phrase, including adjective endings.",
+  "tr": "Bu edatlar resmî standart Almancada Genitiv alır. Eril ve nötr tekil isimler genellikle -s veya -es alır; belirli artikel eril/nötrde des, dişil/çoğulda der olur. Sıfat ekleriyle birlikte tüm isim grubunu öğrenin.",
+  "sq": "Këto parafjalë kërkojnë Genitiv në gjermanishten standarde formale. Emrat mashkullorë dhe asnjanës në njëjës zakonisht marrin -s ose -es; nyjat shquese janë des për gjininë mashkullore/asnjanëse dhe der për gjininë femërore/shumësin. Mësojeni të gjithë grupin emëror, përfshirë mbaresat e mbiemrave.",
+  "uk": "У формальній стандартній німецькій ці прийменники вимагають Genitiv. Іменники чоловічого й середнього роду в однині зазвичай отримують -s або -es; означені артиклі — des для чоловічого/середнього роду та der для жіночого роду/множини. Вивчайте всю іменникову групу разом із закінченнями прикметників.",
+  "ar": "تتطلب هذه الحروف Genitiv في الألمانية المعيارية الرسمية. تُضاف عادةً -s أو -es إلى الاسم المذكر والمحايد في المفرد؛ وأداة التعريف هي des للمذكر والمحايد وder للمؤنث والجمع. تعلّم المجموعة الاسمية كاملةً مع نهايات الصفات.",
+  "fa": "این حروف اضافه در آلمانی معیار رسمی با Genitiv می‌آیند. اسم‌های مذکر و خنثی مفرد معمولاً -s یا -es می‌گیرند؛ حرف تعریف برای مذکر و خنثی des و برای مؤنث و جمع der است. کل گروه اسمی را همراه با پسوندهای صفت یاد بگیرید."
+ },
+ "fragen": [
+  {
+   "satz": "Während ___ langen Winters lesen wir abends viel.",
+   "richtig": "des",
+   "falsch": [
+    "dem",
+    "den",
+    "der"
+   ],
+   "erklaerung": {
+    "en": "während takes Genitiv here; the noun is der Winter. The complete form is des langen Winters.",
+    "tr": "während burada Genitiv gerektirir; ismin sözlük biçimi der Winter. Tam biçim des langen Winters olur.",
+    "sq": "während këtu kërkon Genitiv; forma bazë e emrit është der Winter. Forma e plotë është des langen Winters.",
+    "uk": "während тут вимагає Genitiv; початкова форма іменника — der Winter. Повна форма: des langen Winters.",
+    "ar": "تتطلب während هنا Genitiv؛ وصيغة الاسم الأساسية هي der Winter. الصيغة الكاملة هي des langen Winters.",
+    "fa": "während اینجا به Genitiv نیاز دارد؛ شکل پایهٔ اسم der Winter است. شکل کامل des langen Winters است."
+   }
+  },
+  {
+   "satz": "Wegen ___ schönen Wetters essen wir heute im Garten.",
+   "richtig": "des",
+   "falsch": [
+    "dem",
+    "den",
+    "der"
+   ],
+   "erklaerung": {
+    "en": "wegen takes Genitiv here; the noun is das Wetter. The complete form is des schönen Wetters.",
+    "tr": "wegen burada Genitiv gerektirir; ismin sözlük biçimi das Wetter. Tam biçim des schönen Wetters olur.",
+    "sq": "wegen këtu kërkon Genitiv; forma bazë e emrit është das Wetter. Forma e plotë është des schönen Wetters.",
+    "uk": "wegen тут вимагає Genitiv; початкова форма іменника — das Wetter. Повна форма: des schönen Wetters.",
+    "ar": "تتطلب wegen هنا Genitiv؛ وصيغة الاسم الأساسية هي das Wetter. الصيغة الكاملة هي des schönen Wetters.",
+    "fa": "wegen اینجا به Genitiv نیاز دارد؛ شکل پایهٔ اسم das Wetter است. شکل کامل des schönen Wetters است."
+   }
+  },
+  {
+   "satz": "Trotz ___ kurzen Pause konnte ich mich gut erholen.",
+   "richtig": "der",
+   "falsch": [
+    "die",
+    "den",
+    "des"
+   ],
+   "erklaerung": {
+    "en": "trotz takes Genitiv here; the noun is die Pause. The complete form is der kurzen Pause.",
+    "tr": "trotz burada Genitiv gerektirir; ismin sözlük biçimi die Pause. Tam biçim der kurzen Pause olur.",
+    "sq": "trotz këtu kërkon Genitiv; forma bazë e emrit është die Pause. Forma e plotë është der kurzen Pause.",
+    "uk": "trotz тут вимагає Genitiv; початкова форма іменника — die Pause. Повна форма: der kurzen Pause.",
+    "ar": "تتطلب trotz هنا Genitiv؛ وصيغة الاسم الأساسية هي die Pause. الصيغة الكاملة هي der kurzen Pause.",
+    "fa": "trotz اینجا به Genitiv نیاز دارد؛ شکل پایهٔ اسم die Pause است. شکل کامل der kurzen Pause است."
+   }
+  },
+  {
+   "satz": "Innerhalb ___ Monats habe ich zehn Bücher gelesen.",
+   "richtig": "eines",
+   "falsch": [
+    "einem",
+    "einen",
+    "einer"
+   ],
+   "erklaerung": {
+    "en": "innerhalb takes Genitiv here; the noun is der Monat. The complete form is eines Monats.",
+    "tr": "innerhalb burada Genitiv gerektirir; ismin sözlük biçimi der Monat. Tam biçim eines Monats olur.",
+    "sq": "innerhalb këtu kërkon Genitiv; forma bazë e emrit është der Monat. Forma e plotë është eines Monats.",
+    "uk": "innerhalb тут вимагає Genitiv; початкова форма іменника — der Monat. Повна форма: eines Monats.",
+    "ar": "تتطلب innerhalb هنا Genitiv؛ وصيغة الاسم الأساسية هي der Monat. الصيغة الكاملة هي eines Monats.",
+    "fa": "innerhalb اینجا به Genitiv نیاز دارد؛ شکل پایهٔ اسم der Monat است. شکل کامل eines Monats است."
+   }
+  },
+  {
+   "satz": "Außerhalb ___ Öffnungszeiten ist die Bibliothek geschlossen.",
+   "richtig": "der regulären",
+   "falsch": [
+    "die regulären",
+    "dem regulären",
+    "des regulären"
+   ],
+   "erklaerung": {
+    "en": "außerhalb takes Genitiv here; the noun is die Öffnungszeiten (Plural). The complete form is der regulären Öffnungszeiten.",
+    "tr": "außerhalb burada Genitiv gerektirir; ismin sözlük biçimi die Öffnungszeiten (Plural). Tam biçim der regulären Öffnungszeiten olur.",
+    "sq": "außerhalb këtu kërkon Genitiv; forma bazë e emrit është die Öffnungszeiten (Plural). Forma e plotë është der regulären Öffnungszeiten.",
+    "uk": "außerhalb тут вимагає Genitiv; початкова форма іменника — die Öffnungszeiten (Plural). Повна форма: der regulären Öffnungszeiten.",
+    "ar": "تتطلب außerhalb هنا Genitiv؛ وصيغة الاسم الأساسية هي die Öffnungszeiten (Plural). الصيغة الكاملة هي der regulären Öffnungszeiten.",
+    "fa": "außerhalb اینجا به Genitiv نیاز دارد؛ شکل پایهٔ اسم die Öffnungszeiten (Plural) است. شکل کامل der regulären Öffnungszeiten است."
+   }
+  },
+  {
+   "satz": "Statt ___ neuen Fahrrads kaufe ich ein gebrauchtes.",
+   "richtig": "eines",
+   "falsch": [
+    "einem",
+    "einen",
+    "einer"
+   ],
+   "erklaerung": {
+    "en": "statt takes Genitiv here; the noun is das Fahrrad. The complete form is eines neuen Fahrrads.",
+    "tr": "statt burada Genitiv gerektirir; ismin sözlük biçimi das Fahrrad. Tam biçim eines neuen Fahrrads olur.",
+    "sq": "statt këtu kërkon Genitiv; forma bazë e emrit është das Fahrrad. Forma e plotë është eines neuen Fahrrads.",
+    "uk": "statt тут вимагає Genitiv; початкова форма іменника — das Fahrrad. Повна форма: eines neuen Fahrrads.",
+    "ar": "تتطلب statt هنا Genitiv؛ وصيغة الاسم الأساسية هي das Fahrrad. الصيغة الكاملة هي eines neuen Fahrrads.",
+    "fa": "statt اینجا به Genitiv نیاز دارد؛ شکل پایهٔ اسم das Fahrrad است. شکل کامل eines neuen Fahrrads است."
+   }
+  },
+  {
+   "satz": "Aufgrund ___ großen Erfahrung leitet Frau Kaya den Kochkurs.",
+   "richtig": "ihrer",
+   "falsch": [
+    "ihre",
+    "ihren",
+    "ihres"
+   ],
+   "erklaerung": {
+    "en": "aufgrund takes Genitiv here; the noun is die Erfahrung. The complete form is ihrer großen Erfahrung.",
+    "tr": "aufgrund burada Genitiv gerektirir; ismin sözlük biçimi die Erfahrung. Tam biçim ihrer großen Erfahrung olur.",
+    "sq": "aufgrund këtu kërkon Genitiv; forma bazë e emrit është die Erfahrung. Forma e plotë është ihrer großen Erfahrung.",
+    "uk": "aufgrund тут вимагає Genitiv; початкова форма іменника — die Erfahrung. Повна форма: ihrer großen Erfahrung.",
+    "ar": "تتطلب aufgrund هنا Genitiv؛ وصيغة الاسم الأساسية هي die Erfahrung. الصيغة الكاملة هي ihrer großen Erfahrung.",
+    "fa": "aufgrund اینجا به Genitiv نیاز دارد؛ شکل پایهٔ اسم die Erfahrung است. شکل کامل ihrer großen Erfahrung است."
+   }
+  },
+  {
+   "satz": "Angesichts ___ großen Auswahl fällt mir die Entscheidung schwer.",
+   "richtig": "dieser",
+   "falsch": [
+    "diese",
+    "diesen",
+    "dieses"
+   ],
+   "erklaerung": {
+    "en": "angesichts takes Genitiv here; the noun is die Auswahl. The complete form is dieser großen Auswahl.",
+    "tr": "angesichts burada Genitiv gerektirir; ismin sözlük biçimi die Auswahl. Tam biçim dieser großen Auswahl olur.",
+    "sq": "angesichts këtu kërkon Genitiv; forma bazë e emrit është die Auswahl. Forma e plotë është dieser großen Auswahl.",
+    "uk": "angesichts тут вимагає Genitiv; початкова форма іменника — die Auswahl. Повна форма: dieser großen Auswahl.",
+    "ar": "تتطلب angesichts هنا Genitiv؛ وصيغة الاسم الأساسية هي die Auswahl. الصيغة الكاملة هي dieser großen Auswahl.",
+    "fa": "angesichts اینجا به Genitiv نیاز دارد؛ شکل پایهٔ اسم die Auswahl است. شکل کامل dieser großen Auswahl است."
+   }
+  },
+  {
+   "satz": "Anlässlich ___ zehnjährigen Jubiläums lädt der Sportverein zu einem Fest ein.",
+   "richtig": "seines",
+   "falsch": [
+    "seinem",
+    "seinen",
+    "seiner"
+   ],
+   "erklaerung": {
+    "en": "anlässlich takes Genitiv here; the noun is das Jubiläum. The complete form is seines zehnjährigen Jubiläums.",
+    "tr": "anlässlich burada Genitiv gerektirir; ismin sözlük biçimi das Jubiläum. Tam biçim seines zehnjährigen Jubiläums olur.",
+    "sq": "anlässlich këtu kërkon Genitiv; forma bazë e emrit është das Jubiläum. Forma e plotë është seines zehnjährigen Jubiläums.",
+    "uk": "anlässlich тут вимагає Genitiv; початкова форма іменника — das Jubiläum. Повна форма: seines zehnjährigen Jubiläums.",
+    "ar": "تتطلب anlässlich هنا Genitiv؛ وصيغة الاسم الأساسية هي das Jubiläum. الصيغة الكاملة هي seines zehnjährigen Jubiläums.",
+    "fa": "anlässlich اینجا به Genitiv نیاز دارد؛ شکل پایهٔ اسم das Jubiläum است. شکل کامل seines zehnjährigen Jubiläums است."
+   }
+  },
+  {
+   "satz": "Mithilfe ___ Wörterbuchs übersetze ich den kurzen Brief.",
+   "richtig": "meines",
+   "falsch": [
+    "meinem",
+    "meinen",
+    "meiner"
+   ],
+   "erklaerung": {
+    "en": "mithilfe takes Genitiv here; the noun is das Wörterbuch. The complete form is meines Wörterbuchs.",
+    "tr": "mithilfe burada Genitiv gerektirir; ismin sözlük biçimi das Wörterbuch. Tam biçim meines Wörterbuchs olur.",
+    "sq": "mithilfe këtu kërkon Genitiv; forma bazë e emrit është das Wörterbuch. Forma e plotë është meines Wörterbuchs.",
+    "uk": "mithilfe тут вимагає Genitiv; початкова форма іменника — das Wörterbuch. Повна форма: meines Wörterbuchs.",
+    "ar": "تتطلب mithilfe هنا Genitiv؛ وصيغة الاسم الأساسية هي das Wörterbuch. الصيغة الكاملة هي meines Wörterbuchs.",
+    "fa": "mithilfe اینجا به Genitiv نیاز دارد؛ شکل پایهٔ اسم das Wörterbuch است. شکل کامل meines Wörterbuchs است."
+   }
+  }
+ ]
+}

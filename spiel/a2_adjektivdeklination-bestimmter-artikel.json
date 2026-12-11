@@ -1,0 +1,185 @@
+{
+ "id": "a2-adjektivdeklination-bestimmter-artikel",
+ "level": "A2",
+ "titel": "Adjektivdeklination mit der/die/das",
+ "regel": {
+  "en": "After a definite article the adjective has a weak ending, -e or -en. Use -e in Nominativ singular and feminine/neuter Akkusativ singular, and -en in the other forms: der gute Kaffee; die gute Suppe; das gute Brot; die guten Bücher.",
+  "tr": "Belirli artikelden sonra sıfat -e veya -en zayıf ekini alır. Nominativ tekilde ve dişil/nötr Akkusativ tekilde -e, diğer biçimlerde -en kullanılır: der gute Kaffee; die gute Suppe; das gute Brot; die guten Bücher.",
+  "sq": "Pas nyjës shquese mbiemri ka mbaresë të dobët, -e ose -en. Përdorni -e në Nominativ njëjës dhe Akkusativ femëror/asnjanës njëjës, ndërsa në format e tjera -en: der gute Kaffee; die gute Suppe; das gute Brot; die guten Bücher.",
+  "uk": "Після означеного артикля прикметник має слабке закінчення -e або -en. У Nominativ однини та Akkusativ жіночого/середнього роду однини вживайте -e, в інших формах -en: der gute Kaffee; die gute Suppe; das gute Brot; die guten Bücher.",
+  "ar": "بعد أداة التعريف يأخذ الوصف نهاية ضعيفة -e أو -en. نستخدم -e في Nominativ المفرد وAkkusativ المفرد للمؤنث والمحايد، و-en في الأشكال الأخرى: der gute Kaffee; die gute Suppe; das gute Brot; die guten Bücher.",
+  "fa": "پس از حرف تعریف معین، صفت پسوند ضعیف -e یا -en می‌گیرد. در Nominativ مفرد وAkkusativ مفرد مؤنث وخنثی -e ودر شکل‌های دیگر -en می‌آید: der gute Kaffee; die gute Suppe; das gute Brot; die guten Bücher."
+ },
+ "fragen": [
+  {
+   "satz": "Der ___ Kaffee schmeckt gut.",
+   "richtig": "heiße",
+   "falsch": [
+    "heißen",
+    "heißer",
+    "heißes"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are der Kaffee, Nominativ: der heiße Kaffee. Therefore use heiße.",
+    "tr": "Gereken hâl ve isim biçimi: der Kaffee, Nominativ: der heiße Kaffee. Bu yüzden heiße kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë der Kaffee, Nominativ: der heiße Kaffee. Prandaj përdoret heiße.",
+    "uk": "Потрібний відмінок і форма іменника: der Kaffee, Nominativ: der heiße Kaffee. Тому вживаємо heiße.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما der Kaffee, Nominativ: der heiße Kaffee. لذلك نستخدم heiße.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: der Kaffee, Nominativ: der heiße Kaffee. بنابراین از heiße استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Die ___ Tasche gehört Mia.",
+   "richtig": "rote",
+   "falsch": [
+    "roten",
+    "roter",
+    "rotes"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Tasche, Nominativ: die rote Tasche. Therefore use rote.",
+    "tr": "Gereken hâl ve isim biçimi: die Tasche, Nominativ: die rote Tasche. Bu yüzden rote kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Tasche, Nominativ: die rote Tasche. Prandaj përdoret rote.",
+    "uk": "Потрібний відмінок і форма іменника: die Tasche, Nominativ: die rote Tasche. Тому вживаємо rote.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Tasche, Nominativ: die rote Tasche. لذلك نستخدم rote.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Tasche, Nominativ: die rote Tasche. بنابراین از rote استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Das ___ Brot ist frisch.",
+   "richtig": "helle",
+   "falsch": [
+    "hellen",
+    "helles",
+    "heller"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are das Brot, Nominativ: das helle Brot. Therefore use helle.",
+    "tr": "Gereken hâl ve isim biçimi: das Brot, Nominativ: das helle Brot. Bu yüzden helle kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë das Brot, Nominativ: das helle Brot. Prandaj përdoret helle.",
+    "uk": "Потрібний відмінок і форма іменника: das Brot, Nominativ: das helle Brot. Тому вживаємо helle.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما das Brot, Nominativ: das helle Brot. لذلك نستخدم helle.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: das Brot, Nominativ: das helle Brot. بنابراین از helle استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich nehme den ___ Bus.",
+   "richtig": "nächsten",
+   "falsch": [
+    "nächste",
+    "nächster",
+    "nächstes"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are der Bus, Akkusativ: den nächsten Bus. Therefore use nächsten.",
+    "tr": "Gereken hâl ve isim biçimi: der Bus, Akkusativ: den nächsten Bus. Bu yüzden nächsten kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë der Bus, Akkusativ: den nächsten Bus. Prandaj përdoret nächsten.",
+    "uk": "Потрібний відмінок і форма іменника: der Bus, Akkusativ: den nächsten Bus. Тому вживаємо nächsten.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما der Bus, Akkusativ: den nächsten Bus. لذلك نستخدم nächsten.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: der Bus, Akkusativ: den nächsten Bus. بنابراین از nächsten استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wir sehen die ___ Häuser.",
+   "richtig": "alten",
+   "falsch": [
+    "alte",
+    "alter",
+    "altes"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Häuser, Akkusativ Plural: die alten Häuser. Therefore use alten.",
+    "tr": "Gereken hâl ve isim biçimi: die Häuser, Akkusativ Plural: die alten Häuser. Bu yüzden alten kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Häuser, Akkusativ Plural: die alten Häuser. Prandaj përdoret alten.",
+    "uk": "Потрібний відмінок і форма іменника: die Häuser, Akkusativ Plural: die alten Häuser. Тому вживаємо alten.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Häuser, Akkusativ Plural: die alten Häuser. لذلك نستخدم alten.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Häuser, Akkusativ Plural: die alten Häuser. بنابراین از alten استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Er fährt mit dem ___ Fahrrad.",
+   "richtig": "neuen",
+   "falsch": [
+    "neue",
+    "neuem",
+    "neuer"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are das Fahrrad, Dativ: dem neuen Fahrrad. Therefore use neuen.",
+    "tr": "Gereken hâl ve isim biçimi: das Fahrrad, Dativ: dem neuen Fahrrad. Bu yüzden neuen kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë das Fahrrad, Dativ: dem neuen Fahrrad. Prandaj përdoret neuen.",
+    "uk": "Потрібний відмінок і форма іменника: das Fahrrad, Dativ: dem neuen Fahrrad. Тому вживаємо neuen.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما das Fahrrad, Dativ: dem neuen Fahrrad. لذلك نستخدم neuen.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: das Fahrrad, Dativ: dem neuen Fahrrad. بنابراین از neuen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich wohne in der ___ Wohnung.",
+   "richtig": "kleinen",
+   "falsch": [
+    "kleine",
+    "kleiner",
+    "kleines"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Wohnung, Dativ: der kleinen Wohnung. Therefore use kleinen.",
+    "tr": "Gereken hâl ve isim biçimi: die Wohnung, Dativ: der kleinen Wohnung. Bu yüzden kleinen kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Wohnung, Dativ: der kleinen Wohnung. Prandaj përdoret kleinen.",
+    "uk": "Потрібний відмінок і форма іменника: die Wohnung, Dativ: der kleinen Wohnung. Тому вживаємо kleinen.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Wohnung, Dativ: der kleinen Wohnung. لذلك نستخدم kleinen.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Wohnung, Dativ: der kleinen Wohnung. بنابراین از kleinen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wir helfen den ___ Kindern.",
+   "richtig": "jungen",
+   "falsch": [
+    "junge",
+    "junger",
+    "junges"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Kinder, Dativ Plural: den jungen Kindern. Therefore use jungen.",
+    "tr": "Gereken hâl ve isim biçimi: die Kinder, Dativ Plural: den jungen Kindern. Bu yüzden jungen kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Kinder, Dativ Plural: den jungen Kindern. Prandaj përdoret jungen.",
+    "uk": "Потрібний відмінок і форма іменника: die Kinder, Dativ Plural: den jungen Kindern. Тому вживаємо jungen.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Kinder, Dativ Plural: den jungen Kindern. لذلك نستخدم jungen.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Kinder, Dativ Plural: den jungen Kindern. بنابراین از jungen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich kaufe das ___ Hemd.",
+   "richtig": "blaue",
+   "falsch": [
+    "blauen",
+    "blaues",
+    "blauer"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are das Hemd, Akkusativ: das blaue Hemd. Therefore use blaue.",
+    "tr": "Gereken hâl ve isim biçimi: das Hemd, Akkusativ: das blaue Hemd. Bu yüzden blaue kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë das Hemd, Akkusativ: das blaue Hemd. Prandaj përdoret blaue.",
+    "uk": "Потрібний відмінок і форма іменника: das Hemd, Akkusativ: das blaue Hemd. Тому вживаємо blaue.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما das Hemd, Akkusativ: das blaue Hemd. لذلك نستخدم blaue.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: das Hemd, Akkusativ: das blaue Hemd. بنابراین از blaue استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Sie öffnet die ___ Tür.",
+   "richtig": "schwere",
+   "falsch": [
+    "schweren",
+    "schwerer",
+    "schweres"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Tür, Akkusativ: die schwere Tür. Therefore use schwere.",
+    "tr": "Gereken hâl ve isim biçimi: die Tür, Akkusativ: die schwere Tür. Bu yüzden schwere kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Tür, Akkusativ: die schwere Tür. Prandaj përdoret schwere.",
+    "uk": "Потрібний відмінок і форма іменника: die Tür, Akkusativ: die schwere Tür. Тому вживаємо schwere.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Tür, Akkusativ: die schwere Tür. لذلك نستخدم schwere.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Tür, Akkusativ: die schwere Tür. بنابراین از schwere استفاده می‌کنیم."
+   }
+  }
+ ]
+}

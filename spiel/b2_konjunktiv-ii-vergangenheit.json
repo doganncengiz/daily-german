@@ -1,0 +1,185 @@
+{
+ "id": "b2-konjunktiv-ii-vergangenheit",
+ "level": "B2",
+ "titel": "Konjunktiv II Vergangenheit",
+ "regel": {
+  "en": "Konjunktiv II Vergangenheit describes an unreal alternative to the past. Choose hätte or wäre according to the verb’s Perfekt auxiliary, then add Partizip II: hätte/wäre + Partizip II.",
+  "tr": "Konjunktiv II Vergangenheit geçmişe ilişkin gerçekleşmemiş bir alternatifi anlatır. Fiilin Perfekt yardımcı fiiline göre hätte veya wäre seçilir, ardından Partizip II gelir: hätte/wäre + Partizip II.",
+  "sq": "Konjunktiv II Vergangenheit përshkruan një alternativë joreale ndaj së kaluarës. Zgjidhni hätte ose wäre sipas foljes ndihmëse të Perfekt dhe shtoni Partizip II: hätte/wäre + Partizip II.",
+  "uk": "Konjunktiv II Vergangenheit описує нереальну альтернативу минулому. Виберіть hätte або wäre відповідно до допоміжного дієслова в Perfekt й додайте Partizip II: hätte/wäre + Partizip II.",
+  "ar": "يصف Konjunktiv II Vergangenheit بديلًا غير واقعي للماضي. اختر hätte أو wäre حسب الفعل المساعد في Perfekt، ثم أضف Partizip II: hätte/wäre + Partizip II.",
+  "fa": "Konjunktiv II Vergangenheit جایگزینی غیرواقعی برای گذشته را بیان می‌کند. براساس فعل کمکی Perfekt، hätte یا wäre را انتخاب کنید وسپس Partizip II بیاورید: hätte/wäre + Partizip II."
+ },
+ "fragen": [
+  {
+   "satz": "Mit mehr Zeit ___ ich den Kuchen selbst gebacken.",
+   "richtig": "hätte",
+   "falsch": [
+    "wäre",
+    "hättest",
+    "hättet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Konjunktiv II Vergangenheit: backen + haben; ich hätte gebacken. The matching form is hätte.",
+    "tr": "Buradaki dilbilgisi yapısı: Konjunktiv II Vergangenheit: backen + haben; ich hätte gebacken. Buna uyan biçim hätte olur.",
+    "sq": "Modeli gramatikor këtu është Konjunktiv II Vergangenheit: backen + haben; ich hätte gebacken. Forma që përputhet është hätte.",
+    "uk": "Граматична модель тут: Konjunktiv II Vergangenheit: backen + haben; ich hätte gebacken. Відповідна форма — hätte.",
+    "ar": "النمط النحوي هنا هو Konjunktiv II Vergangenheit: backen + haben; ich hätte gebacken. الصيغة المناسبة هي hätte.",
+    "fa": "الگوی دستوری اینجا چنین است: Konjunktiv II Vergangenheit: backen + haben; ich hätte gebacken. شکل مناسب hätte است."
+   }
+  },
+  {
+   "satz": "Mit einem früheren Zug ___ du pünktlich angekommen.",
+   "richtig": "wärst",
+   "falsch": [
+    "hättest",
+    "wären",
+    "wärt"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Konjunktiv II Vergangenheit: ankommen + sein; du wärst angekommen. The matching form is wärst.",
+    "tr": "Buradaki dilbilgisi yapısı: Konjunktiv II Vergangenheit: ankommen + sein; du wärst angekommen. Buna uyan biçim wärst olur.",
+    "sq": "Modeli gramatikor këtu është Konjunktiv II Vergangenheit: ankommen + sein; du wärst angekommen. Forma që përputhet është wärst.",
+    "uk": "Граматична модель тут: Konjunktiv II Vergangenheit: ankommen + sein; du wärst angekommen. Відповідна форма — wärst.",
+    "ar": "النمط النحوي هنا هو Konjunktiv II Vergangenheit: ankommen + sein; du wärst angekommen. الصيغة المناسبة هي wärst.",
+    "fa": "الگوی دستوری اینجا چنین است: Konjunktiv II Vergangenheit: ankommen + sein; du wärst angekommen. شکل مناسب wärst است."
+   }
+  },
+  {
+   "satz": "Bei schönem Wetter ___ wir zu Fuß gegangen.",
+   "richtig": "wären",
+   "falsch": [
+    "hätten",
+    "wäre",
+    "wärst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Konjunktiv II Vergangenheit: gehen + sein; wir wären gegangen. The matching form is wären.",
+    "tr": "Buradaki dilbilgisi yapısı: Konjunktiv II Vergangenheit: gehen + sein; wir wären gegangen. Buna uyan biçim wären olur.",
+    "sq": "Modeli gramatikor këtu është Konjunktiv II Vergangenheit: gehen + sein; wir wären gegangen. Forma që përputhet është wären.",
+    "uk": "Граматична модель тут: Konjunktiv II Vergangenheit: gehen + sein; wir wären gegangen. Відповідна форма — wären.",
+    "ar": "النمط النحوي هنا هو Konjunktiv II Vergangenheit: gehen + sein; wir wären gegangen. الصيغة المناسبة هي wären.",
+    "fa": "الگوی دستوری اینجا چنین است: Konjunktiv II Vergangenheit: gehen + sein; wir wären gegangen. شکل مناسب wären است."
+   }
+  },
+  {
+   "satz": "Mit mehr Übung ___ ihr den Text besser verstanden.",
+   "richtig": "hättet",
+   "falsch": [
+    "wärt",
+    "hätte",
+    "hättest"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Konjunktiv II Vergangenheit: verstehen + haben; ihr hättet verstanden. The matching form is hättet.",
+    "tr": "Buradaki dilbilgisi yapısı: Konjunktiv II Vergangenheit: verstehen + haben; ihr hättet verstanden. Buna uyan biçim hättet olur.",
+    "sq": "Modeli gramatikor këtu është Konjunktiv II Vergangenheit: verstehen + haben; ihr hättet verstanden. Forma që përputhet është hättet.",
+    "uk": "Граматична модель тут: Konjunktiv II Vergangenheit: verstehen + haben; ihr hättet verstanden. Відповідна форма — hättet.",
+    "ar": "النمط النحوي هنا هو Konjunktiv II Vergangenheit: verstehen + haben; ihr hättet verstanden. الصيغة المناسبة هي hättet.",
+    "fa": "الگوی دستوری اینجا چنین است: Konjunktiv II Vergangenheit: verstehen + haben; ihr hättet verstanden. شکل مناسب hättet است."
+   }
+  },
+  {
+   "satz": "Ohne den Wecker ___ Mia länger geschlafen.",
+   "richtig": "hätte",
+   "falsch": [
+    "wäre",
+    "hätten",
+    "hättet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Konjunktiv II Vergangenheit: schlafen + haben; Mia hätte geschlafen. The matching form is hätte.",
+    "tr": "Buradaki dilbilgisi yapısı: Konjunktiv II Vergangenheit: schlafen + haben; Mia hätte geschlafen. Buna uyan biçim hätte olur.",
+    "sq": "Modeli gramatikor këtu është Konjunktiv II Vergangenheit: schlafen + haben; Mia hätte geschlafen. Forma që përputhet është hätte.",
+    "uk": "Граматична модель тут: Konjunktiv II Vergangenheit: schlafen + haben; Mia hätte geschlafen. Відповідна форма — hätte.",
+    "ar": "النمط النحوي هنا هو Konjunktiv II Vergangenheit: schlafen + haben; Mia hätte geschlafen. الصيغة المناسبة هي hätte.",
+    "fa": "الگوی دستوری اینجا چنین است: Konjunktiv II Vergangenheit: schlafen + haben; Mia hätte geschlafen. شکل مناسب hätte است."
+   }
+  },
+  {
+   "satz": "Mit einer Einladung ___ ich gern gekommen.",
+   "richtig": "wäre",
+   "falsch": [
+    "hätte",
+    "wärst",
+    "wärt"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Konjunktiv II Vergangenheit: kommen + sein; ich wäre gekommen. The matching form is wäre.",
+    "tr": "Buradaki dilbilgisi yapısı: Konjunktiv II Vergangenheit: kommen + sein; ich wäre gekommen. Buna uyan biçim wäre olur.",
+    "sq": "Modeli gramatikor këtu është Konjunktiv II Vergangenheit: kommen + sein; ich wäre gekommen. Forma që përputhet është wäre.",
+    "uk": "Граматична модель тут: Konjunktiv II Vergangenheit: kommen + sein; ich wäre gekommen. Відповідна форма — wäre.",
+    "ar": "النمط النحوي هنا هو Konjunktiv II Vergangenheit: kommen + sein; ich wäre gekommen. الصيغة المناسبة هي wäre.",
+    "fa": "الگوی دستوری اینجا چنین است: Konjunktiv II Vergangenheit: kommen + sein; ich wäre gekommen. شکل مناسب wäre است."
+   }
+  },
+  {
+   "satz": "Ich wäre früher fertig gewesen, wenn ich den Text schon ___.",
+   "richtig": "gelesen hätte",
+   "falsch": [
+    "hätte gelesen",
+    "gelesen wäre",
+    "lesen hätte"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Nebensatz: Partizip II gelesen + hätte am Ende. The matching form is gelesen hätte.",
+    "tr": "Buradaki dilbilgisi yapısı: Nebensatz: Partizip II gelesen + hätte am Ende. Buna uyan biçim gelesen hätte olur.",
+    "sq": "Modeli gramatikor këtu është Nebensatz: Partizip II gelesen + hätte am Ende. Forma që përputhet është gelesen hätte.",
+    "uk": "Граматична модель тут: Nebensatz: Partizip II gelesen + hätte am Ende. Відповідна форма — gelesen hätte.",
+    "ar": "النمط النحوي هنا هو Nebensatz: Partizip II gelesen + hätte am Ende. الصيغة المناسبة هي gelesen hätte.",
+    "fa": "الگوی دستوری اینجا چنین است: Nebensatz: Partizip II gelesen + hätte am Ende. شکل مناسب gelesen hätte است."
+   }
+  },
+  {
+   "satz": "Wir hätten euch besucht, wenn ihr zu Hause ___.",
+   "richtig": "geblieben wärt",
+   "falsch": [
+    "wärt geblieben",
+    "geblieben hättet",
+    "bleiben wärt"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Nebensatz: bleiben + sein; geblieben wärt. The matching form is geblieben wärt.",
+    "tr": "Buradaki dilbilgisi yapısı: Nebensatz: bleiben + sein; geblieben wärt. Buna uyan biçim geblieben wärt olur.",
+    "sq": "Modeli gramatikor këtu është Nebensatz: bleiben + sein; geblieben wärt. Forma që përputhet është geblieben wärt.",
+    "uk": "Граматична модель тут: Nebensatz: bleiben + sein; geblieben wärt. Відповідна форма — geblieben wärt.",
+    "ar": "النمط النحوي هنا هو Nebensatz: bleiben + sein; geblieben wärt. الصيغة المناسبة هي geblieben wärt.",
+    "fa": "الگوی دستوری اینجا چنین است: Nebensatz: bleiben + sein; geblieben wärt. شکل مناسب geblieben wärt است."
+   }
+  },
+  {
+   "satz": "Du hättest den Weg gefunden, wenn du die Karte ___.",
+   "richtig": "mitgenommen hättest",
+   "falsch": [
+    "hättest mitgenommen",
+    "mitgenommen wärst",
+    "mitnehmen hättest"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Nebensatz: mitnehmen + haben; mitgenommen hättest. The matching form is mitgenommen hättest.",
+    "tr": "Buradaki dilbilgisi yapısı: Nebensatz: mitnehmen + haben; mitgenommen hättest. Buna uyan biçim mitgenommen hättest olur.",
+    "sq": "Modeli gramatikor këtu është Nebensatz: mitnehmen + haben; mitgenommen hättest. Forma që përputhet është mitgenommen hättest.",
+    "uk": "Граматична модель тут: Nebensatz: mitnehmen + haben; mitgenommen hättest. Відповідна форма — mitgenommen hättest.",
+    "ar": "النمط النحوي هنا هو Nebensatz: mitnehmen + haben; mitgenommen hättest. الصيغة المناسبة هي mitgenommen hättest.",
+    "fa": "الگوی دستوری اینجا چنین است: Nebensatz: mitnehmen + haben; mitgenommen hättest. شکل مناسب mitgenommen hättest است."
+   }
+  },
+  {
+   "satz": "Der Ausflug wäre länger gewesen, wenn wir früher ___.",
+   "richtig": "losgefahren wären",
+   "falsch": [
+    "wären losgefahren",
+    "losgefahren hätten",
+    "losfahren wären"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Nebensatz: losfahren + sein; losgefahren wären. The matching form is losgefahren wären.",
+    "tr": "Buradaki dilbilgisi yapısı: Nebensatz: losfahren + sein; losgefahren wären. Buna uyan biçim losgefahren wären olur.",
+    "sq": "Modeli gramatikor këtu është Nebensatz: losfahren + sein; losgefahren wären. Forma që përputhet është losgefahren wären.",
+    "uk": "Граматична модель тут: Nebensatz: losfahren + sein; losgefahren wären. Відповідна форма — losgefahren wären.",
+    "ar": "النمط النحوي هنا هو Nebensatz: losfahren + sein; losgefahren wären. الصيغة المناسبة هي losgefahren wären.",
+    "fa": "الگوی دستوری اینجا چنین است: Nebensatz: losfahren + sein; losgefahren wären. شکل مناسب losgefahren wären است."
+   }
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "id": "b2-partizip-als-adjektiv",
+ "level": "B2",
+ "titel": "Partizip als Adjektiv",
+ "regel": {
+  "en": "Partizip I usually describes an ongoing or active action; Partizip II often describes a completed action or result. Used before a noun, both take adjective endings: lachen → lachend → das lachende Kind; öffnen → geöffnet → die geöffnete Tür.",
+  "tr": "Partizip I genellikle süren veya etkin bir eylemi, Partizip II tamamlanmış eylemi veya sonucu anlatır. İsimden önce kullanıldıklarında ikisi de sıfat eki alır: lachen → lachend → das lachende Kind; öffnen → geöffnet → die geöffnete Tür.",
+  "sq": "Partizip I zakonisht përshkruan një veprim në vazhdim ose aktiv; Partizip II shpesh një veprim të përfunduar ose rezultat. Para një emri, të dyja marrin mbaresa mbiemërore: lachen → lachend → das lachende Kind; öffnen → geöffnet → die geöffnete Tür.",
+  "uk": "Partizip I зазвичай описує поточну або активну дію, Partizip II — завершену дію чи результат. Перед іменником обидві форми отримують прикметникові закінчення: lachen → lachend → das lachende Kind; öffnen → geöffnet → die geöffnete Tür.",
+  "ar": "يصف Partizip I عادةً فعلًا جاريًا أو نشطًا، ويصف Partizip II غالبًا فعلًا مكتملًا أو نتيجة. عند استخدامهما قبل الاسم يأخذان نهايات الصفات: lachen → lachend → das lachende Kind; öffnen → geöffnet → die geöffnete Tür.",
+  "fa": "Partizip I معمولاً کار درحال انجام یا فعال را نشان می‌دهد وPartizip II اغلب کار پایان‌یافته یا نتیجه را. هر دو پیش از اسم پسوند صفت می‌گیرند: lachen → lachend → das lachende Kind; öffnen → geöffnet → die geöffnete Tür."
+ },
+ "fragen": [
+  {
+   "satz": "Das ___ Kind winkt seiner Mutter.",
+   "richtig": "lachende",
+   "falsch": [
+    "lachenden",
+    "lachendes",
+    "lachender"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are Partizip I; das Kind, Nominativ → das lachende Kind. Therefore use lachende.",
+    "tr": "Gereken hâl ve isim biçimi: Partizip I; das Kind, Nominativ → das lachende Kind. Bu yüzden lachende kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë Partizip I; das Kind, Nominativ → das lachende Kind. Prandaj përdoret lachende.",
+    "uk": "Потрібний відмінок і форма іменника: Partizip I; das Kind, Nominativ → das lachende Kind. Тому вживаємо lachende.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما Partizip I; das Kind, Nominativ → das lachende Kind. لذلك نستخدم lachende.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: Partizip I; das Kind, Nominativ → das lachende Kind. بنابراین از lachende استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich sehe den ___ Bus.",
+   "richtig": "ankommenden",
+   "falsch": [
+    "ankommende",
+    "ankommender",
+    "ankommendes"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are Partizip I; den Bus, Akkusativ → den ankommenden Bus. Therefore use ankommenden.",
+    "tr": "Gereken hâl ve isim biçimi: Partizip I; den Bus, Akkusativ → den ankommenden Bus. Bu yüzden ankommenden kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë Partizip I; den Bus, Akkusativ → den ankommenden Bus. Prandaj përdoret ankommenden.",
+    "uk": "Потрібний відмінок і форма іменника: Partizip I; den Bus, Akkusativ → den ankommenden Bus. Тому вживаємо ankommenden.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما Partizip I; den Bus, Akkusativ → den ankommenden Bus. لذلك نستخدم ankommenden.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: Partizip I; den Bus, Akkusativ → den ankommenden Bus. بنابراین از ankommenden استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Eine ___ Frau fragt nach dem Weg.",
+   "richtig": "wartende",
+   "falsch": [
+    "wartenden",
+    "wartender",
+    "wartendes"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are Partizip I; eine Frau, Nominativ → eine wartende Frau. Therefore use wartende.",
+    "tr": "Gereken hâl ve isim biçimi: Partizip I; eine Frau, Nominativ → eine wartende Frau. Bu yüzden wartende kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë Partizip I; eine Frau, Nominativ → eine wartende Frau. Prandaj përdoret wartende.",
+    "uk": "Потрібний відмінок і форма іменника: Partizip I; eine Frau, Nominativ → eine wartende Frau. Тому вживаємо wartende.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما Partizip I; eine Frau, Nominativ → eine wartende Frau. لذلك نستخدم wartende.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: Partizip I; eine Frau, Nominativ → eine wartende Frau. بنابراین از wartende استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wir sprechen mit den ___ Gästen.",
+   "richtig": "reisenden",
+   "falsch": [
+    "reisende",
+    "reisender",
+    "reisendes"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are Partizip I; den Gästen, Dativ Plural → den reisenden Gästen. Therefore use reisenden.",
+    "tr": "Gereken hâl ve isim biçimi: Partizip I; den Gästen, Dativ Plural → den reisenden Gästen. Bu yüzden reisenden kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë Partizip I; den Gästen, Dativ Plural → den reisenden Gästen. Prandaj përdoret reisenden.",
+    "uk": "Потрібний відмінок і форма іменника: Partizip I; den Gästen, Dativ Plural → den reisenden Gästen. Тому вживаємо reisenden.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما Partizip I; den Gästen, Dativ Plural → den reisenden Gästen. لذلك نستخدم reisenden.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: Partizip I; den Gästen, Dativ Plural → den reisenden Gästen. بنابراین از reisenden استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "___ Wasser ist für die Küche wichtig.",
+   "richtig": "Fließendes",
+   "falsch": [
+    "Fließende",
+    "Fließenden",
+    "Fließender"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are Partizip I; ohne Artikel, Nominativ neutral → fließendes Wasser. Therefore use Fließendes.",
+    "tr": "Gereken hâl ve isim biçimi: Partizip I; ohne Artikel, Nominativ neutral → fließendes Wasser. Bu yüzden Fließendes kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë Partizip I; ohne Artikel, Nominativ neutral → fließendes Wasser. Prandaj përdoret Fließendes.",
+    "uk": "Потрібний відмінок і форма іменника: Partizip I; ohne Artikel, Nominativ neutral → fließendes Wasser. Тому вживаємо Fließendes.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما Partizip I; ohne Artikel, Nominativ neutral → fließendes Wasser. لذلك نستخدم Fließendes.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: Partizip I; ohne Artikel, Nominativ neutral → fließendes Wasser. بنابراین از Fließendes استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Die ___ Tür führt zum Garten.",
+   "richtig": "geöffnete",
+   "falsch": [
+    "geöffneten",
+    "geöffneter",
+    "geöffnetes"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are Partizip II; die Tür, Nominativ → die geöffnete Tür. Therefore use geöffnete.",
+    "tr": "Gereken hâl ve isim biçimi: Partizip II; die Tür, Nominativ → die geöffnete Tür. Bu yüzden geöffnete kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë Partizip II; die Tür, Nominativ → die geöffnete Tür. Prandaj përdoret geöffnete.",
+    "uk": "Потрібний відмінок і форма іменника: Partizip II; die Tür, Nominativ → die geöffnete Tür. Тому вживаємо geöffnete.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما Partizip II; die Tür, Nominativ → die geöffnete Tür. لذلك نستخدم geöffnete.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: Partizip II; die Tür, Nominativ → die geöffnete Tür. بنابراین از geöffnete استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich lege das ___ Hemd in den Schrank.",
+   "richtig": "gebügelte",
+   "falsch": [
+    "gebügelten",
+    "gebügeltes",
+    "gebügelter"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are Partizip II; das Hemd, Akkusativ → das gebügelte Hemd. Therefore use gebügelte.",
+    "tr": "Gereken hâl ve isim biçimi: Partizip II; das Hemd, Akkusativ → das gebügelte Hemd. Bu yüzden gebügelte kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë Partizip II; das Hemd, Akkusativ → das gebügelte Hemd. Prandaj përdoret gebügelte.",
+    "uk": "Потрібний відмінок і форма іменника: Partizip II; das Hemd, Akkusativ → das gebügelte Hemd. Тому вживаємо gebügelte.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما Partizip II; das Hemd, Akkusativ → das gebügelte Hemd. لذلك نستخدم gebügelte.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: Partizip II; das Hemd, Akkusativ → das gebügelte Hemd. بنابراین از gebügelte استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wir fahren mit einem ___ Fahrrad.",
+   "richtig": "geliehenen",
+   "falsch": [
+    "geliehene",
+    "geliehenem",
+    "geliehenes"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are Partizip II; einem Fahrrad, Dativ → einem geliehenen Fahrrad. Therefore use geliehenen.",
+    "tr": "Gereken hâl ve isim biçimi: Partizip II; einem Fahrrad, Dativ → einem geliehenen Fahrrad. Bu yüzden geliehenen kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë Partizip II; einem Fahrrad, Dativ → einem geliehenen Fahrrad. Prandaj përdoret geliehenen.",
+    "uk": "Потрібний відмінок і форма іменника: Partizip II; einem Fahrrad, Dativ → einem geliehenen Fahrrad. Тому вживаємо geliehenen.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما Partizip II; einem Fahrrad, Dativ → einem geliehenen Fahrrad. لذلك نستخدم geliehenen.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: Partizip II; einem Fahrrad, Dativ → einem geliehenen Fahrrad. بنابراین از geliehenen استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Sie liest die ___ Nachricht.",
+   "richtig": "geschriebene",
+   "falsch": [
+    "geschriebenen",
+    "geschriebener",
+    "geschriebenes"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are Partizip II; die Nachricht, Akkusativ → die geschriebene Nachricht. Therefore use geschriebene.",
+    "tr": "Gereken hâl ve isim biçimi: Partizip II; die Nachricht, Akkusativ → die geschriebene Nachricht. Bu yüzden geschriebene kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë Partizip II; die Nachricht, Akkusativ → die geschriebene Nachricht. Prandaj përdoret geschriebene.",
+    "uk": "Потрібний відмінок і форма іменника: Partizip II; die Nachricht, Akkusativ → die geschriebene Nachricht. Тому вживаємо geschriebene.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما Partizip II; die Nachricht, Akkusativ → die geschriebene Nachricht. لذلك نستخدم geschriebene.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: Partizip II; die Nachricht, Akkusativ → die geschriebene Nachricht. بنابراین از geschriebene استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Der Duft frisch ___ Brotes erfüllt die Küche.",
+   "richtig": "gebackenen",
+   "falsch": [
+    "gebackene",
+    "gebackenem",
+    "gebackener"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are Partizip II; Brotes, Genitiv neutral → frisch gebackenen Brotes. Therefore use gebackenen.",
+    "tr": "Gereken hâl ve isim biçimi: Partizip II; Brotes, Genitiv neutral → frisch gebackenen Brotes. Bu yüzden gebackenen kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë Partizip II; Brotes, Genitiv neutral → frisch gebackenen Brotes. Prandaj përdoret gebackenen.",
+    "uk": "Потрібний відмінок і форма іменника: Partizip II; Brotes, Genitiv neutral → frisch gebackenen Brotes. Тому вживаємо gebackenen.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما Partizip II; Brotes, Genitiv neutral → frisch gebackenen Brotes. لذلك نستخدم gebackenen.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: Partizip II; Brotes, Genitiv neutral → frisch gebackenen Brotes. بنابراین از gebackenen استفاده می‌کنیم."
+   }
+  }
+ ]
+}

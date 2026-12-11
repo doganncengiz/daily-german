@@ -1,0 +1,185 @@
+{
+ "id": "a1-w-fragen-und-satzstellung",
+ "level": "A1",
+ "titel": "W-Fragen und Satzstellung",
+ "regel": {
+  "en": "A W-Frage starts with a question word, followed by the conjugated verb. Choose the word that asks for the information in the answer: Wo wohnst du? / Wann beginnt der Kurs?.",
+  "tr": "W-Frage bir soru sözcüğüyle başlar; ardından çekimli fiil gelir. Yanıttaki bilgiyi soran sözcüğü seçin: Wo wohnst du? / Wann beginnt der Kurs?.",
+  "sq": "Një W-Frage fillon me fjalën pyetëse, pastaj vjen folja e zgjedhuar. Zgjidhni fjalën që pyet për informacionin në përgjigje: Wo wohnst du? / Wann beginnt der Kurs?.",
+  "uk": "W-Frage починається з питального слова, після якого йде дієслово. Виберіть слово, що запитує інформацію з відповіді: Wo wohnst du? / Wann beginnt der Kurs?.",
+  "ar": "تبدأ W-Frage بكلمة استفهام، ثم الفعل المصرّف. اختر الكلمة التي تسأل عن المعلومة الواردة في الإجابة: Wo wohnst du? / Wann beginnt der Kurs?.",
+  "fa": "W-Frage با واژهٔ پرسشی شروع می‌شود وسپس فعل صرف‌شده می‌آید. واژه‌ای را انتخاب کنید که اطلاعات پاسخ را می‌پرسد: Wo wohnst du? / Wann beginnt der Kurs?."
+ },
+ "fragen": [
+  {
+   "satz": "„___ wohnst du?“ – „In Köln.“",
+   "richtig": "Wo",
+   "falsch": [
+    "Wer",
+    "Was",
+    "Wen"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Wo? → in Köln. The matching form is Wo.",
+    "tr": "Buradaki dilbilgisi yapısı: Wo? → in Köln. Buna uyan biçim Wo olur.",
+    "sq": "Modeli gramatikor këtu është Wo? → in Köln. Forma që përputhet është Wo.",
+    "uk": "Граматична модель тут: Wo? → in Köln. Відповідна форма — Wo.",
+    "ar": "النمط النحوي هنا هو Wo? → in Köln. الصيغة المناسبة هي Wo.",
+    "fa": "الگوی دستوری اینجا چنین است: Wo? → in Köln. شکل مناسب Wo است."
+   }
+  },
+  {
+   "satz": "„___ beginnt der Kurs?“ – „Um neun Uhr.“",
+   "richtig": "Wann",
+   "falsch": [
+    "Wer",
+    "Wen",
+    "Was"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Wann? → um neun Uhr. The matching form is Wann.",
+    "tr": "Buradaki dilbilgisi yapısı: Wann? → um neun Uhr. Buna uyan biçim Wann olur.",
+    "sq": "Modeli gramatikor këtu është Wann? → um neun Uhr. Forma që përputhet është Wann.",
+    "uk": "Граматична модель тут: Wann? → um neun Uhr. Відповідна форма — Wann.",
+    "ar": "النمط النحوي هنا هو Wann? → um neun Uhr. الصيغة المناسبة هي Wann.",
+    "fa": "الگوی دستوری اینجا چنین است: Wann? → um neun Uhr. شکل مناسب Wann است."
+   }
+  },
+  {
+   "satz": "„___ heißt du?“ – „Mia.“",
+   "richtig": "Wie",
+   "falsch": [
+    "Wo",
+    "Wann",
+    "Wen"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Wie heißt du? → Mia. The matching form is Wie.",
+    "tr": "Buradaki dilbilgisi yapısı: Wie heißt du? → Mia. Buna uyan biçim Wie olur.",
+    "sq": "Modeli gramatikor këtu është Wie heißt du? → Mia. Forma që përputhet është Wie.",
+    "uk": "Граматична модель тут: Wie heißt du? → Mia. Відповідна форма — Wie.",
+    "ar": "النمط النحوي هنا هو Wie heißt du? → Mia. الصيغة المناسبة هي Wie.",
+    "fa": "الگوی دستوری اینجا چنین است: Wie heißt du? → Mia. شکل مناسب Wie است."
+   }
+  },
+  {
+   "satz": "„___ kommt mit?“ – „Ali.“",
+   "richtig": "Wer",
+   "falsch": [
+    "Wen",
+    "Was",
+    "Wann"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Wer? → Ali, Nominativ. The matching form is Wer.",
+    "tr": "Buradaki dilbilgisi yapısı: Wer? → Ali, Nominativ. Buna uyan biçim Wer olur.",
+    "sq": "Modeli gramatikor këtu është Wer? → Ali, Nominativ. Forma që përputhet është Wer.",
+    "uk": "Граматична модель тут: Wer? → Ali, Nominativ. Відповідна форма — Wer.",
+    "ar": "النمط النحوي هنا هو Wer? → Ali, Nominativ. الصيغة المناسبة هي Wer.",
+    "fa": "الگوی دستوری اینجا چنین است: Wer? → Ali, Nominativ. شکل مناسب Wer است."
+   }
+  },
+  {
+   "satz": "„___ kaufst du?“ – „Ein Brot.“",
+   "richtig": "Was",
+   "falsch": [
+    "Wer",
+    "Wen",
+    "Wann"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Was? → ein Brot. The matching form is Was.",
+    "tr": "Buradaki dilbilgisi yapısı: Was? → ein Brot. Buna uyan biçim Was olur.",
+    "sq": "Modeli gramatikor këtu është Was? → ein Brot. Forma që përputhet është Was.",
+    "uk": "Граматична модель тут: Was? → ein Brot. Відповідна форма — Was.",
+    "ar": "النمط النحوي هنا هو Was? → ein Brot. الصيغة المناسبة هي Was.",
+    "fa": "الگوی دستوری اینجا چنین است: Was? → ein Brot. شکل مناسب Was است."
+   }
+  },
+  {
+   "satz": "„___ kommst du?“ – „Aus Spanien.“",
+   "richtig": "Woher",
+   "falsch": [
+    "Wohin",
+    "Wer",
+    "Was"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Woher? → aus Spanien. The matching form is Woher.",
+    "tr": "Buradaki dilbilgisi yapısı: Woher? → aus Spanien. Buna uyan biçim Woher olur.",
+    "sq": "Modeli gramatikor këtu është Woher? → aus Spanien. Forma që përputhet është Woher.",
+    "uk": "Граматична модель тут: Woher? → aus Spanien. Відповідна форма — Woher.",
+    "ar": "النمط النحوي هنا هو Woher? → aus Spanien. الصيغة المناسبة هي Woher.",
+    "fa": "الگوی دستوری اینجا چنین است: Woher? → aus Spanien. شکل مناسب Woher است."
+   }
+  },
+  {
+   "satz": "„___ fährst du?“ – „Nach Berlin.“",
+   "richtig": "Wohin",
+   "falsch": [
+    "Woher",
+    "Wer",
+    "Wen"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is Wohin? → nach Berlin. The matching form is Wohin.",
+    "tr": "Buradaki dilbilgisi yapısı: Wohin? → nach Berlin. Buna uyan biçim Wohin olur.",
+    "sq": "Modeli gramatikor këtu është Wohin? → nach Berlin. Forma që përputhet është Wohin.",
+    "uk": "Граматична модель тут: Wohin? → nach Berlin. Відповідна форма — Wohin.",
+    "ar": "النمط النحوي هنا هو Wohin? → nach Berlin. الصيغة المناسبة هي Wohin.",
+    "fa": "الگوی دستوری اینجا چنین است: Wohin? → nach Berlin. شکل مناسب Wohin است."
+   }
+  },
+  {
+   "satz": "„Wie ___?“ – „Ich heiße Ali.“",
+   "richtig": "heißt du",
+   "falsch": [
+    "du heißen",
+    "heißen du",
+    "heißt ich"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is W-Frage: Wie + heißt + du. The matching form is heißt du.",
+    "tr": "Buradaki dilbilgisi yapısı: W-Frage: Wie + heißt + du. Buna uyan biçim heißt du olur.",
+    "sq": "Modeli gramatikor këtu është W-Frage: Wie + heißt + du. Forma që përputhet është heißt du.",
+    "uk": "Граматична модель тут: W-Frage: Wie + heißt + du. Відповідна форма — heißt du.",
+    "ar": "النمط النحوي هنا هو W-Frage: Wie + heißt + du. الصيغة المناسبة هي heißt du.",
+    "fa": "الگوی دستوری اینجا چنین است: W-Frage: Wie + heißt + du. شکل مناسب heißt du است."
+   }
+  },
+  {
+   "satz": "„Wo ___?“ – „Wir wohnen in Bonn.“",
+   "richtig": "wohnt ihr",
+   "falsch": [
+    "ihr wohnen",
+    "wohnen ihr",
+    "wohnt wir"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is W-Frage: Wo + wohnt + ihr. The matching form is wohnt ihr.",
+    "tr": "Buradaki dilbilgisi yapısı: W-Frage: Wo + wohnt + ihr. Buna uyan biçim wohnt ihr olur.",
+    "sq": "Modeli gramatikor këtu është W-Frage: Wo + wohnt + ihr. Forma që përputhet është wohnt ihr.",
+    "uk": "Граматична модель тут: W-Frage: Wo + wohnt + ihr. Відповідна форма — wohnt ihr.",
+    "ar": "النمط النحوي هنا هو W-Frage: Wo + wohnt + ihr. الصيغة المناسبة هي wohnt ihr.",
+    "fa": "الگوی دستوری اینجا چنین است: W-Frage: Wo + wohnt + ihr. شکل مناسب wohnt ihr است."
+   }
+  },
+  {
+   "satz": "„Wann ___?“ – „Um acht Uhr.“",
+   "richtig": "kommt der Bus",
+   "falsch": [
+    "der Bus kommen",
+    "kommen der Bus",
+    "kommst der Bus"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is W-Frage: Wann + kommt + der Bus. The matching form is kommt der Bus.",
+    "tr": "Buradaki dilbilgisi yapısı: W-Frage: Wann + kommt + der Bus. Buna uyan biçim kommt der Bus olur.",
+    "sq": "Modeli gramatikor këtu është W-Frage: Wann + kommt + der Bus. Forma që përputhet është kommt der Bus.",
+    "uk": "Граматична модель тут: W-Frage: Wann + kommt + der Bus. Відповідна форма — kommt der Bus.",
+    "ar": "النمط النحوي هنا هو W-Frage: Wann + kommt + der Bus. الصيغة المناسبة هي kommt der Bus.",
+    "fa": "الگوی دستوری اینجا چنین است: W-Frage: Wann + kommt + der Bus. شکل مناسب kommt der Bus است."
+   }
+  }
+ ]
+}

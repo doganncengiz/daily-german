@@ -1,0 +1,185 @@
+{
+ "id": "a2-partizip-ii",
+ "level": "A2",
+ "titel": "Partizip II",
+ "regel": {
+  "en": "Partizip II is used with haben or sein in Perfekt. Regular verbs usually use ge-…-t; strong verbs often use -en, and inseparable prefixes do not add ge-: machen → gemacht; lesen → gelesen; einkaufen → eingekauft; besuchen → besucht.",
+  "tr": "Partizip II, Perfekt içinde haben veya sein ile kullanılır. Düzenli fiiller genellikle ge-…-t, güçlü fiiller sıklıkla -en alır; ayrılmayan ön eklerden önce ge- gelmez: machen → gemacht; lesen → gelesen; einkaufen → eingekauft; besuchen → besucht.",
+  "sq": "Partizip II përdoret me haben ose sein në Perfekt. Foljet e rregullta zakonisht marrin ge-…-t, të fortat shpesh -en, ndërsa parashtesat e pandashme nuk marrin ge-: machen → gemacht; lesen → gelesen; einkaufen → eingekauft; besuchen → besucht.",
+  "uk": "Partizip II вживається з haben або sein у Perfekt. Правильні дієслова зазвичай мають ge-…-t, сильні часто -en, а невідокремлювані префікси не додають ge-: machen → gemacht; lesen → gelesen; einkaufen → eingekauft; besuchen → besucht.",
+  "ar": "يستخدم Partizip II مع haben أو sein في Perfekt. تأخذ الأفعال المنتظمة عادةً ge-…-t، والقوية غالبًا -en، ولا تضاف ge- إلى السوابق غير القابلة للفصل: machen → gemacht; lesen → gelesen; einkaufen → eingekauft; besuchen → besucht.",
+  "fa": "Partizip II در Perfekt با haben یا sein می‌آید. فعل‌های باقاعده معمولاً ge-…-t وقوی‌ها اغلب -en می‌گیرند؛ پیشوندهای جدانشدنی ge- نمی‌گیرند: machen → gemacht; lesen → gelesen; einkaufen → eingekauft; besuchen → besucht."
+ },
+ "fragen": [
+  {
+   "satz": "Ich habe gestern lange ___.",
+   "richtig": "gearbeitet",
+   "falsch": [
+    "arbeiten",
+    "arbeitete",
+    "arbeitet"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is arbeiten → Partizip II gearbeitet. The matching form is gearbeitet.",
+    "tr": "Buradaki dilbilgisi yapısı: arbeiten → Partizip II gearbeitet. Buna uyan biçim gearbeitet olur.",
+    "sq": "Modeli gramatikor këtu është arbeiten → Partizip II gearbeitet. Forma që përputhet është gearbeitet.",
+    "uk": "Граматична модель тут: arbeiten → Partizip II gearbeitet. Відповідна форма — gearbeitet.",
+    "ar": "النمط النحوي هنا هو arbeiten → Partizip II gearbeitet. الصيغة المناسبة هي gearbeitet.",
+    "fa": "الگوی دستوری اینجا چنین است: arbeiten → Partizip II gearbeitet. شکل مناسب gearbeitet است."
+   }
+  },
+  {
+   "satz": "Wir haben Brot ___.",
+   "richtig": "gekauft",
+   "falsch": [
+    "kaufen",
+    "kaufte",
+    "kauft"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is kaufen → Partizip II gekauft. The matching form is gekauft.",
+    "tr": "Buradaki dilbilgisi yapısı: kaufen → Partizip II gekauft. Buna uyan biçim gekauft olur.",
+    "sq": "Modeli gramatikor këtu është kaufen → Partizip II gekauft. Forma që përputhet është gekauft.",
+    "uk": "Граматична модель тут: kaufen → Partizip II gekauft. Відповідна форма — gekauft.",
+    "ar": "النمط النحوي هنا هو kaufen → Partizip II gekauft. الصيغة المناسبة هي gekauft.",
+    "fa": "الگوی دستوری اینجا چنین است: kaufen → Partizip II gekauft. شکل مناسب gekauft است."
+   }
+  },
+  {
+   "satz": "Mia hat ein Buch ___.",
+   "richtig": "gelesen",
+   "falsch": [
+    "lesen",
+    "las",
+    "liest"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is lesen → Partizip II gelesen. The matching form is gelesen.",
+    "tr": "Buradaki dilbilgisi yapısı: lesen → Partizip II gelesen. Buna uyan biçim gelesen olur.",
+    "sq": "Modeli gramatikor këtu është lesen → Partizip II gelesen. Forma që përputhet është gelesen.",
+    "uk": "Граматична модель тут: lesen → Partizip II gelesen. Відповідна форма — gelesen.",
+    "ar": "النمط النحوي هنا هو lesen → Partizip II gelesen. الصيغة المناسبة هي gelesen.",
+    "fa": "الگوی دستوری اینجا چنین است: lesen → Partizip II gelesen. شکل مناسب gelesen است."
+   }
+  },
+  {
+   "satz": "Du hast den Schlüssel ___.",
+   "richtig": "gefunden",
+   "falsch": [
+    "finden",
+    "fand",
+    "findest"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is finden → Partizip II gefunden. The matching form is gefunden.",
+    "tr": "Buradaki dilbilgisi yapısı: finden → Partizip II gefunden. Buna uyan biçim gefunden olur.",
+    "sq": "Modeli gramatikor këtu është finden → Partizip II gefunden. Forma që përputhet është gefunden.",
+    "uk": "Граматична модель тут: finden → Partizip II gefunden. Відповідна форма — gefunden.",
+    "ar": "النمط النحوي هنا هو finden → Partizip II gefunden. الصيغة المناسبة هي gefunden.",
+    "fa": "الگوی دستوری اینجا چنین است: finden → Partizip II gefunden. شکل مناسب gefunden است."
+   }
+  },
+  {
+   "satz": "Ihr habt eure Oma ___.",
+   "richtig": "besucht",
+   "falsch": [
+    "besuchen",
+    "besuchte",
+    "besuchst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is besuchen → Partizip II besucht. The matching form is besucht.",
+    "tr": "Buradaki dilbilgisi yapısı: besuchen → Partizip II besucht. Buna uyan biçim besucht olur.",
+    "sq": "Modeli gramatikor këtu është besuchen → Partizip II besucht. Forma që përputhet është besucht.",
+    "uk": "Граматична модель тут: besuchen → Partizip II besucht. Відповідна форма — besucht.",
+    "ar": "النمط النحوي هنا هو besuchen → Partizip II besucht. الصيغة المناسبة هي besucht.",
+    "fa": "الگوی دستوری اینجا چنین است: besuchen → Partizip II besucht. شکل مناسب besucht است."
+   }
+  },
+  {
+   "satz": "Ich habe heute ___.",
+   "richtig": "eingekauft",
+   "falsch": [
+    "einkaufen",
+    "einkaufte",
+    "einkaufst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is einkaufen → Partizip II eingekauft. The matching form is eingekauft.",
+    "tr": "Buradaki dilbilgisi yapısı: einkaufen → Partizip II eingekauft. Buna uyan biçim eingekauft olur.",
+    "sq": "Modeli gramatikor këtu është einkaufen → Partizip II eingekauft. Forma që përputhet është eingekauft.",
+    "uk": "Граматична модель тут: einkaufen → Partizip II eingekauft. Відповідна форма — eingekauft.",
+    "ar": "النمط النحوي هنا هو einkaufen → Partizip II eingekauft. الصيغة المناسبة هي eingekauft.",
+    "fa": "الگوی دستوری اینجا چنین است: einkaufen → Partizip II eingekauft. شکل مناسب eingekauft است."
+   }
+  },
+  {
+   "satz": "Wir haben auf die Frage ___.",
+   "richtig": "geantwortet",
+   "falsch": [
+    "antworten",
+    "antwortete",
+    "antwortest"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is antworten → Partizip II geantwortet. The matching form is geantwortet.",
+    "tr": "Buradaki dilbilgisi yapısı: antworten → Partizip II geantwortet. Buna uyan biçim geantwortet olur.",
+    "sq": "Modeli gramatikor këtu është antworten → Partizip II geantwortet. Forma që përputhet është geantwortet.",
+    "uk": "Граматична модель тут: antworten → Partizip II geantwortet. Відповідна форма — geantwortet.",
+    "ar": "النمط النحوي هنا هو antworten → Partizip II geantwortet. الصيغة المناسبة هي geantwortet.",
+    "fa": "الگوی دستوری اینجا چنین است: antworten → Partizip II geantwortet. شکل مناسب geantwortet است."
+   }
+  },
+  {
+   "satz": "Sie hat den Satz ___.",
+   "richtig": "verstanden",
+   "falsch": [
+    "verstehen",
+    "verstand",
+    "versteht"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is verstehen → Partizip II verstanden. The matching form is verstanden.",
+    "tr": "Buradaki dilbilgisi yapısı: verstehen → Partizip II verstanden. Buna uyan biçim verstanden olur.",
+    "sq": "Modeli gramatikor këtu është verstehen → Partizip II verstanden. Forma që përputhet është verstanden.",
+    "uk": "Граматична модель тут: verstehen → Partizip II verstanden. Відповідна форма — verstanden.",
+    "ar": "النمط النحوي هنا هو verstehen → Partizip II verstanden. الصيغة المناسبة هي verstanden.",
+    "fa": "الگوی دستوری اینجا چنین است: verstehen → Partizip II verstanden. شکل مناسب verstanden است."
+   }
+  },
+  {
+   "satz": "Du hast in Köln ___.",
+   "richtig": "studiert",
+   "falsch": [
+    "studieren",
+    "studierte",
+    "studierst"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is studieren → Partizip II studiert, ohne ge-. The matching form is studiert.",
+    "tr": "Buradaki dilbilgisi yapısı: studieren → Partizip II studiert, ohne ge-. Buna uyan biçim studiert olur.",
+    "sq": "Modeli gramatikor këtu është studieren → Partizip II studiert, ohne ge-. Forma që përputhet është studiert.",
+    "uk": "Граматична модель тут: studieren → Partizip II studiert, ohne ge-. Відповідна форма — studiert.",
+    "ar": "النمط النحوي هنا هو studieren → Partizip II studiert, ohne ge-. الصيغة المناسبة هي studiert.",
+    "fa": "الگوی دستوری اینجا چنین است: studieren → Partizip II studiert, ohne ge-. شکل مناسب studiert است."
+   }
+  },
+  {
+   "satz": "Er ist nach Hause ___.",
+   "richtig": "gegangen",
+   "falsch": [
+    "gehen",
+    "ging",
+    "geht"
+   ],
+   "erklaerung": {
+    "en": "The grammatical pattern here is gehen → Partizip II gegangen. The matching form is gegangen.",
+    "tr": "Buradaki dilbilgisi yapısı: gehen → Partizip II gegangen. Buna uyan biçim gegangen olur.",
+    "sq": "Modeli gramatikor këtu është gehen → Partizip II gegangen. Forma që përputhet është gegangen.",
+    "uk": "Граматична модель тут: gehen → Partizip II gegangen. Відповідна форма — gegangen.",
+    "ar": "النمط النحوي هنا هو gehen → Partizip II gegangen. الصيغة المناسبة هي gegangen.",
+    "fa": "الگوی دستوری اینجا چنین است: gehen → Partizip II gegangen. شکل مناسب gegangen است."
+   }
+  }
+ ]
+}

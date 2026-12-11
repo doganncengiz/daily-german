@@ -1,0 +1,185 @@
+{
+ "id": "b1-genitiv",
+ "level": "B1",
+ "titel": "Genitiv",
+ "regel": {
+  "en": "Genitiv often expresses possession or belonging. Masculine and neuter singular nouns usually add -s or -es; the articles are des or der: des Mannes / des Kindes / der Frau / der Kinder.",
+  "tr": "Genitiv sıklıkla sahiplik veya aitlik bildirir. Eril ve nötr tekil isimler genellikle -s veya -es alır; artikeller des veya der olur: des Mannes / des Kindes / der Frau / der Kinder.",
+  "sq": "Genitiv shpesh shpreh zotërim ose përkatësi. Emrat mashkullorë dhe asnjanës në njëjës zakonisht marrin -s ose -es; nyjat janë des ose der: des Mannes / des Kindes / der Frau / der Kinder.",
+  "uk": "Genitiv часто виражає володіння або належність. Іменники чоловічого й середнього роду в однині зазвичай отримують -s або -es; артиклі — des або der: des Mannes / des Kindes / der Frau / der Kinder.",
+  "ar": "يعبّر Genitiv غالبًا عن الملكية أو الانتماء. تأخذ الأسماء المذكرة والمحايدة المفردة عادةً -s أو -es، وتكون الأداة des أو der: des Mannes / des Kindes / der Frau / der Kinder.",
+  "fa": "Genitiv اغلب مالکیت یا تعلق را نشان می‌دهد. اسم‌های مذکر وخنثی مفرد معمولاً -s یا -es می‌گیرند وحرف تعریف des یا der است: des Mannes / des Kindes / der Frau / der Kinder."
+ },
+ "fragen": [
+  {
+   "satz": "Die Farbe ___ Fahrrads gefällt mir.",
+   "richtig": "des",
+   "falsch": [
+    "dem",
+    "den",
+    "der"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are das Fahrrad → Genitiv des Fahrrads. Therefore use des.",
+    "tr": "Gereken hâl ve isim biçimi: das Fahrrad → Genitiv des Fahrrads. Bu yüzden des kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë das Fahrrad → Genitiv des Fahrrads. Prandaj përdoret des.",
+    "uk": "Потрібний відмінок і форма іменника: das Fahrrad → Genitiv des Fahrrads. Тому вживаємо des.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما das Fahrrad → Genitiv des Fahrrads. لذلك نستخدم des.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: das Fahrrad → Genitiv des Fahrrads. بنابراین از des استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Das ist die Tasche ___ Lehrerin.",
+   "richtig": "der",
+   "falsch": [
+    "die",
+    "den",
+    "des"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Lehrerin → Genitiv der Lehrerin. Therefore use der.",
+    "tr": "Gereken hâl ve isim biçimi: die Lehrerin → Genitiv der Lehrerin. Bu yüzden der kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Lehrerin → Genitiv der Lehrerin. Prandaj përdoret der.",
+    "uk": "Потрібний відмінок і форма іменника: die Lehrerin → Genitiv der Lehrerin. Тому вживаємо der.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Lehrerin → Genitiv der Lehrerin. لذلك نستخدم der.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Lehrerin → Genitiv der Lehrerin. بنابراین از der استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wie lautet die Adresse ___?",
+   "richtig": "unseres Hauses",
+   "falsch": [
+    "unserem Haus",
+    "unseren Haus",
+    "unser Haus"
+   ],
+   "erklaerung": {
+    "en": "The required construction is Genitiv neutral: die Adresse unseres Hauses. This gives unseres Hauses.",
+    "tr": "Gereken yapı: Genitiv neutral: die Adresse unseres Hauses. Bu nedenle unseres Hauses kullanılır.",
+    "sq": "Ndërtimi i kërkuar është Genitiv neutral: die Adresse unseres Hauses. Prandaj përdoret unseres Hauses.",
+    "uk": "Потрібна конструкція: Genitiv neutral: die Adresse unseres Hauses. Тому вживаємо unseres Hauses.",
+    "ar": "التركيب المطلوب هو Genitiv neutral: die Adresse unseres Hauses. لذلك نستخدم unseres Hauses.",
+    "fa": "ساختار لازم چنین است: Genitiv neutral: die Adresse unseres Hauses. بنابراین از unseres Hauses استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Hier sind die Bücher ___ Kinder.",
+   "richtig": "der",
+   "falsch": [
+    "die",
+    "den",
+    "des"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Kinder → Genitiv Plural der Kinder. Therefore use der.",
+    "tr": "Gereken hâl ve isim biçimi: die Kinder → Genitiv Plural der Kinder. Bu yüzden der kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Kinder → Genitiv Plural der Kinder. Prandaj përdoret der.",
+    "uk": "Потрібний відмінок і форма іменника: die Kinder → Genitiv Plural der Kinder. Тому вживаємо der.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Kinder → Genitiv Plural der Kinder. لذلك نستخدم der.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Kinder → Genitiv Plural der Kinder. بنابراین از der استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Der Titel ___ Buches klingt interessant.",
+   "richtig": "eines",
+   "falsch": [
+    "einem",
+    "einen",
+    "einer"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are das Buch → Genitiv eines Buches. Therefore use eines.",
+    "tr": "Gereken hâl ve isim biçimi: das Buch → Genitiv eines Buches. Bu yüzden eines kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë das Buch → Genitiv eines Buches. Prandaj përdoret eines.",
+    "uk": "Потрібний відмінок і форма іменника: das Buch → Genitiv eines Buches. Тому вживаємо eines.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما das Buch → Genitiv eines Buches. لذلك نستخدم eines.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: das Buch → Genitiv eines Buches. بنابراین از eines استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Das ist das Fahrrad ___ Bruders.",
+   "richtig": "meines",
+   "falsch": [
+    "meinem",
+    "meinen",
+    "meiner"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are der Bruder → Genitiv meines Bruders. Therefore use meines.",
+    "tr": "Gereken hâl ve isim biçimi: der Bruder → Genitiv meines Bruders. Bu yüzden meines kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë der Bruder → Genitiv meines Bruders. Prandaj përdoret meines.",
+    "uk": "Потрібний відмінок і форма іменника: der Bruder → Genitiv meines Bruders. Тому вживаємо meines.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما der Bruder → Genitiv meines Bruders. لذلك نستخدم meines.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: der Bruder → Genitiv meines Bruders. بنابراین از meines استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Die Küche ___ Wohnung ist hell.",
+   "richtig": "unserer",
+   "falsch": [
+    "unsere",
+    "unseren",
+    "unseres"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are die Wohnung → Genitiv unserer Wohnung. Therefore use unserer.",
+    "tr": "Gereken hâl ve isim biçimi: die Wohnung → Genitiv unserer Wohnung. Bu yüzden unserer kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë die Wohnung → Genitiv unserer Wohnung. Prandaj përdoret unserer.",
+    "uk": "Потрібний відмінок і форма іменника: die Wohnung → Genitiv unserer Wohnung. Тому вживаємо unserer.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما die Wohnung → Genitiv unserer Wohnung. لذلك نستخدم unserer.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: die Wohnung → Genitiv unserer Wohnung. بنابراین از unserer استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Ich kenne den Namen ___ Hundes.",
+   "richtig": "deines",
+   "falsch": [
+    "deinem",
+    "deinen",
+    "deiner"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are der Hund → Genitiv deines Hundes. Therefore use deines.",
+    "tr": "Gereken hâl ve isim biçimi: der Hund → Genitiv deines Hundes. Bu yüzden deines kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë der Hund → Genitiv deines Hundes. Prandaj përdoret deines.",
+    "uk": "Потрібний відмінок і форма іменника: der Hund → Genitiv deines Hundes. Тому вживаємо deines.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما der Hund → Genitiv deines Hundes. لذلك نستخدم deines.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: der Hund → Genitiv deines Hundes. بنابراین از deines استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Die Farbe des ___ gefällt mir.",
+   "richtig": "Hauses",
+   "falsch": [
+    "Haus",
+    "Häuser",
+    "Häusern"
+   ],
+   "erklaerung": {
+    "en": "The required construction is Genitiv Singular: das Haus → des Hauses. This gives Hauses.",
+    "tr": "Gereken yapı: Genitiv Singular: das Haus → des Hauses. Bu nedenle Hauses kullanılır.",
+    "sq": "Ndërtimi i kërkuar është Genitiv Singular: das Haus → des Hauses. Prandaj përdoret Hauses.",
+    "uk": "Потрібна конструкція: Genitiv Singular: das Haus → des Hauses. Тому вживаємо Hauses.",
+    "ar": "التركيب المطلوب هو Genitiv Singular: das Haus → des Hauses. لذلك نستخدم Hauses.",
+    "fa": "ساختار لازم چنین است: Genitiv Singular: das Haus → des Hauses. بنابراین از Hauses استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Die Öffnungszeiten ___ Geschäfts stehen an der Tür.",
+   "richtig": "dieses",
+   "falsch": [
+    "diesem",
+    "diesen",
+    "dieser"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are das Geschäft → Genitiv dieses Geschäfts. Therefore use dieses.",
+    "tr": "Gereken hâl ve isim biçimi: das Geschäft → Genitiv dieses Geschäfts. Bu yüzden dieses kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë das Geschäft → Genitiv dieses Geschäfts. Prandaj përdoret dieses.",
+    "uk": "Потрібний відмінок і форма іменника: das Geschäft → Genitiv dieses Geschäfts. Тому вживаємо dieses.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما das Geschäft → Genitiv dieses Geschäfts. لذلك نستخدم dieses.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: das Geschäft → Genitiv dieses Geschäfts. بنابراین از dieses استفاده می‌کنیم."
+   }
+  }
+ ]
+}

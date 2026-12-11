@@ -1,0 +1,185 @@
+{
+ "id": "a1-verbkonjugation-praesens",
+ "level": "A1",
+ "titel": "Verbkonjugation Präsens",
+ "regel": {
+  "en": "In Präsens the verb agrees with its subject. Regular endings are ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en; some verbs change their stem.",
+  "tr": "Präsens içinde fiil özneyle uyumlu olur. Düzenli ekler ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en; bazı fiillerin kökü değişir.",
+  "sq": "Në Präsens folja përshtatet me kryefjalën. Mbaresat e rregullta janë ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en; disa folje ndryshojnë temën.",
+  "uk": "У Präsens дієслово узгоджується з підметом. Звичайні закінчення: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en; деякі дієслова змінюють основу.",
+  "ar": "في Präsens يتوافق الفعل مع الفاعل. النهايات المنتظمة هي ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en؛ وتتغير جذور بعض الأفعال.",
+  "fa": "در Präsens فعل با فاعل هماهنگ است. پسوندهای باقاعده ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en هستند؛ ریشهٔ برخی فعل‌ها تغییر می‌کند."
+ },
+ "fragen": [
+  {
+   "satz": "Ich ___ in Köln.",
+   "richtig": "wohne",
+   "falsch": [
+    "wohnt",
+    "wohnst",
+    "wohnen"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: ich + wohnen → wohne. Use wohne, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: ich + wohnen → wohne. Başka kişi veya sayı biçimi yerine wohne kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: ich + wohnen → wohne. Përdoret wohne, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: ich + wohnen → wohne. Уживаємо wohne, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: ich + wohnen → wohne. نستخدم wohne وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: ich + wohnen → wohne. از wohne استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Du ___ Deutsch.",
+   "richtig": "lernst",
+   "falsch": [
+    "lernt",
+    "lerne",
+    "lernen"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: du + lernen → lernst. Use lernst, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: du + lernen → lernst. Başka kişi veya sayı biçimi yerine lernst kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: du + lernen → lernst. Përdoret lernst, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: du + lernen → lernst. Уживаємо lernst, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: du + lernen → lernst. نستخدم lernst وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: du + lernen → lernst. از lernst استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Mia ___ im Büro.",
+   "richtig": "arbeitet",
+   "falsch": [
+    "arbeiten",
+    "arbeite",
+    "arbeitest"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: sie + arbeiten → arbeitet. Use arbeitet, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: sie + arbeiten → arbeitet. Başka kişi veya sayı biçimi yerine arbeitet kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: sie + arbeiten → arbeitet. Përdoret arbeitet, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: sie + arbeiten → arbeitet. Уживаємо arbeitet, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: sie + arbeiten → arbeitet. نستخدم arbeitet وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: sie + arbeiten → arbeitet. از arbeitet استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Wir ___ gern.",
+   "richtig": "kochen",
+   "falsch": [
+    "kocht",
+    "koche",
+    "kochst"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: wir + kochen → kochen. Use kochen, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: wir + kochen → kochen. Başka kişi veya sayı biçimi yerine kochen kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: wir + kochen → kochen. Përdoret kochen, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: wir + kochen → kochen. Уживаємо kochen, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: wir + kochen → kochen. نستخدم kochen وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: wir + kochen → kochen. از kochen استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Ihr ___ heute Brot.",
+   "richtig": "kauft",
+   "falsch": [
+    "kaufen",
+    "kaufe",
+    "kaufst"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: ihr + kaufen → kauft. Use kauft, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: ihr + kaufen → kauft. Başka kişi veya sayı biçimi yerine kauft kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: ihr + kaufen → kauft. Përdoret kauft, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: ihr + kaufen → kauft. Уживаємо kauft, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: ihr + kaufen → kauft. نستخدم kauft وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: ihr + kaufen → kauft. از kauft استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Die Kinder ___ im Park.",
+   "richtig": "spielen",
+   "falsch": [
+    "spielt",
+    "spiele",
+    "spielst"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: sie (Plural) + spielen → spielen. Use spielen, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: sie (Plural) + spielen → spielen. Başka kişi veya sayı biçimi yerine spielen kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: sie (Plural) + spielen → spielen. Përdoret spielen, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: sie (Plural) + spielen → spielen. Уживаємо spielen, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: sie (Plural) + spielen → spielen. نستخدم spielen وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: sie (Plural) + spielen → spielen. از spielen استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Du ___ sehr leise.",
+   "richtig": "sprichst",
+   "falsch": [
+    "spricht",
+    "spreche",
+    "sprechen"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: du + sprechen → sprichst. Use sprichst, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: du + sprechen → sprichst. Başka kişi veya sayı biçimi yerine sprichst kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: du + sprechen → sprichst. Përdoret sprichst, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: du + sprechen → sprichst. Уживаємо sprichst, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: du + sprechen → sprichst. نستخدم sprichst وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: du + sprechen → sprichst. از sprichst استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Er ___ ein Buch.",
+   "richtig": "liest",
+   "falsch": [
+    "lese",
+    "lesen",
+    "lest"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: er + lesen → liest. Use liest, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: er + lesen → liest. Başka kişi veya sayı biçimi yerine liest kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: er + lesen → liest. Përdoret liest, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: er + lesen → liest. Уживаємо liest, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: er + lesen → liest. نستخدم liest وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: er + lesen → liest. از liest استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Ihr ___ den Bus.",
+   "richtig": "nehmt",
+   "falsch": [
+    "nimmt",
+    "nehmen",
+    "nimmst"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: ihr + nehmen → nehmt. Use nehmt, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: ihr + nehmen → nehmt. Başka kişi veya sayı biçimi yerine nehmt kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: ihr + nehmen → nehmt. Përdoret nehmt, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: ihr + nehmen → nehmt. Уживаємо nehmt, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: ihr + nehmen → nehmt. نستخدم nehmt وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: ihr + nehmen → nehmt. از nehmt استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  },
+  {
+   "satz": "Ich ___ die Tasche.",
+   "richtig": "trage",
+   "falsch": [
+    "trägt",
+    "tragen",
+    "trägst"
+   ],
+   "erklaerung": {
+    "en": "The subject requires this verb form: ich + tragen → trage. Use trage, not a form for another person or number.",
+    "tr": "Özne bu fiil biçimini gerektirir: ich + tragen → trage. Başka kişi veya sayı biçimi yerine trage kullanılır.",
+    "sq": "Kryefjala kërkon këtë formë foljore: ich + tragen → trage. Përdoret trage, jo një formë për një vetë ose numër tjetër.",
+    "uk": "Підмет вимагає такої форми дієслова: ich + tragen → trage. Уживаємо trage, а не форму іншої особи чи числа.",
+    "ar": "يتطلب الفاعل صيغة الفعل التالية: ich + tragen → trage. نستخدم trage وليس صيغة لشخص أو عدد آخر.",
+    "fa": "فاعل به این شکل فعل نیاز دارد: ich + tragen → trage. از trage استفاده می‌کنیم، نه شکل مربوط به شخص یا شمار دیگر."
+   }
+  }
+ ]
+}

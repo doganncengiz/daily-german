@@ -1,0 +1,185 @@
+{
+ "id": "a2-wechselpraepositionen",
+ "level": "A2",
+ "titel": "Wechselpräpositionen",
+ "regel": {
+  "en": "an, auf, hinter, in, neben, über, unter, vor and zwischen are Wechselpräpositionen. A location takes Dativ and a destination takes Akkusativ: Wo? → Dativ; Wohin? → Akkusativ.",
+  "tr": "an, auf, hinter, in, neben, über, unter, vor ve zwischen Wechselpräpositionen grubundadır. Konum Dativ, hedef Akkusativ gerektirir: Wo? → Dativ; Wohin? → Akkusativ.",
+  "sq": "an, auf, hinter, in, neben, über, unter, vor dhe zwischen janë Wechselpräpositionen. Vendndodhja kërkon Dativ, destinacioni Akkusativ: Wo? → Dativ; Wohin? → Akkusativ.",
+  "uk": "an, auf, hinter, in, neben, über, unter, vor та zwischen — Wechselpräpositionen. Місце перебування вимагає Dativ, напрямок до місця — Akkusativ: Wo? → Dativ; Wohin? → Akkusativ.",
+  "ar": "تُعد an وauf وhinter وin وneben وüber وunter وvor وzwischen من Wechselpräpositionen. المكان الثابت يأخذ Dativ والوجهة تأخذ Akkusativ: Wo? → Dativ; Wohin? → Akkusativ.",
+  "fa": "an، auf، hinter، in، neben، über، unter، vor وzwischen از Wechselpräpositionen هستند. محل حضور با Dativ ومقصد با Akkusativ می‌آید: Wo? → Dativ; Wohin? → Akkusativ."
+ },
+ "fragen": [
+  {
+   "satz": "Das Buch liegt schon auf ___ Tisch.",
+   "richtig": "dem",
+   "falsch": [
+    "den",
+    "der",
+    "des"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are Wo? auf + Dativ; der Tisch. Therefore use dem.",
+    "tr": "Gereken hâl ve isim biçimi: Wo? auf + Dativ; der Tisch. Bu yüzden dem kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë Wo? auf + Dativ; der Tisch. Prandaj përdoret dem.",
+    "uk": "Потрібний відмінок і форма іменника: Wo? auf + Dativ; der Tisch. Тому вживаємо dem.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما Wo? auf + Dativ; der Tisch. لذلك نستخدم dem.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: Wo? auf + Dativ; der Tisch. بنابراین از dem استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wohin hängst du das Bild? An ___ Wand.",
+   "richtig": "die",
+   "falsch": [
+    "der",
+    "den",
+    "dem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are Wohin? an + Akkusativ; die Wand. Therefore use die.",
+    "tr": "Gereken hâl ve isim biçimi: Wohin? an + Akkusativ; die Wand. Bu yüzden die kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë Wohin? an + Akkusativ; die Wand. Prandaj përdoret die.",
+    "uk": "Потрібний відмінок і форма іменника: Wohin? an + Akkusativ; die Wand. Тому вживаємо die.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما Wohin? an + Akkusativ; die Wand. لذلك نستخدم die.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: Wohin? an + Akkusativ; die Wand. بنابراین از die استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Der Stuhl steht hinter ___ Tür.",
+   "richtig": "der",
+   "falsch": [
+    "die",
+    "den",
+    "das"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are Wo? hinter + Dativ; die Tür. Therefore use der.",
+    "tr": "Gereken hâl ve isim biçimi: Wo? hinter + Dativ; die Tür. Bu yüzden der kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë Wo? hinter + Dativ; die Tür. Prandaj përdoret der.",
+    "uk": "Потрібний відмінок і форма іменника: Wo? hinter + Dativ; die Tür. Тому вживаємо der.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما Wo? hinter + Dativ; die Tür. لذلك نستخدم der.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: Wo? hinter + Dativ; die Tür. بنابراین از der استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Bitte steck den Schlüssel in ___ Tasche hinein.",
+   "richtig": "meine",
+   "falsch": [
+    "meiner",
+    "meinem",
+    "meinen"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are Wohin? in + Akkusativ; die Tasche. Therefore use meine.",
+    "tr": "Gereken hâl ve isim biçimi: Wohin? in + Akkusativ; die Tasche. Bu yüzden meine kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë Wohin? in + Akkusativ; die Tasche. Prandaj përdoret meine.",
+    "uk": "Потрібний відмінок і форма іменника: Wohin? in + Akkusativ; die Tasche. Тому вживаємо meine.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما Wohin? in + Akkusativ; die Tasche. لذلك نستخدم meine.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: Wohin? in + Akkusativ; die Tasche. بنابراین از meine استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Neben ___ Bruder sitzt Mia.",
+   "richtig": "ihrem",
+   "falsch": [
+    "ihren",
+    "ihr",
+    "ihrer"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are Wo? neben + Dativ; der Bruder. Therefore use ihrem.",
+    "tr": "Gereken hâl ve isim biçimi: Wo? neben + Dativ; der Bruder. Bu yüzden ihrem kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë Wo? neben + Dativ; der Bruder. Prandaj përdoret ihrem.",
+    "uk": "Потрібний відмінок і форма іменника: Wo? neben + Dativ; der Bruder. Тому вживаємо ihrem.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما Wo? neben + Dativ; der Bruder. لذلك نستخدم ihrem.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: Wo? neben + Dativ; der Bruder. بنابراین از ihrem استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Die Lampe hängt seit gestern über ___ Tisch.",
+   "richtig": "dem",
+   "falsch": [
+    "den",
+    "der",
+    "des"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are Wo? über + Dativ; der Tisch. Therefore use dem.",
+    "tr": "Gereken hâl ve isim biçimi: Wo? über + Dativ; der Tisch. Bu yüzden dem kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë Wo? über + Dativ; der Tisch. Prandaj përdoret dem.",
+    "uk": "Потрібний відмінок і форма іменника: Wo? über + Dativ; der Tisch. Тому вживаємо dem.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما Wo? über + Dativ; der Tisch. لذلك نستخدم dem.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: Wo? über + Dativ; der Tisch. بنابراین از dem استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wohin schiebst du die Kiste? Unter ___ Bett.",
+   "richtig": "das",
+   "falsch": [
+    "dem",
+    "der",
+    "den"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are Wohin? unter + Akkusativ; das Bett. Therefore use das.",
+    "tr": "Gereken hâl ve isim biçimi: Wohin? unter + Akkusativ; das Bett. Bu yüzden das kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë Wohin? unter + Akkusativ; das Bett. Prandaj përdoret das.",
+    "uk": "Потрібний відмінок і форма іменника: Wohin? unter + Akkusativ; das Bett. Тому вживаємо das.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما Wohin? unter + Akkusativ; das Bett. لذلك نستخدم das.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: Wohin? unter + Akkusativ; das Bett. بنابراین از das استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wohin stellst du das Fahrrad? Vor ___ Garage.",
+   "richtig": "die",
+   "falsch": [
+    "der",
+    "den",
+    "dem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are Wohin? vor + Akkusativ; die Garage. Therefore use die.",
+    "tr": "Gereken hâl ve isim biçimi: Wohin? vor + Akkusativ; die Garage. Bu yüzden die kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë Wohin? vor + Akkusativ; die Garage. Prandaj përdoret die.",
+    "uk": "Потрібний відмінок і форма іменника: Wohin? vor + Akkusativ; die Garage. Тому вживаємо die.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما Wohin? vor + Akkusativ; die Garage. لذلك نستخدم die.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: Wohin? vor + Akkusativ; die Garage. بنابراین از die استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Zwischen ___ Fenstern steht ein kleiner Tisch.",
+   "richtig": "den",
+   "falsch": [
+    "die",
+    "der",
+    "das"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are Wo? zwischen + Dativ Plural. Therefore use den.",
+    "tr": "Gereken hâl ve isim biçimi: Wo? zwischen + Dativ Plural. Bu yüzden den kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë Wo? zwischen + Dativ Plural. Prandaj përdoret den.",
+    "uk": "Потрібний відмінок і форма іменника: Wo? zwischen + Dativ Plural. Тому вживаємо den.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما Wo? zwischen + Dativ Plural. لذلك نستخدم den.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: Wo? zwischen + Dativ Plural. بنابراین از den استفاده می‌کنیم."
+   }
+  },
+  {
+   "satz": "Wir wohnen in ___ kleinen Wohnung.",
+   "richtig": "einer",
+   "falsch": [
+    "eine",
+    "einen",
+    "einem"
+   ],
+   "erklaerung": {
+    "en": "The required case and noun form are Wo? in + Dativ; die Wohnung. Therefore use einer.",
+    "tr": "Gereken hâl ve isim biçimi: Wo? in + Dativ; die Wohnung. Bu yüzden einer kullanılır.",
+    "sq": "Rasa dhe forma e kërkuar e emrit janë Wo? in + Dativ; die Wohnung. Prandaj përdoret einer.",
+    "uk": "Потрібний відмінок і форма іменника: Wo? in + Dativ; die Wohnung. Тому вживаємо einer.",
+    "ar": "الحالة الإعرابية وصيغة الاسم المطلوبتان هما Wo? in + Dativ; die Wohnung. لذلك نستخدم einer.",
+    "fa": "حالت دستوری و شکل اسمِ لازم چنین است: Wo? in + Dativ; die Wohnung. بنابراین از einer استفاده می‌کنیم."
+   }
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Start: Für dich</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,700;6..72,800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1a1a1a}a:hover{color:#000}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #ffffff; position: relative; overflow: hidden; font-family: Inter, system-ui, sans-serif; color: #1a1a1a">
+
+<header style="display: flex; align-items: center; justify-content: space-between; padding: 58px 20px 6px 20px">
+<h1 style="margin: 0; font-family: Newsreader, Georgia, serif; font-size: 34px; font-weight: 800; letter-spacing: -0.8px">Lesen</h1>
+<div style="display: flex; align-items: center; gap: 6px">
+<button aria-label="Suchen" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.5 15.5L20 20"></path></svg>
+</button>
+<button aria-label="Niveau wählen, aktuell A2" style="height: 44px; display: flex; align-items: center">
+<span style="display: flex; align-items: center; gap: 4px; height: 36px; padding: 0 12px 0 14px; border-radius: 18px; background: {{accent}}; color: #ffffff; font-size: 15px; font-weight: 700">A2
+<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg>
+</span>
+</button>
+</div>
+</header>
+
+<nav aria-label="Themen" style="display: flex; gap: 14px; padding: 8px 20px 16px 20px; overflow: hidden">
+<sc-for list="{{areas}}" as="area" hint-placeholder-count="6">
+<button style="display: flex; flex-direction: column; align-items: center; gap: 7px; width: 62px; flex-shrink: 0">
+<span style="width: 58px; height: 58px; border-radius: 29px; display: flex; align-items: center; justify-content: center; background: {{area.bg}}">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="{{area.fg}}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="{{area.icon}}"></path></svg>
+</span>
+<span style="font-size: 12px; font-weight: {{area.weight}}; color: #1a1a1a; white-space: nowrap">{{area.label}}</span>
+</button>
+</sc-for>
+</nav>
+
+<div style="height: 8px; background: #f0efec"></div>
+
+<a href="Lesen.dc.html" style="display: block; text-decoration: none; color: #1a1a1a">
+<div data-picture-slot style="width: 390px; height: 220px; background: #dfe3e8; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #4a5562">Foto: Bürgeramt, Formulare</div>
+<div style="padding: 16px 20px 18px 20px; border-bottom: 1px solid #e6e4df">
+<p style="margin: 0 0 6px 0; font-size: 11px; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: {{accent}}">Ämter und Papiere</p>
+<h2 style="margin: 0 0 8px 0; font-family: Newsreader, Georgia, serif; font-size: 27px; line-height: 32px; font-weight: 400; letter-spacing: -0.4px">Anmeldung: Mina meldet ihre neue Wohnung an</h2>
+<p style="margin: 0; font-size: 13px; color: #6b6b6b">3 Min. · Lesen und hören</p>
+</div>
+</a>
+
+<a href="Lesen.dc.html" style="display: flex; gap: 14px; padding: 16px 20px; border-bottom: 1px solid #e6e4df; text-decoration: none; color: #1a1a1a">
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 11px; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: {{accent}}">Unterwegs</span>
+<span style="font-family: Newsreader, Georgia, serif; font-size: 21px; line-height: 26px; font-weight: 400; letter-spacing: -0.2px">Was sich bei der Bahn im Dezember ändert</span>
+<span style="font-size: 12px; color: #6b6b6b">4 Min. · Lesen und hören</span>
+</div>
+<div data-picture-slot style="width: 104px; height: 78px; flex-shrink: 0; background: #e7e2db; display: flex; align-items: center; justify-content: center; font-size: 11px; color: #5e5246">Foto: Zug</div>
+</a>
+
+<a href="Lesen.dc.html" style="display: flex; gap: 14px; padding: 16px 20px; border-bottom: 1px solid #e6e4df; text-decoration: none; color: #1a1a1a">
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 11px; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: {{accent}}">Freizeit und Sport</span>
+<span style="font-family: Newsreader, Georgia, serif; font-size: 21px; line-height: 26px; font-weight: 400; letter-spacing: -0.2px">50+1-Regel: Wem gehört ein Fußballverein?</span>
+<span style="font-size: 12px; color: #6b6b6b">4 Min. · Lesen und hören</span>
+</div>
+<div data-picture-slot style="width: 104px; height: 78px; flex-shrink: 0; background: #dde8e2; display: flex; align-items: center; justify-content: center; font-size: 11px; color: #3d5a4f">Foto: Stadion</div>
+</a>
+
+<nav aria-label="Hauptmenü" style="position: absolute; left: 20px; right: 20px; bottom: 26px; height: 64px; border-radius: 32px; background: rgba(250,250,248,0.96); box-shadow: 0 6px 24px rgba(0,0,0,0.12), 0 0 0 1px rgba(0,0,0,0.05); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; padding: 0 6px">
+<a href="Artboard-bnb7.dc.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; gap: 3px; height: 52px; justify-content: center; border-radius: 26px; background: #e9e7e2; text-decoration: none; color: #1a1a1a; font-size: 12px; font-weight: 700">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"></path><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"></path></svg>
+Lesen</a>
+<a href="Artboard-bnb7.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 3px; height: 52px; justify-content: center; text-decoration: none; color: #4a4a4a; font-size: 12px; font-weight: 500">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4a4a4a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"></path></svg>
+Wörter</a>
+<a href="Artboard-bnb7.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 3px; height: 52px; justify-content: center; text-decoration: none; color: #4a4a4a; font-size: 12px; font-weight: 500">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4a4a4a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"></path></svg>
+Einstellungen</a>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#1f3b57","options":["#1f3b57","#b4441c","#2f5d50","#1a1a1a"]},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+const accent = this.props.accent ?? '#1f3b57';
+const I = {
+edit: 'M4 7h10M18 7h2M4 17h4M12 17h8M16 5v4M10 15v4',
+doc: 'M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5',
+train: 'M7 4h10a2 2 0 0 1 2 2v9a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V6a2 2 0 0 1 2-2zM5 11h14M8 21l2-3M16 21l-2-3',
+work: 'M4 8h16v11H4zM9 8V5h6v3M4 13h16',
+fest: 'M12 3l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.8z',
+ball: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7.5l3.8 2.8-1.5 4.4H9.7l-1.5-4.4z',
+leaf: 'M5 19c0-8 5-13 14-14-1 9-6 14-14 14zM5 19l7-7',
+};
+const area = (label, icon, on) => ({ label, icon, bg: on ? accent : '#f0efec', fg: on ? '#ffffff' : '#1a1a1a', weight: on ? 700 : 500 });
+return {
+accent,
+areas: [area('Für dich', I.edit, true), area('Ämter', I.doc), area('Unterwegs', I.train), area('Arbeit', I.work), area('Feste', I.fest), area('Sport', I.ball), area('Wissen', I.leaf)],
+};
+}
+}
+</script>
+</body>
+</html>

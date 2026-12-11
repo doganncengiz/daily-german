@@ -1,0 +1,380 @@
+# Codex tasks: the reader app
+
+Tasks for the mobile app in `app/`. Read `app/AGENTS.md` first (brief,
+stack, design, rules). Do only the task the user names. Claude reviews the
+result and the user tests it on an iPhone with Expo Go.
+
+## Task 4: apply the agreed design to the prototype (status: done 2026-12-11, reviewed by Claude)
+
+### Why
+
+The user tested Task 1 on an iPhone: word meanings and feel are good, but
+the colours, the layout and the way text is set were not. The user chose
+an editorial look like The Athletic's app and approved a mockup. Rebuild
+the prototype's screens to match it. The logic you wrote in Task 1
+(selection, separable groups, preferences, audio) stays; this task is
+layout, type, colour and navigation.
+
+### The mockup
+
+Three phone screens, 390×844. Claude wrote them as HTML; read the source
+in `app/design/` (copied there for you): `Start.html` (home), `Lesen.html`
+(reader), `Wort.html` (reader with a word tapped). Inline styles give exact
+sizes, weights, spacing and colours. Match them closely; where React
+Native differs from HTML, keep the look, not the markup. Ignore
+`{{…}}` holes: `{{accent}}` is `#1f3b57`, `{{tint}}` is `#dbe4ee`.
+
+### What to build
+
+- **Tabs.** Expo Router tabs at the bottom: Lesen, Wörter, Einstellungen,
+  drawn as the mockup's floating rounded bar (system tab bar is fine if
+  you style it to match; say which you chose). Wörter lists saved lemmas
+  with their translation (simple list; flashcards come later).
+- **Start (Lesen tab).** Header "Lesen" (serif, heavy), search icon
+  (no function yet, hide it if it has no action: say which), and the level
+  pill "A2 ▾" that opens a small menu or sheet with A1–C1. The chosen
+  level is stored and every topic opens at it.
+  Area circles in a horizontal scroll: "Für dich" first, then the nine
+  areas from the feed (`bereich`; short labels: Ämter, Unterwegs, Arbeit,
+  Feste, Sport, Wissen, Wohnen, Gesundheit, Familie). Tapping an area
+  filters the list; "Für dich" shows topics from followed areas (all
+  areas when none are followed). Long-press or a "Bearbeiten" action to
+  follow/unfollow areas is enough; keep it simple and say what you did.
+  Topic list as in the mockup: first topic as a large card, the rest as
+  rows. **No photos yet** (they come later): the large card shows no
+  image, rows show no thumbnail, but keep the components able to take an
+  optional image later without a redesign.
+- **Reader.** As `Lesen.html`: back to Lesen, level pill "A2 ▾" in the
+  header (switches level in place, as the user asked: compare levels),
+  "Aa" for text size (three sizes is enough, stored), area eyebrow,
+  serif title, subtitle, a meta line, body in serif 20/32, marked words
+  with a dotted underline (not bold colour). Floating dark audio bar at
+  the bottom as in the mockup, only where audio exists.
+- **Word panel.** As `Wort.html`: tapped words tinted, the surface form
+  ("nimmt … mit"), lemma in serif, a small label ("Verb · trennbar" only
+  for `sep` groups; otherwise leave the label out, the feed has no word
+  classes), the translation in the chosen language, an "Im Text" box with
+  the sentence the word is in (cut the paragraph at the sentence
+  boundaries around the tapped word, using the rule in `app/FEED.md`),
+  and "Wort speichern". **No language chips** in the panel.
+- **Einstellungen.** Translation language (six languages, written in their
+  own script: English, Türkçe, Shqip, Українська, العربية, فارسی), level,
+  text size. Right-to-left only for Arabic and Persian translation text.
+- **Saved words keep their sentence.** When a word is saved, store the
+  lemma, the translation in all six languages and the "Im Text" sentence,
+  so the Wörter tab and later flashcards can show it.
+
+### Type and colour
+
+- Serif: the iOS system serif (New York). React Native on iOS accepts
+  `fontFamily: 'ui-serif'`; confirm in `node_modules/react-native` that SDK
+  58 supports it, else use `'Georgia'` and say so. Do not add font
+  packages (no network). Sans: the system font.
+- Colours: ink `#1a1a1a`, muted `#6b6b6b`, accent `#1f3b57`, selected tint
+  `#dbe4ee`, light fill `#f0efec`, hairline `#e6e4df`, white ground.
+  Put them in `src/reader/theme.ts`; remove the old purple palette.
+- Keep 44-point tap targets, safe areas and Dynamic Type limits from Task 1.
+
+### Rules
+
+- No new packages, no network. If something truly needs a package, stop
+  and name it in the report.
+- Do not edit anything outside `app/` and do not touch `app/AGENTS.md`,
+  `app/PLAN.md`, `app/TAKIP.md` or this file.
+- Do not copy The Athletic's name, logo, fonts or artwork; the look is a
+  reference only.
+
+### Checks before you finish
+
+- `npx tsc --noEmit` passes; `node scripts/check-reader.mjs` passes and
+  is extended with a test for the "Im Text" sentence cut (including a
+  sentence split across `sep` parts and one with "Dr." or a date).
+- `npx expo export --platform ios` bundles (delete the output afterwards).
+- Write `app/CODEX_APP_REPORT.md` (replace the Task 1 text): what changed,
+  choices you made where this spec left room, what still differs from the
+  mockup, and what the user should look at on the phone.
+
+## Task 3: separable-verb records the feed cannot place yet (status: done 2026-12-10; awaiting Claude review)
+
+`python3 build_feed.py --strict` now stops with 46 errors from
+`lesen_trennbar.json` (Task 10 of `CODEX_LESEN.md`; read its report
+`lesen/REVIEW_TASK10.md`). The records are right; the format and the build
+are too narrow. Three cases, plus the seven pairs Task 10 left out:
+
+1. **Ambiguous particle**: the particle word occurs more than once in the
+   sentence (`auf` as prefix and as preposition). Add an optional
+   `particleIndex`: 0-based occurrence among the whole-word matches of
+   `particle` in its sentence, counted over the **whole** sentence. Without
+   it, the particle must occur exactly once in that sentence.
+2. **Particle before the verb** (`Hinzu kommen …`, `Fest steht …`): the
+   build currently searches only after the verb. Search the whole sentence;
+   `particleIndex` decides when needed.
+3. **One verb, two particles** (`geht hoch und runter`, `stellt … vor und
+   zurück`, `legte … daneben und darüber`): allow two records to share one
+   verb token. The verb token links to the first of them (file order); the
+   other record links only its particle, as a `sep` group of one token.
+   Mark such a second record with `"sharedVerb": true`; a one-token group
+   is valid only for those.
+4. **Verb and particle in different fragments** (the 7 pairs in the Task 10
+   report, split at dates or `Dr.`): add an optional `particleS`, the
+   sentence index of the particle; `particleIndex` then counts in that
+   sentence. Add the 7 records. Fragments may differ, the paragraph may not.
+
+Then:
+- Fill `particleIndex` / `sharedVerb` / `particleS` in `lesen_trennbar.json`
+  wherever needed, reading each sentence (do not guess by position).
+- Update `check_trennbar.py` and `build_feed.py` to the same rules (one
+  shared helper if practical), extend `tests/test_feed.py` with a case for
+  each of the four, update `app/FEED.md` and the record format in
+  `CODEX_LESEN.md` Task 10.
+- Note: Claude changed one record on 2026-12-10 (`fehlerkultur` B1: the
+  source now reads `berief … ein`, lemma `einberufen`) and re-saved the file
+  with indent 1; keep that.
+
+Checks: `python3 check_trennbar.py`, `python3 build_feed.py --strict`
+(all topics, 0 errors), the sample build into `app/feed-sample`,
+`python3 -m unittest`, `python3 build_lesen.py website`. Report in
+`app/REPORT_TASK3.md`: counts per case, records changed, test results, and
+the final number of `sep` pairs in the full feed.
+
+One-line prompt: `Read app/CODEX_APP.md and do Task 3.`
+
+## Task 2: feed build, validation and sample package (status: done 2026-12-10, reviewed by Claude)
+
+Implement the content feed exactly as specified in `app/FEED.md` (read it
+fully; the five open decisions there are settled: all as proposed). This is
+step 3 of the agreed order; Claude reviews your result as step 4.
+
+### What to write
+
+1. **`build_feed.py`** in the repository root, Python 3 standard library
+   only (like the other build scripts).
+   - `python3 build_feed.py` → `website/feed/v1/` for all topics.
+   - `python3 build_feed.py --only anmeldung apotheke bahn --out app/feed-sample`
+     → `app/feed-sample/v1/` (the sample package; commit-ready, about
+     250 KB).
+   - Validates the sources (FEED.md rules 1–7) **before writing anything**
+     and the output (rules 8–11) after; exits non-zero with every error
+     listed, one per line, with file, level and paragraph.
+   - Tokenising and lookup: import `WORD` and `resolve` from
+     `lesen_woerter.py` so the feed and the coverage checker cannot drift.
+     Remove `*` before tokenising; every word inside a `*…*` span gets that
+     span's `kw` index (spans are numbered in order, 0–4).
+   - Questions, options and titles are tokenised too. Unresolved words there
+     stay plain strings and are counted as a **warning** for now (a Codex
+     dictionary task is adding them); `--strict` turns the warning into an
+     error. Text words (`absaetze`) must always resolve.
+   - `audioBase` defaults to the relative `../../audio/`, resolved against
+     the URL of `index.json` (works on GitHub Pages; FEED.md allows a
+     relative value, note it there). Audio files are only referenced, never
+     copied; check them in the repository's `audio/` folder and read their
+     fingerprint from `audio/manifest.json`.
+   - Separable verbs (`sep`): read `lesen_trennbar.json` if it exists (format
+     in `CODEX_LESEN.md`, Task 10) and apply it; without the file, emit no
+     `sep`. Combined entries go into the topic's `dict` under the key
+     `sep:<lemma>`.
+   - Deterministic output: same input → byte-identical topic files (sorted
+     `dict` keys, fixed key order, `ensure_ascii=False`, compact
+     separators). Only `index.json` carries a timestamp.
+2. **`lesen_ids.json`** in the repository root: every current id as
+   `"live"`, with the registry rules from FEED.md.
+3. **Tests** in `tests/test_feed.py` (`python3 -m unittest`):
+   - every paragraph round-trips (joined segments = source without `*`);
+   - feed tokens equal `lesen_woerter.py` tokens for all 505 texts;
+   - building twice gives identical topic files;
+   - changing one dictionary entry changes `v` only for topics that use
+     that form;
+   - a live id without a file fails; a retired id that comes back fails;
+   - a broken source (5th marked word missing, `c` = 3, unknown `bereich`)
+     fails with a readable message.
+   Tests work on temporary copies, never on the real sources.
+4. Update `app/FEED.md` where the implementation made a detail concrete
+   (relative `audioBase`, `sep:` keys, warning vs error). Do not change the
+   design otherwise; if something in it is wrong, say so in the report.
+
+### Do not
+
+- Edit `lesen/*.json`, `lesen_woerterbuch.json`, `audio/` or the other
+  build scripts. Do not hook `build_feed.py` into `build_site.py` yet (step
+  5, after review).
+- Generate audio, install packages, commit.
+
+### Checks before you finish
+
+- `python3 build_feed.py` (all topics) passes; print the totals (topics,
+  bytes, gzip bytes, question-word warnings).
+- The sample build passes and `python3 -m unittest` passes.
+- `python3 build_lesen.py` still passes.
+
+### Report
+
+`app/REPORT_TASK2.md`: files written, how each FEED.md rule is enforced
+(rule number → function), test list with results, totals, and anything in
+FEED.md you think is wrong or underspecified.
+
+One-line prompt: `Read app/CODEX_APP.md and do Task 2.`
+
+## Task 1: reading-screen prototype (status: open since 2026-12-10; the feed schema is reviewed and the full feed builds)
+
+Note (2026-12-09): use the sample package from
+Task 2 (`app/feed-sample/v1/`) instead of the `make-sample.mjs` script
+below, and render the pre-tokenised segments instead of tokenising in the
+app. Separable verbs (2026-12-10): a word object with `sep` belongs to a
+group in its paragraph (see `app/FEED.md`, word objects). Tapping either
+part highlights every token of that group and shows the combined entry
+(the `d` key it carries, `sep:<lemma>`), e.g. "rief … an" → anrufen.
+`bahn` C1 paragraph 2 has two groups to test with.
+
+### Why
+
+The user worries that a React Native app will not feel as good as a native
+iPhone app. This prototype answers that question early, before the content
+feed and the other screens exist. It is judged by feel on a real iPhone:
+tapping words, scrolling, the word panel, the audio player. Polish of these
+few interactions matters more than breadth. Anything not listed here is out
+of scope (questions, flashcards, settings screen, downloads, onboarding).
+
+### Project
+
+**Setup already done by Claude (2026-12-10), because Codex's sandbox has
+no network.** `app/` now holds a fresh `create-expo-app` project: Expo SDK
+58.1.2, React Native 0.88, TypeScript, Expo Router with routes in
+`app/src/app/`, and `node_modules/` installed. Every dependency listed below
+is installed (plus `expo-asset`, a required peer of `expo-audio`).
+`npx tsc --noEmit` passes and `npx expo-doctor` reports 20/20. So:
+- Do not run `create-expo-app`, `npm install` or `npx expo install`; you
+  need no network. If you find you truly need another package, stop and
+  name it in the report; Claude installs it.
+- The template's `AGENTS.md` (not copied) says to fetch Expo docs online.
+  You cannot; read the type definitions in `node_modules/` instead
+  (`expo-audio`, `expo-router`, `@gorhom/bottom-sheet`), since SDK 58 APIs
+  may differ from what you remember.
+- The template demo (`src/app/explore.tsx`, `src/components/*`,
+  `src/hooks/*`, `src/constants/theme.ts`, `src/global.css`,
+  `scripts/reset-project.js`) is yours to replace or delete.
+- Skip `npx expo-doctor` (it needs the network); Claude runs it after you.
+
+The original setup rules, kept for reference:
+- Expo project with its root in `app/` (so `app/package.json`). Keep the
+  existing `app/AGENTS.md`, `app/PLAN.md`, `app/TAKIP.md` and this file
+  untouched. `create-expo-app` refuses a non-empty folder: create it in a
+  temporary folder and move the files in.
+- Latest stable Expo SDK, TypeScript strict, Expo Router with routes in
+  `app/src/app/` (not `app/app/`). The user's Expo Go app supports only the
+  latest SDK.
+- Add every dependency with `npx expo install` so versions match the SDK.
+  Only Expo Go compatible libraries (no custom native code). Expected set:
+  `expo-router`, `expo-audio`, `expo-haptics`,
+  `react-native-gesture-handler`, `react-native-reanimated`,
+  `@gorhom/bottom-sheet`, `@react-native-async-storage/async-storage`,
+  `react-native-safe-area-context`. Anything else: say why in the report.
+- `node_modules/` and Expo caches must be git-ignored.
+- Do not edit anything outside `app/`. Reading files from the parent folder
+  is fine.
+
+### Sample data
+
+Write `app/scripts/make-sample.mjs` (plain Node, no dependencies). It reads
+from the parent project and writes into the app:
+
+- Topics: `../lesen/frei_anmeldung.json`, `../lesen/frei_apotheke.json`,
+  `../lesen/2026-11-09_bahn.json`. Schema: `id`, `kurz`, `untertitel`,
+  `bereich`, `texte` with levels `A1`–`C1`, each `titel`, `absaetze`
+  (paragraph strings; `*Wort*` marks a key word), `woerter`, `fragen`.
+- Dictionary: from `../lesen_woerterbuch.json` (form → `{lemma, en, tr,
+  sq, uk, ar, fa}`) keep only the forms that occur in these three topics.
+- Output: `app/src/data/sample.json` with `{topics, dictionary}`.
+- Audio: copy `../audio/lesen-<topic id>-<level>.mp3` where the file
+  exists (today A1, A2 and B1 only; B2 and C1 come in January) to
+  `app/assets/audio/`, and write `app/src/data/audio.ts` mapping
+  `"<id>-<level>"` to a `require(...)` of each file. A level without a
+  file shows no player.
+- Commit the generated JSON and MP3s (about 4 MB) so the app runs without
+  running the script.
+
+### Tokenising and lookup (must match the website and `lesen_woerter.py`)
+
+- Remove the `*` marks for lookup; the marked words are still rendered as
+  key words (see design).
+- A word is `/\p{L}+(?:-\p{L}+)*/u`. Everything else (spaces, punctuation,
+  digits) is plain text between words.
+- Lookup: exact form first, then the form with a lower-case first letter.
+  Words that do not resolve are not tappable (no dead taps).
+
+### Screens
+
+1. **Topic list** (`/`): the three topics as large cards: `kurz`,
+   `untertitel`, `bereich`. Native large title ("Lesen"). Tap opens the
+   reader at the level last used (default A1).
+2. **Reader** (`/topic/[id]`):
+   - Native stack header with the topic name; swipe from the left edge goes
+     back.
+   - Level switch A1 · A2 · B1 · B2 · C1 at the top (segmented style). A
+     switch swaps the text without a jump or flash and scrolls to the top.
+     Remember the last level (AsyncStorage).
+   - Text title, then paragraphs. Every resolvable word is its own nested
+     `<Text onPress>` inside the paragraph `<Text>`, so lines wrap exactly
+     like normal text. Make sure a tap on one word never triggers the
+     paragraph or a neighbour; check that long C1 paragraphs still scroll
+     smoothly.
+   - Tapped word: soft accent background behind that word, light haptic
+     (`Haptics.selectionAsync`), and the word panel opens or updates.
+   - **Word panel**: a non-modal bottom sheet (`@gorhom/bottom-sheet`), so
+     the reader can tap the next word while it is open and the panel just
+     updates. Shows the tapped form, the lemma (with article for nouns, as
+     stored), the translation in the chosen language, and a "Speichern"
+     toggle (bookmark icon). Swipe down or tap outside a word closes it and
+     clears the highlight. Translation language: a small row of six chips
+     (EN, TR, SQ, UK, AR, FA) in the panel; default TR; remembered. Arabic
+     and Persian translations are right-aligned and right-to-left
+     (`writingDirection: 'rtl'`); the rest of the layout stays left-to-right.
+   - Saved words: kept in AsyncStorage as a list of lemmas. A saved word
+     shows the toggle filled. No list screen yet.
+   - **Audio player** (only when the level has a file): a compact bar
+     pinned above the bottom safe area, which the word panel covers when
+     open. Play/pause, back 10 s, speed 0.75× / 1×, a thin progress line
+     with elapsed and total time. Use `expo-audio`; set the audio mode so it
+     plays with the iPhone's silent switch on. Switching level or leaving
+     the screen stops playback. Lock-screen controls are out of scope (they
+     need a development build).
+   - The text's bottom padding is large enough that the last line can be
+     read above the player and the open panel.
+
+### Design
+
+- System font (San Francisco), body 19 pt, line height about 1.55, honour
+  the phone's text size setting (`allowFontScaling`, cap with
+  `maxFontSizeMultiplier` about 1.6).
+- Colours from the website reader: background `#f1ecf6`, accent `#5a4578`,
+  soft accent `#8a78a6`; text near-black on the background with at least
+  4.5:1 contrast. Put them in one `theme.ts`. Light mode only for now.
+- Key words (`*…*`): medium weight in the accent colour, no underline.
+- Tap targets at least 44 pt (level switch, player buttons, chips, toggle).
+- Interface labels in short, simple German ("Lesen", "Speichern",
+  "Gespeichert").
+- Respect safe areas (notch, home indicator).
+- Do not copy Readle's screens, names or artwork.
+
+### Checks before you finish
+
+- `npx tsc --noEmit` passes.
+- ~~`npx expo-doctor`~~ skipped (needs network; Claude runs it).
+- `npx expo export --platform ios` bundles without errors (proves the app
+  builds; delete the output folder afterwards).
+- A small unit test or script that tokenises every paragraph of the three
+  topics and reports how many words resolve (the checker in the parent
+  project resolves all of them, so expect 100% except names that are
+  intentionally missing; list any that do not).
+- The project is already scaffolded (see Project). Do not write
+  `package.json` dependencies by hand.
+
+### Report
+
+Write `app/CODEX_APP_REPORT.md`: what you built, the libraries and their
+versions, how to run it (`cd app && npx expo start`, scan the QR code with
+the iPhone camera), check results, and anything that did not feel right or
+that you could not test (you cannot touch a real phone, so say which
+interactions need the user's hands).
+
+One-line prompt for the user to paste into Codex:
+`Read app/CODEX_APP.md and do Task 1.`

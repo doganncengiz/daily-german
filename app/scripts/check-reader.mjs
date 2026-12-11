@@ -1,0 +1,94 @@
+import { readFileSync, readdirSync } from 'node:fs';
+import assert from 'node:assert/strict';
+import { selectWord, isSelected, join, parsePreferences, sentenceFor, savedWord, filterTopics } from '../src/reader/model.ts';
+const root = new URL('../', import.meta.url);
+const files = readdirSync(new URL('feed-sample/v1/topics/', root));
+let words = 0, resolved = 0, paragraphs = 0, groups = 0, marked = 0;
+const unresolved = new Set();
+const sources = { anmeldung: 'frei_anmeldung.json', apotheke: 'frei_apotheke.json', bahn: '2026-11-09_bahn.json' };
+const wordPattern = /\p{L}+(?:-\p{L}+)*/gu;
+for (const file of files) {
+  const topic = JSON.parse(readFileSync(new URL(`feed-sample/v1/topics/${file}`, root)));
+  const original = JSON.parse(readFileSync(new URL(`../lesen/${sources[topic.id]}`, root)));
+  for (const [level, reading] of Object.entries(topic.levels)) {
+    for (const [p, segments] of reading.absaetze.entries()) {
+      paragraphs++;
+      assert.equal(join(segments), original.texte[level].absaetze[p].replaceAll('*', ''), 'source round-trip');
+      const tokens = [...join(segments).matchAll(wordPattern)].map(m => m[0]);
+      words += tokens.length;
+      assert.deepEqual(segments.filter(s => typeof s !== 'string').map(s => s.t), tokens, `${topic.id} ${level}: tokens match feed`);
+      const seen = new Set();
+      for (const [i, segment] of segments.entries()) {
+        if (typeof segment === 'string') {
+          for (const match of segment.matchAll(wordPattern)) unresolved.add(match[0]);
+          continue;
+        }
+        const selection = selectWord(topic, level, p, i);
+        assert.ok(selection, `${topic.id} ${level}: ${segment.t}`);
+        resolved++;
+        assert.ok(isSelected(selection, p, i, segment));
+        assert.ok(!isSelected(selection, p + 1, i, segment), 'groups do not cross paragraphs');
+        if (segment.sep !== undefined) {
+          if (!seen.has(segment.sep)) { groups++; seen.add(segment.sep); }
+          assert.equal(selection.entry.lemma, topic.dict[segment.d].lemma);
+          const partners = segments.filter(s => typeof s !== 'string' && s.sep === segment.sep);
+          assert.ok(partners.length === 2 || (partners.length === 1 && segment.sharedVerb));
+          partners.forEach(partner => assert.ok(isSelected(selection, p, segments.indexOf(partner), partner)));
+        } else if (segment.kw !== undefined) {
+          marked++;
+          assert.equal(selection.entry.lemma, reading.woerter[segment.kw].de);
+          assert.equal(selection.entry.tr, reading.woerter[segment.kw].tr);
+        }
+      }
+    }
+  }
+}
+assert.deepEqual(parsePreferences(null), { level: 'A1', language: 'tr', saved: [], textSize: 'medium', followedAreas: [] });
+assert.deepEqual(parsePreferences('{"level":"bad","language":"de","saved":["gehen","gehen",4]}'), { level: 'A1', language: 'tr', saved: [{ lemma: 'gehen', translations: null, sentence: '' }], textSize: 'medium', followedAreas: [] });
+assert.equal(parsePreferences('{"level":"C1","language":"ar","saved":[]}').level, 'C1');
+assert.throws(() => parsePreferences('{'));
+assert.equal(resolved, words);
+console.log(`${files.length} topics, ${paragraphs} paragraphs: ${resolved}/${words} words resolved (100%).`);
+console.log(`${groups} separable groups and ${marked} marked tokens checked. Preference parsing passed.`);
+console.log(`Unresolved: ${[...unresolved].join(', ') || 'none'}`);
+
+// Regression: a separable group numbered zero must override a marked translation.
+const fake = { dict: { 'sep:anrufen': { lemma: 'anrufen', tr: 'telefon etmek' } }, levels: { A1: {
+  absaetze: [[{t:'rief', d:'sep:anrufen', sep:0, kw:0}, ' ', {t:'an', d:'sep:anrufen', sep:0}]],
+  woerter: [{de:'rufen', tr:'çağırmak'}]
+} } };
+const combined = selectWord(fake, 'A1', 0, 0);
+assert.equal(combined.entry.lemma, 'anrufen');
+assert.equal(combined.form, 'rief … an');
+assert.equal(selectWord(fake, 'A1', 0, 1), null);
+assert.equal(selectWord(fake, 'A1', 0, 2).entry.lemma, 'anrufen');
+console.log('Source round-trips and combined-verb precedence passed.');
+
+// Same fragment boundaries as FEED.md, with the union of fragments for sep pairs.
+const w = (t, sep) => ({t, d:t, ...(sep === undefined ? {} : {sep})});
+assert.equal(sentenceFor(['Vorher. ', w('Mina'), ' liest. Danach.'], 1), 'Mina liest.');
+const doctor = ['Vorher. Sie ', w('ruft',0), ' Dr. Klein ', w('an',0), '. Danach.'];
+assert.equal(sentenceFor(doctor, 1), 'Sie ruft Dr. Klein an.');
+assert.equal(sentenceFor(doctor, 3), 'Sie ruft Dr. Klein an.');
+const date = ['Vorher. Er ', w('reist',0), ' am 10. Dezember ', w('ab',0), '. Danach.'];
+assert.equal(sentenceFor(date, 1), 'Er reist am 10. Dezember ab.');
+assert.equal(sentenceFor(date, 3), 'Er reist am 10. Dezember ab.');
+assert.equal(sentenceFor(['Dr. ', w('Klein'), ' wartet.'], 1), 'Klein wartet.', 'literal feed rule does not guess abbreviations');
+assert.equal(sentenceFor([w('Hinzu',0), ' ', w('kommen',0), ' Kosten. Schluss.'], 0), 'Hinzu kommen Kosten.');
+assert.equal(sentenceFor([w('Titel')], 0), 'Titel');
+assert.equal(sentenceFor(['Hallo! ', w('Weiter'), '? Ende.'], 1), 'Weiter?');
+const entry = { lemma:'anrufen', en:'call', tr:'aramak', sq:'telefonoj', uk:'телефонувати', ar:'يتصل', fa:'تماس گرفتن' };
+const record = savedWord({ entry, sentence:'Sie ruft Dr. Klein an.' });
+const restored = parsePreferences(JSON.stringify({ level:'B2', language:'fa', saved:[record], textSize:'large', followedAreas:['Unterwegs','Unterwegs'] }));
+assert.deepEqual(restored.saved, [record]);
+assert.equal(restored.textSize, 'large');
+assert.deepEqual(restored.followedAreas, ['Unterwegs']);
+assert.deepEqual(parsePreferences('{"saved":["anrufen"]}', [{ dict:{a:entry} }]).saved, [{lemma:'anrufen',translations:record.translations,sentence:''}]);
+assert.equal(parsePreferences('{"saved":[{"lemma":"x","translations":{"tr":1}}]}').saved[0].translations, null);
+assert.equal(parsePreferences('{"textSize":"huge"}').textSize, 'medium');
+const sampleTopics = [{bereich:'Unterwegs'}, {bereich:'Wohnen'}];
+assert.deepEqual(filterTopics(sampleTopics,null,[]), sampleTopics);
+assert.deepEqual(filterTopics(sampleTopics,null,['Unterwegs']), [sampleTopics[0]]);
+assert.deepEqual(filterTopics(sampleTopics,'Wohnen',['Unterwegs']), [sampleTopics[1]]);
+assert.deepEqual(filterTopics(sampleTopics,'Sport',[]), []);
+console.log('Sentence boundaries, saved-word migration/round-trip and area filters passed.');

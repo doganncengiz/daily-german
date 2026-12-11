@@ -48,7 +48,10 @@ BACK_LINK = (
     'Verben + Präpositionen</a>'
     '<span style="color:#cfc8b4;margin:0 8px;">&middot;</span>'
     '<a href="sprechen-b2.html" style="color:#8c8778;text-decoration:none;">'
-    'Sprechen B2</a></p>'
+    'Sprechen B2</a>'
+    '<span style="color:#cfc8b4;margin:0 8px;">&middot;</span>'
+    '<a href="lesen.html" style="color:#8c8778;text-decoration:none;">'
+    'Lesen A1–C1</a></p>'
 )
 VIEWPORT = '<meta name="viewport" content="width=device-width, initial-scale=1">'
 
@@ -176,6 +179,13 @@ index = f"""<!DOCTYPE html>
   a.sprech .sd{{display:block;font-size:0.85rem;color:#a07460;line-height:1.6;}}
   a.sprech .label{{color:#a9806c;}}
   a.sprech:hover .st{{text-decoration:underline;}}
+  a.lesen{{display:block;background:#f1ecf6;border-radius:20px;
+    padding:22px 26px;text-decoration:none;margin-bottom:14px;}}
+  a.lesen .rt{{display:block;font-size:1.12rem;font-weight:700;
+    color:#5a4578;margin:4px 0 6px;}}
+  a.lesen .rd{{display:block;font-size:0.85rem;color:#8a78a6;line-height:1.6;}}
+  a.lesen .label{{color:#9a8ab3;}}
+  a.lesen:hover .rt{{text-decoration:underline;}}
   .month{{text-transform:uppercase;letter-spacing:.12em;font-size:0.76rem;
     color:var(--label-grey);font-weight:700;margin:26px 0 10px;}}
   ul.lessons{{list-style:none;padding:0;margin:0;}}
@@ -232,6 +242,13 @@ index = f"""<!DOCTYPE html>
     &middot; Teil 2: Fragekarten für das Pausengespräch &middot; Teil 3: Problemlösungs-Aufgaben mit Beispielgesprächen</span>
   </a>
 
+  <a class="lesen" href="lesen.html">
+    <span class="label">Lesen A1–C1</span>
+    <span class="rt">Dasselbe Thema auf fünf Niveaus lesen</span>
+    <span class="rd">Kurze Texte von A1 bis C1 &middot; markierte Wörter antippen
+    &middot; drei Fragen mit sofortigem Feedback</span>
+  </a>
+
   {latest_block}
 
   <span class="label">Archiv</span>
@@ -249,8 +266,10 @@ index = f"""<!DOCTYPE html>
 # regenerate the dictionary too, if its generator sits alongside this script
 import subprocess
 _here = Path(__file__).parent
-for _helper in ("build_dict.py", "build_prep_verbs.py", "build_sprechen.py", "patch_vocab_lang.py", "patch_uebung.py", "patch_audio.py"):
+for _helper in ("build_dict.py", "build_prep_verbs.py", "build_sprechen.py", "build_lesen.py", "patch_vocab_lang.py", "patch_uebung.py", "patch_audio.py"):
     _p = _here / _helper
     if _p.exists():
         subprocess.run([sys.executable, str(_p), str(OUT)], check=True)
+# app content feed (website/feed/v1/); strict, so any unresolved word stops the build
+subprocess.run([sys.executable, str(_here / "build_feed.py"), "--strict", "--out", str(OUT / "feed")], check=True)
 print(f"{len(lessons)} lessons -> {OUT}")

@@ -741,6 +741,1529 @@
       "fingerprint": "dbe1d32f798e18bdda2b00b98a985abbdc230339454f00bda5cb738102af667a",
       "voice": "thorsten-high"
     },
+    "2026-12-10-0.mp3": {
+      "fingerprint": "95ccd688b4d550ff582bff8d5776f798d732310028cff5949f64cbd5f59fc9f2",
+      "voice": "azure:seraphina"
+    },
+    "2026-12-11-0.mp3": {
+      "fingerprint": "413f8bc0256f49eaedb6466130dac4d2d1b4bcc9f745cff1b16a3a01ead4eb29",
+      "voice": "azure:seraphina"
+    },
+    "lesen-alkoholverbot-A1.mp3": {
+      "fingerprint": "51a61c2ff701c4e6323ce6580cdc34ac53081dc49a2fddeae55c88b2dda20d7e",
+      "voice": "azure:klaus",
+      "rate": -7
+    },
+    "lesen-alkoholverbot-A2.mp3": {
+      "fingerprint": "ee770963394e5aee2a4fd26ca9928138f503be00b411c8df344ff82f20090697",
+      "voice": "azure:tanja",
+      "rate": 7
+    },
+    "lesen-alkoholverbot-B1.mp3": {
+      "fingerprint": "e1d0bd9f112b592fcb552cfacfec3c467ceb4b368c9fc3c5460b73e723883a59",
+      "voice": "azure:conrad",
+      "rate": 0
+    },
+    "lesen-allerheiligen-A1.mp3": {
+      "fingerprint": "12c076d0726ff5ac65f4701a124d775096b50d97d0ca6dfe36932945ee330e2e",
+      "voice": "azure:katja",
+      "rate": -4
+    },
+    "lesen-allerheiligen-A2.mp3": {
+      "fingerprint": "bee43e8ea6d2da8937165e15cc5f42a394825d9b3149e50675937307b7f05831",
+      "voice": "azure:tanja",
+      "rate": 7
+    },
+    "lesen-allerheiligen-B1.mp3": {
+      "fingerprint": "e65a3dde68bb33acd3133873e125163a3c37494dd2fa982a33a85296e9848bd5",
+      "voice": "azure:klaus",
+      "rate": 2
+    },
+    "lesen-amtsbriefe-A1.mp3": {
+      "fingerprint": "eaff625aa2937c7f5df7b0c78f433782ff969205717b2d00138d8806ff61d457",
+      "voice": "azure:klarissa",
+      "rate": 1
+    },
+    "lesen-amtsbriefe-A2.mp3": {
+      "fingerprint": "e3f5d109c5e67cf37c85d880cf195bdafa0f6ea3c7ba802d0f4d96db6f48f76d",
+      "voice": "azure:louisa",
+      "rate": 7
+    },
+    "lesen-amtsbriefe-B1.mp3": {
+      "fingerprint": "14d763ce64a851b77ad2488e21cc6f236cfbd32e3519d50aefea86960e7309ff",
+      "voice": "azure:killian",
+      "rate": 2
+    },
+    "lesen-anerkennung-A1.mp3": {
+      "fingerprint": "8ca1ffb3b176367fff350c780b8a04ceee6bf818068cc65f6d7c4fb24deca91a",
+      "voice": "azure:amala",
+      "rate": 2
+    },
+    "lesen-anerkennung-A2.mp3": {
+      "fingerprint": "c470a4c33515f0641c39ca68ed283e18067c9c3e5416abc05e3ddcd803aa7992",
+      "voice": "azure:killian",
+      "rate": -3
+    },
+    "lesen-anerkennung-B1.mp3": {
+      "fingerprint": "5e94af16bcee2a7b4aa923fb536638d739e3819745eb350e6ce578d040e26b83",
+      "voice": "azure:conrad",
+      "rate": 0
+    },
+    "lesen-anmeldung-A1.mp3": {
+      "fingerprint": "9e704300963696fb9ca2649107805a90685340412399662115fc4db52b87ab00",
+      "voice": "azure:maja",
+      "rate": 3
+    },
+    "lesen-anmeldung-A2.mp3": {
+      "fingerprint": "71143047af41e0569581a6a61a508465b2687d2d2ddd82e2db1e05648a75a7b5",
+      "voice": "azure:maja",
+      "rate": 7
+    },
+    "lesen-anmeldung-B1.mp3": {
+      "fingerprint": "41efd4c702481f50fe9c5e188bba0173e137bc06d36331723005db8849f80aa0",
+      "voice": "azure:elke",
+      "rate": 11
+    },
+    "lesen-apotheke-A1.mp3": {
+      "fingerprint": "9cd55884cb38a53ec868ca9cc3b08cf00e5b22b93e552bacdd487400141ffb22",
+      "voice": "azure:tanja",
+      "rate": 2
+    },
+    "lesen-apotheke-A2.mp3": {
+      "fingerprint": "016db28eb45892743a6b076814709287db31c9455ba8d03d6be0c78f25110db7",
+      "voice": "azure:tanja",
+      "rate": 7
+    },
+    "lesen-apotheke-B1.mp3": {
+      "fingerprint": "6c9cb0b545b97c9c19b110b9b34c4082f22becf54e6a2a46c8503db579d8518b",
+      "voice": "azure:elke",
+      "rate": 11
+    },
+    "lesen-arbeitslos-A1.mp3": {
+      "fingerprint": "fb726d6c183d9d46c58feabc2847c7e16a156a7b8f86e6e8030c5537750b46cd",
+      "voice": "azure:klarissa",
+      "rate": 1
+    },
+    "lesen-arbeitslos-A2.mp3": {
+      "fingerprint": "1187a2a6f8219980535a36c1f0eec11284f870a765e705627e097d8d47c04fd1",
+      "voice": "azure:elke",
+      "rate": 7
+    },
+    "lesen-arbeitslos-B1.mp3": {
+      "fingerprint": "c953a727453922fa5ac0a52ab521e19ece6f881c0a7109204797daa538a6650d",
+      "voice": "azure:christoph",
+      "rate": 0
+    },
+    "lesen-arbeitstage-A1.mp3": {
+      "fingerprint": "eaa327b89c722536b256c8defaaa5b531b7cf23d179817badc6aae7d17cf5340",
+      "voice": "azure:tanja",
+      "rate": 2
+    },
+    "lesen-arbeitstage-A2.mp3": {
+      "fingerprint": "66b0d64985db5469f82778087f79269c545466b1129db163eccd7423da5f749c",
+      "voice": "azure:ralf",
+      "rate": -4
+    },
+    "lesen-arbeitstage-B1.mp3": {
+      "fingerprint": "d080ade7ed568779ac8ac255085e00a18cb86427a1ab40c127b846e37d5d0785",
+      "voice": "azure:klarissa",
+      "rate": 10
+    },
+    "lesen-arbeitszeugnis-A1.mp3": {
+      "fingerprint": "82681b09e30feccee9af0e23524f3ef0e2dcd75cb080a1b5bc45bb2611f29635",
+      "voice": "azure:louisa",
+      "rate": 2
+    },
+    "lesen-arbeitszeugnis-A2.mp3": {
+      "fingerprint": "665993767f11a7898dc371c1b1bc2ade6e41e2a3e0137bae839f11e85ddfee2e",
+      "voice": "azure:klaus",
+      "rate": -2
+    },
+    "lesen-arbeitszeugnis-B1.mp3": {
+      "fingerprint": "654d4786af17bbc239259cd4b38be398ff5666aa3d21a065b23096e9c1cbe495",
+      "voice": "azure:killian",
+      "rate": 2
+    },
+    "lesen-aufenthaltstitel-A1.mp3": {
+      "fingerprint": "df429bd86f0c18f99b5104191b44eb5e898672993975139cc3368d151d4f4388",
+      "voice": "azure:tanja",
+      "rate": 2
+    },
+    "lesen-aufenthaltstitel-A2.mp3": {
+      "fingerprint": "95dfd1082516193c977485eb05373ba70c45ed95319082020079403bb38cff5c",
+      "voice": "azure:louisa",
+      "rate": 7
+    },
+    "lesen-aufenthaltstitel-B1.mp3": {
+      "fingerprint": "59014edd9531603fe8234e7fe38a4a0a8a56e448f96429f1beb65e2ff80c1e2a",
+      "voice": "azure:elke",
+      "rate": 11
+    },
+    "lesen-ausschlafen-A1.mp3": {
+      "fingerprint": "f7f9933fce63e7717ee30660fcaa4a7d41711bd9786fbd5e85127d3079a7b71a",
+      "voice": "azure:killian",
+      "rate": -7
+    },
+    "lesen-ausschlafen-A2.mp3": {
+      "fingerprint": "34783ca1c49640e0b47bc547817cd9f37a9c23d33c952ca14516b8204496bff6",
+      "voice": "azure:klarissa",
+      "rate": 5
+    },
+    "lesen-ausschlafen-B1.mp3": {
+      "fingerprint": "c0ce9b2d8402b57582484900f3942b5783ea172fee9b52ea9edb53cb3c4051f3",
+      "voice": "azure:seraphina",
+      "rate": -4
+    },
+    "lesen-bahn-A1.mp3": {
+      "fingerprint": "12d7cf07a0f4fcc02bbe44a9d6497a5a3cd016a8d8835bb8e2a9878d909a7a4a",
+      "voice": "azure:elke",
+      "rate": 2
+    },
+    "lesen-bahn-A2.mp3": {
+      "fingerprint": "5d16435e9f5430209e1e0e8e69749cf672a3b5c47d372c3a4e2d4555ee7354b1",
+      "voice": "azure:maja",
+      "rate": 7
+    },
+    "lesen-bahn-B1.mp3": {
+      "fingerprint": "d54fb92bceec2f62d05ed260110698f556a961c39218b2c1011f705cace77e7f",
+      "voice": "azure:kasper",
+      "rate": 0
+    },
+    "lesen-beglaubigung-A1.mp3": {
+      "fingerprint": "50dde8ba0d244312043eff7794edce4f754c8d104d37bad2d6e8b718895b71e7",
+      "voice": "azure:tanja",
+      "rate": 2
+    },
+    "lesen-beglaubigung-A2.mp3": {
+      "fingerprint": "0e5ddffcc662e32557d1ab7383454aa30aa31665f7584bc010813f08cec01b4e",
+      "voice": "azure:klarissa",
+      "rate": 5
+    },
+    "lesen-beglaubigung-B1.mp3": {
+      "fingerprint": "9651a598e7f065d27f8f1293da752cf3ce7eef03c389273b4c9e8d3f3525be7a",
+      "voice": "azure:klaus",
+      "rate": 2
+    },
+    "lesen-beschwerde-A1.mp3": {
+      "fingerprint": "a0c6de6efa06a3463a77fd12c60ad644661f871c337a552d0de92d5f442888a0",
+      "voice": "azure:maja",
+      "rate": 3
+    },
+    "lesen-beschwerde-A2.mp3": {
+      "fingerprint": "eea842ca29ff95790f24a64967ca364ade2526cbd8162119ed47592c31e754a8",
+      "voice": "azure:maja",
+      "rate": 7
+    },
+    "lesen-beschwerde-B1.mp3": {
+      "fingerprint": "9fa4ee2f4ca9f2bcd1887831a1961024b0f28e4d40cedd45936f53f0e304934f",
+      "voice": "azure:maja",
+      "rate": 12
+    },
+    "lesen-besichtigung-A1.mp3": {
+      "fingerprint": "bb02423539d9baba4b4c74d57c3b38b54cda793e87e112f3e5ad94e0cae0fd38",
+      "voice": "azure:maja",
+      "rate": 3
+    },
+    "lesen-besichtigung-A2.mp3": {
+      "fingerprint": "5b509363516f909bacd1151220d14bb43351aab68c4bbf9fb6cd7ca4b90f39f0",
+      "voice": "azure:killian",
+      "rate": -3
+    },
+    "lesen-besichtigung-B1.mp3": {
+      "fingerprint": "0664abd2349b7fc382f9c6a1ff5d26d89699d77fa0880143bf1de96c26a9132a",
+      "voice": "azure:elke",
+      "rate": 11
+    },
+    "lesen-bewerbung-A1.mp3": {
+      "fingerprint": "d0bf525402357ee92a3a55814f15608604a6e793985e9fd198e7cad88c0bfeaa",
+      "voice": "azure:louisa",
+      "rate": 2
+    },
+    "lesen-bewerbung-A2.mp3": {
+      "fingerprint": "11653215fb80d05932d95de803927ca040b3b9ab26abed077b4f5291e4357296",
+      "voice": "azure:louisa",
+      "rate": 7
+    },
+    "lesen-bewerbung-B1.mp3": {
+      "fingerprint": "b6e5c4dbb2e9651ec30dbd2432e15af67ab3c8e38eedbaf4ac029b031f9531ab",
+      "voice": "azure:elke",
+      "rate": 11
+    },
+    "lesen-bibliothek-A1.mp3": {
+      "fingerprint": "a179dada21c5e5201a00e57ae0e15618862767cd460d4aeb410a2796be39ea77",
+      "voice": "azure:ralf",
+      "rate": -8
+    },
+    "lesen-bibliothek-A2.mp3": {
+      "fingerprint": "f3d0b5a3b8ff39c94b24cfa7c29702fc3ae1eed8d49356dfd6622384fe2fc9db",
+      "voice": "azure:katja",
+      "rate": 0
+    },
+    "lesen-bibliothek-B1.mp3": {
+      "fingerprint": "267937fc5ba22625796c84eb7765ca3de0c23af7e852fd07dd8999edda1c0a7a",
+      "voice": "azure:elke",
+      "rate": 11
+    },
+    "lesen-blackfriday-A1.mp3": {
+      "fingerprint": "33d4fc481efebbb40165aca20e78b71d371be47900df82b90d2754bd039da636",
+      "voice": "azure:amala",
+      "rate": 2
+    },
+    "lesen-blackfriday-A2.mp3": {
+      "fingerprint": "38e49a208c2b134f2c6d00b887a27757f9dd1f9f3c324374e744c74a43cac9d7",
+      "voice": "azure:louisa",
+      "rate": 7
+    },
+    "lesen-blackfriday-B1.mp3": {
+      "fingerprint": "2f84593543fd234480b04cd516feaef20a2a283a8871b798b29685abc2087d24",
+      "voice": "azure:killian",
+      "rate": 2
+    },
+    "lesen-bvb-A1.mp3": {
+      "fingerprint": "0eb2976a1a24e2523d2727659ab170321f96f48fbdb55a9b87f77bf05bea146c",
+      "voice": "azure:ralf",
+      "rate": -8
+    },
+    "lesen-bvb-A2.mp3": {
+      "fingerprint": "48b89d00c3104a6da3dc6a8ba4a306775cfec6e0394062981c0cd54ac0aeb150",
+      "voice": "azure:maja",
+      "rate": 7
+    },
+    "lesen-bvb-B1.mp3": {
+      "fingerprint": "8c9c38f7ee4648d5bf3b6db0888b06dadfd8144f057c1abc4ed523328654f382",
+      "voice": "azure:christoph",
+      "rate": 0
+    },
+    "lesen-deutschlandticket-A1.mp3": {
+      "fingerprint": "49d74983138a8dd6ba70c47f6f6bfccd79477c479f676eabb1e81b978ea76a55",
+      "voice": "azure:ralf",
+      "rate": -8
+    },
+    "lesen-deutschlandticket-A2.mp3": {
+      "fingerprint": "29e94c49c3c268bcc2496975c12649c5daf2ee96d5f8f2cd88ad7775f1edbba4",
+      "voice": "azure:ralf",
+      "rate": -4
+    },
+    "lesen-deutschlandticket-B1.mp3": {
+      "fingerprint": "bdf109bc20c1e0bb4ad76a1ce18d25e9886d9e39e12f622e216a3e05ab367e4d",
+      "voice": "azure:ralf",
+      "rate": 0
+    },
+    "lesen-deutschtest-A1.mp3": {
+      "fingerprint": "13194f06edc8d55a0a8309e522622d043a19d7fc2f480d160c8d009f16a75278",
+      "voice": "azure:killian",
+      "rate": -7
+    },
+    "lesen-deutschtest-A2.mp3": {
+      "fingerprint": "4b9a1ea948af58dbe221b00f2fe803473e8cf43ce20825c483dcd8a02d84c741",
+      "voice": "azure:klaus",
+      "rate": -2
+    },
+    "lesen-deutschtest-B1.mp3": {
+      "fingerprint": "0ab22026878eda3ce3f9ddaff82d053e321b34df04f22f2317524c440ee66468",
+      "voice": "azure:christoph",
+      "rate": 0
+    },
+    "lesen-ehrenamt-A1.mp3": {
+      "fingerprint": "81702910dd6c91ed087d5eecbe4780ee05c5f161b7c5d0524fd74bd02be5cc15",
+      "voice": "azure:elke",
+      "rate": 2
+    },
+    "lesen-ehrenamt-A2.mp3": {
+      "fingerprint": "da10abbf91f1b19680bb7dd5863de93a5b259eab936182ec7b0e063aa52ba971",
+      "voice": "azure:tanja",
+      "rate": 7
+    },
+    "lesen-ehrenamt-B1.mp3": {
+      "fingerprint": "9a9366470ea32413a4e5b864e19c57832d4b0e645778bc41c0f18979e79965e0",
+      "voice": "azure:klarissa",
+      "rate": 10
+    },
+    "lesen-einbuergerungstest-A1.mp3": {
+      "fingerprint": "901b85af421d1e954623e8eb25e7a09d81376169ff6206144166aec52253caa4",
+      "voice": "azure:amala",
+      "rate": 2
+    },
+    "lesen-einbuergerungstest-A2.mp3": {
+      "fingerprint": "493542a711f790f1805f08fd403b1cf6e68bc176e5bcc50504eda97c729ba22d",
+      "voice": "azure:maja",
+      "rate": 7
+    },
+    "lesen-einbuergerungstest-B1.mp3": {
+      "fingerprint": "970c5ab10b0dea32bbe4b6380b97f2f659930302939d9555fa9c342385a2486b",
+      "voice": "azure:christoph",
+      "rate": 0
+    },
+    "lesen-einladung-A1.mp3": {
+      "fingerprint": "4c31314bddb4721cefca9340a64edf7c7f7ee9cf0a75405024fa9bf2715ad732",
+      "voice": "azure:maja",
+      "rate": 3
+    },
+    "lesen-einladung-A2.mp3": {
+      "fingerprint": "5e5ed73abd0541108dddaeb649c5776dbd085e186ea1db8552da6e0b420a93cc",
+      "voice": "azure:ralf",
+      "rate": -4
+    },
+    "lesen-einladung-B1.mp3": {
+      "fingerprint": "0b53f32186f4aa290dffcb55b71641f214b531896ca664ce0d93d937fb83f9da",
+      "voice": "azure:conrad",
+      "rate": 0
+    },
+    "lesen-elternabend-A1.mp3": {
+      "fingerprint": "c1fc720ac2eafd968c9bc89f56774c16c67b695d4ca1c73607fd904cfe724522",
+      "voice": "azure:katja",
+      "rate": -4
+    },
+    "lesen-elternabend-A2.mp3": {
+      "fingerprint": "0232fee2291675c94355df006a714aa90f39686be660ddffec0db46e7b47163b",
+      "voice": "azure:amala",
+      "rate": 7
+    },
+    "lesen-elternabend-B1.mp3": {
+      "fingerprint": "fe203bdc9797e66a07013aa74e76ebfe7fde9fe88ecbbb49eafa17ede90e7495",
+      "voice": "azure:christoph",
+      "rate": 0
+    },
+    "lesen-escooter-A1.mp3": {
+      "fingerprint": "075925769d68a6420c91db1419a9a19490942e8ce12e63fa95132c7c6c565a18",
+      "voice": "azure:klaus",
+      "rate": -7
+    },
+    "lesen-escooter-A2.mp3": {
+      "fingerprint": "80d55ac2987c39e5899f5ab16ead7cb5ba2bb5125af7740dcaa86879bde9ba5e",
+      "voice": "azure:amala",
+      "rate": 7
+    },
+    "lesen-escooter-B1.mp3": {
+      "fingerprint": "6dddd1b81b32ee1f5ca541b7998e71138fa1454e4e37f7cbeed28afba4f79836",
+      "voice": "azure:katja",
+      "rate": 5
+    },
+    "lesen-fahrgastrechte-A1.mp3": {
+      "fingerprint": "6a756d404b2a971dcff73bb1f8220d61337deddfd29d551af37061e14c7b24c9",
+      "voice": "azure:louisa",
+      "rate": 2
+    },
+    "lesen-fahrgastrechte-A2.mp3": {
+      "fingerprint": "cdb23932cc0585e0ad999be34f12dd6e020526481d45b674536d4875c196e486",
+      "voice": "azure:katja",
+      "rate": 0
+    },
+    "lesen-fahrgastrechte-B1.mp3": {
+      "fingerprint": "c9ef69d3c21233c5be0f10075cc6c295e3fb1a865bd4635256d581f066028035",
+      "voice": "azure:klaus",
+      "rate": 2
+    },
+    "lesen-fahrkarte-A1.mp3": {
+      "fingerprint": "1dd0580b04de0900d19233f7ae13db59e43f117e8e8d92b44a2f3b0b3066ccd6",
+      "voice": "azure:elke",
+      "rate": 2
+    },
+    "lesen-fahrkarte-A2.mp3": {
+      "fingerprint": "62b9d051be8511fc63ac2e42c9797c7c62ca208526878e145b01380a1bdc4147",
+      "voice": "azure:katja",
+      "rate": 0
+    },
+    "lesen-fahrkarte-B1.mp3": {
+      "fingerprint": "38ac8a7f94a1097a58ca272f4e91ba8c76606b0c9367692f5dd4a157595b4955",
+      "voice": "azure:christoph",
+      "rate": 0
+    },
+    "lesen-fahrplan-A1.mp3": {
+      "fingerprint": "b23bfa018a51a109b4c01c8d16f0e94897d7b5a4ff7999ddc3949ea9faf83dce",
+      "voice": "azure:tanja",
+      "rate": 2
+    },
+    "lesen-fahrplan-A2.mp3": {
+      "fingerprint": "76270cb15c8ab8dd84023fcd78ff993c975dca1e80784d43a44d3c04ad5fddfb",
+      "voice": "azure:katja",
+      "rate": 0
+    },
+    "lesen-fahrplan-B1.mp3": {
+      "fingerprint": "d075b8e8ca1777ac809e7b3c11ad70406013182b207a9d5b3fc09c2455c58ca2",
+      "voice": "azure:klaus",
+      "rate": 2
+    },
+    "lesen-fahrrad-A1.mp3": {
+      "fingerprint": "1e78d07f64d618943692d5abc6afe407a8eecd55f75e7495954bdc66bde76713",
+      "voice": "azure:louisa",
+      "rate": 2
+    },
+    "lesen-fahrrad-A2.mp3": {
+      "fingerprint": "60c4cd7338ded337dea5ba4a740faab5a23cbcb13a6ac60b44b230a757b9b26b",
+      "voice": "azure:tanja",
+      "rate": 7
+    },
+    "lesen-fahrrad-B1.mp3": {
+      "fingerprint": "278695e6e650f8fa7bd12577e229f3669c487279dadeff5990b52d8070c80a0d",
+      "voice": "azure:kasper",
+      "rate": 0
+    },
+    "lesen-fehlerkultur-A1.mp3": {
+      "fingerprint": "5e530e53d59404fe01f0e547ef35a76fe9cfdb970a9185d387b842f6934d04eb",
+      "voice": "azure:katja",
+      "rate": -4
+    },
+    "lesen-fehlerkultur-A2.mp3": {
+      "fingerprint": "220a78f02935e26a67b2007a64bb5890811f100826776cb4608284a0b827c115",
+      "voice": "azure:louisa",
+      "rate": 7
+    },
+    "lesen-fehlerkultur-B1.mp3": {
+      "fingerprint": "cc180a308b203faa13802ac2870122dc0bbb3a9b0f6ef559d57fac7b20dfa36b",
+      "voice": "azure:seraphina",
+      "rate": -4
+    },
+    "lesen-fernbus-A1.mp3": {
+      "fingerprint": "716a499354acca95953ae2e810c81e030c62733c7d3db36ad42ef8f4dc5c9a30",
+      "voice": "azure:katja",
+      "rate": -4
+    },
+    "lesen-fernbus-A2.mp3": {
+      "fingerprint": "30cf325c5fa4e633f08b2d11a5aa624945517ad0df84699810db1e46ddcd2357",
+      "voice": "azure:killian",
+      "rate": -3
+    },
+    "lesen-fernbus-B1.mp3": {
+      "fingerprint": "1197c75976fc5ea2373f0e4e46b3004b810b2a0a0cbb2def4cb97d4e19992ae4",
+      "voice": "azure:klaus",
+      "rate": 2
+    },
+    "lesen-flohmarkt-A1.mp3": {
+      "fingerprint": "1e7e51c7b0ecb9edfa264c262ce05051e603b76bc7e5be5c667ff90db3be18ce",
+      "voice": "azure:killian",
+      "rate": -7
+    },
+    "lesen-flohmarkt-A2.mp3": {
+      "fingerprint": "2e70067c64f43a554602d53a35d372e4141e5fefce2022d9afb600a47a4cbaf9",
+      "voice": "azure:ralf",
+      "rate": -4
+    },
+    "lesen-flohmarkt-B1.mp3": {
+      "fingerprint": "75daab938f8685862697aa4bf120b73bb2c44d01e593d2b279dcc9409f5459fd",
+      "voice": "azure:katja",
+      "rate": 5
+    },
+    "lesen-fuehrerschein-A1.mp3": {
+      "fingerprint": "dd3f4051c21364b593868f1c703d273475871a1b95b1008f5f55d8e94942a8d7",
+      "voice": "azure:ralf",
+      "rate": -8
+    },
+    "lesen-fuehrerschein-A2.mp3": {
+      "fingerprint": "844e9c6af3c61005b2f5fb415c1717fa9a356f17ae34d1531a0cf39923c896f7",
+      "voice": "azure:louisa",
+      "rate": 7
+    },
+    "lesen-fuehrerschein-B1.mp3": {
+      "fingerprint": "c89d45ca916c4350d7402237aa748a19b8b6251f235f19b8a488a74132a51d0f",
+      "voice": "azure:christoph",
+      "rate": 0
+    },
+    "lesen-fuehrungszeugnis-A1.mp3": {
+      "fingerprint": "e56f1e39c2136e7c2d5bcb0d5594a00c6adcf97912b6fe1f8e13b184a61c3bc6",
+      "voice": "azure:killian",
+      "rate": -7
+    },
+    "lesen-fuehrungszeugnis-A2.mp3": {
+      "fingerprint": "1f5bf5db9e08fef9cea6fc62f505505e170dab194e1be909422519510d2a0998",
+      "voice": "azure:maja",
+      "rate": 7
+    },
+    "lesen-fuehrungszeugnis-B1.mp3": {
+      "fingerprint": "0894b1bdd8e0108e2686f5f35f6bad93668242f067d3c8406deecc4bd223987d",
+      "voice": "azure:seraphina",
+      "rate": -4
+    },
+    "lesen-fuenfzigpluseins-A1.mp3": {
+      "fingerprint": "d49d2bfc045305875f39106ca5fb4c12642a3344cb31d2c9e18ec64abf319bdf",
+      "voice": "azure:tanja",
+      "rate": 2
+    },
+    "lesen-fuenfzigpluseins-A2.mp3": {
+      "fingerprint": "0c1830d9701be332b393619281c9526e597672f624ddd0960b4043dc61b1d868",
+      "voice": "azure:maja",
+      "rate": 7
+    },
+    "lesen-fuenfzigpluseins-B1.mp3": {
+      "fingerprint": "d00bcabc491ebd92990b7cddbb09ef2f3c942e4080456916fcec89923d89d105",
+      "voice": "azure:elke",
+      "rate": 11
+    },
+    "lesen-gaehnen-A1.mp3": {
+      "fingerprint": "4c69642a253649223e5c34e41feda6a6099ede81f1468c5d92f825225fa58b7c",
+      "voice": "azure:tanja",
+      "rate": 2
+    },
+    "lesen-gaehnen-A2.mp3": {
+      "fingerprint": "39e3aac9a2034e4fb2ccafd438797ded0b12f37cf938a4a1876173380ca99368",
+      "voice": "azure:klaus",
+      "rate": -2
+    },
+    "lesen-gaehnen-B1.mp3": {
+      "fingerprint": "dfc2de7f08ef9b6512cf71ff1d874178a3b6f559441e15d8d8f6c2f3394e2c74",
+      "voice": "azure:klaus",
+      "rate": 2
+    },
+    "lesen-geburtstag-A1.mp3": {
+      "fingerprint": "42d81e8a6eefd94e03164363b0a84f5e4024e58a5b523c47961afc51cd7d3f77",
+      "voice": "azure:ralf",
+      "rate": -8
+    },
+    "lesen-geburtstag-A2.mp3": {
+      "fingerprint": "632543b424e531ee334fdc9c34c2086242875a684f7bc97f29ae1627d1af7f44",
+      "voice": "azure:tanja",
+      "rate": 7
+    },
+    "lesen-geburtstag-B1.mp3": {
+      "fingerprint": "78f04760de1e58bff3b97ae1476fc5f9e99c4b429ced96db95e423e4498a0984",
+      "voice": "azure:killian",
+      "rate": 2
+    },
+    "lesen-gehaltsabrechnung-A1.mp3": {
+      "fingerprint": "9d3d1f264ac22e0c7074a06a8967f63e1d0c0b0b01746d58f9bd6fc10bc9ade7",
+      "voice": "azure:tanja",
+      "rate": 2
+    },
+    "lesen-gehaltsabrechnung-A2.mp3": {
+      "fingerprint": "f54e842717c60df793648c1169edb4aee32991cedbf69f1f5fdde5aed439543a",
+      "voice": "azure:maja",
+      "rate": 7
+    },
+    "lesen-gehaltsabrechnung-B1.mp3": {
+      "fingerprint": "9638c92d7c1c8c83af0f6e7cfb88d5d29f6297839a7a439aba541f3dcd6f493c",
+      "voice": "azure:conrad",
+      "rate": 0
+    },
+    "lesen-girokonto-A1.mp3": {
+      "fingerprint": "220e7b852456fb1f526b209ec9ed193da270cd1bd44de31598ceb1553dccaedf",
+      "voice": "azure:katja",
+      "rate": -4
+    },
+    "lesen-girokonto-A2.mp3": {
+      "fingerprint": "bf87d1f1fde8e62e5f5f2fb3067a1138710eb53062519f0066f4dc6ac7e23b37",
+      "voice": "azure:klaus",
+      "rate": -2
+    },
+    "lesen-girokonto-B1.mp3": {
+      "fingerprint": "4303a99893f5cc0780f1f8cc9220f6cf91d846742d9236d92054f9123f34222d",
+      "voice": "azure:klaus",
+      "rate": 2
+    },
+    "lesen-gummibaer-A1.mp3": {
+      "fingerprint": "c8f7dd132cbf5b73e7549bb28827c04bee4ba4675e6f5273c4d7c31b8ecfa64f",
+      "voice": "azure:klaus",
+      "rate": -7
+    },
+    "lesen-gummibaer-A2.mp3": {
+      "fingerprint": "4ebb543b99109c3d72e3d9e0ea6f02c4899f6dbe21355e8316cbf1481df0e8d8",
+      "voice": "azure:tanja",
+      "rate": 7
+    },
+    "lesen-gummibaer-B1.mp3": {
+      "fingerprint": "1a39425cae2d6d013e3f5002a1aaed3905cbca30626bb4cfe60130f617e23b4b",
+      "voice": "azure:klarissa",
+      "rate": 10
+    },
+    "lesen-haftpflicht-A1.mp3": {
+      "fingerprint": "9b583a1a60fb2dc245d0b80e0b077c7dc8ec66e3599aa47083664b2836146b2f",
+      "voice": "azure:katja",
+      "rate": -4
+    },
+    "lesen-haftpflicht-A2.mp3": {
+      "fingerprint": "63fc8f8b70a8396d356f92253bc5bb636febf8b6f4c2d27f7c444dacba33e938",
+      "voice": "azure:maja",
+      "rate": 7
+    },
+    "lesen-haftpflicht-B1.mp3": {
+      "fingerprint": "9899c86d3c61aa38887697c413cdb6e8b40204a04c54b32e869f6f5d1ef7879f",
+      "voice": "azure:klarissa",
+      "rate": 10
+    },
+    "lesen-halloween-A1.mp3": {
+      "fingerprint": "1494f65510b1c8ff310b2f20fa39a1a076431aeb2375aed603a6e7a9e5db246f",
+      "voice": "azure:killian",
+      "rate": -7
+    },
+    "lesen-halloween-A2.mp3": {
+      "fingerprint": "97abbb099b43bad25adaa5b8ca231785931403541a5c0483c04ee87ca94cdf2f",
+      "voice": "azure:tanja",
+      "rate": 7
+    },
+    "lesen-halloween-B1.mp3": {
+      "fingerprint": "f1bd68c56e885905f16256a68e17af1ecbd8f6669f718d10d391b4a9e84adcf4",
+      "voice": "azure:klarissa",
+      "rate": 10
+    },
+    "lesen-handyvertrag-A1.mp3": {
+      "fingerprint": "1347953ccb2654f3f6027a2421a77cf104a7c9873df0f6b198e5547e975b4531",
+      "voice": "azure:maja",
+      "rate": 3
+    },
+    "lesen-handyvertrag-A2.mp3": {
+      "fingerprint": "0853fab59fc8f33e7ffb30e0a13fa413f64ec8d7d8582eb17b6495c481efce8d",
+      "voice": "azure:katja",
+      "rate": 0
+    },
+    "lesen-handyvertrag-B1.mp3": {
+      "fingerprint": "aa40bfa2701519708501fd7eff42dc33c720924f06447484d1a15d877d665f3f",
+      "voice": "azure:katja",
+      "rate": 5
+    },
+    "lesen-hauptuntersuchung-A1.mp3": {
+      "fingerprint": "71c17259755663fdd9cb93dae938ecfef1042264a236ad3282b4a1d8226f150d",
+      "voice": "azure:klaus",
+      "rate": -7
+    },
+    "lesen-hauptuntersuchung-A2.mp3": {
+      "fingerprint": "218d657405f5bbe5b7daa8ccd9f3bbd6dbc53375bb63722993ee39c3dded520f",
+      "voice": "azure:elke",
+      "rate": 7
+    },
+    "lesen-hauptuntersuchung-B1.mp3": {
+      "fingerprint": "20b7955c2b5ccee967728eb2074d9145682c630b612e2850c9273305cf96a837",
+      "voice": "azure:katja",
+      "rate": 5
+    },
+    "lesen-hausarzt-A1.mp3": {
+      "fingerprint": "5e215554202f8e9df7b3e14c99b6077c21cedb8a94a6bf113bc399a24bbe3be8",
+      "voice": "azure:klaus",
+      "rate": -7
+    },
+    "lesen-hausarzt-A2.mp3": {
+      "fingerprint": "fa91e3db8e372713be3df5731c2a1a61f0e0d3287f68df22f45c25b9f7b1ce10",
+      "voice": "azure:klarissa",
+      "rate": 5
+    },
+    "lesen-hausarzt-B1.mp3": {
+      "fingerprint": "9e462fab8554f7763a18147f00cd7822e29db86ffe9dd22ed57154592ccb0aba",
+      "voice": "azure:seraphina",
+      "rate": -4
+    },
+    "lesen-herbstferien-A1.mp3": {
+      "fingerprint": "8ead9949d0b27a6841133e9a6957e6b20b2ec1af4e76b3e3556c5e7febb91473",
+      "voice": "azure:christoph",
+      "rate": -8
+    },
+    "lesen-herbstferien-A2.mp3": {
+      "fingerprint": "b557856e6a11298bbd9de898b0f6b43207cf08454b492615f57ded3f245200d9",
+      "voice": "azure:christoph",
+      "rate": -4
+    },
+    "lesen-herbstferien-B1.mp3": {
+      "fingerprint": "f6932b203e43026e9f6993490e6363ff14482c8bdca193a3858ad7d4d1be07f9",
+      "voice": "azure:christoph",
+      "rate": 0
+    },
+    "lesen-herbstfeste-A1.mp3": {
+      "fingerprint": "bd499dbeb5dd1436931c8ca2f26bdf4d08c0254ba0fa9bfad57041268ba36fae",
+      "voice": "azure:elke",
+      "rate": 2
+    },
+    "lesen-herbstfeste-A2.mp3": {
+      "fingerprint": "8538a748c60bb52c8491d217d823edddc9350f45df200417dea61e05378c1cb8",
+      "voice": "azure:tanja",
+      "rate": 7
+    },
+    "lesen-herbstfeste-B1.mp3": {
+      "fingerprint": "a25feee4ffccac5def3f704f5a867a0e2f31fae91681ebaa7f22cb6d077ab5e2",
+      "voice": "azure:conrad",
+      "rate": 0
+    },
+    "lesen-infineon-A1.mp3": {
+      "fingerprint": "7528e293fdbac4beb191c8570e114ebcedbe102bff1cd981e3dd5f20008058aa",
+      "voice": "azure:ralf",
+      "rate": -8
+    },
+    "lesen-infineon-A2.mp3": {
+      "fingerprint": "feff9c056da23c35ca87a992faa26e838b83d2381807447a8cbfc46e6e2c0ff1",
+      "voice": "azure:killian",
+      "rate": -3
+    },
+    "lesen-infineon-B1.mp3": {
+      "fingerprint": "64664f9453fa5f7564693b1f7dff58c9e8e9ad1ce3c6e872574ea9fb67b48101",
+      "voice": "azure:klaus",
+      "rate": 2
+    },
+    "lesen-integrationskurs-A1.mp3": {
+      "fingerprint": "cb0cacf4fe2f63e039ed1d42bfd1aa673d459b93372b78182b1800ad74215135",
+      "voice": "azure:katja",
+      "rate": -4
+    },
+    "lesen-integrationskurs-A2.mp3": {
+      "fingerprint": "789e79b147e3682e77064f96544257318f0f4cd1ae7e544a4e6df9f486365c7f",
+      "voice": "azure:killian",
+      "rate": -3
+    },
+    "lesen-integrationskurs-B1.mp3": {
+      "fingerprint": "febd2f0b85b127173cd5b866816c4b3ba5cd0a27146b1820540515e187d22662",
+      "voice": "azure:seraphina",
+      "rate": -4
+    },
+    "lesen-karneval-A1.mp3": {
+      "fingerprint": "d9ab509728097c16bdd00fe10727766b7a363dca6fca03f4ff9e4d8a13e0af6e",
+      "voice": "azure:maja",
+      "rate": 3
+    },
+    "lesen-karneval-A2.mp3": {
+      "fingerprint": "cac5fd15e654b6ef76ac55e1c9630dc89e18487641efaa502788d57294383a61",
+      "voice": "azure:klarissa",
+      "rate": 5
+    },
+    "lesen-karneval-B1.mp3": {
+      "fingerprint": "fa0c35853bf186e73e0a8e9d6ecb63f47e687d2ad6e516f94ca5f73af1f86363",
+      "voice": "azure:kasper",
+      "rate": 0
+    },
+    "lesen-kigeschenke-A1.mp3": {
+      "fingerprint": "66a4665328486e077138a1c61d4a8e717a17bc596f666ddf5c380c9758223234",
+      "voice": "azure:tanja",
+      "rate": 2
+    },
+    "lesen-kigeschenke-A2.mp3": {
+      "fingerprint": "f6431cfd3297d3bf6b68448c219bb8bae51d4bcfd1324836e6493eafd5c36fc1",
+      "voice": "azure:maja",
+      "rate": 7
+    },
+    "lesen-kigeschenke-B1.mp3": {
+      "fingerprint": "ae4d28defb8cfeee6c9d104230a065d32d5a055c0c0b5d32229ccc4427d1b767",
+      "voice": "azure:seraphina",
+      "rate": -4
+    },
+    "lesen-kindergeld-A1.mp3": {
+      "fingerprint": "dc12638b18fb7fa7446acdab71b1519dd6a2a4c9b6f047321b6ccb21381dc2a8",
+      "voice": "azure:tanja",
+      "rate": 2
+    },
+    "lesen-kindergeld-A2.mp3": {
+      "fingerprint": "19bd9757e28cbcf9f8054494ca6a646da923b75fd224449b9ad112413792b0f3",
+      "voice": "azure:tanja",
+      "rate": 7
+    },
+    "lesen-kindergeld-B1.mp3": {
+      "fingerprint": "73ab554e3e3893b8f4c29b7d8ca32b1fcd0c37913f0a70a3270c1ec05b902db7",
+      "voice": "azure:ralf",
+      "rate": 0
+    },
+    "lesen-kita-A1.mp3": {
+      "fingerprint": "e88ea4d5052ccca459f8bff8587430701f8b31391a26f7476fb4382512f73934",
+      "voice": "azure:louisa",
+      "rate": 2
+    },
+    "lesen-kita-A2.mp3": {
+      "fingerprint": "297733cca888f0084adbb79d5c941cf7db59792e41cf354d4bec7c3d1a7bb3d9",
+      "voice": "azure:tanja",
+      "rate": 7
+    },
+    "lesen-kita-B1.mp3": {
+      "fingerprint": "e037d8567149a34eb6d196e16c3f3b92516bfebf529c88bdfd9fabe603b7860f",
+      "voice": "azure:kasper",
+      "rate": 0
+    },
+    "lesen-kleingarten-A1.mp3": {
+      "fingerprint": "dd98da1a8d268e66fcd089fe261b0c093dc659a0274fd1247d68f2016a1635ed",
+      "voice": "azure:tanja",
+      "rate": 2
+    },
+    "lesen-kleingarten-A2.mp3": {
+      "fingerprint": "aafc4fcf029614daa1f4154429b2e10c1ae690e0543c4473ad4a3cd456ecacb4",
+      "voice": "azure:killian",
+      "rate": -3
+    },
+    "lesen-kleingarten-B1.mp3": {
+      "fingerprint": "f875047b13d2019164ecace741ad64058e04ed91816518cee0e2945262261fb2",
+      "voice": "azure:seraphina",
+      "rate": -4
+    },
+    "lesen-krankenkasse-A1.mp3": {
+      "fingerprint": "4183c097a060db42d9c8abb651af671095748a8be0cfec702e4a6570bbc01654",
+      "voice": "azure:elke",
+      "rate": 2
+    },
+    "lesen-krankenkasse-A2.mp3": {
+      "fingerprint": "d3817f79cc1d95d3b7beb7a8dd74558ed48c8a300d406d3f3bb1222923a7e278",
+      "voice": "azure:katja",
+      "rate": 0
+    },
+    "lesen-krankenkasse-B1.mp3": {
+      "fingerprint": "64c5705205d1e49db302afb71549569d5c1e0f958d8ac2557a935c18d6fc06c8",
+      "voice": "azure:klaus",
+      "rate": 2
+    },
+    "lesen-krankmeldung-A1.mp3": {
+      "fingerprint": "55a7a6631a470e19e43b612da495087d897e85c4de049c7003c10d201f7e3f13",
+      "voice": "azure:klarissa",
+      "rate": 1
+    },
+    "lesen-krankmeldung-A2.mp3": {
+      "fingerprint": "465cfd65e1f2718c90671abe6dd3d98d841d563069eec27d1043788ab8660907",
+      "voice": "azure:katja",
+      "rate": 0
+    },
+    "lesen-krankmeldung-B1.mp3": {
+      "fingerprint": "c49291706be614838fedad9ae3332500e42d2944deac90012f07550e6b7c7073",
+      "voice": "azure:killian",
+      "rate": 2
+    },
+    "lesen-martinstag-A1.mp3": {
+      "fingerprint": "dee5e98f39a2114d77d001e23aca62807f1ee0deef0c59a73ec3360ebe04fdcd",
+      "voice": "azure:tanja",
+      "rate": 2
+    },
+    "lesen-martinstag-A2.mp3": {
+      "fingerprint": "25cd53e4fff0af6aa8a1f41a004d81861c2d7c78138868c036d75a86935bc6fc",
+      "voice": "azure:katja",
+      "rate": 0
+    },
+    "lesen-martinstag-B1.mp3": {
+      "fingerprint": "f6ce4ce29ff5bbee46824028cc249c371b35d58d4a9d18297206f5c90d42159f",
+      "voice": "azure:elke",
+      "rate": 11
+    },
+    "lesen-mietvertrag-A1.mp3": {
+      "fingerprint": "6ce9f1f902c47b4acd86a96522b54ae859865550b9b93b6063fefb871649988c",
+      "voice": "azure:klaus",
+      "rate": -7
+    },
+    "lesen-mietvertrag-A2.mp3": {
+      "fingerprint": "15f2131c8e5695ddb9dda43bb9b7bcad4e2d2468ba80b0168f70c20dbcb3c76e",
+      "voice": "azure:klarissa",
+      "rate": 5
+    },
+    "lesen-mietvertrag-B1.mp3": {
+      "fingerprint": "1472427a09b6f180cc61cf236fc2480ae788f8c7119e5cab0797128bb5766d3c",
+      "voice": "azure:kasper",
+      "rate": 0
+    },
+    "lesen-minijob-A1.mp3": {
+      "fingerprint": "3f6010784c131c576ed2c93981edc9b898c31b20322f35077c16d8d9e18411f0",
+      "voice": "azure:ralf",
+      "rate": -8
+    },
+    "lesen-minijob-A2.mp3": {
+      "fingerprint": "819e2e1dc232eb86ebd169a49911d379b7180d33beca5bcec3e61bea2fec977a",
+      "voice": "azure:louisa",
+      "rate": 7
+    },
+    "lesen-minijob-B1.mp3": {
+      "fingerprint": "cc4c0201abe48e8c19bec9fe0f043ce440dcee42d71d046604a0b58b5abef9a2",
+      "voice": "azure:christoph",
+      "rate": 0
+    },
+    "lesen-muelltrennung-A1.mp3": {
+      "fingerprint": "844357a71ee490d5318e15b77a6af5a5ddb4d2934bf2dcbdcb4584e73ace9c7b",
+      "voice": "azure:klarissa",
+      "rate": 1
+    },
+    "lesen-muelltrennung-A2.mp3": {
+      "fingerprint": "4d2f2a028e71628b45c925d24de3de6717682e099cd84f16d71de913aad0e1b0",
+      "voice": "azure:ralf",
+      "rate": -4
+    },
+    "lesen-muelltrennung-B1.mp3": {
+      "fingerprint": "3ae112eb16b34ab86373a67bade7057cf70b444d717127d3e4b12f50386787a7",
+      "voice": "azure:klaus",
+      "rate": 2
+    },
+    "lesen-nachsendeauftrag-A1.mp3": {
+      "fingerprint": "3c700443c9775f72264c1e3891bcf2d051d5f1ab3fe7ce1535b3fcd41a7d27fa",
+      "voice": "azure:elke",
+      "rate": 2
+    },
+    "lesen-nachsendeauftrag-A2.mp3": {
+      "fingerprint": "1f9639edc1f21b71e8a4d8ebb30fc1bb5a7c9b79a14b21332189f7aeb5e09108",
+      "voice": "azure:maja",
+      "rate": 7
+    },
+    "lesen-nachsendeauftrag-B1.mp3": {
+      "fingerprint": "da4500b101e8c8b5b0ba566bee023de190ce9b8c78e04e47f69b2e2f2283b36f",
+      "voice": "azure:klaus",
+      "rate": 2
+    },
+    "lesen-nachtarbeit-A1.mp3": {
+      "fingerprint": "d961b17c9ed8e4f23aee63df2eda63593f5a2a60aa1f1ef2d37b2bc1e2bcc39a",
+      "voice": "azure:klarissa",
+      "rate": 1
+    },
+    "lesen-nachtarbeit-A2.mp3": {
+      "fingerprint": "908ccd5d50b78145e573226b318bba1a250b38305bd9fdc983536020a9009527",
+      "voice": "azure:ralf",
+      "rate": -4
+    },
+    "lesen-nachtarbeit-B1.mp3": {
+      "fingerprint": "8ff37b8ca9007379182352a16b3ebb148538e568b3ea9651d59261811adf48cf",
+      "voice": "azure:conrad",
+      "rate": 0
+    },
+    "lesen-nebenkosten-A1.mp3": {
+      "fingerprint": "1f5b3dadc173b2d087afe8f721ab9dcddb1f728317f39c85cabca8797f2d34e7",
+      "voice": "azure:elke",
+      "rate": 2
+    },
+    "lesen-nebenkosten-A2.mp3": {
+      "fingerprint": "f055b17fc062cad0d3d31da9a07859a4b548c30c9304c4fc94068371f87e975f",
+      "voice": "azure:katja",
+      "rate": 0
+    },
+    "lesen-nebenkosten-B1.mp3": {
+      "fingerprint": "f1c8eaa19ed8de2fdcca8ddbbe57b9cf2a3cb60d14ac9c91a32152ef92546bb7",
+      "voice": "azure:katja",
+      "rate": 5
+    },
+    "lesen-nikolaus-A1.mp3": {
+      "fingerprint": "b8b3d52752af04adc7d4ffaf1a36a474d100f5591948e7ba291dc1a308ebb080",
+      "voice": "azure:katja",
+      "rate": -4
+    },
+    "lesen-nikolaus-A2.mp3": {
+      "fingerprint": "9aa33b406df88ec72fc57300254fad29e28855efd0470bcb0a3822de58973062",
+      "voice": "azure:maja",
+      "rate": 7
+    },
+    "lesen-nikolaus-B1.mp3": {
+      "fingerprint": "914f3709f109e71093d56943f54fb03876c912bbf7c2eb45ca31698a91a68e91",
+      "voice": "azure:conrad",
+      "rate": 0
+    },
+    "lesen-nobelpreis-A1.mp3": {
+      "fingerprint": "ae6088109560f315dbff1b87dd39f58bcec346f5bc54cfd316d5a80ad10ed785",
+      "voice": "azure:christoph",
+      "rate": -8
+    },
+    "lesen-nobelpreis-A2.mp3": {
+      "fingerprint": "54a55a7d8c972edb173c40a04d28c11a8a2a759de953eb43a6674cd98d57e9ae",
+      "voice": "azure:christoph",
+      "rate": -4
+    },
+    "lesen-nobelpreis-B1.mp3": {
+      "fingerprint": "ef4f084fe9a0223286943e11f19e717fdc2bf64d357d09c37bdb5fb2ee972fcc",
+      "voice": "azure:christoph",
+      "rate": 0
+    },
+    "lesen-notruf-A1.mp3": {
+      "fingerprint": "5cea28f8266c06cbdde76c2b405c39d0e82f2e0cf240d1951297ea047df80343",
+      "voice": "azure:klarissa",
+      "rate": 1
+    },
+    "lesen-notruf-A2.mp3": {
+      "fingerprint": "6ec6d4a9e1fddfd366f5ae4eb6e3e5cecc38849e03689095e1d9ee8ae4725f91",
+      "voice": "azure:klarissa",
+      "rate": 5
+    },
+    "lesen-notruf-B1.mp3": {
+      "fingerprint": "d7323b00b54755b920a71e5f3a46c0c0f229c042b223d345e953b3b714043968",
+      "voice": "azure:kasper",
+      "rate": 0
+    },
+    "lesen-oktopus-A1.mp3": {
+      "fingerprint": "82d128d4c7c0c6ddab71f11e7cfe38bef52e17a278b4580ccb1decc3f4a077d6",
+      "voice": "azure:killian",
+      "rate": -7
+    },
+    "lesen-oktopus-A2.mp3": {
+      "fingerprint": "306ff4b0cbd71b66cec20a368afc338dbebaeb9408b4f9b00056b620fafb630f",
+      "voice": "azure:tanja",
+      "rate": 7
+    },
+    "lesen-oktopus-B1.mp3": {
+      "fingerprint": "fd91b94ef1eadee87b733c130ab19922c491cc541a01f698516e355686410afe",
+      "voice": "azure:elke",
+      "rate": 11
+    },
+    "lesen-paket-A1.mp3": {
+      "fingerprint": "23f44102b791a9fbe88c83b5f8e03d193e09f246e4444ec60511c08aa365bca8",
+      "voice": "azure:amala",
+      "rate": 2
+    },
+    "lesen-paket-A2.mp3": {
+      "fingerprint": "3fbef41b0491f7875eecb6b80abe145b4a8436f965451273ecfb78febf8fd4a7",
+      "voice": "azure:elke",
+      "rate": 7
+    },
+    "lesen-paket-B1.mp3": {
+      "fingerprint": "b9c22cb503499f2d9598b5c106883aed947640a4e8cbca0c7891f79fae48c838",
+      "voice": "azure:kasper",
+      "rate": 0
+    },
+    "lesen-parken-A1.mp3": {
+      "fingerprint": "591db40cdc2ba6fe6a6d8241205f8e6e9b45a9aafb43feb83002d52ab77d3d24",
+      "voice": "azure:ralf",
+      "rate": -8
+    },
+    "lesen-parken-A2.mp3": {
+      "fingerprint": "c177bee5264499327d5f68f4a6d57e5755df671fdd0fd0903d93fa7930ae07d1",
+      "voice": "azure:tanja",
+      "rate": 7
+    },
+    "lesen-parken-B1.mp3": {
+      "fingerprint": "7f7204d9e5c70a1671957776610bea7944834fd85d43354c8ac7712307df05bb",
+      "voice": "azure:klarissa",
+      "rate": 10
+    },
+    "lesen-pfand-A1.mp3": {
+      "fingerprint": "31464bcecfccd4d033e72d13ee43d323dd8368c87624ea08e738b55c667b3921",
+      "voice": "azure:elke",
+      "rate": 2
+    },
+    "lesen-pfand-A2.mp3": {
+      "fingerprint": "a9a84063f31e093b96cd33d88a422d7ed6cf9465d50f6d84a99fa1f2803c4841",
+      "voice": "azure:killian",
+      "rate": -3
+    },
+    "lesen-pfand-B1.mp3": {
+      "fingerprint": "dc22e830251c71312ca3776054f04faec952bf8ffa1e08839024fde950207429",
+      "voice": "azure:katja",
+      "rate": 5
+    },
+    "lesen-probezeit-A1.mp3": {
+      "fingerprint": "e8c234517e642108f415cd1ac5a941c5d0677bb062bbda04feb5a0c61b794eef",
+      "voice": "azure:katja",
+      "rate": -4
+    },
+    "lesen-probezeit-A2.mp3": {
+      "fingerprint": "47ad5971b702b9d9891b29378324cb99bb868aada5f75a21db1b8a1c0c39a66f",
+      "voice": "azure:ralf",
+      "rate": -4
+    },
+    "lesen-probezeit-B1.mp3": {
+      "fingerprint": "44f2e90fb92a6ba4b2af18a54b15259a0d6c5f1fde709d11ce6af8e92079a606",
+      "voice": "azure:conrad",
+      "rate": 0
+    },
+    "lesen-ruhezeiten-A1.mp3": {
+      "fingerprint": "5990eae1daf1f0985be8f6cc4e9f7657c2a517d6edde8d0ca2f9c8c9e294dad3",
+      "voice": "azure:amala",
+      "rate": 2
+    },
+    "lesen-ruhezeiten-A2.mp3": {
+      "fingerprint": "c2c79be8204b29a79cd6ad37418066fe1beb12f52249411a67ae337ab9c5e8c9",
+      "voice": "azure:tanja",
+      "rate": 7
+    },
+    "lesen-ruhezeiten-B1.mp3": {
+      "fingerprint": "7546206028f860bae3f143b850754d1bf99af126445b164b4761633f18b0935c",
+      "voice": "azure:christoph",
+      "rate": 0
+    },
+    "lesen-rundfunkbeitrag-A1.mp3": {
+      "fingerprint": "7a4e2de003e50eaf92a4e084eac80476533d82d78ad326b33e6845e6d5ab675f",
+      "voice": "azure:tanja",
+      "rate": 2
+    },
+    "lesen-rundfunkbeitrag-A2.mp3": {
+      "fingerprint": "7dfaea865cdbe3ca3e3a874971df86a5d70c682ced08abbef4ad40e023b75271",
+      "voice": "azure:katja",
+      "rate": 0
+    },
+    "lesen-rundfunkbeitrag-B1.mp3": {
+      "fingerprint": "8d24c98ae9bf33c6364fcd4db0e559b282efb6a0ae2ef5b916dc988e72664d8b",
+      "voice": "azure:conrad",
+      "rate": 0
+    },
+    "lesen-schneiderei-A1.mp3": {
+      "fingerprint": "183cc1b65e91f13cc9685e5dd0a7db36c05254f07abe946af9c43b69b20d7260",
+      "voice": "azure:klarissa",
+      "rate": 1
+    },
+    "lesen-schneiderei-A2.mp3": {
+      "fingerprint": "a2481a1f9ebd76b3c578504facd59a09ea824ea3dfab188962b4db08e34a8cc0",
+      "voice": "azure:klarissa",
+      "rate": 5
+    },
+    "lesen-schneiderei-B1.mp3": {
+      "fingerprint": "bc57344a7b667757b218fd20f6289967a62b87c2858a08488704b66a1d06768d",
+      "voice": "azure:klarissa",
+      "rate": 10
+    },
+    "lesen-schufa-A1.mp3": {
+      "fingerprint": "9c7bf5d4a887d3cd726929b4f42a5b809e6b6959461e902fbba78981bd086146",
+      "voice": "azure:klaus",
+      "rate": -7
+    },
+    "lesen-schufa-A2.mp3": {
+      "fingerprint": "5707dbd1d7471dbf04f19da79c6a76976441f6b8ea5e028b1ba5da899fffb1c2",
+      "voice": "azure:ralf",
+      "rate": -4
+    },
+    "lesen-schufa-B1.mp3": {
+      "fingerprint": "ea3543ced365eea5d98c49a0135276d1416a24e4eeb2543f80d6c7c47dd99483",
+      "voice": "azure:ralf",
+      "rate": 0
+    },
+    "lesen-schulsystem-A1.mp3": {
+      "fingerprint": "bdcff2a2b2b83fcc40292f3660c26f120a0b739c8bbf9c9567b31458da147272",
+      "voice": "azure:katja",
+      "rate": -4
+    },
+    "lesen-schulsystem-A2.mp3": {
+      "fingerprint": "7475c26cf84f7183f313d39ca58dc45ead26b5de2f29e483c0bfaca08dd31a9b",
+      "voice": "azure:katja",
+      "rate": 0
+    },
+    "lesen-schulsystem-B1.mp3": {
+      "fingerprint": "aaf504e1cab8a7ca66ab37e56ef9496c16dc1d11874b1fe99be1c1c950ff9d86",
+      "voice": "azure:kasper",
+      "rate": 0
+    },
+    "lesen-schwimmbad-A1.mp3": {
+      "fingerprint": "e38b750e51005a9ab5c9330b3da1bf63955aa336831c73dda7f14828e7e194b6",
+      "voice": "azure:killian",
+      "rate": -7
+    },
+    "lesen-schwimmbad-A2.mp3": {
+      "fingerprint": "4e3d98b968edede61913a07630a85ac4a679195cd209376f8c18951131707515",
+      "voice": "azure:tanja",
+      "rate": 7
+    },
+    "lesen-schwimmbad-B1.mp3": {
+      "fingerprint": "bfe01fb5aafe429bf2d622ef9014cb1690f097712b713e31577cab33dc6b4d04",
+      "voice": "azure:klaus",
+      "rate": 2
+    },
+    "lesen-skisaison-A1.mp3": {
+      "fingerprint": "b20bc3e53bfacd7ff61ac95712157aa47d2620194e5b842f109a8edd92e6e746",
+      "voice": "azure:klaus",
+      "rate": -7
+    },
+    "lesen-skisaison-A2.mp3": {
+      "fingerprint": "8c4651eaffdfae8d292407e1f7acc889ab8d953d4c3cd7b26dc8b32bf714ce69",
+      "voice": "azure:elke",
+      "rate": 7
+    },
+    "lesen-skisaison-B1.mp3": {
+      "fingerprint": "2498ad487031f5c82811fb321b3fb86bae17c50b03cfeb55d847c85188138cf2",
+      "voice": "azure:christoph",
+      "rate": 0
+    },
+    "lesen-sonntag-A1.mp3": {
+      "fingerprint": "7ff348db17ef83681b14042615741c083fe6bc19b0b544f3f32bff3caf6e2136",
+      "voice": "azure:killian",
+      "rate": -7
+    },
+    "lesen-sonntag-A2.mp3": {
+      "fingerprint": "89d61b37210e4091e8592283f91004b27b8e2c10832cadd4a3b2b94e01030e54",
+      "voice": "azure:killian",
+      "rate": -3
+    },
+    "lesen-sonntag-B1.mp3": {
+      "fingerprint": "25bb74d2e5cd6d0b134a7ffd7e92dfd3ecbd240013ab6dcdd76c655862b6ec9f",
+      "voice": "azure:elke",
+      "rate": 11
+    },
+    "lesen-sparkasse-A1.mp3": {
+      "fingerprint": "52cb1ae42d8fbca75fa90d44cbcb8d722cbe899c4ff6c94fbe9214378e322f5a",
+      "voice": "azure:amala",
+      "rate": 2
+    },
+    "lesen-sparkasse-A2.mp3": {
+      "fingerprint": "9121a4efe47efc18cba853bc30bac01115d4a70fb2ce3b81418ac68be9c54123",
+      "voice": "azure:maja",
+      "rate": 7
+    },
+    "lesen-sparkasse-B1.mp3": {
+      "fingerprint": "da6f0401c40f93ccb408859f9db2075aeb11bc275f9202520936b7c30ab19cb4",
+      "voice": "azure:klarissa",
+      "rate": 10
+    },
+    "lesen-sportverein-A1.mp3": {
+      "fingerprint": "887ae4496055afa3da885be00959a38a2bf736c687e465e18474ec53a477876e",
+      "voice": "azure:louisa",
+      "rate": 2
+    },
+    "lesen-sportverein-A2.mp3": {
+      "fingerprint": "9ecfe42ec6ef832dcdfe727f506615b6f8a2da739e99aecf79902c81356d7759",
+      "voice": "azure:elke",
+      "rate": 7
+    },
+    "lesen-sportverein-B1.mp3": {
+      "fingerprint": "65bc3b027021781a2c0613d9d559034329828d6be6d63a18a2774d42f363d5b5",
+      "voice": "azure:ralf",
+      "rate": 0
+    },
+    "lesen-steuererklaerung-A1.mp3": {
+      "fingerprint": "c0cc390df608bce7179526ffc080a9ddc6e7fdb3a13f29ac60fc5c60af261c05",
+      "voice": "azure:maja",
+      "rate": 3
+    },
+    "lesen-steuererklaerung-A2.mp3": {
+      "fingerprint": "088a7bb18cca3d89629ca0e9aafa38d185792546e80ea8007f8c4e9b08f524d4",
+      "voice": "azure:klaus",
+      "rate": -2
+    },
+    "lesen-steuererklaerung-B1.mp3": {
+      "fingerprint": "e302f728ad6772043b8c3fe687a324a70197d0843e5f7a9001e202580109f592",
+      "voice": "azure:katja",
+      "rate": 5
+    },
+    "lesen-steuerid-A1.mp3": {
+      "fingerprint": "7e2ea0527246e877262ed230dffe7a31135cd1d8fe0a8a04f7df771cc2e8ad57",
+      "voice": "azure:katja",
+      "rate": -4
+    },
+    "lesen-steuerid-A2.mp3": {
+      "fingerprint": "8993c519298c69a22ceb84b35bc230ce73836573550ba7f4dd8d4bcb0728f8f3",
+      "voice": "azure:maja",
+      "rate": 7
+    },
+    "lesen-steuerid-B1.mp3": {
+      "fingerprint": "33a45c77f64f95f721b34841bc05274a7e3882e084c2dd1e58233a0bffc19e1f",
+      "voice": "azure:katja",
+      "rate": 5
+    },
+    "lesen-strom-A1.mp3": {
+      "fingerprint": "b3a97b90d1b6f334a0d8a93488e779dc7185c593be204265fbe02c09ca89a4a4",
+      "voice": "azure:elke",
+      "rate": 2
+    },
+    "lesen-strom-A2.mp3": {
+      "fingerprint": "90479100350baad6d6a22af22ca49428d547ff54f81fd8c8dd01a1e0be50fda0",
+      "voice": "azure:ralf",
+      "rate": -4
+    },
+    "lesen-strom-B1.mp3": {
+      "fingerprint": "d5c9a28846d0a87c986ac0dee6f854c130caf945858c5993095aeb3218de4352",
+      "voice": "azure:elke",
+      "rate": 11
+    },
+    "lesen-stromautobahn-A1.mp3": {
+      "fingerprint": "57d35580ab9c9cb153c426bb9c86c46643d76a0c7f653bf78bfc472ace14e149",
+      "voice": "azure:katja",
+      "rate": -4
+    },
+    "lesen-stromautobahn-A2.mp3": {
+      "fingerprint": "d8956e343567508ef2b468a606f0c6c80cadfc1e7bc8c7aad3018b29e05a5e8e",
+      "voice": "azure:ralf",
+      "rate": -4
+    },
+    "lesen-stromautobahn-B1.mp3": {
+      "fingerprint": "bb07c9677b92e3de1b9991ae0cfc1f99f880623dd1ea4ecaa0fdc03101a4fbe2",
+      "voice": "azure:conrad",
+      "rate": 0
+    },
+    "lesen-supermarkt-A1.mp3": {
+      "fingerprint": "5c695476a2fabd0bdb272e99607ada0fedc43ad01624bd4b852068d1cac0bf9d",
+      "voice": "azure:ralf",
+      "rate": -8
+    },
+    "lesen-supermarkt-A2.mp3": {
+      "fingerprint": "06d91b704e579a52c30ddd58c9880ff643d4506ac2b1b747769818727f3c77d7",
+      "voice": "azure:killian",
+      "rate": -3
+    },
+    "lesen-supermarkt-B1.mp3": {
+      "fingerprint": "afc7463efd14c4f580a175979b7ee4c3c6833206807ebf8cb932b7583bf0cc65",
+      "voice": "azure:seraphina",
+      "rate": -4
+    },
+    "lesen-totensonntag-A1.mp3": {
+      "fingerprint": "1efab0db74ba0f4e52812d37ed2aeee648177367ef5789e75cb3bf9ab587bdc8",
+      "voice": "azure:amala",
+      "rate": 2
+    },
+    "lesen-totensonntag-A2.mp3": {
+      "fingerprint": "9aa2611bd45f93c9777fff2a4206e3542c25f91cec02190b164014b1b43c5f77",
+      "voice": "azure:amala",
+      "rate": 7
+    },
+    "lesen-totensonntag-B1.mp3": {
+      "fingerprint": "6aef2b99234f322e29ae75553dece9e269dfbc6fbf8f96953a39c38ebb11f6a7",
+      "voice": "azure:elke",
+      "rate": 11
+    },
+    "lesen-uebergabe-A1.mp3": {
+      "fingerprint": "2c4670a0d656c03e0b6aa07809dbcd8608e528b6737ed47fbed9dc8c8704a207",
+      "voice": "azure:klaus",
+      "rate": -7
+    },
+    "lesen-uebergabe-A2.mp3": {
+      "fingerprint": "0f334dfcf3ce9f5809a5fdd486cd3c2d3ae60d872cc2a18d15ac2b8e665d4841",
+      "voice": "azure:katja",
+      "rate": 0
+    },
+    "lesen-uebergabe-B1.mp3": {
+      "fingerprint": "8e4eb71fe4b1fc6916893d3d01c84843c030ce7c6d31da544d1b76dd36e7c748",
+      "voice": "azure:seraphina",
+      "rate": -4
+    },
+    "lesen-ummelden-A1.mp3": {
+      "fingerprint": "a5564c4139211788e08b9799a67ef0bc0d8c16a025b1b813b9e46735c286c9d6",
+      "voice": "azure:klaus",
+      "rate": -7
+    },
+    "lesen-ummelden-A2.mp3": {
+      "fingerprint": "1c9ea7c868d7db2e0ad02cef0177e487f5472d72eecd83782170144ef8f4e26b",
+      "voice": "azure:maja",
+      "rate": 7
+    },
+    "lesen-ummelden-B1.mp3": {
+      "fingerprint": "5877e648d173f78529a425f9226796f46f4ecebba13541228b0bbfca238f1710",
+      "voice": "azure:christoph",
+      "rate": 0
+    },
+    "lesen-umschreiben-A1.mp3": {
+      "fingerprint": "9f73cece244e00aa53e8cf4c979eb50bdadfa286dffb55631f28c1777d851c5a",
+      "voice": "azure:louisa",
+      "rate": 2
+    },
+    "lesen-umschreiben-A2.mp3": {
+      "fingerprint": "d4a9318f36ecfe4828c674081665af7f43bde0da10b1c2cf8c32924a5aa3962e",
+      "voice": "azure:klaus",
+      "rate": -2
+    },
+    "lesen-umschreiben-B1.mp3": {
+      "fingerprint": "b995bf84c69da164150502fcc835b7b0726352e378b3134ac028b8a6316eb99d",
+      "voice": "azure:katja",
+      "rate": 5
+    },
+    "lesen-urlaub-A1.mp3": {
+      "fingerprint": "1cad0540c5afd729308e35685a7e9df36e95331cf87986a95d6d7da387284db6",
+      "voice": "azure:maja",
+      "rate": 3
+    },
+    "lesen-urlaub-A2.mp3": {
+      "fingerprint": "bee3462d4a5e737c5687092476612e690a076275f2a476d3037edf3d14384869",
+      "voice": "azure:tanja",
+      "rate": 7
+    },
+    "lesen-urlaub-B1.mp3": {
+      "fingerprint": "e22d120dad0a3dc731d26002c69a82011459844b5f165620a435fcc20dc0d59a",
+      "voice": "azure:katja",
+      "rate": 5
+    },
+    "lesen-volkshochschule-A1.mp3": {
+      "fingerprint": "cae7947e2b2ffadd5343d743dacad789abd2e75c4117ee3d4cfbce4a81f4706f",
+      "voice": "azure:elke",
+      "rate": 2
+    },
+    "lesen-volkshochschule-A2.mp3": {
+      "fingerprint": "0c746b0398a7b2170374bc0eb57e503ac596c7f9581240a342e6382762171fbe",
+      "voice": "azure:ralf",
+      "rate": -4
+    },
+    "lesen-volkshochschule-B1.mp3": {
+      "fingerprint": "6c2e9cfc5416586319b3b4022b3572067292eed8d98737a1b18c16a0b17bffb3",
+      "voice": "azure:conrad",
+      "rate": 0
+    },
+    "lesen-vorstellungsgespraech-A1.mp3": {
+      "fingerprint": "b10d57c0d21aec1099197193adccdcb3a0195e84f924f20a380092eb093ae713",
+      "voice": "azure:klaus",
+      "rate": -7
+    },
+    "lesen-vorstellungsgespraech-A2.mp3": {
+      "fingerprint": "146fac8501c74ac8d8272f063415eb2c5cffa7289407b47eafa1f90ea80aa21c",
+      "voice": "azure:klaus",
+      "rate": -2
+    },
+    "lesen-vorstellungsgespraech-B1.mp3": {
+      "fingerprint": "e894aeb0b121a94b20a19411e51a468d6ef7bb0fee00f08f4ec5c97fd6317bfd",
+      "voice": "azure:seraphina",
+      "rate": -4
+    },
+    "lesen-weihnachtsbaum-A1.mp3": {
+      "fingerprint": "d8726d7515d32125b7423dbf257d137059a0ccbbd1edf8c65bbdd064e4b9e14d",
+      "voice": "azure:amala",
+      "rate": 2
+    },
+    "lesen-weihnachtsbaum-A2.mp3": {
+      "fingerprint": "ac4fed0b7f73ba7325fb1f9885a279a1c1a3a35399d7103f703cd7cd0eb32b98",
+      "voice": "azure:ralf",
+      "rate": -4
+    },
+    "lesen-weihnachtsbaum-B1.mp3": {
+      "fingerprint": "e1dfc9a5319a079296889afeb8d6e112cfd63e734eb53b53e255d565e11119fb",
+      "voice": "azure:katja",
+      "rate": 5
+    },
+    "lesen-weihnachtsmarkt-A1.mp3": {
+      "fingerprint": "4eb6c1286ce1f0e343bd13dd5ceedae4264769054499b7a7ff21229dd1f7fc45",
+      "voice": "azure:killian",
+      "rate": -7
+    },
+    "lesen-weihnachtsmarkt-A2.mp3": {
+      "fingerprint": "f581bc5de7b463ff361c02c80bc9317dc105d811050f946334c1aa61443f2d67",
+      "voice": "azure:killian",
+      "rate": -3
+    },
+    "lesen-weihnachtsmarkt-B1.mp3": {
+      "fingerprint": "50bcfe0050c1e88c632f52476eee453e0334e87095dba9ff411d324f70124c31",
+      "voice": "azure:kasper",
+      "rate": 0
+    },
+    "lesen-wiesn-A1.mp3": {
+      "fingerprint": "ca917a4c29d46bc645f3b3758b5b262a141f40f57a86c267fc623efc31fa0084",
+      "voice": "azure:killian",
+      "rate": -7
+    },
+    "lesen-wiesn-A2.mp3": {
+      "fingerprint": "e83ac2520b6d5e16128263fd8a3ad0b172fa6c58bb185466b081acbbe33b4333",
+      "voice": "azure:killian",
+      "rate": -3
+    },
+    "lesen-wiesn-B1.mp3": {
+      "fingerprint": "63eaced3336345953cd8715150f64ee33ba9076f9b9d1b3f53acfc1bf516a623",
+      "voice": "azure:killian",
+      "rate": 2
+    },
+    "lesen-winterzeit-A1.mp3": {
+      "fingerprint": "6c403ae74428de5c460b36ffd1a706c902773d40982bf6e808dcf55c682b1c34",
+      "voice": "azure:elke",
+      "rate": 2
+    },
+    "lesen-winterzeit-A2.mp3": {
+      "fingerprint": "906c32eda0290cfd83f575b02cf84d4883acae17058ba17e3b090c9984ef15b5",
+      "voice": "azure:elke",
+      "rate": 7
+    },
+    "lesen-winterzeit-B1.mp3": {
+      "fingerprint": "27873409e120206a1592597d9f07ca5598f624902e105b5e4574520d92e4aa36",
+      "voice": "azure:elke",
+      "rate": 11
+    },
+    "lesen-woelfe-A1.mp3": {
+      "fingerprint": "a01c9a60570776129c8d8668e5044b6554515d0c84bec3c09c3cf0b31c3eb6da",
+      "voice": "azure:klaus",
+      "rate": -7
+    },
+    "lesen-woelfe-A2.mp3": {
+      "fingerprint": "697a230ef57d675499a372b55efb4b4db313e1e615432682ebd6a721923b356c",
+      "voice": "azure:klaus",
+      "rate": -2
+    },
+    "lesen-woelfe-B1.mp3": {
+      "fingerprint": "e3c3342ef7a7525fb76e7429f834ff19c276f39e0d1f999b064ae7a10a7a953f",
+      "voice": "azure:seraphina",
+      "rate": -4
+    },
+    "lesen-wohngeld-A1.mp3": {
+      "fingerprint": "a8b53cf971272f6f67998e38d468dac7652cb2a0bc7b39a85b6c831f5a01a981",
+      "voice": "azure:amala",
+      "rate": 2
+    },
+    "lesen-wohngeld-A2.mp3": {
+      "fingerprint": "87d34c8545972d045ff2c1af1a7a8e2cef43b9a33242ce21d927dc133eadf18b",
+      "voice": "azure:louisa",
+      "rate": 7
+    },
+    "lesen-wohngeld-B1.mp3": {
+      "fingerprint": "202b0946b9c6b136288b48bb399a90173ad052f4ca930571f94977fa14505f0d",
+      "voice": "azure:klarissa",
+      "rate": 10
+    },
+    "lesen-zahnarzt-A1.mp3": {
+      "fingerprint": "f07750a19afb42a13eebdd4505e3b4d0adbae9932078a0328b0c88cac4e12ab0",
+      "voice": "azure:ralf",
+      "rate": -8
+    },
+    "lesen-zahnarzt-A2.mp3": {
+      "fingerprint": "60b4a98eba44431bf8ec783c1a58d4581907f4438cbcab0ad42db2fc1a994e04",
+      "voice": "azure:klarissa",
+      "rate": 5
+    },
+    "lesen-zahnarzt-B1.mp3": {
+      "fingerprint": "2425abf86ea4053c5d14e49c8997ae74b4ab94c210bdad1fa8823e4ac24b622e",
+      "voice": "azure:elke",
+      "rate": 11
+    },
     "sprechen-t2-1.mp3": {
       "fingerprint": "16bbd6da3ad0684477c21a8acddbcede829a42f6d731b6ebb38a75fe309991b4",
       "voice": "azure:klarissa+ralf"

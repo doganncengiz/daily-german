@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "Wie viele Unternehmensinsolvenzen haben die Amtsgerichte im September 2026 registriert?",
+      "o": [
+        "6.585",
+        "19.452",
+        "2.200"
+      ],
+      "c": 2,
+      "why": "Im September waren es 2.200 beantragte Unternehmensinsolvenzen. 6.585 ist die Zahl der Verbraucherinsolvenzen im September, und 19.452 ist die Summe der Firmeninsolvenzen von Januar bis September."
+    },
+    {
+      "q": "Warum sind die Forderungen der Gläubiger gesunken, obwohl es mehr Insolvenzen gibt?",
+      "o": [
+        "Weil 2025 mehr große, wirtschaftlich wichtige Unternehmen Insolvenz beantragt hatten.",
+        "Weil es 2026 weniger Firmeninsolvenzen gab als 2025.",
+        "Weil in diesem Jahr vor allem große Firmen betroffen sind."
+      ],
+      "c": 0,
+      "why": "Der Text nennt den Grund: 2025 hatten mehr große, wirtschaftlich wichtige Unternehmen Insolvenz beantragt als 2026. Die Zahl der Insolvenzen ist nicht gesunken, sondern um 7,3 Prozent gestiegen – und große Firmen waren eben 2025 häufiger betroffen, nicht 2026."
+    },
+    {
+      "q": "Welche Branche hatte die meisten Insolvenzen pro 10.000 Unternehmen?",
+      "o": [
+        "das Gastgewerbe",
+        "Verkehr und Lagerei",
+        "das Baugewerbe"
+      ],
+      "c": 1,
+      "why": "Verkehr und Lagerei liegt mit 108,9 Fällen je 10.000 Unternehmen vorn – fast doppelt so hoch wie der Durchschnitt von 54,9. Das Gastgewerbe (89,3) und das Baugewerbe (80,9) folgen erst danach."
+    }
+  ],
+  "schreib": [
+    "<b>Im Vergleich zum</b> letzten Jahr zahle ich jetzt 80 Euro mehr Miete im Monat. <span class=\"hint\">„zu“ braucht den Dativ: „zum Jahr“, „zur Wohnung“ – nicht „im Vergleich zu das Jahr“.</span>",
+    "Als ich am Bahnhof ankam, <b>war</b> mein Zug schon <b>abgefahren</b>. <span class=\"hint\">Das frühere Ereignis steht im Plusquamperfekt. Verben der Bewegung bilden es mit „war“, nicht mit „hatte“.</span>",
+    "Das Amt bearbeitet den Antrag <b>erst</b>, <b>wenn</b> alle Unterlagen vollständig sind. <span class=\"hint\">„erst“ heißt „nicht früher“. Nicht „nur, wenn“ – das bedeutet „unter keiner anderen Bedingung“.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "In meiner Straße hat vor Kurzem … geschlossen.",
+      "Ich glaube, der Hauptgrund war …",
+      "Im Vergleich zu früher …",
+      "Dazu kommt: …",
+      "Für die Mitarbeiter war das bestimmt …"
+    ],
+    "modell": "In meiner Straße gab es ein kleines italienisches Restaurant, aber im Sommer musste es schließen. Ich glaube, der Besitzer war am Ende <b>pleite</b>. <b>Im Vergleich zu</b> früher waren die Preise für Lebensmittel und Strom viel höher. <b>Dazu kommt:</b> Im <b>Gastgewerbe</b> findet man kaum noch Personal. Für die Mitarbeiter war das bestimmt schwer, weil sie ihr Gehalt nur <b>mit Verzögerung</b> bekommen haben. Ich hoffe, dass der Besitzer sich früh an eine <b>Schuldnerberatung</b> gewandt hat."
+  }
+}

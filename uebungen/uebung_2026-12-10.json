@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "Wie viele Abgeordnete haben für die Widerspruchslösung gestimmt?",
+      "o": [
+        "354",
+        "212",
+        "985"
+      ],
+      "c": 0,
+      "why": "Laut Text stimmten 354 Abgeordnete dafür. 212 ist die Zahl der Gegenstimmen, und 985 ist die Zahl der Organspenderinnen und Organspender im Jahr 2025."
+    },
+    {
+      "q": "Welche Rolle haben die Angehörigen nach den neuen Regeln?",
+      "o": [
+        "Sie entscheiden selbst, ob Organe entnommen werden.",
+        "Sie werden gefragt, ob sie eine Erklärung kennen, entscheiden aber nicht selbst.",
+        "Sie müssen den Widerspruch für die Person ins Register eintragen."
+      ],
+      "c": 1,
+      "why": "Der Text sagt: Die Angehörigen werden gefragt, ob sie eine Erklärung kennen – „eine eigene Entscheidung treffen sie aber nicht“. Den Widerspruch trägt jede Person selbst im Organspende-Register ein, nicht die Familie."
+    },
+    {
+      "q": "Warum wollten viele Abgeordnete die Regeln ändern?",
+      "o": [
+        "Weil das Organspende-Register 2030 geschlossen wird.",
+        "Weil es in Deutschland mehr Spender als Menschen auf der Warteliste gibt.",
+        "Weil es wenige Spender gibt und viele Menschen lange auf ein Organ warten."
+      ],
+      "c": 2,
+      "why": "2025 gab es nur 985 Spender, aber 8.199 Menschen stehen auf der Warteliste; auf eine Niere wartet man fast neun Jahre. Das Register gibt es seit 2024 und wird nicht geschlossen – 2030 ist das Jahr, ab dem die neuen Regeln gelten. Und es gibt deutlich weniger Spender als Wartende, nicht mehr."
+    }
+  ],
+  "schreib": [
+    "<b>Wer</b> morgens zu spät kommt, <b>muss</b> die Zeit am Abend nacharbeiten. <span class=\"hint\">Nach dem Komma folgt direkt das Verb. Kein „er“ einfügen: nicht „Wer zu spät kommt, er muss …“.</span>",
+    "In unserer Firma <b>sollen</b> ab Januar alle Rechnungen digital <b>verschickt werden</b>. <span class=\"hint\">Modalverb auf Position 2, am Ende Partizip II + „werden“ – nicht „sollen werden verschickt“.</span>",
+    "Ich verstehe die Kritiker: Für mich sollte die <b>Zustimmung zu</b> einer Organspende immer <b>ausdrücklich</b> sein. <span class=\"hint\">Es heißt „Zustimmung zu + Dativ“, nicht „Zustimmung für“.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Ich finde es wichtig, dass …",
+      "Auf der einen Seite …, auf der anderen Seite …",
+      "Ich kann gut verstehen, dass manche Menschen …",
+      "Für mich persönlich ist klar: …",
+      "In meinem Herkunftsland ist das so geregelt: …"
+    ],
+    "modell": "Ehrlich gesagt habe ich lange nicht über Organspende nachgedacht. Auf der einen Seite finde ich die neue Regel gut, denn so viele Menschen stehen auf der <b>Warteliste</b>. Auf der anderen Seite kann ich verstehen, dass manche sagen: Meine <b>Zustimmung</b> muss <b>ausdrücklich</b> sein. Ab 2030 <b>gilt</b> man <b>als</b> Spender, wenn man keinen <b>Widerspruch</b> einträgt. Ob ich Ja oder Nein sage: Wichtig ist, dass meine <b>Angehörigen</b> meine Entscheidung kennen. Deshalb spreche ich an Weihnachten mit meiner Familie darüber."
+  }
+}

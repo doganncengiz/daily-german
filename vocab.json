@@ -2304,7 +2304,8 @@
     "bsp": "Die Verordnung tritt am 2. August 2026 in Kraft.",
     "dates": [
       "2026-08-24",
-      "2026-11-26"
+      "2026-11-26",
+      "2026-12-10"
     ],
     "sq": "të hyjë në fuqi",
     "tr": "yürürlüğe girmek",
@@ -6255,7 +6256,8 @@
     "bsp": "Die Zahl der Insolvenzen ist stark gestiegen.",
     "dates": [
       "2026-07-21",
-      "2026-10-10"
+      "2026-10-10",
+      "2026-12-11"
     ],
     "sq": "paaftësia paguese, falimentimi",
     "tr": "iflas, ödeme aczi",
@@ -9352,7 +9354,8 @@
     "bsp": "Im Juli gab es 8,0 Prozent mehr Insolvenzen als im Vorjahresmonat.",
     "dates": [
       "2026-10-10",
-      "2026-11-21"
+      "2026-11-21",
+      "2026-12-11"
     ],
     "sq": "muaji i njëjtë i vitit të kaluar",
     "tr": "geçen yılın aynı ayı",
@@ -16352,7 +16355,8 @@
     "erk": "Eine Person aus der eigenen Familie.",
     "bsp": "Viele Angehörige pflegen ihre Eltern zu Hause.",
     "dates": [
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-10"
     ],
     "sq": "i afërm, e afërme",
     "tr": "yakın, aile üyesi",
@@ -16821,5 +16825,209 @@
     "es": "la producción económica",
     "fr": "la production économique",
     "it": "la produzione economica"
+  },
+  {
+    "de": "sich (der Stimme) enthalten",
+    "en": "to abstain",
+    "erk": "Bei einer Abstimmung weder Ja noch Nein sagen.",
+    "bsp": "Bei der Wahl des Teamsprechers habe ich mich enthalten.",
+    "dates": [
+      "2026-12-10"
+    ],
+    "sq": "abstenohem",
+    "tr": "çekimser kalmak",
+    "uk": "утриматися (від голосування)",
+    "ar": "امتنع عن التصويت",
+    "fa": "رأی ممتنع دادن",
+    "es": "abstenerse",
+    "fr": "s'abstenir",
+    "it": "astenersi"
+  },
+  {
+    "de": "das Gewissen",
+    "en": "conscience",
+    "erk": "Das innere Gefühl, was moralisch richtig oder falsch ist.",
+    "bsp": "Ich habe ein schlechtes Gewissen, weil ich meine Mutter lange nicht angerufen habe.",
+    "dates": [
+      "2026-12-10"
+    ],
+    "sq": "ndërgjegjja",
+    "tr": "vicdan",
+    "uk": "совість",
+    "ar": "الضمير",
+    "fa": "وجدان",
+    "es": "la conciencia",
+    "fr": "la conscience",
+    "it": "la coscienza"
+  },
+  {
+    "de": "die Zustimmung",
+    "en": "consent, approval",
+    "erk": "Man sagt Ja zu etwas und ist einverstanden. Man sagt: „Zustimmung zu + Dativ“.",
+    "bsp": "Für das Foto auf der Website brauchen wir Ihre Zustimmung.",
+    "dates": [
+      "2026-12-10"
+    ],
+    "sq": "pëlqimi, miratimi",
+    "tr": "onay, rıza",
+    "uk": "згода",
+    "ar": "الموافقة",
+    "fa": "موافقت، رضایت",
+    "es": "el consentimiento, la aprobación",
+    "fr": "le consentement, l'accord",
+    "it": "il consenso, l'approvazione"
+  },
+  {
+    "de": "ausdrücklich",
+    "en": "explicit(ly)",
+    "erk": "Ganz klar und deutlich gesagt, nicht nur gemeint.",
+    "bsp": "Die Chefin hat ausdrücklich gesagt, dass wir freitags früher gehen dürfen.",
+    "dates": [
+      "2026-12-10"
+    ],
+    "sq": "qartë, shprehimisht",
+    "tr": "açıkça",
+    "uk": "прямо, чітко",
+    "ar": "صراحةً",
+    "fa": "به‌صراحت",
+    "es": "expresamente",
+    "fr": "expressément",
+    "it": "espressamente"
+  },
+  {
+    "de": "der Widerspruch",
+    "en": "objection",
+    "erk": "Man sagt offiziell Nein zu etwas oder ist nicht einverstanden. Verb: widersprechen.",
+    "bsp": "Gegen den Bescheid können Sie innerhalb eines Monats Widerspruch einlegen.",
+    "dates": [
+      "2026-12-10"
+    ],
+    "sq": "kundërshtimi",
+    "tr": "itiraz",
+    "uk": "заперечення",
+    "ar": "الاعتراض",
+    "fa": "اعتراض",
+    "es": "la objeción, la oposición",
+    "fr": "l'opposition, l'objection",
+    "it": "l'opposizione, l'obiezione"
+  },
+  {
+    "de": "die Warteliste",
+    "en": "waiting list",
+    "erk": "Eine Liste mit Menschen, die auf etwas warten, z. B. auf einen Termin oder einen Platz.",
+    "bsp": "Für den Kitaplatz stehen wir seit drei Monaten auf der Warteliste.",
+    "dates": [
+      "2026-12-10"
+    ],
+    "sq": "lista e pritjes",
+    "tr": "bekleme listesi",
+    "uk": "список очікування",
+    "ar": "قائمة الانتظار",
+    "fa": "فهرست انتظار",
+    "es": "la lista de espera",
+    "fr": "la liste d'attente",
+    "it": "la lista d'attesa"
+  },
+  {
+    "de": "pleite sein",
+    "en": "to be broke, bankrupt",
+    "erk": "Umgangssprachlich: kein Geld mehr haben. Bei Firmen: zahlungsunfähig sein. Nomen: die Pleite.",
+    "bsp": "Am Ende des Monats bin ich oft pleite.",
+    "dates": [
+      "2026-12-11"
+    ],
+    "sq": "të jesh pa para, i falimentuar",
+    "tr": "beş parasız olmak, iflas etmiş olmak",
+    "uk": "бути без грошей, збанкрутувати",
+    "ar": "أن يكون مفلسًا",
+    "fa": "ورشکسته بودن، بی‌پول بودن",
+    "es": "estar sin dinero, estar en quiebra",
+    "fr": "être fauché, être en faillite",
+    "it": "essere al verde, essere fallito"
+  },
+  {
+    "de": "die Forderung",
+    "en": "(financial) claim",
+    "erk": "Geld, das man von jemandem noch bekommen soll. Ein zweites Wort mit gleicher Form bedeutet „Verlangen“: politische Forderungen.",
+    "bsp": "Die Firma hat noch offene Forderungen von 20.000 Euro.",
+    "dates": [
+      "2026-12-11"
+    ],
+    "sq": "kërkesa për pagesë",
+    "tr": "alacak",
+    "uk": "вимога (борг до сплати)",
+    "ar": "مطالبة مالية، دَين مستحق",
+    "fa": "طلب (مالی)",
+    "es": "el crédito (pendiente de cobro)",
+    "fr": "la créance",
+    "it": "il credito"
+  },
+  {
+    "de": "der Gläubiger / die Gläubigerin",
+    "en": "creditor",
+    "erk": "Eine Person oder Firma, der man Geld schuldet. Das Gegenteil ist der Schuldner.",
+    "bsp": "Nach der Insolvenz bekommen die Gläubiger oft nur einen Teil ihres Geldes zurück.",
+    "dates": [
+      "2026-12-11"
+    ],
+    "sq": "kreditori / kreditorja",
+    "tr": "alacaklı",
+    "uk": "кредитор / кредиторка",
+    "ar": "الدائن / الدائنة",
+    "fa": "طلبکار",
+    "es": "el acreedor / la acreedora",
+    "fr": "le créancier / la créancière",
+    "it": "il creditore / la creditrice"
+  },
+  {
+    "de": "das Gastgewerbe",
+    "en": "hospitality industry",
+    "erk": "Alle Hotels, Restaurants, Cafés und Kneipen zusammen.",
+    "bsp": "Im Gastgewerbe arbeiten viele Menschen am Wochenende und abends.",
+    "dates": [
+      "2026-12-11"
+    ],
+    "sq": "sektori i hoteleve dhe restoranteve",
+    "tr": "otelcilik ve yeme-içme sektörü",
+    "uk": "готельно-ресторанна галузь",
+    "ar": "قطاع الفنادق والمطاعم",
+    "fa": "بخش هتل و رستوران",
+    "es": "la hostelería",
+    "fr": "l'hôtellerie-restauration",
+    "it": "il settore alberghiero e della ristorazione"
+  },
+  {
+    "de": "mit Verzögerung",
+    "en": "with a delay",
+    "erk": "Später als geplant oder später als das eigentliche Ereignis.",
+    "bsp": "Mein Gehalt kam diesen Monat mit drei Tagen Verzögerung.",
+    "dates": [
+      "2026-12-11"
+    ],
+    "sq": "me vonesë",
+    "tr": "gecikmeyle",
+    "uk": "із затримкою",
+    "ar": "بتأخير",
+    "fa": "با تأخیر",
+    "es": "con retraso",
+    "fr": "avec du retard",
+    "it": "in ritardo"
+  },
+  {
+    "de": "die Schuldnerberatung",
+    "en": "debt counselling",
+    "erk": "Eine Beratungsstelle, die Menschen mit Schulden hilft, einen Plan zu machen. Oft kostenlos.",
+    "bsp": "Bei der Schuldnerberatung musste ich drei Wochen auf einen Termin warten.",
+    "dates": [
+      "2026-12-11"
+    ],
+    "sq": "këshillimi për borxhet",
+    "tr": "borç danışmanlığı",
+    "uk": "консультація для боржників",
+    "ar": "الاستشارة الخاصة بالديون",
+    "fa": "مشاوره بدهی",
+    "es": "el asesoramiento sobre deudas",
+    "fr": "le conseil en surendettement",
+    "it": "la consulenza per i debiti"
   }
 ]

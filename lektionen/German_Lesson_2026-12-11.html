@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 11. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;}
+  .badge{display:inline-block;padding:8px 16px;border-radius:999px;font-size:0.85rem;font-weight:600;}
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;}
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{font-size:1.5rem;font-weight:700;color:var(--heading);margin:0 0 20px 0;}
+
+  .card{position:relative;background:var(--card-bg);border-radius:20px;padding:32px 34px;}
+  .card p{font-size:1.02rem;line-height:1.75;margin:0 0 20px 0;}
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;right:24px;bottom:-20px;width:44px;height:44px;
+    border-radius:50%;background:#ffffff;border:1px solid var(--border-soft);
+    display:flex;align-items:center;justify-content:center;
+    cursor:pointer;color:#8c8778;font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{color:var(--label-grey);font-size:0.72rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;}
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{padding:14px 0;border-bottom:1px solid #e9e3d2;}
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;text-transform:uppercase;letter-spacing:.1em;
+    color:var(--label-grey);font-weight:700;margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{margin-top:34px;font-size:0.8rem;color:#a39d8c;font-style:italic;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Freitag, 11. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+  <section id="lese" class="panel active">
+    <div class="label">Lesetext · Vorbereitet am 11. Dezember</div>
+    <h2 class="heading">Mehr Firmenpleiten: 13,4 Prozent mehr Insolvenzen als vor einem Jahr</h2>
+    <div class="card">
+      <p>Die schlechte Nachricht kam am Freitagmorgen aus Wiesbaden: Im September haben die deutschen Amtsgerichte 2.200 beantragte Unternehmensinsolvenzen registriert. Das teilte das Statistische Bundesamt mit. Im Vergleich zum <b>Vorjahresmonat</b> sind das 13,4 Prozent mehr. Für die Beschäftigten heißt das oft: Der Arbeitgeber ist <b>pleite</b>, und niemand weiß genau, wie es weitergeht.</p><p>Auch über das ganze Jahr gesehen steigen die Zahlen. Von Januar bis September gab es 19.452 Firmeninsolvenzen, 7,3 Prozent mehr als im gleichen Zeitraum 2025. Interessant ist ein anderer Wert: Die <b>Forderungen</b> der <b>Gläubiger</b> – also das Geld, das Lieferanten, Banken oder Vermieter noch bekommen sollten – sind gesunken, von rund 40,1 auf rund 29,8 Milliarden Euro. Der Grund: 2025 hatten mehr große, wirtschaftlich wichtige Unternehmen <b>Insolvenz</b> beantragt als in diesem Jahr.</p><p>Besonders schwierig ist die Lage in drei Branchen. Über alle Branchen kamen auf 10.000 Unternehmen 54,9 Insolvenzen. In Verkehr und Lagerei waren es 108,9 – also fast doppelt so viele. Danach folgen das <b>Gastgewerbe</b> mit 89,3 und das Baugewerbe mit 80,9 Fällen.</p><p>Dazu kommt: Die Statistik zeigt die Lage nur <b>mit Verzögerung</b>. Ein Antrag wird erst gezählt, wenn das Gericht zum ersten Mal darüber entschieden hat. Gestellt wurde er oft schon fast drei Monate vorher.</p><p>Nicht nur Firmen haben Probleme. Im September gab es 6.585 Verbraucherinsolvenzen, 7,5 Prozent mehr als ein Jahr zuvor. Entwarnung gibt es also nicht – aber es gibt Hilfe. Wer seine Rechnungen nicht mehr bezahlen kann, sollte sich früh an eine kostenlose <b>Schuldnerberatung</b> wenden, zum Beispiel bei Caritas oder Diakonie. Je früher man fragt, desto mehr Möglichkeiten gibt es.</p>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="vokabular" class="panel">
+    <div class="label">Vokabular</div>
+    <h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card">
+      <table>
+        <tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+        <tr><td>die Insolvenz <span class="rep">(Wiederholung)</span></td><td>insolvency</td><td>Eine Firma oder Person kann ihre Rechnungen und Schulden nicht mehr bezahlen. Man sagt: „Insolvenz beantragen“ oder „Insolvenz anmelden“.</td><td>Der Möbelhändler in unserer Straße hat letzte Woche Insolvenz angemeldet.</td></tr><tr><td>der Vorjahresmonat <span class="rep">(Wiederholung)</span></td><td>same month of the previous year</td><td>Der gleiche Monat ein Jahr vorher, z. B. September 2025 im Vergleich zu September 2026.</td><td>Unser Umsatz liegt fünf Prozent über dem Vorjahresmonat.</td></tr><tr><td>pleite sein</td><td>to be broke, bankrupt</td><td>Umgangssprachlich: kein Geld mehr haben. Bei Firmen: zahlungsunfähig sein. Nomen: die Pleite.</td><td>Am Ende des Monats bin ich oft pleite.</td></tr><tr><td>die Forderung</td><td>(financial) claim</td><td>Geld, das man von jemandem noch bekommen soll. Ein zweites Wort mit gleicher Form bedeutet „Verlangen“: politische Forderungen.</td><td>Die Firma hat noch offene Forderungen von 20.000 Euro.</td></tr><tr><td>der Gläubiger / die Gläubigerin</td><td>creditor</td><td>Eine Person oder Firma, der man Geld schuldet. Das Gegenteil ist der Schuldner.</td><td>Nach der Insolvenz bekommen die Gläubiger oft nur einen Teil ihres Geldes zurück.</td></tr><tr><td>das Gastgewerbe</td><td>hospitality industry</td><td>Alle Hotels, Restaurants, Cafés und Kneipen zusammen.</td><td>Im Gastgewerbe arbeiten viele Menschen am Wochenende und abends.</td></tr><tr><td>mit Verzögerung</td><td>with a delay</td><td>Später als geplant oder später als das eigentliche Ereignis.</td><td>Mein Gehalt kam diesen Monat mit drei Tagen Verzögerung.</td></tr><tr><td>die Schuldnerberatung</td><td>debt counselling</td><td>Eine Beratungsstelle, die Menschen mit Schulden hilft, einen Plan zu machen. Oft kostenlos.</td><td>Bei der Schuldnerberatung musste ich drei Wochen auf einen Termin warten.</td></tr>
+      </table>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="ausdruecke" class="panel">
+    <div class="label">Ausdrücke</div>
+    <h2 class="heading">Nützliche Ausdrücke</h2>
+    <div class="card">
+      <ul class="expr">
+        <li><b>„Im Vergleich zu + Dativ …“</b> — So vergleicht man Zahlen oder Situationen. Achtung: zu + dem = „zum“, zu + der = „zur“.<br><i>Im Vergleich zur alten Wohnung zahlen wir jetzt 200 Euro weniger Miete.</i></li><li><b>„über … gesehen“</b> — Man schaut auf einen ganzen Zeitraum, nicht nur auf einen Moment.<br><i>Über das ganze Jahr gesehen war das Projekt ein Erfolg, auch wenn der Sommer schwierig war.</i></li><li><b>„Dazu kommt: …“</b> — Man nennt noch ein weiteres Problem oder Argument. Typisch in Diskussionen und Berichten.<br><i>Die Wohnung ist teuer. Dazu kommt: Der Weg zur Arbeit dauert eine Stunde.</i></li><li><b>„Entwarnung geben“</b> — sagen, dass die Gefahr vorbei ist. Oft verneint: „Entwarnung gibt es nicht.“<br><i>Der Arzt hat Entwarnung gegeben: Es ist nur eine Erkältung.</i></li><li><b>„sich an jemanden wenden“</b> — jemanden um Hilfe oder Information bitten. Mit Akkusativ.<br><i>Bei Fragen zur Abrechnung wenden Sie sich bitte an die Personalabteilung.</i></li>
+      </ul>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="grammatik" class="panel">
+    <div class="label">Grammatik</div>
+    <h2 class="heading">Grammatikbewusstsein</h2>
+    <div class="card">
+      <div class="grammar-block"><p><b>Plusquamperfekt – was noch früher passiert ist:</b> „Die Forderungen sind gesunken. Der Grund: 2025 <b>hatten</b> mehr große Unternehmen Insolvenz <b>beantragt</b>.“ Der Text erzählt über die Vergangenheit und geht dann noch einen Schritt zurück. Bildung: „hatte/war“ + Partizip II. Bei Bewegung und Veränderung mit „war“: „Als ich ankam, <b>war</b> der Zug schon <b>abgefahren</b>.“ Typischer Fehler: Man benutzt das Plusquamperfekt einfach für „lange her“ – „Ich hatte 2019 in Berlin gewohnt.“ Ohne ein zweites, späteres Ereignis reicht das Perfekt: „Ich habe 2019 in Berlin gewohnt.“</p></div><div class="grammar-block"><p><b>„erst …, wenn …“:</b> „Ein Antrag wird <b>erst</b> gezählt, <b>wenn</b> das Gericht entschieden hat.“ „Erst“ heißt hier: nicht früher, später als man denkt. Typischer Fehler: „nur“ statt „erst“. „Ich komme nur um 10 Uhr“ ist falsch – richtig ist „Ich komme <b>erst</b> um 10 Uhr“ (= nicht früher). „Nur“ zählt Mengen: „Ich habe <b>nur</b> zehn Euro.“</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="uebung" class="panel"><div class="label">Übung</div><h2 class="heading">Mini-Übung</h2><div class="card"><div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Wie viele Unternehmensinsolvenzen haben die Amtsgerichte im September 2026 registriert?</li><li>Warum sind die Forderungen der Gläubiger gesunken, obwohl es mehr Insolvenzen gibt?</li><li>Welche Branche hatte die meisten Insolvenzen pro 10.000 Unternehmen?</li></ol></div><div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Vergleiche etwas aus deinem Leben mit dem letzten Jahr (Miete, Gehalt, Arbeitsweg …). Benutze „Im Vergleich zu …“.</li><li>Schreibe einen Satz mit zwei Ereignissen in der Vergangenheit. Das frühere Ereignis steht im Plusquamperfekt.</li><li>Schreibe einen Satz mit „erst …, wenn …“ über eine Regel bei deiner Arbeit oder im Amt.</li></ol></div><div class="uebung-block"><h3>Sprechanlass</h3><p>Kennst du ein Geschäft, ein Restaurant oder eine Firma in deiner Nähe, die schließen musste? Was waren wohl die Gründe? Sprich vier bis fünf Sätze und benutze „pleite“, „Im Vergleich zu …“ und „Dazu kommt: …“.</p></div></div></section>
+  <p class="source">Quellen (Stand: 11. Dezember 2026, Morgen): <a href="https://www.presseportal.de/pm/32102/6408140">Statistisches Bundesamt via presseportal: Unternehmensinsolvenzen im September 2026: +13,4 % gegenüber September 2025</a> (11.12.2026, 8 Uhr; 2.200 beantragte Unternehmensinsolvenzen, 19.452 von Januar bis September (+7,3 %), Forderungen rund 29,8 statt 40,1 Mrd. Euro, 54,9 Fälle je 10.000 Unternehmen, Verkehr und Lagerei 108,9, Gastgewerbe 89,3, Baugewerbe 80,9; 6.585 Verbraucherinsolvenzen (+7,5 %); Antragszeitpunkt oft fast drei Monate früher); <a href="https://regionalheute.de/deutlich-mehr-unternehmensinsolvenzen-im-september-1796974082/">dts/regionalHeute: Deutlich mehr Unternehmensinsolvenzen im September</a> (11.12.2026). Für B1/B2 vereinfacht.</p>
+</div>
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

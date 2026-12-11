@@ -21,8 +21,9 @@ karara bağlı. Henüz hiçbir şey commit edilmedi.
 - [ ] **SEN** Almanca ve çeviri dilleri için kontrol edecek kişiler (Almanca
       öğretmeni; Türkçe, Arnavutça, Ukraynaca, Arapça, Farsça için birer
       kişi). Yayından önce yeterli.
-- [ ] **SEN** İstediğinde "commit et" de; şu ana kadarki işler yalnızca
-      bilgisayarında.
+- [x] Commit (11 Aralık): metinler ve sözlük, içerik paketi, uygulama
+      denemesi, Spiel soruları; 4 commit. **SEN** GitHub Desktop ile push et.
+      Okuma seslerinin 130 MB'ı commit edilmedi (barındırma kararı bekliyor)
 
 ## Aşama 1: İçerik
 

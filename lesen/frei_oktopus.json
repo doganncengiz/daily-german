@@ -1,0 +1,432 @@
+{
+  "id": "oktopus",
+  "kurz": "Oktopus",
+  "untertitel": "Drei Herzen und blaues Blut",
+  "bereich": "Natur und Wissen",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Der Oktopus",
+      "absaetze": [
+        "Der Oktopus ist ein Tier. Er lebt im *Meer*. Er hat acht Arme und keine Knochen. Sein Körper ist sehr weich. Der Oktopus hat drei *Herzen*. Sein *Blut* ist nicht rot, es ist blau.",
+        "Er ist sehr *klug*. Er kann seine Farbe wechseln: Mal ist er rot, mal braun, mal weiß. So erkennen ihn andere Tiere schwerer. Viele Oktopusse leben allein. Am Tag schläft er oft in einer *Höhle*. In der Nacht sucht er Essen. Er frisst gern Krebse und Fische.",
+        "Der Oktopus kann gut schwimmen. Aber meistens geht er langsam über den Boden. Er lebt nicht lange: Viele Oktopusse werden nur ein oder zwei Jahre alt."
+      ],
+      "woerter": [
+        {
+          "de": "das Meer",
+          "en": "sea",
+          "tr": "deniz",
+          "sq": "deti",
+          "uk": "море",
+          "ar": "البحر",
+          "fa": "دریا"
+        },
+        {
+          "de": "das Herz",
+          "en": "heart",
+          "tr": "kalp",
+          "sq": "zemra",
+          "uk": "серце",
+          "ar": "القلب",
+          "fa": "قلب"
+        },
+        {
+          "de": "das Blut",
+          "en": "blood",
+          "tr": "kan",
+          "sq": "gjaku",
+          "uk": "кров",
+          "ar": "الدم",
+          "fa": "خون"
+        },
+        {
+          "de": "klug",
+          "en": "clever, smart",
+          "tr": "zeki, akıllı",
+          "sq": "i zgjuar",
+          "uk": "розумний",
+          "ar": "ذكي",
+          "fa": "باهوش"
+        },
+        {
+          "de": "die Höhle",
+          "en": "cave, den",
+          "tr": "mağara, in",
+          "sq": "shpella",
+          "uk": "печера",
+          "ar": "الكهف",
+          "fa": "غار"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo lebt der Oktopus?",
+          "o": [
+            "Im Wald",
+            "Im Meer",
+            "Im Haus"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie viele Herzen hat der Oktopus?",
+          "o": [
+            "Drei",
+            "Zwei",
+            "Acht"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche Farbe hat sein Blut?",
+          "o": [
+            "Rot",
+            "Weiß",
+            "Blau"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Ein Tier mit drei Herzen",
+      "absaetze": [
+        "Der Oktopus ist eines der interessantesten Tiere im Meer. Er hat acht Arme, aber keine Knochen. Deshalb ist sein *Körper* sehr weich, und er passt durch kleine *Löcher*. Manchmal versteckt er sich sogar in einer leeren Flasche oder in einer Muschel.",
+        "Besonders ist auch sein Blut: Es ist blau. Außerdem hat der Oktopus drei Herzen. Zwei Herzen arbeiten für die Atmung, das dritte *pumpt* das Blut durch den Körper.",
+        "Wenn der Oktopus Angst hat, wechselt er schnell seine Farbe. Dann können ihn seine *Feinde* oft schwerer erkennen. Er kann auch dunkle *Tinte* ins Wasser spritzen und schnell wegschwimmen.",
+        "Oktopusse sind sehr klug. In Aquarien haben sie schon Gläser geöffnet, weil sie das Futter im Glas haben wollten. Leider lebt der Oktopus nicht lange: Viele Oktopusarten werden nur ein bis zwei Jahre alt."
+      ],
+      "woerter": [
+        {
+          "de": "der Körper",
+          "en": "body",
+          "tr": "vücut",
+          "sq": "trupi",
+          "uk": "тіло",
+          "ar": "الجسم",
+          "fa": "بدن"
+        },
+        {
+          "de": "das Loch",
+          "en": "hole",
+          "tr": "delik",
+          "sq": "vrima",
+          "uk": "отвір, діра",
+          "ar": "ثقب",
+          "fa": "سوراخ"
+        },
+        {
+          "de": "pumpen",
+          "en": "to pump",
+          "tr": "pompalamak",
+          "sq": "pompoj",
+          "uk": "качати, перекачувати",
+          "ar": "يضخّ",
+          "fa": "پمپاژ کردن"
+        },
+        {
+          "de": "der Feind",
+          "en": "enemy",
+          "tr": "düşman",
+          "sq": "armiku",
+          "uk": "ворог",
+          "ar": "العدو",
+          "fa": "دشمن"
+        },
+        {
+          "de": "die Tinte",
+          "en": "ink",
+          "tr": "mürekkep",
+          "sq": "boja (e oktapodit)",
+          "uk": "чорнило",
+          "ar": "الحبر",
+          "fa": "جوهر، مرکب"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum passt der Oktopus durch kleine Löcher?",
+          "o": [
+            "Weil er keine Knochen hat",
+            "Weil er sehr klein ist",
+            "Weil er acht Arme hat"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was macht der Oktopus, wenn er Angst hat?",
+          "o": [
+            "Er schwimmt nach oben.",
+            "Er schläft ein.",
+            "Er wechselt seine Farbe."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie alt werden viele Oktopusarten laut Text?",
+          "o": [
+            "Zehn Jahre",
+            "Ein bis zwei Jahre",
+            "Nur ein paar Wochen"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Drei Herzen, blaues Blut und kluge Arme",
+      "absaetze": [
+        "Oktopusse gehören zu den erstaunlichsten Bewohnern der Meere. Sie besitzen drei Herzen: Zwei *versorgen* die *Kiemen* mit Blut, das dritte pumpt es durch den restlichen Körper. Ihr Blutfarbstoff enthält Kupfer statt Eisen und ist deshalb blau. Wenn sich ein Oktopus mit Wasserstößen fortbewegt, hört das große Herz sogar auf zu schlagen. Schwimmen ist für ihn deshalb *anstrengend*, und er kriecht lieber über den Meeresboden.",
+        "Auch sein Nervensystem ist ungewöhnlich. Der Gewöhnliche Oktopus hat etwa 500 Millionen Nervenzellen, und rund zwei Drittel davon befinden sich in den Armen. Jeder Arm kann also teilweise selbst „entscheiden“, was er tut. In Aquarien haben Oktopusse schon Gläser aufgeschraubt und sind nachts aus ihren Becken *geflohen*. Forscher halten sie daher für sehr intelligente Tiere.",
+        "Um sich zu schützen, haben Oktopusse mehrere Tricks. Sie können in weniger als einer Sekunde ihre Farbe ändern und sehen dann aus wie ein Stein oder eine Pflanze. Wenn das nicht hilft, stoßen sie eine dunkle Wolke aus Tinte aus und verschwinden. Trotz all dieser Fähigkeiten ist ihr Leben kurz: Viele Arten werden nur ein bis zwei Jahre alt. Ein junger Oktopus muss außerdem alles allein lernen, denn seine Eltern leben nicht mehr lange, wenn er aus dem Ei *schlüpft*."
+      ],
+      "woerter": [
+        {
+          "de": "versorgen (mit)",
+          "en": "to supply (with)",
+          "tr": "(bir şeyle) beslemek, tedarik etmek",
+          "sq": "furnizoj (me)",
+          "uk": "постачати, забезпечувати",
+          "ar": "يزوّد، يمدّ",
+          "fa": "تأمین کردن، رساندن"
+        },
+        {
+          "de": "die Kieme",
+          "en": "gill",
+          "tr": "solungaç",
+          "sq": "velëza",
+          "uk": "зябра",
+          "ar": "الخيشوم",
+          "fa": "آبشش"
+        },
+        {
+          "de": "anstrengend",
+          "en": "exhausting, tiring",
+          "tr": "yorucu",
+          "sq": "i lodhshëm",
+          "uk": "виснажливий",
+          "ar": "مُتعِب",
+          "fa": "خسته‌کننده"
+        },
+        {
+          "de": "fliehen",
+          "en": "to escape, to flee",
+          "tr": "kaçmak",
+          "sq": "arratisem",
+          "uk": "тікати",
+          "ar": "يهرب",
+          "fa": "فرار کردن"
+        },
+        {
+          "de": "schlüpfen",
+          "en": "to hatch",
+          "tr": "yumurtadan çıkmak",
+          "sq": "çel (nga veza)",
+          "uk": "вилуплюватися",
+          "ar": "يفقس",
+          "fa": "از تخم بیرون آمدن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum ist das Blut des Oktopus blau?",
+          "o": [
+            "Weil er im kalten Wasser lebt",
+            "Weil es Kupfer statt Eisen enthält",
+            "Weil er drei Herzen hat"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum ist die Fortbewegung mit Wasserstößen anstrengend?",
+          "o": [
+            "Dabei setzt das große Herz zeitweise aus.",
+            "Beim Schwimmen sehen ihn seine Feinde sofort.",
+            "Seine Arme sind zum Schwimmen zu kurz."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wo liegen beim Gewöhnlichen Oktopus die meisten Nervenzellen?",
+          "o": [
+            "Im Kopf",
+            "In den drei Herzen",
+            "In den Armen"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Intelligenz ohne Knochen",
+      "absaetze": [
+        "Wer einem Oktopus begegnet, hat es mit einem Lebewesen zu tun, das kaum etwas mit uns gemeinsam hat – und trotzdem *verblüffend* intelligent ist. Sein Körper kommt ohne ein einziges Skelettteil aus; lediglich der harte Schnabel begrenzt, durch welche Öffnung er sich *zwängen* kann. Drei Herzen halten den Kreislauf in Gang, und das Blut verdankt seine blaue Farbe einem kupferhaltigen Eiweiß, das Sauerstoff in kaltem Wasser besonders gut transportiert.",
+        "Noch bemerkenswerter ist das Nervensystem. Beim Gewöhnlichen Oktopus sitzen von rund 500 Millionen Nervenzellen etwa zwei Drittel nicht im Kopf, sondern in den acht Armen. Diese können Gegenstände ertasten und sogar „schmecken“, ohne dass das Gehirn jede Bewegung steuern muss. In Versuchen lösen Oktopusse Aufgaben, die man früher nur Wirbeltieren *zugetraut* hätte: Sie öffnen Schraubverschlüsse, merken sich Wege durch ein Labyrinth und benutzen Kokosnussschalen als Versteck.",
+        "Ebenso beeindruckend ist ihre *Tarnung*. In der Haut liegen unzählige Farbzellen, die der Oktopus gezielt ansteuern kann. Innerhalb von Sekundenbruchteilen passt er nicht nur seine Farbe, sondern auch die Oberfläche seiner Haut an die Umgebung an – und das, obwohl er nach heutigem Wissen selbst farbenblind ist. Wie ihm das gelingt, ist noch nicht abschließend geklärt.",
+        "Umso erstaunlicher ist, wie kurz dieses Leben dauert. Viele Arten werden nur ein bis zwei Jahre alt. Die Weibchen bewachen ihre Eier wochen- oder sogar monatelang, fressen in dieser Zeit kaum noch und sterben, kurz nachdem ihr *Nachwuchs* geschlüpft ist."
+      ],
+      "woerter": [
+        {
+          "de": "verblüffend",
+          "en": "astonishing",
+          "tr": "şaşırtıcı",
+          "sq": "mahnitës",
+          "uk": "вражаючий",
+          "ar": "مذهل",
+          "fa": "شگفت‌انگیز"
+        },
+        {
+          "de": "sich zwängen (durch)",
+          "en": "to squeeze oneself (through)",
+          "tr": "sıkışarak geçmek",
+          "sq": "futem me zor (nëpër)",
+          "uk": "протискуватися",
+          "ar": "يحشر نفسه (عبر)",
+          "fa": "خود را به‌زور رد کردن"
+        },
+        {
+          "de": "jemandem etwas zutrauen",
+          "en": "to believe someone capable of something",
+          "tr": "birinin bir şeyi yapabileceğine inanmak",
+          "sq": "e besoj dikë të aftë për diçka",
+          "uk": "вважати когось здатним на щось",
+          "ar": "يظنّ أنّ أحدًا قادر على شيء",
+          "fa": "کسی را قادر به کاری دانستن"
+        },
+        {
+          "de": "die Tarnung",
+          "en": "camouflage",
+          "tr": "kamuflaj",
+          "sq": "kamuflimi",
+          "uk": "маскування",
+          "ar": "التمويه",
+          "fa": "استتار"
+        },
+        {
+          "de": "der Nachwuchs",
+          "en": "offspring, young",
+          "tr": "yavrular",
+          "sq": "pasardhësit, të vegjlit",
+          "uk": "потомство",
+          "ar": "النسل، الصغار",
+          "fa": "بچه‌ها، نسل تازه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was begrenzt, durch welche Öffnung ein Oktopus passt?",
+          "o": [
+            "Die Länge seiner Arme",
+            "Sein harter Schnabel",
+            "Seine drei Herzen"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was können die Arme laut Text?",
+          "o": [
+            "Sie wachsen ein Leben lang weiter.",
+            "Sie pumpen das Blut durch den Körper.",
+            "Sie tasten und „schmecken“, ohne dass das Gehirn alles steuert."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was passiert mit den Weibchen?",
+          "o": [
+            "Sie sterben, kurz nachdem die Jungen geschlüpft sind.",
+            "Sie leben deutlich länger als die Männchen.",
+            "Sie bringen den Jungen das Jagen bei."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein fremder Verstand im Meer",
+      "absaetze": [
+        "Dass Intelligenz in der Evolution mehr als einmal entstanden ist, lässt sich kaum eindrucksvoller *belegen* als am Oktopus. Unser letzter gemeinsamer Vorfahre, vermutlich ein unscheinbares wurmartiges Wesen, lebte vor mehr als 500 Millionen Jahren. Seither haben sich beide Linien unabhängig voneinander entwickelt, und dennoch begegnen wir in dem Weichtier einem Gegenüber, das neugierig ist, Probleme löst und offenbar sogar spielt: In Aquarien wurde beobachtet, wie Tiere eine leere Flasche immer wieder in die Strömung stießen, scheinbar zu keinem anderen Zweck als dem Zeitvertreib.",
+        "Sein Bauplan *mutet* dabei geradezu außerirdisch an. Drei Herzen treiben blaues, kupferhaltiges Blut durch einen Körper ohne Skelett; beim Gewöhnlichen Oktopus ist der Großteil der rund 500 Millionen Nervenzellen nicht im Gehirn gebündelt, sondern über die Arme verteilt, die weitgehend *eigenständig* tasten, greifen und schmecken. Manche Forscher sprechen deshalb von einer „verkörperten“ Intelligenz, die sich mit unseren Vorstellungen von einer zentralen Steuerung nur schwer vereinbaren lässt.",
+        "Wer mit den Tieren arbeitet, berichtet zudem von ausgeprägten Eigenheiten. Manche Exemplare gelten als scheu, andere als *draufgängerisch*, und einige scheinen einzelne Pfleger wiederzuerkennen – und unterschiedlich auf sie zu reagieren. Solche Anekdoten sind mit Vorsicht zu genießen, doch Versuche deuten darauf hin, dass Oktopusse tatsächlich zwischen einzelnen Menschen unterscheiden können.",
+        "Das komplexe Nervensystem geht bei vielen Arten mit einer kurzen Lebensdauer einher. Viele Oktopusse leben nur ein bis zwei Jahre; andere Arten werden älter. Die Weibchen zahlreicher Arten bewachen ihre Eier, nehmen dabei kaum Nahrung auf und sterben nach der Brutpflege. Die Jungen wachsen anschließend ohne elterlichen Unterricht auf. Zum Schutz können Oktopusse ihre Farbe und Hautoberfläche verändern und damit mögliche Angreifer *überlisten*. Eine Art aus den Gewässern Südostasiens, der Mimik-Oktopus, geht noch weiter: Er ahmt Gestalt und Bewegungen giftiger Tiere nach, etwa die einer Seeschlange."
+      ],
+      "woerter": [
+        {
+          "de": "belegen",
+          "en": "to prove, to substantiate",
+          "tr": "kanıtlamak",
+          "sq": "vërtetoj, dëshmoj",
+          "uk": "доводити, підтверджувати",
+          "ar": "يثبت، يبرهن",
+          "fa": "اثبات کردن، مستند کردن"
+        },
+        {
+          "de": "anmuten (mutet … an)",
+          "en": "to seem, to strike one as",
+          "tr": "… izlenimi vermek, … gibi görünmek",
+          "sq": "duket, të lë përshtypjen",
+          "uk": "видаватися, справляти враження",
+          "ar": "يبدو، يوحي بـ",
+          "fa": "به نظر رسیدن"
+        },
+        {
+          "de": "eigenständig",
+          "en": "independent, autonomous",
+          "tr": "bağımsız, kendi başına",
+          "sq": "i pavarur, më vete",
+          "uk": "самостійний",
+          "ar": "مستقل",
+          "fa": "مستقل، خودمختار"
+        },
+        {
+          "de": "draufgängerisch",
+          "en": "daring, reckless",
+          "tr": "gözü pek, atılgan",
+          "sq": "guximtar, i hedhur",
+          "uk": "відчайдушний, зухвалий",
+          "ar": "متهوّر، مقدام",
+          "fa": "بی‌باک، نترس"
+        },
+        {
+          "de": "überlisten",
+          "en": "to outwit",
+          "tr": "kurnazlıkla alt etmek",
+          "sq": "ia hedh me dinakëri",
+          "uk": "перехитрити",
+          "ar": "يتغلب عليه بالحيلة",
+          "fa": "با زیرکی فریب دادن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was zeigt der Oktopus laut Text über Intelligenz?",
+          "o": [
+            "Sie ist in der Evolution mehrfach unabhängig entstanden.",
+            "Sie hängt vor allem von der Größe des Gehirns ab.",
+            "Sie kommt nur bei Tieren mit Skelett vor."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was ist mit „verkörperter“ Intelligenz gemeint?",
+          "o": [
+            "Der Oktopus lernt alles von seinen Eltern.",
+            "Die Nervenzellen sind über die Arme verteilt, die weitgehend selbst handeln.",
+            "Das Gehirn steuert jede Bewegung der Arme genau."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie können Oktopusse mögliche Angreifer überlisten?",
+          "o": [
+            "Durch Unterricht ihrer Eltern",
+            "Durch ein schützendes Knochenskelett",
+            "Durch Veränderungen von Farbe und Hautoberfläche"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

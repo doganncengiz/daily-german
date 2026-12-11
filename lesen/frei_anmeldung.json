@@ -1,0 +1,432 @@
+{
+  "id": "anmeldung",
+  "kurz": "Anmeldung",
+  "untertitel": "Mina meldet ihre neue Wohnung an",
+  "bereich": "Ämter und Papiere",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Mina geht zum Bürgeramt",
+      "absaetze": [
+        "Mina wohnt jetzt in Berlin. Sie hat eine neue *Adresse*. Sie muss ihre Wohnung bei der Stadt anmelden. Sie sucht einen *Termin* im Internet. Am Dienstag hat sie Zeit. Sie schreibt den Tag in ihren Kalender.",
+        "Mina braucht ihren Pass. Ihr *Vermieter* gibt ihr auch ein Papier. Darauf stehen ihr Name, die Wohnung und der Tag vom Umzug. Mina legt alles in ihre Tasche.",
+        "Am Dienstag geht sie zum Bürgeramt. Dort *wartet* sie kurz. Eine Frau prüft die Papiere. Mina bekommt eine *Bestätigung*. Sie liest ihren Namen und die Adresse. Alles ist richtig. Zu Hause legt sie das Papier in einen Ordner."
+      ],
+      "woerter": [
+        {
+          "de": "die Adresse",
+          "en": "address",
+          "tr": "adres",
+          "sq": "adresa",
+          "uk": "адреса",
+          "ar": "العنوان",
+          "fa": "نشانی"
+        },
+        {
+          "de": "der Termin",
+          "en": "appointment",
+          "tr": "randevu",
+          "sq": "takimi i caktuar",
+          "uk": "запис на прийом",
+          "ar": "الموعد",
+          "fa": "وقت ملاقات"
+        },
+        {
+          "de": "der Vermieter",
+          "en": "landlord",
+          "tr": "ev sahibi",
+          "sq": "qiradhënësi",
+          "uk": "орендодавець",
+          "ar": "المؤجّر",
+          "fa": "صاحب‌خانه"
+        },
+        {
+          "de": "warten",
+          "en": "to wait",
+          "tr": "beklemek",
+          "sq": "pres",
+          "uk": "чекати",
+          "ar": "ينتظر",
+          "fa": "منتظر ماندن"
+        },
+        {
+          "de": "die Bestätigung",
+          "en": "confirmation",
+          "tr": "teyit belgesi",
+          "sq": "vërtetimi",
+          "uk": "підтвердження",
+          "ar": "التأكيد",
+          "fa": "تأییدیه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo wohnt Mina jetzt?",
+          "o": [
+            "In Hamburg",
+            "In Berlin",
+            "In Köln"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wann hat Mina ihren Termin?",
+          "o": [
+            "Am Dienstag",
+            "Am Montag",
+            "Am Freitag"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wohin legt Mina das Papier zu Hause?",
+          "o": [
+            "In die Küche",
+            "In einen Koffer",
+            "In einen Ordner"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Die Papiere für den Termin",
+      "absaetze": [
+        "Mina ist nach Berlin gezogen. Ihre alte Wohnung war zu klein. Jetzt muss sie ihre neue Wohnung bei der Stadt anmelden. Gleich nach dem *Umzug* sucht sie auf der Internetseite der Stadt einen Termin. Am Dienstag ist noch ein Termin frei.",
+        "Auf der Seite steht auch, welche *Unterlagen* sie braucht. Mina nimmt ihren Pass mit. Vom Vermieter bekommt sie eine Wohnungsgeberbestätigung. Das ist ein Papier über ihren *Einzug*. Mina prüft den Namen, die Adresse und das Datum. Sie packt alles am Abend ein, weil sie am Dienstag früh losgehen möchte.",
+        "Im Bürgeramt wartet Mina kurz. Dann prüft eine Mitarbeiterin ihre Papiere. Mina fragt nach, wenn sie ein Wort nicht versteht. Zum Schluss bekommt sie eine Meldebestätigung. Sie liest alles noch einmal. Die Adresse ist richtig. Zu Hause *heftet* sie das Papier ab. Der *Ordner* steht neben ihrem Schreibtisch."
+      ],
+      "woerter": [
+        {
+          "de": "der Umzug",
+          "en": "move to a new home",
+          "tr": "taşınma",
+          "sq": "shpërngulja",
+          "uk": "переїзд",
+          "ar": "الانتقال إلى مسكن جديد",
+          "fa": "اسباب‌کشی"
+        },
+        {
+          "de": "die Unterlagen",
+          "en": "documents",
+          "tr": "belgeler",
+          "sq": "dokumentet",
+          "uk": "документи",
+          "ar": "المستندات",
+          "fa": "مدارک"
+        },
+        {
+          "de": "der Einzug",
+          "en": "moving into a home",
+          "tr": "eve yerleşme",
+          "sq": "hyrja në banesë",
+          "uk": "вселення",
+          "ar": "السكن في المنزل الجديد",
+          "fa": "ساکن شدن در خانه جدید"
+        },
+        {
+          "de": "abheften (heftet … ab)",
+          "en": "to file away",
+          "tr": "dosyalamak",
+          "sq": "vendos në dosje",
+          "uk": "підшивати в папку",
+          "ar": "يحفظ في ملف",
+          "fa": "در پوشه بایگانی کردن"
+        },
+        {
+          "de": "der Ordner",
+          "en": "binder",
+          "tr": "klasör",
+          "sq": "dosja",
+          "uk": "папка",
+          "ar": "ملف الأوراق",
+          "fa": "زونکن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum ist Mina umgezogen?",
+          "o": [
+            "Ihre alte Wohnung war zu klein.",
+            "Sie wollte näher am Meer wohnen.",
+            "Ihr Vermieter brauchte die Wohnung."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was bekommt sie vom Vermieter?",
+          "o": [
+            "Einen neuen Pass",
+            "Einen Termin",
+            "Eine Wohnungsgeberbestätigung"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was macht sie bei einem unbekannten Wort?",
+          "o": [
+            "Sie geht nach Hause.",
+            "Sie fragt nach.",
+            "Sie ruft den Vermieter an."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Gut vorbereitet ins Bürgeramt",
+      "absaetze": [
+        "Nach ihrem Umzug nach Berlin wollte Mina die Anmeldung ihrer neuen Wohnung gleich erledigen. In der alten Wohnung hatte sie kaum Platz für einen Schreibtisch gehabt. Auf der Internetseite der Stadt suchte sie einen Termin und las die Hinweise zur *Anmeldung*. Sie wählte einen Dienstag, an dem sie nicht arbeiten musste.",
+        "Bevor sie ihre Tasche packte, kontrollierte sie die Liste der benötigten Unterlagen. Neben ihrem Pass brauchte sie eine *Wohnungsgeberbestätigung*, die ihr Vermieter ihr gegeben hatte. Darin standen unter anderem ihr Name, die neue Adresse und das *Einzugsdatum*. Mina verglich die Angaben mit ihren Notizen. Den Mietvertrag legte sie zunächst ebenfalls bereit, doch er ersetzt die Bestätigung über den Einzug nicht.",
+        "Im Bürgeramt zeigte Mina der Mitarbeiterin ihre Papiere. Ein Wort auf dem Formular verstand sie nicht. Deshalb bat sie um eine Erklärung, bevor sie etwas unterschrieb. Die Mitarbeiterin nahm sich dafür kurz Zeit. Anschließend wurde die neue Adresse *erfasst*.",
+        "Zum Schluss erhielt Mina eine Meldebestätigung, die sie noch am Schalter sorgfältig las. Ihr Name war richtig geschrieben, auch die Hausnummer stimmte. Zu Hause legte sie das Dokument in ihren Ordner. Dort wollte sie es *aufbewahren*, damit sie es bei Bedarf schnell wiederfinden konnte."
+      ],
+      "woerter": [
+        {
+          "de": "die Anmeldung",
+          "en": "registration",
+          "tr": "kayıt",
+          "sq": "regjistrimi",
+          "uk": "реєстрація",
+          "ar": "التسجيل",
+          "fa": "ثبت‌نام"
+        },
+        {
+          "de": "die Wohnungsgeberbestätigung",
+          "en": "housing provider's confirmation of moving in",
+          "tr": "konut sağlayıcısının taşınma teyit belgesi",
+          "sq": "vërtetimi i hyrjes në banesë nga ofruesi i saj",
+          "uk": "підтвердження вселення від надавача житла",
+          "ar": "تأكيد السكن من مقدّم المسكن",
+          "fa": "تأییدیه سکونت از ارائه‌دهنده مسکن"
+        },
+        {
+          "de": "das Einzugsdatum",
+          "en": "move-in date",
+          "tr": "eve taşınma tarihi",
+          "sq": "data e hyrjes në banesë",
+          "uk": "дата вселення",
+          "ar": "تاريخ السكن",
+          "fa": "تاریخ شروع سکونت"
+        },
+        {
+          "de": "erfassen",
+          "en": "to record",
+          "tr": "kaydetmek",
+          "sq": "regjistroj",
+          "uk": "вносити дані",
+          "ar": "يسجّل",
+          "fa": "ثبت کردن"
+        },
+        {
+          "de": "aufbewahren",
+          "en": "to keep, to store",
+          "tr": "saklamak",
+          "sq": "ruaj",
+          "uk": "зберігати",
+          "ar": "يحتفظ بـ",
+          "fa": "نگه داشتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum wählte Mina den Dienstag?",
+          "o": [
+            "Dann war der Vermieter im Amt.",
+            "Dann begann ihr Mietvertrag.",
+            "Dann musste sie nicht arbeiten."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was ersetzt die Wohnungsgeberbestätigung nicht?",
+          "o": [
+            "Der Mietvertrag",
+            "Die Meldebestätigung für die neue Adresse",
+            "Die Erklärung eines unbekannten Wortes"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wann las Mina die Meldebestätigung?",
+          "o": [
+            "Erst am Abend",
+            "Noch am Schalter",
+            "Vor dem Umzug"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Zwischen Mietvertrag und Meldebestätigung",
+      "absaetze": [
+        "Als Mina nach Berlin zog, stand ihr neuer Schreibtisch zwischen ungeöffneten Kartons. Die Anmeldung der Wohnung wollte sie dennoch möglichst bald erledigen. Über die städtische Internetseite buchte sie einen Termin für Dienstag und las anschließend nach, welche Unterlagen in ihrem Fall *erforderlich* waren. Eine Freundin aus Leipzig hatte ihr zwar schon einiges erklärt, doch Mina wollte sich lieber auf die Angaben ihres eigenen Bürgeramts verlassen.",
+        "Besonders aufmerksam prüfte Mina die Wohnungsgeberbestätigung. Ihr Vermieter hatte darin den tatsächlichen Einzug bestätigt. Der Mietvertrag, den sie zunächst für ausreichend gehalten hatte, erfüllt eine andere Funktion: Er dokumentiert die vertragliche Vereinbarung. Als *Nachweis* des Einzugs wird bei der Anmeldung die entsprechende Bestätigung benötigt. Mina verglich Namen, Anschrift und Datum und legte das Dokument zusammen mit ihrem Pass bereit.",
+        "Am Dienstag wurden ihre Unterlagen am Schalter geprüft. Bei einem Ausdruck im Formular war sie unsicher. Statt die Bedeutung zu erraten, bat sie die *Sachbearbeiterin* um eine kurze Erklärung. Erst danach unterschrieb sie. Während die Angaben im System erfasst wurden, erzählte Mina, dass sie zwischen den Umzugskartons beinahe ihren Pass nicht gefunden hätte. Inzwischen hatte sie für wichtige Dokumente eine eigene Mappe angelegt.",
+        "Zum Abschluss erhielt Mina ihre Meldebestätigung. Sie kontrollierte die *Schreibweise* ihres Namens sowie Straße und Hausnummer, bevor sie das Bürgeramt verließ. Zu Hause wurde das Dokument im Wohnungsordner abgelegt. Die Terminbestätigung konnte nun ins Altpapier; die Meldebestätigung dagegen sollte *griffbereit* bleiben, denn sie wird später häufig verlangt, etwa wenn ein Konto eröffnet wird. Auf dem Ordnerrücken notierte Mina deshalb „Wohnung und Anmeldung“."
+      ],
+      "woerter": [
+        {
+          "de": "erforderlich",
+          "en": "required",
+          "tr": "gerekli",
+          "sq": "i nevojshëm",
+          "uk": "необхідний",
+          "ar": "ضروري",
+          "fa": "ضروری"
+        },
+        {
+          "de": "der Nachweis",
+          "en": "proof",
+          "tr": "kanıt, belge",
+          "sq": "dëshmia",
+          "uk": "доказ, підтвердження",
+          "ar": "الإثبات",
+          "fa": "مدرک اثبات"
+        },
+        {
+          "de": "die Sachbearbeiterin",
+          "en": "administrative clerk (female)",
+          "tr": "ilgili memur (kadın)",
+          "sq": "punonjësja përgjegjëse për çështjen",
+          "uk": "відповідальна працівниця",
+          "ar": "الموظفة المختصة",
+          "fa": "کارمند مسئول زن"
+        },
+        {
+          "de": "die Schreibweise",
+          "en": "spelling",
+          "tr": "yazılış biçimi",
+          "sq": "mënyra e shkrimit",
+          "uk": "написання",
+          "ar": "طريقة الكتابة",
+          "fa": "شیوه نگارش"
+        },
+        {
+          "de": "griffbereit",
+          "en": "close at hand",
+          "tr": "el altında",
+          "sq": "pranë dorës",
+          "uk": "під рукою",
+          "ar": "في متناول اليد",
+          "fa": "دم دست"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum liest Mina die örtlichen Informationen?",
+          "o": [
+            "Ihre Freundin arbeitet im Bürgeramt.",
+            "Sie will die Anforderungen für ihren Fall kennen.",
+            "Sie möchte eine andere Wohnung finden."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wobei bittet Mina um Hilfe?",
+          "o": [
+            "Beim Tragen der Kartons",
+            "Bei der Auswahl eines Schreibtischs",
+            "Bei einem Ausdruck im Formular"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was beschriftet Mina zum Schluss?",
+          "o": [
+            "Den Ordnerrücken",
+            "Die Rückseite ihres Passes",
+            "Die Wohnungstür"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Drei Dokumente, drei Funktionen",
+      "absaetze": [
+        "Zwischen Kartons und zerlegten Regalen suchte Mina nach ihrem Pass. Seit dem Umzug nach Berlin hatte sie vieles provisorisch verstaut; die Anmeldung ihrer Wohnung wollte sie jedoch nicht dem Zufall überlassen. Nachdem sie für Dienstag einen Termin gebucht hatte, ging sie die örtlichen Hinweise durch. Eine Freundin hatte ihr von ihrem eigenen Behördengang erzählt. Dessen *Ablauf* ließ sich allerdings nicht ohne Weiteres übertragen: Die Freundin wohnte in einer Kleinstadt, in der es ohne Termin ging.",
+        "Beim Zusammenstellen der Unterlagen fiel Mina auf, dass sie Mietvertrag und Wohnungsgeberbestätigung bislang nahezu *gleichgesetzt* hatte. Ihr Vermieter erläuterte ihr den Unterschied: Der Vertrag regle das Mietverhältnis; mit der Bestätigung werde hingegen der tatsächliche Einzug bescheinigt. Für die Anmeldung sei daher die Wohnungsgeberbestätigung vorgesehen. Mina kontrollierte die darin enthaltenen Angaben und legte sie zusammen mit dem Pass in eine Mappe. Wäre ihr die Verwechslung erst am Schalter aufgefallen, hätte sie möglicherweise ein benötigtes Dokument nicht dabeigehabt.",
+        "Im Bürgeramt verlief die Prüfung ruhig. Lediglich eine Formulierung gab Anlass zu einer *Rückfrage*. Mina bat die Sachbearbeiterin, ihr den Ausdruck in anderen Worten zu erklären, bevor sie unterschrieb. Die Mitarbeiterin erläuterte die betreffende Stelle und erfasste anschließend die Angaben. Mina notierte sich das unbekannte Wort auf einem kleinen Zettel. Sie wollte es später in ihrem Deutschkurs besprechen, zusammen mit den Bezeichnungen der verschiedenen Dokumente, die sie an diesem Vormittag kennengelernt hatte.",
+        "Die ausgehändigte Meldebestätigung prüfte Mina noch am Schalter auf mögliche *Abweichungen* bei Name und Anschrift. Danach steckte sie diese getrennt von der ursprünglichen Terminbestätigung ein. Die eine hatte ausgedient; die andere würde sie noch brauchen, etwa wenn sie demnächst ein Konto eröffnete. Zu Hause ordnete Mina die Papiere entsprechend ihrer Funktion und beschriftete den Ordner. Den Zettel für den Deutschkurs legte sie in ihr Heft; die Unterlagen zur Wohnung blieben dadurch *übersichtlich* an einem festen Platz."
+      ],
+      "woerter": [
+        {
+          "de": "der Ablauf",
+          "en": "procedure, sequence",
+          "tr": "işleyiş",
+          "sq": "rrjedha e procedurës",
+          "uk": "порядок проходження",
+          "ar": "سير الإجراء",
+          "fa": "روند"
+        },
+        {
+          "de": "gleichsetzen",
+          "en": "to treat as equivalent",
+          "tr": "eş tutmak",
+          "sq": "barazoj",
+          "uk": "ототожнювати",
+          "ar": "يساوي بين",
+          "fa": "یکسان دانستن"
+        },
+        {
+          "de": "die Rückfrage",
+          "en": "follow-up question",
+          "tr": "açıklama sorusu",
+          "sq": "pyetja sqaruese",
+          "uk": "уточнювальне запитання",
+          "ar": "سؤال استيضاحي",
+          "fa": "پرسش برای روشن شدن موضوع"
+        },
+        {
+          "de": "die Abweichung",
+          "en": "discrepancy",
+          "tr": "uyuşmazlık",
+          "sq": "mospërputhja",
+          "uk": "розбіжність",
+          "ar": "الاختلاف",
+          "fa": "مغایرت"
+        },
+        {
+          "de": "übersichtlich",
+          "en": "clearly organized",
+          "tr": "düzenli ve anlaşılır",
+          "sq": "i sistemuar qartë",
+          "uk": "впорядкований і наочний",
+          "ar": "منظّم بوضوح",
+          "fa": "مرتب و روشن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was hatte Mina zunächst nahezu gleichgesetzt?",
+          "o": [
+            "Pass und Formular",
+            "Mietvertrag und Wohnungsgeberbestätigung",
+            "Terminbestätigung und Pass"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was hätte durch die Verwechslung passieren können?",
+          "o": [
+            "Ein benötigtes Dokument hätte gefehlt.",
+            "Die Wohnung wäre automatisch abgemeldet worden.",
+            "Ihr Mietvertrag wäre verlängert worden."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wozu dient der kleine Zettel?",
+          "o": [
+            "Als Nachweis der Anmeldung",
+            "Als Nachricht an den Vermieter",
+            "Als Erinnerung für den Deutschkurs"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

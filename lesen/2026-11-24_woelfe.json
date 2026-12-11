@@ -1,0 +1,431 @@
+{
+  "id": "woelfe",
+  "kurz": "Wölfe",
+  "untertitel": "Der Wolf ist wieder zu Hause",
+  "datum": "2026-11-24",
+  "bereich": "Natur und Wissen",
+  "texte": {
+    "A1": {
+      "titel": "Der Wolf",
+      "absaetze": [
+        "Der Wolf ist ein wildes Tier. Er sieht aus wie ein großer Hund. Sein *Fell* ist grau und braun. Der Wolf lebt im *Wald*. Er lebt oft nicht allein. Er lebt mit seiner Familie zusammen. Die Familie heißt *Rudel*. Im Rudel leben die Eltern und ihre Kinder.",
+        "Die Zahlen für 2025/26 zeigen: Deutschland hat wieder viele Wölfe. Es sind mehr als 1.600 Tiere. Die meisten Wölfe leben im Norden und im Osten von Deutschland. ",
+        "Der Wolf *jagt* in der Nacht. Er frisst Rehe und Wildschweine. Manchmal frisst er auch ein *Schaf*. Der Wolf hat Angst vor Menschen. Meist läuft er bei einer Begegnung weg. Deshalb sehen Menschen ihn nur selten."
+      ],
+      "woerter": [
+        {
+          "de": "das Fell",
+          "en": "fur",
+          "tr": "kürk, post",
+          "sq": "gëzofi",
+          "uk": "хутро, шерсть",
+          "ar": "الفرو",
+          "fa": "خز، پوست"
+        },
+        {
+          "de": "der Wald",
+          "en": "forest",
+          "tr": "orman",
+          "sq": "pylli",
+          "uk": "ліс",
+          "ar": "الغابة",
+          "fa": "جنگل"
+        },
+        {
+          "de": "das Rudel",
+          "en": "pack (of wolves)",
+          "tr": "(kurt) sürüsü",
+          "sq": "tufa (e ujqërve)",
+          "uk": "зграя",
+          "ar": "قطيع الذئاب",
+          "fa": "گله (گرگ‌ها)"
+        },
+        {
+          "de": "jagen",
+          "en": "to hunt",
+          "tr": "avlanmak",
+          "sq": "gjuaj",
+          "uk": "полювати",
+          "ar": "يصطاد",
+          "fa": "شکار کردن"
+        },
+        {
+          "de": "das Schaf",
+          "en": "sheep",
+          "tr": "koyun",
+          "sq": "delja",
+          "uk": "вівця",
+          "ar": "الخروف",
+          "fa": "گوسفند"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie heißt die Familie der Wölfe?",
+          "o": [
+            "Rudel",
+            "Wald",
+            "Fell"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wo leben die meisten Wölfe in Deutschland?",
+          "o": [
+            "Im Süden",
+            "In den großen Städten",
+            "Im Norden und im Osten"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was macht der Wolf laut Text meist bei einer Begegnung mit Menschen?",
+          "o": [
+            "Er kommt näher.",
+            "Er läuft weg.",
+            "Er schläft ein."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Der Wolf ist zurück",
+      "absaetze": [
+        "Früher wurden Wölfe in Deutschland verfolgt und *getötet*. Lange lebten hier keine Wolfsrudel mehr. Später kamen wieder Tiere aus Polen über die Grenze. Im Jahr 2000 wurden in Sachsen wieder junge Wölfe *geboren*. Inzwischen leben Wolfsfamilien auch in anderen Teilen des Landes.",
+        "2025/26 lebten wieder viele Wölfe im Land. Forscher *zählen* die Tiere jedes Jahr. Nach den neuen Zahlen gibt es mindestens 1.682 Wölfe. Die meisten leben in Brandenburg und in Niedersachsen. Ein Rudel braucht viel Platz: Sein *Gebiet* ist oft so groß wie eine große Stadt.",
+        "Wölfe fressen vor allem Rehe, Hirsche und Wildschweine. Für Menschen sind sie normalerweise nicht *gefährlich*, denn sie sind sehr scheu. Das größte Problem für die Wölfe sind die Autos: In einem Jahr sind 118 Wölfe auf der Straße gestorben. Viele Bauern haben trotzdem Sorgen. Sie schützen ihre Schafe deshalb mit hohen Zäunen und mit großen Hunden."
+      ],
+      "woerter": [
+        {
+          "de": "töten",
+          "en": "to kill",
+          "tr": "öldürmek",
+          "sq": "vras",
+          "uk": "вбивати",
+          "ar": "يقتل",
+          "fa": "کشتن"
+        },
+        {
+          "de": "geboren werden",
+          "en": "to be born",
+          "tr": "doğmak",
+          "sq": "lind",
+          "uk": "народитися",
+          "ar": "يولد",
+          "fa": "به دنیا آمدن"
+        },
+        {
+          "de": "zählen",
+          "en": "to count",
+          "tr": "saymak",
+          "sq": "numëroj",
+          "uk": "рахувати",
+          "ar": "يعدّ",
+          "fa": "شمردن"
+        },
+        {
+          "de": "das Gebiet",
+          "en": "area, territory",
+          "tr": "bölge, alan",
+          "sq": "zona, territori",
+          "uk": "територія, область",
+          "ar": "المنطقة",
+          "fa": "منطقه، قلمرو"
+        },
+        {
+          "de": "gefährlich",
+          "en": "dangerous",
+          "tr": "tehlikeli",
+          "sq": "i rrezikshëm",
+          "uk": "небезпечний",
+          "ar": "خطير",
+          "fa": "خطرناک"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann wurden in Sachsen wieder junge Wölfe geboren?",
+          "o": [
+            "Vor 150 Jahren",
+            "Im Jahr 2000",
+            "Im letzten Jahr"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wo leben die meisten Wölfe?",
+          "o": [
+            "In Brandenburg und Niedersachsen",
+            "In Sachsen und Bayern",
+            "In Polen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was ist das größte Problem für die Wölfe?",
+          "o": [
+            "Die Hunde der Bauern",
+            "Der Winter",
+            "Die Autos"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "1.682 Wölfe – und es werden kaum noch mehr",
+      "absaetze": [
+        "Wie viele Wölfe leben eigentlich in Deutschland? Jedes Jahr veröffentlicht eine Beratungsstelle des Bundes dazu neue Zahlen. Für das Jahr 2025/26 hat sie 288 Wolfsterritorien *nachgewiesen*, zwölf mehr als im Jahr davor. In den meisten Territorien lebt ein Rudel, in einigen nur ein Paar oder ein einzelnes Tier. Insgesamt gibt es nach dieser *Schätzung* mindestens 1.682 Wölfe.",
+        "Der Anstieg ist allerdings klein, und das schon im zweiten Jahr hintereinander. Fachleute sagen deshalb, dass der *Bestand* kaum noch wächst. Ein möglicher Grund ist: Jedes Rudel verteidigt sein Gebiet gegen fremde Wölfe. Wenn in einer Region alle geeigneten Gebiete besetzt sind, müssen die jungen Tiere weit wandern, um einen eigenen Platz zu finden. Manche laufen dabei mehrere hundert Kilometer.",
+        "Die meisten Wölfe leben weiterhin im Norden und Osten, vor allem in Brandenburg, Niedersachsen und Sachsen. Nur im Saarland gibt es bisher kein Territorium. Am gefährlichsten ist für die Tiere der Straßenverkehr: Von 172 toten Wölfen, die man gefunden hat, starben 118 bei einem Unfall. Für *Tierhalter* bleibt der Wolf trotzdem ein schwieriges Thema. Wer Schafe oder Ziegen hat, muss seine *Herde* mit Zäunen und Hunden schützen, und das kostet Zeit und Geld."
+      ],
+      "woerter": [
+        {
+          "de": "nachweisen",
+          "en": "to prove, to detect",
+          "tr": "kanıtlamak, tespit etmek",
+          "sq": "vërtetoj, dokumentoj",
+          "uk": "довести, зафіксувати",
+          "ar": "يثبت، يوثّق",
+          "fa": "اثبات کردن، ثبت کردن"
+        },
+        {
+          "de": "die Schätzung",
+          "en": "estimate",
+          "tr": "tahmin",
+          "sq": "vlerësimi",
+          "uk": "оцінка",
+          "ar": "التقدير",
+          "fa": "برآورد"
+        },
+        {
+          "de": "der Bestand",
+          "en": "population, stock",
+          "tr": "(hayvan) varlığı, popülasyon",
+          "sq": "popullata, numri i kafshëve",
+          "uk": "популяція, чисельність",
+          "ar": "أعداد الحيوانات",
+          "fa": "جمعیت (حیوانات)"
+        },
+        {
+          "de": "der Tierhalter",
+          "en": "livestock owner",
+          "tr": "hayvan sahibi, yetiştirici",
+          "sq": "mbajtësi i kafshëve, blegtori",
+          "uk": "власник тварин",
+          "ar": "مربّي الحيوانات",
+          "fa": "دامدار"
+        },
+        {
+          "de": "die Herde",
+          "en": "herd, flock",
+          "tr": "sürü",
+          "sq": "kopeja",
+          "uk": "стадо, отара",
+          "ar": "القطيع",
+          "fa": "گله"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welcher mögliche Grund für das geringe Wachstum wird genannt?",
+          "o": [
+            "Weil die Wölfe zu wenig Futter finden",
+            "In manchen Regionen sind geeignete Gebiete bereits besetzt",
+            "Weil die Winter zu kalt sind"
+          ],
+          "c": 1
+        },
+        {
+          "q": "In welchem Bundesland gibt es bisher kein Territorium?",
+          "o": [
+            "In Sachsen",
+            "In Brandenburg",
+            "Im Saarland"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Woran starben die meisten Wölfe, die man tot gefunden hat?",
+          "o": [
+            "Im Straßenverkehr",
+            "An Krankheiten",
+            "Durch Jäger"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Eine Rückkehr stößt an ihre Grenzen",
+      "absaetze": [
+        "Lange galt der Wolf in Deutschland als *ausgerottet*; feste Rudel gab es hier nicht mehr. Seit im Jahr 2000 in der sächsischen Lausitz erstmals wieder Welpen zur Welt kamen, hat sich die Art jedoch Schritt für Schritt *ausgebreitet*. Die Auswertung des bundesweiten Monitorings für 2025/26 weist 288 Territorien aus, in denen mindestens 1.682 Tiere leben. Auf den ersten Blick klingt das nach einer Erfolgsgeschichte ohne Ende, doch die Zahlen erzählen inzwischen etwas anderes.",
+        "Denn der Zuwachs fällt seit zwei Jahren sehr gering aus: Zuletzt kamen nur zwölf Territorien und weniger als fünfzig Tiere hinzu. Naturschützer sehen darin ein Zeichen, dass in manchen Regionen des Nordens und Ostens die natürliche Grenze erreicht ist. Wo jedes geeignete Gebiet bereits von einem Rudel besetzt ist, bleibt für den Nachwuchs kein Platz. Neue Territorien entstehen daher vor allem im Süden und Westen, liegen dort aber oft weit auseinander.",
+        "Hinzu kommt, dass viele Wölfe nicht alt werden. Allein im letzten Monitoringjahr wurden 172 tote Tiere gefunden; mehr als zwei Drittel von ihnen waren überfahren worden. Neun Wölfe wurden nachweislich illegal getötet, wobei Naturschutzverbände von einer deutlich höheren *Dunkelziffer* ausgehen.",
+        "Dass der Wolf hierzulande überhaupt wieder einen *Lebensraum* gefunden hat, liegt weniger an unberührter Wildnis als an seiner Anpassungsfähigkeit. Er kommt auch in dicht besiedelten Landschaften zurecht, solange er genug Rehe und Wildschweine findet. Konflikte gibt es dort, wo er stattdessen *Nutztiere* reißt – und genau deshalb wird über den richtigen Umgang mit ihm weiter gestritten."
+      ],
+      "woerter": [
+        {
+          "de": "ausrotten",
+          "en": "to exterminate, to wipe out",
+          "tr": "kökünü kazımak, yok etmek",
+          "sq": "shfaros",
+          "uk": "винищити",
+          "ar": "يبيد",
+          "fa": "ریشه‌کن کردن، منقرض کردن"
+        },
+        {
+          "de": "sich ausbreiten",
+          "en": "to spread",
+          "tr": "yayılmak",
+          "sq": "përhapem",
+          "uk": "поширюватися",
+          "ar": "ينتشر",
+          "fa": "گسترش یافتن"
+        },
+        {
+          "de": "die Dunkelziffer",
+          "en": "number of unreported cases",
+          "tr": "kayıtlara geçmeyen sayı",
+          "sq": "numri i rasteve të paraportuara",
+          "uk": "кількість невиявлених випадків",
+          "ar": "عدد الحالات غير المسجّلة",
+          "fa": "آمار ثبت‌نشده"
+        },
+        {
+          "de": "der Lebensraum",
+          "en": "habitat",
+          "tr": "yaşam alanı",
+          "sq": "habitati, hapësira jetësore",
+          "uk": "середовище існування",
+          "ar": "الموطن الطبيعي",
+          "fa": "زیستگاه"
+        },
+        {
+          "de": "das Nutztier",
+          "en": "farm animal, livestock",
+          "tr": "çiftlik hayvanı",
+          "sq": "kafsha e fermës",
+          "uk": "сільськогосподарська тварина",
+          "ar": "حيوان المزرعة",
+          "fa": "دام"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was sehen Naturschützer im geringen Zuwachs?",
+          "o": [
+            "Ein Zeichen, dass vielerorts die natürliche Grenze erreicht ist",
+            "Einen Fehler bei der Zählung",
+            "Eine Folge des kalten Winters"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Woran starben die meisten tot gefundenen Wölfe?",
+          "o": [
+            "Sie wurden illegal getötet.",
+            "Sie wurden überfahren.",
+            "Sie verhungerten."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum hat der Wolf wieder einen Lebensraum gefunden?",
+          "o": [
+            "Weil es viel unberührte Wildnis gibt",
+            "Weil er gefüttert wird",
+            "Weil er sehr anpassungsfähig ist"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Zurück in der Kulturlandschaft",
+      "absaetze": [
+        "Seit im Jahr 2000 in der sächsischen Lausitz erstmals wieder Welpen geboren wurden, ist der Wolf in Deutschland wieder *heimisch* geworden. Wie weit diese Rückkehr gediehen ist, zeigen die Zahlen, die die Dokumentations- und Beratungsstelle des Bundes zum Thema Wolf für das Monitoringjahr von Mai 2025 bis April 2026 vorlegte. Nachgewiesen wurden 288 Territorien, zwölf mehr als im Vorjahr. In 238 davon lebte ein Rudel, in 38 ein Paar und in zwölf ein einzelnes Tier.",
+        "Die Schätzung von mindestens 1.682 Tieren schloss die Welpen ein; ein Jahr zuvor waren 1.636 Wölfe genannt worden. Die Differenz von 46 Tieren *untermauert* den Eindruck, dass der Bestand im zweiten Jahr hintereinander nur wenig gewachsen ist. Der Naturschutzbund Nabu erklärte, von unkontrolliertem Wachstum könne keine Rede sein. In manchen Regionen sei die natürliche Grenze bereits erreicht; dort dürften nur noch wenige Tiere hinzukommen. Dahinter steht die Lebensweise der Art: Jedes Rudel beansprucht ein eigenes Revier, und wo alle geeigneten Gebiete besetzt sind, müssen die Jungtiere abwandern.",
+        "Geografisch blieb die Verteilung ungleich, mit klarem Schwerpunkt im Norden und Osten. Brandenburg lag mit 64 Territorien vorn, gefolgt von Niedersachsen mit 62; danach kamen Sachsen mit 48, Sachsen-Anhalt mit 40 und Mecklenburg-Vorpommern mit 32. Einzig im Saarland war kein Territorium nachgewiesen. Im Süden und Westen, wo bislang nur wenige Rudel *angesiedelt* sind, entstanden zwar die meisten neuen Gebiete, doch lagen sie oft weit auseinander.",
+        "Im selben Monitoringjahr wurden 172 tote Wölfe gefunden. 118 von ihnen starben im Straßenverkehr, der unter den Todesursachen damit *hervorstach*. Neun Tiere waren nachweislich illegal getötet worden; der Nabu ging von einer höheren Zahl unentdeckter Fälle aus. Für Schäfer und andere Tierhalter, die um ihre Schafe und Ziegen fürchten, ändert der stagnierende Bestand wenig. Welche Folgerungen aus den Zahlen *abzuleiten* seien, blieb zwischen ihnen und den Naturschützern umstritten."
+      ],
+      "woerter": [
+        {
+          "de": "heimisch",
+          "en": "native, at home",
+          "tr": "yerli, yerleşik",
+          "sq": "vendas, i rrënjosur",
+          "uk": "місцевий, вкорінений",
+          "ar": "مستوطن، محلّي",
+          "fa": "بومی، جاافتاده"
+        },
+        {
+          "de": "untermauern",
+          "en": "to back up, to underpin",
+          "tr": "desteklemek, sağlamlaştırmak",
+          "sq": "mbështes, përforcoj",
+          "uk": "підкріплювати",
+          "ar": "يدعم، يعزّز",
+          "fa": "تأیید کردن، پشتیبانی کردن"
+        },
+        {
+          "de": "angesiedelt",
+          "en": "settled, established in an area",
+          "tr": "yerleşmiş",
+          "sq": "i vendosur në një zonë",
+          "uk": "оселений, поширений на території",
+          "ar": "مستوطن في منطقة",
+          "fa": "ساکن در یک منطقه"
+        },
+        {
+          "de": "hervorstechen (hervorstach)",
+          "en": "to stand out",
+          "tr": "öne çıkmak",
+          "sq": "bie në sy",
+          "uk": "вирізнятися",
+          "ar": "يبرز",
+          "fa": "برجسته بودن"
+        },
+        {
+          "de": "ableiten",
+          "en": "to infer, to deduce",
+          "tr": "sonuç çıkarmak",
+          "sq": "nxjerr përfundim",
+          "uk": "робити висновок",
+          "ar": "يستنتج",
+          "fa": "نتیجه گرفتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was zeigen die Bestandszahlen?",
+          "o": [
+            "Eine unkontrollierte Vermehrung",
+            "Nur einen geringen Zuwachs gegenüber dem Vorjahr",
+            "Das Verschwinden aller Rudel"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie wurde die regionale Lage beschrieben?",
+          "o": [
+            "Überall gleichmäßig",
+            "Mit den meisten Gebieten im Saarland",
+            "Mit Schwerpunkten im Norden und Osten und verstreuten neuen Gebieten im Süden und Westen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Woran starben 118 der gefundenen Wölfe?",
+          "o": [
+            "Im Straßenverkehr",
+            "Durch nachgewiesene illegale Tötung",
+            "An Hunger"
+          ],
+          "c": 0
+        }
+      ]
+    }
+  }
+}

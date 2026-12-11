@@ -1,0 +1,431 @@
+{
+  "id": "zahnarzt",
+  "kurz": "Zahnarzt",
+  "untertitel": "Mina findet ihr Bonusheft wieder",
+  "bereich": "Gesundheit und Alltag",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Mina geht zum Zahnarzt",
+      "absaetze": [
+        "Mina wohnt in Bonn. Sie hat keine *Schmerzen*. Aber sie möchte ihre Zähne prüfen lassen. Sie ruft beim Zahnarzt an und bekommt einen *Termin*. Am Mittwoch geht sie in die Praxis. Ihre Gesundheitskarte ist in der Tasche. Das kleine Bonusheft findet sie nicht.",
+        "Die Mitarbeiterin am *Empfang* fragt nach ihrem Namen. Mina erzählt von dem Heft. „Bringen Sie es später mit“, sagt die Frau. Der Zahnarzt schaut in Minas Mund. Ein *Zahn* braucht besonders gute Pflege. Er zeigt ihr die Stelle im Spiegel. Dann ist die Kontrolle fertig. Zu Hause sucht Mina noch einmal. Das Heft liegt in einem alten *Ordner*. Sie bringt es am Freitag in die Praxis."
+      ],
+      "woerter": [
+        {
+          "de": "die Schmerzen",
+          "en": "pain",
+          "tr": "ağrı",
+          "sq": "dhimbjet",
+          "uk": "біль",
+          "ar": "الألم",
+          "fa": "درد"
+        },
+        {
+          "de": "der Termin",
+          "en": "appointment",
+          "tr": "randevu",
+          "sq": "takimi",
+          "uk": "прийом",
+          "ar": "الموعد",
+          "fa": "وقت ملاقات"
+        },
+        {
+          "de": "der Empfang",
+          "en": "reception desk",
+          "tr": "danışma",
+          "sq": "recepsioni",
+          "uk": "реєстратура",
+          "ar": "الاستقبال",
+          "fa": "پذیرش"
+        },
+        {
+          "de": "der Zahn",
+          "en": "tooth",
+          "tr": "diş",
+          "sq": "dhëmbi",
+          "uk": "зуб",
+          "ar": "السن",
+          "fa": "دندان"
+        },
+        {
+          "de": "der Ordner",
+          "en": "ring binder",
+          "tr": "klasör",
+          "sq": "dosja",
+          "uk": "папка",
+          "ar": "ملف الحفظ",
+          "fa": "زونکن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum geht Mina zum Zahnarzt?",
+          "o": [
+            "Sie hat starke Schmerzen.",
+            "Sie möchte ihre Zähne prüfen lassen.",
+            "Sie sucht eine Arbeit."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was fehlt in ihrer Tasche?",
+          "o": [
+            "Die Gesundheitskarte",
+            "Ihr Schlüssel",
+            "Das Bonusheft"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wo findet sie das Heft?",
+          "o": [
+            "In einem alten Ordner",
+            "Im Auto",
+            "Bei ihrer Nachbarin"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Das vergessene Heft",
+      "absaetze": [
+        "Mina lebt in Bonn und ist gesetzlich versichert. Sie möchte regelmäßig zur *Kontrolle* beim Zahnarzt gehen. Deshalb vereinbarte sie einen Termin, obwohl sie keine Zahnschmerzen hatte. Vor dem Besuch suchte sie ihr Bonusheft. Darin stehen die Termine ihrer bisherigen Untersuchungen. Sie fand es nicht und nahm nur ihre Gesundheitskarte mit.",
+        "In der Praxis erklärte die Mitarbeiterin, dass die Untersuchung trotzdem möglich ist. Den *Eintrag* im Heft könne Mina später bekommen. Der Zahnarzt untersuchte ihre Zähne. An einer Stelle sollte Mina gründlicher *putzen*. Er zeigte ihr mit einem kleinen Spiegel, wo sie besser aufpassen sollte. Eine Behandlung brauchte sie diesmal nicht.",
+        "Zu Hause öffnete Mina einen alten Ordner. Zwischen Briefen lag das Heft. Am Freitag brachte sie es zur Praxis zurück. Die Mitarbeiterin prüfte das Datum der Untersuchung und setzte einen *Stempel* hinein. Mina war *erleichtert*. Das Heft steckt jetzt bei ihrer Gesundheitskarte."
+      ],
+      "woerter": [
+        {
+          "de": "die Kontrolle",
+          "en": "check-up",
+          "tr": "kontrol muayenesi",
+          "sq": "kontrolli",
+          "uk": "огляд",
+          "ar": "الفحص",
+          "fa": "معاینه"
+        },
+        {
+          "de": "der Eintrag",
+          "en": "entry in a record",
+          "tr": "kayıt",
+          "sq": "shënimi",
+          "uk": "запис",
+          "ar": "القيد",
+          "fa": "ثبت"
+        },
+        {
+          "de": "putzen",
+          "en": "to brush",
+          "tr": "fırçalamak",
+          "sq": "laj me furçë",
+          "uk": "чистити",
+          "ar": "ينظّف بالفرشاة",
+          "fa": "مسواک زدن"
+        },
+        {
+          "de": "der Stempel",
+          "en": "stamp",
+          "tr": "damga",
+          "sq": "vula",
+          "uk": "штамп",
+          "ar": "الختم",
+          "fa": "مهر"
+        },
+        {
+          "de": "erleichtert",
+          "en": "relieved",
+          "tr": "rahatlamış",
+          "sq": "i lehtësuar",
+          "uk": "з полегшенням",
+          "ar": "مرتاح",
+          "fa": "آسوده"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum war das Bonusheft zunächst leer für diesen Besuch?",
+          "o": [
+            "Die Untersuchung fiel aus.",
+            "Der Zahnarzt war nicht da.",
+            "Mina hatte es nicht mitgebracht."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was zeigte der Zahnarzt Mina?",
+          "o": [
+            "Eine Stelle zum gründlicheren Putzen",
+            "Eine neue Praxis",
+            "Ein Formular für den Arbeitgeber"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was machte die Mitarbeiterin am Freitag?",
+          "o": [
+            "Sie vereinbarte eine Operation.",
+            "Sie bestätigte die Untersuchung im Heft.",
+            "Sie gab Mina ein anderes Medikament."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Ein Nachweis für später",
+      "absaetze": [
+        "Mina hatte sich in Bonn gerade an ihre neue Zahnarztpraxis gewöhnt. Als sie einen Termin zur Vorsorge vereinbarte, dachte sie zunächst nur an ihre Gesundheitskarte. Erst am Abend vor dem Besuch fiel ihr das *Bonusheft* ein. Darin wurden ihre früheren Untersuchungen bestätigt, doch nach dem Umzug wusste sie nicht mehr, wo es lag.",
+        "Am Empfang fragte Mina, ob sie den Termin deshalb verschieben müsse. Die Mitarbeiterin verneinte das. Die *Untersuchung* könne stattfinden; den Nachweis im Heft könne man später ergänzen, wenn der Besuch in der Praxis dokumentiert sei. Erwachsene sollten für den Bonus wenigstens einmal im Kalenderjahr zur Kontrolle gehen. Regelmäßige Nachweise können den *Zuschuss* der gesetzlichen Krankenkasse erhöhen, falls später Zahnersatz nötig wird.",
+        "Der Zahnarzt stellte diesmal keinen Behandlungsbedarf fest. Er zeigte Mina aber eine Stelle, an der sich leicht Beläge sammelten. Mit dem Spiegel konnte sie genau erkennen, welchen Bereich sie bisher beim Putzen vernachlässigt hatte.",
+        "Nach dem Besuch suchte sie systematisch zwischen ihren Unterlagen. Schließlich fand sie das Heft in einem alten Ordner. Am Freitag ließ sie die Untersuchung *bestätigen*. Die Mitarbeiterin verglich das Datum mit der Patientenakte. Mina wollte das Heft künftig bei ihrer Gesundheitskarte *aufbewahren*, damit sie beim nächsten Besuch nicht wieder suchen musste."
+      ],
+      "woerter": [
+        {
+          "de": "das Bonusheft",
+          "en": "dental check-up record",
+          "tr": "diş kontrol karnesi",
+          "sq": "libreza e kontrolleve dentare",
+          "uk": "книжка обліку стоматологічних оглядів",
+          "ar": "دفتر إثبات فحوص الأسنان",
+          "fa": "دفتر ثبت معاینات دندان"
+        },
+        {
+          "de": "die Untersuchung",
+          "en": "examination",
+          "tr": "muayene",
+          "sq": "ekzaminimi",
+          "uk": "обстеження",
+          "ar": "الفحص الطبي",
+          "fa": "معاینه"
+        },
+        {
+          "de": "der Zuschuss",
+          "en": "subsidy",
+          "tr": "maddi destek",
+          "sq": "subvencioni",
+          "uk": "доплата від установи",
+          "ar": "المساهمة المالية",
+          "fa": "کمک‌هزینه"
+        },
+        {
+          "de": "bestätigen",
+          "en": "to confirm",
+          "tr": "onaylamak",
+          "sq": "konfirmoj",
+          "uk": "підтверджувати",
+          "ar": "يؤكّد",
+          "fa": "تأیید کردن"
+        },
+        {
+          "de": "aufbewahren",
+          "en": "to keep safely",
+          "tr": "saklamak",
+          "sq": "ruaj",
+          "uk": "зберігати",
+          "ar": "يحتفظ بـ",
+          "fa": "نگه‌داری کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Musste Mina wegen des fehlenden Heftes den Termin verschieben?",
+          "o": [
+            "Nein, die Untersuchung konnte stattfinden.",
+            "Ja, um einen Monat.",
+            "Ja, bis ihre Versicherung antwortete."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wozu können regelmäßige Nachweise dienen?",
+          "o": [
+            "Zu kostenlosen Fahrkarten",
+            "Zu einer neuen Gesundheitskarte",
+            "Zu einem höheren Zuschuss für Zahnersatz"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Womit verglich die Mitarbeiterin das Datum?",
+          "o": [
+            "Mit Minas Arbeitsvertrag",
+            "Mit der Patientenakte",
+            "Mit einem Brief des Vermieters"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Die Lücke lässt sich schließen",
+      "absaetze": [
+        "Zwischen Minas Umzugskartons war ausgerechnet das kleine Heft verschwunden, das sie bei jedem Zahnarztbesuch vorgelegt hatte. Für ihre nächste Vorsorgeuntersuchung in Bonn hatte sie bereits einen Termin vereinbart. Da sie keine Beschwerden hatte, kam ihr kurz der Gedanke, den Besuch zu verschieben. Schließlich ging sie doch und fragte am Empfang, ob der fehlende Nachweis ein Problem darstelle.",
+        "Die Mitarbeiterin unterschied zwischen der Untersuchung und ihrer *Dokumentation*. Die Behandlung könne unabhängig davon erfolgen, ob das Bonusheft gerade zur Hand sei. Ein bestätigter Besuch lasse sich später *nachtragen*. Entscheidend sei, dass die Praxis die Untersuchung anhand ihrer Unterlagen belegen könne. Minas Sorge, sie müsse wegen des verlegten Heftes von vorn anfangen, war damit ausgeräumt.",
+        "Für gesetzlich versicherte Erwachsene sind regelmäßige Kontrollbesuche auch für einen möglichen späteren *Zahnersatz* wichtig. Nachgewiesene Vorsorge kann den Festzuschuss erhöhen. Der Bonus bezieht sich auf die vorgesehene Regelversorgung, nicht auf den gesamten Preis jeder gewünschten Behandlung. Mina ließ sich diesen Unterschied erklären, denn sie hatte das Heft bisher eher als Terminkalender betrachtet.",
+        "Bei der Untersuchung fiel eine schlecht erreichbare Stelle auf, an der sie gründlicher putzen sollte. Eine weitere Behandlung war diesmal nicht *erforderlich*. Zu Hause nahm Mina sich ihren alten Versicherungsordner vor. Hinter einer Rechnung fand sie das Heft. Am Freitag brachte sie es zur Praxis; nach einem Abgleich mit der Akte wurde der Besuch eingetragen. Sie prüfte das Datum und steckte den *Nachweis* zu ihrer Gesundheitskarte. Für den nächsten Kontrolltermin legte sie außerdem eine Erinnerung im Handy an."
+      ],
+      "woerter": [
+        {
+          "de": "die Dokumentation",
+          "en": "documentation",
+          "tr": "belgeleme",
+          "sq": "dokumentimi",
+          "uk": "документування",
+          "ar": "التوثيق",
+          "fa": "مستندسازی"
+        },
+        {
+          "de": "nachtragen",
+          "en": "to add to a record later",
+          "tr": "sonradan kaydetmek",
+          "sq": "shtoj më vonë në regjistër",
+          "uk": "вносити пізніше",
+          "ar": "يضيف لاحقًا إلى السجل",
+          "fa": "بعداً ثبت کردن"
+        },
+        {
+          "de": "der Zahnersatz",
+          "en": "dental prosthesis",
+          "tr": "diş protezi",
+          "sq": "proteza dentare",
+          "uk": "зубний протез",
+          "ar": "تعويض الأسنان",
+          "fa": "پروتز دندان"
+        },
+        {
+          "de": "erforderlich",
+          "en": "required",
+          "tr": "gerekli",
+          "sq": "i nevojshëm",
+          "uk": "необхідний",
+          "ar": "ضروري",
+          "fa": "ضروری"
+        },
+        {
+          "de": "der Nachweis",
+          "en": "documentary proof",
+          "tr": "kanıt belgesi",
+          "sq": "dëshmia",
+          "uk": "підтвердження",
+          "ar": "الإثبات",
+          "fa": "مدرک اثبات"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum hielt Mina eine Verschiebung kurz für möglich?",
+          "o": [
+            "Die Praxis war geschlossen.",
+            "Ihr Zahnarzt war umgezogen.",
+            "Ihr Bonusheft war verschwunden."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Worauf bezieht sich der beschriebene Bonus?",
+          "o": [
+            "Auf jede Behandlung ohne Eigenanteil",
+            "Auf den Zuschuss zur Regelversorgung",
+            "Auf Minas Versicherungsbeitrag"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was fand Mina hinter einer Rechnung?",
+          "o": [
+            "Das Bonusheft",
+            "Eine neue Gesundheitskarte",
+            "Den Terminzettel ihrer Nachbarin"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein kleiner Stempel mit einer Vorgeschichte",
+      "absaetze": [
+        "Hätte Mina ihre Unterlagen beim Umzug sorgfältiger geordnet, wäre ihr die Suche am Vorabend des Zahnarzttermins erspart geblieben. Zwischen Versicherungsschreiben und alten Rechnungen fand sie zwar mehrere Terminzettel, das Bonusheft blieb jedoch verschwunden. Dabei wollte sie in der Bonner Praxis lediglich eine Kontrolle wahrnehmen. Schmerzen hatte sie keine; gerade deshalb wäre es leicht gewesen, den Termin unter irgendeinem Vorwand abzusagen.",
+        "Am Empfang schilderte sie ihr Problem. Das Heft sei kein Zugangsschein zur Untersuchung, entgegnete die Mitarbeiterin. Der Termin könne selbstverständlich stattfinden. Für einen späteren Eintrag müsse allerdings *nachvollziehbar* sein, dass der Kontrollbesuch tatsächlich erfolgt sei. Minas Patientenakte würde dafür als Grundlage dienen. Eine durchgeführte, aber noch nicht im Heft bestätigte Untersuchung sei etwas anderes als eine versäumte Untersuchung. Mina atmete auf und setzte sich ins Wartezimmer.",
+        "Im Gespräch erfuhr sie, weshalb eine *lückenlose* Dokumentation wichtig sein kann. Regelmäßige Vorsorgebesuche können den Festzuschuss der gesetzlichen Krankenkasse erhöhen, wenn später Zahnersatz erforderlich wird. Daraus lasse sich aber keine vollständige *Kostenübernahme* für eine beliebige Versorgung ableiten. Der Zuschuss orientiere sich an der Regelversorgung. Mina hatte bislang angenommen, das Heft dokumentiere lediglich, wann sie wiederkommen solle; nun verstand sie, warum die bestätigten Besuche auch Jahre später noch von Bedeutung sein konnten.",
+        "Der Zahnarzt fand keinen akuten Behandlungsbedarf, machte sie jedoch auf einen schwer zugänglichen Bereich aufmerksam, den sie beim Putzen bisher *vernachlässigt* hatte. Er zeigte ihr die Stelle im Spiegel. Zurück in ihrer Wohnung öffnete Mina nochmals den alten Versicherungsordner und entdeckte das Heft hinter einer Rechnung. Am Freitag wurde der Besuch anhand der Akte bestätigt. Bevor sie die Praxis verließ, kontrollierte sie, ob Datum und Stempel lesbar waren. Anschließend steckte sie das Heft in eine Hülle zur Gesundheitskarte und *vermerkte* den nächsten Termin in ihrem Kalender."
+      ],
+      "woerter": [
+        {
+          "de": "nachvollziehbar",
+          "en": "verifiable, traceable",
+          "tr": "doğrulanabilir",
+          "sq": "i verifikueshëm",
+          "uk": "такий, що можна перевірити",
+          "ar": "قابل للتحقق",
+          "fa": "قابل بررسی"
+        },
+        {
+          "de": "lückenlos",
+          "en": "without gaps",
+          "tr": "eksiksiz",
+          "sq": "pa boshllëqe",
+          "uk": "без прогалин",
+          "ar": "بلا فجوات",
+          "fa": "بدون وقفه"
+        },
+        {
+          "de": "die Kostenübernahme",
+          "en": "coverage of costs",
+          "tr": "masrafların karşılanması",
+          "sq": "mbulimi i shpenzimeve",
+          "uk": "покриття витрат",
+          "ar": "تغطية التكاليف",
+          "fa": "پوشش هزینه‌ها"
+        },
+        {
+          "de": "vernachlässigen",
+          "en": "to neglect",
+          "tr": "ihmal etmek",
+          "sq": "lë pas dore",
+          "uk": "не приділяти уваги",
+          "ar": "يهمل",
+          "fa": "غفلت کردن از"
+        },
+        {
+          "de": "vermerken",
+          "en": "to note down",
+          "tr": "not etmek",
+          "sq": "shënoj",
+          "uk": "занотовувати",
+          "ar": "يدوّن",
+          "fa": "یادداشت کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was unterschied die Mitarbeiterin?",
+          "o": [
+            "Eine alte von einer neuen Zahnbürste",
+            "Eine unbestätigte von einer versäumten Untersuchung",
+            "Eine Rechnung von einem Rezept"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was hatte Mina vorher über das Heft gedacht?",
+          "o": [
+            "Es diene vor allem als Erinnerung an Termine.",
+            "Es ersetze ihre Versicherung.",
+            "Es enthalte ihre Medikamentenliste."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was kontrollierte Mina vor dem Verlassen der Praxis?",
+          "o": [
+            "Die Rechnung für eine Krone",
+            "Die Öffnungszeiten der Apotheke",
+            "Datum und Stempel"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

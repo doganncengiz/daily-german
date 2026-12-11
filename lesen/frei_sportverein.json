@@ -1,0 +1,432 @@
+{
+  "id": "sportverein",
+  "kurz": "Sportverein",
+  "untertitel": "Jana probiert Tischtennis im Verein aus",
+  "bereich": "Freizeit und Sport",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Janas erster Trainingsabend",
+      "absaetze": [
+        "Jana ist neu in Hamburg. Sie möchte Sport machen und Leute kennenlernen. Im Internet findet sie einen *Verein* mit Tischtennis. Sie schreibt eine Nachricht. Der Trainer lädt sie zum *Probetraining* ein. Jana soll Sportschuhe mitbringen.",
+        "Am Dienstag geht sie zur Halle. Der *Trainer* heißt Niko. Er gibt ihr einen Schläger und zeigt ihr den Tisch. Jana spielt mit einer anderen Anfängerin. Der Ball landet oft auf dem Boden. Trotzdem macht es Spaß.",
+        "Nach dem Training fragt Jana nach der Anmeldung. Sie bekommt ein *Formular* und Informationen über den Beitrag. Zu Hause liest sie alles. Die Zeiten passen zu ihrer Arbeit. Jana möchte *Mitglied* werden. Am nächsten Dienstag kommt sie wieder."
+      ],
+      "woerter": [
+        {
+          "de": "der Verein",
+          "en": "club",
+          "tr": "dernek, kulüp",
+          "sq": "shoqata, klubi",
+          "uk": "клуб",
+          "ar": "النادي",
+          "fa": "باشگاه"
+        },
+        {
+          "de": "das Probetraining",
+          "en": "trial training session",
+          "tr": "deneme antrenmanı",
+          "sq": "stërvitja provë",
+          "uk": "пробне тренування",
+          "ar": "التدريب التجريبي",
+          "fa": "جلسه تمرینی آزمایشی"
+        },
+        {
+          "de": "der Trainer",
+          "en": "coach",
+          "tr": "antrenör",
+          "sq": "trajneri",
+          "uk": "тренер",
+          "ar": "المدرّب",
+          "fa": "مربی"
+        },
+        {
+          "de": "das Formular",
+          "en": "form",
+          "tr": "form",
+          "sq": "formulari",
+          "uk": "бланк",
+          "ar": "الاستمارة",
+          "fa": "فرم"
+        },
+        {
+          "de": "das Mitglied",
+          "en": "member",
+          "tr": "üye",
+          "sq": "anëtari",
+          "uk": "член",
+          "ar": "العضو",
+          "fa": "عضو"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welche Sportart möchte Jana probieren?",
+          "o": [
+            "Schwimmen",
+            "Volleyball",
+            "Tischtennis"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was bringt sie zum Training mit?",
+          "o": [
+            "Sportschuhe",
+            "Ein eigenes Netz",
+            "Einen Stuhl"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was macht sie vor der Anmeldung zu Hause?",
+          "o": [
+            "Sie kauft einen Tisch.",
+            "Sie liest die Informationen.",
+            "Sie ruft ihre alte Schule an."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Erst ausprobieren, dann anmelden",
+      "absaetze": [
+        "Nach ihrem Umzug nach Hamburg wollte Jana wieder Sport machen. Sie fand eine Tischtennisgruppe und fragte vorher nach einem Probetraining. Der Trainer Niko schrieb ihr den Termin und die Adresse der *Sporthalle*. Sie sollte saubere Sportschuhe mitbringen. Einen *Schläger* konnte er ihr für diesen Abend leihen.",
+        "Jana war nervös, weil sie lange nicht gespielt hatte. Niko stellte sie einer anderen Anfängerin vor. Sie übten zusammen und lachten, wenn der Ball danebenflog. Jana fühlte sich schnell *willkommen*.",
+        "Nach dem Training fragte sie nach den Kosten. Niko gab ihr die Informationen zum *Mitgliedsbeitrag* und zur Anmeldung. Jana las auch, wie man den Verein später wieder verlassen konnte. Die Trainingszeiten passten zu ihrem Dienstplan. Deshalb füllte sie das Formular aus und schickte es an die Geschäftsstelle. Sie wartete auf die Antwort. Für den nächsten Dienstag packte sie ihre Schuhe schon am Abend vorher in die *Sporttasche*."
+      ],
+      "woerter": [
+        {
+          "de": "die Sporthalle",
+          "en": "sports hall",
+          "tr": "spor salonu",
+          "sq": "palestra",
+          "uk": "спортивний зал",
+          "ar": "الصالة الرياضية",
+          "fa": "سالن ورزش"
+        },
+        {
+          "de": "der Schläger",
+          "en": "bat, racket",
+          "tr": "raket",
+          "sq": "raketa",
+          "uk": "ракетка",
+          "ar": "المضرب",
+          "fa": "راکت"
+        },
+        {
+          "de": "willkommen",
+          "en": "welcome",
+          "tr": "hoş karşılanmış",
+          "sq": "i mirëpritur",
+          "uk": "бажаний",
+          "ar": "مرحب به",
+          "fa": "مورد استقبال"
+        },
+        {
+          "de": "der Mitgliedsbeitrag",
+          "en": "membership fee",
+          "tr": "üyelik aidatı",
+          "sq": "kuota e anëtarësimit",
+          "uk": "членський внесок",
+          "ar": "رسوم العضوية",
+          "fa": "حق عضویت"
+        },
+        {
+          "de": "die Sporttasche",
+          "en": "sports bag",
+          "tr": "spor çantası",
+          "sq": "çanta e sportit",
+          "uk": "спортивна сумка",
+          "ar": "الحقيبة الرياضية",
+          "fa": "ساک ورزشی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was konnte Niko Jana leihen?",
+          "o": [
+            "Einen Schläger",
+            "Sportschuhe",
+            "Ein Fahrrad"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was prüfte Jana neben den Kosten?",
+          "o": [
+            "Die Hausaufgaben der Gruppe",
+            "Die Öffnungszeiten ihres Supermarkts",
+            "Die Regeln zum späteren Austritt"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wohin schickte sie ihr Formular?",
+          "o": [
+            "An ihre Vermieterin",
+            "An die Geschäftsstelle",
+            "An die Stadtbibliothek"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Ein fester Termin in der Woche",
+      "absaetze": [
+        "Jana kannte nach ihrem Umzug nach Hamburg hauptsächlich ihre Kolleginnen. Deshalb suchte sie einen Sportverein, in dem sie regelmäßig trainieren und neue Leute treffen konnte. Eine Tischtennisgruppe klang passend. Bevor sie einfach zur Halle ging, fragte sie nach einem Probetraining. Trainer Niko bestätigte den Termin und erklärte, welche *Ausrüstung* sie brauchte.",
+        "Mit sauberen Hallenschuhen kam Jana am Dienstag an. Einen Schläger erhielt sie für diesen Abend vom Trainer. Sie spielte mit einer anderen Anfängerin, die ebenfalls gerade erst angefangen hatte. Anfangs musste Jana oft nach dem Ball laufen. Bald wurden ihre Schläge genauer, und die Unsicherheit verschwand.",
+        "Nach dem Training bekam sie einen *Aufnahmeantrag*. Jana wollte wissen, welche Beiträge zu zahlen waren und ob für die Tischtennisgruppe etwas zusätzlich anfiel. Sie las die *Beitragsordnung* und verglich die Trainingszeiten mit ihrem Dienstplan. Außerdem prüfte sie die Regeln für einen späteren *Austritt*. Wenn sie einmal nicht zum Training käme, wäre ihre Mitgliedschaft dadurch nicht automatisch beendet.",
+        "Jana schickte den Antrag an die Geschäftsstelle und bewahrte eine Kopie auf. Nach der Bestätigung trug sie den Dienstagabend dauerhaft in ihren Kalender ein. Den geliehenen Schläger gab sie zurück. Beim nächsten Training wollte sie zunächst weiter an ihren *Aufschlägen* arbeiten."
+      ],
+      "woerter": [
+        {
+          "de": "die Ausrüstung",
+          "en": "equipment",
+          "tr": "ekipman",
+          "sq": "pajisjet",
+          "uk": "спорядження",
+          "ar": "المعدات",
+          "fa": "تجهیزات"
+        },
+        {
+          "de": "der Aufnahmeantrag",
+          "en": "membership application",
+          "tr": "üyelik başvurusu",
+          "sq": "kërkesa për anëtarësim",
+          "uk": "заява про вступ",
+          "ar": "طلب الانضمام",
+          "fa": "درخواست عضویت"
+        },
+        {
+          "de": "die Beitragsordnung",
+          "en": "membership fee regulations",
+          "tr": "aidat yönetmeliği",
+          "sq": "rregullorja e kuotave",
+          "uk": "положення про внески",
+          "ar": "لائحة الاشتراكات",
+          "fa": "مقررات حق عضویت"
+        },
+        {
+          "de": "der Austritt",
+          "en": "leaving a club",
+          "tr": "üyelikten ayrılma",
+          "sq": "dalja nga shoqata",
+          "uk": "вихід із клубу",
+          "ar": "الانسحاب من النادي",
+          "fa": "خروج از عضویت"
+        },
+        {
+          "de": "der Aufschlag",
+          "en": "serve",
+          "tr": "servis",
+          "sq": "shërbimi në lojë",
+          "uk": "подача",
+          "ar": "الإرسال",
+          "fa": "سرویس"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum suchte Jana einen Verein?",
+          "o": [
+            "Für einen anderen Arbeitsplatz",
+            "Für eine Wohnung",
+            "Für Sport und neue Kontakte"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was prüfte sie für die Tischtennisgruppe?",
+          "o": [
+            "Ob sie die Halle kaufen musste",
+            "Ob zusätzliche Beiträge anfielen",
+            "Ob ein Schulzeugnis nötig war"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was beendet die Mitgliedschaft nicht automatisch?",
+          "o": [
+            "Ein versäumtes Training",
+            "Ein wirksamer Austritt",
+            "Eine bestätigte Beendigung durch den Verein"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Was zur Mitgliedschaft gehört",
+      "absaetze": [
+        "Jana wollte nach ihrem Umzug nach Hamburg mehr erleben als den Weg zwischen Wohnung und Arbeitsplatz. Sie suchte eine Tischtennisgruppe und schrieb einen Verein an. Ein unangekündigter Besuch erschien ihr unpraktisch, da sie nicht wusste, ob die Gruppe noch Anfänger aufnehmen konnte. Trainer Niko lud sie zu einem vereinbarten Probetraining ein und nannte die benötigten Hallenschuhe.",
+        "Der erste Abend verlief besser als erwartet. Jana bekam einen Schläger geliehen und übte mit einer anderen Anfängerin. Niko erklärte die grundlegenden Bewegungen und ließ beide zunächst kurze Ballwechsel versuchen. Die *Atmosphäre* gefiel Jana so gut, dass sie anschließend nach einer Mitgliedschaft fragte.",
+        "Die Unterlagen enthielten neben dem Antrag auch Hinweise zur *Satzung* und zu den Beiträgen. Jana las nach, welche Kosten für ihr gewähltes Angebot galten. Ein Grundbeitrag müsse nicht automatisch jedes zusätzliche Angebot abdecken, erklärte man ihr auf Nachfrage. Entscheidend seien die Regelungen dieses Vereins. Ebenso wollte sie wissen, welche Form und welche Frist für eine spätere Kündigung *maßgeblich* wären.",
+        "Jana war an regelmäßiger Teilnahme interessiert, arbeitete aber gelegentlich abends. Dass sie an einzelnen Terminen fehlen würde, änderte nichts an ihrer Mitgliedschaft und den damit verbundenen Beiträgen. Sie wollte sich daher bewusst *festlegen*. Nach dem Vergleich mit ihrem Dienstplan schickte sie den Antrag ab und speicherte die Bestätigung. Ihre neue Trainingspartnerin fragte bereits nach dem nächsten Dienstag. Jana sagte zu, packte ihre Sportsachen und nahm sich vor, ihre bisher recht zufälligen Aufschläge durch gezielte Übungen *zuverlässiger* zu machen."
+      ],
+      "woerter": [
+        {
+          "de": "die Atmosphäre",
+          "en": "atmosphere",
+          "tr": "ortam",
+          "sq": "atmosfera",
+          "uk": "атмосфера",
+          "ar": "الأجواء",
+          "fa": "فضا"
+        },
+        {
+          "de": "die Satzung",
+          "en": "club constitution",
+          "tr": "tüzük",
+          "sq": "statuti",
+          "uk": "статут",
+          "ar": "النظام الأساسي",
+          "fa": "اساسنامه"
+        },
+        {
+          "de": "maßgeblich",
+          "en": "applicable, decisive",
+          "tr": "belirleyici",
+          "sq": "përcaktues",
+          "uk": "визначальний",
+          "ar": "حاسم",
+          "fa": "ملاک"
+        },
+        {
+          "de": "sich festlegen",
+          "en": "to commit oneself",
+          "tr": "kararını kesinleştirmek",
+          "sq": "angazhohem përfundimisht",
+          "uk": "брати на себе зобов'язання",
+          "ar": "يلتزم بقرار",
+          "fa": "متعهد شدن"
+        },
+        {
+          "de": "zuverlässig",
+          "en": "consistent, reliable",
+          "tr": "istikrarlı",
+          "sq": "i qëndrueshëm",
+          "uk": "надійний, стабільний",
+          "ar": "ثابت وموثوق",
+          "fa": "قابل اتکا"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum fragte Jana vor ihrem Besuch an?",
+          "o": [
+            "Sie kannte die Sportart nicht beim Namen.",
+            "Sie wusste nicht, ob die Gruppe Anfänger aufnehmen konnte.",
+            "Sie wollte sofort eine Trainerstelle."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welche Unterlagen las sie neben dem Antrag?",
+          "o": [
+            "Satzung und Beitragsinformationen",
+            "Die Stundenpläne aller Schulen",
+            "Die Rechnungen ihrer Trainingspartnerin"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was wollte Jana bewusst entscheiden?",
+          "o": [
+            "Ob der Verein umziehen sollte",
+            "Ob Niko einen neuen Beruf braucht",
+            "Ob sie sich zur Mitgliedschaft verpflichtet"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Mehr als ein einzelner Trainingsabend",
+      "absaetze": [
+        "Nach ihrem Umzug nach Hamburg hatte Jana zwar einen vollen Arbeitskalender, aber kaum Kontakte außerhalb des Betriebs. Eine Tischtennisgruppe sollte das ändern. Sie schrieb den Verein an, statt unangekündigt in der Halle zu erscheinen. Ob ein Probetraining möglich sei und welche Ausrüstung sie benötige, wollte sie wissen. Trainer Niko antwortete mit einem Termin und bat sie, saubere Hallenschuhe mitzubringen; einen Schläger könne er ihr für den Abend leihen.",
+        "Jana hatte befürchtet, neben erfahrenen Spielern sofort *überfordert* zu sein. Stattdessen stellte Niko sie einer anderen Anfängerin vor. Beide übten kurze Ballwechsel und mussten den Ball anfangs häufiger aufheben als schlagen. Der Trainer gab kleine Hinweise, ohne jede Bewegung zu unterbrechen. Als Jana schließlich mehrere Bälle hintereinander zurückspielte, wollte sie am liebsten gleich den nächsten Termin vereinbaren.",
+        "Vorher nahm sie jedoch die Mitgliedschaftsunterlagen mit nach Hause. Ein gelungenes Probetraining sei noch keine *Aufnahme* in den Verein, hatte Niko erklärt. Jana prüfte die für ihr Angebot vorgesehenen Beiträge, mögliche Zusatzkosten und die Austrittsregelungen. Dabei achtete sie darauf, nicht die Bedingungen eines früheren Vereins ungeprüft zu *übertragen*. Wie Beiträge erhoben werden und wann ein Austritt wirksam wird, ergibt sich aus den jeweils geltenden Unterlagen.",
+        "Mit ihrem wechselnden Dienstplan würde sie gelegentlich ein Training versäumen. Die Mitgliedschaft bestünde trotzdem fort; sie wollte deshalb keine Verpflichtung eingehen, deren Kosten sie später *unterschätzte*. Nach dem Vergleich entschied sie sich für den Beitritt und schickte den Antrag an die Geschäftsstelle. Die Bestätigung legte sie zu den anderen Unterlagen. Ihre Trainingspartnerin meldete sich am Wochenende und fragte, ob sie am Dienstag wieder zusammen üben wollten. Jana sagte zu. In ihrer Sporttasche lagen die Hallenschuhe bereits bereit; als Nächstes wollte sie ihren Aufschlag so üben, dass der Ball nicht mehr nur *zufällig* auf der richtigen Tischhälfte landete."
+      ],
+      "woerter": [
+        {
+          "de": "überfordert",
+          "en": "overwhelmed",
+          "tr": "zorlanmış",
+          "sq": "i mbingarkuar",
+          "uk": "перевантажений вимогами",
+          "ar": "مثقل بما يفوق قدرته",
+          "fa": "فراتر از توان تحت فشار"
+        },
+        {
+          "de": "die Aufnahme",
+          "en": "admission to membership",
+          "tr": "üyeliğe kabul",
+          "sq": "pranimi",
+          "uk": "прийняття до складу",
+          "ar": "القبول في العضوية",
+          "fa": "پذیرش عضویت"
+        },
+        {
+          "de": "übertragen",
+          "en": "to apply to another case",
+          "tr": "başka duruma uyarlamak",
+          "sq": "zbatoj në një rast tjetër",
+          "uk": "переносити на інший випадок",
+          "ar": "يطبّق على حالة أخرى",
+          "fa": "تعمیم دادن"
+        },
+        {
+          "de": "unterschätzen",
+          "en": "to underestimate",
+          "tr": "hafife almak",
+          "sq": "nënvlerësoj",
+          "uk": "недооцінювати",
+          "ar": "يقلّل من التقدير",
+          "fa": "دست‌کم گرفتن"
+        },
+        {
+          "de": "zufällig",
+          "en": "by chance",
+          "tr": "tesadüfen",
+          "sq": "rastësisht",
+          "uk": "випадково",
+          "ar": "مصادفةً",
+          "fa": "تصادفی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was hatte Jana vor dem Training befürchtet?",
+          "o": [
+            "Von erfahrenen Spielern überfordert zu sein",
+            "Dass die Halle keine Tische hätte",
+            "Dass sie ihre Arbeit aufgeben müsste"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was übertrug sie nicht ungeprüft?",
+          "o": [
+            "Den vereinbarten Termin in den Kalender",
+            "Die Bedingungen eines früheren Vereins",
+            "Den Namen des Trainers in ihr Telefon"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was war nach der Aufnahme als Nächstes geplant?",
+          "o": [
+            "Ein sofortiger Austritt",
+            "Ein Turnier im Ausland",
+            "Weiteres gemeinsames Training am Dienstag"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

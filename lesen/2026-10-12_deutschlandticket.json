@@ -1,0 +1,429 @@
+{
+  "id": "deutschlandticket",
+  "kurz": "Deutschlandticket",
+  "untertitel": "Bus und Bahn kosten ab Januar 2027 mehr",
+  "datum": "2026-10-12",
+  "bereich": "Unterwegs",
+  "texte": {
+    "A1": {
+      "titel": "Das Ticket wird teurer",
+      "absaetze": [
+        "Das Deutschlandticket ist eine *Fahrkarte* für Bus und Bahn. Man bezahlt jeden Monat. Dann kann man in ganz Deutschland fahren. Das Ticket gilt im Bus, in der Straßenbahn und im *Regionalzug*. Im ICE gilt es nicht.",
+        "Im Jahr 2026 kostet das Ticket 63 Euro im Monat. Ab Januar 2027 kostet es 66,80 Euro. Das sind 3,80 Euro mehr. Das Ticket ist dann *teurer*.",
+        "Viele Menschen fahren jeden Tag mit dem Bus oder mit der Bahn zur Arbeit. Sie brauchen das Ticket. Ein Tipp: Man fragt den *Chef*: „Gibt es ein Jobticket?“ Bei einem Jobticket bezahlt die Firma einen Teil. Dann ist das Ticket *billiger*."
+      ],
+      "woerter": [
+        {
+          "de": "die Fahrkarte",
+          "en": "ticket (for bus or train)",
+          "tr": "bilet",
+          "sq": "bileta",
+          "uk": "квиток",
+          "ar": "التذكرة",
+          "fa": "بلیت"
+        },
+        {
+          "de": "der Regionalzug",
+          "en": "regional train",
+          "tr": "bölgesel tren",
+          "sq": "treni rajonal",
+          "uk": "регіональний поїзд",
+          "ar": "القطار الإقليمي",
+          "fa": "قطار منطقه‌ای"
+        },
+        {
+          "de": "teuer",
+          "en": "expensive",
+          "tr": "pahalı",
+          "sq": "i shtrenjtë",
+          "uk": "дорогий",
+          "ar": "غالٍ",
+          "fa": "گران"
+        },
+        {
+          "de": "der Chef",
+          "en": "boss",
+          "tr": "patron, şef",
+          "sq": "shefi",
+          "uk": "начальник",
+          "ar": "المدير",
+          "fa": "رئیس"
+        },
+        {
+          "de": "billig",
+          "en": "cheap",
+          "tr": "ucuz",
+          "sq": "i lirë",
+          "uk": "дешевий",
+          "ar": "رخيص",
+          "fa": "ارزان"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo gilt das Deutschlandticket nicht?",
+          "o": [
+            "Im Bus",
+            "Im ICE",
+            "In der Straßenbahn"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie viel kostet das Ticket ab Januar 2027?",
+          "o": [
+            "66,80 Euro",
+            "63 Euro",
+            "3,80 Euro"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was ist ein Jobticket?",
+          "o": [
+            "Ein Ticket nur für den ICE",
+            "Ein Ticket für einen Tag",
+            "Ein Ticket, bei dem die Firma einen Teil bezahlt"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "66,80 Euro für Bus und Bahn",
+      "absaetze": [
+        "Viele Menschen in Deutschland fahren mit dem Deutschlandticket zur Arbeit. Das Ticket gilt im ganzen Land im *Nahverkehr*, also in Bussen, Straßenbahnen und Regionalzügen. In ICE und IC kann man es normalerweise nicht benutzen. Im Herbst 2026 kam die Nachricht, dass der Preis wieder *steigt*: Ab Januar 2027 kostet das Ticket 66,80 Euro im Monat. Vorher waren es 63 Euro.",
+        "Das Ticket gibt es seit Mai 2023. Am Anfang kostete es nur 49 Euro. Danach wurde es zweimal teurer. Bei dem neuen Preis hat man auch auf die *Kosten* für Personal und Energie geschaut. Trotzdem ist das Ticket beliebt: Mehr als 14 Millionen Menschen *nutzen* es.",
+        "Es gibt auch ein Jobticket. Wenn der *Arbeitgeber* mindestens ein Viertel des Preises bezahlt, bekommt man noch fünf Prozent Rabatt. Ab Januar 2027 zahlt man dann selbst höchstens 46,76 Euro. Deshalb ist es gut, wenn man in der Firma nach einem Jobticket fragt."
+      ],
+      "woerter": [
+        {
+          "de": "der Nahverkehr",
+          "en": "local public transport",
+          "tr": "yerel toplu taşıma",
+          "sq": "transporti lokal publik",
+          "uk": "місцевий громадський транспорт",
+          "ar": "النقل المحلي العام",
+          "fa": "حمل‌ونقل عمومی محلی"
+        },
+        {
+          "de": "steigen",
+          "en": "to rise, to go up",
+          "tr": "artmak, yükselmek",
+          "sq": "rritem, ngrihem",
+          "uk": "зростати",
+          "ar": "يرتفع",
+          "fa": "بالا رفتن، افزایش یافتن"
+        },
+        {
+          "de": "die Kosten",
+          "en": "costs",
+          "tr": "maliyetler, masraflar",
+          "sq": "kostot, shpenzimet",
+          "uk": "витрати",
+          "ar": "التكاليف",
+          "fa": "هزینه‌ها"
+        },
+        {
+          "de": "nutzen",
+          "en": "to use",
+          "tr": "kullanmak",
+          "sq": "përdor",
+          "uk": "користуватися",
+          "ar": "يستخدم",
+          "fa": "استفاده کردن"
+        },
+        {
+          "de": "der Arbeitgeber",
+          "en": "employer",
+          "tr": "işveren",
+          "sq": "punëdhënësi",
+          "uk": "роботодавець",
+          "ar": "صاحب العمل",
+          "fa": "کارفرما"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo gilt das Deutschlandticket?",
+          "o": [
+            "Nur in einer Stadt",
+            "In ICE und IC",
+            "Im ganzen Land im Nahverkehr"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie viel kostete das Ticket am Anfang?",
+          "o": [
+            "49 Euro",
+            "63 Euro",
+            "46,76 Euro"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wann bekommt man beim Jobticket fünf Prozent Rabatt?",
+          "o": [
+            "Wenn man jeden Tag fährt",
+            "Wenn der Arbeitgeber mindestens ein Viertel des Preises bezahlt",
+            "Wenn man seit 2023 Kunde ist"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Deutschlandticket: Was sich 2027 ändert",
+      "absaetze": [
+        "Wer täglich mit Bus und Bahn zur Arbeit fährt, muss ab Januar 2027 mehr bezahlen. Das Deutschlandticket, das bis dahin 63 Euro im Monat kostete, wird dann 66,80 Euro kosten. Das ist eine *Erhöhung* um 3,80 Euro oder rund sechs Prozent. Bekannt wurde der neue Preis Ende September 2026. Das Ticket gilt bundesweit im Nahverkehr, in der Regel aber nicht in ICE- und IC-Zügen.",
+        "Neu ist, wie der Preis berechnet wird. Er richtet sich jetzt nach einem Kostenindex, der unter anderem die Personal- und Energiekosten der Verkehrsunternehmen *berücksichtigt*. Der Preis folgt damit einem festen Verfahren. Seit das Ticket im Mai 2023 für 49 Euro eingeführt wurde, ist es schon mehrmals teurer geworden: 2025 stieg der Preis auf 58 Euro, 2026 auf 63 Euro. Trotzdem nutzen inzwischen mehr als 14 Millionen Menschen das *Angebot*.",
+        "Auch das Jobticket wird teurer. Wenn der Arbeitgeber mindestens 25 Prozent des normalen Preises als *Zuschuss* zahlt, also 16,70 Euro, geben die Verkehrsunternehmen fünf Prozent Rabatt. Die Beschäftigten zahlen dann höchstens 46,76 Euro selbst. Das Semesterticket für Studierende kostet künftig 40,08 Euro. Für *Pendler* lohnt es sich deshalb, im Betrieb nach einem Jobticket zu fragen."
+      ],
+      "woerter": [
+        {
+          "de": "die Erhöhung",
+          "en": "increase",
+          "tr": "artış, zam",
+          "sq": "rritja",
+          "uk": "підвищення",
+          "ar": "الزيادة",
+          "fa": "افزایش"
+        },
+        {
+          "de": "berücksichtigen",
+          "en": "to take into account",
+          "tr": "dikkate almak",
+          "sq": "marr parasysh",
+          "uk": "враховувати",
+          "ar": "يأخذ في الاعتبار",
+          "fa": "در نظر گرفتن"
+        },
+        {
+          "de": "das Angebot",
+          "en": "offer, service",
+          "tr": "teklif, sunulan hizmet",
+          "sq": "oferta",
+          "uk": "пропозиція",
+          "ar": "العرض",
+          "fa": "پیشنهاد، خدمت ارائه‌شده"
+        },
+        {
+          "de": "der Zuschuss",
+          "en": "subsidy, contribution",
+          "tr": "katkı payı, destek",
+          "sq": "kontributi, subvencioni",
+          "uk": "доплата, субсидія",
+          "ar": "الدعم المالي، المساهمة",
+          "fa": "کمک‌هزینه"
+        },
+        {
+          "de": "der Pendler",
+          "en": "commuter",
+          "tr": "işe gidip gelen kişi",
+          "sq": "udhëtari i përditshëm për në punë",
+          "uk": "людина, що щодня їздить на роботу",
+          "ar": "المتنقّل يوميًا إلى العمل",
+          "fa": "کسی که هر روز برای کار رفت‌وآمد می‌کند"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Um wie viel steigt der Preis im Januar 2027?",
+          "o": [
+            "Um 3,80 Euro",
+            "Um 16,70 Euro",
+            "Um 49 Euro"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wonach richtet sich der Preis jetzt?",
+          "o": [
+            "Nach der Zahl der Fahrgäste",
+            "Nach den Preisen für ICE-Tickets",
+            "Nach einem Kostenindex"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie viel zahlen Beschäftigte mit Jobticket höchstens selbst?",
+          "o": [
+            "40,08 Euro",
+            "46,76 Euro",
+            "66,80 Euro"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Ein Preis, der einem festen Verfahren folgt",
+      "absaetze": [
+        "Ab Januar 2027 kostet das Deutschlandticket 66,80 Euro im Monat und damit 3,80 Euro mehr als zuvor. Für alle, die täglich mit Bus und Bahn zur Arbeit fahren, wird der Weg damit erneut teurer. Die Erhöhung um rund 6,1 Prozent wurde Ende September 2026 bekannt gegeben. Am *Geltungsbereich* ändert sich nichts: Das Abonnement berechtigt weiterhin zu Fahrten im gesamten deutschen Nahverkehr, während Fernzüge wie ICE und IC in der Regel ausgeschlossen bleiben.",
+        "Bemerkenswert ist weniger die Höhe des *Aufschlags* als die Art, wie er zustande kam. Der Preis wird anhand eines Kostenindex ermittelt, in den unter anderem die Personal- und Energiekosten der Verkehrsunternehmen *einfließen*. Damit folgt die Preisanpassung künftig einem festen Verfahren. Seit der Einführung im Mai 2023 hat sich das Ticket Schritt für Schritt verteuert: von 49 Euro über 58 Euro im Jahr 2025 auf 63 Euro im Jahr 2026. Gegenüber dem Startpreis ergibt sich somit ein Plus von fast 18 Euro. Genutzt wird das Angebot inzwischen von mehr als 14 Millionen Menschen.",
+        "Angepasst wird auch das Jobticket. Beteiligt sich der Arbeitgeber mit mindestens 25 Prozent des regulären Preises, 2027 also mit mindestens 16,70 Euro, *gewähren* die Verkehrsunternehmen einen Nachlass von fünf Prozent. Der Preis sinkt dadurch auf 63,46 Euro, von denen die Beschäftigten höchstens 46,76 Euro selbst tragen. Für Studierende steigt der Preis des Semestertickets auf 40,08 Euro. Wer regelmäßig pendelt, sollte sich daher im Betrieb *erkundigen*, ob ein Jobticket angeboten wird."
+      ],
+      "woerter": [
+        {
+          "de": "der Geltungsbereich",
+          "en": "area of validity, scope",
+          "tr": "geçerlilik alanı",
+          "sq": "fusha e vlefshmërisë",
+          "uk": "сфера дії",
+          "ar": "نطاق الصلاحية",
+          "fa": "محدودهٔ اعتبار"
+        },
+        {
+          "de": "der Aufschlag",
+          "en": "surcharge, mark-up",
+          "tr": "zam, ek ücret",
+          "sq": "shtesa në çmim",
+          "uk": "надбавка",
+          "ar": "الزيادة على السعر",
+          "fa": "افزایش بها، اضافه‌بها"
+        },
+        {
+          "de": "einfließen (in)",
+          "en": "to feed into, to be factored in",
+          "tr": "(hesaba) dahil olmak",
+          "sq": "përfshihem (në llogaritje)",
+          "uk": "враховуватися (у)",
+          "ar": "يدخل في (الحساب)",
+          "fa": "وارد (محاسبه) شدن"
+        },
+        {
+          "de": "gewähren",
+          "en": "to grant",
+          "tr": "tanımak, vermek (indirim vb.)",
+          "sq": "jap, akordoj",
+          "uk": "надавати",
+          "ar": "يمنح",
+          "fa": "اعطا کردن"
+        },
+        {
+          "de": "sich erkundigen",
+          "en": "to enquire",
+          "tr": "bilgi almak, sormak",
+          "sq": "informohem, pyes",
+          "uk": "довідуватися",
+          "ar": "يستفسر",
+          "fa": "پرس‌وجو کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ändert sich am Geltungsbereich des Tickets?",
+          "o": [
+            "Es gilt künftig auch im ICE.",
+            "Nichts.",
+            "Es gilt nur noch in einem Bundesland."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was fließt in den Kostenindex ein?",
+          "o": [
+            "Die Zahl der verkauften Jobtickets",
+            "Der Startpreis von 49 Euro",
+            "Unter anderem die Personal- und Energiekosten der Verkehrsunternehmen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wann gewähren die Verkehrsunternehmen fünf Prozent Nachlass?",
+          "o": [
+            "Wenn der Arbeitgeber mindestens 25 Prozent des regulären Preises übernimmt",
+            "Wenn jemand studiert",
+            "Wenn man das Ticket seit Mai 2023 hat"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Vom runden Preis zur Rechenformel",
+      "absaetze": [
+        "Als das Deutschlandticket im Mai 2023 eingeführt wurde, lag sein Reiz nicht zuletzt in der Schlichtheit: 49 Euro im Monat, gültig im gesamten Nahverkehr, ohne dass man sich mit Tarifzonen und Verbundgrenzen hätte *herumschlagen* müssen. Von dieser runden Zahl hat sich das Angebot inzwischen weit entfernt. Nach 58 Euro im Jahr 2025 und 63 Euro im Jahr 2026 werden ab Januar 2027 monatlich 66,80 Euro fällig – 3,80 Euro oder rund 6,1 Prozent mehr als zuvor und fast 18 Euro mehr als zum Start. Aufs Jahr gerechnet kommen so 801,60 Euro zusammen, 45,60 Euro mehr als 2026. Bekannt gegeben wurde der neue Preis Ende September 2026.",
+        "Dass der neue Betrag so *krumm* ausfällt, ist kein Zufall. Er ergibt sich aus einem Kostenindex, der unter anderem *abbildet*, wie sich die Ausgaben der Verkehrsunternehmen für Personal und Energie entwickeln. Der Preis folge damit, so heißt es, künftig einem festen Verfahren. An der Reichweite des Tickets ändert sich dadurch nichts: Es gilt weiterhin bundesweit in Bussen und Regionalzügen, in ICE und IC hingegen in aller Regel nicht. Mehr als 14 Millionen Menschen machen inzwischen davon Gebrauch.",
+        "Im Windschatten des Hauptpreises verteuern sich auch die *Ableger*. Das Semesterticket für Studierende steigt auf 40,08 Euro. Beim Jobticket bleibt es bei der bekannten Konstruktion: Übernimmt der Arbeitgeber mindestens ein Viertel des regulären Preises – 2027 wären das 16,70 Euro –, räumen die Verkehrsunternehmen ihrerseits fünf Prozent Nachlass ein, sodass das Ticket 63,46 Euro kostet. Den Beschäftigten bleiben dann höchstens 46,76 Euro, die sie aus eigener Tasche *bestreiten* müssen. Gegenüber dem vollen Preis sparten sie damit gut 20 Euro im Monat, über zwölf Monate also rund 240 Euro."
+      ],
+      "woerter": [
+        {
+          "de": "sich herumschlagen (mit)",
+          "en": "to grapple with, to struggle with",
+          "tr": "(bir şeyle) uğraşıp durmak, boğuşmak",
+          "sq": "përleshem, mundohem (me)",
+          "uk": "морочитися (з)",
+          "ar": "يتخبّط مع، يعاني من",
+          "fa": "با چیزی سروکله زدن"
+        },
+        {
+          "de": "krumm",
+          "en": "odd, not round (of a number)",
+          "tr": "küsuratlı (sayı)",
+          "sq": "jo i rrumbullakët (numër)",
+          "uk": "некруглий (про число)",
+          "ar": "غير مدوَّر (رقم بكسور)",
+          "fa": "غیررُند (عدد)"
+        },
+        {
+          "de": "abbilden",
+          "en": "to reflect, to represent",
+          "tr": "yansıtmak",
+          "sq": "pasqyroj",
+          "uk": "відображати",
+          "ar": "يعكس، يمثّل",
+          "fa": "بازتاب دادن، نشان دادن"
+        },
+        {
+          "de": "der Ableger",
+          "en": "offshoot, spin-off",
+          "tr": "türev, yan ürün",
+          "sq": "degëzimi, varianti i prejardhur",
+          "uk": "відгалуження, похідний варіант",
+          "ar": "الفرع، النسخة المتفرّعة",
+          "fa": "شاخهٔ فرعی، نسخهٔ مشتق"
+        },
+        {
+          "de": "bestreiten",
+          "en": "to cover, to pay for (costs)",
+          "tr": "karşılamak (masrafı)",
+          "sq": "përballoj (shpenzimet)",
+          "uk": "покривати (витрати)",
+          "ar": "يتحمّل (التكاليف)",
+          "fa": "تأمین کردن (هزینه)"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Worin lag laut Text der Reiz des Tickets bei der Einführung?",
+          "o": [
+            "Nicht zuletzt in der Schlichtheit",
+            "In der Gültigkeit im ICE",
+            "Im Nachlass für Studierende"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum fällt der neue Betrag so krumm aus?",
+          "o": [
+            "Weil er auf volle Euro gerundet wurde",
+            "Weil die Arbeitgeber ein Viertel übernehmen",
+            "Weil er sich aus einem Kostenindex ergibt"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie viel spart ein Pendler mit Jobticket laut Text im Jahr ungefähr gegenüber dem vollen Preis?",
+          "o": [
+            "Rund 18 Euro",
+            "Rund 240 Euro",
+            "Rund 63 Euro"
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

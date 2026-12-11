@@ -1,0 +1,433 @@
+{
+  "id": "bahn",
+  "kurz": "Bahn",
+  "untertitel": "Wie pünktlich die Fernzüge wirklich sind",
+  "datum": "2026-11-09",
+  "bereich": "Unterwegs",
+  "texte": {
+    "A1": {
+      "titel": "Der Zug kommt zu spät",
+      "absaetze": [
+        "Viele Menschen in Deutschland fahren mit dem Zug. Die langen Strecken fährt der ICE. Er fährt schnell. Er fährt zum Beispiel von Hamburg nach München.",
+        "Aber die Züge sind oft nicht *pünktlich*. Im Oktober 2026 zählt die Bahn: Von 100 Zughalten sind rund 56 pünktlich. Die anderen Halte haben *Verspätung*. Sie kommen sechs Minuten oder mehr zu spät. Manche Züge fahren gar nicht.",
+        "Warum ist das so? Es gibt viele *Baustellen*. Dort repariert die Bahn die *Gleise*. Dann müssen die Züge langsam fahren oder warten. Für die *Fahrgäste* ist das ein Problem. Sie warten lange am Bahnhof. Sie kommen zu spät zur Arbeit oder nach Hause. Mehr Zeit beim Umsteigen hilft bei der Planung."
+      ],
+      "woerter": [
+        {
+          "de": "pünktlich",
+          "en": "on time, punctual",
+          "tr": "dakik, zamanında",
+          "sq": "i përpiktë, në kohë",
+          "uk": "вчасно, пунктуальний",
+          "ar": "في الموعد",
+          "fa": "سر وقت"
+        },
+        {
+          "de": "die Verspätung",
+          "en": "delay",
+          "tr": "gecikme, rötar",
+          "sq": "vonesa",
+          "uk": "запізнення",
+          "ar": "التأخير",
+          "fa": "تأخیر"
+        },
+        {
+          "de": "die Baustelle",
+          "en": "construction site, roadworks",
+          "tr": "şantiye, inşaat alanı",
+          "sq": "kantieri i ndërtimit",
+          "uk": "будівельний майданчик, ремонтні роботи",
+          "ar": "موقع البناء",
+          "fa": "محل ساخت‌وساز، کارگاه"
+        },
+        {
+          "de": "das Gleis",
+          "en": "track, rails",
+          "tr": "ray, hat",
+          "sq": "binarët",
+          "uk": "колія",
+          "ar": "السكة",
+          "fa": "ریل"
+        },
+        {
+          "de": "der Fahrgast",
+          "en": "passenger",
+          "tr": "yolcu",
+          "sq": "udhëtari",
+          "uk": "пасажир",
+          "ar": "الراكب",
+          "fa": "مسافر"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie viele von 100 Zughalten sind im Oktober 2026 ungefähr pünktlich?",
+          "o": [
+            "56",
+            "90",
+            "6"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum müssen die Züge langsam fahren oder warten?",
+          "o": [
+            "Es gibt zu wenige Fahrgäste.",
+            "Es gibt viele Baustellen.",
+            "Die Züge sind zu alt."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was hilft laut Text bei der Planung?",
+          "o": [
+            "Immer mit dem Fahrrad fahren",
+            "Zu Hause bleiben",
+            "Mehr Zeit beim Umsteigen"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Sechs Minuten sind zu spät",
+      "absaetze": [
+        "Die Deutsche Bahn hat ein Problem mit der Pünktlichkeit. Im Oktober 2026 waren im *Fernverkehr*, also bei den ICE- und IC-Zügen, nur 56,2 Prozent der Halte pünktlich. Das war ein bisschen besser als im September, aber immer noch wenig.",
+        "Wichtig ist, wie die Bahn zählt. Ein Zug ist für sie erst dann verspätet, wenn er sechs Minuten oder mehr zu spät kommt. Züge, die *ausfielen*, zählte die Bahn in dieser Zahl nicht mit.",
+        "Die Bahn wollte im Jahr 2026 mindestens 60 Prozent *erreichen*. Im Oktober hat das nicht geklappt. Die Bahn sagte, dass es zu viele Baustellen gab. Außerdem waren oft technische *Anlagen* kaputt, zum Beispiel Signale.",
+        "Für Menschen, die jeden Tag mit dem Zug zur Arbeit fahren, ist das ärgerlich. Wenn der erste Zug zu spät kommt, ist der *Anschluss* oft schon weg. Deshalb ist es besser, wenn man beim Umsteigen etwas mehr Zeit einplant."
+      ],
+      "woerter": [
+        {
+          "de": "der Fernverkehr",
+          "en": "long-distance traffic",
+          "tr": "uzun mesafe ulaşımı",
+          "sq": "trafiku në distanca të gjata",
+          "uk": "далеке сполучення",
+          "ar": "النقل لمسافات طويلة",
+          "fa": "حمل‌ونقل راه دور"
+        },
+        {
+          "de": "ausfallen",
+          "en": "to be cancelled",
+          "tr": "iptal olmak",
+          "sq": "anulohet",
+          "uk": "скасовуватися",
+          "ar": "يُلغى",
+          "fa": "لغو شدن"
+        },
+        {
+          "de": "erreichen",
+          "en": "to reach, to achieve",
+          "tr": "ulaşmak",
+          "sq": "arrij",
+          "uk": "досягати",
+          "ar": "يبلغ، يحقّق",
+          "fa": "رسیدن به، دست یافتن"
+        },
+        {
+          "de": "die Anlage",
+          "en": "(technical) installation, equipment",
+          "tr": "tesis, teknik donanım",
+          "sq": "impianti, pajisja teknike",
+          "uk": "(технічна) установка, обладнання",
+          "ar": "المنشأة، التجهيزات التقنية",
+          "fa": "تأسیسات، تجهیزات فنی"
+        },
+        {
+          "de": "der Anschluss",
+          "en": "connection (connecting train)",
+          "tr": "aktarma treni, bağlantı",
+          "sq": "lidhja (treni lidhës)",
+          "uk": "пересадка, стикувальний потяг",
+          "ar": "قطار الربط، المواصلة",
+          "fa": "قطار اتصالی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Ab wann ist ein Zug für die Bahn verspätet?",
+          "o": [
+            "Ab einer Minute",
+            "Ab fünfzehn Minuten",
+            "Ab sechs Minuten"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie viel Prozent wollte die Bahn 2026 mindestens erreichen?",
+          "o": [
+            "60 Prozent",
+            "56,2 Prozent",
+            "100 Prozent"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was sollte man beim Umsteigen tun?",
+          "o": [
+            "Ein teureres Ticket kaufen",
+            "Etwas mehr Zeit einplanen",
+            "Immer den letzten Zug nehmen"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Zwei Zahlen für dieselbe Verspätung",
+      "absaetze": [
+        "Wer in Deutschland oft mit dem Zug reist, kennt die Durchsage: „Dieser Zug hat heute leider Verspätung.“ Wie häufig das passiert, zeigt eine Zahl, die die Deutsche Bahn jeden Monat veröffentlicht. Im Oktober 2026 lag die Pünktlichkeitsquote im Fernverkehr bei 56,2 Prozent. Das waren knapp vier *Prozentpunkte* mehr als im September.",
+        "Allerdings muss man wissen, wie diese *Quote* berechnet wird. Gemessen werden die Halte der Fernzüge, und ein Zug gilt erst als verspätet, wenn er mindestens sechs Minuten zu spät ankommt. Züge, die ganz ausfallen, werden gar nicht mitgezählt.",
+        "Daneben gibt es einen zweiten Wert, der die Sicht der Fahrgäste zeigt: die Reisendenpünktlichkeit. Sie lag bei 62,3 Prozent. Hier ist man pünktlich, wenn man sein Ziel mit weniger als 15 Minuten Verspätung erreicht, und Ausfälle werden *berücksichtigt*. Weil die Regeln verschieden sind, kann man die beiden Zahlen nicht direkt miteinander vergleichen.",
+        "Die Bahn wollte 2026 mindestens 60 Prozent schaffen. Der Oktoberwert lag darunter, das Ziel wurde in diesem Monat also *verfehlt*. Als Gründe nannte sie viele Baustellen an wichtigen Strecken und Störungen an den Anlagen. Für *Pendler*, die einen Anschluss erreichen müssen, bleibt deshalb nur ein Rat: lieber etwas mehr Zeit einplanen."
+      ],
+      "woerter": [
+        {
+          "de": "der Prozentpunkt",
+          "en": "percentage point",
+          "tr": "yüzde puanı",
+          "sq": "pika e përqindjes",
+          "uk": "відсотковий пункт",
+          "ar": "النقطة المئوية",
+          "fa": "واحد درصد"
+        },
+        {
+          "de": "die Quote",
+          "en": "rate, proportion",
+          "tr": "oran",
+          "sq": "kuota, përqindja",
+          "uk": "частка, показник",
+          "ar": "النسبة",
+          "fa": "نرخ، سهم"
+        },
+        {
+          "de": "berücksichtigen",
+          "en": "to take into account",
+          "tr": "dikkate almak",
+          "sq": "marr parasysh",
+          "uk": "враховувати",
+          "ar": "يأخذ في الاعتبار",
+          "fa": "در نظر گرفتن"
+        },
+        {
+          "de": "verfehlen",
+          "en": "to miss (a target)",
+          "tr": "(hedefi) tutturamamak",
+          "sq": "nuk arrij (objektivin)",
+          "uk": "не досягти (мети)",
+          "ar": "يخفق في بلوغ (الهدف)",
+          "fa": "نرسیدن به (هدف)"
+        },
+        {
+          "de": "der Pendler",
+          "en": "commuter",
+          "tr": "işe gidip gelen kişi",
+          "sq": "udhëtari i përditshëm për në punë",
+          "uk": "людина, що щодня їздить на роботу",
+          "ar": "المتنقّل يوميًّا إلى العمل",
+          "fa": "مسافر روزانهٔ محل کار"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was wird bei der Pünktlichkeitsquote nicht mitgezählt?",
+          "o": [
+            "Züge mit weniger als sechs Minuten Verspätung",
+            "Züge, die ganz ausfallen",
+            "Züge im Oktober"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wann gilt man bei der Reisendenpünktlichkeit als pünktlich?",
+          "o": [
+            "Bei weniger als sechs Minuten Verspätung",
+            "Nur ganz ohne Verspätung",
+            "Bei weniger als 15 Minuten Verspätung am Ziel"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Welche Gründe nannte die Bahn?",
+          "o": [
+            "Baustellen und Störungen an den Anlagen",
+            "Schlechtes Wetter und zu wenig Personal",
+            "Zu viele Fahrgäste in den Zügen"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Was die Pünktlichkeitsquote misst – und was nicht",
+      "absaetze": [
+        "Die Pünktlichkeit der Deutschen Bahn gehört zu den Themen, über die in Deutschland zuverlässig geklagt wird. Im Oktober 2026 wurde im Fernverkehr eine Quote von 56,2 Prozent gemessen, knapp vier Prozentpunkte mehr als im Vormonat. Trotz dieser *Entspannung* blieb ein Abstand zum Ziel, denn die für das Gesamtjahr angestrebte Marke von mindestens 60 Prozent wurde in diesem Monat nicht erreicht.",
+        "Aufschlussreich ist ein Blick auf die Messmethode. Erfasst werden die Halte der Fernzüge; als verspätet gilt ein Zug erst ab einer *Abweichung* von sechs Minuten, sodass eine Ankunft fünf Minuten nach Plan noch als pünktlich gezählt wird. Ausgefallene Verbindungen fließen in diese Statistik überhaupt nicht ein.",
+        "Dem steht die sogenannte Reisendenpünktlichkeit gegenüber, die im Oktober 62,3 Prozent betrug und ebenfalls um knapp vier Punkte zulegte. Sie wird aus der Perspektive der Fahrgäste ermittelt: Pünktlich ist, wer höchstens 14 Minuten und 59 Sekunden nach der geplanten Zeit am Ziel eintrifft, wobei Zugausfälle *einbezogen* werden. Da beiden Kennzahlen unterschiedliche Regeln zugrunde liegen, lässt sich aus dem höheren Wert nicht ableiten, dass mehr Züge pünktlich gewesen wären.",
+        "Als Ursachen wurden vom Konzern vor allem die zahlreichen Baustellen an *Knotenpunkten* und auf wichtigen Strecken sowie Störungen an den Anlagen genannt, die den Betrieb immer wieder *beeinträchtigen*. Ob das Jahresziel erreicht wird, stand im November noch nicht fest. Pendlerinnen und Pendlern, die auf Anschlüsse angewiesen sind, wird bis dahin geraten, einen zeitlichen Puffer einzuplanen."
+      ],
+      "woerter": [
+        {
+          "de": "die Entspannung",
+          "en": "easing (of a situation)",
+          "tr": "rahatlama, durumun yumuşaması",
+          "sq": "qetësimi, lehtësimi i situatës",
+          "uk": "послаблення напруги, поліпшення ситуації",
+          "ar": "الانفراج",
+          "fa": "بهبود اوضاع، کاهش تنش"
+        },
+        {
+          "de": "die Abweichung",
+          "en": "deviation",
+          "tr": "sapma",
+          "sq": "shmangia",
+          "uk": "відхилення",
+          "ar": "الانحراف",
+          "fa": "انحراف، اختلاف"
+        },
+        {
+          "de": "einbeziehen",
+          "en": "to include",
+          "tr": "dâhil etmek",
+          "sq": "përfshij",
+          "uk": "включати, враховувати",
+          "ar": "يُدرج، يشمل",
+          "fa": "شامل کردن، به حساب آوردن"
+        },
+        {
+          "de": "der Knotenpunkt",
+          "en": "hub, junction",
+          "tr": "kavşak noktası, aktarma merkezi",
+          "sq": "nyja (hekurudhore)",
+          "uk": "вузол",
+          "ar": "نقطة التقاطع، المحور",
+          "fa": "گره (ارتباطی)، تقاطع اصلی"
+        },
+        {
+          "de": "beeinträchtigen",
+          "en": "to disrupt, to impair",
+          "tr": "aksatmak, olumsuz etkilemek",
+          "sq": "pengoj, cenoj",
+          "uk": "порушувати, погіршувати",
+          "ar": "يعرقل، يؤثر سلبًا في",
+          "fa": "مختل کردن، آسیب رساندن به"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum blieb im Oktober ein Abstand zum Ziel?",
+          "o": [
+            "Weil die Quote gegenüber dem Vormonat gesunken ist",
+            "Weil keine Zahlen veröffentlicht wurden",
+            "Weil die Marke von 60 Prozent im Oktober nicht erreicht wurde"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Worin unterscheidet sich die Reisendenpünktlichkeit von der Pünktlichkeitsquote?",
+          "o": [
+            "Sie bezieht Zugausfälle ein und hat eine andere Zeitgrenze.",
+            "Sie misst nur den Nahverkehr.",
+            "Sie wird nur einmal im Jahr berechnet."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was stand im November 2026 noch nicht fest?",
+          "o": [
+            "Wie hoch die Quote im Oktober war",
+            "Ob das Jahresziel erreicht wird",
+            "Welche Ursachen die Bahn nennt"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Äpfel, Birnen und Fernzüge",
+      "absaetze": [
+        "Wer Pünktlichkeitsmeldungen der Deutschen Bahn verstehen will, muss zwei Kennzahlen *unterscheiden*, die leicht verwechselt werden. Für Oktober 2026 meldete der Konzern im Fernverkehr eine Pünktlichkeitsquote von 56,2 Prozent. Gezählt wurden dabei die Halte der Fernzüge, nicht die Reisenden. Gegenüber September hatte sich der Wert um knapp vier Prozentpunkte verbessert – eine Angabe, die nicht mit vier Prozent zu verwechseln ist: Steigt ein Anteil von 50 auf 54 Prozent, so sind das vier Prozentpunkte, relativ betrachtet aber acht Prozent.",
+        "Für diese Quote gilt ein Halt erst ab sechs Minuten Verspätung als verspätet; ein Zug, der fünf Minuten nach Plan einfährt, geht also als pünktlich in die Statistik ein. Ausgefallene Züge bleiben bei der Berechnung gänzlich *außen vor*. Wer am Bahnsteig vergeblich auf eine gestrichene Verbindung wartet, taucht in dieser Zahl folglich gar nicht auf.",
+        "Eine andere Perspektive bietet die Reisendenpünktlichkeit. Sie habe im Oktober bei 62,3 Prozent gelegen, teilte die Bahn mit, und sei ebenfalls um knapp vier Prozentpunkte gestiegen. Hier liegt die *Toleranzgrenze* bei 14 Minuten und 59 Sekunden Verspätung am Ziel; dafür werden Ausfälle mitgerechnet. Dass dieser Wert höher liegt, lässt somit nicht den Schluss zu, es seien mehr Züge pünktlich gewesen: Wer beide Quoten nebeneinanderstellt, vergleicht Äpfel mit Birnen.",
+        "Die für das Gesamtjahr angestrebte Marke von mindestens 60 Prozent wurde mit dem Oktoberwert der Zughalte nicht erreicht. Ob das Jahresziel dennoch zu schaffen sei, stand bei Veröffentlichung der Zahlen noch nicht fest. Als Ursachen nannte die Bahn zahlreiche Baustellen an Knotenpunkten und auf wichtigen Strecken sowie Störungen an den Anlagen. Gemeint sind damit etwa Weichen, Signale und Stellwerke, die vielerorts als veraltet und entsprechend *störanfällig* gelten. Pendlern, die auf einen Anschluss angewiesen sind, wurde geraten, beim Umsteigen zusätzliche Zeit *einzuplanen*."
+      ],
+      "woerter": [
+        {
+          "de": "unterscheiden",
+          "en": "to distinguish",
+          "tr": "ayırt etmek",
+          "sq": "dalloj",
+          "uk": "розрізняти",
+          "ar": "يميّز",
+          "fa": "تمایز قائل شدن"
+        },
+        {
+          "de": "außen vor bleiben",
+          "en": "to be left out",
+          "tr": "dışarıda kalmak, hesaba katılmamak",
+          "sq": "mbetet jashtë, nuk llogaritet",
+          "uk": "залишатися поза увагою",
+          "ar": "يبقى خارج الحساب",
+          "fa": "کنار گذاشته شدن، به حساب نیامدن"
+        },
+        {
+          "de": "die Toleranzgrenze",
+          "en": "tolerance threshold",
+          "tr": "tolerans sınırı",
+          "sq": "kufiri i tolerancës",
+          "uk": "межа допустимого відхилення",
+          "ar": "حد السماح",
+          "fa": "حد رواداری"
+        },
+        {
+          "de": "störanfällig",
+          "en": "prone to faults",
+          "tr": "arızaya yatkın",
+          "sq": "i prirur për defekte",
+          "uk": "схильний до несправностей",
+          "ar": "كثير الأعطال",
+          "fa": "مستعد خرابی، آسیب‌پذیر"
+        },
+        {
+          "de": "einplanen",
+          "en": "to allow for, to schedule",
+          "tr": "planına dahil etmek",
+          "sq": "planifikoj, parashikoj kohë",
+          "uk": "передбачати в плані",
+          "ar": "يخصّص في الخطة",
+          "fa": "در برنامه منظور کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was bleibt bei der Quote der Zughalte außen vor?",
+          "o": [
+            "Halte im Oktober",
+            "Ausgefallene Züge",
+            "Alle Fernzüge"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was folgt aus dem höheren Wert der Reisendenpünktlichkeit?",
+          "o": [
+            "Dass mehr Züge pünktlich waren",
+            "Dass es keine Ausfälle gab",
+            "Ohne Berücksichtigung der Messregeln ist kein direkter Vergleich möglich."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was war zum Zeitpunkt der Meldung noch offen?",
+          "o": [
+            "Ob das Jahresziel erreicht würde",
+            "Ob Baustellen erwähnt wurden",
+            "Wie hoch die Oktoberquote war"
+          ],
+          "c": 0
+        }
+      ]
+    }
+  }
+}

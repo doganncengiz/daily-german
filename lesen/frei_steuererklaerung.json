@@ -1,0 +1,430 @@
+{
+  "id": "steuererklaerung",
+  "kurz": "Steuererklärung",
+  "untertitel": "Nora ordnet ihre Unterlagen für die erste Erklärung",
+  "bereich": "Ämter und Papiere",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Nora sammelt ihre Papiere",
+      "absaetze": [
+        "Nora arbeitet in einem Büro. Sie macht zum ersten Mal eine *Steuererklärung*. Dafür benutzt sie Mein ELSTER im Internet. Ihr Konto ist schon bereit. Auf dem Tisch liegen ihre *Unterlagen*. Nora nimmt auch den Kalender vom letzten Jahr dazu.",
+        "Sie prüft die Angaben zu ihrem Lohn. Dann zählt sie ihre Arbeitstage im Betrieb. Eine *Zahl* ist falsch. Nora verbessert sie. Sie fährt nicht an jedem Tag ins Büro. Manchmal arbeitet sie zu Hause. Zum Schluss prüft sie alles noch einmal und sendet die Erklärung. Die *Belege* bleiben in ihrem Ordner. Das Finanzamt kann später danach fragen. Nora speichert auch die Bestätigung. Jetzt wartet sie auf den *Bescheid*."
+      ],
+      "fragen": [
+        {
+          "q": "Womit erstellt Nora ihre Erklärung?",
+          "o": [
+            "Mit Mein ELSTER.",
+            "Mit einer von der Kollegin ausgefüllten Papiererklärung.",
+            "Nur mit ihrer Banking-App."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche Zahl muss Nora korrigieren?",
+          "o": [
+            "Die Höhe ihres Jahreslohns.",
+            "Die Zahl ihrer Arbeitstage im Betrieb.",
+            "Die Ziffern ihrer Bankverbindung."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was macht Nora mit ihren Belegen?",
+          "o": [
+            "Sie schickt alle Originale ungefragt ab.",
+            "Sie entsorgt sie nach der Übermittlung.",
+            "Sie bewahrt sie für Rückfragen auf."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Steuererklärung",
+          "en": "tax return",
+          "tr": "vergi beyannamesi",
+          "sq": "deklaratë tatimore",
+          "uk": "податкова декларація",
+          "ar": "إقرار ضريبي",
+          "fa": "اظهارنامه مالیاتی"
+        },
+        {
+          "de": "die Unterlage",
+          "en": "document",
+          "tr": "belge",
+          "sq": "dokument",
+          "uk": "документ",
+          "ar": "مستند",
+          "fa": "مدرک"
+        },
+        {
+          "de": "die Zahl",
+          "en": "number",
+          "tr": "sayı, rakam",
+          "sq": "numër",
+          "uk": "число",
+          "ar": "رقم، عدد",
+          "fa": "عدد، رقم"
+        },
+        {
+          "de": "der Beleg",
+          "en": "receipt, proof",
+          "tr": "makbuz, belge",
+          "sq": "faturë, dëshmi",
+          "uk": "квитанція, підтвердження",
+          "ar": "إيصال، مستند",
+          "fa": "رسید، مدرک"
+        },
+        {
+          "de": "der Bescheid",
+          "en": "official notice, decision",
+          "tr": "resmi karar yazısı",
+          "sq": "vendim zyrtar, njoftim",
+          "uk": "офіційне рішення",
+          "ar": "قرار رسمي، إشعار",
+          "fa": "ابلاغیه، حکم اداری"
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Der Kalender hilft beim Prüfen",
+      "absaetze": [
+        "Nora wollte ihre erste Steuererklärung machen. Sie arbeitete in einem Büro und hatte ihr Konto bei Mein ELSTER bereits eingerichtet. Am Samstag legte sie die Unterlagen auf den Küchentisch. Dazu gehörte die Bescheinigung ihres Arbeitgebers über den *Lohn* und die gezahlte Lohnsteuer.",
+        "Einige Daten konnte Nora im Portal abrufen. Trotzdem prüfte sie jede *Angabe*. Für die Wege zur Arbeit nahm sie ihren Kalender. Dabei bemerkte sie einen Fehler: Sie hatte zu viele Tage im Betrieb gezählt, weil sie an manchen Tagen zu Hause gearbeitet hatte. Nora korrigierte die Zahl.",
+        "Danach kontrollierte sie ihre Adresse und die *Bankverbindung*. Sie sendete die Erklärung und speicherte die *Bestätigung*. Ihre Belege behielt sie im Ordner, falls das Finanzamt später Fragen hatte. Eine angezeigte Berechnung war noch keine endgültige Entscheidung. Nora wartete auf die *Nachricht* des Finanzamts. Den Ordner stellte sie neben ihren Computer."
+      ],
+      "fragen": [
+        {
+          "q": "Welche Unterlage ihres Arbeitgebers legt Nora auf den Tisch?",
+          "o": [
+            "Die Bestätigung über Urlaub und geplante Arbeitszeit.",
+            "Die Bescheinigung über Lohn und gezahlte Lohnsteuer.",
+            "Die Rechnung über Computer und Internet zu Hause."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was kontrolliert Nora nach der Korrektur der Tage?",
+          "o": [
+            "Die Adresse und den Kalender ihrer Kollegin.",
+            "Die Bankverbindung und die Rechnung des Arbeitgebers.",
+            "Ihre Adresse und ihre Bankverbindung."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum wartet Nora trotz der Berechnung im Programm noch auf das Finanzamt?",
+          "o": [
+            "Die Berechnung ist noch keine endgültige Entscheidung.",
+            "Die Berechnung zeigt noch keine Daten zum letzten Jahr.",
+            "Die Berechnung ersetzt schon die Nachricht des Finanzamts."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "der Lohn",
+          "en": "wage, pay",
+          "tr": "ücret, maaş",
+          "sq": "pagë",
+          "uk": "зарплата",
+          "ar": "أجر",
+          "fa": "دستمزد"
+        },
+        {
+          "de": "die Angabe",
+          "en": "piece of information, detail",
+          "tr": "bilgi",
+          "sq": "e dhënë, informacion",
+          "uk": "відомості, дані",
+          "ar": "معلومة، بيان",
+          "fa": "اطلاعات، مشخصات"
+        },
+        {
+          "de": "die Bankverbindung",
+          "en": "bank details",
+          "tr": "banka bilgileri",
+          "sq": "të dhënat bankare",
+          "uk": "банківські реквізити",
+          "ar": "بيانات الحساب المصرفي",
+          "fa": "مشخصات حساب بانکی"
+        },
+        {
+          "de": "die Bestätigung",
+          "en": "confirmation",
+          "tr": "onay, teyit",
+          "sq": "konfirmim, vërtetim",
+          "uk": "підтвердження",
+          "ar": "تأكيد",
+          "fa": "تأییدیه"
+        },
+        {
+          "de": "die Nachricht",
+          "en": "message",
+          "tr": "mesaj",
+          "sq": "mesazh",
+          "uk": "повідомлення",
+          "ar": "رسالة",
+          "fa": "پیام"
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Nicht jede Zahl steht schon richtig da",
+      "absaetze": [
+        "Nora bereitete ihre erste Steuererklärung vor. Ihr Zugang zu Mein ELSTER war bereits eingerichtet, und sie hatte dem Abruf vorhandener Bescheinigungen zugestimmt. Am Samstag legte sie ihren Kalender und die *Lohnsteuerbescheinigung* auf den Küchentisch. Mit einer Tasse Tee begann sie, die Angaben für das abgeschlossene Jahr durchzugehen.",
+        "Ein Teil der Daten war elektronisch verfügbar. Nora wusste aber, dass sie auch übernommene Informationen prüfen musste. Beim Eintragen ihrer *Fahrtkosten* bemerkte sie eine Unstimmigkeit. Sie hatte zunächst alle Arbeitstage als Tage im Betrieb gezählt. Ihr Kalender zeigte jedoch mehrere Tage im Homeoffice. Sie zählte noch einmal und nahm die *Korrektur* vor. Urlaubstage ließ sie bei den Fahrten ebenfalls nicht mitlaufen. Neben jede geprüfte Angabe setzte sie auf ihrem Notizzettel einen kleinen Haken.",
+        "Als alles vollständig war, kontrollierte Nora die Bankverbindung und sendete die Erklärung. Sie speicherte das Protokoll und bewahrte ihre Belege geordnet auf. Grundsätzlich müssen diese nicht ungefragt mitgeschickt werden; ausdrückliche Hinweise oder eine spätere *Anforderung* des Finanzamts beachtet sie dennoch. Die vorläufige Berechnung im Programm war nicht mit der endgültigen Entscheidung gleichzusetzen. Nora wartete auf den Steuerbescheid und legte sich für mögliche *Rückfragen* eine digitale Kopie ihrer Erklärung an."
+      ],
+      "fragen": [
+        {
+          "q": "Was hat Nora vor dem Abruf vorhandener Bescheinigungen getan?",
+          "o": [
+            "Sie hat die Erklärung versandt und auf den Bescheid gewartet.",
+            "Sie hat alle Belege eingereicht und die Bankverbindung gelöscht.",
+            "Sie hat den Zugang eingerichtet und dem Abruf zugestimmt."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Welche Tage lässt Nora außer Homeoffice-Tagen bei den Fahrten weg?",
+          "o": [
+            "Urlaubstage, an denen sie nicht zum Betrieb gefahren ist.",
+            "Arbeitstage, an denen sie im Betrieb Tee getrunken hat.",
+            "Tage, an denen sie nach der Arbeit Unterlagen geprüft hat."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wann muss Nora trotz der üblichen Aufbewahrung Belege einreichen?",
+          "o": [
+            "Wenn sie neben einer geprüften Angabe einen Haken setzt.",
+            "Wenn ausdrückliche Hinweise oder Anforderungen dies verlangen.",
+            "Wenn sie eine digitale Kopie ihrer Erklärung für sich speichert."
+          ],
+          "c": 1
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Lohnsteuerbescheinigung",
+          "en": "annual wage tax statement",
+          "tr": "yıllık ücret vergisi belgesi",
+          "sq": "vërtetim vjetor i tatimit mbi pagë",
+          "uk": "довідка про податок із зарплати",
+          "ar": "شهادة ضريبة الأجور السنوية",
+          "fa": "گواهی سالانه‌ی مالیات حقوق"
+        },
+        {
+          "de": "die Fahrtkosten (Pl.)",
+          "en": "travel costs",
+          "tr": "yol masrafları",
+          "sq": "shpenzime udhëtimi",
+          "uk": "витрати на проїзд",
+          "ar": "تكاليف التنقل",
+          "fa": "هزینه رفت‌وآمد"
+        },
+        {
+          "de": "die Korrektur",
+          "en": "correction",
+          "tr": "düzeltme",
+          "sq": "korrigjim",
+          "uk": "виправлення",
+          "ar": "تصحيح",
+          "fa": "اصلاح"
+        },
+        {
+          "de": "die Anforderung",
+          "en": "request for documents",
+          "tr": "belge talebi",
+          "sq": "kërkesë për dokumente",
+          "uk": "вимога надати документи",
+          "ar": "طلب مستندات",
+          "fa": "درخواست مدارک"
+        },
+        {
+          "de": "die Rückfrage",
+          "en": "follow-up question",
+          "tr": "ek soru",
+          "sq": "pyetje sqaruese",
+          "uk": "уточнювальне запитання",
+          "ar": "سؤال استيضاحي",
+          "fa": "پرسش تکمیلی"
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Der Unterschied zwischen Übernehmen und Prüfen",
+      "absaetze": [
+        "Nora hatte sich einen Samstagvormittag für ihre erste Steuererklärung freigehalten. Den Zugang zu Mein ELSTER hatte sie zuvor eingerichtet und dem Abruf der elektronisch vorliegenden Bescheinigungen zugestimmt. Nun lagen der Jahreskalender und die Lohnsteuerbescheinigung ihres Arbeitgebers neben dem Computer. Sie wollte die Erklärung für das abgeschlossene Jahr ohne Unterbrechung bearbeiten.",
+        "Durch die *Datenübernahme* musste Nora nicht jede Zahl selbst eintippen. Die Verantwortung für richtige und vollständige Angaben blieb jedoch bei ihr. Beim Vergleich mit ihrem Kalender fiel ihr auf, dass sie für die Fahrten zum Betrieb zu viele Tage angesetzt hatte. Homeoffice und Urlaub waren in ihrer ersten Aufstellung noch nicht abgezogen worden. Sie korrigierte die Liste, statt nur die Warnhinweise des Programms abzuarbeiten. Eine technisch mögliche Eingabe konnte schließlich trotzdem auf einer falschen *Berechnungsgrundlage* beruhen.",
+        "Vor dem Senden kontrollierte Nora Adresse, Bankverbindung und ausgewähltes Steuerjahr. Das *Übermittlungsprotokoll* speicherte sie in einem eigenen Ordner. Belege müssen grundsätzlich für Rückfragen aufbewahrt und nicht automatisch vollständig eingereicht werden; besondere Hinweise in Formularen oder spätere Anforderungen gelten trotzdem. Nora sortierte deshalb ihre Nachweise nach den Angaben, auf die sie sich bezogen.",
+        "Die Software zeigte ihr eine *unverbindliche* Berechnung. Nora behandelte diese nicht als Zahlungszusage, sondern wartete auf den Bescheid des Finanzamts. Wenn dieser eintraf, wollte sie die Werte mit ihrer abgegebenen Erklärung vergleichen. Ihren Kalender legte sie wieder ins Regal, die digital gespeicherten Dateien benannte sie nach dem betreffenden Jahr. Für die spätere *Zuordnung* musste sie so nicht erneut alle Dokumente öffnen."
+      ],
+      "fragen": [
+        {
+          "q": "Warum reicht Nora das Abarbeiten der Programmwarnungen nicht aus?",
+          "o": [
+            "Eine technisch mögliche Eingabe kann sachlich auf einer falschen Grundlage beruhen.",
+            "Eine technisch mögliche Eingabe wird grundsätzlich ohne Kalenderprüfung abgelehnt.",
+            "Eine technisch mögliche Eingabe verhindert automatisch die Übermittlung der Erklärung."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was verändert die automatische Datenübernahme für Nora?",
+          "o": [
+            "Sie spart Tipparbeit und überträgt damit die Verantwortung für alle Angaben auf das Portal.",
+            "Sie spart Tipparbeit, bleibt aber für vollständige und richtige Angaben verantwortlich.",
+            "Sie spart Tipparbeit, muss dafür aber sämtliche Belege ungefragt vollständig einreichen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum benennt Nora die gespeicherten Dateien nach dem betreffenden Jahr?",
+          "o": [
+            "Sie kann sie später bearbeiten, ohne das ausgewählte Steuerjahr prüfen zu müssen.",
+            "Sie kann sie später versenden, ohne auf besondere Formularhinweise achten zu müssen.",
+            "Sie kann sie später zuordnen, ohne jedes Dokument erneut öffnen zu müssen."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Datenübernahme",
+          "en": "importing existing data",
+          "tr": "mevcut verilerin aktarılması",
+          "sq": "marrje e të dhënave ekzistuese",
+          "uk": "імпорт наявних даних",
+          "ar": "نقل البيانات الموجودة",
+          "fa": "انتقال داده‌های موجود"
+        },
+        {
+          "de": "die Berechnungsgrundlage",
+          "en": "basis of calculation",
+          "tr": "hesaplama temeli",
+          "sq": "bazë për llogaritje",
+          "uk": "основа розрахунку",
+          "ar": "أساس الحساب",
+          "fa": "مبنای محاسبه"
+        },
+        {
+          "de": "das Übermittlungsprotokoll",
+          "en": "record confirming electronic submission",
+          "tr": "elektronik gönderim kaydı",
+          "sq": "vërtetim i dërgimit elektronik",
+          "uk": "протокол електронного подання",
+          "ar": "سجل تأكيد الإرسال الإلكتروني",
+          "fa": "گزارش تأیید ارسال الکترونیکی"
+        },
+        {
+          "de": "unverbindlich",
+          "en": "non-binding",
+          "tr": "bağlayıcı olmayan",
+          "sq": "jo detyrues",
+          "uk": "необов’язковий до виконання",
+          "ar": "غير ملزم",
+          "fa": "غیرالزام‌آور"
+        },
+        {
+          "de": "die Zuordnung",
+          "en": "assignment, allocation",
+          "tr": "atama, eşleştirme",
+          "sq": "caktim, lidhje",
+          "uk": "розподіл, віднесення",
+          "ar": "تخصيص، تصنيف",
+          "fa": "تخصیص، تطبیق"
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Eine übernommene Zahl bleibt prüfbar",
+      "absaetze": [
+        "Noras erste Steuererklärung begann mit einer unscheinbaren Vorbereitung: Sie legte ihren Jahreskalender neben den Computer. Der Zugang zu Mein ELSTER war bereits eingerichtet, die Zustimmung zum Abruf elektronischer Bescheinigungen erteilt. Nun konnte sie Angaben zum abgeschlossenen Jahr zusammenstellen. Die Bescheinigung ihres Arbeitgebers hielt sie zum Vergleich bereit; die bloße Verfügbarkeit der Daten ersetzte für sie keine *Plausibilitätsprüfung*.",
+        "Beim Aufstellen der Fahrten zum Betrieb bemerkte Nora, dass ihre erste Liste zu großzügig ausgefallen war. Sie hatte sämtliche Arbeitstage übernommen, obwohl im Kalender auch Homeoffice vermerkt war. Urlaubstage mussten ebenfalls von den tatsächlich zurückgelegten Wegen getrennt werden. Würde sie die ursprüngliche Zahl unverändert eintragen, stimmte die Erklärung nicht mit ihren Aufzeichnungen überein. Nora ging die Monate einzeln durch, korrigierte die Summe und notierte daneben, wie sie zu dem Ergebnis gekommen war. Die *Nachvollziehbarkeit* ihrer Rechnung war ihr wichtiger als eine möglichst schnelle Fertigstellung.",
+        "Anschließend kontrollierte sie das ausgewählte Jahr, ihre Adresse und die Bankverbindung. Die Erklärung müsse auch nach einer automatischen Datenübernahme auf Vollständigkeit geprüft werden, hatte sie in den Hinweisen des Portals gelesen. Nach der Übermittlung speicherte sie das Protokoll sowie eine Kopie der Erklärung. Ihre Belege ordnete sie den jeweiligen Angaben zu. Die grundsätzliche *Belegvorhaltepflicht* bedeutete, dass sie die Unterlagen für Rückfragen bereithielt, statt sie ungefragt vollständig mitzuschicken. Ausdrückliche Hinweise im Formular oder eine spätere Anforderung würde sie gesondert beachten.",
+        "Die angezeigte Berechnung nahm Nora als vorläufige Orientierung. Ob sich tatsächlich eine *Erstattung* oder eine Nachzahlung ergab, würde der Bescheid zeigen. Sie legte deshalb eine Notiz für den späteren *Abgleich* an. Als sie den Computer zuklappte, war der Küchentisch wieder frei. Nur der Kalender lag noch neben der Teetasse. Auf seiner letzten Seite hatte sie die korrigierte Zahl der betrieblichen Arbeitstage eingetragen und die passende Datei vermerkt."
+      ],
+      "fragen": [
+        {
+          "q": "Weshalb notiert Nora neben der korrigierten Summe auch ihren Rechenweg?",
+          "o": [
+            "Die Ermittlung soll allein durch ihre Notiz verbindlich werden, noch bevor der Bescheid vorliegt.",
+            "Die Ermittlung soll nachvollziehbar bleiben, selbst wenn dies die Bearbeitung verlängert.",
+            "Die Ermittlung soll den Kalender ersetzen, damit sie ihre bisherigen Aufzeichnungen verwerfen kann."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie setzt Nora die Belegvorhaltepflicht um, ohne besondere Anforderungen zu übergehen?",
+          "o": [
+            "Sie sendet alle Belege vorsorglich ein und behandelt spätere Aufforderungen als erledigt.",
+            "Sie ersetzt alle Belege durch das Protokoll und bewahrt nur noch die vorläufige Berechnung auf.",
+            "Sie hält zugeordnete Belege bereit und beachtet ausdrückliche Aufforderungen gesondert."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Welchen Zweck hat Noras Notiz für den späteren Abgleich?",
+          "o": [
+            "Sie bereitet den Vergleich mit dem Bescheid vor, der Erstattung oder Nachzahlung klärt.",
+            "Sie bestätigt schon die Erstattung, die aus der vorläufigen Softwareberechnung hervorgeht.",
+            "Sie ersetzt den Bescheid durch eine eigene Entscheidung über die Höhe der Nachzahlung."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Plausibilitätsprüfung",
+          "en": "check that information is consistent and credible",
+          "tr": "bilgilerin tutarlılık kontrolü",
+          "sq": "kontroll i besueshmërisë dhe përputhjes së të dhënave",
+          "uk": "перевірка логічної узгодженості даних",
+          "ar": "التحقق من معقولية البيانات واتساقها",
+          "fa": "بررسی منطقی بودن و سازگاری داده‌ها"
+        },
+        {
+          "de": "die Nachvollziehbarkeit",
+          "en": "ability to follow and understand the reasoning",
+          "tr": "gerekçenin anlaşılabilirliği",
+          "sq": "qartësi e arsyetimit",
+          "uk": "зрозумілість обґрунтування",
+          "ar": "إمكانية فهم مسار الاستدلال",
+          "fa": "قابل‌فهم بودن روند استدلال"
+        },
+        {
+          "de": "die Belegvorhaltepflicht",
+          "en": "duty to keep supporting documents available",
+          "tr": "belgeleri gerektiğinde sunmak üzere saklama yükümlülüğü",
+          "sq": "detyrim për t’i ruajtur dokumentet për paraqitje kur kërkohen",
+          "uk": "обов’язок зберігати підтвердні документи для надання на вимогу",
+          "ar": "واجب الاحتفاظ بالمستندات لتقديمها عند الطلب",
+          "fa": "الزام نگهداری اسناد برای ارائه در صورت درخواست"
+        },
+        {
+          "de": "die Erstattung",
+          "en": "refund",
+          "tr": "geri ödeme",
+          "sq": "rimbursim",
+          "uk": "повернення коштів",
+          "ar": "استرداد مبلغ",
+          "fa": "بازپرداخت"
+        },
+        {
+          "de": "der Abgleich",
+          "en": "comparison, check",
+          "tr": "karşılaştırma",
+          "sq": "krahasim",
+          "uk": "звірка",
+          "ar": "مطابقة",
+          "fa": "تطبیق"
+        }
+      ]
+    }
+  }
+}

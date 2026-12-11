@@ -1,0 +1,432 @@
+{
+  "id": "urlaub",
+  "kurz": "Urlaubsantrag",
+  "untertitel": "Ioana möchte im August zur Hochzeit ihres Bruders",
+  "bereich": "Arbeit und Geld",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Ioana braucht Urlaub",
+      "absaetze": [
+        "Ioana arbeitet in einem Baumarkt in Erfurt. Sie ist Verkäuferin. Im August *heiratet* ihr Bruder in Rumänien. Ioana möchte zur Feier fahren. Sie braucht zwei Wochen *Urlaub*.",
+        "Ioana kann nicht einfach wegfahren. Zuerst muss sie ihren Chef fragen. Im Baumarkt gibt es dafür ein *Formular*. Ioana schreibt das Datum auf das Papier: vom 17. bis zum 28. August. Dann *unterschreibt* sie.",
+        "Der Chef heißt Herr Brandt. Er sieht in den Kalender. Der Kollege Jens hat Anfang August frei. Ende August ist er wieder da. Das passt gut. Herr Brandt sagt: „Ja, das geht.“ Er unterschreibt auch. Jetzt ist der Urlaub sicher. Am Abend *bucht* Ioana ihren Flug nach Rumänien."
+      ],
+      "woerter": [
+        {
+          "de": "heiraten",
+          "en": "to get married",
+          "tr": "evlenmek",
+          "sq": "martohem",
+          "uk": "одружуватися",
+          "ar": "يتزوّج",
+          "fa": "ازدواج کردن"
+        },
+        {
+          "de": "der Urlaub",
+          "en": "holiday, leave from work",
+          "tr": "izin, tatil",
+          "sq": "pushimi (nga puna)",
+          "uk": "відпустка",
+          "ar": "الإجازة",
+          "fa": "مرخصی"
+        },
+        {
+          "de": "das Formular",
+          "en": "form",
+          "tr": "form",
+          "sq": "formulari",
+          "uk": "бланк, формуляр",
+          "ar": "الاستمارة",
+          "fa": "فرم"
+        },
+        {
+          "de": "unterschreiben",
+          "en": "to sign",
+          "tr": "imzalamak",
+          "sq": "nënshkruaj",
+          "uk": "підписувати",
+          "ar": "يوقّع",
+          "fa": "امضا کردن"
+        },
+        {
+          "de": "buchen",
+          "en": "to book",
+          "tr": "rezervasyon yapmak",
+          "sq": "rezervoj",
+          "uk": "бронювати",
+          "ar": "يحجز",
+          "fa": "رزرو کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum möchte Ioana nach Rumänien fahren?",
+          "o": [
+            "Ihr Bruder heiratet.",
+            "Sie sucht dort eine Arbeit.",
+            "Ihr Chef schickt sie dorthin."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was macht Ioana zuerst?",
+          "o": [
+            "Sie bucht einen Flug.",
+            "Sie fragt ihren Chef.",
+            "Sie fährt einfach weg."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wann hat der Kollege Jens frei?",
+          "o": [
+            "Ende August",
+            "Im September",
+            "Anfang August"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Erst fragen, dann buchen",
+      "absaetze": [
+        "Ioana arbeitet als Verkäuferin in einem Baumarkt in Erfurt. Im Frühling bekam sie eine *Einladung*: Ihr Bruder heiratet im August in Rumänien. Ioana wollte dabei sein. Dafür brauchte sie zwei Wochen Urlaub.",
+        "Sie wusste, dass sie den Urlaub zuerst *beantragen* muss. Ohne ein Ja vom Chef darf man nicht einfach zu Hause bleiben. In ihrem Baumarkt gibt es dafür ein Formular. In anderen Firmen macht man das am Computer oder mit einer App. Ioana schrieb die Tage auf: vom 17. bis zum 28. August.",
+        "Dann sprach sie mit ihrem Kollegen Jens, weil nicht beide *gleichzeitig* fehlen können. Jens hatte Anfang August Urlaub. Ende August war er wieder im Laden. Ihr Chef, Herr Brandt, sah in den Urlaubsplan und *genehmigte* den Antrag. Erst danach buchte Ioana den Flug. Wenn der Chef Nein sagt, verliert man vielleicht Geld. Am Abend rief sie ihren Bruder an und erzählte ihm die gute *Nachricht*."
+      ],
+      "woerter": [
+        {
+          "de": "die Einladung",
+          "en": "invitation",
+          "tr": "davet",
+          "sq": "ftesa",
+          "uk": "запрошення",
+          "ar": "الدعوة",
+          "fa": "دعوت‌نامه"
+        },
+        {
+          "de": "beantragen",
+          "en": "to apply for, to request",
+          "tr": "talep etmek, başvurmak",
+          "sq": "kërkoj, aplikoj për",
+          "uk": "подавати заяву на",
+          "ar": "يتقدّم بطلب",
+          "fa": "درخواست کردن"
+        },
+        {
+          "de": "gleichzeitig",
+          "en": "at the same time",
+          "tr": "aynı anda",
+          "sq": "në të njëjtën kohë",
+          "uk": "одночасно",
+          "ar": "في الوقت نفسه",
+          "fa": "هم‌زمان"
+        },
+        {
+          "de": "genehmigen",
+          "en": "to approve",
+          "tr": "onaylamak",
+          "sq": "miratoj",
+          "uk": "затверджувати, дозволяти",
+          "ar": "يوافق على",
+          "fa": "تأیید کردن"
+        },
+        {
+          "de": "die Nachricht",
+          "en": "news",
+          "tr": "haber",
+          "sq": "lajmi",
+          "uk": "новина",
+          "ar": "الخبر",
+          "fa": "خبر"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie beantragt man in Ioanas Baumarkt Urlaub?",
+          "o": [
+            "Mit einer App",
+            "Mit einem Anruf beim Kollegen",
+            "Mit einem Formular"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum sprach Ioana mit Jens?",
+          "o": [
+            "Beide können nicht gleichzeitig fehlen.",
+            "Er wollte mit nach Rumänien fliegen.",
+            "Er sollte den Flug für sie buchen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wann buchte Ioana den Flug?",
+          "o": [
+            "Schon im Frühling, gleich nach der Einladung",
+            "Nachdem der Chef den Antrag genehmigt hatte",
+            "Vor dem Gespräch mit Jens"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Ein Antrag für zwei Wochen im August",
+      "absaetze": [
+        "Als Ioana im März die Einladung zur Hochzeit ihres Bruders bekam, wusste sie sofort, dass sie im August nach Rumänien reisen wollte. Sie arbeitet als Verkäuferin in einem Baumarkt in Erfurt, und in ihrem Arbeitsvertrag steht, wie viele Urlaubstage sie pro Jahr hat. Wann sie diese Tage nimmt, kann sie aber nicht allein *bestimmen*.",
+        "Zuerst schaute sie auf die Urlaubsliste, die im Pausenraum hängt. Ihr Kollege Jens, der zwei Schulkinder hat, hatte sich für Anfang August eingetragen. Weil in der *Abteilung* immer genug Personal da sein muss, sprach Ioana mit ihm. Jens sagte, dass er Ende August wieder arbeitet und sie dann *vertreten* kann.",
+        "Danach füllte Ioana den Urlaubsantrag aus, den es in ihrem Betrieb als Formular gibt; andere Arbeitgeber benutzen dafür ein Online-Portal. Sie trug den Zeitraum vom 17. bis zum 28. August ein und gab das Blatt ihrem Chef, Herrn Brandt. Er erklärte, dass er die Wünsche der Beschäftigten *berücksichtigen* muss, solange der Betrieb weiterlaufen kann. Zwei Tage später bekam sie den Antrag mit seiner Unterschrift zurück.",
+        "Erst jetzt buchte Ioana ihren Flug. Eine Kollegin hatte ihr geraten, damit zu warten, bis die *Zusage* schriftlich vorliegt. Die Kopie des Antrags legte sie zu Hause in ihren Ordner."
+      ],
+      "woerter": [
+        {
+          "de": "bestimmen",
+          "en": "to decide, to determine",
+          "tr": "belirlemek, karar vermek",
+          "sq": "vendos, përcaktoj",
+          "uk": "визначати, вирішувати",
+          "ar": "يحدّد، يقرّر",
+          "fa": "تعیین کردن"
+        },
+        {
+          "de": "die Abteilung",
+          "en": "department",
+          "tr": "bölüm, departman",
+          "sq": "reparti",
+          "uk": "відділ",
+          "ar": "القسم",
+          "fa": "بخش"
+        },
+        {
+          "de": "vertreten",
+          "en": "to stand in for, to cover for",
+          "tr": "yerine bakmak, vekâlet etmek",
+          "sq": "zëvendësoj",
+          "uk": "заміщати",
+          "ar": "ينوب عن",
+          "fa": "جانشین کسی شدن"
+        },
+        {
+          "de": "berücksichtigen",
+          "en": "to take into account",
+          "tr": "dikkate almak",
+          "sq": "marr parasysh",
+          "uk": "враховувати",
+          "ar": "يأخذ في الاعتبار",
+          "fa": "در نظر گرفتن"
+        },
+        {
+          "de": "die Zusage",
+          "en": "confirmation, approval",
+          "tr": "onay, olumlu yanıt",
+          "sq": "miratimi, përgjigjja pozitive",
+          "uk": "згода, підтвердження",
+          "ar": "الموافقة",
+          "fa": "موافقت، پاسخ مثبت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was steht in Ioanas Arbeitsvertrag?",
+          "o": [
+            "An welchen Tagen sie Urlaub nehmen muss",
+            "Wie viele Urlaubstage sie pro Jahr hat",
+            "Wer sie im Urlaub vertritt"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum sprach Ioana mit Jens?",
+          "o": [
+            "Weil er den Antrag unterschreiben muss",
+            "Weil er ihr den Flug empfohlen hatte",
+            "Weil in der Abteilung immer genug Personal da sein muss"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was hatte eine Kollegin Ioana geraten?",
+          "o": [
+            "Mit dem Buchen zu warten, bis die Zusage schriftlich vorliegt",
+            "Den Urlaub lieber im September zu nehmen",
+            "Den Antrag online zu stellen"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Wunsch, Absprache, Genehmigung",
+      "absaetze": [
+        "Die Einladung zur Hochzeit ihres Bruders erreichte Ioana im März. Für die Reise nach Rumänien benötigte die Verkäuferin, die in einem Erfurter Baumarkt beschäftigt ist, zwei Wochen Urlaub im August. Dass ihr laut Arbeitsvertrag genügend Urlaubstage zustehen, bedeutete nicht, dass sie den Zeitpunkt *eigenmächtig* festlegen durfte: Urlaub muss beantragt und vom Arbeitgeber genehmigt werden.",
+        "In ihrem Betrieb werden die Wünsche für den Sommer bis Ende März gesammelt; wie und bis wann geplant wird, ist von Arbeitgeber zu Arbeitgeber verschieden. Auf der Liste im Pausenraum war für die erste Augusthälfte ihr Kollege Jens eingetragen, der als Vater zweier Schulkinder auf die Ferien *angewiesen* ist. Da die Abteilung nicht unbesetzt bleiben darf, suchte Ioana das Gespräch mit ihm. Die *Absprache* war schnell getroffen: Jens würde ab Mitte August wieder im Laden stehen und ihre Aufgaben übernehmen.",
+        "Anschließend wurde der Urlaubsantrag ausgefüllt, der im Baumarkt noch auf Papier eingereicht wird. Ioana trug den Zeitraum vom 17. bis zum 28. August ein und nannte Jens als Vertretung. Ihr Chef, Herr Brandt, erläuterte ihr bei der Abgabe, wonach er entscheidet: Die Wünsche der Beschäftigten seien zu berücksichtigen, es sei denn, dringende betriebliche *Belange* oder vorrangige Wünsche anderer Beschäftigter stünden dem entgegen. Beides sei hier nicht der Fall.",
+        "Zwei Tage später lag der unterschriebene Antrag in ihrem Fach. Erst mit dieser *verbindlichen* Genehmigung buchte Ioana den Flug, denn bei einer Ablehnung hätte sie die Kosten einer Stornierung selbst tragen müssen. Die Kopie heftete sie zu ihren Unterlagen und teilte ihrem Bruder das Ankunftsdatum mit."
+      ],
+      "woerter": [
+        {
+          "de": "eigenmächtig",
+          "en": "on one's own authority, without permission",
+          "tr": "kendi başına, izinsiz",
+          "sq": "me kokë të vet, pa leje",
+          "uk": "самовільно",
+          "ar": "من تلقاء نفسه، دون إذن",
+          "fa": "خودسرانه"
+        },
+        {
+          "de": "angewiesen sein (auf)",
+          "en": "to depend on",
+          "tr": "-e bağlı olmak, muhtaç olmak",
+          "sq": "varem nga",
+          "uk": "залежати від",
+          "ar": "يعتمد على",
+          "fa": "وابسته بودن به"
+        },
+        {
+          "de": "die Absprache",
+          "en": "arrangement, agreement",
+          "tr": "karşılıklı anlaşma",
+          "sq": "marrëveshja (gojore)",
+          "uk": "домовленість",
+          "ar": "الاتفاق، التنسيق",
+          "fa": "هماهنگی، توافق"
+        },
+        {
+          "de": "die Belange (Plural)",
+          "en": "interests, concerns",
+          "tr": "çıkarlar, gereklilikler",
+          "sq": "interesat, nevojat",
+          "uk": "інтереси, потреби",
+          "ar": "المصالح، المقتضيات",
+          "fa": "مصالح، ملاحظات"
+        },
+        {
+          "de": "verbindlich",
+          "en": "binding",
+          "tr": "bağlayıcı",
+          "sq": "detyrues",
+          "uk": "обов'язковий, остаточний",
+          "ar": "مُلزِم",
+          "fa": "الزام‌آور"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Bis wann werden in Ioanas Betrieb die Sommerwünsche gesammelt?",
+          "o": [
+            "Bis Ende März",
+            "Bis Mitte August",
+            "Bis zum Jahresende"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wen nannte Ioana im Antrag als Vertretung?",
+          "o": [
+            "Herrn Brandt",
+            "Ihren Bruder",
+            "Jens"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wann müsste Herr Brandt die Wünsche nicht berücksichtigen?",
+          "o": [
+            "Wenn der Antrag auf Papier gestellt wird",
+            "Wenn dringende betriebliche Belange oder vorrangige Wünsche anderer entgegenstehen",
+            "Wenn die Reise ins Ausland führt"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Vom Wunsch zum festen Termin",
+      "absaetze": [
+        "Als Ioana im März erfuhr, dass ihr Bruder im August in Rumänien heiraten werde, stand für sie außer Frage, dass sie anreisen würde. Weniger selbstverständlich war, wie sich zwei Wochen Abwesenheit mit dem Betrieb vereinbaren ließen. Die Verkäuferin, seit drei Jahren in einem Erfurter Baumarkt tätig, wusste, dass ihr vertraglicher *Urlaubsanspruch* allein nichts über den Zeitpunkt aussagt: Wer frei nehmen will, muss dies beantragen, und erst die Genehmigung des Arbeitgebers macht aus dem Wunsch einen festen Termin.",
+        "Ein Blick auf die Liste im Pausenraum zeigte, dass die erste Augusthälfte bereits *vergeben* war. Jens, der einzige Kollege, der sie in der Gartenabteilung ersetzen könnte, richtet sich als Vater zweier Schulkinder nach den Ferien. Hätten beide denselben Zeitraum gewünscht, wäre es Sache des Chefs gewesen, die Interessen gegeneinander abzuwägen. So weit kam es nicht, denn die Hochzeit sollte erst in der zweiten Monatshälfte stattfinden. Jens sagte zu, ab dem 17. August für sie *einzuspringen*; im Gegenzug bot Ioana an, im Oktober einige seiner Samstage zu übernehmen.",
+        "Mit dieser Abmachung ging sie zu Herrn Brandt. In ihrem Betrieb wird der Antrag nach wie vor auf Papier gestellt, während andere Unternehmen längst digitale Verfahren nutzen. Herr Brandt las das Formular und merkte an, er habe die Wünsche der Beschäftigten zu berücksichtigen, sofern weder dringende betriebliche Belange noch vorrangige Wünsche anderer dem entgegenstünden. Da die Vertretung geregelt sei, sehe er keinen Grund, dem Antrag nicht *stattzugeben*. Er bat lediglich darum, die offenen Bestellungen vor der Abreise an Jens zu übergeben.",
+        "Zwei Tage darauf fand Ioana das unterschriebene Formular in ihrem Fach. Erst jetzt buchte sie den Flug; hätte sie es früher getan und wäre der Antrag gescheitert, wäre sie auf den Stornokosten *sitzen geblieben*. Dann schrieb sie ihrem Bruder, wann sie landen würde, und fragte, ob er sie vom Flughafen abholen könne."
+      ],
+      "woerter": [
+        {
+          "de": "der Urlaubsanspruch",
+          "en": "holiday entitlement",
+          "tr": "izin hakkı",
+          "sq": "e drejta për pushim",
+          "uk": "право на відпустку",
+          "ar": "الحق في الإجازة",
+          "fa": "حق مرخصی"
+        },
+        {
+          "de": "vergeben",
+          "en": "taken, already allocated",
+          "tr": "dolu, başkasına verilmiş",
+          "sq": "i zënë",
+          "uk": "зайнятий, розподілений",
+          "ar": "محجوز",
+          "fa": "پر، گرفته‌شده"
+        },
+        {
+          "de": "einspringen",
+          "en": "to step in, to fill in",
+          "tr": "yerine geçmek, devreye girmek",
+          "sq": "hyj në vend të dikujt",
+          "uk": "підмінити, виручити",
+          "ar": "يحلّ محلّ غيره عند الحاجة",
+          "fa": "جای کسی را پر کردن"
+        },
+        {
+          "de": "stattgeben (+ Dativ)",
+          "en": "to grant, to approve (a request)",
+          "tr": "(talebi) kabul etmek",
+          "sq": "pranoj (një kërkesë)",
+          "uk": "задовольнити (заяву)",
+          "ar": "يستجيب (لطلب)",
+          "fa": "پذیرفتن (درخواست)"
+        },
+        {
+          "de": "auf etwas sitzen bleiben",
+          "en": "to be left to bear (costs)",
+          "tr": "(masraf) üstüne kalmak",
+          "sq": "më mbetet (shpenzimi) në kurriz",
+          "uk": "залишитися з (витратами)",
+          "ar": "يتحمّل (التكاليف) وحده",
+          "fa": "(هزینه) روی دست کسی ماندن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was wäre geschehen, wenn Ioana und Jens denselben Zeitraum gewünscht hätten?",
+          "o": [
+            "Beide hätten automatisch frei bekommen.",
+            "Der Chef hätte die Interessen abwägen müssen.",
+            "Der Baumarkt wäre geschlossen worden."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was bot Ioana Jens im Gegenzug an?",
+          "o": [
+            "Einige seiner Samstage im Oktober zu übernehmen",
+            "Ihm ein Geschenk aus Rumänien mitzubringen",
+            "Seine Bestellungen im August zu erledigen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Worum bat Herr Brandt?",
+          "o": [
+            "Den Antrag digital zu wiederholen",
+            "Den Urlaub um eine Woche zu verschieben",
+            "Die offenen Bestellungen vor der Abreise an Jens zu übergeben"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

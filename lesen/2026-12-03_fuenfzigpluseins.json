@@ -1,0 +1,434 @@
+{
+  "id": "fuenfzigpluseins",
+  "kurz": "50+1-Regel",
+  "untertitel": "Wem gehört ein Fußballverein?",
+  "datum": "2026-12-03",
+  "bereich": "Freizeit und Sport",
+  "texte": {
+    "A1": {
+      "titel": "Wem gehört der Verein?",
+      "absaetze": [
+        "Fußball ist in Deutschland sehr beliebt. Viele Menschen sind *Mitglied* in einem Fußballverein. Sie bezahlen jedes Jahr ein bisschen Geld. Dann dürfen sie im Verein mitreden.",
+        "Ein großer Verein braucht viel Geld. Die Spieler sind teuer. Deshalb kommen manchmal reiche Firmen. Sie geben dem Verein Geld.",
+        "Aber in Deutschland gibt es eine *Regel*. Sie heißt „50 plus 1“. Die Regel sagt: Der Verein behält mehr als die *Hälfte* der *Stimmen* in der Profifirma. Eine Firma kann nicht allein *bestimmen*. Es gibt aber Ausnahmen.",
+        "Viele Fans finden die Regel sehr gut. Die ersten beiden Bundesligen haben zusammen 36 Klubs. Im Dezember 2026 sprechen sie in Frankfurt über diese Regel."
+      ],
+      "woerter": [
+        {
+          "de": "das Mitglied",
+          "en": "member",
+          "tr": "üye",
+          "sq": "anëtari",
+          "uk": "член (клубу)",
+          "ar": "العضو",
+          "fa": "عضو"
+        },
+        {
+          "de": "die Regel",
+          "en": "rule",
+          "tr": "kural",
+          "sq": "rregulli",
+          "uk": "правило",
+          "ar": "القاعدة",
+          "fa": "قاعده، قانون"
+        },
+        {
+          "de": "die Hälfte",
+          "en": "half",
+          "tr": "yarı",
+          "sq": "gjysma",
+          "uk": "половина",
+          "ar": "النصف",
+          "fa": "نیم، نصف"
+        },
+        {
+          "de": "die Stimme",
+          "en": "vote",
+          "tr": "oy",
+          "sq": "vota",
+          "uk": "голос (на голосуванні)",
+          "ar": "الصوت (في التصويت)",
+          "fa": "رأی"
+        },
+        {
+          "de": "bestimmen",
+          "en": "to decide, to be in charge",
+          "tr": "karar vermek, belirlemek",
+          "sq": "vendos, përcaktoj",
+          "uk": "вирішувати, визначати",
+          "ar": "يقرّر، يتحكّم",
+          "fa": "تصمیم گرفتن، تعیین کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie heißt die Regel?",
+          "o": [
+            "„50 plus 1“",
+            "„36 plus 1“",
+            "„100 minus 1“"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wer soll nach der Regel die Mehrheit der Stimmen in der Profifirma behalten?",
+          "o": [
+            "Die Firmen",
+            "Die Spieler",
+            "Der Verein"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wo sprechen die Vereine über die Regel?",
+          "o": [
+            "In Berlin",
+            "In Frankfurt",
+            "In München"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Die 50+1-Regel",
+      "absaetze": [
+        "Im deutschen Profifußball gibt es eine besondere Regel. Sie heißt „50+1“ und sie ist für viele Fans sehr wichtig.",
+        "Große Vereine brauchen viel Geld. Deshalb haben viele Klubs aus ihrer Profimannschaft eine Firma gemacht. Dann können *Investoren* einen Teil davon kaufen. Die Regel sagt aber, dass der Verein immer die *Mehrheit* der Stimmen behalten muss: mindestens 50 Prozent und eine Stimme dazu. So kann kein Geldgeber allein *entscheiden*.",
+        "Es gibt aber zwei *Ausnahmen*. In Leverkusen und in Wolfsburg bestimmen seit vielen Jahren die großen Firmen Bayer und Volkswagen. Viele Leute finden das nicht *gerecht*, weil die Regel dann nicht für alle gleich ist.",
+        "Im Dezember 2026 trafen sich die 36 Profiklubs in Frankfurt und sprachen über die Regel. Sie stimmten darüber ab, ob sie 50+1 behalten möchten. Eine Lösung für die Ausnahmen gab es an diesem Tag noch nicht. Sie soll bis Mitte 2027 kommen."
+      ],
+      "woerter": [
+        {
+          "de": "der Investor",
+          "en": "investor",
+          "tr": "yatırımcı",
+          "sq": "investitori",
+          "uk": "інвестор",
+          "ar": "المستثمر",
+          "fa": "سرمایه‌گذار"
+        },
+        {
+          "de": "die Mehrheit",
+          "en": "majority",
+          "tr": "çoğunluk",
+          "sq": "shumica",
+          "uk": "більшість",
+          "ar": "الأغلبية",
+          "fa": "اکثریت"
+        },
+        {
+          "de": "entscheiden",
+          "en": "to decide",
+          "tr": "karar vermek",
+          "sq": "vendos",
+          "uk": "вирішувати",
+          "ar": "يقرّر",
+          "fa": "تصمیم گرفتن"
+        },
+        {
+          "de": "die Ausnahme",
+          "en": "exception",
+          "tr": "istisna",
+          "sq": "përjashtimi",
+          "uk": "виняток",
+          "ar": "الاستثناء",
+          "fa": "استثنا"
+        },
+        {
+          "de": "gerecht",
+          "en": "fair, just",
+          "tr": "adil",
+          "sq": "i drejtë",
+          "uk": "справедливий",
+          "ar": "عادل",
+          "fa": "عادلانه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was muss der Verein immer behalten?",
+          "o": [
+            "Alle Spieler",
+            "Die Mehrheit der Stimmen",
+            "Das ganze Geld der Investoren"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wo gibt es Ausnahmen von der Regel?",
+          "o": [
+            "In Frankfurt und Hamburg",
+            "In Berlin und München",
+            "In Leverkusen und Wolfsburg"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Bis wann soll es eine Lösung geben?",
+          "o": [
+            "Bis Mitte 2027",
+            "Bis Ende 2026",
+            "Bis Anfang 2030"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Wer hat im Klub das letzte Wort?",
+      "absaetze": [
+        "Im deutschen Profifußball geht es nicht immer nur um Tore. Im Dezember 2026 trafen sich die 36 Vereine der Bundesliga und der 2. Bundesliga in Frankfurt, um über eine Grundsatzfrage zu sprechen: Wer hat in einem Klub das letzte Wort – die Mitglieder oder die *Geldgeber*?",
+        "Die Antwort gibt in Deutschland die sogenannte 50+1-Regel, eine deutsche Besonderheit. Viele Klubs haben ihre Profiabteilung in eine eigene Firma *ausgegliedert*, an der auch Investoren Anteile kaufen dürfen. Der Verein muss aber die Mehrheit der *Stimmrechte* behalten: mindestens 50 Prozent plus eine Stimme. So soll verhindert werden, dass ein einzelner Geldgeber allein über den Klub bestimmt.",
+        "Das Problem ist, dass die Regel nicht für alle gleich gilt. Bayer 04 Leverkusen und der VfL Wolfsburg haben eine alte Ausnahme, sodass dort die Konzerne Bayer und Volkswagen das Sagen haben. Im Sommer 2026 stellte eine Behörde fest, dass die Regel nur dann in Ordnung ist, wenn sie ohne Unterschiede *angewendet* wird.",
+        "In Frankfurt sollte deshalb noch nichts endgültig entschieden werden. Die Klubs sollten nur darüber abstimmen, ob sie an 50+1 festhalten wollen. Bis spätestens Mitte 2027 soll die Liga einen Kompromiss vorlegen. Für viele Fans ist die Regel ein *Versprechen*: Der Fußball gehört den Mitgliedern."
+      ],
+      "woerter": [
+        {
+          "de": "der Geldgeber",
+          "en": "financial backer",
+          "tr": "para veren, finansör",
+          "sq": "financuesi",
+          "uk": "спонсор, той, хто дає гроші",
+          "ar": "المموِّل",
+          "fa": "تأمین‌کننده مالی"
+        },
+        {
+          "de": "ausgliedern (ausgegliedert)",
+          "en": "to spin off, to separate out",
+          "tr": "ayırıp ayrı şirket yapmak",
+          "sq": "shkëput (si shoqëri më vete)",
+          "uk": "виокремлювати (в окрему компанію)",
+          "ar": "يفصل (في شركة مستقلة)",
+          "fa": "جدا کردن (به شکل شرکت مستقل)"
+        },
+        {
+          "de": "das Stimmrecht",
+          "en": "voting right",
+          "tr": "oy hakkı",
+          "sq": "e drejta e votës",
+          "uk": "право голосу",
+          "ar": "حق التصويت",
+          "fa": "حق رأی"
+        },
+        {
+          "de": "anwenden (angewendet)",
+          "en": "to apply (a rule)",
+          "tr": "uygulamak",
+          "sq": "zbatoj",
+          "uk": "застосовувати",
+          "ar": "يطبِّق",
+          "fa": "اعمال کردن، به کار بستن"
+        },
+        {
+          "de": "das Versprechen",
+          "en": "promise",
+          "tr": "söz, vaat",
+          "sq": "premtimi",
+          "uk": "обіцянка",
+          "ar": "الوعد",
+          "fa": "قول، وعده"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Worüber sprachen die 36 Vereine in Frankfurt?",
+          "o": [
+            "Über neue Stadien",
+            "Über die Preise für Eintrittskarten",
+            "Über die Frage, wer im Klub das letzte Wort hat"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Welche Konzerne haben bei den beiden Ausnahmen das Sagen?",
+          "o": [
+            "Bayer und Volkswagen",
+            "Amprion und TransnetBW",
+            "Infineon und DekaBank"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was soll die Liga bis Mitte 2027 tun?",
+          "o": [
+            "Die Regel abschaffen",
+            "Einen Kompromiss vorlegen",
+            "Neue Investoren suchen"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Eine deutsche Besonderheit auf dem Prüfstand",
+      "absaetze": [
+        "Im Dezember 2026 kamen die 36 Klubs der Bundesliga und der 2. Bundesliga in Frankfurt am Main zur Mitgliederversammlung ihres Ligaverbands zusammen. Auf der *Tagesordnung* stand eine Grundsatzfrage: Wer hat in einem Klub das letzte Wort – die Vereinsmitglieder oder die Geldgeber?",
+        "Geregelt wird das durch die 50+1-Regel, eine deutsche Besonderheit. Zahlreiche Klubs haben ihre Profiabteilung in eine Kapitalgesellschaft ausgegliedert, an der Investoren *Anteile* erwerben können. Die Mehrheit der Stimmrechte, mindestens 50 Prozent plus eine Stimme, muss jedoch beim Mutterverein verbleiben. Dadurch soll ausgeschlossen werden, dass ein einzelner Investor allein über den Klub bestimmt.",
+        "Anlass der Debatte war eine Prüfung durch die Wettbewerbsbehörde im Sommer 2026. Sie hielt die Regel grundsätzlich für *vereinbar* mit dem Wettbewerbsrecht, allerdings nur unter der Bedingung, dass sie konsequent und einheitlich angewendet wird. Genau daran fehlt es bislang: In Leverkusen und Wolfsburg bestimmen aufgrund einer alten Ausnahme die Konzerne Bayer und Volkswagen, und bei RB Leipzig wurde bemängelt, dass neue Mitglieder kaum mitbestimmen können.",
+        "Eine endgültige Entscheidung war in Frankfurt nicht vorgesehen. Abgestimmt werden sollte lediglich über ein *Bekenntnis* zur Regel – ein Meinungsbild ohne rechtliche Bindung, das der Ligaführung jedoch den Auftrag erteilen sollte, bis spätestens Mitte 2027 einen Kompromiss auszuarbeiten. Leicht dürfte das nicht werden. Aus Leverkusen kam der Einwand, auf der Grundlage einer unverbindlichen Empfehlung könne dem Mutterkonzern die Kontrolle nicht genommen werden; andere warnten vor einem langen *Rechtsstreit*. Fanvertreter verlangten dagegen, dass Klubs unter Konzernkontrolle gar keine Lizenz mehr erhalten."
+      ],
+      "woerter": [
+        {
+          "de": "die Tagesordnung",
+          "en": "agenda",
+          "tr": "gündem",
+          "sq": "rendi i ditës",
+          "uk": "порядок денний",
+          "ar": "جدول الأعمال",
+          "fa": "دستور جلسه"
+        },
+        {
+          "de": "der Anteil",
+          "en": "share, stake",
+          "tr": "hisse, pay",
+          "sq": "aksioni, pjesa",
+          "uk": "частка",
+          "ar": "الحصة",
+          "fa": "سهم"
+        },
+        {
+          "de": "vereinbar (mit)",
+          "en": "compatible (with)",
+          "tr": "bağdaşır, uyumlu",
+          "sq": "i pajtueshëm (me)",
+          "uk": "сумісний (з)",
+          "ar": "متوافق (مع)",
+          "fa": "سازگار (با)"
+        },
+        {
+          "de": "das Bekenntnis (zu)",
+          "en": "commitment (to), declaration of support",
+          "tr": "bağlılık beyanı",
+          "sq": "deklarata e mbështetjes (për)",
+          "uk": "заява про відданість, підтримка",
+          "ar": "إعلان الالتزام (بـ)",
+          "fa": "اعلام پایبندی (به)"
+        },
+        {
+          "de": "der Rechtsstreit",
+          "en": "legal dispute",
+          "tr": "hukuki ihtilaf, dava",
+          "sq": "mosmarrëveshja ligjore",
+          "uk": "судова суперечка",
+          "ar": "النزاع القضائي",
+          "fa": "دعوای حقوقی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was soll durch die 50+1-Regel ausgeschlossen werden?",
+          "o": [
+            "Dass Klubs Kapitalgesellschaften gründen",
+            "Dass ein einzelner Investor allein über den Klub bestimmt",
+            "Dass Mitglieder Anteile erwerben"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Unter welcher Bedingung ist die Regel mit dem Wettbewerbsrecht vereinbar?",
+          "o": [
+            "Wenn sie konsequent und einheitlich angewendet wird",
+            "Wenn alle Klubs einen Investor haben",
+            "Wenn sie nur für die Bundesliga gilt"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Worüber wurde in Frankfurt abgestimmt?",
+          "o": [
+            "Über den Ausschluss von RB Leipzig",
+            "Über ein rechtlich bindendes Gesetz",
+            "Über ein Bekenntnis zur Regel ohne rechtliche Bindung"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Mehr als ein Paragraf",
+      "absaetze": [
+        "Es gibt Regeln, die weit mehr bedeuten, als ihr nüchterner Wortlaut vermuten lässt. Die 50+1-Regel des deutschen Profifußballs ist eine solche: Formal legt sie lediglich fest, dass der Mutterverein in einer ausgegliederten Profigesellschaft mindestens 50 Prozent der Stimmrechte plus eine Stimme halten muss. Für viele Anhänger aber *verkörpert* sie nichts Geringeres als das Versprechen, dass der Fußball seinen Mitgliedern gehöre und nicht dem, der am meisten zahlt.",
+        "Dass die 36 Klubs der beiden Bundesligen im Dezember 2026 in Frankfurt eigens über dieses Prinzip berieten, hatte einen handfesten Grund. Die Wettbewerbsbehörde war im Sommer zu dem Schluss gekommen, die Regel sei mit dem Wettbewerbsrecht zwar grundsätzlich vereinbar, jedoch nur, sofern sie konsequent und ohne Unterschiede angewendet werde. Damit rückten jene Sonderfälle in den Blick, die vom allgemeinen Modell *abwichen*: Leverkusen und Wolfsburg, wo mit Bayer und Volkswagen seit Langem Konzerne das Sagen haben, sowie Leipzig, wo neue Mitglieder kaum Einfluss nehmen können.",
+        "Eine endgültige Entscheidung war in Frankfurt nicht vorgesehen. Zur Abstimmung stand ein Bekenntnis zu 50+1, ein rechtlich unverbindliches Meinungsbild, das der Ligaführung gleichwohl den Auftrag erteilen sollte, bis Mitte 2027 einen *tragfähigen* Kompromiss vorzulegen. Wie dieser aussehen könnte, war offen; die Positionen lagen weit auseinander. Aus Leverkusen hieß es, auf der Grundlage einer bloßen Empfehlung lasse sich niemand „enteignen“; aus Bremen kam die Warnung vor einem *langwierigen* Rechtsstreit. Das Fanbündnis „Unsere Kurve“ forderte, Leverkusen und Wolfsburg die Lizenz zu verweigern, solange dort die Konzerne die Kontrolle hätten.",
+        "Dabei verwehrt die Regel Investoren keineswegs den Einstieg. Viele Klubs haben ihre Profiabteilung in eine Kapitalgesellschaft ausgegliedert, etwa in eine GmbH, an der Geldgeber Anteile erwerben dürfen. Nur das letzte Wort sollen sie nicht haben: Solange die Stimmenmehrheit beim Mutterverein liegt, kann kein Investor allein über den Klub bestimmen. Die *Zugehörigkeit* zu einem Verein bedeutet mehr als einen Mitgliedsausweis: Mitsprache."
+      ],
+      "woerter": [
+        {
+          "de": "verkörpern",
+          "en": "to embody",
+          "tr": "somutlaştırmak, temsil etmek",
+          "sq": "mishëroj",
+          "uk": "уособлювати",
+          "ar": "يجسِّد",
+          "fa": "تجسم بخشیدن، مظهر چیزی بودن"
+        },
+        {
+          "de": "abweichen",
+          "en": "to differ, to deviate",
+          "tr": "farklılık göstermek, sapmak",
+          "sq": "ndryshoj, devijoj",
+          "uk": "відхилятися, відрізнятися",
+          "ar": "يختلف، ينحرف",
+          "fa": "تفاوت داشتن، منحرف شدن"
+        },
+        {
+          "de": "tragfähig",
+          "en": "viable, workable",
+          "tr": "sağlam, uygulanabilir",
+          "sq": "i qëndrueshëm",
+          "uk": "життєздатний, прийнятний",
+          "ar": "قابل للاستمرار، متين",
+          "fa": "پایدار، قابل اتکا"
+        },
+        {
+          "de": "langwierig",
+          "en": "lengthy, protracted",
+          "tr": "uzun süren",
+          "sq": "i gjatë, që zgjat shumë",
+          "uk": "тривалий, затяжний",
+          "ar": "طويل الأمد",
+          "fa": "طولانی، زمان‌بر"
+        },
+        {
+          "de": "die Zugehörigkeit",
+          "en": "belonging",
+          "tr": "aidiyet",
+          "sq": "përkatësia",
+          "uk": "належність",
+          "ar": "الانتماء",
+          "fa": "تعلق"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was legt die 50+1-Regel formal fest?",
+          "o": [
+            "Dass Investoren höchstens einen Klub besitzen dürfen",
+            "Dass der Mutterverein mindestens 50 Prozent der Stimmrechte plus eine Stimme halten muss",
+            "Dass jeder Klub mindestens 50 Mitglieder haben muss"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welche Sonderfälle rückten in den Blick?",
+          "o": [
+            "Leverkusen, Wolfsburg und Leipzig",
+            "Frankfurt, Bremen und Hamburg",
+            "Alle Klubs der 2. Bundesliga"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welchen Charakter hatte die Abstimmung in Frankfurt?",
+          "o": [
+            "Sie schaffte die Ausnahmen sofort ab.",
+            "Sie entschied endgültig über die Lizenzen.",
+            "Sie war ein rechtlich unverbindliches Meinungsbild."
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

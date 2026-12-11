@@ -1,0 +1,432 @@
+{
+  "id": "kindergeld",
+  "kurz": "Kindergeld",
+  "untertitel": "Ioana und Mihai beantragen Kindergeld für ihre Tochter",
+  "bereich": "Ämter und Papiere",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Ein Antrag für Daria",
+      "absaetze": [
+        "Ioana und Mihai wohnen in Bremen. Sie haben ein Baby. Ihre *Tochter* heißt Daria. Sie ist vier Wochen alt. Viele Eltern in Deutschland bekommen Geld für ihr Kind. Das Geld heißt *Kindergeld*.",
+        "Das Geld kommt nicht von allein. Ioana muss einen Antrag *stellen*. Sie macht das im Internet. Das Amt heißt Familienkasse. Ioana schreibt ihren Namen und Darias Namen in das Formular. Sie schreibt auch die Nummer von ihrem *Konto*.",
+        "Sie braucht noch zwei Nummern: ihre Steuer-ID und Darias Steuer-ID. Darias Nummer kommt mit der Post. Dann ist alles fertig. Ioana *schickt* den Antrag ab. Nach einigen Wochen kommt ein Brief von der Familienkasse. Jetzt bekommt die Familie jeden Monat Kindergeld."
+      ],
+      "woerter": [
+        {
+          "de": "die Tochter",
+          "en": "daughter",
+          "tr": "kız evlat",
+          "sq": "vajza (bija)",
+          "uk": "дочка",
+          "ar": "الابنة",
+          "fa": "دختر (فرزند)"
+        },
+        {
+          "de": "das Kindergeld",
+          "en": "child benefit",
+          "tr": "çocuk parası",
+          "sq": "shtesa për fëmijë",
+          "uk": "допомога на дитину",
+          "ar": "إعانة الأطفال",
+          "fa": "کمک‌هزینه فرزند"
+        },
+        {
+          "de": "einen Antrag stellen",
+          "en": "to submit an application",
+          "tr": "başvuru yapmak",
+          "sq": "bëj një kërkesë",
+          "uk": "подавати заяву",
+          "ar": "يقدّم طلبًا",
+          "fa": "درخواست دادن"
+        },
+        {
+          "de": "das Konto",
+          "en": "bank account",
+          "tr": "banka hesabı",
+          "sq": "llogaria bankare",
+          "uk": "банківський рахунок",
+          "ar": "الحساب المصرفي",
+          "fa": "حساب بانکی"
+        },
+        {
+          "de": "abschicken (schickt … ab)",
+          "en": "to send off",
+          "tr": "göndermek",
+          "sq": "dërgoj",
+          "uk": "відправляти",
+          "ar": "يرسل",
+          "fa": "فرستادن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie alt ist Daria?",
+          "o": [
+            "Vier Wochen",
+            "Vier Monate",
+            "Vier Jahre"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wo macht Ioana den Antrag?",
+          "o": [
+            "Im Krankenhaus",
+            "Bei der Bank",
+            "Im Internet"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie kommt Darias Steuer-ID zu den Eltern?",
+          "o": [
+            "Am Telefon",
+            "Mit der Post",
+            "Per E-Mail"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Zwei Steuer-IDs und ein Formular",
+      "absaetze": [
+        "Ioana und Mihai leben in Bremen. Vor einigen Wochen ist ihre Tochter Daria geboren. Im Krankenhaus hat eine *Hebamme* gesagt, dass sie Kindergeld beantragen können. Das Geld kommt aber nicht automatisch. Die Eltern müssen einen Antrag bei der Familienkasse stellen.",
+        "Ioana hat den Antrag am Computer ausgefüllt. Sie musste ihre Adresse, ihre Bankverbindung und ihre Steuer-ID eintragen. Auch Daria braucht eine Steuer-ID. Die Nummer kam nach der Geburt mit der Post, weil die Eltern Daria beim *Standesamt* angemeldet haben. Ioana wartete auf diesen Brief und trug die Nummer dann ein.",
+        "Nur ein *Elternteil* bekommt das Kindergeld. Ioana und Mihai haben zusammen entschieden, dass das Geld auf Ioanas Konto kommt. Sie druckten den Antrag aus. Mihai sollte ebenfalls *unterschreiben*. Nach einigen Wochen schickte die Familienkasse einen *Bescheid*. Darin stand, dass die Familie ab Darias Geburtsmonat jeden Monat Kindergeld bekommt. Ioana legte den Brief in den Ordner für Daria."
+      ],
+      "woerter": [
+        {
+          "de": "die Hebamme",
+          "en": "midwife",
+          "tr": "ebe",
+          "sq": "mamia",
+          "uk": "акушерка",
+          "ar": "القابلة",
+          "fa": "ماما"
+        },
+        {
+          "de": "das Standesamt",
+          "en": "registry office (births, marriages)",
+          "tr": "nüfus ve evlendirme dairesi",
+          "sq": "zyra e gjendjes civile",
+          "uk": "відділ реєстрації актів цивільного стану",
+          "ar": "مكتب الأحوال المدنية",
+          "fa": "اداره ثبت احوال"
+        },
+        {
+          "de": "der Elternteil",
+          "en": "parent (one of the two)",
+          "tr": "ebeveynlerden biri",
+          "sq": "njëri prind",
+          "uk": "один із батьків",
+          "ar": "أحد الوالدين",
+          "fa": "یکی از والدین"
+        },
+        {
+          "de": "unterschreiben",
+          "en": "to sign",
+          "tr": "imzalamak",
+          "sq": "nënshkruaj",
+          "uk": "підписувати",
+          "ar": "يوقّع",
+          "fa": "امضا کردن"
+        },
+        {
+          "de": "der Bescheid",
+          "en": "official decision notice",
+          "tr": "resmî karar yazısı",
+          "sq": "vendimi zyrtar me shkrim",
+          "uk": "офіційне рішення (письмове)",
+          "ar": "الإشعار الرسمي بالقرار",
+          "fa": "ابلاغیه رسمی تصمیم"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wer hat den Eltern vom Kindergeld erzählt?",
+          "o": [
+            "Eine Nachbarin",
+            "Eine Hebamme",
+            "Die Familienkasse"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum kam Darias Steuer-ID mit der Post?",
+          "o": [
+            "Weil die Eltern Daria beim Standesamt angemeldet haben",
+            "Weil Ioana sie bei der Bank bestellt hat",
+            "Weil Mihai unterschrieben hat"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Auf welches Konto kommt das Kindergeld?",
+          "o": [
+            "Auf Mihais Konto",
+            "Auf ein Konto für Daria",
+            "Auf Ioanas Konto"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Wer bekommt das Geld?",
+      "absaetze": [
+        "Wenige Wochen nach der Geburt ihrer Tochter Daria wollten Ioana und Mihai, die in Bremen leben, Kindergeld beantragen. Eine Hebamme hatte ihnen erklärt, dass diese Leistung nicht automatisch gezahlt wird, sondern bei der Familienkasse beantragt werden muss. Das geht online oder mit einem Formular auf Papier.",
+        "Beim Ausfüllen merkte Ioana, dass ihr noch eine *Angabe* fehlte: Darias Steuer-ID. Jedes Kind bekommt diese Nummer, nachdem die Geburt beim Standesamt gemeldet wurde, und sie wird den Eltern per Post geschickt. Ioana wartete also einige Tage, bis der Brief kam. Ihre eigene Steuer-ID fand sie auf ihrer Lohnabrechnung.",
+        "Im Formular wurde außerdem gefragt, wer das Kindergeld bekommen soll. Für ein Kind wird es immer nur an eine Person gezahlt. Leben beide Eltern mit dem Kind zusammen, *bestimmen* sie selbst, wer das ist. Ioana und Mihai *einigten* sich auf Ioana als Antragstellerin. Sie druckten den Antrag aus und unterschrieben beide.",
+        "Nach einigen Wochen kam der Bescheid der Familienkasse. Das Kindergeld wurde *rückwirkend* ab dem Monat der Geburt gezahlt. In dem Schreiben stand auch eine Kindergeldnummer, die Ioana bei jeder Frage angeben soll. Außerdem las sie, dass sie *Änderungen* mitteilen muss, zum Beispiel einen Umzug oder ein neues Konto."
+      ],
+      "woerter": [
+        {
+          "de": "die Angabe",
+          "en": "piece of information, detail",
+          "tr": "bilgi, veri",
+          "sq": "e dhëna",
+          "uk": "дані, відомості",
+          "ar": "المعلومة، البيان",
+          "fa": "داده، اطلاعات خواسته‌شده"
+        },
+        {
+          "de": "bestimmen",
+          "en": "to decide, to determine",
+          "tr": "belirlemek",
+          "sq": "përcaktoj",
+          "uk": "визначати",
+          "ar": "يحدّد",
+          "fa": "تعیین کردن"
+        },
+        {
+          "de": "sich einigen",
+          "en": "to come to an agreement",
+          "tr": "anlaşmak",
+          "sq": "bie dakord",
+          "uk": "домовлятися",
+          "ar": "يتفق",
+          "fa": "به توافق رسیدن"
+        },
+        {
+          "de": "rückwirkend",
+          "en": "retroactively",
+          "tr": "geriye dönük olarak",
+          "sq": "me efekt prapaveprues",
+          "uk": "заднім числом",
+          "ar": "بأثر رجعي",
+          "fa": "به‌صورت عطف به گذشته"
+        },
+        {
+          "de": "die Änderung",
+          "en": "change",
+          "tr": "değişiklik",
+          "sq": "ndryshimi",
+          "uk": "зміна",
+          "ar": "التغيير",
+          "fa": "تغییر"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welche Angabe fehlte Ioana beim Ausfüllen?",
+          "o": [
+            "Darias Steuer-ID",
+            "Mihais Unterschrift",
+            "Ihre eigene Adresse"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wer bestimmt, an wen das Kindergeld gezahlt wird, wenn beide Eltern mit dem Kind zusammenleben?",
+          "o": [
+            "Die Hebamme",
+            "Das Standesamt",
+            "Die Eltern selbst"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Ab wann wurde das Kindergeld gezahlt?",
+          "o": [
+            "Ab dem Tag des Antrags",
+            "Ab dem Monat der Geburt",
+            "Ab dem Tag des Bescheids"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Vom Antrag bis zur ersten Überweisung",
+      "absaetze": [
+        "Nach der Geburt ihrer Tochter Daria hatten Ioana und Mihai in Bremen zunächst anderes im Kopf als Formulare. Erst der Hinweis ihrer Hebamme, dass Kindergeld nur auf Antrag gewährt und nicht unbegrenzt *nachgezahlt* wird, brachte sie dazu, sich an einem Abend an den Computer zu setzen. Zuständig ist die Familienkasse der Bundesagentur für Arbeit; der Antrag kann online oder schriftlich eingereicht werden.",
+        "Abgefragt wurden Angaben zu beiden Eltern, zum Kind und zur Bankverbindung. Als *unverzichtbar* erwiesen sich die Steuer-Identifikationsnummern: die der antragstellenden Person und die des Kindes. Darias Nummer wurde den Eltern nach der Anmeldung der Geburt beim Standesamt automatisch per Post mitgeteilt. Ob darüber hinaus Nachweise verlangt werden, etwa eine Geburtsurkunde, hängt vom Einzelfall ab.",
+        "Da Kindergeld für jedes Kind nur an einen *Berechtigten* ausgezahlt wird, mussten sich die Eltern festlegen. Sie entschieden gemeinsam, dass Ioana den Antrag stellt und das Geld auf ihr Konto fließt; Mihai erklärte sich im Formular damit einverstanden. Ein Unterschied in der Höhe ergibt sich daraus nicht.",
+        "Einige Wochen später ging der Bescheid ein. Das Kindergeld wurde ab dem Geburtsmonat *bewilligt*, und die Beträge für die bereits vergangenen Monate wurden in einer Summe überwiesen. An welchem Tag des Monats das Geld künftig eintrifft, richtet sich nach der letzten Ziffer der Kindergeldnummer. Im Bescheid wurde Ioana außerdem auf ihre Mitteilungspflicht hingewiesen: Änderungen, die den Anspruch betreffen könnten, etwa ein Umzug ins Ausland, sind der Familienkasse *unverzüglich* zu melden."
+      ],
+      "woerter": [
+        {
+          "de": "nachzahlen",
+          "en": "to pay retrospectively",
+          "tr": "geriye dönük ödemek",
+          "sq": "paguaj më pas për kohën e kaluar",
+          "uk": "доплачувати за минулий період",
+          "ar": "يدفع بأثر رجعي",
+          "fa": "بابت گذشته پرداخت کردن"
+        },
+        {
+          "de": "unverzichtbar",
+          "en": "indispensable",
+          "tr": "vazgeçilmez",
+          "sq": "i domosdoshëm",
+          "uk": "обов’язковий, незамінний",
+          "ar": "لا غنى عنه",
+          "fa": "ضروری و چشم‌ناپوشیدنی"
+        },
+        {
+          "de": "der/die Berechtigte",
+          "en": "entitled person, beneficiary",
+          "tr": "hak sahibi",
+          "sq": "personi me të drejtë përfitimi",
+          "uk": "особа, яка має право на виплату",
+          "ar": "صاحب الحق، المستفيد",
+          "fa": "فرد ذی‌حق"
+        },
+        {
+          "de": "bewilligen",
+          "en": "to grant, to approve",
+          "tr": "onaylamak, bağlamak",
+          "sq": "miratoj",
+          "uk": "призначати, схвалювати",
+          "ar": "يوافق على منح",
+          "fa": "تصویب کردن، موافقت کردن"
+        },
+        {
+          "de": "unverzüglich",
+          "en": "without delay",
+          "tr": "gecikmeksizin",
+          "sq": "pa vonesë",
+          "uk": "невідкладно",
+          "ar": "دون تأخير",
+          "fa": "بدون تأخیر"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was brachte die Eltern dazu, den Antrag zu stellen?",
+          "o": [
+            "Ein Brief der Familienkasse",
+            "Der Hinweis ihrer Hebamme",
+            "Ein Anruf vom Standesamt"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wonach richtet sich der Tag, an dem das Geld künftig eintrifft?",
+          "o": [
+            "Nach dem Geburtstag des Kindes",
+            "Nach dem Wohnort der Familie",
+            "Nach der letzten Ziffer der Kindergeldnummer"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was muss Ioana der Familienkasse unverzüglich melden?",
+          "o": [
+            "Änderungen, die den Anspruch betreffen könnten",
+            "Jeden Besuch bei der Hebamme",
+            "Jede Überweisung auf ihr Konto"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein Abend für die Familienkasse",
+      "absaetze": [
+        "Wäre es nach Mihai gegangen, hätte der Antrag noch ein paar Wochen warten können; schließlich schlief Daria, die in Bremen zur Welt gekommen war, kaum eine Nacht durch. Ioana hingegen hatte den Rat der Hebamme im Ohr, das Kindergeld werde nicht von Amts wegen gezahlt und lasse sich höchstens für sechs Monate vor dem Antragsmonat rückwirkend auszahlen. Sie wollte die Sache nicht *aufschieben* und rief noch am selben Abend das Online-Formular der Familienkasse auf.",
+        "Die meisten Felder ließen sich rasch ausfüllen. Ins *Stocken* geriet sie bei der Steuer-Identifikationsnummer des Kindes. Mihai meinte, ein Säugling könne unmöglich eine Steuernummer haben. Der Brief, der wenige Tage zuvor gekommen und ungelesen auf der Kommode gelandet war, belehrte ihn eines Besseren: Jedem Neugeborenen werde nach der Anmeldung beim Standesamt eine solche Nummer zugeteilt, hieß es dort. Auf der Seite der Familienkasse las Ioana, die Nummer diene unter anderem dazu, *Doppelzahlungen* auszuschließen.",
+        "Blieb die Frage, wer von beiden als Berechtigter eingetragen werden solle. Da das Kindergeld je Kind nur an eine Person ausgezahlt werde, müssten zusammenlebende Eltern dies untereinander festlegen, erläuterte das Formular. An der Höhe ändere die Wahl nichts. Sie verständigten sich auf Ioana, und Mihai gab seine *Einverständniserklärung* ab.",
+        "Der Bescheid traf einige Wochen später ein. Bewilligt wurde das Kindergeld vom Geburtsmonat an; die aufgelaufenen Beträge kamen mit der ersten Überweisung. Dem Schreiben war zu entnehmen, dass sich der monatliche Auszahlungstermin nach der Endziffer der Kindergeldnummer richte und dass jede Veränderung, die für den Anspruch *erheblich* sein könne, der Familienkasse mitzuteilen sei. Ioana heftete den Bescheid in Darias Ordner, gleich hinter die Geburtsurkunde und den Brief mit der Steuer-ID. Mihai trug unterdessen die Kleine durchs Wohnzimmer, bis sie eingeschlafen war."
+      ],
+      "woerter": [
+        {
+          "de": "aufschieben",
+          "en": "to postpone, to put off",
+          "tr": "ertelemek",
+          "sq": "shtyj për më vonë",
+          "uk": "відкладати",
+          "ar": "يؤجّل",
+          "fa": "به تعویق انداختن"
+        },
+        {
+          "de": "ins Stocken geraten",
+          "en": "to falter, to come to a halt",
+          "tr": "tıkanmak, duraksamak",
+          "sq": "ngec, ndalem",
+          "uk": "застопоритися, затнутися",
+          "ar": "يتعثّر، يتوقف",
+          "fa": "گیر کردن، متوقف شدن"
+        },
+        {
+          "de": "die Doppelzahlung",
+          "en": "double payment",
+          "tr": "mükerrer ödeme",
+          "sq": "pagesa e dyfishtë",
+          "uk": "подвійна виплата",
+          "ar": "الدفع المزدوج",
+          "fa": "پرداخت تکراری"
+        },
+        {
+          "de": "die Einverständniserklärung",
+          "en": "declaration of consent",
+          "tr": "muvafakat beyanı",
+          "sq": "deklarata e pëlqimit",
+          "uk": "заява про згоду",
+          "ar": "إقرار الموافقة",
+          "fa": "رضایت‌نامه"
+        },
+        {
+          "de": "erheblich",
+          "en": "relevant, significant",
+          "tr": "önemli, belirleyici",
+          "sq": "i rëndësishëm, përcaktues",
+          "uk": "істотний",
+          "ar": "ذو أهمية، مؤثّر",
+          "fa": "مهم و تأثیرگذار"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum wollte Ioana den Antrag nicht aufschieben?",
+          "o": [
+            "Weil die Hebamme den Antrag sehen wollte",
+            "Weil Mihai darauf bestand",
+            "Weil sich das Kindergeld nur begrenzt rückwirkend beanspruchen lässt"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was hielt Mihai für unmöglich?",
+          "o": [
+            "Dass ein Säugling eine Steuernummer hat",
+            "Dass der Antrag online gestellt werden kann",
+            "Dass der Bescheid einige Wochen braucht"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was ändert die Wahl des Berechtigten laut Formular an der Höhe?",
+          "o": [
+            "Sie verdoppelt den Betrag.",
+            "Nichts",
+            "Sie halbiert den Betrag."
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

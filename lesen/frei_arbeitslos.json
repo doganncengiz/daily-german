@@ -1,0 +1,430 @@
+{
+  "id": "arbeitslos",
+  "kurz": "Arbeit suchen",
+  "untertitel": "Sofia erledigt zwei verschiedene Meldungen",
+  "bereich": "Arbeit und Geld",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Sofia braucht eine neue Arbeit",
+      "absaetze": [
+        "Sofia bekommt eine *Kündigung*. Ihre Stelle endet in sechs Wochen. Sie ist traurig und spricht mit ihrer Freundin. Dann ruft sie bei der *Agentur* für Arbeit an. Sie meldet sich sofort arbeitsuchend. Sie sucht also eine neue Stelle, arbeitet aber noch.",
+        "Eine Mitarbeiterin erklärt die nächsten Schritte. Sofia braucht später auch die *Arbeitslosmeldung*. Die erste Meldung ersetzt diese nicht. Sofia macht dafür einen *Termin*. Sie möchte alles rechtzeitig erledigen. Zu Hause sucht sie ihre Unterlagen und verbessert ihren Lebenslauf. Für Geld bei Arbeitslosigkeit gibt es einen eigenen Antrag. Sofia notiert ihre Fragen dazu. Danach schreibt sie ihre erste *Bewerbung* und schickt sie an eine Firma."
+      ],
+      "fragen": [
+        {
+          "q": "Wann endet Sofias Stelle?",
+          "o": [
+            "In sechs Wochen.",
+            "In sechs Monaten.",
+            "Erst nach einem Jahr."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was macht Sofia zuerst?",
+          "o": [
+            "Sie wartet bis zum letzten Arbeitstag.",
+            "Sie meldet sich arbeitsuchend.",
+            "Sie stellt nur den Antrag auf Arbeitslosengeld."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Ersetzt die Arbeitsuchendmeldung die Arbeitslosmeldung?",
+          "o": [
+            "Ja, die erste Meldung genügt.",
+            "Ja, wenn man telefonisch Kontakt aufnimmt.",
+            "Nein, beide Meldungen sind nötig."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Kündigung",
+          "en": "notice terminating employment",
+          "tr": "iş sözleşmesinin fesih bildirimi",
+          "sq": "njoftim për ndërprerjen e marrëdhënies së punës",
+          "uk": "повідомлення про розірвання трудового договору",
+          "ar": "إشعار بإنهاء عقد العمل",
+          "fa": "اعلام خاتمه قرارداد کار"
+        },
+        {
+          "de": "die Agentur für Arbeit",
+          "en": "employment agency",
+          "tr": "iş bulma kurumu",
+          "sq": "agjenci punësimi",
+          "uk": "агентство зайнятості",
+          "ar": "وكالة العمل",
+          "fa": "اداره کار"
+        },
+        {
+          "de": "die Arbeitslosmeldung",
+          "en": "registration as unemployed",
+          "tr": "işsiz olarak kayıt",
+          "sq": "regjistrim si i papunë",
+          "uk": "реєстрація як безробітного",
+          "ar": "التسجيل كعاطل عن العمل",
+          "fa": "ثبت وضعیت بیکاری"
+        },
+        {
+          "de": "der Termin",
+          "en": "appointment",
+          "tr": "randevu",
+          "sq": "takim, termin",
+          "uk": "запис, призначений час",
+          "ar": "موعد",
+          "fa": "نوبت، قرار"
+        },
+        {
+          "de": "die Bewerbung",
+          "en": "job application",
+          "tr": "iş başvurusu",
+          "sq": "aplikim për punë",
+          "uk": "заява на роботу",
+          "ar": "طلب توظيف",
+          "fa": "درخواست کار"
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Zwei Meldungen, zwei Aufgaben",
+      "absaetze": [
+        "Sofia erhielt eine Kündigung. Ihre Stelle sollte in sechs Wochen enden. Zuerst war sie sehr unruhig. Dann informierte sie sich bei der Agentur für Arbeit. Sie meldete sich sofort *arbeitsuchend*, weil sie bald eine neue Beschäftigung brauchte. Noch ging sie täglich zu ihrer bisherigen Arbeit.",
+        "Im Gespräch erfuhr Sofia, dass die Arbeitsuchendmeldung nicht die Meldung als *arbeitslos* ersetzte. Dafür brauchte sie einen eigenen Schritt. Sie vereinbarte einen Termin und wollte die Meldung vor dem Ende ihrer Stelle erledigen. Die Mitarbeiterin erklärte ihr, welchen *Ausweis* sie dafür mitbringen sollte.",
+        "Zu Hause legte Sofia die Unterlagen bereit. Sie las auch die Informationen zum Antrag auf Arbeitslosengeld. Die Meldungen allein bedeuteten noch keine feste *Zusage* für Geld. Danach überarbeitete sie ihren Lebenslauf und suchte passende Angebote. Eine Firma suchte jemanden mit ihrer Erfahrung. Sofia schrieb eine Bewerbung und speicherte die *Stellenanzeige* für ein mögliches Gespräch."
+      ],
+      "fragen": [
+        {
+          "q": "Was erklärt die Mitarbeiterin Sofia für den persönlichen Termin?",
+          "o": [
+            "Welche Firma ihr eine neue Stelle gibt.",
+            "Welchen Ausweis sie mitbringen soll.",
+            "Welche Aufgaben sie im neuen Betrieb bekommt."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum liest Sofia zusätzlich die Informationen zum Arbeitslosengeld?",
+          "o": [
+            "Die Kündigung ersetzt bereits den Antrag auf Arbeitslosengeld.",
+            "Die Stellenanzeige enthält schon eine Zusage für Arbeitslosengeld.",
+            "Die Meldungen allein sind noch keine feste Zusage für Geld."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum speichert Sofia die Stellenanzeige nach ihrer Bewerbung?",
+          "o": [
+            "Sie möchte sie für ein mögliches Gespräch behalten.",
+            "Sie möchte damit ihre Kündigung im Betrieb zurücknehmen.",
+            "Sie möchte damit ihren Ausweis bei der Agentur ersetzen."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "arbeitsuchend",
+          "en": "looking for work",
+          "tr": "iş arayan",
+          "sq": "punëkërkues",
+          "uk": "той, хто шукає роботу",
+          "ar": "باحث عن عمل",
+          "fa": "جویای کار"
+        },
+        {
+          "de": "arbeitslos",
+          "en": "unemployed",
+          "tr": "işsiz",
+          "sq": "i papunë",
+          "uk": "безробітний",
+          "ar": "عاطل عن العمل",
+          "fa": "بیکار"
+        },
+        {
+          "de": "der Ausweis",
+          "en": "ID card",
+          "tr": "kimlik",
+          "sq": "letërnjoftim, kartë identiteti",
+          "uk": "посвідчення особи",
+          "ar": "بطاقة هوية",
+          "fa": "کارت شناسایی"
+        },
+        {
+          "de": "die Zusage",
+          "en": "promise, confirmation",
+          "tr": "söz, onay",
+          "sq": "premtim, konfirmim",
+          "uk": "обіцянка, підтвердження",
+          "ar": "وعد، تأكيد",
+          "fa": "قول، تأیید"
+        },
+        {
+          "de": "die Stellenanzeige",
+          "en": "job advertisement",
+          "tr": "iş ilanı",
+          "sq": "njoftim pune",
+          "uk": "оголошення про вакансію",
+          "ar": "إعلان وظيفة",
+          "fa": "آگهی استخدام"
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Nicht bis zum letzten Arbeitstag warten",
+      "absaetze": [
+        "Sofia erfuhr durch eine Kündigung, dass ihre Stelle in sechs Wochen enden würde. Sie wollte zunächst abwarten, ob sich im Betrieb noch etwas änderte. Nach einem Blick auf die Hinweise der Agentur für Arbeit handelte sie jedoch sofort. Wenn das Ende einer Beschäftigung weniger als drei Monate vorher bekannt wird, ist die *Arbeitsuchendmeldung* innerhalb von drei Tagen erforderlich. Sofia meldete sich telefonisch.",
+        "Die Mitarbeiterin erklärte, dass dieser Schritt nicht die Arbeitslosmeldung ersetzte. Diese ist grundsätzlich spätestens am ersten Tag der Arbeitslosigkeit nötig und kann bereits vorher vorgenommen werden. Sofia vereinbarte deshalb einen persönlichen Termin vor dem Ende ihrer Stelle. Ihren Ausweis und die verlangten *Unterlagen* legte sie bereit. Sie notierte auch den genauen letzten Tag ihres Arbeitsverhältnisses.",
+        "Daneben informierte sie sich über den Antrag auf *Arbeitslosengeld*. Ob ein Anspruch bestand, musste anhand der Voraussetzungen geprüft werden. Die Meldung allein war keine automatische Zahlungszusage. Sofia schrieb ihre Fragen auf und nahm sie zum Gespräch mit. Parallel aktualisierte sie ihren Lebenslauf. Für eine passende Stelle verschickte sie eine Bewerbung und speicherte die Anzeige. Den *Eingang* der Bewerbung kontrollierte sie später im E-Mail-Postfach. Ihren nächsten *Beratungstermin* trug sie mit einer Erinnerung in den Kalender ein."
+      ],
+      "fragen": [
+        {
+          "q": "Warum wartet Sofia nicht erst auf weitere Änderungen im Betrieb?",
+          "o": [
+            "Bei weniger als drei Monaten Vorlauf muss sie erst nach ihrem letzten Arbeitstag eine Stelle suchen.",
+            "Bei weniger als drei Monaten Vorlauf muss sie innerhalb von drei Tagen einen neuen Vertrag erhalten.",
+            "Bei weniger als drei Monaten Vorlauf muss sie sich innerhalb von drei Tagen arbeitsuchend melden."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Bis wann ist die Arbeitslosmeldung grundsätzlich spätestens nötig?",
+          "o": [
+            "Am ersten Tag der Arbeitslosigkeit.",
+            "Drei Wochen nach Ende der Beschäftigung.",
+            "Am Tag der ersten neuen Bewerbung."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum kann Sofia nach der Meldung noch nicht sicher mit Arbeitslosengeld rechnen?",
+          "o": [
+            "Ob ein Anspruch besteht, entscheidet allein die Antwort auf ihre Bewerbung.",
+            "Ob ein Anspruch besteht, muss anhand der Voraussetzungen geprüft werden.",
+            "Ob ein Anspruch besteht, hängt allein vom Datum ihres Beratungstermins ab."
+          ],
+          "c": 1
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Arbeitsuchendmeldung",
+          "en": "registration as a job seeker",
+          "tr": "iş arayan olarak kayıt",
+          "sq": "regjistrim si punëkërkues",
+          "uk": "реєстрація як особи, що шукає роботу",
+          "ar": "التسجيل كباحث عن عمل",
+          "fa": "ثبت نام به عنوان جویای کار"
+        },
+        {
+          "de": "die Unterlage",
+          "en": "document",
+          "tr": "belge",
+          "sq": "dokument",
+          "uk": "документ",
+          "ar": "مستند",
+          "fa": "مدرک"
+        },
+        {
+          "de": "das Arbeitslosengeld",
+          "en": "unemployment benefit",
+          "tr": "işsizlik ödeneği",
+          "sq": "pagesë papunësie",
+          "uk": "допомога з безробіття",
+          "ar": "إعانة البطالة",
+          "fa": "مقرری بیکاری"
+        },
+        {
+          "de": "der Eingang",
+          "en": "receipt of an application",
+          "tr": "başvurunun alınması",
+          "sq": "marrje e aplikimit",
+          "uk": "отримання заяви",
+          "ar": "استلام الطلب",
+          "fa": "دریافت درخواست"
+        },
+        {
+          "de": "der Beratungstermin",
+          "en": "advisory appointment",
+          "tr": "danışmanlık randevusu",
+          "sq": "takim këshillimi",
+          "uk": "запис на консультацію",
+          "ar": "موعد استشارة",
+          "fa": "وقت مشاوره"
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Die Frist beginnt vor der Arbeitslosigkeit",
+      "absaetze": [
+        "Als Sofia die Kündigung erhielt, lagen noch sechs Wochen bis zum Ende ihrer Stelle vor ihr. Sie war weiterhin beschäftigt, brauchte aber bereits Unterstützung bei der Suche nach einer neuen Arbeit. Deshalb meldete sie sich umgehend arbeitsuchend. Grundsätzlich muss diese Meldung spätestens drei Monate vor dem Beschäftigungsende erfolgen; wird das Ende erst später bekannt, gilt eine *Dreitagefrist* ab Kenntnis. Sofia wartete nicht auf den letzten Arbeitstag.",
+        "Im anschließenden Gespräch wurden zwei Vorgänge getrennt: die frühzeitige Suche nach einer neuen Stelle und die förmliche Meldung der Arbeitslosigkeit. Die erste Meldung ersetzte die zweite nicht. Sofia vereinbarte einen persönlichen Termin, der noch vor ihrem *Beschäftigungsende* lag. Eine Arbeitslosmeldung ist grundsätzlich bereits innerhalb der letzten drei Monate davor möglich und muss spätestens am ersten Tag der Arbeitslosigkeit erfolgen. Für den gewählten persönlichen Weg benötigte sie einen geeigneten Identitätsnachweis.",
+        "Sofia hielt den genauen Endtermin fest und sammelte die angeforderten Unterlagen. Außerdem beschäftigte sie sich mit dem Antrag auf Arbeitslosengeld. Die *Anspruchsvoraussetzungen* mussten gesondert geprüft werden; aus der bloßen Registrierung folgte keine garantierte Zahlung. Für das Beratungsgespräch schrieb sie auf, welche Angaben ihr noch unklar waren.",
+        "Parallel arbeitete Sofia an ihrem Lebenslauf. Sie ergänzte ihre bisherigen Aufgaben und suchte Anzeigen, die zu ihrer Erfahrung passten. Eine Bewerbung verschickte sie noch am selben Abend. Die *Eingangsbestätigung* speicherte sie zusammen mit der Anzeige. So blieb die *Stellensuche* nicht hinter den organisatorischen Schritten zurück. Ihren Termin bei der Agentur trug sie zusätzlich in den Handykalender ein."
+      ],
+      "fragen": [
+        {
+          "q": "Welche Frist gilt für die Arbeitsuchendmeldung bei rechtzeitig bekanntem Beschäftigungsende?",
+          "o": [
+            "Spätestens drei Monate vorher; bei späterer Kenntnis gilt die Dreitagefrist.",
+            "Spätestens drei Tage vorher; bei späterer Kenntnis gilt eine Dreimonatsfrist.",
+            "Spätestens am letzten Arbeitstag; bei späterer Kenntnis entfällt die Meldung."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum kann Sofia ihren persönlichen Termin zur Arbeitslosmeldung schon vor das Stellenende legen?",
+          "o": [
+            "Die Kündigung beendet ihre Beschäftigung für die Meldung bereits am Tag des Erhalts.",
+            "Die Meldung ist bereits innerhalb der letzten drei Monate vor diesem Ende möglich.",
+            "Die telefonische Arbeitsuchendmeldung gilt automatisch als persönliche Arbeitslosmeldung."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie verhindert Sofia, dass die organisatorischen Schritte ihre Stellensuche verdrängen?",
+          "o": [
+            "Sie verschiebt alle Bewerbungen bis zur Entscheidung über den Antrag auf Arbeitslosengeld.",
+            "Sie ersetzt die Suche nach Anzeigen durch das Speichern des Termins im Handykalender.",
+            "Sie überarbeitet parallel den Lebenslauf und verschickt noch am selben Abend eine Bewerbung."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Dreitagefrist",
+          "en": "three-day deadline",
+          "tr": "üç günlük süre",
+          "sq": "afat treditor",
+          "uk": "триденний строк",
+          "ar": "مهلة ثلاثة أيام",
+          "fa": "مهلت سه‌روزه"
+        },
+        {
+          "de": "das Beschäftigungsende",
+          "en": "end of employment",
+          "tr": "çalışmanın sona ermesi",
+          "sq": "përfundim i punësimit",
+          "uk": "закінчення трудових відносин",
+          "ar": "انتهاء العمل",
+          "fa": "پایان اشتغال"
+        },
+        {
+          "de": "die Anspruchsvoraussetzung",
+          "en": "condition for entitlement",
+          "tr": "hak kazanma koşulu",
+          "sq": "kusht për përfitim",
+          "uk": "умова виникнення права",
+          "ar": "شرط الاستحقاق",
+          "fa": "شرط برخورداری از حق"
+        },
+        {
+          "de": "die Eingangsbestätigung",
+          "en": "acknowledgement of receipt",
+          "tr": "alındı onayı",
+          "sq": "konfirmim marrjeje",
+          "uk": "підтвердження отримання",
+          "ar": "إشعار بالاستلام",
+          "fa": "تأیید دریافت"
+        },
+        {
+          "de": "die Stellensuche",
+          "en": "job search",
+          "tr": "iş arama",
+          "sq": "kërkim pune",
+          "uk": "пошук роботи",
+          "ar": "البحث عن عمل",
+          "fa": "جست‌وجوی کار"
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Zwei Meldungen und eine laufende Stellensuche",
+      "absaetze": [
+        "Sofia hielt die Kündigung in der Hand und rechnete nach: Bis zum Ende ihrer Beschäftigung blieben sechs Wochen. Der Wunsch, zunächst eine weitere Auskunft des Betriebs abzuwarten, war verständlich. Dennoch informierte sie sich unmittelbar über die nächsten Schritte und meldete sich arbeitsuchend. Bei einem länger bekannten Beschäftigungsende muss diese Meldung spätestens drei Monate vorher erfolgen. Liegen zwischen Kenntnis und Ende weniger als drei Monate, ist sie innerhalb von drei Tagen abzugeben. Sofia hielt den Tag ihres Anrufs schriftlich fest.",
+        "Im Gespräch erläuterte die Mitarbeiterin, die Arbeitsuchendmeldung diene der frühzeitigen Unterstützung bei der Suche und ersetze nicht die Arbeitslosmeldung. Für Letztere war eine eigene *Identifizierung* erforderlich: entweder online mit geeignetem elektronischem Ausweis oder persönlich bei der Agentur. Sofia wählte einen persönlichen Termin noch vor dem Ende ihrer Stelle. Eine solche Meldung ist schon in den letzten drei Monaten vor Eintritt der Arbeitslosigkeit möglich. Den ersten Tag ohne Beschäftigung wollte sie jedenfalls nicht ohne erledigte Meldung erreichen.",
+        "Den Antrag auf Arbeitslosengeld betrachtete Sofia als weiteren Vorgang. Ob die gesetzlichen Voraussetzungen erfüllt waren, musste gesondert geprüft werden. Sie sammelte die angeforderten Nachweise und notierte Fragen zu ihrer bisherigen Beschäftigung. Sollte eine *Rückmeldung* fehlen, würde sie nicht automatisch von einer abgeschlossenen Bearbeitung ausgehen. In ihrem Ordner legte sie für Meldungen, Leistungsantrag und Bewerbungen getrennte Register an. So konnte sie die *Verfahrensstände* auseinanderhalten, ohne dieselben Unterlagen mehrfach zu suchen.",
+        "Parallel aktualisierte sie ihren Lebenslauf und sichtete passende Stellen. Eine Anzeige enthielt mehrere Aufgaben, die sie aus ihrem bisherigen Betrieb kannte. Sie verfasste ein Anschreiben und speicherte Anzeige sowie Versandbestätigung. Bei der nächsten *Vermittlung* wollte sie erläutern können, welche Tätigkeiten sie anstrebte. Den Termin bei der Agentur trug sie mit einer Erinnerung in den Kalender ein. Ihre *Eigeninitiative* bestand damit sowohl aus den fristgerechten Meldungen als auch aus der ersten konkreten Bewerbung."
+      ],
+      "fragen": [
+        {
+          "q": "Welche Unterscheidung ist für Sofias förmliche Arbeitslosmeldung entscheidend?",
+          "o": [
+            "Sie gilt durch das frühere Telefonat bereits als identifiziert, unabhängig vom weiteren Verfahren.",
+            "Sie erfordert eine eigene Identifizierung, online mit geeignetem Ausweis oder persönlich.",
+            "Sie erfordert nur eine Versandbestätigung der Bewerbung, online oder in ausgedruckter Form."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welche Schlussfolgerung würde Sofia bei einer ausbleibenden Rückmeldung vermeiden?",
+          "o": [
+            "Dass sie den Stand des Vorgangs noch prüfen müsse.",
+            "Dass sie ihre gesammelten Nachweise weiterhin bereithalten sollte.",
+            "Dass die Bearbeitung damit schon abgeschlossen sei."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum legt Sofia getrennte Register für Meldungen, Leistungsantrag und Bewerbungen an?",
+          "o": [
+            "Sie will die unterschiedlichen Verfahrensstände auseinanderhalten und Unterlagen gezielt finden.",
+            "Sie will alle Vorgänge als gleichzeitig abgeschlossen behandeln und weitere Rückfragen vermeiden.",
+            "Sie will den Leistungsantrag durch Bewerbungsnachweise ersetzen und die Meldungen zusammenlegen."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Identifizierung",
+          "en": "identification",
+          "tr": "kimlik tespiti",
+          "sq": "identifikim",
+          "uk": "ідентифікація",
+          "ar": "تحديد الهوية",
+          "fa": "احراز هویت"
+        },
+        {
+          "de": "die Rückmeldung",
+          "en": "reply, response",
+          "tr": "yanıt",
+          "sq": "përgjigje",
+          "uk": "відповідь",
+          "ar": "رد",
+          "fa": "پاسخ"
+        },
+        {
+          "de": "der Verfahrensstand",
+          "en": "current status of a procedure",
+          "tr": "işlemin güncel durumu",
+          "sq": "gjendje aktuale e procedurës",
+          "uk": "стан розгляду справи",
+          "ar": "حالة الإجراء الحالية",
+          "fa": "وضعیت فعلی رسیدگی"
+        },
+        {
+          "de": "die Vermittlung",
+          "en": "job placement",
+          "tr": "işe yerleştirme",
+          "sq": "ndërmjetësim për punësim",
+          "uk": "працевлаштування за посередництвом",
+          "ar": "وساطة التوظيف",
+          "fa": "کاریابی"
+        },
+        {
+          "de": "die Eigeninitiative",
+          "en": "personal initiative",
+          "tr": "kişisel girişim",
+          "sq": "nismë vetjake",
+          "uk": "власна ініціатива",
+          "ar": "مبادرة ذاتية",
+          "fa": "ابتکار شخصی"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,433 @@
+{
+  "id": "sparkasse",
+  "kurz": "Bitcoin",
+  "untertitel": "Kryptowährungen in der Sparkassen-App",
+  "datum": "2026-10-20",
+  "bereich": "Arbeit und Geld",
+  "texte": {
+    "A1": {
+      "titel": "Bitcoin in der Bank-App",
+      "absaetze": [
+        "Die Sparkasse ist eine bekannte Bank in Deutschland. Viele Menschen haben dort ein *Konto*. Sie benutzen eine App auf dem Handy.",
+        "Im Oktober 2026 starten einige Sparkassen ein neues Angebot. Man kann dort Bitcoin kaufen und verkaufen. Bitcoin ist *digitales* Geld. Man kann es nicht anfassen. Es gibt in der App auch vier andere digitale *Währungen*.",
+        "Aber nicht alle Sparkassen machen sofort mit. Es gibt mehr als 300 Sparkassen. Jede Sparkasse entscheidet allein.",
+        "Die Bank sagt nicht: „Kaufen Sie Bitcoin!“ Sie gibt keinen Tipp. Die App *warnt* die Kunden. Bitcoin ist nicht sicher. Der Preis geht schnell hoch und schnell runter. Man kann das ganze Geld für den Kauf *verlieren*."
+      ],
+      "woerter": [
+        {
+          "de": "das Konto",
+          "en": "(bank) account",
+          "tr": "hesap",
+          "sq": "llogaria",
+          "uk": "рахунок",
+          "ar": "الحساب",
+          "fa": "حساب"
+        },
+        {
+          "de": "digital",
+          "en": "digital",
+          "tr": "dijital",
+          "sq": "dixhital",
+          "uk": "цифровий",
+          "ar": "رقمي",
+          "fa": "دیجیتال"
+        },
+        {
+          "de": "die Währung",
+          "en": "currency",
+          "tr": "para birimi",
+          "sq": "monedha, valuta",
+          "uk": "валюта",
+          "ar": "العملة",
+          "fa": "واحد پول، ارز"
+        },
+        {
+          "de": "warnen",
+          "en": "to warn",
+          "tr": "uyarmak",
+          "sq": "paralajmëroj",
+          "uk": "попереджати",
+          "ar": "يحذّر",
+          "fa": "هشدار دادن"
+        },
+        {
+          "de": "verlieren",
+          "en": "to lose",
+          "tr": "kaybetmek",
+          "sq": "humb",
+          "uk": "втрачати",
+          "ar": "يخسر",
+          "fa": "از دست دادن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was kann man seit Oktober 2026 in der App machen?",
+          "o": [
+            "Ein Handy kaufen",
+            "Eine neue Bank suchen",
+            "Bitcoin kaufen und verkaufen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wer entscheidet, ob eine Sparkasse mitmacht?",
+          "o": [
+            "Jede Sparkasse allein",
+            "Die Kunden",
+            "Alle Sparkassen zusammen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was sagt die App den Kunden?",
+          "o": [
+            "Bitcoin ist sehr sicher.",
+            "Man kann das ganze Geld für den Kauf verlieren.",
+            "Alle sollen Bitcoin kaufen."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Ein Angebot ist keine Empfehlung",
+      "absaetze": [
+        "Am 19. Oktober 2026 starteten die ersten Sparkassen in Deutschland ein neues Angebot. Ihre Kunden konnten jetzt in der Banking-App *Kryptowährungen* kaufen und verkaufen. Am Anfang gab es fünf, zum Beispiel Bitcoin und Ethereum. Die Technik kam von der DekaBank. Diese Bank gehört zu den Sparkassen.",
+        "Es gab aber keinen *gemeinsamen* Starttermin für ganz Deutschland. Jede Sparkasse durfte selbst entscheiden, wann sie mitmacht. Jeden Monat sollten 30 bis 40 Sparkassen dazukommen. In Bayern war am Anfang nur eine Sparkasse dabei.",
+        "Wichtig ist: Die Sparkassen *empfehlen* Kryptowährungen nicht. Sie beraten ihre Kunden auch nicht, weil diese Geldanlage sehr unsicher ist. Der *Wert* kann an einem Tag stark steigen und am nächsten Tag stark fallen. Die App warnt deshalb, dass man alles verlieren kann. Wer kauft, entscheidet allein und trägt das *Risiko* selbst. Ein Angebot ist also keine Empfehlung."
+      ],
+      "woerter": [
+        {
+          "de": "die Kryptowährung",
+          "en": "cryptocurrency",
+          "tr": "kripto para",
+          "sq": "kriptomonedha",
+          "uk": "криптовалюта",
+          "ar": "العملة المشفّرة",
+          "fa": "رمزارز"
+        },
+        {
+          "de": "gemeinsam",
+          "en": "common, shared",
+          "tr": "ortak",
+          "sq": "i përbashkët",
+          "uk": "спільний",
+          "ar": "مشترك",
+          "fa": "مشترک"
+        },
+        {
+          "de": "empfehlen",
+          "en": "to recommend",
+          "tr": "tavsiye etmek",
+          "sq": "rekomandoj",
+          "uk": "рекомендувати",
+          "ar": "يوصي بـ",
+          "fa": "توصیه کردن"
+        },
+        {
+          "de": "der Wert",
+          "en": "value",
+          "tr": "değer",
+          "sq": "vlera",
+          "uk": "вартість",
+          "ar": "القيمة",
+          "fa": "ارزش"
+        },
+        {
+          "de": "das Risiko",
+          "en": "risk",
+          "tr": "risk",
+          "sq": "rreziku",
+          "uk": "ризик",
+          "ar": "المخاطرة",
+          "fa": "ریسک، خطر"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie viele Kryptowährungen gab es am Anfang in der App?",
+          "o": [
+            "Fünf",
+            "Zwei",
+            "Vierzig"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wann startete das Angebot in ganz Deutschland?",
+          "o": [
+            "Am 19. Oktober bei allen Sparkassen",
+            "Es gab keinen gemeinsamen Termin.",
+            "Erst im Jahr 2030"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wer trägt das Risiko beim Kauf?",
+          "o": [
+            "Die DekaBank",
+            "Die Sparkasse",
+            "Der Kunde selbst"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Erste Sparkassen starten den Kryptohandel",
+      "absaetze": [
+        "Seit dem 19. Oktober 2026 können die ersten Kundinnen und Kunden einiger Sparkassen in ihrer Banking-App Kryptowährungen kaufen und verkaufen. Zum Start standen fünf zur Auswahl: Bitcoin, Ethereum, Ripple, Solana und Polygon. Die Technik liefert die DekaBank, das Wertpapierhaus der Sparkassen, das die Kryptowerte zusammen mit der Börse Stuttgart *verwahrt*.",
+        "Einen Termin, der für ganz Deutschland gilt, gab es nicht, weil jede Sparkasse selbst entscheidet, ob und wann sie mitmacht. Das Angebot wurde deshalb *schrittweise* eingeführt. Der Sparkassenverband wollte pro Monat 30 bis 40 weitere Institute anschließen, sodass bis zum ersten Halbjahr 2027 die meisten interessierten Sparkassen dabei sein sollten. In Deutschland gibt es mehr als 300 Sparkassen. In Bayern machte anfangs nur die Sparkasse Rottal-Inn mit, obwohl sich 70 Prozent der 38 bayerischen Sparkassen für das Angebot entschieden hatten.",
+        "Die Sparkassen empfehlen Kryptowerte nicht und beraten auch nicht dazu. Ihr Verband nennt sie „hochspekulative Anlagen“. Die App warnt die Nutzer ausdrücklich vor starken *Kursschwankungen* und vor dem Risiko eines *Totalverlusts*. Das Angebot *richtet* sich an Menschen, die ihre Geldgeschäfte digital erledigen und selbst entscheiden wollen.",
+        "Neu ist nicht die Technik, denn Bitcoin gibt es schon lange. Neu ist, dass eine klassische Bank den Handel so einfach macht."
+      ],
+      "woerter": [
+        {
+          "de": "verwahren",
+          "en": "to hold in custody, to keep safe",
+          "tr": "saklamak, muhafaza etmek",
+          "sq": "ruaj, mbaj në kujdestari",
+          "uk": "зберігати",
+          "ar": "يحفظ، يودِع",
+          "fa": "نگهداری کردن"
+        },
+        {
+          "de": "schrittweise",
+          "en": "step by step, gradually",
+          "tr": "adım adım, kademeli olarak",
+          "sq": "hap pas hapi",
+          "uk": "поступово, крок за кроком",
+          "ar": "تدريجيًّا، خطوة بخطوة",
+          "fa": "گام‌به‌گام"
+        },
+        {
+          "de": "die Kursschwankung",
+          "en": "price fluctuation",
+          "tr": "kur dalgalanması, fiyat oynaklığı",
+          "sq": "luhatja e kursit",
+          "uk": "коливання курсу",
+          "ar": "تقلّب الأسعار",
+          "fa": "نوسان قیمت"
+        },
+        {
+          "de": "der Totalverlust",
+          "en": "total loss",
+          "tr": "tam kayıp",
+          "sq": "humbja e plotë",
+          "uk": "повна втрата",
+          "ar": "الخسارة الكاملة",
+          "fa": "از دست رفتن کل سرمایه"
+        },
+        {
+          "de": "sich richten an",
+          "en": "to be aimed at",
+          "tr": "-e yönelik olmak, hitap etmek",
+          "sq": "u drejtohet",
+          "uk": "бути призначеним для, звертатися до",
+          "ar": "يتوجّه إلى",
+          "fa": "مخاطب قرار دادن، برای … بودن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wer liefert die Technik für das Angebot?",
+          "o": [
+            "Die Börse Stuttgart allein",
+            "Die DekaBank",
+            "Die Sparkasse Rottal-Inn"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum wurde das Angebot schrittweise eingeführt?",
+          "o": [
+            "Weil die Technik noch nicht fertig war",
+            "Weil es nur fünf Kryptowährungen gab",
+            "Weil jede Sparkasse selbst entscheidet, ob und wann sie mitmacht"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was ist laut Text wirklich neu?",
+          "o": [
+            "Dass eine klassische Bank den Handel so einfach macht",
+            "Dass es Bitcoin gibt",
+            "Dass Sparkassen ihre Kunden zu Kryptowerten beraten"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Kryptohandel unter vertrautem Namen",
+      "absaetze": [
+        "Seit dem 19. Oktober 2026 ist der Handel mit Kryptowährungen an einem Ort möglich, der für das klassische Bankgeschäft steht: in der Banking-App der Sparkassen. Den ersten Kundinnen und Kunden einiger Institute wird seither ermöglicht, Bitcoin, Ethereum, Ripple, Solana und Polygon direkt in der gewohnten Anwendung zu kaufen und zu verkaufen. Technisch abgewickelt wird das Geschäft von der DekaBank, dem Wertpapierhaus der Sparkassen; die Verwahrung der Kryptowerte erfolgt gemeinsam mit der Börse Stuttgart.",
+        "Auf einen *einheitlichen* Starttermin wurde verzichtet. Da jede der mehr als 300 Sparkassen eigenständig über ihre Teilnahme entscheidet, vollzieht sich die Einführung in Etappen. Nach den Plänen des Sparkassenverbands DSGV sollen monatlich 30 bis 40 weitere Häuser *angebunden* werden, sodass die meisten interessierten Sparkassen bis zum ersten Halbjahr 2027 beteiligt wären. Wie unterschiedlich das Tempo ist, zeigt Bayern: Zwar haben sich 70 Prozent der 38 dortigen Sparkassen für das Angebot ausgesprochen, zum Start war jedoch allein die Sparkasse Rottal-Inn vertreten.",
+        "Auffällig ist die Zurückhaltung, mit der das neue Produkt präsentiert wird. Eine Empfehlung wird nicht ausgesprochen, eine Beratung findet nicht statt. Der Verband selbst stuft Kryptowerte als „*hochspekulative* Anlagen“ ein, und in der App wird ausdrücklich auf heftige Kursschwankungen sowie auf die Gefahr eines Totalverlusts hingewiesen. Angesprochen werden sollen sogenannte „digitale Selbstentscheider“, die das Risiko in vollem Umfang selbst tragen.",
+        "Die eigentliche Neuerung liegt somit nicht in der Technik, sondern in der niedrigen *Hemmschwelle*: Ein vertrauter Name macht den Einstieg bequem. Umso wichtiger ist es, ein Angebot nicht mit einer Empfehlung *gleichzusetzen*."
+      ],
+      "woerter": [
+        {
+          "de": "einheitlich",
+          "en": "uniform, the same for all",
+          "tr": "tek tip, ortak",
+          "sq": "i njëjtë, i unifikuar",
+          "uk": "єдиний, однаковий для всіх",
+          "ar": "موحَّد",
+          "fa": "یکسان، واحد"
+        },
+        {
+          "de": "anbinden (angebunden)",
+          "en": "to connect, to link up",
+          "tr": "bağlamak, sisteme dahil etmek",
+          "sq": "lidh, kyç në sistem",
+          "uk": "під'єднувати, підключати",
+          "ar": "يربط، يُلحق بالنظام",
+          "fa": "متصل کردن"
+        },
+        {
+          "de": "hochspekulativ",
+          "en": "highly speculative",
+          "tr": "son derece spekülatif",
+          "sq": "shumë spekulativ",
+          "uk": "високоспекулятивний",
+          "ar": "عالي المضاربة",
+          "fa": "بسیار سفته‌بازانه، پرریسک"
+        },
+        {
+          "de": "die Hemmschwelle",
+          "en": "inhibition threshold, barrier to getting started",
+          "tr": "çekinme eşiği, psikolojik engel",
+          "sq": "pragu i ngurrimit, pengesa psikologjike",
+          "uk": "психологічний бар'єр",
+          "ar": "الحاجز النفسي",
+          "fa": "مانع روانی، آستانه‌ی تردید"
+        },
+        {
+          "de": "gleichsetzen",
+          "en": "to equate",
+          "tr": "eş tutmak, bir saymak",
+          "sq": "barazoj, njëjtësoj",
+          "uk": "ототожнювати, прирівнювати",
+          "ar": "يساوي بين",
+          "fa": "یکی دانستن، برابر دانستن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum vollzieht sich die Einführung in Etappen?",
+          "o": [
+            "Weil die DekaBank nur 40 Kunden pro Monat betreuen kann",
+            "Weil jede Sparkasse eigenständig über ihre Teilnahme entscheidet",
+            "Weil die Börse Stuttgart das so verlangt"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was zeigt das Beispiel Bayern?",
+          "o": [
+            "Dass viele Sparkassen zugestimmt haben, zum Start aber nur eine dabei war",
+            "Dass bayerische Sparkassen das Angebot ablehnen",
+            "Dass dort alle 38 Sparkassen gleichzeitig gestartet sind"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Worin liegt laut Text die eigentliche Neuerung?",
+          "o": [
+            "In einer völlig neuen Technik",
+            "In der persönlichen Beratung zu Kryptowerten",
+            "In der niedrigen Hemmschwelle durch einen vertrauten Namen"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Verfügbar heißt nicht empfohlen",
+      "absaetze": [
+        "Dass ausgerechnet die Sparkassen, deren Name wie kaum ein anderer für das klassische Bankgeschäft steht, ihren Kunden den Handel mit Kryptowährungen eröffnen, mag manchen überraschen. Seit dem 19. Oktober 2026 ist es Realität: In der Banking-App einiger Institute lassen sich zunächst fünf Kryptowährungen kaufen und verkaufen, nämlich Bitcoin, Ethereum, Ripple, Solana und Polygon. Die technische *Abwicklung* liegt bei der DekaBank, dem Wertpapierhaus der Sparkassen, das die Kryptowerte gemeinsam mit der Börse Stuttgart verwahrt.",
+        "Von einem bundesweiten Startschuss kann freilich keine Rede sein. Weil jede Sparkasse selbst darüber befindet, ob und wann sie sich beteiligt, erreicht das Angebot die Kundschaft nur nach und nach. Der Verband DSGV kündigte an, man wolle monatlich 30 bis 40 weitere Institute anschließen; bis zum ersten Halbjahr 2027 sollten die meisten interessierten der mehr als 300 Sparkassen dabei sein. In Bayern etwa hätten sich zwar 70 Prozent der 38 Sparkassen dafür entschieden, tatsächlich gestartet sei zunächst aber nur die Sparkasse Rottal-Inn.",
+        "Bemerkenswert ist, wie *nüchtern* die Institute ihr eigenes Produkt behandeln. Sie preisen es nicht an, sie beraten nicht dazu, und ihr Verband spricht *unumwunden* von „hochspekulativen Anlagen“. Die App weist eigens auf starke Kursschwankungen und auf die Möglichkeit hin, dass der gesamte Einsatz verloren gehe. Zugeschnitten sei das Angebot auf „digitale Selbstentscheider“ – eine Formulierung, die unmissverständlich klarstellt, dass der Käufer allein entscheidet und das Risiko selbst trägt.",
+        "Neu ist an alledem nicht die Technik, denn Bitcoin existiert seit Langem. Neu ist, dass ein *etabliertes* Haus mit vertrautem Namen den Zugang so bequem macht. Gerade darin liegt der Grund, genau hinzusehen, bevor man den ersten Euro investiert: Wer aus der bloßen Verfügbarkeit auf eine Empfehlung schlösse, säße einem *Trugschluss* auf."
+      ],
+      "woerter": [
+        {
+          "de": "die Abwicklung",
+          "en": "processing, handling (of a transaction)",
+          "tr": "işlemin yürütülmesi",
+          "sq": "kryerja, përpunimi (i transaksionit)",
+          "uk": "здійснення, оформлення (операції)",
+          "ar": "تنفيذ (المعاملة)",
+          "fa": "اجرا، انجام (معامله)"
+        },
+        {
+          "de": "nüchtern",
+          "en": "sober, matter-of-fact",
+          "tr": "ölçülü, soğukkanlı",
+          "sq": "i kthjellët, pa zbukurime",
+          "uk": "тверезо, стримано",
+          "ar": "بواقعية، دون مبالغة",
+          "fa": "واقع‌بینانه، بی‌هیجان"
+        },
+        {
+          "de": "unumwunden",
+          "en": "frankly, without beating about the bush",
+          "tr": "açıkça, lafı dolandırmadan",
+          "sq": "hapur, pa i rënë rrotull",
+          "uk": "відверто, без натяків",
+          "ar": "بصراحة، دون مواربة",
+          "fa": "بی‌پرده، رک"
+        },
+        {
+          "de": "etabliert",
+          "en": "established",
+          "tr": "köklü, yerleşik",
+          "sq": "i konsoliduar, i mirënjohur",
+          "uk": "усталений, визнаний",
+          "ar": "راسخ، عريق",
+          "fa": "جاافتاده، باسابقه"
+        },
+        {
+          "de": "der Trugschluss",
+          "en": "fallacy, false conclusion",
+          "tr": "yanlış çıkarım, yanılgı",
+          "sq": "përfundimi i gabuar",
+          "uk": "хибний висновок",
+          "ar": "الاستنتاج الخاطئ",
+          "fa": "نتیجه‌گیری نادرست، مغالطه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum kann von einem bundesweiten Startschuss keine Rede sein?",
+          "o": [
+            "Weil jede Sparkasse selbst befindet, ob und wann sie sich beteiligt",
+            "Weil die Börse Stuttgart den Start verschoben hat",
+            "Weil nur bayerische Sparkassen teilnehmen dürfen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie behandeln die Institute laut Text ihr eigenes Produkt?",
+          "o": [
+            "Sie bewerben es mit großem Aufwand.",
+            "Sie beraten jeden Kunden ausführlich dazu.",
+            "Nüchtern: Sie preisen es nicht an und beraten nicht dazu."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Worin bestünde der Trugschluss, von dem der Text am Ende spricht?",
+          "o": [
+            "Bitcoin für eine neue Technik zu halten",
+            "Aus der bloßen Verfügbarkeit auf eine Empfehlung zu schließen",
+            "Die DekaBank mit der Börse Stuttgart zu verwechseln"
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

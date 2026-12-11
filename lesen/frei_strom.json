@@ -1,0 +1,432 @@
+{
+  "id": "strom",
+  "kurz": "Strom anmelden",
+  "untertitel": "Ivo sucht die richtige Nummer am Stromzähler",
+  "bereich": "Wohnen",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Das Licht funktioniert schon",
+      "absaetze": [
+        "Ivo zieht in eine Wohnung in Dresden. Er drückt den Schalter. Das *Licht* geht an. Ivo freut sich. Aber der Strom ist nicht in seiner Miete enthalten. Er muss sich selbst darum kümmern.",
+        "Im Keller zeigt ihm die Vermieterin den *Stromzähler*. Ivo macht ein Foto. Er schreibt auch das *Datum* auf. Auf dem Gerät stehen eine Nummer und der Verbrauch. Ivo fragt nach dem Unterschied.",
+        "Er meldet sich bei dem Unternehmen für die erste Versorgung. Danach sucht er ein anderes *Angebot*. Er liest den Preis und die Bedingungen. Der neue Vertrag beginnt später. Ivo legt alle Nachrichten in einen Ordner. Das *Foto* vom Zähler speichert er dazu."
+      ],
+      "woerter": [
+        {
+          "de": "das Licht",
+          "en": "light",
+          "tr": "ışık",
+          "sq": "drita",
+          "uk": "світло",
+          "ar": "الضوء",
+          "fa": "چراغ"
+        },
+        {
+          "de": "der Stromzähler",
+          "en": "electricity meter",
+          "tr": "elektrik sayacı",
+          "sq": "matësi i energjisë elektrike",
+          "uk": "електролічильник",
+          "ar": "عداد الكهرباء",
+          "fa": "کنتور برق"
+        },
+        {
+          "de": "das Datum",
+          "en": "date",
+          "tr": "tarih",
+          "sq": "data",
+          "uk": "дата",
+          "ar": "التاريخ",
+          "fa": "تاریخ"
+        },
+        {
+          "de": "das Angebot",
+          "en": "offer",
+          "tr": "teklif",
+          "sq": "oferta",
+          "uk": "пропозиція",
+          "ar": "العرض",
+          "fa": "پیشنهاد"
+        },
+        {
+          "de": "das Foto",
+          "en": "photo",
+          "tr": "fotoğraf",
+          "sq": "fotografia",
+          "uk": "фотографія",
+          "ar": "الصورة",
+          "fa": "عکس"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum muss Ivo sich um Strom kümmern?",
+          "o": [
+            "Er ist nicht in seiner Miete enthalten.",
+            "Das ganze Haus hat kein Licht.",
+            "Seine Vermieterin verkauft Lampen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wo steht der Zähler?",
+          "o": [
+            "Auf dem Balkon",
+            "Im Keller",
+            "Im Supermarkt"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wann beginnt sein neuer Vertrag?",
+          "o": [
+            "Schon vor seinem Einzug",
+            "Gar nicht",
+            "Später"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Zwei verschiedene Zahlen",
+      "absaetze": [
+        "Ivo zog in Dresden in eine eigene Wohnung. Das Licht funktionierte sofort. Trotzdem brauchte er einen eigenen *Stromvertrag*, denn in seiner Miete war Strom nicht enthalten. Bei der Übergabe zeigte ihm die Vermieterin den Zähler im Keller.",
+        "Ivo fotografierte das Gerät. Er notierte die *Zählernummer* und den *Zählerstand*. Die Nummer zeigte, welches Gerät zu seiner Wohnung gehörte. Der Stand zeigte den bisherigen Verbrauch. Auch das Datum schrieb Ivo auf.",
+        "Er hatte noch keinen anderen Liefervertrag abgeschlossen. Deshalb meldete er seinen Einzug beim örtlichen Grundversorger. Die erste Stromnutzung war nicht kostenlos. Danach verglich er andere Anbieter. Er achtete nicht nur auf den Preis, sondern auch auf die *Laufzeit*. Ein Wechsel konnte nur für die Zukunft gelten. Ivo wartete deshalb auf die Nachricht mit dem neuen Lieferbeginn. Er speicherte sie zusammen mit dem Foto. So konnte er später die erste *Rechnung* mit seinen Angaben vergleichen."
+      ],
+      "woerter": [
+        {
+          "de": "der Stromvertrag",
+          "en": "electricity supply contract",
+          "tr": "elektrik sözleşmesi",
+          "sq": "kontrata e energjisë elektrike",
+          "uk": "договір постачання електроенергії",
+          "ar": "عقد الكهرباء",
+          "fa": "قرارداد برق"
+        },
+        {
+          "de": "die Zählernummer",
+          "en": "meter number",
+          "tr": "sayaç numarası",
+          "sq": "numri i matësit",
+          "uk": "номер лічильника",
+          "ar": "رقم العداد",
+          "fa": "شماره کنتور"
+        },
+        {
+          "de": "der Zählerstand",
+          "en": "meter reading",
+          "tr": "sayaç endeksi",
+          "sq": "leximi i matësit",
+          "uk": "показник лічильника",
+          "ar": "قراءة العداد",
+          "fa": "عدد کنتور"
+        },
+        {
+          "de": "die Laufzeit",
+          "en": "contract duration",
+          "tr": "sözleşme süresi",
+          "sq": "kohëzgjatja e kontratës",
+          "uk": "строк договору",
+          "ar": "مدة العقد",
+          "fa": "مدت قرارداد"
+        },
+        {
+          "de": "die Rechnung",
+          "en": "bill",
+          "tr": "fatura",
+          "sq": "fatura",
+          "uk": "рахунок",
+          "ar": "الفاتورة",
+          "fa": "قبض"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wozu dient die Zählernummer?",
+          "o": [
+            "Sie zeigt den Monatsbeitrag.",
+            "Sie bezeichnet das Gerät.",
+            "Sie nennt den Einzugstag."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Bei wem meldete Ivo zunächst seinen Einzug?",
+          "o": [
+            "Bei seiner Schule",
+            "Bei der Postfiliale",
+            "Beim örtlichen Grundversorger"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was konnte nur für die Zukunft gelten?",
+          "o": [
+            "Der Anbieterwechsel",
+            "Das Foto vom Einzug",
+            "Die Notiz des Zählerstands"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Strom fließt auch ohne vorbereiteten Tarif",
+      "absaetze": [
+        "Beim Einzug in seine Dresdner Wohnung schaltete Ivo zuerst das Licht an. Er hatte noch keinen Liefervertrag abgeschlossen und fragte sich, wer den Strom jetzt bezahlte. Seine Vermieterin erklärte, dass Strom hier nicht zu den Nebenkosten gehörte. Sie zeigte ihm den richtigen Zähler im Keller. Ivo fotografierte Nummer und Stand und notierte den Tag der Übergabe.",
+        "Wenn ein Haushaltskunde ohne anderen Liefervertrag Strom nutzt, entsteht grundsätzlich ein Vertrag in der *Grundversorgung*. Ivo musste deshalb seinen Einzug und die Daten beim zuständigen Unternehmen melden. Das funktionierende Licht bedeutete nicht, dass die Energie kostenlos war. Den Namen des örtlichen Grundversorgers fand er über dessen Informationen zur Anmeldung.",
+        "Danach verglich Ivo andere Angebote. Er prüfte den festen *Grundpreis* und den Preis je verbrauchter Kilowattstunde. Auch Laufzeit und Kündigungsbedingungen waren ihm wichtig. Ein neuer Anbieter sollte die *Belieferung* übernehmen, sobald der Wechsel möglich war. Rückwirkend ließ sich der Zeitraum seit dem Einzug dadurch nicht einem günstigeren Tarif zuordnen.",
+        "Ivo wartete auf die Bestätigung des Lieferbeginns. Zum Wechsel notierte er erneut den Zählerstand, damit die Verbräuche richtig *abgerechnet* werden konnten. Die Unterlagen legte er gemeinsam ab. Bei der ersten Rechnung wollte er die angegebenen Daten mit seinen Fotos *vergleichen*."
+      ],
+      "woerter": [
+        {
+          "de": "die Grundversorgung",
+          "en": "default energy supply",
+          "tr": "temel enerji tedariki",
+          "sq": "furnizimi bazë me energji",
+          "uk": "базове постачання енергії",
+          "ar": "التزويد الأساسي بالطاقة",
+          "fa": "تأمین پایه انرژی"
+        },
+        {
+          "de": "der Grundpreis",
+          "en": "fixed basic charge",
+          "tr": "sabit ücret",
+          "sq": "tarifa bazë fikse",
+          "uk": "фіксована базова плата",
+          "ar": "الرسم الأساسي الثابت",
+          "fa": "هزینه ثابت"
+        },
+        {
+          "de": "die Belieferung",
+          "en": "supply",
+          "tr": "tedarik",
+          "sq": "furnizimi",
+          "uk": "постачання",
+          "ar": "التزويد",
+          "fa": "تأمین"
+        },
+        {
+          "de": "abrechnen",
+          "en": "to bill",
+          "tr": "faturalandırmak",
+          "sq": "faturoj",
+          "uk": "виставляти рахунок",
+          "ar": "يحسب الفاتورة",
+          "fa": "صورتحساب صادر کردن"
+        },
+        {
+          "de": "vergleichen",
+          "en": "to compare",
+          "tr": "karşılaştırmak",
+          "sq": "krahasoj",
+          "uk": "порівнювати",
+          "ar": "يقارن",
+          "fa": "مقایسه کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was bedeutete das funktionierende Licht nicht?",
+          "o": [
+            "Dass der Schalter funktionierte",
+            "Dass die Wohnung Strom hatte",
+            "Dass der Strom kostenlos war"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Welche beiden Preisbestandteile prüfte Ivo?",
+          "o": [
+            "Grundpreis und Preis je Kilowattstunde",
+            "Miete und Pfand",
+            "Porto und Verpackung"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum notierte er beim Wechsel erneut den Stand?",
+          "o": [
+            "Um die Zählernummer zu ändern",
+            "Für die richtige Abrechnung der Verbräuche",
+            "Um seine Miete zu berechnen"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Der Lieferbeginn lässt sich nicht zurückdrehen",
+      "absaetze": [
+        "Ivo hatte bei seinem Umzug nach Dresden vieles organisiert, nur den Stromvertrag nicht. Als das Licht in der neuen Wohnung trotzdem anging, war er zunächst erleichtert. Bei der Übergabe stellte sich heraus, dass die Stromkosten separat zu tragen waren. Seine Vermieterin zeigte ihm den zugehörigen Zähler. Ivo fotografierte das Gerät und hielt Datum, Nummer und Stand schriftlich fest.",
+        "Durch die Stromnutzung ohne anderweitigen Liefervertrag kam grundsätzlich ein Vertrag mit dem örtlichen Grundversorger zustande. Ivo meldete sich dort *unverzüglich* mit seinen Einzugsdaten. Anschließend suchte er nach einem anderen Tarif. Dabei verglich er nicht nur einen beworbenen Monatsbetrag, sondern auch Grundpreis, *Arbeitspreis*, Laufzeit und Kündigungsbedingungen. Der monatliche Abschlag wäre zunächst eine Vorauszahlung, nicht schon die endgültige Abrechnung seines Verbrauchs.",
+        "Bei seiner Recherche stieß Ivo auf den beschleunigten technischen Lieferantenwechsel. Dieser verkürzt jedoch nicht automatisch bestehende *Vertragsfristen*. Auch kann ein neuer Stromlieferant den bereits vergangenen Zeitraum seit dem Einzug nicht rückwirkend übernehmen. Ivo ließ sich deshalb den künftigen Lieferbeginn bestätigen, statt anzunehmen, der ausgewählte Tarif gelte ab seinem ersten Tag in der Wohnung.",
+        "Zum Wechsel las er den Zähler erneut ab und übermittelte den Stand an die beteiligten Stellen. Die Nummer des Geräts prüfte er dabei besonders sorgfältig, weil im Keller mehrere ähnliche Zähler nebeneinander hingen. So ließ sich seine Wohnung eindeutig *zuordnen*. Die Fotos speicherte Ivo mit dem jeweiligen Datum. Als die erste Abrechnung kam, konnte er Beginn und Ende des berechneten Zeitraums anhand seiner Unterlagen *nachvollziehen*."
+      ],
+      "woerter": [
+        {
+          "de": "unverzüglich",
+          "en": "without delay",
+          "tr": "gecikmeden",
+          "sq": "pa vonesë",
+          "uk": "без зволікання",
+          "ar": "دون تأخير",
+          "fa": "بی‌درنگ"
+        },
+        {
+          "de": "der Arbeitspreis",
+          "en": "price per unit consumed",
+          "tr": "tüketim birim fiyatı",
+          "sq": "çmimi për njësi të konsumuar",
+          "uk": "ціна за одиницю споживання",
+          "ar": "سعر وحدة الاستهلاك",
+          "fa": "قیمت هر واحد مصرف"
+        },
+        {
+          "de": "die Vertragsfrist",
+          "en": "contractual time limit",
+          "tr": "sözleşme süresi",
+          "sq": "afati kontraktual",
+          "uk": "договірний строк",
+          "ar": "المهلة التعاقدية",
+          "fa": "مهلت قراردادی"
+        },
+        {
+          "de": "zuordnen",
+          "en": "to assign correctly",
+          "tr": "eşleştirmek",
+          "sq": "caktoj saktë",
+          "uk": "співвідносити",
+          "ar": "يربط على نحو صحيح",
+          "fa": "تطبیق دادن"
+        },
+        {
+          "de": "nachvollziehen",
+          "en": "to trace and understand",
+          "tr": "izleyip anlamak",
+          "sq": "kuptoj hap pas hapi",
+          "uk": "простежувати й розуміти",
+          "ar": "يتتبّع ويفهم",
+          "fa": "پیگیری و درک کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welche Kosten gehörten hier nicht zur Miete?",
+          "o": [
+            "Die Stromkosten",
+            "Alle Kosten der Wohnung",
+            "Die Kosten für das Treppenhauslicht"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was verkürzt der technische Wechsel nicht automatisch?",
+          "o": [
+            "Den Weg zum Keller",
+            "Die Nummer des Zählers",
+            "Vertragliche Fristen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum prüfte Ivo die Gerätenummer genau?",
+          "o": [
+            "Die Wohnung hatte kein Fenster.",
+            "Im Keller standen mehrere ähnliche Zähler.",
+            "Der neue Anbieter verkaufte Zähler."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Zwischen Stromfluss und Vertragsbeginn",
+      "absaetze": [
+        "Das Licht funktionierte, noch bevor Ivo den ersten Karton in seine Dresdner Wohnung getragen hatte. Für einen Augenblick schien damit auch die Stromfrage erledigt. Bei der Übergabe erklärte die Vermieterin jedoch, die Versorgung seiner Wohnung sei nicht in der Miete enthalten. Sie zeigte ihm den Zähler im Keller. Ivo fotografierte ihn und notierte Nummer, Stand und Datum, ohne zu ahnen, wie hilfreich diese Angaben bei der späteren *Abgrenzung* seines Verbrauchs sein würden.",
+        "Da er keinen anderen Liefervertrag vorbereitet hatte, begründete die tatsächliche Stromnutzung grundsätzlich ein Vertragsverhältnis in der örtlichen Grundversorgung. Ivo teilte dem Unternehmen seinen Einzug mit und suchte anschließend nach einem günstigeren Angebot. Er wollte vermeiden, einen auffällig niedrigen Abschlag mit niedrigen tatsächlichen Kosten *gleichzusetzen*. Entscheidend waren unter anderem Grundpreis und Verbrauchspreis; Laufzeit und Kündigungsbedingungen las er ebenso aufmerksam.",
+        "Eine Nachricht über den beschleunigten technischen Lieferantenwechsel ließ ihn zunächst hoffen, der neue Tarif könne auch die bereits verbrauchte Energie erfassen. Das sei nicht möglich, erfuhr er: Ein Wechsel des Stromlieferanten lasse sich nicht *rückwirkend* durchführen. Der technische Prozess und die vertraglichen Bindungen seien außerdem auseinanderzuhalten. Ein schneller Datenaustausch hebe keine vereinbarte Kündigungsfrist auf. Ivo wartete deshalb auf einen ausdrücklich bestätigten Lieferbeginn, statt einen Termin aus der Werbung zu übernehmen.",
+        "Als der Wechsel bevorstand, ging er erneut in den Keller. Mehrere Zähler sahen beinahe gleich aus; er verglich die Gerätenummer mit dem Foto vom Einzug. Danach übermittelte er den aktuellen Stand. Die beiden Aufnahmen speicherte er getrennt mit ihren Daten, um die Verbrauchszeiträume *belegen* zu können. Bei der ersten Abrechnung kontrollierte er die Anfangs- und Endstände sowie den berechneten Zeitraum. Eine Zahl ließ sich auf dem Bildschirm schlecht lesen. Ivo vergrößerte sein Foto und verglich die Ziffern einzeln, bevor er die Rechnung zu den übrigen Unterlagen *abheftete*."
+      ],
+      "woerter": [
+        {
+          "de": "die Abgrenzung",
+          "en": "separation, allocation",
+          "tr": "ayrım",
+          "sq": "ndarja e qartë",
+          "uk": "розмежування",
+          "ar": "الفصل والتحديد",
+          "fa": "تفکیک"
+        },
+        {
+          "de": "gleichsetzen",
+          "en": "to equate",
+          "tr": "eş tutmak",
+          "sq": "barazoj",
+          "uk": "ототожнювати",
+          "ar": "يساوي بين",
+          "fa": "یکسان دانستن"
+        },
+        {
+          "de": "rückwirkend",
+          "en": "retroactively",
+          "tr": "geriye dönük",
+          "sq": "me fuqi prapavepruese",
+          "uk": "заднім числом",
+          "ar": "بأثر رجعي",
+          "fa": "با اثر عطف به ماسبق"
+        },
+        {
+          "de": "belegen",
+          "en": "to substantiate",
+          "tr": "belgelemek",
+          "sq": "dëshmoj me dokumente",
+          "uk": "підтверджувати",
+          "ar": "يثبت بالمستندات",
+          "fa": "با مدرک ثابت کردن"
+        },
+        {
+          "de": "abheften",
+          "en": "to file in a binder",
+          "tr": "dosyalamak",
+          "sq": "fus në dosje",
+          "uk": "підшивати",
+          "ar": "يحفظ في ملف",
+          "fa": "بایگانی کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was wollte Ivo beim Tarifvergleich vermeiden?",
+          "o": [
+            "Seinen tatsächlichen Verbrauch zu prüfen",
+            "Die Vertragsbedingungen zu lesen",
+            "Einen niedrigen Abschlag mit niedrigen Gesamtkosten gleichzusetzen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was war trotz beschleunigtem Wechsel nicht möglich?",
+          "o": [
+            "Eine Bestätigung des Lieferbeginns",
+            "Eine rückwirkende Übernahme durch den neuen Lieferanten",
+            "Ein Vergleich mehrerer Angebote"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum vergrößerte Ivo sein Foto?",
+          "o": [
+            "Eine Zahl war auf dem Bildschirm schlecht lesbar.",
+            "Er wollte eine neue Wohnung suchen.",
+            "Er hatte die Gerätenummer absichtlich geändert."
+          ],
+          "c": 0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,433 @@
+{
+  "id": "schufa",
+  "kurz": "Schufa-Auskunft",
+  "untertitel": "Linh braucht ein Papier für den Vermieter",
+  "bereich": "Ämter und Papiere",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Linh sucht eine Wohnung",
+      "absaetze": [
+        "Linh ist neu in Hannover. Sie sucht eine Wohnung. Am Samstag sieht sie eine kleine Wohnung an. Die Wohnung ist hell und *ruhig*. Linh möchte sie gern *mieten*.",
+        "Der Vermieter möchte Linh nehmen. Er sagt: „Ich brauche noch Ihre Schufa-Auskunft.“ Linh kennt das Wort nicht. Der Vermieter erklärt es. Die Schufa ist eine *Firma*. Sie sammelt Informationen: Bezahlt eine Person ihre *Rechnungen*? Der Vermieter möchte sicher sein. Er will jeden Monat seine Miete bekommen.",
+        "Zu Hause sucht Linh im Internet. Sie findet die Seite von der Schufa. Dort bestellt sie ihre Auskunft. Bald ist das Papier da. Alles ist in Ordnung. Sie *schickt* das Papier an den Vermieter und wartet auf seine Antwort."
+      ],
+      "woerter": [
+        {
+          "de": "ruhig",
+          "en": "quiet",
+          "tr": "sessiz, sakin",
+          "sq": "i qetë",
+          "uk": "тихий",
+          "ar": "هادئ",
+          "fa": "آرام"
+        },
+        {
+          "de": "mieten",
+          "en": "to rent",
+          "tr": "kiralamak",
+          "sq": "marr me qira",
+          "uk": "винаймати",
+          "ar": "يستأجر",
+          "fa": "اجاره کردن"
+        },
+        {
+          "de": "die Firma",
+          "en": "company",
+          "tr": "şirket",
+          "sq": "firma",
+          "uk": "фірма",
+          "ar": "الشركة",
+          "fa": "شرکت"
+        },
+        {
+          "de": "die Rechnung",
+          "en": "bill",
+          "tr": "fatura",
+          "sq": "fatura",
+          "uk": "рахунок",
+          "ar": "الفاتورة",
+          "fa": "صورت‌حساب، قبض"
+        },
+        {
+          "de": "schicken",
+          "en": "to send",
+          "tr": "göndermek",
+          "sq": "dërgoj",
+          "uk": "надсилати",
+          "ar": "يرسل",
+          "fa": "فرستادن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was sucht Linh in Hannover?",
+          "o": [
+            "Eine Arbeit",
+            "Eine Schule",
+            "Eine Wohnung"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was ist die Schufa?",
+          "o": [
+            "Eine Firma",
+            "Ein Amt",
+            "Eine Bank"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wo bestellt Linh ihre Auskunft?",
+          "o": [
+            "Beim Vermieter",
+            "Im Internet",
+            "Bei der Post"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Ein Papier für den Vermieter",
+      "absaetze": [
+        "Linh ist vor kurzem nach Hannover gezogen und suchte eine Wohnung. Bei einer *Besichtigung* gefiel ihr eine kleine Wohnung gut. Vor dem Vertrag wollte der Vermieter einige Papiere sehen. Er fragte auch nach einer Schufa-Auskunft.",
+        "Er erklärte Linh, dass die Schufa eine private Firma ist. Sie *speichert* Informationen über Verträge und Rechnungen. Wenn jemand seine Rechnungen lange nicht bezahlt, kann das dort stehen. Viele Vermieter möchten diese Auskunft sehen, weil sie wissen wollen, ob die Miete *pünktlich* kommt.",
+        "Am Abend las Linh die Internetseite von der Schufa. Eine Auskunft für Vermieter kostet Geld. Es gibt aber auch eine *kostenlose* Kopie von den eigenen Daten. Linh wählte die Auskunft für Vermieter, weil dort nur die wichtigen Informationen stehen.",
+        "Bald hatte sie das Papier. Das Papier zeigte keine negativen *Einträge*, aber auch keine einzelnen Verträge. Linh schickte die Auskunft an den Vermieter und legte eine Kopie von ihrem Arbeitsvertrag dazu."
+      ],
+      "woerter": [
+        {
+          "de": "die Besichtigung",
+          "en": "viewing (of a flat)",
+          "tr": "daire gezme, ev görme",
+          "sq": "vizita për të parë banesën",
+          "uk": "огляд (квартири)",
+          "ar": "معاينة الشقة",
+          "fa": "بازدید (از خانه)"
+        },
+        {
+          "de": "speichern",
+          "en": "to store",
+          "tr": "kaydetmek, saklamak",
+          "sq": "ruaj (të dhëna)",
+          "uk": "зберігати",
+          "ar": "يخزّن",
+          "fa": "ذخیره کردن"
+        },
+        {
+          "de": "pünktlich",
+          "en": "on time",
+          "tr": "zamanında",
+          "sq": "në kohë",
+          "uk": "вчасно",
+          "ar": "في الموعد",
+          "fa": "به‌موقع"
+        },
+        {
+          "de": "kostenlos",
+          "en": "free of charge",
+          "tr": "ücretsiz",
+          "sq": "falas",
+          "uk": "безкоштовний",
+          "ar": "مجاني",
+          "fa": "رایگان"
+        },
+        {
+          "de": "der Eintrag",
+          "en": "entry, record",
+          "tr": "kayıt",
+          "sq": "shënimi, regjistrimi",
+          "uk": "запис",
+          "ar": "القيد المسجَّل",
+          "fa": "مورد ثبت‌شده"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum möchten viele Vermieter die Auskunft sehen?",
+          "o": [
+            "Sie wollen wissen, ob die Miete pünktlich kommt.",
+            "Sie wollen wissen, woher jemand kommt.",
+            "Sie brauchen sie für das Amt."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche Auskunft wählte Linh?",
+          "o": [
+            "Die kostenlose Kopie von ihren Daten",
+            "Die Auskunft für Vermieter",
+            "Gar keine Auskunft"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was zeigte die Auskunft für Vermieter?",
+          "o": [
+            "Alle einzelnen Verträge",
+            "Linhs monatliches Gehalt",
+            "Keine negativen Einträge"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Was in der Schufa-Auskunft steht",
+      "absaetze": [
+        "Nach langer Suche fand Linh in Hannover eine Wohnung, die ihr gefiel. Bei der Besichtigung waren noch andere *Bewerber* da. Später wählte der Vermieter Linh aus und bat vor dem Vertragsabschluss um eine Schufa-Auskunft. Linh, die erst kurz in Deutschland lebte, hatte das Wort noch nie gehört.",
+        "Eine Kollegin erklärte ihr, worum es ging. Die Schufa ist keine Behörde, sondern ein privates Unternehmen, eine *Auskunftei*. Banken und andere Vertragspartner melden bestimmte Vertragsdaten und Zahlungsstörungen; nicht jede Rechnung wird erfasst. Vermieter fragen danach, weil sie wissen möchten, ob ein Mieter *zuverlässig* zahlt. Ein Gesetz, das die Auskunft vorschreibt, gibt es nicht; trotzdem verlangen viele Vermieter sie.",
+        "Auf der Internetseite der Schufa fand Linh zwei Wege. Jeder kann kostenlos eine Kopie der Daten bestellen, die über ihn gespeichert sind. Diese *Datenkopie* enthält aber viele persönliche Einzelheiten und ist nicht für andere gedacht. Für Vermieter gibt es deshalb eine Auskunft, die Geld kostet und nur das Wichtigste zeigt. Linh entschied sich für diese.",
+        "Das Dokument bestätigte, dass keine negativen Zahlungseinträge vorlagen. Einzelne Konten und Verträge waren darin nicht aufgeführt. Die Nachweise gehören erst unmittelbar vor den Vertragsabschluss. Linh schickte die Auskunft zusammen mit ihren *Gehaltsnachweisen* ab und wartete auf den Anruf des Vermieters."
+      ],
+      "woerter": [
+        {
+          "de": "der Bewerber",
+          "en": "applicant",
+          "tr": "başvuran, aday",
+          "sq": "aplikanti",
+          "uk": "претендент, кандидат",
+          "ar": "المتقدّم بالطلب",
+          "fa": "متقاضی"
+        },
+        {
+          "de": "die Auskunftei",
+          "en": "credit reference agency",
+          "tr": "kredi kayıt bürosu",
+          "sq": "agjencia e informacionit të kreditit",
+          "uk": "кредитне бюро",
+          "ar": "مكتب المعلومات الائتمانية",
+          "fa": "مؤسسهٔ اعتبارسنجی"
+        },
+        {
+          "de": "zuverlässig",
+          "en": "reliable",
+          "tr": "güvenilir",
+          "sq": "i besueshëm",
+          "uk": "надійний",
+          "ar": "موثوق",
+          "fa": "قابل‌اعتماد"
+        },
+        {
+          "de": "die Datenkopie",
+          "en": "copy of one's stored data",
+          "tr": "kişisel veri kopyası",
+          "sq": "kopja e të dhënave",
+          "uk": "копія даних",
+          "ar": "نسخة البيانات",
+          "fa": "رونوشت داده‌ها"
+        },
+        {
+          "de": "der Gehaltsnachweis",
+          "en": "proof of salary, payslip",
+          "tr": "maaş belgesi",
+          "sq": "vërtetimi i pagës",
+          "uk": "довідка про зарплату",
+          "ar": "إثبات الراتب",
+          "fa": "فیش حقوقی، گواهی حقوق"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist die Schufa?",
+          "o": [
+            "Eine Behörde der Stadt",
+            "Ein privates Unternehmen",
+            "Eine Abteilung der Bank"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum ist die kostenlose Datenkopie nicht für andere gedacht?",
+          "o": [
+            "Sie ist nur wenige Tage gültig.",
+            "Sie ist auf Englisch geschrieben.",
+            "Sie enthält viele persönliche Einzelheiten."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was stand in Linhs Auskunft?",
+          "o": [
+            "Dass keine negativen Zahlungseinträge vorlagen",
+            "Ihre Miete und ihr Gehalt",
+            "Mehrere unbezahlte Rechnungen"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Bonität auf einem Blatt Papier",
+      "absaetze": [
+        "Als Linh in Hannover für eine Wohnung ausgewählt wurde, wurde sie vom Vermieter um eine Selbstauskunft, Gehaltsnachweise und eine Schufa-Auskunft gebeten. Mit den ersten beiden Begriffen konnte sie etwas anfangen, mit dem dritten nicht. Sie erkundigte sich bei einer Kollegin und las anschließend auf der Internetseite des Unternehmens nach.",
+        "Die Schufa ist eine privatwirtschaftliche Auskunftei. Ihr werden von Banken, Versandhändlern, Telefonanbietern und anderen Vertragspartnern Daten übermittelt: etwa über Konten, Kredite und unter gesetzlichen Voraussetzungen über unbezahlte Forderungen. Aus diesen Angaben wird eine Einschätzung der *Bonität* abgeleitet, also der Wahrscheinlichkeit, dass jemand seinen Zahlungspflichten nachkommt. Vermieter verlangen die Auskunft häufig, um das Risiko von Mietausfällen zu *verringern*; gesetzlich vorgeschrieben ist sie nicht. Bonitätsnachweise dürfen erst unmittelbar vor dem Vertragsabschluss verlangt werden.",
+        "Linh stellte fest, dass zwei Dokumente leicht verwechselt werden. Die kostenlose Datenkopie, auf die jede Person einen gesetzlichen *Anspruch* hat, listet sämtliche gespeicherten Daten auf und ist für die eigene Kontrolle gedacht. Für die Weitergabe an Dritte wird eine kostenpflichtige Auskunft angeboten, die nur die für Vermieter wesentlichen Angaben enthält. Manche Vermieter akzeptieren auch andere Nachweise; das muss im Einzelfall erfragt werden.",
+        "Linh bestellte die Auskunft für Vermieter. Im Dokument war *verzeichnet*, dass keine negativen Zahlungseinträge vorlagen; einzelne Konten oder Verträge wurden dem Vermieter damit nicht offengelegt. Sie reichte das Dokument mit den übrigen Unterlagen ein und bewahrte eine Kopie auf, um sie bei Bedarf auch anderen Vermietern *vorlegen* zu können."
+      ],
+      "woerter": [
+        {
+          "de": "die Bonität",
+          "en": "creditworthiness",
+          "tr": "kredi itibarı, ödeme gücü",
+          "sq": "aftësia paguese",
+          "uk": "кредитоспроможність",
+          "ar": "الجدارة الائتمانية",
+          "fa": "اعتبار مالی"
+        },
+        {
+          "de": "verringern",
+          "en": "to reduce",
+          "tr": "azaltmak",
+          "sq": "zvogëloj",
+          "uk": "зменшувати",
+          "ar": "يقلّل",
+          "fa": "کاهش دادن"
+        },
+        {
+          "de": "der Anspruch",
+          "en": "entitlement, legal right",
+          "tr": "(yasal) hak",
+          "sq": "e drejta (ligjore)",
+          "uk": "право (на щось)",
+          "ar": "الحق القانوني",
+          "fa": "حق (قانونی)"
+        },
+        {
+          "de": "verzeichnen",
+          "en": "to record, to list",
+          "tr": "kaydetmek",
+          "sq": "regjistroj",
+          "uk": "фіксувати, реєструвати",
+          "ar": "يسجّل، يدوّن",
+          "fa": "ثبت کردن"
+        },
+        {
+          "de": "vorlegen",
+          "en": "to present (a document)",
+          "tr": "ibraz etmek, sunmak",
+          "sq": "paraqes",
+          "uk": "пред'являти, подавати",
+          "ar": "يبرز، يقدّم",
+          "fa": "ارائه دادن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welchen der drei Begriffe kannte Linh nicht?",
+          "o": [
+            "Selbstauskunft",
+            "Gehaltsnachweise",
+            "Schufa-Auskunft"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wofür ist die kostenlose Datenkopie gedacht?",
+          "o": [
+            "Für die eigene Kontrolle",
+            "Für die Weitergabe an Vermieter",
+            "Für die Bank"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was war in Linhs Auskunft verzeichnet?",
+          "o": [
+            "Ein Kredit und zwei Mahnungen",
+            "Dass keine negativen Zahlungseinträge vorlagen",
+            "Überhaupt nichts"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Beinahe das falsche Papier",
+      "absaetze": [
+        "Dass ihr künftiger Vermieter eine Schufa-Auskunft sehen wolle, erfuhr Linh nach der Zusage für die Wohnung. In Hannover, so der Mann, sei das *gang und gäbe*; vor dem Vertragsabschluss wolle er die Zahlungsfähigkeit prüfen und benötige dafür noch Unterlagen. Linh nickte, obwohl sie nicht wusste, was gemeint war, und nahm sich vor, der Sache noch am selben Abend nachzugehen.",
+        "Ihre Recherche ergab Folgendes: Bei der Schufa handelt es sich nicht um eine staatliche Stelle, sondern um ein privates Unternehmen, dem Banken, Händler und Telefonanbieter Angaben über Verträge und deren Verlauf *übermitteln*. Daraus ergibt sich ein Bild davon, wie verlässlich jemand bisher gezahlt hat. Eine gesetzliche Pflicht, dem Vermieter ein solches Dokument vorzulegen, besteht nicht; entsprechende Nachweise dürfen erst unmittelbar vor dem Vertragsabschluss verlangt werden.",
+        "Beinahe hätte Linh das falsche Papier bestellt. Die kostenlose Datenkopie, die jedem nach dem Datenschutzrecht zusteht, hätte dem Vermieter weit mehr *preisgegeben*, als er für seine Entscheidung braucht, nämlich die bei der Auskunftei gespeicherten Vertrags- und Kontodaten. Für Wohnungsbewerbungen bietet das Unternehmen deshalb eine kostenpflichtige Auskunft an, deren für Dritte bestimmter Teil sich auf das Wesentliche beschränkt. Hätte Linh mehr Zeit gehabt, so hätte sie zunächst die Datenkopie angefordert, um ihre Einträge auf Fehler zu prüfen; unrichtige Angaben lassen sich *berichtigen*. So aber entschied sie sich gleich für die Auskunft für Vermieter.",
+        "Das Dokument fiel knapp aus. Als jemand, der erst vor wenigen Monaten zugezogen war, war Linh für die Auskunftei nahezu ein *unbeschriebenes Blatt*: die Auskunft bestätigte lediglich, dass keine negativen Zahlungseinträge vorlagen. Ob dem Vermieter das genüge, konnte sie nicht wissen, weshalb sie Arbeitsvertrag und Gehaltsnachweise beifügte. Sie schickte alles am nächsten Morgen ab und legte eine Kopie in ihre Mappe."
+      ],
+      "woerter": [
+        {
+          "de": "gang und gäbe",
+          "en": "common practice",
+          "tr": "olağan, yaygın uygulama",
+          "sq": "gjë e zakonshme, praktikë e përhapur",
+          "uk": "звична річ, поширена практика",
+          "ar": "أمر شائع ومعتاد",
+          "fa": "رایج و معمول"
+        },
+        {
+          "de": "übermitteln",
+          "en": "to transmit, to pass on",
+          "tr": "iletmek",
+          "sq": "përcjell, transmetoj",
+          "uk": "передавати",
+          "ar": "ينقل، يبلّغ",
+          "fa": "انتقال دادن، ارسال کردن"
+        },
+        {
+          "de": "preisgeben",
+          "en": "to reveal, to disclose",
+          "tr": "açığa vurmak, ifşa etmek",
+          "sq": "zbuloj, nxjerr në shesh",
+          "uk": "розкривати",
+          "ar": "يكشف، يفشي",
+          "fa": "فاش کردن"
+        },
+        {
+          "de": "berichtigen",
+          "en": "to correct, to rectify",
+          "tr": "düzeltmek",
+          "sq": "korrigjoj",
+          "uk": "виправляти",
+          "ar": "يصحّح",
+          "fa": "تصحیح کردن"
+        },
+        {
+          "de": "ein unbeschriebenes Blatt",
+          "en": "an unknown quantity (lit. a blank sheet)",
+          "tr": "hakkında hiçbir şey bilinmeyen kişi (boş sayfa)",
+          "sq": "njeri për të cilin nuk dihet asgjë (fletë e bardhë)",
+          "uk": "людина, про яку нічого не відомо (чистий аркуш)",
+          "ar": "شخص لا يُعرف عنه شيء (صفحة بيضاء)",
+          "fa": "کسی که چیزی از او معلوم نیست (برگ سفید)"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann wollte der Vermieter die Zahlungsfähigkeit prüfen?",
+          "o": [
+            "Noch während der Besichtigung",
+            "Vor dem Vertragsabschluss",
+            "Nach einem Gespräch mit der Schufa"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum wäre die kostenlose Datenkopie das falsche Papier gewesen?",
+          "o": [
+            "Sie hätte dem Vermieter weit mehr preisgegeben, als er braucht.",
+            "Sie wäre für Linh zu teuer gewesen.",
+            "Sie enthält keine Angaben über Verträge."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum fügte Linh Arbeitsvertrag und Gehaltsnachweise bei?",
+          "o": [
+            "Weil die Schufa es verlangte",
+            "Weil ihre Auskunft negative Einträge enthielt",
+            "Weil sie nicht wusste, ob dem Vermieter die knappe Auskunft genüge"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

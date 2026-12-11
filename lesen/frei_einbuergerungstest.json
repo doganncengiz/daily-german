@@ -1,0 +1,433 @@
+{
+  "id": "einbuergerungstest",
+  "kurz": "Einbürgerungstest",
+  "untertitel": "Tarik meldet sich an, lernt und geht zur Prüfung",
+  "bereich": "Ämter und Papiere",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Tarik lernt für den Test",
+      "absaetze": [
+        "Tarik wohnt in Kassel. Er möchte einen deutschen Pass. Dafür braucht er einen *Test*. Der Test heißt Einbürgerungstest. Tarik geht zur Volkshochschule. Dort meldet er sich an. Er zeigt seinen *Ausweis* und bekommt einen Termin.",
+        "Zu Hause lernt Tarik jeden Abend. Die *Fragen* stehen im Internet. Zu jeder Frage gibt es vier *Antworten*. Nur eine Antwort ist richtig. Die Fragen sind über Deutschland: über Geschichte, Politik und das Leben hier.",
+        "Dann kommt der Tag der *Prüfung*. Tarik nimmt seinen Ausweis mit. Jeder bekommt ein Blatt mit Fragen. Tarik liest langsam und macht seine Kreuze. Dann gibt er das Blatt ab. Das Ergebnis kommt später mit der Post."
+      ],
+      "woerter": [
+        {
+          "de": "der Test",
+          "en": "test",
+          "tr": "test",
+          "sq": "testi",
+          "uk": "тест",
+          "ar": "الاختبار",
+          "fa": "آزمون"
+        },
+        {
+          "de": "der Ausweis",
+          "en": "ID card",
+          "tr": "kimlik",
+          "sq": "letërnjoftimi",
+          "uk": "посвідчення особи",
+          "ar": "بطاقة الهوية",
+          "fa": "کارت شناسایی"
+        },
+        {
+          "de": "die Frage",
+          "en": "question",
+          "tr": "soru",
+          "sq": "pyetja",
+          "uk": "запитання",
+          "ar": "السؤال",
+          "fa": "سؤال"
+        },
+        {
+          "de": "die Antwort",
+          "en": "answer",
+          "tr": "cevap",
+          "sq": "përgjigjja",
+          "uk": "відповідь",
+          "ar": "الجواب",
+          "fa": "جواب"
+        },
+        {
+          "de": "die Prüfung",
+          "en": "exam",
+          "tr": "sınav",
+          "sq": "provimi",
+          "uk": "іспит",
+          "ar": "الامتحان",
+          "fa": "امتحان"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo meldet sich Tarik an?",
+          "o": [
+            "Bei der Post",
+            "Bei der Volkshochschule",
+            "Bei seiner Bank"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie viele Antworten gibt es zu jeder Frage?",
+          "o": [
+            "Vier",
+            "Zwei",
+            "Zehn"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie kommt das Ergebnis?",
+          "o": [
+            "Am Telefon",
+            "Sofort im Raum",
+            "Später mit der Post"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Anmelden, lernen, Prüfungstag",
+      "absaetze": [
+        "Tarik lebt seit Jahren in Kassel und möchte Deutscher werden. Im Amt hat man ihm gesagt, dass er dafür den Einbürgerungstest braucht. Den Test macht man nicht im Amt, sondern bei einer *Prüfstelle*. Für Tarik war das eine Volkshochschule in seiner Nähe.",
+        "Mit seinem Ausweis ging Tarik dorthin und *meldete* sich an. Er bezahlte die *Gebühr* und bekam einen Termin. Wie lange man auf einen Termin wartet, ist in jeder Stadt anders.",
+        "Dann lernte er. Alle möglichen Fragen sind öffentlich, und im Internet kann man sie *üben*. Der Test hat 33 Fragen. Drei betreffen sein Bundesland Hessen. Von vier Antworten ist eine richtig.",
+        "Am Prüfungstag zeigte Tarik seinen Ausweis und bekam einen Fragebogen. Er war ruhig, weil er gut gelernt hatte. Das *Ergebnis* bekam er nicht sofort. Es kam einige Wochen später mit der Post."
+      ],
+      "woerter": [
+        {
+          "de": "die Prüfstelle",
+          "en": "test centre",
+          "tr": "sınav merkezi",
+          "sq": "qendra e provimit",
+          "uk": "екзаменаційний центр",
+          "ar": "مركز الامتحان",
+          "fa": "مرکز آزمون"
+        },
+        {
+          "de": "sich anmelden (meldete sich … an)",
+          "en": "to register",
+          "tr": "kaydolmak",
+          "sq": "regjistrohem",
+          "uk": "записатися, зареєструватися",
+          "ar": "يسجّل نفسه",
+          "fa": "ثبت‌نام کردن"
+        },
+        {
+          "de": "die Gebühr",
+          "en": "fee",
+          "tr": "ücret, harç",
+          "sq": "tarifa",
+          "uk": "збір, плата",
+          "ar": "الرسوم",
+          "fa": "هزینه، کارمزد"
+        },
+        {
+          "de": "üben",
+          "en": "to practise",
+          "tr": "alıştırma yapmak",
+          "sq": "ushtroj",
+          "uk": "вправлятися, тренуватися",
+          "ar": "يتدرّب",
+          "fa": "تمرین کردن"
+        },
+        {
+          "de": "das Ergebnis",
+          "en": "result",
+          "tr": "sonuç",
+          "sq": "rezultati",
+          "uk": "результат",
+          "ar": "النتيجة",
+          "fa": "نتیجه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo macht man den Einbürgerungstest?",
+          "o": [
+            "Bei einer Prüfstelle",
+            "Im Amt",
+            "Zu Hause am Computer"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Worüber sind drei Fragen in Tariks Test?",
+          "o": [
+            "Über seine Arbeit",
+            "Über seine Familie",
+            "Über das Bundesland Hessen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wann bekam Tarik das Ergebnis?",
+          "o": [
+            "Sofort nach dem Test",
+            "Einige Wochen später",
+            "Schon vor dem Test"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "33 Fragen und ein Brief",
+      "absaetze": [
+        "Tarik lebte schon lange in Kassel, als er sich entschloss, die *Einbürgerung* zu beantragen. Bei der Behörde erfuhr er, dass er dafür unter anderem Kenntnisse über Deutschland nachweisen musste. Meistens geschieht das mit dem Einbürgerungstest. Die Behörde nannte ihm Prüfstellen in der Nähe; oft sind das Volkshochschulen.",
+        "Tarik meldete sich bei einer Volkshochschule an, bei der man persönlich mit einem Ausweis erscheinen musste. Wie die Anmeldung abläuft und wie lange man auf einen Termin wartet, unterscheidet sich von Ort zu Ort. Bis zum Termin lernte er mit dem *Fragenkatalog*, der öffentlich ist. Jede Frage, die im Test vorkommen kann, steht darin. Im Internet gibt es einen kostenlosen Übungstest des zuständigen Bundesamts.",
+        "Der Test besteht aus 33 Fragen, für die man 60 Minuten Zeit hat. Drei Fragen betreffen das eigene Bundesland. Man muss eine von vier Antworten *ankreuzen*. Mit 17 richtigen Antworten hat man *bestanden*.",
+        "Am Prüfungstag kontrollierte eine Mitarbeiterin zuerst die Ausweise. Dann bekam jeder einen Fragebogen. Tarik war früher fertig als gedacht, weil er die meisten Fragen wiedererkannte. Einige Wochen später lag ein Brief mit der *Bescheinigung* im Briefkasten. Tarik legte sie zu den Unterlagen für seinen Antrag."
+      ],
+      "woerter": [
+        {
+          "de": "die Einbürgerung",
+          "en": "naturalisation",
+          "tr": "vatandaşlığa kabul",
+          "sq": "natyralizimi, marrja e shtetësisë",
+          "uk": "натуралізація, набуття громадянства",
+          "ar": "التجنّس",
+          "fa": "تابعیت‌گیری، اعطای تابعیت"
+        },
+        {
+          "de": "der Fragenkatalog",
+          "en": "catalogue of questions",
+          "tr": "soru kataloğu",
+          "sq": "katalogu i pyetjeve",
+          "uk": "перелік запитань",
+          "ar": "قائمة الأسئلة",
+          "fa": "فهرست سؤال‌ها"
+        },
+        {
+          "de": "ankreuzen",
+          "en": "to tick, to mark with a cross",
+          "tr": "çarpı ile işaretlemek",
+          "sq": "shënoj me kryq",
+          "uk": "позначати хрестиком",
+          "ar": "يضع علامة (×)",
+          "fa": "علامت زدن"
+        },
+        {
+          "de": "bestehen",
+          "en": "to pass (an exam)",
+          "tr": "(sınavı) geçmek",
+          "sq": "kaloj (provimin)",
+          "uk": "скласти (іспит)",
+          "ar": "ينجح (في الامتحان)",
+          "fa": "قبول شدن (در امتحان)"
+        },
+        {
+          "de": "die Bescheinigung",
+          "en": "certificate",
+          "tr": "belge, yazılı onay",
+          "sq": "vërtetimi",
+          "uk": "довідка",
+          "ar": "الشهادة، الإفادة",
+          "fa": "گواهی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wer nannte Tarik die Prüfstellen in der Nähe?",
+          "o": [
+            "Sein Arbeitgeber",
+            "Ein Nachbar",
+            "Die Behörde"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was steht im Fragenkatalog?",
+          "o": [
+            "Nur die Fragen über Hessen",
+            "Jede Frage, die im Test vorkommen kann",
+            "Die Namen aller Prüfstellen"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was machte Tarik mit der Bescheinigung?",
+          "o": [
+            "Er legte sie zu den Unterlagen für seinen Antrag.",
+            "Er schickte sie an die Volkshochschule zurück.",
+            "Er warf sie nach dem Lesen weg."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Ein Nachweis unter mehreren",
+      "absaetze": [
+        "Wer die deutsche Staatsangehörigkeit beantragt, muss in der Regel nachweisen, dass er die Rechts- und Gesellschaftsordnung sowie die Lebensverhältnisse in Deutschland kennt. Für Tarik aus Kassel war der Einbürgerungstest die übliche Form dieses Nachweises; wer einen deutschen Schulabschluss besitzt, benötigt ihn in der Regel nicht. Der Test ist nur eine von mehreren *Voraussetzungen*, über die Tarik bei der Behörde informiert wurde.",
+        "Durchgeführt wird die Prüfung nicht von der Einbürgerungsbehörde selbst, sondern von zugelassenen Prüfstellen, häufig Volkshochschulen. Tarik ließ sich von der *zuständigen* Behörde eine Prüfstelle nennen und meldete sich dort mit seinem Ausweis an. Anmeldeverfahren und Wartezeiten sind je nach Ort verschieden; auch die Gebühr erfragte er vor Ort.",
+        "Zur Vorbereitung nutzte er den öffentlich zugänglichen Fragenkatalog. Daraus werden für jeden Fragebogen 33 Fragen zusammengestellt, von denen sich drei auf das jeweilige Bundesland beziehen. Mit dem Aufbau machte sich Tarik durch den Übungstest *vertraut*, den das zuständige Bundesamt im Internet anbietet. Von vier Antworten trifft genau eine zu.",
+        "Am Prüfungstag wurden zunächst die Ausweise kontrolliert und die Fragebögen ausgeteilt. Für die Bearbeitung standen 60 Minuten zur Verfügung; bestanden hat, wer mindestens 17 Fragen richtig beantwortet. Das Ergebnis wurde den Teilnehmenden nicht im Raum mitgeteilt, weil die *Auswertung* nicht in der Prüfstelle erfolgt. Nach einigen Wochen erhielt Tarik die Bescheinigung per Post. Wäre er durchgefallen, hätte er den Test wiederholen können. So aber *reichte* er das Dokument zusammen mit seinen übrigen Unterlagen bei der Behörde ein."
+      ],
+      "woerter": [
+        {
+          "de": "die Voraussetzung",
+          "en": "requirement, precondition",
+          "tr": "ön koşul",
+          "sq": "parakushti",
+          "uk": "передумова, вимога",
+          "ar": "الشرط المسبق",
+          "fa": "پیش‌شرط"
+        },
+        {
+          "de": "zuständig",
+          "en": "responsible, competent",
+          "tr": "yetkili",
+          "sq": "kompetent, përgjegjës",
+          "uk": "відповідальний, компетентний",
+          "ar": "المختصّ",
+          "fa": "مسئول، ذی‌صلاح"
+        },
+        {
+          "de": "sich vertraut machen (mit)",
+          "en": "to familiarise oneself (with)",
+          "tr": "aşina olmak, yakından tanımak",
+          "sq": "njihem (me)",
+          "uk": "ознайомитися (з)",
+          "ar": "يتعرّف جيدًا على",
+          "fa": "آشنا شدن (با)"
+        },
+        {
+          "de": "die Auswertung",
+          "en": "evaluation, marking",
+          "tr": "değerlendirme",
+          "sq": "vlerësimi",
+          "uk": "оцінювання, опрацювання результатів",
+          "ar": "التقييم",
+          "fa": "ارزیابی"
+        },
+        {
+          "de": "einreichen (reichte … ein)",
+          "en": "to submit",
+          "tr": "(belge) sunmak, teslim etmek",
+          "sq": "dorëzoj",
+          "uk": "подавати",
+          "ar": "يقدّم (مستندًا)",
+          "fa": "تحویل دادن، ارائه کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wer braucht den Test in der Regel nicht?",
+          "o": [
+            "Wer in Kassel wohnt",
+            "Wer einen deutschen Schulabschluss besitzt",
+            "Wer sich früh anmeldet"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum wurde das Ergebnis nicht im Raum mitgeteilt?",
+          "o": [
+            "Weil die Auswertung nicht in der Prüfstelle erfolgt",
+            "Weil die Zeit dafür nicht reichte",
+            "Weil Tarik zu früh gegangen war"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was hätte Tarik tun können, wenn er durchgefallen wäre?",
+          "o": [
+            "Eine andere Behörde wählen",
+            "Nur die drei Landesfragen neu beantworten",
+            "Den Test wiederholen"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Keine unbekannten Aufgaben",
+      "absaetze": [
+        "Als Tarik seinen Antrag auf Einbürgerung vorbereitete, ging er davon aus, der Test werde von der Behörde selbst abgenommen. Die Sachbearbeiterin stellte klar, dass dies nicht der Fall sei: Die Prüfung finde bei zugelassenen Prüfstellen statt, in vielen Städten bei der Volkshochschule, und die Anmeldung *obliege* ihm selbst. Wie viel *Vorlauf* einzuplanen sei, lasse sich nicht allgemein sagen, da die Termine je nach Ort unterschiedlich rasch vergeben würden.",
+        "Tarik meldete sich in Kassel an und begann noch am selben Abend mit der Vorbereitung. Anders als bei vielen Prüfungen gibt es beim Einbürgerungstest keine unbekannten Aufgaben: Sämtliche Fragen, die gestellt werden können, sind in einem öffentlichen Katalog enthalten, aus dem jeder Fragebogen zusammengestellt wird. Ein Bogen umfasst 33 Fragen, darunter drei zum jeweiligen Bundesland; als bestanden gilt der Test ab 17 richtigen Antworten. Tarik hätte den Katalog schlicht auswendig lernen können. Er zog es jedoch vor, sich die Hintergründe zu *erschließen*, und schlug nach, weshalb es in Deutschland Bundesländer mit eigenen Parlamenten gibt.",
+        "Am Prüfungstag wies er sich aus, erhielt einen Platz und einen Fragebogen. Die Aufsicht erläuterte, es dürften weder Handys noch Notizen benutzt werden, und wer mit seinem Nachbarn spreche, müsse damit rechnen, *ausgeschlossen* zu werden. Von den erlaubten 60 Minuten benötigte Tarik kaum die Hälfte. Bei zwei Fragen *schwankte* er zwischen zwei Antworten; er ließ sie zunächst offen und kehrte am Ende zu ihnen zurück.",
+        "Ob er bestanden habe, erfuhr er an diesem Vormittag nicht, denn die Bögen würden, so die Aufsicht, an das zuständige Bundesamt weitergeleitet und dort ausgewertet. Hätte er die nötige Punktzahl verfehlt, wäre eine Wiederholung möglich gewesen. Einige Wochen darauf traf die Bescheinigung ein. Tarik heftete sie zu den übrigen Nachweisen und vereinbarte einen Termin bei der Behörde, um den Antrag vollständig abzugeben."
+      ],
+      "woerter": [
+        {
+          "de": "obliegen",
+          "en": "to be someone's responsibility",
+          "tr": "birinin görevi olmak",
+          "sq": "është detyrë e dikujt",
+          "uk": "бути чиїмось обов'язком",
+          "ar": "يقع على عاتق (شخص)",
+          "fa": "بر عهدهٔ کسی بودن"
+        },
+        {
+          "de": "der Vorlauf",
+          "en": "lead time",
+          "tr": "önceden ayrılması gereken süre",
+          "sq": "koha paraprake e nevojshme",
+          "uk": "запас часу наперед",
+          "ar": "المدة التحضيرية المسبقة",
+          "fa": "زمان لازم از پیش"
+        },
+        {
+          "de": "sich etwas erschließen",
+          "en": "to work something out, to come to understand",
+          "tr": "kendi çabasıyla kavramak",
+          "sq": "e kuptoj vetë, e zbërthej",
+          "uk": "осягнути, з'ясувати для себе",
+          "ar": "يتوصّل إلى فهم الشيء",
+          "fa": "پی بردن، برای خود روشن کردن"
+        },
+        {
+          "de": "ausschließen",
+          "en": "to exclude, to disqualify",
+          "tr": "(sınavdan) çıkarmak",
+          "sq": "përjashtoj",
+          "uk": "виключити, усунути",
+          "ar": "يستبعد",
+          "fa": "محروم کردن، کنار گذاشتن"
+        },
+        {
+          "de": "schwanken",
+          "en": "to waver",
+          "tr": "kararsız kalmak, tereddüt etmek",
+          "sq": "lëkundem, ngurroj",
+          "uk": "вагатися",
+          "ar": "يتردّد",
+          "fa": "مردد بودن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wovon war Tarik zunächst ausgegangen?",
+          "o": [
+            "Dass der Test nur im Internet stattfinde",
+            "Dass er keinen Test brauche",
+            "Dass die Behörde den Test selbst abnehme"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie bereitete sich Tarik vor?",
+          "o": [
+            "Er schlug auch die Hintergründe der Fragen nach.",
+            "Er lernte ausschließlich die Antworten auswendig.",
+            "Er besuchte nur die Prüfstelle und lernte nicht."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was tat Tarik bei den zwei Fragen, bei denen er unsicher war?",
+          "o": [
+            "Er fragte die Aufsicht nach der Lösung.",
+            "Er ließ sie zunächst offen und kehrte am Ende zu ihnen zurück.",
+            "Er kreuzte gar nichts an und gab ab."
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

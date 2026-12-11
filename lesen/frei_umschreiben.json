@@ -1,0 +1,432 @@
+{
+  "id": "umschreiben",
+  "kurz": "Führerschein umschreiben",
+  "untertitel": "Priya tauscht ihren indischen Führerschein um",
+  "bereich": "Unterwegs",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Priya braucht einen neuen Führerschein",
+      "absaetze": [
+        "Priya kommt aus Indien. Seit drei Monaten wohnt sie in Leipzig. Sie hat einen *Führerschein* aus Indien. Mit ihm darf sie in Deutschland nur einige Monate Auto fahren. Dann braucht sie einen deutschen Führerschein.",
+        "Priya geht zur Führerscheinstelle. Das ist ein *Amt* der Stadt. Sie bringt ihren Pass, ein Foto und ihren Führerschein mit. Eine Frau am *Schalter* sieht die Papiere an. Sie sagt: „Ihr Land steht nicht auf unserer Liste. Sie müssen zwei *Prüfungen* machen.“",
+        "Priya ist nicht froh, aber sie versteht die Regel. Ihr Kollege Kenji kommt aus Japan. Er braucht keine Prüfung. Für jedes Land ist die Regel anders. Am Nachmittag geht Priya zu einer *Fahrschule* und meldet sich an."
+      ],
+      "woerter": [
+        {
+          "de": "der Führerschein",
+          "en": "driving licence",
+          "tr": "ehliyet, sürücü belgesi",
+          "sq": "patenta e shoferit",
+          "uk": "водійське посвідчення",
+          "ar": "رخصة القيادة",
+          "fa": "گواهینامه رانندگی"
+        },
+        {
+          "de": "das Amt",
+          "en": "government office",
+          "tr": "resmî daire",
+          "sq": "zyra shtetërore",
+          "uk": "установа, відомство",
+          "ar": "الدائرة الحكومية",
+          "fa": "اداره"
+        },
+        {
+          "de": "der Schalter",
+          "en": "counter, service desk",
+          "tr": "gişe",
+          "sq": "sporteli",
+          "uk": "віконце, стійка",
+          "ar": "شبّاك الخدمة",
+          "fa": "باجه"
+        },
+        {
+          "de": "die Prüfung",
+          "en": "exam, test",
+          "tr": "sınav",
+          "sq": "provimi",
+          "uk": "іспит",
+          "ar": "الامتحان",
+          "fa": "آزمون"
+        },
+        {
+          "de": "die Fahrschule",
+          "en": "driving school",
+          "tr": "sürücü kursu",
+          "sq": "autoshkolla",
+          "uk": "автошкола",
+          "ar": "مدرسة تعليم القيادة",
+          "fa": "آموزشگاه رانندگی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Woher kommt Priya?",
+          "o": [
+            "Aus Japan",
+            "Aus Indien",
+            "Aus Leipzig"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was bringt Priya zur Führerscheinstelle mit?",
+          "o": [
+            "Pass, Foto und Führerschein",
+            "Nur ihr Handy",
+            "Ihr Auto"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wohin geht Priya am Nachmittag?",
+          "o": [
+            "Zu ihrem Kollegen Kenji",
+            "Zum Bahnhof",
+            "Zu einer Fahrschule"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Zwei Prüfungen für Priya",
+      "absaetze": [
+        "Priya kommt aus Indien und wohnt seit drei Monaten in Leipzig. In Indien fuhr sie viele Jahre Auto. Ihr indischer Führerschein ist in Deutschland aber nur einige Monate *gültig*. Wenn sie danach noch fahren will, braucht sie einen deutschen Führerschein.",
+        "Deshalb ging Priya zur Führerscheinstelle. Auf der Internetseite der Stadt stand, welche *Unterlagen* sie braucht: den Pass, ein Foto, den Erste-Hilfe-Nachweis, einen Sehtest und den Führerschein mit einer *Übersetzung*. Die Mitarbeiterin sah alles an. Dann sagte sie, dass Indien nicht auf der Liste steht. Priya musste also eine Prüfung in *Theorie* und eine Prüfung im Auto machen.",
+        "Priya war überrascht, weil ihr Kollege Kenji aus Japan keine Prüfung machen musste. Die Mitarbeiterin erklärte, dass die Regeln vom Land abhängen. Priya gab ihren *Antrag* ab. Am selben Tag meldete sie sich bei einer Fahrschule an. Die Theorieprüfung kann sie auf Englisch machen."
+      ],
+      "woerter": [
+        {
+          "de": "gültig",
+          "en": "valid",
+          "tr": "geçerli",
+          "sq": "i vlefshëm",
+          "uk": "дійсний",
+          "ar": "ساري المفعول",
+          "fa": "معتبر"
+        },
+        {
+          "de": "die Unterlagen",
+          "en": "documents",
+          "tr": "belgeler, evraklar",
+          "sq": "dokumentet",
+          "uk": "документи",
+          "ar": "المستندات",
+          "fa": "مدارک"
+        },
+        {
+          "de": "die Übersetzung",
+          "en": "translation",
+          "tr": "çeviri",
+          "sq": "përkthimi",
+          "uk": "переклад",
+          "ar": "الترجمة",
+          "fa": "ترجمه"
+        },
+        {
+          "de": "die Theorie",
+          "en": "theory (the written part)",
+          "tr": "teori (yazılı bölüm)",
+          "sq": "teoria (pjesa me shkrim)",
+          "uk": "теорія (письмова частина)",
+          "ar": "الجزء النظري",
+          "fa": "بخش تئوری (آیین‌نامه)"
+        },
+        {
+          "de": "der Antrag",
+          "en": "application",
+          "tr": "başvuru",
+          "sq": "kërkesa",
+          "uk": "заява",
+          "ar": "الطلب",
+          "fa": "درخواست"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie lange ist Priyas indischer Führerschein in Deutschland gültig?",
+          "o": [
+            "Für immer",
+            "Nur einige Monate",
+            "Gar nicht"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum war Priya überrascht?",
+          "o": [
+            "Die Führerscheinstelle war geschlossen.",
+            "Sie brauchte kein Foto.",
+            "Ihr Kollege aus Japan musste keine Prüfung machen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "In welcher Sprache kann Priya die Theorieprüfung machen?",
+          "o": [
+            "Auf Englisch",
+            "Nur auf Deutsch",
+            "Auf Japanisch"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Der Führerschein und die Liste der Länder",
+      "absaetze": [
+        "Priya, die aus Indien stammt, lebte seit drei Monaten in Leipzig, als ihr Kollege Kenji sie auf ein Problem aufmerksam machte. Mit einem Führerschein aus einem Land außerhalb von EU und EWR darf man in Deutschland grundsätzlich sechs Monate fahren. Die *Frist* beginnt, sobald man hier seinen festen *Wohnsitz* hat. Wer danach weiterfahren möchte, muss den Führerschein umschreiben lassen.",
+        "Priya informierte sich auf der Internetseite der Stadt und vereinbarte einen Termin bei der Führerscheinstelle. Sie brachte ihren Pass, ein biometrisches Foto, den Erste-Hilfe-Nachweis, einen Sehtest und ihren Führerschein mit, den sie vorher hatte übersetzen lassen. Welche Unterlagen genau verlangt werden, kann sich je nach *Behörde* unterscheiden.",
+        "Der Mitarbeiter prüfte die Papiere und sah in einer Liste nach. Für manche Länder, zum Beispiel Japan, ist keine Prüfung nötig, weshalb Kenji seinen Führerschein einfach *umtauschen* konnte. Indien steht nicht auf dieser Liste. Priya musste deshalb sowohl die theoretische als auch die praktische Prüfung *bestehen*.",
+        "Sie stellte den Antrag und meldete sich noch in derselben Woche bei einer Fahrschule an. Dort erfuhr sie, dass sie die Theorieprüfung auf Englisch ablegen kann. Ihren indischen Führerschein muss sie abgeben, wenn sie den deutschen bekommt."
+      ],
+      "woerter": [
+        {
+          "de": "die Frist",
+          "en": "deadline, time limit",
+          "tr": "süre, son tarih",
+          "sq": "afati",
+          "uk": "строк, термін",
+          "ar": "المهلة",
+          "fa": "مهلت"
+        },
+        {
+          "de": "der Wohnsitz",
+          "en": "place of residence",
+          "tr": "ikametgâh",
+          "sq": "vendbanimi",
+          "uk": "місце проживання",
+          "ar": "محل الإقامة",
+          "fa": "محل اقامت"
+        },
+        {
+          "de": "die Behörde",
+          "en": "public authority",
+          "tr": "resmî kurum",
+          "sq": "autoriteti, institucioni shtetëror",
+          "uk": "орган влади, установа",
+          "ar": "الجهة الرسمية",
+          "fa": "نهاد دولتی، اداره"
+        },
+        {
+          "de": "umtauschen",
+          "en": "to exchange",
+          "tr": "değiştirmek",
+          "sq": "këmbej",
+          "uk": "обмінювати",
+          "ar": "يستبدل",
+          "fa": "تعویض کردن"
+        },
+        {
+          "de": "bestehen",
+          "en": "to pass (an exam)",
+          "tr": "(sınavı) geçmek",
+          "sq": "kaloj (provimin)",
+          "uk": "скласти (іспит)",
+          "ar": "ينجح في (الامتحان)",
+          "fa": "قبول شدن (در آزمون)"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann beginnt die Frist für den ausländischen Führerschein?",
+          "o": [
+            "Mit dem Termin bei der Führerscheinstelle",
+            "Mit der ersten Fahrstunde",
+            "Sobald man seinen festen Wohnsitz in Deutschland hat"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum konnte Kenji seinen Führerschein einfach umtauschen?",
+          "o": [
+            "Für sein Land ist keine Prüfung nötig.",
+            "Er hatte die Prüfungen schon in Leipzig gemacht.",
+            "Er fährt gar kein Auto."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was geschieht mit Priyas indischem Führerschein?",
+          "o": [
+            "Sie darf ihn zusätzlich behalten.",
+            "Sie muss ihn abgeben, wenn sie den deutschen bekommt.",
+            "Die Fahrschule bewahrt ihn auf."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Umschreiben mit oder ohne Prüfung",
+      "absaetze": [
+        "Dass ihr indischer Führerschein in Deutschland nicht *unbegrenzt* gilt, erfuhr Priya eher zufällig von ihrem Kollegen Kenji. Sie lebte damals seit drei Monaten in Leipzig. Gültige Pkw-Führerscheine aus EU- und EWR-Staaten werden in Deutschland grundsätzlich *anerkannt*. Für Führerscheine aus anderen Staaten gilt dagegen: Sechs Monate, nachdem man seinen Wohnsitz nach Deutschland verlegt hat, darf damit grundsätzlich nicht mehr gefahren werden.",
+        "Priya vereinbarte daher einen Termin bei der Führerscheinstelle. Die auf der Internetseite der Stadt genannten Unterlagen hatte sie vollständig dabei: Pass, biometrisches Foto, Erste-Hilfe-Nachweis, Sehtest sowie den Führerschein samt Übersetzung. Da solche Listen von Stadt zu Stadt etwas abweichen können, hatte sie vorher *sicherheitshalber* angerufen.",
+        "Der Sachbearbeiter erklärte ihr, dass das Verfahren vom *Ausstellungsstaat* abhängt. Bei einigen Staaten wird auf jede Prüfung verzichtet, bei anderen wird nur die theoretische oder nur die praktische verlangt. Kenji, dessen Führerschein aus Japan stammte, hatte deshalb keine Prüfung ablegen müssen. Indien gehört nicht zu diesen Staaten, sodass Priya beide Prüfungen abzulegen hatte. Der Antrag allein, so der Sachbearbeiter, verlängere die Frist nicht.",
+        "Eine vollständige Ausbildung wie bei Fahranfängern wurde von ihr allerdings nicht verlangt. Die Anmeldung zu den Prüfungen lief trotzdem über eine Fahrschule, die auch das Prüfungsfahrzeug stellte. Priya entschied sich für einige Fahrstunden, um sich an die deutschen Verkehrsregeln zu *gewöhnen*. Die Theorie lernte sie auf Englisch. Am Tag der Aushändigung des deutschen Führerscheins würde sie den indischen abgeben müssen."
+      ],
+      "woerter": [
+        {
+          "de": "unbegrenzt",
+          "en": "indefinitely, without limit",
+          "tr": "süresiz, sınırsız",
+          "sq": "pa afat, pa kufi",
+          "uk": "необмежено, безстроково",
+          "ar": "بلا حدود، دون مدة محددة",
+          "fa": "نامحدود، بدون مهلت"
+        },
+        {
+          "de": "anerkennen",
+          "en": "to recognise (officially)",
+          "tr": "(resmen) tanımak",
+          "sq": "njoh (zyrtarisht)",
+          "uk": "визнавати",
+          "ar": "يعترف بـ",
+          "fa": "به رسمیت شناختن"
+        },
+        {
+          "de": "sicherheitshalber",
+          "en": "to be on the safe side",
+          "tr": "her ihtimale karşı",
+          "sq": "për çdo rast, për siguri",
+          "uk": "про всяк випадок",
+          "ar": "من باب الاحتياط",
+          "fa": "محض احتیاط"
+        },
+        {
+          "de": "der Ausstellungsstaat",
+          "en": "issuing country",
+          "tr": "belgeyi düzenleyen ülke",
+          "sq": "shteti lëshues",
+          "uk": "держава, що видала документ",
+          "ar": "الدولة المُصدِرة",
+          "fa": "کشور صادرکننده"
+        },
+        {
+          "de": "sich gewöhnen an",
+          "en": "to get used to",
+          "tr": "-e alışmak",
+          "sq": "mësohem me",
+          "uk": "звикати до",
+          "ar": "يعتاد على",
+          "fa": "عادت کردن به"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was gilt für Führerscheine aus Staaten der Europäischen Union?",
+          "o": [
+            "Gültige Pkw-Führerscheine werden grundsätzlich anerkannt.",
+            "Sie gelten nur sechs Monate.",
+            "Sie müssen immer übersetzt werden."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wovon hängt das Verfahren laut Sachbearbeiter ab?",
+          "o": [
+            "Vom Alter der Person",
+            "Vom Staat, der den Führerschein ausgestellt hat",
+            "Von der Größe der Stadt"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wozu nahm Priya einige Fahrstunden?",
+          "o": [
+            "Weil eine vollständige Ausbildung verlangt wurde",
+            "Um die Frist zu verlängern",
+            "Um sich an die deutschen Verkehrsregeln zu gewöhnen"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Sechs Monate und eine Länderliste",
+      "absaetze": [
+        "Hätte ihr Kollege Kenji das Thema nicht beiläufig beim Mittagessen erwähnt, wäre Priya wohl noch monatelang mit ihrem indischen Führerschein durch Leipzig gefahren, ohne zu ahnen, dass dessen Gültigkeit in Deutschland *befristet* ist. Wer seinen ordentlichen Wohnsitz hierher verlegt, darf mit einer Fahrerlaubnis aus einem Staat außerhalb von EU und EWR grundsätzlich sechs Monate lang fahren; gültige Pkw-Führerscheine aus EU- und EWR-Staaten werden grundsätzlich anerkannt.",
+        "Priya, die zu diesem Zeitpunkt bereits drei Monate in der Stadt lebte, ließ ihren Führerschein übersetzen und sprach mit sämtlichen auf der Internetseite der Stadt aufgeführten Unterlagen bei der Führerscheinstelle vor. Der Sachbearbeiter erläuterte, *maßgeblich* sei, welcher Staat das Dokument ausgestellt habe. Für eine Reihe von Staaten entfalle die Prüfung ganz oder teilweise; Kenji, dessen Führerschein aus Japan stamme, habe deshalb keine Prüfung ablegen müssen. Indien zähle nicht dazu, weshalb ihr weder die theoretische noch die praktische Prüfung *erspart bleibe*.",
+        "Auf ihre Frage, ob sie während des laufenden Verfahrens weiterfahren dürfe, antwortete er, die Antragstellung ändere an der Frist nichts. Sei diese *verstrichen*, müsse das Auto stehen bleiben, bis der deutsche Führerschein vorliege. Immerhin, fügte er hinzu, müsse sie nicht die gesamte Ausbildung eines Fahranfängers durchlaufen; die Prüfungen würden jedoch über eine Fahrschule organisiert. Einzelheiten zu Unterlagen und Ablauf könnten sich im Übrigen von Behörde zu Behörde unterscheiden.",
+        "Noch am selben Nachmittag meldete sich Priya bei einer Fahrschule in ihrem Viertel an. Die Theorieprüfung, erfuhr sie dort, lasse sich auch auf Englisch ablegen. Für die praktische Prüfung nahm sie einige Fahrstunden, in denen der Fahrlehrer sie vor allem auf *Eigenheiten* des deutschen Straßenverkehrs hinwies, etwa die Regel „rechts vor links“. Zwei Wochen vor Ablauf der Frist bestand sie die praktische Prüfung, gab den indischen Führerschein ab und nahm den deutschen entgegen."
+      ],
+      "woerter": [
+        {
+          "de": "befristet",
+          "en": "limited in time",
+          "tr": "süreli, süreyle sınırlı",
+          "sq": "i kufizuar në kohë",
+          "uk": "обмежений у часі, строковий",
+          "ar": "محدّد بمدة",
+          "fa": "دارای مهلت، موقت"
+        },
+        {
+          "de": "maßgeblich",
+          "en": "decisive, determining",
+          "tr": "belirleyici",
+          "sq": "vendimtar",
+          "uk": "визначальний",
+          "ar": "حاسم، مُعتمَد",
+          "fa": "تعیین‌کننده"
+        },
+        {
+          "de": "erspart bleiben",
+          "en": "to be spared (something)",
+          "tr": "(bir şeyden) kurtulmak, muaf kalmak",
+          "sq": "i kursehet (dikujt diçka)",
+          "uk": "оминути (когось)",
+          "ar": "يُعفى من",
+          "fa": "معاف ماندن از"
+        },
+        {
+          "de": "verstreichen",
+          "en": "to elapse, expire (of a deadline)",
+          "tr": "(süre) dolmak, geçmek",
+          "sq": "kalon, skadon (afati)",
+          "uk": "спливати (про строк)",
+          "ar": "تنقضي (المهلة)",
+          "fa": "سپری شدن (مهلت)"
+        },
+        {
+          "de": "die Eigenheit",
+          "en": "peculiarity, special feature",
+          "tr": "kendine özgü özellik",
+          "sq": "veçoria",
+          "uk": "особливість",
+          "ar": "الخصوصية، السمة المميِّزة",
+          "fa": "ویژگی خاص"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist laut Sachbearbeiter maßgeblich?",
+          "o": [
+            "Wie lange Priya schon Auto fährt",
+            "Welche Fahrschule sie wählt",
+            "Welcher Staat den Führerschein ausgestellt hat"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was antwortet der Sachbearbeiter auf Priyas Frage zum laufenden Verfahren?",
+          "o": [
+            "Die Antragstellung ändert an der Frist nichts.",
+            "Mit dem Antrag darf sie unbegrenzt weiterfahren.",
+            "Die Frist beginnt mit dem Antrag neu."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie endet Priyas Verfahren?",
+          "o": [
+            "Sie verzichtet auf den deutschen Führerschein.",
+            "Sie besteht die praktische Prüfung und gibt den indischen Führerschein ab.",
+            "Sie zieht in eine andere Stadt."
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

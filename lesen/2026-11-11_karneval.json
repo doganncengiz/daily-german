@@ -1,0 +1,431 @@
+{
+  "id": "karneval",
+  "kurz": "Karneval",
+  "untertitel": "Am 11.11. um 11:11 Uhr geht es los",
+  "datum": "2026-11-11",
+  "bereich": "Feste und Bräuche",
+  "texte": {
+    "A1": {
+      "titel": "Karneval in Köln",
+      "absaetze": [
+        "Köln ist eine große Stadt in Deutschland. Dort feiern die Menschen gern Karneval. Der Karneval beginnt jedes Jahr am 11. November. Er beginnt genau um 11:11 Uhr.",
+        "An diesem Tag gehen viele Menschen auf die Straße. Sie tragen ein *Kostüm*. Sie sind zum Beispiel Clowns, Piraten oder Tiere. Die Menschen singen, *tanzen* und lachen. Die Musik ist laut. Viele sind *fröhlich*.",
+        "Der 11. November ist kein *Feiertag*. Viele Menschen müssen arbeiten. Aber in Köln feiern trotzdem Tausende. Auch in Düsseldorf und in Bonn feiern die Menschen. Dann ist der Karneval nicht zu Ende. Er *dauert* viele Wochen. Für Februar 2027 sind die großen Straßenfeste geplant."
+      ],
+      "woerter": [
+        {
+          "de": "das Kostüm",
+          "en": "costume",
+          "tr": "kostüm",
+          "sq": "kostumi",
+          "uk": "костюм",
+          "ar": "الزيّ التنكّري",
+          "fa": "لباس مبدل"
+        },
+        {
+          "de": "tanzen",
+          "en": "to dance",
+          "tr": "dans etmek",
+          "sq": "kërcej",
+          "uk": "танцювати",
+          "ar": "يرقص",
+          "fa": "رقصیدن"
+        },
+        {
+          "de": "fröhlich",
+          "en": "cheerful, happy",
+          "tr": "neşeli",
+          "sq": "i gëzuar",
+          "uk": "веселий",
+          "ar": "مرِح، مبتهج",
+          "fa": "شاد"
+        },
+        {
+          "de": "der Feiertag",
+          "en": "public holiday",
+          "tr": "resmî tatil",
+          "sq": "festa zyrtare",
+          "uk": "святковий (неробочий) день",
+          "ar": "العطلة الرسمية",
+          "fa": "تعطیل رسمی"
+        },
+        {
+          "de": "dauern",
+          "en": "to last",
+          "tr": "sürmek",
+          "sq": "zgjat",
+          "uk": "тривати",
+          "ar": "يستمرّ",
+          "fa": "طول کشیدن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann beginnt der Karneval?",
+          "o": [
+            "Am 1. Februar",
+            "Am 11. November",
+            "Am 11. Dezember"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was tragen viele Menschen an diesem Tag?",
+          "o": [
+            "Ein Kostüm",
+            "Einen Regenschirm",
+            "Eine Uhr"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Ist der 11. November ein Feiertag?",
+          "o": [
+            "Ja, in ganz Deutschland",
+            "Ja, aber nur in Köln",
+            "Nein"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Am 11.11. um 11:11 Uhr",
+      "absaetze": [
+        "Im Rheinland beginnt der Karneval jedes Jahr am 11. November um 11:11 Uhr. So war es auch 2026 in Köln, Düsseldorf und Bonn. Der Tag war ein normaler Mittwoch und kein Feiertag. Trotzdem standen schon am Vormittag Tausende Menschen auf den Straßen. Viele hatten sich *verkleidet*, zum Beispiel als Clowns, Piraten oder Tiere.",
+        "In Köln feierten die Leute vor allem in der *Altstadt*. Auf einem großen Platz stand eine *Bühne*. Das Fest begann dort schon um 9 Uhr. Die Stadt rechnete mit sehr vielen Besuchern. Deshalb gab es viel Polizei und eine wichtige Regel: In der Altstadt waren Flaschen und Gläser aus Glas *verboten*.",
+        "Viele Leute nennen den Karneval auch die „fünfte *Jahreszeit*“. Er dauert sehr lange und sollte erst am Aschermittwoch im Februar 2027 enden. Auch nach dem 11. November gab es weitere Termine: Die größten Straßenfeste waren für Februar 2027 geplant."
+      ],
+      "woerter": [
+        {
+          "de": "sich verkleiden",
+          "en": "to dress up (in costume)",
+          "tr": "kostüm giymek, kılık değiştirmek",
+          "sq": "maskohem, vishem me kostum",
+          "uk": "переодягатися (в костюм)",
+          "ar": "يتنكّر",
+          "fa": "لباس مبدل پوشیدن"
+        },
+        {
+          "de": "die Altstadt",
+          "en": "old town",
+          "tr": "eski şehir",
+          "sq": "qyteti i vjetër",
+          "uk": "старе місто",
+          "ar": "البلدة القديمة",
+          "fa": "بخش قدیمی شهر"
+        },
+        {
+          "de": "die Bühne",
+          "en": "stage",
+          "tr": "sahne",
+          "sq": "skena",
+          "uk": "сцена",
+          "ar": "المنصّة، خشبة المسرح",
+          "fa": "صحنه"
+        },
+        {
+          "de": "verboten",
+          "en": "forbidden",
+          "tr": "yasak",
+          "sq": "i ndaluar",
+          "uk": "заборонений",
+          "ar": "ممنوع",
+          "fa": "ممنوع"
+        },
+        {
+          "de": "die Jahreszeit",
+          "en": "season",
+          "tr": "mevsim",
+          "sq": "stina",
+          "uk": "пора року",
+          "ar": "فصل السنة",
+          "fa": "فصل (سال)"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was für ein Tag war der 11. November 2026?",
+          "o": [
+            "Ein normaler Mittwoch",
+            "Ein Feiertag",
+            "Ein Sonntag"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was war in der Kölner Altstadt verboten?",
+          "o": [
+            "Kostüme",
+            "Musik",
+            "Flaschen und Gläser aus Glas"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wann sollte die Session enden?",
+          "o": [
+            "Am 11. November",
+            "Am Aschermittwoch im Februar 2027",
+            "An Weihnachten"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Die Jecken sind los",
+      "absaetze": [
+        "Am 11. November 2026 um 11:11 Uhr begann in Köln, Düsseldorf und Bonn die neue Karnevalssession. So nennt man die Zeit, in der im Rheinland Karneval gefeiert wird. Sie sollte diesmal bis zum Aschermittwoch am 10. Februar 2027 dauern. Obwohl der 11. November kein Feiertag ist, kamen schon am Vormittag Tausende *Jecken* in die Innenstädte. So heißen im Rheinland die Menschen, die Karneval feiern.",
+        "Das Zentrum der Feier in Köln war der Heumarkt in der Altstadt, wo das Programm schon um 9 Uhr begann. Eine Karte für den Bereich vor der Bühne kostete 39 Euro. Die Stadt rechnete mit mehreren Zehntausend Menschen. Weil der *Andrang* jedes Jahr so groß ist, spielte die Sicherheit eine wichtige Rolle. Gut 1.000 Polizisten waren in Köln und Leverkusen im *Einsatz*, dazu kamen Mitarbeiter des Ordnungsamts und private Sicherheitsleute. In der Altstadt galt außerdem ein Glasverbot: Wer dort feiern wollte, durfte keine Glasflaschen oder Trinkgläser mitbringen.",
+        "In Düsseldorf wachte um 11:11 Uhr am Rathaus der Hoppeditz auf, eine Figur, die dort *traditionell* den Karneval eröffnet. In Bonn feierten die Menschen auf dem Marktplatz. Der *Höhepunkt* der Session war für später geplant: An Weiberfastnacht, dem 4. Februar 2027, sollten die großen Straßenfeste beginnen."
+      ],
+      "woerter": [
+        {
+          "de": "der Jeck",
+          "en": "carnival reveller (Rhineland)",
+          "tr": "karnaval kutlayan kişi (Ren bölgesinde)",
+          "sq": "karnavalisti (në Renani)",
+          "uk": "учасник карнавалу (в Рейнській області)",
+          "ar": "المحتفل بالكرنفال (في راينلاند)",
+          "fa": "شرکت‌کنندهٔ کارناوال (در راینلاند)"
+        },
+        {
+          "de": "der Andrang",
+          "en": "rush, crush of people",
+          "tr": "izdiham, yoğun kalabalık",
+          "sq": "dyndja, turma",
+          "uk": "наплив людей",
+          "ar": "الازدحام، التدافع",
+          "fa": "ازدحام، هجوم جمعیت"
+        },
+        {
+          "de": "der Einsatz",
+          "en": "deployment, duty",
+          "tr": "görev",
+          "sq": "detyra, angazhimi në terren",
+          "uk": "чергування, виконання завдання",
+          "ar": "المهمّة، الخدمة الميدانية",
+          "fa": "مأموریت، خدمت"
+        },
+        {
+          "de": "traditionell",
+          "en": "traditionally",
+          "tr": "geleneksel olarak",
+          "sq": "tradicionalisht",
+          "uk": "традиційно",
+          "ar": "تقليديًّا",
+          "fa": "به‌طور سنتی"
+        },
+        {
+          "de": "der Höhepunkt",
+          "en": "highlight, climax",
+          "tr": "doruk noktası",
+          "sq": "kulmi",
+          "uk": "кульмінація",
+          "ar": "الذروة",
+          "fa": "اوج، نقطهٔ اوج"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wer sind die „Jecken“?",
+          "o": [
+            "Polizisten im Einsatz",
+            "Menschen, die im Rheinland Karneval feiern",
+            "Mitarbeiter des Ordnungsamts"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum spielte die Sicherheit eine wichtige Rolle?",
+          "o": [
+            "Weil der Andrang jedes Jahr sehr groß ist",
+            "Weil der Tag ein Feiertag ist",
+            "Weil die Karten so teuer waren"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was passiert am 11.11. in Düsseldorf?",
+          "o": [
+            "Die Menschen feiern auf dem Heumarkt.",
+            "Der Karneval geht zu Ende.",
+            "Der Hoppeditz wacht am Rathaus auf."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Auftakt zur fünften Jahreszeit",
+      "absaetze": [
+        "Pünktlich um 11:11 Uhr wurde am 11. November 2026 in Köln, Düsseldorf und Bonn die neue Karnevalssession eröffnet. Obwohl der Tag auf einen gewöhnlichen Mittwoch fiel und kein Feiertag ist, zog es bereits am Vormittag Tausende *Kostümierte* in die Innenstädte. Die Session sollte diesmal bis zum Aschermittwoch am 10. Februar 2027 dauern.",
+        "In Köln, wo mit mehreren Zehntausend Besuchern gerechnet wurde, bildete der Heumarkt das Zentrum des Geschehens. Für den Bereich vor und seitlich der Bühne verlangte der Veranstalter 39 Euro *zuzüglich* einer Bearbeitungsgebühr, für den hinteren Teil waren Zugangsscheine zum Preis von 11,11 Euro vorgesehen. Zusammen mit dem Alter Markt und den Straßen der Altstadt bot das Gelände Platz für bis zu 20.000 Feiernde. Thema der Feier war der 150. Geburtstag des Kölner Liedermachers Willi Ostermann.",
+        "Angesichts des Andrangs wurde für die Sicherheit ein erheblicher Aufwand betrieben. Medienberichten zufolge waren gut 1.000 Polizeikräfte in Köln und Leverkusen im Dienst; die Stadt nannte zusätzlich rund 450 Mitarbeitende des Ordnungsamts und etwa 1.200 private Sicherheitskräfte. In der Altstadt galt ein Glasverbot, während in der Südstadt lediglich um freiwilligen *Verzicht* gebeten wurde. An den Zugängen zu den Feierbereichen wurden Kontrollen durchgeführt.",
+        "Düsseldorf pflegt ein eigenes *Ritual*: Dort erwacht um 11:11 Uhr am Rathaus der Hoppeditz, eine Narrenfigur, die den Karneval traditionell eröffnet. In Bonn wurde auf dem Marktplatz vor dem Alten Rathaus gefeiert. Für alle, die am 11.11. arbeiten mussten, blieb ein *Trost*: Die eigentlichen Höhepunkte waren erst später vorgesehen, beginnend mit der Weiberfastnacht am 4. Februar 2027."
+      ],
+      "woerter": [
+        {
+          "de": "der/die Kostümierte",
+          "en": "person in costume",
+          "tr": "kostümlü kişi",
+          "sq": "personi i kostumuar",
+          "uk": "людина в костюмі",
+          "ar": "الشخص المتنكّر",
+          "fa": "فرد لباس‌مبدل‌پوش"
+        },
+        {
+          "de": "zuzüglich",
+          "en": "plus, in addition to",
+          "tr": "artı, ilaveten",
+          "sq": "plus, duke shtuar",
+          "uk": "плюс, з додаванням",
+          "ar": "زائد، يُضاف إليه",
+          "fa": "به‌علاوهٔ"
+        },
+        {
+          "de": "der Verzicht",
+          "en": "doing without, renunciation",
+          "tr": "vazgeçme, feragat",
+          "sq": "heqja dorë",
+          "uk": "відмова",
+          "ar": "الامتناع، التخلّي",
+          "fa": "چشم‌پوشی، صرف‌نظر"
+        },
+        {
+          "de": "das Ritual",
+          "en": "ritual",
+          "tr": "ritüel",
+          "sq": "rituali",
+          "uk": "ритуал",
+          "ar": "الطقس",
+          "fa": "آیین"
+        },
+        {
+          "de": "der Trost",
+          "en": "consolation",
+          "tr": "teselli",
+          "sq": "ngushëllimi",
+          "uk": "втіха",
+          "ar": "العزاء، السلوى",
+          "fa": "تسلی، دلداری"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was kostete der Zugang zum hinteren Bereich des Heumarkts?",
+          "o": [
+            "39 Euro",
+            "Nichts",
+            "11,11 Euro"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie unterschied sich die Regelung in der Südstadt von der in der Altstadt?",
+          "o": [
+            "In der Südstadt wurde nur um freiwilligen Verzicht auf Glas gebeten.",
+            "In der Südstadt gab es gar keine Feier.",
+            "In der Südstadt war Glas ebenfalls streng verboten."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Worin bestand der Trost für alle, die arbeiten mussten?",
+          "o": [
+            "Sie bekamen einen freien Tag im Februar.",
+            "Die eigentlichen Höhepunkte folgten erst später.",
+            "Die Feier wurde am Abend wiederholt."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ausgelassenheit nach Plan",
+      "absaetze": [
+        "Dass ein Novembermittwoch Zehntausende dazu bringt, sich als Clown oder Pirat im Freien zu versammeln, mag Außenstehenden *schleierhaft* sein. Im Rheinland bedarf es dafür keiner Erklärung: Am 11.11. um 11:11 Uhr beginnt die Karnevalssession, und wer es irgendwie einrichten kann, ist dabei. So war es auch 2026 in Köln, Düsseldorf und Bonn, obgleich der Tag kein Feiertag ist und die Session erst am Aschermittwoch, dem 10. Februar 2027, enden sollte.",
+        "Bei aller *Ausgelassenheit* ist der Sessionsauftakt längst ein durchorganisiertes Großereignis. In Köln, wo die Stadt mit mehreren Zehntausend Menschen rechnete, begann das Programm auf dem Heumarkt bereits um 9 Uhr; für die Plätze nahe der Bühne wurden 39 Euro fällig, für den hinteren Bereich 11,11 Euro. Inhaltlich stand die Feier im Zeichen Willi Ostermanns, des Kölner Liedermachers, dessen Geburtstag sich zum 150. Mal jährte.",
+        "Wie viel Aufwand nötig ist, damit das Treiben nicht aus dem Ruder läuft, zeigen die Zahlen. Gut 1.000 Polizeikräfte seien in Köln und Leverkusen im Einsatz gewesen, hieß es in Medienberichten; die Stadt *bezifferte* ihr eigenes Aufgebot auf rund 450 Mitarbeitende des Ordnungsamts und etwa 1.200 private Sicherheitskräfte. Hinzu kam eine *Reglementierung*, die von Viertel zu Viertel verschieden ausfiel: In der Altstadt herrschte ein Glasverbot; in der Südstadt hingegen beließ man es bei der Bitte, freiwillig auf Glas zu verzichten. Kontrolliert wurde zudem an den Zugängen jener Feierbereiche, in denen vor allem Studierende zusammenkommen.",
+        "Düsseldorf pflegt ein eigenes Ritual: Um 11:11 Uhr erwacht am Rathaus der Hoppeditz, eine Narrenfigur, die den Karneval traditionell eröffnet und am Aschermittwoch ebenso feierlich zu Grabe getragen wird. In Bonn versammelte man sich auf dem Marktplatz vor dem Alten Rathaus. Wer an diesem Mittwoch arbeiten musste, durfte sich trösten: Der Höhepunkt, der Straßenkarneval, war erst für die Tage vor Aschermittwoch *angekündigt*, beginnend mit der Weiberfastnacht am 4. Februar 2027."
+      ],
+      "woerter": [
+        {
+          "de": "schleierhaft",
+          "en": "baffling, a mystery",
+          "tr": "anlaşılmaz, muamma gibi",
+          "sq": "i pakuptueshëm, mister",
+          "uk": "незбагненний, загадковий",
+          "ar": "مُحيِّر، غامض",
+          "fa": "نامفهوم، معماگونه"
+        },
+        {
+          "de": "die Ausgelassenheit",
+          "en": "exuberance, high spirits",
+          "tr": "coşku, taşkın neşe",
+          "sq": "gëzimi i shfrenuar",
+          "uk": "нестримні веселощі",
+          "ar": "المرح الصاخب",
+          "fa": "سرخوشی، شادی بی‌قیدوبند"
+        },
+        {
+          "de": "beziffern",
+          "en": "to put a figure on",
+          "tr": "rakamla belirtmek",
+          "sq": "shpreh me shifra",
+          "uk": "називати число, оцінювати в цифрах",
+          "ar": "يحدّد بالأرقام",
+          "fa": "با رقم مشخص کردن"
+        },
+        {
+          "de": "die Reglementierung",
+          "en": "regulation, regimentation",
+          "tr": "sıkı kurallara bağlama",
+          "sq": "rregullimi i rreptë me rregulla",
+          "uk": "регламентація",
+          "ar": "التنظيم الصارم بالقواعد",
+          "fa": "مقررات‌گذاری سخت‌گیرانه"
+        },
+        {
+          "de": "ankündigen",
+          "en": "to announce",
+          "tr": "duyurmak",
+          "sq": "njoftoj",
+          "uk": "оголошувати",
+          "ar": "يعلن",
+          "fa": "اعلام کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was mag Außenstehenden laut Text schleierhaft sein?",
+          "o": [
+            "Dass an einem Novembermittwoch Zehntausende verkleidet im Freien feiern",
+            "Dass der Karneval im Februar endet",
+            "Dass die Karten 39 Euro kosten"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Auf wen gehen die Zahlen zum Ordnungsamt und zu den privaten Sicherheitskräften zurück?",
+          "o": [
+            "Auf Medienberichte",
+            "Auf die Stadt Köln",
+            "Auf den Veranstalter"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was galt in Köln für Glas?",
+          "o": [
+            "Überall in der Stadt galt dasselbe Verbot.",
+            "In der Südstadt waren Glasflaschen vorgeschrieben.",
+            "In der Altstadt war Glas verboten, in der Südstadt wurde nur um Verzicht gebeten."
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

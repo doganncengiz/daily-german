@@ -1,0 +1,432 @@
+{
+  "id": "fahrrad",
+  "kurz": "Fahrrad",
+  "untertitel": "Olena gerät ohne Licht in eine Kontrolle",
+  "bereich": "Unterwegs",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Olena fährt ohne Licht",
+      "absaetze": [
+        "Olena wohnt in Münster. Sie fährt jeden Tag mit dem Fahrrad zum Deutschkurs. Im November ist es am Abend früh *dunkel*. Olena fährt nach Hause. Ihre *Lampe* vorne ist kaputt.",
+        "An einer Kreuzung steht die Polizei. Eine Polizistin sagt: „Halt, bitte! Ihr Fahrrad hat kein Licht.“ Olena *erschrickt*. Die Polizistin erklärt die Regel: Im Dunkeln braucht ein Fahrrad vorne ein weißes Licht und hinten ein rotes Licht. Dann sehen die Autofahrer das Fahrrad gut.",
+        "Olena muss ein bisschen Geld bezahlen. Sie *schiebt* ihr Fahrrad nach Hause. Am nächsten Tag kauft sie zwei neue Lampen. Jetzt ist ihr Fahrrad *sicher*, und sie fährt wieder zum Kurs."
+      ],
+      "woerter": [
+        {
+          "de": "dunkel",
+          "en": "dark",
+          "tr": "karanlık",
+          "sq": "errët",
+          "uk": "темний, темно",
+          "ar": "مظلم",
+          "fa": "تاریک"
+        },
+        {
+          "de": "die Lampe",
+          "en": "lamp, light",
+          "tr": "lamba",
+          "sq": "llamba",
+          "uk": "лампа, ліхтар",
+          "ar": "المصباح",
+          "fa": "چراغ"
+        },
+        {
+          "de": "erschrecken",
+          "en": "to get a fright",
+          "tr": "irkilmek, korkmak",
+          "sq": "trembem",
+          "uk": "злякатися",
+          "ar": "يفزع",
+          "fa": "جا خوردن، ترسیدن"
+        },
+        {
+          "de": "schieben",
+          "en": "to push",
+          "tr": "itmek, elle götürmek",
+          "sq": "shtyj",
+          "uk": "штовхати, вести (велосипед)",
+          "ar": "يدفع",
+          "fa": "هل دادن"
+        },
+        {
+          "de": "sicher",
+          "en": "safe",
+          "tr": "güvenli",
+          "sq": "i sigurt",
+          "uk": "безпечний",
+          "ar": "آمن",
+          "fa": "ایمن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist an Olenas Fahrrad kaputt?",
+          "o": [
+            "Die Bremse",
+            "Die Klingel",
+            "Die Lampe vorne"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Welches Licht braucht ein Fahrrad hinten?",
+          "o": [
+            "Ein rotes Licht",
+            "Ein weißes Licht",
+            "Kein Licht"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was kauft Olena am nächsten Tag?",
+          "o": [
+            "Ein neues Fahrrad",
+            "Zwei neue Lampen",
+            "Eine Fahrkarte"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Eine Kontrolle am Abend",
+      "absaetze": [
+        "Olena wohnt in Münster und fährt fast alles mit dem Fahrrad. An einem Abend im November fuhr sie vom Deutschkurs nach Hause. Es war schon dunkel, aber ihr Licht vorne funktionierte nicht. Weil auf der Straße viele Autos waren, fuhr sie ein Stück auf dem *Gehweg*.",
+        "An einer Kreuzung machte die Polizei eine *Kontrolle*. Eine Polizistin hielt Olena an. Sie erklärte, dass ein Fahrrad im Dunkeln vorne ein weißes und hinten ein rotes Licht braucht. Auch eine *Klingel* und zwei unabhängige Bremsen sind Pflicht. Auf diesem Gehweg darf Olena nicht fahren. Einen freien Radweg mit blauem Radwegschild müssen sie grundsätzlich *benutzen*.",
+        "Olena musste für das fehlende Licht etwas bezahlen. Danach schob sie ihr Fahrrad nach Hause. Am nächsten Tag kaufte sie im Fahrradladen zwei Lampen mit *Akku*. Der Verkäufer zeigte ihr, wie man sie festmacht. Am Abend fuhr sie mit Licht auf dem Radweg nach Hause."
+      ],
+      "woerter": [
+        {
+          "de": "der Gehweg",
+          "en": "pavement, sidewalk",
+          "tr": "kaldırım",
+          "sq": "trotuari",
+          "uk": "тротуар",
+          "ar": "الرصيف",
+          "fa": "پیاده‌رو"
+        },
+        {
+          "de": "die Kontrolle",
+          "en": "check, inspection",
+          "tr": "kontrol, denetim",
+          "sq": "kontrolli",
+          "uk": "перевірка",
+          "ar": "التفتيش",
+          "fa": "بازرسی، کنترل"
+        },
+        {
+          "de": "die Klingel",
+          "en": "bell",
+          "tr": "zil",
+          "sq": "zilja",
+          "uk": "дзвінок",
+          "ar": "الجرس",
+          "fa": "زنگ"
+        },
+        {
+          "de": "benutzen",
+          "en": "to use",
+          "tr": "kullanmak",
+          "sq": "përdor",
+          "uk": "користуватися",
+          "ar": "يستخدم",
+          "fa": "استفاده کردن"
+        },
+        {
+          "de": "der Akku",
+          "en": "rechargeable battery",
+          "tr": "şarjlı pil",
+          "sq": "bateria e rikarikueshme",
+          "uk": "акумулятор",
+          "ar": "بطارية قابلة للشحن",
+          "fa": "باتری قابل شارژ"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum fuhr Olena ein Stück auf dem Gehweg?",
+          "o": [
+            "Auf der Straße waren viele Autos.",
+            "Der Gehweg war kürzer.",
+            "Die Polizistin hat es gesagt."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was müssen Erwachsene tun, wenn ein Radweg ein blaues Schild hat?",
+          "o": [
+            "Sie müssen absteigen.",
+            "Sie dürfen auf dem Gehweg fahren.",
+            "Sie müssen den Radweg benutzen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wofür musste Olena bezahlen?",
+          "o": [
+            "Für die Klingel",
+            "Für das fehlende Licht",
+            "Für den Deutschkurs"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Was die Polizistin erklärte",
+      "absaetze": [
+        "An einem Novemberabend fuhr Olena, die seit einem Jahr in Münster lebt, mit dem Fahrrad vom Deutschkurs nach Hause. Es wurde dunkel, doch ihre vordere Lampe war kaputt. Weil auf der *Fahrbahn* viel Verkehr war, *wich* sie kurz auf den Gehweg aus.",
+        "An der nächsten Kreuzung kontrollierte die Polizei die Radfahrer. Eine Polizistin hielt Olena an und erklärte ihr, was nicht in Ordnung war. Sobald es dunkel wird, muss die *Beleuchtung* eingeschaltet sein: vorne ein weißes Licht, hinten ein rotes. Zugelassene Lampen mit Akku, die man abnehmen kann, sind erlaubt. Außerdem sind eine Klingel und zwei unabhängige Bremsen *vorgeschrieben*, ein Helm dagegen nicht.",
+        "Die Polizistin sprach auch den Gehweg an. Olena darf dort nicht fahren, auch bei viel Verkehr. Ausnahmen gelten etwa beim Begleiten kleiner Kinder oder bei einer Freigabe. Ein benutzbarer Radweg mit blauem Radwegschild ist grundsätzlich zu benutzen. Auch rote Ampeln gelten für sie, und das Handy darf man beim Fahren nicht in der Hand benutzen.",
+        "Für das fehlende Licht bekam Olena ein *Verwarnungsgeld*. Wie hoch es ist, hängt vom Verstoß ab. Den Rest des Weges schob sie ihr Rad. Am nächsten Morgen kaufte sie zwei Akkulampen und ließ im Laden gleich die Bremsen prüfen."
+      ],
+      "woerter": [
+        {
+          "de": "die Fahrbahn",
+          "en": "roadway, carriageway",
+          "tr": "taşıt yolu",
+          "sq": "karrexhata",
+          "uk": "проїзна частина",
+          "ar": "نهر الطريق (مسار السيارات)",
+          "fa": "سواره‌رو"
+        },
+        {
+          "de": "ausweichen (wich … aus)",
+          "en": "to move over onto, to switch to",
+          "tr": "(başka yere) sapmak, kaçmak",
+          "sq": "shmangem, kaloj në",
+          "uk": "з'їжджати на, ухилятися",
+          "ar": "يحيد إلى",
+          "fa": "منحرف شدن به، کنار کشیدن"
+        },
+        {
+          "de": "die Beleuchtung",
+          "en": "lighting, lights",
+          "tr": "aydınlatma",
+          "sq": "ndriçimi",
+          "uk": "освітлення",
+          "ar": "الإضاءة",
+          "fa": "روشنایی، چراغ‌ها"
+        },
+        {
+          "de": "vorgeschrieben",
+          "en": "mandatory, required",
+          "tr": "zorunlu",
+          "sq": "i detyrueshëm",
+          "uk": "обов'язковий",
+          "ar": "إلزامي",
+          "fa": "الزامی"
+        },
+        {
+          "de": "das Verwarnungsgeld",
+          "en": "warning fine (for a minor offence)",
+          "tr": "uyarı cezası (hafif ihlal için para cezası)",
+          "sq": "gjoba paralajmëruese (për shkelje të lehtë)",
+          "uk": "штраф-попередження (за дрібне порушення)",
+          "ar": "غرامة إنذارية (لمخالفة بسيطة)",
+          "fa": "جریمه اخطاری (برای تخلف جزئی)"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welche Lampen sind am Fahrrad erlaubt?",
+          "o": [
+            "Nur fest eingebaute Lampen",
+            "Auch abnehmbare Lampen mit Akku",
+            "Nur rote Lampen vorne"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was ist für Radfahrer nicht vorgeschrieben?",
+          "o": [
+            "Ein Helm",
+            "Eine Klingel",
+            "Zwei Bremsen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was tat Olena am nächsten Morgen?",
+          "o": [
+            "Sie fuhr wieder auf dem Gehweg.",
+            "Sie verkaufte ihr Fahrrad.",
+            "Sie kaufte Akkulampen und ließ die Bremsen prüfen."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Zwei Verstöße auf einem Heimweg",
+      "absaetze": [
+        "Olena, die seit einem Jahr in Münster lebt, erledigt nahezu alle Wege mit dem Fahrrad. An einem Novemberabend war sie nach dem Deutschkurs auf dem Heimweg, obwohl ihr Scheinwerfer seit Tagen nicht mehr funktionierte. Als der Verkehr auf der Fahrbahn *dichter* wurde, wechselte sie kurzerhand auf den Gehweg.",
+        "Wenige hundert Meter weiter wurde sie von der Polizei angehalten, die an einer Kreuzung gezielt Radfahrer *überprüfte*. Solche Kontrollen gibt es in vielen Städten, besonders in der dunklen Jahreszeit. Die Polizistin wies Olena auf zwei Verstöße hin. Zum einen muss ein Fahrrad bei Dunkelheit und schlechter Sicht beleuchtet sein, und zwar vorne weiß und hinten rot. Zugelassene abnehmbare Akkulampen sind zulässig, müssen dann aber auch mitgeführt und eingeschaltet werden. Zum anderen ist der Gehweg Fußgängern *vorbehalten*, sofern kein Schild das Radfahren ausdrücklich erlaubt.",
+        "Bei dieser Gelegenheit erläuterte die Polizistin weitere Regeln. Ein benutzbarer Radweg mit blauem Radwegschild muss grundsätzlich benutzt werden; fehlt das Schild, darf auch auf der Fahrbahn gefahren werden. Rote Ampeln gelten ebenso für Radfahrer, und das Handy darf während der Fahrt nicht in der Hand benutzt werden. Eine Helmpflicht besteht hingegen nicht.",
+        "Für die fehlende Beleuchtung wurde ein Verwarnungsgeld *fällig*; wegen des Gehwegs beließ es die Polizistin bei einer mündlichen *Ermahnung*. Olena schob ihr Rad nach Hause. Am folgenden Tag besorgte sie zwei Akkulampen und ließ in der Werkstatt auch Bremsen und Klingel prüfen, die ebenfalls zur vorgeschriebenen Ausstattung gehören."
+      ],
+      "woerter": [
+        {
+          "de": "dicht",
+          "en": "dense, heavy (traffic)",
+          "tr": "yoğun",
+          "sq": "i dendur",
+          "uk": "щільний, інтенсивний",
+          "ar": "كثيف",
+          "fa": "سنگین، متراکم"
+        },
+        {
+          "de": "überprüfen",
+          "en": "to check, inspect",
+          "tr": "denetlemek",
+          "sq": "kontrolloj",
+          "uk": "перевіряти",
+          "ar": "يفحص، يدقّق",
+          "fa": "بازرسی کردن"
+        },
+        {
+          "de": "vorbehalten sein",
+          "en": "to be reserved for",
+          "tr": "-e ayrılmış olmak",
+          "sq": "është i rezervuar për",
+          "uk": "бути призначеним лише для",
+          "ar": "مخصَّص لـ",
+          "fa": "مختصِ ... بودن"
+        },
+        {
+          "de": "fällig",
+          "en": "due, payable",
+          "tr": "ödenmesi gereken",
+          "sq": "i pagueshëm, që duhet paguar",
+          "uk": "належний до сплати",
+          "ar": "مستحقّ الدفع",
+          "fa": "قابل پرداخت"
+        },
+        {
+          "de": "die Ermahnung",
+          "en": "admonition, verbal warning",
+          "tr": "sözlü uyarı, ihtar",
+          "sq": "qortimi, vërejtja me gojë",
+          "uk": "усне зауваження",
+          "ar": "التنبيه الشفهي",
+          "fa": "تذکر"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann darf auch bei vorhandenem Radweg auf der Fahrbahn gefahren werden?",
+          "o": [
+            "Wenn es dunkel ist",
+            "Wenn das blaue Schild fehlt",
+            "Wenn der Verkehr dicht ist"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie reagierte die Polizistin auf die Fahrt auf dem Gehweg?",
+          "o": [
+            "Mit einem zweiten Verwarnungsgeld",
+            "Gar nicht",
+            "Mit einer mündlichen Ermahnung"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was gilt für abnehmbare Akkulampen?",
+          "o": [
+            "Sie sind zulässig, müssen aber mitgeführt und eingeschaltet werden.",
+            "Sie sind grundsätzlich verboten.",
+            "Sie ersetzen auch die Klingel."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein vertrauter Weg im Dunkeln",
+      "absaetze": [
+        "Dass sie an jenem Novemberabend ohne Licht unterwegs war, hätte Olena selbst nicht als *Leichtsinn* bezeichnet. Der Scheinwerfer ihres Fahrrads war seit Tagen defekt, die Reparatur hatte sie immer wieder aufgeschoben, und der Heimweg vom Deutschkurs durch Münster war ihr so vertraut, dass sie ihn im Schlaf gefunden hätte. Als sich der Feierabendverkehr auf der Fahrbahn staute, wich sie, ohne lange zu überlegen, auf den Gehweg aus.",
+        "An der nächsten Kreuzung winkte eine Polizistin sie mit einer Handbewegung heraus. Sie erklärte, bei Dunkelheit, in der Dämmerung und bei schlechter Sicht müsse ein Fahrrad vorne weiß und hinten rot beleuchtet sein; es genüge nicht, eine abnehmbare Lampe zu besitzen, wenn diese zu Hause liege. Der Gehweg wiederum sei Fußgängern vorbehalten, es sei denn, ein Zusatzschild gebe ihn für Radfahrer frei. Für kleine Kinder und bestimmte Begleitpersonen gälten *abweichende* Regeln.",
+        "Olena wandte ein, auf der Straße sei kaum ein Durchkommen gewesen. Das möge sein, entgegnete die Polizistin, ändere aber nichts an der Rechtslage. Wo ein blaues Radwegschild stehe, sei der benutzbare Weg grundsätzlich zu benutzen; andernfalls stehe es Radfahrern frei, die Fahrbahn zu wählen. Im Übrigen hätten sie sich an Ampeln ebenso zu halten wie Autofahrer, und wer während der Fahrt das Handy in der Hand benutze, begehe ebenfalls einen Verstoß. Einen Helm zu tragen sei dagegen nicht vorgeschrieben.",
+        "Für die fehlende Beleuchtung *verhängte* die Polizistin ein Verwarnungsgeld, dessen Höhe sich nach dem jeweiligen Verstoß richtet; den Gehweg ließ sie Olena mit einem Hinweis *durchgehen*. Das Rad schob Olena die restliche Strecke bis vor ihre Haustür. Tags darauf brachte sie es in eine Werkstatt, ließ den Scheinwerfer *instand setzen* und kaufte zusätzlich ein Paar Akkulampen, das seither in ihrer Jackentasche steckt."
+      ],
+      "woerter": [
+        {
+          "de": "der Leichtsinn",
+          "en": "carelessness, recklessness",
+          "tr": "düşüncesizlik, dikkatsizlik",
+          "sq": "mendjelehtësia",
+          "uk": "легковажність",
+          "ar": "التهوّر، الاستهتار",
+          "fa": "بی‌احتیاطی، سهل‌انگاری"
+        },
+        {
+          "de": "abweichend",
+          "en": "differing, different",
+          "tr": "farklı",
+          "sq": "i ndryshëm",
+          "uk": "відмінний, інший",
+          "ar": "مختلف، مغاير",
+          "fa": "متفاوت"
+        },
+        {
+          "de": "verhängen",
+          "en": "to impose (a fine)",
+          "tr": "(ceza) kesmek",
+          "sq": "vendos (një gjobë)",
+          "uk": "накладати (штраф)",
+          "ar": "يفرض (غرامة)",
+          "fa": "وضع کردن (جریمه)"
+        },
+        {
+          "de": "durchgehen lassen",
+          "en": "to let (something) pass, overlook",
+          "tr": "göz yummak",
+          "sq": "ia fal, e lë të kalojë",
+          "uk": "пробачити, подивитися крізь пальці",
+          "ar": "يتغاضى عن",
+          "fa": "چشم‌پوشی کردن"
+        },
+        {
+          "de": "instand setzen",
+          "en": "to repair",
+          "tr": "onarmak",
+          "sq": "riparoj",
+          "uk": "ремонтувати, лагодити",
+          "ar": "يُصلح",
+          "fa": "تعمیر کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum genügt es laut Polizistin nicht, eine abnehmbare Lampe zu besitzen?",
+          "o": [
+            "Weil sie am Fahrrad sein muss, wenn es dunkel ist",
+            "Weil solche Lampen verboten sind",
+            "Weil nur Werkstätten sie anbringen dürfen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was entgegnet die Polizistin auf Olenas Einwand?",
+          "o": [
+            "Olena habe recht und dürfe weiterfahren.",
+            "Die Polizei werde den Verkehr umleiten.",
+            "Der volle Verkehr ändere nichts an der Rechtslage."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wo stecken die Akkulampen seither?",
+          "o": [
+            "In der Werkstatt",
+            "In Olenas Jackentasche",
+            "Im Deutschkurs"
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,434 @@
+{
+  "id": "ausschlafen",
+  "kurz": "Faulenzen",
+  "untertitel": "Was die Deutschen in ihrer Freizeit wirklich tun",
+  "datum": "2026-10-18",
+  "artikel": "Freizeit",
+  "bereich": "Freizeit und Sport",
+  "texte": {
+    "A1": {
+      "titel": "Was machst du am Wochenende?",
+      "absaetze": [
+        "Was machen die Menschen in Deutschland in ihrer *Freizeit*? Eine *Umfrage* aus dem Jahr 2026 gibt eine Antwort. Mehr als 3.000 Menschen sagen, was sie jede Woche machen.",
+        "Fast alle sind im Internet. Viele Menschen *faulenzen* auch. Das heißt: Sie machen nichts. Sie liegen auf dem Sofa und *ruhen* sich aus. Viele trinken zusammen Kaffee und essen *Kuchen*. Am Wochenende schlafen viele Menschen lange. Und mehr als die Hälfte macht Sport.",
+        "Ein Kollege fragt: „Was machst du immer am Wochenende?“ Die Antwort ist oft: „Nichts Besonderes. Ich schlafe lange und trinke Kaffee.“ Das ist ganz normal."
+      ],
+      "woerter": [
+        {
+          "de": "die Freizeit",
+          "en": "free time, leisure time",
+          "tr": "boş zaman",
+          "sq": "koha e lirë",
+          "uk": "вільний час",
+          "ar": "وقت الفراغ",
+          "fa": "اوقات فراغت"
+        },
+        {
+          "de": "die Umfrage",
+          "en": "survey",
+          "tr": "anket",
+          "sq": "anketa, sondazhi",
+          "uk": "опитування",
+          "ar": "الاستطلاع",
+          "fa": "نظرسنجی"
+        },
+        {
+          "de": "faulenzen",
+          "en": "to laze around",
+          "tr": "tembellik etmek, miskinlik yapmak",
+          "sq": "përtoj, rri kot",
+          "uk": "ледарювати, байдикувати",
+          "ar": "يتكاسل، يستريح بلا عمل",
+          "fa": "تنبلی کردن، لم دادن"
+        },
+        {
+          "de": "sich ausruhen (ruht sich … aus)",
+          "en": "to rest",
+          "tr": "dinlenmek",
+          "sq": "pushoj, çlodhem",
+          "uk": "відпочивати",
+          "ar": "يستريح",
+          "fa": "استراحت کردن"
+        },
+        {
+          "de": "der Kuchen",
+          "en": "cake",
+          "tr": "kek, pasta",
+          "sq": "ëmbëlsira, keku",
+          "uk": "пиріг, тістечко",
+          "ar": "الكعكة",
+          "fa": "کیک"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was machen fast alle Menschen jede Woche?",
+          "o": [
+            "Sie machen Sport.",
+            "Sie sind im Internet.",
+            "Sie backen Kuchen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was heißt „faulenzen“?",
+          "o": [
+            "Lange arbeiten",
+            "Schnell laufen",
+            "Nichts machen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie viele Menschen machen Sport?",
+          "o": [
+            "Mehr als die Hälfte",
+            "Fast niemand",
+            "Alle"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Kaffee, Kuchen und Sofa",
+      "absaetze": [
+        "Im Jahr 2026 wollte eine Stiftung aus Hamburg wissen, was die Deutschen in ihrer freien Zeit machen. Sie fragte im Sommer mehr als 3.000 *Erwachsene* nach ungefähr 100 Aktivitäten. Im August zeigte sie die *Ergebnisse*.",
+        "Auf Platz eins war das Internet: 97 Prozent nutzten es mindestens einmal pro Woche. Danach kamen ruhige Dinge. 62 Prozent sagten, dass sie *regelmäßig* faulenzen. Zehn Jahre früher waren es nur 47 Prozent. 59 Prozent trafen sich zu Kaffee und Kuchen. Aber nur noch 57 Prozent *schliefen* aus. Im Jahr 2016 waren es 63 Prozent.",
+        "Auch Sport war wichtig: 53 Prozent machten regelmäßig Sport. Im Jahr 1986 waren es nur 18 Prozent.",
+        "Wenn Kollegen am Montag nach dem Wochenende fragen, muss man also nicht von großen Erlebnissen erzählen. Man kann einfach sagen: „Ich habe ausgeschlafen und ein bisschen gefaulenzt.“ Dafür muss man sich nicht *entschuldigen*, weil viele Menschen das auch so machen."
+      ],
+      "woerter": [
+        {
+          "de": "der/die Erwachsene",
+          "en": "adult",
+          "tr": "yetişkin",
+          "sq": "i rrituri",
+          "uk": "дорослий",
+          "ar": "البالغ",
+          "fa": "بزرگسال"
+        },
+        {
+          "de": "das Ergebnis",
+          "en": "result",
+          "tr": "sonuç",
+          "sq": "rezultati",
+          "uk": "результат",
+          "ar": "النتيجة",
+          "fa": "نتیجه"
+        },
+        {
+          "de": "regelmäßig",
+          "en": "regularly",
+          "tr": "düzenli olarak",
+          "sq": "rregullisht",
+          "uk": "регулярно",
+          "ar": "بانتظام",
+          "fa": "به‌طور منظم"
+        },
+        {
+          "de": "ausschlafen (schlief … aus)",
+          "en": "to sleep in, to have a lie-in",
+          "tr": "uykusunu almak, geç saate kadar uyumak",
+          "sq": "fle gjatë, ngopem me gjumë",
+          "uk": "виспатися",
+          "ar": "ينام حتى يشبع",
+          "fa": "تا دیروقت خوابیدن، سیر خوابیدن"
+        },
+        {
+          "de": "sich entschuldigen",
+          "en": "to apologise",
+          "tr": "özür dilemek",
+          "sq": "kërkoj falje",
+          "uk": "вибачатися",
+          "ar": "يعتذر",
+          "fa": "عذرخواهی کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wer hat die Umfrage gemacht?",
+          "o": [
+            "Eine Stiftung aus Hamburg",
+            "Eine Schule in Berlin",
+            "Ein Sportverein"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie viele Menschen sagten 2026, dass sie regelmäßig faulenzen?",
+          "o": [
+            "47 Prozent",
+            "97 Prozent",
+            "62 Prozent"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was machten 2026 weniger Menschen als zehn Jahre früher?",
+          "o": [
+            "Sport",
+            "Ausschlafen",
+            "Kaffee trinken und Kuchen essen"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Die Deutschen und ihre freie Zeit",
+      "absaetze": [
+        "Wie verbringen die Deutschen ihre freie Zeit? Diese Frage beantwortet der Freizeit-Monitor 2026, den die Hamburger Stiftung für Zukunftsfragen im August vorstellte. Die Studie beruht auf einer *repräsentativen* Umfrage, bei der im Sommer mehr als 3.000 Menschen ab 18 Jahren zu rund 100 Freizeitaktivitäten befragt wurden.",
+        "Ein Ergebnis war besonders *auffällig*: Nur 24 von 98 Aktivitäten gehörten noch zum festen Wochenrhythmus. An der Spitze stand das Internet, das 97 Prozent mindestens einmal pro Woche nutzten. Danach folgten *Beschäftigungen*, die erstaunlich ruhig sind. 62 Prozent gaben an, dass sie regelmäßig *bewusst* faulenzen, während es 2016 erst 47 Prozent gewesen waren. Gemeinsam Kaffee zu trinken und Kuchen zu essen gehörte für 59 Prozent dazu. Dagegen schliefen weniger Menschen aus als früher, nämlich 57 Prozent statt 63 Prozent zehn Jahre zuvor.",
+        "Der Sport hat langfristig stark *zugelegt*: 53 Prozent trieben regelmäßig Sport, obwohl es 1986 nur 18 Prozent gewesen waren. Allerdings zeigen die Zahlen nur, wie oft Menschen etwas tun, und nicht, wie gern sie es tun.",
+        "Wer am Montag im Büro gefragt wird, was er am Wochenende gemacht hat, muss deshalb keine großen Erlebnisse erfinden. „Nichts Besonderes, ich habe ausgeschlafen“ ist eine ehrliche Antwort, für die sich niemand schämen muss."
+      ],
+      "woerter": [
+        {
+          "de": "repräsentativ",
+          "en": "representative",
+          "tr": "temsili",
+          "sq": "përfaqësues",
+          "uk": "репрезентативний",
+          "ar": "تمثيلي",
+          "fa": "نماینده‌ی کل جامعه، معرف"
+        },
+        {
+          "de": "auffällig",
+          "en": "striking, conspicuous",
+          "tr": "dikkat çekici",
+          "sq": "që bie në sy",
+          "uk": "помітний, впадає в око",
+          "ar": "لافت للنظر",
+          "fa": "چشمگیر"
+        },
+        {
+          "de": "die Beschäftigung",
+          "en": "activity, pastime",
+          "tr": "uğraş, meşguliyet",
+          "sq": "veprimtaria, zënia",
+          "uk": "заняття",
+          "ar": "النشاط، الانشغال",
+          "fa": "سرگرمی، مشغولیت"
+        },
+        {
+          "de": "bewusst",
+          "en": "deliberately, consciously",
+          "tr": "bilinçli olarak",
+          "sq": "me vetëdije, qëllimisht",
+          "uk": "свідомо",
+          "ar": "عن وعي، عمدًا",
+          "fa": "آگاهانه"
+        },
+        {
+          "de": "zulegen (hat zugelegt)",
+          "en": "to increase, to gain",
+          "tr": "artmak, yükselmek",
+          "sq": "rritem, shtohem",
+          "uk": "зростати, додавати",
+          "ar": "يزداد، يرتفع",
+          "fa": "افزایش یافتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Worauf beruht der Freizeit-Monitor 2026?",
+          "o": [
+            "Auf Gesprächen mit 100 Sportlern",
+            "Auf Zahlen aus dem Jahr 1986",
+            "Auf einer repräsentativen Umfrage mit mehr als 3.000 Menschen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie hat sich das bewusste Faulenzen seit 2016 entwickelt?",
+          "o": [
+            "Es ist von 47 auf 62 Prozent gestiegen.",
+            "Es ist von 63 auf 57 Prozent gesunken.",
+            "Es ist gleich geblieben."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was zeigen die Zahlen der Studie nicht?",
+          "o": [
+            "Wie oft Menschen etwas tun",
+            "Wie gern Menschen etwas tun",
+            "Wie viele Menschen das Internet nutzen"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Wenig Programm, viel Erholung",
+      "absaetze": [
+        "Der Freizeit-Monitor 2026, der am 25. August von der Hamburger Stiftung für Zukunftsfragen vorgestellt wurde, zeichnet ein überraschend ruhiges Bild vom Alltag der Deutschen. Die Daten wurden im Sommer in einer repräsentativen Befragung von mehr als 3.000 Personen ab 18 Jahren *erhoben*; abgefragt wurden rund 100 Freizeitaktivitäten.",
+        "Bemerkenswert ist zunächst, wie wenig davon wirklich zur Gewohnheit geworden ist: Lediglich 24 von 98 Aktivitäten gehören noch zum festen Wochenrhythmus. Unangefochtener *Spitzenreiter* ist die Nutzung des Internets, die von 97 Prozent mindestens einmal wöchentlich genannt wird. Auf den folgenden Plätzen finden sich jedoch keine aufwendigen Hobbys, sondern Formen der Erholung. Bewusstes Faulenzen wird inzwischen von 62 Prozent angegeben, ein deutlicher Anstieg gegenüber 47 Prozent im Jahr 2016. Das gemeinsame Kaffeetrinken mit Kuchen kommt auf 59 Prozent und hat ebenfalls leicht zugenommen (2016: 55 Prozent). *Rückläufig* ist dagegen das Ausschlafen, dessen Anteil innerhalb von zehn Jahren von 63 auf 57 Prozent gesunken ist.",
+        "Einen großen langfristigen Zuwachs verzeichnet der Sport: Während 1986 nur 18 Prozent regelmäßig Sport trieben, sind es mittlerweile 53 Prozent. Bei der Deutung ist allerdings Vorsicht geboten, denn die *Aussagekraft* der Zahlen ist begrenzt. Erfasst wird die Häufigkeit einer Tätigkeit, nicht die Freude daran.",
+        "Für den Alltag lässt sich dennoch etwas ableiten. Wer montags auf die Frage nach dem Wochenende nur vom Ausschlafen und Faulenzen berichten kann, braucht kein schlechtes *Gewissen* zu haben. Die Studie zeigt schließlich, dass sich viele Menschen ihre Ruhe ganz bewusst nehmen."
+      ],
+      "woerter": [
+        {
+          "de": "erheben",
+          "en": "to collect (data)",
+          "tr": "(veri) toplamak",
+          "sq": "mbledh (të dhëna)",
+          "uk": "збирати (дані)",
+          "ar": "يجمع (بيانات)",
+          "fa": "گردآوری کردن (داده)"
+        },
+        {
+          "de": "der Spitzenreiter",
+          "en": "front runner, number one",
+          "tr": "lider, birinci",
+          "sq": "kryesuesi, i pari",
+          "uk": "лідер",
+          "ar": "المتصدّر",
+          "fa": "پیشتاز، صدرنشین"
+        },
+        {
+          "de": "rückläufig",
+          "en": "declining, on the decrease",
+          "tr": "azalan, gerileyen",
+          "sq": "në rënie",
+          "uk": "що знижується, спадний",
+          "ar": "متراجع، في انخفاض",
+          "fa": "رو به کاهش"
+        },
+        {
+          "de": "die Aussagekraft",
+          "en": "informative value, how much something tells us",
+          "tr": "açıklayıcılık gücü, anlam değeri",
+          "sq": "vlera treguese, fuqia shprehëse",
+          "uk": "інформативність, показовість",
+          "ar": "القوة الدلالية، مدى الدلالة",
+          "fa": "گویایی، ارزش بیانگری"
+        },
+        {
+          "de": "das Gewissen",
+          "en": "conscience",
+          "tr": "vicdan",
+          "sq": "ndërgjegjja",
+          "uk": "совість, сумління",
+          "ar": "الضمير",
+          "fa": "وجدان"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie viele der abgefragten Aktivitäten gehören noch zum festen Wochenrhythmus?",
+          "o": [
+            "24 von 98",
+            "Rund 100",
+            "62 von 98"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche Aktivität ist innerhalb von zehn Jahren zurückgegangen?",
+          "o": [
+            "Das bewusste Faulenzen",
+            "Das gemeinsame Kaffeetrinken",
+            "Das Ausschlafen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum ist die Aussagekraft der Zahlen begrenzt?",
+          "o": [
+            "Weil nur Jugendliche befragt wurden",
+            "Weil die Häufigkeit erfasst wird, nicht die Freude an einer Tätigkeit",
+            "Weil die Daten aus dem Jahr 1986 stammen"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Nichtstun mit Absicht",
+      "absaetze": [
+        "Glaubte man dem verbreiteten Bild einer rastlosen, durchgetakteten Gesellschaft, so müssten die Deutschen ihre freien Stunden mit ehrgeizigen Vorhaben füllen. Der Freizeit-Monitor 2026 legt einen anderen *Befund* nahe. Die Hamburger Stiftung für Zukunftsfragen, die die Untersuchung am 25. August vorstellte, hatte im Sommer mehr als 3.000 Erwachsene repräsentativ nach rund 100 Freizeitaktivitäten befragen lassen.",
+        "Schon die erste Zahl relativiert die Vorstellung einer prall gefüllten Freizeit: Von 98 Aktivitäten seien lediglich 24 so fest im Wochenrhythmus *verankert*, dass viele Menschen sie regelmäßig ausübten. Dass das Internet mit 97 Prozent wöchentlicher Nutzung an der Spitze steht, dürfte niemanden verwundern. Aufschlussreicher ist, was folgt. 62 Prozent der Befragten gaben an, bewusst zu faulenzen – 2016 hatten das erst 47 Prozent von sich gesagt, 15 Prozentpunkte weniger. Auch eine gesellige Form der *Muße*, das gemeinsame Kaffeetrinken mit Kuchen, legte leicht zu, von 55 auf 59 Prozent. Ausgerechnet das Ausschlafen hingegen hat an Boden *eingebüßt*: Statt 63 Prozent wie zehn Jahre zuvor nannten es nur noch 57 Prozent.",
+        "Einen deutlichen Sprung zeigt der Langzeitvergleich beim Sport. Während 1986 gerade einmal 18 Prozent regelmäßig Sport getrieben hätten, seien es inzwischen 53 Prozent; der Anteil hat sich in vier Jahrzehnten also nahezu verdreifacht. Allerdings wäre es voreilig, aus solchen Werten auf Vorlieben zu schließen, denn gemessen wird, wie häufig jemand etwas tut, und keineswegs, wie gern.",
+        "Für das Gespräch unter Kollegen am Montagmorgen hat das eine entlastende Seite. Wer auf die Frage nach dem Wochenende wahrheitsgemäß antwortet, er habe ausgeschlafen und ein wenig gefaulenzt, bedarf keiner *Rechtfertigung* und muss auch keine großen Pläne erfinden. Er befindet sich, wie die Studie zeigt, in zahlreicher Gesellschaft: Viele Menschen nehmen sich ihre Ruhe ganz bewusst."
+      ],
+      "woerter": [
+        {
+          "de": "der Befund",
+          "en": "finding, result",
+          "tr": "bulgu, tespit",
+          "sq": "gjetja, përfundimi",
+          "uk": "висновок, результат дослідження",
+          "ar": "النتيجة، ما خلص إليه البحث",
+          "fa": "یافته"
+        },
+        {
+          "de": "verankert",
+          "en": "anchored, firmly established",
+          "tr": "kökleşmiş, yerleşmiş",
+          "sq": "i rrënjosur, i ngulitur",
+          "uk": "закріплений, укорінений",
+          "ar": "راسخ، متجذّر",
+          "fa": "جاافتاده، ریشه‌دار"
+        },
+        {
+          "de": "die Muße",
+          "en": "leisure, unhurried free time",
+          "tr": "keyifli boş vakit, huzurlu dinlenme",
+          "sq": "nge, koha e qetë",
+          "uk": "дозвілля, спокійний відпочинок",
+          "ar": "وقت الراحة الهادئ، الفراغ",
+          "fa": "فراغت، آسودگی"
+        },
+        {
+          "de": "einbüßen",
+          "en": "to lose, to forfeit",
+          "tr": "kaybetmek, yitirmek",
+          "sq": "humb",
+          "uk": "втрачати",
+          "ar": "يخسر، يفقد",
+          "fa": "از دست دادن"
+        },
+        {
+          "de": "die Rechtfertigung",
+          "en": "justification",
+          "tr": "haklı gösterme, gerekçe",
+          "sq": "justifikimi, arsyetimi",
+          "uk": "виправдання",
+          "ar": "التبرير",
+          "fa": "توجیه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was relativiert laut Text die Vorstellung einer prall gefüllten Freizeit?",
+          "o": [
+            "Dass 97 Prozent das Internet nutzen",
+            "Dass nur 24 von 98 Aktivitäten fest im Wochenrhythmus verankert sind",
+            "Dass mehr als 3.000 Erwachsene befragt wurden"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wovor warnt der Text bei der Deutung der Zahlen?",
+          "o": [
+            "Davor, aus der Häufigkeit auf Vorlieben zu schließen",
+            "Davor, die Zahlen von 1986 zu verwenden",
+            "Davor, Erwachsene zu befragen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum bedarf es laut Text keiner Rechtfertigung, wenn man am Wochenende gefaulenzt hat?",
+          "o": [
+            "Weil Kollegen ohnehin nicht zuhören",
+            "Weil Sport inzwischen unbeliebt ist",
+            "Weil sich viele Menschen ihre Ruhe ganz bewusst nehmen"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

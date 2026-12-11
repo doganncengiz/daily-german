@@ -1,0 +1,432 @@
+{
+  "id": "fuehrerschein",
+  "kurz": "Führerschein",
+  "untertitel": "Der Führerschein kommt aufs Handy",
+  "datum": "2026-11-26",
+  "bereich": "Ämter und Papiere",
+  "texte": {
+    "A1": {
+      "titel": "Der Führerschein im Handy",
+      "absaetze": [
+        "Viele Menschen in Deutschland fahren Auto. Sie brauchen dafür einen *Führerschein*. Das ist eine kleine Karte aus Plastik. Die Karte ist beim Fahren dabei. Manchmal *vergessen* die Leute die Karte zu Hause. Das ist ein Problem.",
+        "Im November 2026 gibt es einen Plan: Der Führerschein kommt auf das Handy. Man braucht dafür eine App. Dort *speichert* man den Führerschein. Dann bleibt die Karte zu Hause. Das Handy haben die meisten Leute immer dabei.",
+        "Am Anfang gibt es noch kein Foto in der App. Deshalb braucht man auch den *Ausweis*. Nach dem Plan *gilt* er zunächst nur in Deutschland. Im Urlaub in Italien oder Spanien braucht man weiter die Karte."
+      ],
+      "woerter": [
+        {
+          "de": "der Führerschein",
+          "en": "driving licence",
+          "tr": "ehliyet",
+          "sq": "patenta",
+          "uk": "водійське посвідчення",
+          "ar": "رخصة القيادة",
+          "fa": "گواهینامهٔ رانندگی"
+        },
+        {
+          "de": "vergessen",
+          "en": "to forget",
+          "tr": "unutmak",
+          "sq": "harroj",
+          "uk": "забувати",
+          "ar": "ينسى",
+          "fa": "فراموش کردن"
+        },
+        {
+          "de": "speichern",
+          "en": "to save, to store",
+          "tr": "kaydetmek",
+          "sq": "ruaj",
+          "uk": "зберігати",
+          "ar": "يحفظ",
+          "fa": "ذخیره کردن"
+        },
+        {
+          "de": "der Ausweis",
+          "en": "identity card",
+          "tr": "kimlik",
+          "sq": "letërnjoftimi",
+          "uk": "посвідчення особи",
+          "ar": "بطاقة الهوية",
+          "fa": "کارت شناسایی"
+        },
+        {
+          "de": "gelten",
+          "en": "to be valid",
+          "tr": "geçerli olmak",
+          "sq": "vlen",
+          "uk": "бути чинним",
+          "ar": "يكون ساريًا",
+          "fa": "معتبر بودن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welche Form hat der Führerschein zu Beginn des Textes?",
+          "o": [
+            "Ein Buch",
+            "Eine kleine Karte aus Plastik",
+            "Ein Schlüssel"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wohin soll der Führerschein nach dem Plan kommen?",
+          "o": [
+            "Auf das Handy",
+            "In das Auto",
+            "In die Schule"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wo gilt der Führerschein im Handy?",
+          "o": [
+            "In Italien und Spanien",
+            "In ganz Europa",
+            "Nur in Deutschland"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Bald reicht das Handy",
+      "absaetze": [
+        "Wer in Deutschland Auto fährt, muss seinen Führerschein immer dabeihaben. Das ist eine kleine Plastikkarte im *Portemonnaie*. Im November 2026 war ein Führerschein auf dem Smartphone geplant. Er sollte eigentlich Ende November 2026 starten. Dann hieß es, dass es noch bis Mitte Dezember dauert.",
+        "Man braucht dafür die i-Kfz-App. In dieser App konnte man schon vorher den Fahrzeugschein speichern, also das Papier für das Auto. Wenn der digitale Führerschein da ist, darf die Plastikkarte zu Hause bleiben. Bei einer *Kontrolle* zeigt man dann einfach das Handy.",
+        "Warum gab es eine *Verspätung*? Das Problem war das Foto. Es kommt von einem anderen Amt, und die technische Verbindung war noch nicht fertig. Ohne Foto weiß niemand, wem der Führerschein gehört. Deshalb muss man am Anfang *zusätzlich* den Personalausweis oder den Reisepass mitnehmen. Außerdem gilt der digitale Führerschein zuerst nur in Deutschland. Wer im *Ausland* fährt, braucht weiter die Karte."
+      ],
+      "woerter": [
+        {
+          "de": "das Portemonnaie",
+          "en": "wallet, purse",
+          "tr": "cüzdan",
+          "sq": "portofoli",
+          "uk": "гаманець",
+          "ar": "المحفظة",
+          "fa": "کیف پول"
+        },
+        {
+          "de": "die Kontrolle",
+          "en": "check, inspection",
+          "tr": "kontrol, denetim",
+          "sq": "kontrolli",
+          "uk": "перевірка",
+          "ar": "التفتيش، المراقبة",
+          "fa": "بازرسی، کنترل"
+        },
+        {
+          "de": "die Verspätung",
+          "en": "delay",
+          "tr": "gecikme",
+          "sq": "vonesa",
+          "uk": "запізнення, затримка",
+          "ar": "التأخير",
+          "fa": "تأخیر"
+        },
+        {
+          "de": "zusätzlich",
+          "en": "in addition, additionally",
+          "tr": "ek olarak",
+          "sq": "gjithashtu, si shtesë",
+          "uk": "додатково",
+          "ar": "إضافةً إلى ذلك",
+          "fa": "علاوه بر این"
+        },
+        {
+          "de": "das Ausland",
+          "en": "foreign countries, abroad",
+          "tr": "yurt dışı",
+          "sq": "jashtë shtetit",
+          "uk": "закордон",
+          "ar": "الخارج",
+          "fa": "خارج از کشور"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann sollte der digitale Führerschein eigentlich starten?",
+          "o": [
+            "Ende November 2026",
+            "Mitte Dezember 2027",
+            "Im Sommer 2026"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum gab es eine Verspätung?",
+          "o": [
+            "Weil zu wenige Leute ein Handy haben",
+            "Weil die App zu teuer war",
+            "Weil die Verbindung für das Foto noch nicht fertig war"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was muss man am Anfang zusätzlich mitnehmen?",
+          "o": [
+            "Den Fahrzeugschein und ein Foto",
+            "Den Personalausweis oder den Reisepass",
+            "Nichts"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Der digitale Führerschein kommt – etwas später",
+      "absaetze": [
+        "Schlüssel, Portemonnaie, Handy und natürlich der Führerschein: Wer Auto fährt, muss die kleine Plastikkarte immer dabeihaben. Das soll sich ändern, denn der Führerschein kommt aufs Smartphone. Eigentlich war der Start für Ende November 2026 geplant, doch er *verzögerte* sich: Als neuer Zieltermin wurde Mitte Dezember genannt.",
+        "Der digitale Führerschein funktioniert über die i-Kfz-App des Kraftfahrt-Bundesamts, in der man bereits den digitalen Fahrzeugschein speichern kann. Die Technik war fertig, und eine Testphase wurde erfolgreich *abgeschlossen*. Sobald die Funktion freigeschaltet ist, gilt der Führerschein auf dem Handy als offizieller *Nachweis*, dass man fahren darf. Die Karte kann dann zu Hause bleiben.",
+        "Der Grund für die Verzögerung war das Foto. Das Amt darf das Bild bei den Behörden *abrufen*, die Pässe und Ausweise ausstellen, aber diese technische Verbindung brauchte noch Zeit. Bis das Foto in der App erscheint, muss man deshalb zusätzlich den Personalausweis oder den Reisepass mitführen. Nur so ist klar, wem der Führerschein wirklich gehört.",
+        "Es gibt zwei *Voraussetzungen*: einen Personalausweis, dessen Online-Funktion aktiviert ist, und ein Smartphone mit NFC, was die meisten Geräte haben. Wichtig für den Urlaub ist außerdem, dass der digitale Führerschein zunächst nur in Deutschland gilt. Wer im Ausland fährt, nimmt also weiterhin die Karte mit."
+      ],
+      "woerter": [
+        {
+          "de": "sich verzögern",
+          "en": "to be delayed",
+          "tr": "gecikmek",
+          "sq": "vonohem",
+          "uk": "затримуватися",
+          "ar": "يتأخّر",
+          "fa": "به تأخیر افتادن"
+        },
+        {
+          "de": "abschließen",
+          "en": "to complete, to conclude",
+          "tr": "tamamlamak",
+          "sq": "përfundoj",
+          "uk": "завершувати",
+          "ar": "يُنهي، يُتمّ",
+          "fa": "به پایان رساندن"
+        },
+        {
+          "de": "der Nachweis",
+          "en": "proof",
+          "tr": "kanıt, belge",
+          "sq": "dëshmia, prova",
+          "uk": "підтвердження, доказ",
+          "ar": "الإثبات",
+          "fa": "مدرک، گواهی"
+        },
+        {
+          "de": "abrufen",
+          "en": "to retrieve, to call up (data)",
+          "tr": "(veri) çekmek, sorgulamak",
+          "sq": "marr, tërheq (të dhëna)",
+          "uk": "отримувати, запитувати (дані)",
+          "ar": "يسترجع (بيانات)",
+          "fa": "فراخوانی کردن، دریافت کردن (داده)"
+        },
+        {
+          "de": "die Voraussetzung",
+          "en": "requirement, precondition",
+          "tr": "ön koşul",
+          "sq": "parakushti",
+          "uk": "передумова, вимога",
+          "ar": "الشرط المسبق",
+          "fa": "پیش‌شرط"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Über welche App funktioniert der digitale Führerschein?",
+          "o": [
+            "Über eine App der Polizei",
+            "Über die i-Kfz-App des Kraftfahrt-Bundesamts",
+            "Über eine App des Autoherstellers"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum muss man zunächst zusätzlich einen Ausweis mitführen?",
+          "o": [
+            "Weil die App Geld kostet",
+            "Weil der Führerschein sonst nur einen Tag gilt",
+            "Weil das Foto in der App noch fehlt"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Welche zwei Voraussetzungen gibt es?",
+          "o": [
+            "Einen Ausweis mit aktivierter Online-Funktion und ein Smartphone mit NFC",
+            "Ein neues Auto und einen Reisepass",
+            "Einen Fahrzeugschein und ein Foto auf Papier"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Eine Karte weniger im Portemonnaie",
+      "absaetze": [
+        "Fahrkarten, Bordkarten und Konzerttickets trägt man längst auf dem Smartphone bei sich; nun soll das auch für den Führerschein gelten. Der ursprünglich für Ende November 2026 angekündigte Start wurde allerdings kurzfristig auf Mitte Dezember verschoben. Technisch ist das Angebot in die i-Kfz-App des Kraftfahrt-Bundesamts eingebunden, in der bereits der digitale Fahrzeugschein *hinterlegt* werden kann.",
+        "An der App selbst lag die Verzögerung nicht. Die technischen Grundlagen waren fertiggestellt, die Pilotphase war erfolgreich abgeschlossen, und auch die erforderliche Gesetzesänderung war bereits in Kraft getreten. Sobald die Funktion freigeschaltet ist, wird der digitale Führerschein als vollwertiger Nachweis der *Fahrerlaubnis* anerkannt. Bei einer Verkehrskontrolle soll er die Plastikkarte ersetzen, die dann zu Hause bleiben darf.",
+        "Als Hindernis erwies sich das Lichtbild. Zwar darf es vom Kraftfahrt-Bundesamt bei den Pass- und Ausweisbehörden abgerufen werden, doch die dafür nötige *Schnittstelle* war noch nicht einsatzbereit. Solange das Foto in der App fehlt, lässt sich nicht zweifelsfrei feststellen, wem das Dokument gehört. Für eine *Übergangszeit* muss deshalb zusätzlich der Personalausweis oder der Reisepass mitgeführt werden.",
+        "Zur Nutzung waren ein Personalausweis mit aktivierter Online-Ausweisfunktion und ein NFC-fähiges Smartphone erforderlich, was auf die meisten aktuellen Geräte zutrifft. Eine wichtige *Einschränkung* betrifft Reisen: Der digitale Führerschein gilt vorerst ausschließlich in Deutschland, sodass im Ausland weiterhin die Karte vorgezeigt werden muss. Wer den Ausweis ohnehin stets bei sich trägt, hat dennoch schon in der Übergangsphase eine Karte weniger im Portemonnaie."
+      ],
+      "woerter": [
+        {
+          "de": "hinterlegen",
+          "en": "to store, to deposit",
+          "tr": "kaydetmek, saklamak",
+          "sq": "depozitoj, ruaj",
+          "uk": "зберігати, розміщувати",
+          "ar": "يودِع، يحفظ",
+          "fa": "ثبت و نگهداری کردن"
+        },
+        {
+          "de": "die Fahrerlaubnis",
+          "en": "permission to drive, driving entitlement",
+          "tr": "sürüş yetkisi, ehliyet hakkı",
+          "sq": "leja e drejtimit",
+          "uk": "право на керування транспортом",
+          "ar": "تصريح القيادة",
+          "fa": "مجوز رانندگی"
+        },
+        {
+          "de": "die Schnittstelle",
+          "en": "interface",
+          "tr": "arayüz",
+          "sq": "ndërfaqja",
+          "uk": "інтерфейс",
+          "ar": "الواجهة البينية",
+          "fa": "رابط (میان سامانه‌ها)"
+        },
+        {
+          "de": "die Übergangszeit",
+          "en": "transition period",
+          "tr": "geçiş dönemi",
+          "sq": "periudha kalimtare",
+          "uk": "перехідний період",
+          "ar": "الفترة الانتقالية",
+          "fa": "دورهٔ گذار"
+        },
+        {
+          "de": "die Einschränkung",
+          "en": "restriction, limitation",
+          "tr": "kısıtlama",
+          "sq": "kufizimi",
+          "uk": "обмеження",
+          "ar": "القيد",
+          "fa": "محدودیت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Woran lag die Verzögerung nicht?",
+          "o": [
+            "An der App selbst",
+            "Am Lichtbild",
+            "An der Verbindung zu den Ausweisbehörden"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum muss in der Übergangszeit ein Ausweis mitgeführt werden?",
+          "o": [
+            "Weil die Gesetzesänderung noch fehlt",
+            "Weil ohne Foto nicht zweifelsfrei feststeht, wem das Dokument gehört",
+            "Weil das Smartphone kein NFC hat"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welche Einschränkung gilt vorerst?",
+          "o": [
+            "Der digitale Führerschein gilt nur ein Jahr.",
+            "Er gilt nur für neue Autos.",
+            "Er gilt ausschließlich in Deutschland."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Digital, aber bitte mit Ausweis",
+      "absaetze": [
+        "Schlüssel, Portemonnaie, Handy – und der Führerschein: Wer Auto fährt, muss die Plastikkarte stets bei sich haben, andernfalls droht ein Verwarnungsgeld von zehn Euro. Künftig soll das Smartphone genügen. Ursprünglich war der Start des digitalen Führerscheins für Ende November 2026 angekündigt; dann hieß es, er verzögere sich bis Mitte Dezember, weil eine technische *Verknüpfung* zwischen Behörden noch fehle. Als Plattform dient die i-Kfz-App des Kraftfahrt-Bundesamts, in der sich schon zuvor der digitale Fahrzeugschein speichern ließ.",
+        "An der App selbst lag es nicht: Deren technische Grundlagen seien fertiggestellt, die Pilotphase erfolgreich abgeschlossen, hieß es, und auch die nötige Gesetzesänderung war bereits in Kraft getreten. Nach der Freischaltung sollte der digitale Nachweis der Plastikkarte im Inland *gleichgestellt* sein, sodass diese zu Hause bleiben dürfte.",
+        "Das ungelöste Problem war das Foto. Das Kraftfahrt-Bundesamt darf es zwar bei den Pass- und Ausweisbehörden abrufen, doch die Verbindung dorthin stand noch nicht. Ohne Bild aber ließe sich bei einer Kontrolle nicht erkennen, wem der Führerschein auf dem Display tatsächlich gehört. Zur *Identifizierung* sollte deshalb vorerst zusätzlich der Personalausweis oder Reisepass mitgeführt werden – eine Übergangslösung, bis das Foto in der App erscheint.",
+        "Für die Nutzung nannte der ADAC zwei Voraussetzungen: einen Personalausweis mit aktivierter Online-Ausweisfunktion und ein NFC-fähiges Smartphone, also ein Gerät mit jener Funktechnik, die auch das kontaktlose Bezahlen ermöglicht und über die inzwischen die meisten Handys verfügen. Zu beachten war ferner die *Gültigkeit*: Sie sollte zunächst auf Deutschland *beschränkt* bleiben, sodass für Fahrten im Ausland weiterhin die Plastikkarte nötig war. Dass der digitale Führerschein anfangs ausgerechnet einen analogen Ausweis in der Tasche voraussetzt, mag paradox wirken. Wer diesen ohnehin stets mitführt, hat gleichwohl eine Karte weniger im Portemonnaie."
+      ],
+      "woerter": [
+        {
+          "de": "die Verknüpfung",
+          "en": "link, connection",
+          "tr": "bağlantı",
+          "sq": "lidhja",
+          "uk": "зв’язок, поєднання",
+          "ar": "الربط",
+          "fa": "پیوند، اتصال"
+        },
+        {
+          "de": "gleichstellen",
+          "en": "to put on an equal footing, to treat as equivalent",
+          "tr": "eşit saymak, denk tutmak",
+          "sq": "barazoj",
+          "uk": "прирівнювати",
+          "ar": "يساوي بـ",
+          "fa": "هم‌تراز دانستن"
+        },
+        {
+          "de": "die Identifizierung",
+          "en": "identification",
+          "tr": "kimlik tespiti",
+          "sq": "identifikimi",
+          "uk": "ідентифікація",
+          "ar": "تحديد الهوية",
+          "fa": "احراز هویت"
+        },
+        {
+          "de": "die Gültigkeit",
+          "en": "validity",
+          "tr": "geçerlilik",
+          "sq": "vlefshmëria",
+          "uk": "чинність",
+          "ar": "الصلاحية",
+          "fa": "اعتبار"
+        },
+        {
+          "de": "beschränkt",
+          "en": "limited, restricted",
+          "tr": "sınırlı",
+          "sq": "i kufizuar",
+          "uk": "обмежений",
+          "ar": "محدود",
+          "fa": "محدود"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was war beim angekündigten Start noch nicht fertig?",
+          "o": [
+            "Die gesetzliche Grundlage",
+            "Die Pilotphase",
+            "Die technische Verbindung für das Foto"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum war vorübergehend ein zusätzlicher Ausweis vorgesehen?",
+          "o": [
+            "Zur Identifizierung, solange das Foto fehlte",
+            "Zur Bezahlung der App",
+            "Als Ersatz für ein NFC-fähiges Smartphone"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche geografische Grenze hatte das geplante Angebot zunächst?",
+          "o": [
+            "Es sollte nur im Ausland gelten.",
+            "Es sollte zunächst nur in Deutschland gelten.",
+            "Es sollte überall in Europa gelten."
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

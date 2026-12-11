@@ -1,0 +1,430 @@
+{
+  "id": "anerkennung",
+  "kurz": "Beruf anerkennen",
+  "untertitel": "Daniela sammelt Nachweise über ihre Ausbildung in der Pflege",
+  "bereich": "Arbeit und Geld",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Daniela möchte wieder in der Pflege arbeiten",
+      "absaetze": [
+        "Daniela lebt in Berlin. Ihr *Beruf* ist Pflegefachkraft. Ihre Ausbildung kommt aus ihrem Heimatland. Jetzt möchte sie auch hier in diesem Beruf arbeiten. Dafür braucht sie die *Anerkennung* ihrer Ausbildung. Daniela geht zu einer Beratung. Sie nimmt ihre Zeugnisse mit.",
+        "Die Beraterin erklärt die nächsten Schritte. Ein Papier fehlt: ein Nachweis über die praktischen Stunden ihrer *Ausbildung*. Daniela schreibt an ihre alte Schule. Die Schule schickt ihr das Dokument. Daniela prüft ihren Namen und die Stunden. Dann sammelt sie alle *Nachweise* und reicht den Antrag bei der zuständigen Stelle ein. Die *Prüfung* ihrer Unterlagen beginnt. Auf das Ergebnis muss Daniela noch warten."
+      ],
+      "fragen": [
+        {
+          "q": "In welchem Beruf möchte Daniela arbeiten?",
+          "o": [
+            "In der Pflege.",
+            "Als Erzieherin.",
+            "Als Ärztin."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was muss Daniela zusätzlich besorgen?",
+          "o": [
+            "Einen neuen Arbeitsvertrag aus Deutschland.",
+            "Einen Nachweis über ihre praktischen Ausbildungsstunden.",
+            "Eine Liste ihrer geplanten Urlaubstage."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was macht sie nach dem Sammeln der Unterlagen?",
+          "o": [
+            "Sie beginnt sofort ohne weitere Prüfung als Pflegefachperson.",
+            "Sie wartet ohne Antrag auf eine automatische Anerkennung.",
+            "Sie reicht den Antrag bei der zuständigen Stelle ein."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "der Beruf",
+          "en": "job, profession",
+          "tr": "meslek",
+          "sq": "profesion",
+          "uk": "професія",
+          "ar": "مهنة",
+          "fa": "شغل، حرفه"
+        },
+        {
+          "de": "die Anerkennung",
+          "en": "official recognition of a qualification",
+          "tr": "mesleki yeterliliğin resmî tanınması",
+          "sq": "njohje zyrtare e kualifikimit",
+          "uk": "офіційне визнання кваліфікації",
+          "ar": "اعتراف رسمي بالمؤهل",
+          "fa": "به‌رسمیت‌شناختن رسمی مدرک حرفه‌ای"
+        },
+        {
+          "de": "die Ausbildung",
+          "en": "training, education",
+          "tr": "eğitim, meslek eğitimi",
+          "sq": "formim, trajnim",
+          "uk": "навчання, професійна підготовка",
+          "ar": "تدريب، تأهيل",
+          "fa": "آموزش"
+        },
+        {
+          "de": "der Nachweis",
+          "en": "proof, document",
+          "tr": "kanıt, belge",
+          "sq": "dëshmi, vërtetim",
+          "uk": "підтвердження, документ",
+          "ar": "إثبات، وثيقة",
+          "fa": "مدرک"
+        },
+        {
+          "de": "die Prüfung",
+          "en": "examination of documents",
+          "tr": "belgelerin incelenmesi",
+          "sq": "shqyrtim i dokumenteve",
+          "uk": "перевірка документів",
+          "ar": "فحص المستندات",
+          "fa": "بررسی مدارک"
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Die alte Schule hilft weiter",
+      "absaetze": [
+        "Daniela hatte in ihrem Heimatland eine Ausbildung in der Pflege gemacht. Nun lebte sie in Berlin und wollte dort als Pflegefachperson arbeiten. Sie brauchte dafür die Anerkennung ihres Abschlusses. Bei einer *Beratung* erfuhr sie, welche Stelle ihren Antrag bearbeiten konnte.",
+        "Daniela brachte ihr Zeugnis und weitere Unterlagen mit. Die Beraterin sah, dass ein Dokument über die praktischen Ausbildungsstunden fehlte. Daniela schrieb deshalb ihrer früheren Schule. Sie erklärte genau, welche *Information* sie noch brauchte. Nach einigen Tagen kam eine Antwort mit dem passenden Dokument.",
+        "Bevor sie alles abschickte, kontrollierte Daniela ihren Namen und die angegebenen Stunden. Außerdem fragte sie, welche Unterlagen eine *Übersetzung* brauchten. Für die Arbeit waren auch ausreichende *Deutschkenntnisse* wichtig. Daniela besuchte bereits einen Sprachkurs. Schließlich gab sie den Antrag bei der zuständigen Stelle ab. Sie behielt Kopien und notierte das Datum. Eine *Entscheidung* über ihre Anerkennung lag noch nicht vor."
+      ],
+      "fragen": [
+        {
+          "q": "Was erfährt Daniela bei der Beratung über ihren Antrag?",
+          "o": [
+            "Welchen Dienstplan die Pflegeeinrichtung ihr gibt.",
+            "Welche Stelle den Antrag bearbeiten kann.",
+            "Welche Schule ihren Sprachkurs bezahlen wird."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was fragt Daniela vor der Abgabe zu ihren Unterlagen?",
+          "o": [
+            "Welche Unterlagen sie nach der Abgabe vernichten soll.",
+            "Welche Unterlagen ihre Schule ohne Anfrage abholen will.",
+            "Welche Unterlagen eine Übersetzung brauchen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was macht Daniela bereits für ihre Deutschkenntnisse?",
+          "o": [
+            "Sie besucht einen Sprachkurs.",
+            "Sie unterrichtet an ihrer alten Schule.",
+            "Sie übersetzt im Auftrag der Behörde."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Beratung",
+          "en": "advice, consultation",
+          "tr": "danışmanlık",
+          "sq": "këshillim",
+          "uk": "консультація",
+          "ar": "استشارة",
+          "fa": "مشاوره"
+        },
+        {
+          "de": "die Information",
+          "en": "information",
+          "tr": "bilgi",
+          "sq": "informacion",
+          "uk": "інформація",
+          "ar": "معلومة",
+          "fa": "اطلاعات"
+        },
+        {
+          "de": "die Übersetzung",
+          "en": "translation",
+          "tr": "çeviri",
+          "sq": "përkthim",
+          "uk": "переклад",
+          "ar": "ترجمة",
+          "fa": "ترجمه"
+        },
+        {
+          "de": "die Deutschkenntnisse (Pl.)",
+          "en": "knowledge of German",
+          "tr": "Almanca bilgisi",
+          "sq": "njohuri të gjermanishtes",
+          "uk": "знання німецької",
+          "ar": "معرفة اللغة الألمانية",
+          "fa": "دانش زبان آلمانی"
+        },
+        {
+          "de": "die Entscheidung",
+          "en": "decision",
+          "tr": "karar",
+          "sq": "vendim",
+          "uk": "рішення",
+          "ar": "قرار",
+          "fa": "تصمیم"
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Ein Zeugnis erzählt nicht die ganze Ausbildung",
+      "absaetze": [
+        "Daniela wollte in Berlin wieder in der Pflege arbeiten. Ihren Abschluss hatte sie im Ausland erworben. Bei einer Beratungsstelle erfuhr sie, dass Pflegefachperson ein *reglementierter* Beruf ist. Für die entsprechende berufliche Tätigkeit benötigte sie die Anerkennung und musste weitere Voraussetzungen erfüllen. Ihr Zeugnis allein genügte deshalb nicht als vollständiger Antrag.",
+        "Die Beraterin half ihr, die zuständige Stelle zu finden. Gemeinsam gingen sie die Unterlagenliste durch. Ein *Stundennachweis* zu den praktischen Teilen der Ausbildung fehlte. Daniela schrieb an ihre frühere Schule und erklärte, welche Angaben benötigt wurden. Sie fügte die Bezeichnung ihres Abschlusses und die damaligen Ausbildungsdaten hinzu, damit die Schule ihre Unterlagen leichter finden konnte.",
+        "Als das Dokument eintraf, kontrollierte Daniela Namen, Zeitraum und Stunden. Anschließend klärte sie, welche Übersetzungen in welcher Form verlangt wurden. Die Behörde würde ihre *Qualifikation* mit den Anforderungen des deutschen Berufs vergleichen. Auch Sprachkenntnisse und weitere Voraussetzungen spielten eine Rolle. Daniela besuchte bereits einen Deutschkurs und wollte die verlangten *Sprachnachweise* gezielt vorbereiten. Nach der Zusammenstellung reichte sie den Antrag ein. Die Eingangsbestätigung legte sie zu ihren Kopien. Damit war die Bearbeitung angestoßen, aber noch keine *Berufserlaubnis* erteilt. Auf das Ergebnis musste sie weiterhin warten."
+      ],
+      "fragen": [
+        {
+          "q": "Warum genügt Danielas ausländisches Zeugnis allein nicht für die berufliche Tätigkeit?",
+          "o": [
+            "Der Beruf ist frei zugänglich; nur der neue Arbeitgeber muss das Zeugnis lesen.",
+            "Der Beruf ist nicht vergleichbar; die frühere Ausbildung wird deshalb nicht geprüft.",
+            "Der Beruf ist reglementiert; Anerkennung und weitere Voraussetzungen sind nötig."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum nennt Daniela der früheren Schule ihren Abschluss und die Ausbildungsdaten?",
+          "o": [
+            "Damit die Schule die passenden Unterlagen leichter finden kann.",
+            "Damit die Schule die deutsche Berufserlaubnis sofort erteilen kann.",
+            "Damit die Schule den vorgeschriebenen Sprachnachweis ersetzen kann."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was bedeutet die Eingangsbestätigung nach Danielas Antrag?",
+          "o": [
+            "Die Berufserlaubnis ist erteilt, aber der Arbeitsvertrag noch nicht unterschrieben.",
+            "Die Bearbeitung ist angestoßen, aber die Berufserlaubnis noch nicht erteilt.",
+            "Die Sprachprüfung ist bestanden, aber die Schulunterlagen noch nicht übersetzt."
+          ],
+          "c": 1
+        }
+      ],
+      "woerter": [
+        {
+          "de": "reglementiert",
+          "en": "regulated by law",
+          "tr": "yasayla düzenlenen",
+          "sq": "i rregulluar me ligj",
+          "uk": "регульований законом",
+          "ar": "منظّم قانونًا",
+          "fa": "تنظیم‌شده طبق قانون"
+        },
+        {
+          "de": "der Stundennachweis",
+          "en": "record of hours completed",
+          "tr": "tamamlanan saatleri gösteren belge",
+          "sq": "dëshmi e orëve të kryera",
+          "uk": "підтвердження кількості відпрацьованих годин",
+          "ar": "بيان بالساعات المنجزة",
+          "fa": "گواهی ساعات گذرانده‌شده"
+        },
+        {
+          "de": "die Qualifikation",
+          "en": "professional qualification",
+          "tr": "mesleki yeterlilik",
+          "sq": "kualifikim profesional",
+          "uk": "професійна кваліфікація",
+          "ar": "مؤهل مهني",
+          "fa": "صلاحیت حرفه‌ای"
+        },
+        {
+          "de": "der Sprachnachweis",
+          "en": "proof of language proficiency",
+          "tr": "dil yeterlilik belgesi",
+          "sq": "dëshmi e njohurive gjuhësore",
+          "uk": "підтвердження знання мови",
+          "ar": "إثبات الكفاءة اللغوية",
+          "fa": "مدرک مهارت زبانی"
+        },
+        {
+          "de": "die Berufserlaubnis",
+          "en": "professional licence",
+          "tr": "meslek icra izni",
+          "sq": "leje për ushtrimin e profesionit",
+          "uk": "дозвіл на професійну діяльність",
+          "ar": "ترخيص مزاولة المهنة",
+          "fa": "مجوز فعالیت حرفه‌ای"
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Was hinter den praktischen Stunden steht",
+      "absaetze": [
+        "Daniela hatte ihre Ausbildung in der Pflege im Ausland abgeschlossen und wollte in Berlin als Pflegefachperson arbeiten. In einer Beratung ließ sie klären, welches Verfahren für ihren Abschluss zuständig war. Weil der Beruf reglementiert ist, konnte sie nicht allein mit dem ausländischen Zeugnis von einer uneingeschränkten Berufsausübung ausgehen. Die Anerkennung der Qualifikation und weitere Voraussetzungen mussten geprüft werden.",
+        "Beim Durchsehen der Unterlagen fiel auf, dass eine Übersicht über praktische Ausbildungsstunden fehlte. Gerade diese Angaben waren für den *Vergleich* mit dem deutschen Beruf wichtig. Daniela kontaktierte ihre frühere Schule. Sie nannte den Ausbildungszeitraum und erklärte, dass die zuständige Stelle eine genauere *Aufschlüsselung* benötigte. Das Zeugnis enthielt zwar ihren Abschluss, aber nicht sämtliche Informationen über die praktischen Ausbildungsabschnitte.",
+        "Nach Eingang des ergänzenden Dokuments kontrollierte sie die Daten und erkundigte sich nach den Anforderungen an Übersetzungen. In dem Verfahren wird unter anderem die *Gleichwertigkeit* der Berufsqualifikation beurteilt. Sollten wesentliche Unterschiede bestehen, können weitere Schritte zum Ausgleich erforderlich werden. Daniela wollte diese Entscheidung nicht vorwegnehmen und wartete zunächst auf die Prüfung ihrer Unterlagen. Parallel besuchte sie einen Sprachkurs; für die Berliner Anerkennung als Pflegefachperson war ein Nachweis auf Niveau B2 vorgesehen.",
+        "Schließlich reichte sie den Antrag bei der *zuständigen* Stelle ein. Kopien der Dokumente und die Eingangsbestätigung sammelte sie in einem Ordner. Den nächsten Beratungstermin nutzte sie, um ihre offenen Fragen zur *Berufsausübung* zu sortieren. Eine Zusage über das Ergebnis hatte sie noch nicht erhalten. Nun wusste sie jedoch, welche Unterlagen tatsächlich eingereicht worden waren."
+      ],
+      "fragen": [
+        {
+          "q": "Warum braucht Daniela eine zusätzliche Aufschlüsselung ihrer praktischen Ausbildung?",
+          "o": [
+            "Das Abschlusszeugnis enthält nicht alle für den Vergleich nötigen Angaben zu den Praxisabschnitten.",
+            "Das Abschlusszeugnis enthält bereits alle Praxisangaben, darf aber von der Stelle nicht gelesen werden.",
+            "Das Abschlusszeugnis enthält die Praxisangaben nur deshalb nicht, weil Daniela noch keinen Arbeitsvertrag hat."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was kann folgen, wenn bei der Prüfung wesentliche Unterschiede festgestellt werden?",
+          "o": [
+            "Die Prüfung der vorhandenen Qualifikation entfällt automatisch.",
+            "Weitere Schritte zum Ausgleich können erforderlich werden.",
+            "Die Anerkennung wird ohne weitere Bedingungen automatisch erteilt."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Auf welchen Sprachnachweis arbeitet Daniela für das Berliner Verfahren hin?",
+          "o": [
+            "Auf einen Nachweis des Niveaus B1.",
+            "Auf einen Nachweis des Niveaus C1.",
+            "Auf einen Nachweis des Niveaus B2."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "der Vergleich",
+          "en": "comparison",
+          "tr": "karşılaştırma",
+          "sq": "krahasim",
+          "uk": "порівняння",
+          "ar": "مقارنة",
+          "fa": "مقایسه"
+        },
+        {
+          "de": "die Aufschlüsselung",
+          "en": "detailed breakdown",
+          "tr": "ayrıntılı döküm",
+          "sq": "ndarje e hollësishme",
+          "uk": "детальний розподіл",
+          "ar": "تفصيل",
+          "fa": "تفکیک جزئیات"
+        },
+        {
+          "de": "die Gleichwertigkeit",
+          "en": "equivalence",
+          "tr": "denklik",
+          "sq": "barasvlershmëri",
+          "uk": "еквівалентність",
+          "ar": "تكافؤ",
+          "fa": "هم‌ارزی"
+        },
+        {
+          "de": "zuständig",
+          "en": "responsible, competent",
+          "tr": "sorumlu, yetkili",
+          "sq": "përgjegjës, kompetent",
+          "uk": "відповідальний, компетентний",
+          "ar": "مسؤول، مختصّ",
+          "fa": "مسئول، ذی‌صلاح"
+        },
+        {
+          "de": "die Berufsausübung",
+          "en": "practising a profession",
+          "tr": "mesleği icra etme",
+          "sq": "ushtrim i profesionit",
+          "uk": "здійснення професійної діяльності",
+          "ar": "مزاولة المهنة",
+          "fa": "اشتغال به حرفه"
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Die fehlende Übersicht aus der früheren Schule",
+      "absaetze": [
+        "Daniela wollte ihre im Ausland erworbene Pflegequalifikation in Berlin nutzen. In einem Beratungsgespräch ließ sie zunächst klären, welche Stelle für den gewünschten Beruf und ihren Ausbildungsabschluss zuständig war. Pflegefachperson ist ein reglementierter Beruf. Die fachliche Anerkennung allein umfasst dabei nicht sämtliche Voraussetzungen für die Erlaubnis zur Berufsausübung; auch persönliche und gesundheitliche Eignung sowie Sprachkenntnisse sind relevant. Daniela notierte sich, welche Nachweise sie bereits besaß.",
+        "Bei der Durchsicht entstand eine Lücke, mit der sie nicht gerechnet hatte. Ihr Abschlusszeugnis dokumentierte zwar das erfolgreiche Ende der Ausbildung, enthielt aber keine ausreichende Übersicht über praktische Stunden. Für die *Gleichwertigkeitsprüfung* wurde eine genauere Darstellung der Ausbildungsinhalte benötigt. Die Beraterin erklärte, die Behörde müsse die Qualifikation anhand geeigneter Unterlagen vergleichen können. Daniela schrieb daraufhin ihrer früheren Schule und bat um eine ergänzende Übersicht. Sie gab Ausbildungszeitraum und damaligen Namen an, damit die Anfrage eindeutig zugeordnet werden konnte.",
+        "Als die Antwort eintraf, überprüfte sie Stundenumfang und Zeiträume. Vor der Beauftragung weiterer Übersetzungen klärte sie deren erforderliche Form. Würden *wesentliche* Unterschiede festgestellt, könnten Maßnahmen zum Ausgleich notwendig werden. Ob ein *Anpassungslehrgang* oder eine Prüfung für ihren konkreten Fall infrage käme, wollte Daniela erst nach einer entsprechenden Rückmeldung besprechen. Sie verwechselte die Vollständigkeit des Antrags nicht mit einer bereits erteilten Anerkennung. Parallel arbeitete sie im Sprachkurs auf den für Berlin vorgesehenen Nachweis des Niveaus B2 hin.",
+        "Schließlich reichte Daniela die zusammengestellten Unterlagen ein. Die Eingangsbestätigung legte sie neben ihre eigene Dokumentenliste. Bei einer späteren *Nachforderung* würde sie so erkennen können, ob etwas fehlte oder genauer erläutert werden musste. Mit der Beraterin vereinbarte sie, den Bescheid nach seinem Eintreffen gemeinsam durchzugehen. Bis dahin bereitete sie sich auf die Sprachprüfung vor und hielt die Kontaktdaten ihrer früheren Schule griffbereit. Die *Verfahrensschritte* waren nun überschaubar, auch wenn das fachliche Ergebnis noch ausstand."
+      ],
+      "fragen": [
+        {
+          "q": "Welche Grenze der fachlichen Anerkennung hält Daniela zu Beginn fest?",
+          "o": [
+            "Sie ersetzt zwar die Sprachprüfung, aber nicht die Prüfung des vorgesehenen Arbeitsplatzes.",
+            "Sie ersetzt nicht die Prüfung persönlicher, gesundheitlicher und sprachlicher Voraussetzungen.",
+            "Sie ersetzt sämtliche Eignungsnachweise, sobald die Ausbildungsstunden vollständig dokumentiert sind."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum legt Daniela sich noch nicht auf einen Anpassungslehrgang oder eine Prüfung fest?",
+          "o": [
+            "Sie will zunächst den Sprachkurs beenden, weil danach jede Ausgleichsmaßnahme entfällt.",
+            "Sie will zunächst einen Arbeitsvertrag erhalten, weil dieser die Gleichwertigkeitsprüfung ersetzt.",
+            "Sie will zunächst die Rückmeldung zu möglichen wesentlichen Unterschieden abwarten."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie hilft die eigene Dokumentenliste Daniela bei einer späteren Nachforderung?",
+          "o": [
+            "Sie kann erkennen, ob Unterlagen fehlen oder eingereichte Angaben genauer erläutert werden müssen.",
+            "Sie kann nachweisen, dass jede spätere Anforderung durch die Eingangsbestätigung ausgeschlossen ist.",
+            "Sie kann entscheiden, welche persönlichen Voraussetzungen ohne weitere Prüfung als erfüllt gelten."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Gleichwertigkeitsprüfung",
+          "en": "assessment of qualification equivalence",
+          "tr": "mesleki yeterlilik denklik incelemesi",
+          "sq": "vlerësim i barasvlershmërisë së kualifikimit",
+          "uk": "перевірка еквівалентності кваліфікації",
+          "ar": "تقييم تكافؤ المؤهل",
+          "fa": "بررسی هم‌ارزی مدرک حرفه‌ای"
+        },
+        {
+          "de": "wesentlich",
+          "en": "essential, main",
+          "tr": "temel, esaslı",
+          "sq": "thelbësor",
+          "uk": "суттєвий, основний",
+          "ar": "جوهري، أساسي",
+          "fa": "اساسی، ضروری"
+        },
+        {
+          "de": "der Anpassungslehrgang",
+          "en": "adaptation training course",
+          "tr": "mesleki uyum eğitimi",
+          "sq": "kurs plotësues për përshtatje profesionale",
+          "uk": "адаптаційний навчальний курс",
+          "ar": "دورة تأهيل تكميلي",
+          "fa": "دوره آموزشی تطبیقی"
+        },
+        {
+          "de": "die Nachforderung",
+          "en": "request for additional documents",
+          "tr": "ek belge talebi",
+          "sq": "kërkesë për dokumente shtesë",
+          "uk": "вимога надати додаткові документи",
+          "ar": "طلب مستندات إضافية",
+          "fa": "درخواست مدارک تکمیلی"
+        },
+        {
+          "de": "der Verfahrensschritt",
+          "en": "step in a procedure",
+          "tr": "işlem aşaması",
+          "sq": "hap i procedurës",
+          "uk": "етап процедури",
+          "ar": "خطوة إجرائية",
+          "fa": "مرحله فرایند"
+        }
+      ]
+    }
+  }
+}

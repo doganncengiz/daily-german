@@ -1,0 +1,432 @@
+{
+ "id": "kigeschenke",
+ "kurz": "KI-Geschenke",
+ "untertitel": "Wie künstliche Intelligenz beim Weihnachtseinkauf hilft",
+ "datum": "2026-12-08",
+ "bereich": "Feste und Bräuche",
+ "texte": {
+  "A1": {
+   "titel": "Geschenke mit KI",
+   "absaetze": [
+    "Bald ist Weihnachten. Viele Menschen suchen ein *Geschenk* für die Familie. Lena ist 34 Jahre alt und wohnt in Köln. Sie fragt eine KI: „Was kann ich meiner Mutter *schenken*?“ Die KI hat viele Ideen.",
+    "Im November 2026 macht der Verband Bitkom eine *Umfrage*. Er fragt 1.004 Menschen in Deutschland. Das Ergebnis: Mehr als ein Drittel holt Ideen von einer KI. Ein Viertel findet sogar das gut: Die KI sucht das Geschenk und *bestellt* es auch.",
+    "Aber sieben von zehn Menschen sagen: „Ich weiß selbst am besten, was meine Familie mag.“ Sie liest die Ideen von der KI. Dann kauft sie ein Buch über Gärten. Ihre Mutter liebt ihren Garten. Sie *freut* sich bestimmt."
+   ],
+   "woerter": [
+    {
+     "de": "das Geschenk",
+     "en": "gift, present",
+     "tr": "hediye",
+     "sq": "dhurata",
+     "uk": "подарунок",
+     "ar": "الهدية",
+     "fa": "هدیه"
+    },
+    {
+     "de": "schenken",
+     "en": "to give (as a gift)",
+     "tr": "hediye etmek",
+     "sq": "dhuroj",
+     "uk": "дарувати",
+     "ar": "يُهدي",
+     "fa": "هدیه دادن"
+    },
+    {
+     "de": "die Umfrage",
+     "en": "survey",
+     "tr": "anket",
+     "sq": "sondazhi",
+     "uk": "опитування",
+     "ar": "الاستطلاع",
+     "fa": "نظرسنجی"
+    },
+    {
+     "de": "bestellen",
+     "en": "to order",
+     "tr": "sipariş etmek",
+     "sq": "porosis",
+     "uk": "замовляти",
+     "ar": "يطلب (يشتري عبر الطلب)",
+     "fa": "سفارش دادن"
+    },
+    {
+     "de": "sich freuen",
+     "en": "to be happy, to be pleased",
+     "tr": "sevinmek",
+     "sq": "gëzohem",
+     "uk": "радіти",
+     "ar": "يفرح",
+     "fa": "خوشحال شدن"
+    }
+   ],
+   "fragen": [
+    {
+     "q": "Wen fragt Lena nach einer Idee?",
+     "o": [
+      "Ihre Mutter",
+      "Eine KI",
+      "Den Verband Bitkom"
+     ],
+     "c": 1
+    },
+    {
+     "q": "Wie viele Menschen fragt Bitkom?",
+     "o": [
+      "34",
+      "1.004",
+      "Sieben von zehn"
+     ],
+     "c": 1
+    },
+    {
+     "q": "Was kauft Lena am Ende?",
+     "o": [
+      "Ein Buch über Gärten",
+      "Ein Handy",
+      "Eine Pflanze für den Garten"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  "A2": {
+   "titel": "Lena sucht ein Geschenk",
+   "absaetze": [
+    "Im Dezember 2026 hatte Lena aus Köln ein Problem: Sie wusste nicht, was sie ihrem Bruder zu Weihnachten schenken sollte. „Er hat schon alles“, sagte sie. Deshalb fragte sie eine KI auf ihrem Handy. Die KI gab ihr in wenigen Sekunden zehn *Vorschläge*.",
+    "Lena ist nicht allein. Im Herbst 2026 hat der Digitalverband Bitkom über 1.000 Menschen gefragt. 35 Prozent sagten, dass sie mit KI nach Ideen für Geschenke suchen. 23 Prozent *vergleichen* mit KI Produkte und Preise. Und 26 Prozent sagten, dass sie die ganze *Suche* und auch die Bestellung gern einer KI geben würden.",
+    "Aber nicht alle finden das gut. Viele Menschen möchten kein Geschenk, das eine KI ausgesucht hat. Lena hat am Ende selbst *entschieden*: Sie kaufte zwei *Eintrittskarten* für ein Konzert, weil sie mit ihrem Bruder zusammen hingehen möchte. Das, sagte sie, kann keine KI wissen."
+   ],
+   "woerter": [
+    {
+     "de": "der Vorschlag",
+     "en": "suggestion",
+     "tr": "öneri",
+     "sq": "propozimi",
+     "uk": "пропозиція",
+     "ar": "الاقتراح",
+     "fa": "پیشنهاد"
+    },
+    {
+     "de": "vergleichen",
+     "en": "to compare",
+     "tr": "karşılaştırmak",
+     "sq": "krahasoj",
+     "uk": "порівнювати",
+     "ar": "يقارن",
+     "fa": "مقایسه کردن"
+    },
+    {
+     "de": "die Suche",
+     "en": "search",
+     "tr": "arama",
+     "sq": "kërkimi",
+     "uk": "пошук",
+     "ar": "البحث",
+     "fa": "جستجو"
+    },
+    {
+     "de": "entscheiden",
+     "en": "to decide",
+     "tr": "karar vermek",
+     "sq": "vendos",
+     "uk": "вирішувати",
+     "ar": "يقرّر",
+     "fa": "تصمیم گرفتن"
+    },
+    {
+     "de": "die Eintrittskarte",
+     "en": "(admission) ticket",
+     "tr": "giriş bileti",
+     "sq": "bileta e hyrjes",
+     "uk": "вхідний квиток",
+     "ar": "تذكرة الدخول",
+     "fa": "بلیت ورودی"
+    }
+   ],
+   "fragen": [
+    {
+     "q": "Warum hatte Lena ein Problem?",
+     "o": [
+      "Ihr Handy war kaputt.",
+      "Sie hatte kein Geld für ein Geschenk.",
+      "Ihr Bruder hat schon alles."
+     ],
+     "c": 2
+    },
+    {
+     "q": "Wie viele Menschen vergleichen mit KI Produkte und Preise?",
+     "o": [
+      "23 Prozent",
+      "35 Prozent",
+      "26 Prozent"
+     ],
+     "c": 0
+    },
+    {
+     "q": "Was schenkt Lena ihrem Bruder?",
+     "o": [
+      "Ein Handy",
+      "Zwei Eintrittskarten für ein Konzert",
+      "Zehn Bücher"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  "B1": {
+   "titel": "Wenn die KI das Weihnachtsgeschenk aussucht",
+   "absaetze": [
+    "Kurz vor Weihnachten stehen viele Menschen vor derselben Frage: Was schenke ich meiner Familie und meinen Freunden? Immer mehr Leute holen sich dabei Hilfe von künstlicher Intelligenz. Das zeigt eine Studie, die der Digitalverband Bitkom im November 2026 veröffentlichte. Dafür *befragte* Bitkom Research 1.004 Menschen ab 16 Jahren in ganz Deutschland am Telefon.",
+    "Mehr als ein Drittel nutzt KI schon, um sich *Anregungen* für Geschenke zu holen. Bei den Männern war der *Anteil* mit 38 Prozent etwas höher als bei den Frauen mit 31 Prozent. Rund ein Viertel würde sogar die ganze Suche und Bestellung einer KI überlassen. Hier lagen die Frauen klar vorn: 29 Prozent, bei den Männern waren es 23 Prozent.",
+    "Trotzdem sind viele skeptisch. Sieben von zehn Befragten sind *überzeugt*, dass sie selbst besser wissen, worüber sich andere freuen. Und knapp 30 Prozent möchten wenigstens wissen, ob bei ihrem Geschenk eine KI *beteiligt* war.",
+    "Ein KI-Experte von Bitkom, der die Ergebnisse vorstellte, sagte, dass KI Zeit und Stress sparen kann. Das persönliche Gefühl dafür, was Freunde und Familie wirklich mögen, kann aber auch das beste Programm meistens nicht ganz ersetzen."
+   ],
+   "woerter": [
+    {
+     "de": "befragen",
+     "en": "to survey, to question",
+     "tr": "(ankette) sormak, sorgulamak",
+     "sq": "pyes, anketoj",
+     "uk": "опитувати",
+     "ar": "يستطلع آراء",
+     "fa": "نظرسنجی کردن از"
+    },
+    {
+     "de": "die Anregung",
+     "en": "idea, inspiration",
+     "tr": "fikir, ilham",
+     "sq": "ideja, frymëzimi",
+     "uk": "ідея, натхнення",
+     "ar": "الفكرة، الاقتراح",
+     "fa": "ایده، پیشنهاد"
+    },
+    {
+     "de": "der Anteil",
+     "en": "share, proportion",
+     "tr": "oran, pay",
+     "sq": "pjesa, përqindja",
+     "uk": "частка",
+     "ar": "النسبة",
+     "fa": "سهم، درصد"
+    },
+    {
+     "de": "überzeugt",
+     "en": "convinced",
+     "tr": "ikna olmuş, emin",
+     "sq": "i bindur",
+     "uk": "переконаний",
+     "ar": "مقتنع",
+     "fa": "مطمئن، متقاعد"
+    },
+    {
+     "de": "beteiligt sein",
+     "en": "to be involved",
+     "tr": "dahil olmak",
+     "sq": "të marrësh pjesë",
+     "uk": "бути причетним",
+     "ar": "أن يكون مشاركًا",
+     "fa": "شرکت داشتن"
+    }
+   ],
+   "fragen": [
+    {
+     "q": "Wie hat Bitkom Research die Menschen befragt?",
+     "o": [
+      "Online",
+      "Am Telefon",
+      "Auf der Straße"
+     ],
+     "c": 1
+    },
+    {
+     "q": "Wer würde eher die ganze Suche und Bestellung einer KI überlassen?",
+     "o": [
+      "Männer",
+      "Beide gleich oft",
+      "Frauen"
+     ],
+     "c": 2
+    },
+    {
+     "q": "Was sagte der KI-Experte?",
+     "o": [
+      "KI kann Zeit und Stress sparen, ersetzt das persönliche Gefühl aber meistens nicht ganz.",
+      "KI weiß besser als die Familie, was man schenken soll.",
+      "Man sollte für Geschenke keine KI benutzen."
+     ],
+     "c": 0
+    }
+   ]
+  },
+  "B2": {
+   "titel": "Geschenkesuche per Algorithmus: Vertrauen mit Grenzen",
+   "absaetze": [
+    "Die Suche nach passenden Weihnachtsgeschenken wird in Deutschland zunehmend von künstlicher Intelligenz unterstützt. Das geht aus einer *repräsentativen* Umfrage hervor, die im November 2026 vom Digitalverband Bitkom veröffentlicht wurde. Befragt wurden 1.004 Personen ab 16 Jahren, und zwar telefonisch. Die Gespräche fanden im Oktober und November 2026 statt.",
+    "Demnach nutzen 35 Prozent der Befragten KI-Programme bereits als Ideenquelle für Geschenke; 23 Prozent lassen sich von ihnen beim Vergleich von Produkten und Preisen helfen. Bemerkenswert ist, dass gut ein Viertel – 26 Prozent – die komplette Suche einschließlich der Bestellung an eine KI abgeben würde. Während Männer häufiger nach Ideen fragen (38 gegenüber 31 Prozent), wären Frauen eher bereit, den gesamten Einkauf abzugeben (29 gegenüber 23 Prozent).",
+    "Gleichzeitig ist die *Skepsis* bei vielen Menschen groß. 69 Prozent trauen sich selbst mehr zu als einer Maschine, wenn es darum geht, die Wünsche anderer einzuschätzen. 35 Prozent hätten ein Problem damit, wenn ein Geschenk für sie von einer KI ausgewählt würde, und 29 Prozent wollen zumindest erfahren, ob ein Programm an der *Auswahl* beteiligt war.",
+    "Bitkom-Experte Marvin Pawelczyk betonte, dass KI die Suche deutlich *erleichtern* könne, weil sie schnell einen Überblick über Ideen passend zu Interessen und Budget liefere und so Zeit und Stress spare. Die gesamte Suche abzugeben, sei für einige *verlockend*. In aller Regel ersetze jedoch auch der beste Prompt nicht das persönliche Gespür dafür, worüber sich Freunde und Familie wirklich freuen."
+   ],
+   "woerter": [
+    {
+     "de": "repräsentativ",
+     "en": "representative",
+     "tr": "temsili",
+     "sq": "përfaqësues",
+     "uk": "репрезентативний",
+     "ar": "تمثيلي",
+     "fa": "نماینده (آماری)"
+    },
+    {
+     "de": "die Skepsis",
+     "en": "scepticism",
+     "tr": "şüphecilik",
+     "sq": "skepticizmi, dyshimi",
+     "uk": "скептицизм",
+     "ar": "الشك، التشكك",
+     "fa": "تردید، شک"
+    },
+    {
+     "de": "die Auswahl",
+     "en": "choice, selection",
+     "tr": "seçim",
+     "sq": "zgjedhja",
+     "uk": "вибір",
+     "ar": "الاختيار",
+     "fa": "انتخاب"
+    },
+    {
+     "de": "erleichtern",
+     "en": "to make easier",
+     "tr": "kolaylaştırmak",
+     "sq": "lehtësoj",
+     "uk": "полегшувати",
+     "ar": "يسهّل",
+     "fa": "آسان کردن"
+    },
+    {
+     "de": "verlockend",
+     "en": "tempting",
+     "tr": "cazip",
+     "sq": "joshës, tërheqës",
+     "uk": "спокусливий",
+     "ar": "مغرٍ",
+     "fa": "وسوسه‌انگیز"
+    }
+   ],
+   "fragen": [
+    {
+     "q": "Wofür nutzen 23 Prozent der Befragten KI?",
+     "o": [
+      "Als Ideenquelle für Geschenke",
+      "Für den Vergleich von Produkten und Preisen",
+      "Für die komplette Suche mit Bestellung"
+     ],
+     "c": 1
+    },
+    {
+     "q": "Was gilt für 69 Prozent der Befragten?",
+     "o": [
+      "Sie hätten ein Problem mit einem KI-Geschenk.",
+      "Sie wollen wissen, ob eine KI beteiligt war.",
+      "Sie trauen sich mehr zu als einer Maschine, wenn es um die Wünsche anderer geht."
+     ],
+     "c": 2
+    },
+    {
+     "q": "Warum kann KI die Suche laut Pawelczyk erleichtern?",
+     "o": [
+      "Weil sie schnell einen Überblick über passende Ideen liefert",
+      "Weil sie die Wünsche der Familie genau kennt",
+      "Weil sie die Geschenke billiger macht"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  "C1": {
+   "titel": "Zwischen Bequemlichkeit und persönlicher Note",
+   "absaetze": [
+    "Wer kurz vor Heiligabend noch ohne Geschenk dasteht, greift inzwischen nicht selten zum Smartphone – und zwar nicht nur, um im Onlineshop zu stöbern, sondern um eine KI um Rat zu fragen. Wie verbreitet diese Praxis bereits ist, zeigt eine im November 2026 veröffentlichte Umfrage des Digitalverbands Bitkom, für die 1.004 Personen ab 16 Jahren telefonisch befragt wurden. Die Interviews wurden im Oktober und November 2026 geführt.",
+    "Die Ergebnisse sind in mehrfacher Hinsicht *aufschlussreich*. 35 Prozent lassen sich von KI-Programmen bereits Geschenkideen liefern, 23 Prozent nutzen sie für den Preis- und Produktvergleich. Mehr als ein Viertel, nämlich 26 Prozent, würde sogar die gesamte Suche samt Bestellung einer KI überlassen – aus *Bequemlichkeit* oder schlicht aus Zeitmangel. Auffällig ist ein Unterschied zwischen den Geschlechtern: Männer nutzen die KI häufiger als Ideengeber (38 gegenüber 31 Prozent), Frauen wären eher bereit, ihr den ganzen Einkauf anzuvertrauen (29 gegenüber 23 Prozent).",
+    "Zugleich bestehen erhebliche *Vorbehalte*. Sieben von zehn Befragten sind überzeugt, sie wüssten besser als jede Maschine, worüber sich andere freuen. Gut ein Drittel hätte ein Problem damit, ein von einer KI ausgewähltes Geschenk zu erhalten – Frauen äußerten diese Bedenken etwas häufiger als Männer (39 gegenüber 32 Prozent). Und 29 Prozent möchten zumindest darüber informiert werden, ob ein Algorithmus im Spiel war; bei den Frauen legen 32 Prozent darauf Wert, bei den Männern nur 25 Prozent.",
+    "Bitkom-Experte Marvin Pawelczyk *wägt* beide Seiten ab: KI könne die Suche deutlich erleichtern, liefere rasch einen Überblick und spare so Zeit und Stress. Die gesamte Suche abzugeben, scheine für einige verlockend. In aller Regel ersetze aber selbst der beste Prompt nicht das persönliche *Gespür* dafür, worüber sich Freunde und Familie tatsächlich freuen."
+   ],
+   "woerter": [
+    {
+     "de": "aufschlussreich",
+     "en": "revealing, informative",
+     "tr": "aydınlatıcı, öğretici",
+     "sq": "zbulues, informues",
+     "uk": "показовий",
+     "ar": "كاشف، مفيد",
+     "fa": "روشنگر"
+    },
+    {
+     "de": "die Bequemlichkeit",
+     "en": "convenience, comfort",
+     "tr": "rahatlık, kolaylık",
+     "sq": "komoditeti",
+     "uk": "зручність",
+     "ar": "الراحة، الكسل",
+     "fa": "راحتی، تن‌آسایی"
+    },
+    {
+     "de": "der Vorbehalt",
+     "en": "reservation, doubt",
+     "tr": "çekince",
+     "sq": "rezerva, dyshimi",
+     "uk": "застереження, сумнів",
+     "ar": "التحفظ",
+     "fa": "تردید، ملاحظه"
+    },
+    {
+     "de": "abwägen (wägt … ab)",
+     "en": "to weigh up",
+     "tr": "tartmak, değerlendirmek",
+     "sq": "peshoj, vlerësoj",
+     "uk": "зважувати",
+     "ar": "يوازن (بين أمرين)",
+     "fa": "سنجیدن، سبک‌سنگین کردن"
+    },
+    {
+     "de": "das Gespür",
+     "en": "feel, instinct",
+     "tr": "sezgi, his",
+     "sq": "ndjesia, intuita",
+     "uk": "чуття",
+     "ar": "الحس",
+     "fa": "حس، شمّ"
+    }
+   ],
+   "fragen": [
+    {
+     "q": "Wofür greifen viele Menschen laut Text zum Smartphone?",
+     "o": [
+      "Nur um im Onlineshop zu stöbern",
+      "Auch um eine KI um Rat zu fragen",
+      "Um Freunde nach Ideen zu fragen"
+     ],
+     "c": 1
+    },
+    {
+     "q": "Welcher Unterschied zwischen den Geschlechtern wird beschrieben?",
+     "o": [
+      "Frauen nutzen KI häufiger als Ideengeber.",
+      "Männer würden der KI eher den ganzen Einkauf anvertrauen.",
+      "Männer nutzen KI häufiger für Ideen, Frauen würden eher den ganzen Einkauf abgeben."
+     ],
+     "c": 2
+    },
+    {
+     "q": "Was ersetzt laut Pawelczyk auch der beste Prompt in aller Regel nicht?",
+     "o": [
+      "Das persönliche Gespür für die Freude anderer",
+      "Den Überblick über Interessen und Budget",
+      "Den Preisvergleich im Onlineshop"
+     ],
+     "c": 0
+    }
+   ]
+  }
+ }
+}

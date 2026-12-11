@@ -1,0 +1,432 @@
+{
+  "id": "blackfriday",
+  "kurz": "Black Friday",
+  "untertitel": "Viele Angebote, viele Zweifel",
+  "datum": "2026-11-22",
+  "artikel": "Wirtschaft",
+  "bereich": "Arbeit und Geld",
+  "texte": {
+    "A1": {
+      "titel": "Einkaufen am Black Friday",
+      "absaetze": [
+        "Im November gibt es einen besonderen Tag zum Einkaufen. Er heißt Black Friday. Das ist Englisch und bedeutet „schwarzer Freitag“. Der Tag kommt aus Amerika.",
+        "An diesem Freitag heißt es in der Werbung oft: Alles ist *billig*. Die Geschäfte machen besondere *Angebote*. Ein Handy oder eine Jacke soll dann weniger Geld kosten. Viele Menschen *kaufen* im Internet ein. Andere gehen in die Stadt.",
+        "Viele Leute denken schon an Weihnachten. Sie suchen *Geschenke* für die Familie und für Freunde. Aber nicht alle Menschen sind sicher. Sie fragen: Ist der *Preis* wirklich gut? Deshalb schauen sie genau. Sie nehmen nicht sofort alles mit."
+      ],
+      "woerter": [
+        {
+          "de": "billig",
+          "en": "cheap",
+          "tr": "ucuz",
+          "sq": "i lirë",
+          "uk": "дешевий",
+          "ar": "رخيص",
+          "fa": "ارزان"
+        },
+        {
+          "de": "das Angebot",
+          "en": "offer, deal",
+          "tr": "fırsat, teklif",
+          "sq": "oferta",
+          "uk": "пропозиція, акція",
+          "ar": "العرض",
+          "fa": "پیشنهاد ویژه"
+        },
+        {
+          "de": "einkaufen (kauft … ein)",
+          "en": "to shop",
+          "tr": "alışveriş yapmak",
+          "sq": "bëj pazar",
+          "uk": "робити покупки",
+          "ar": "يتسوّق",
+          "fa": "خرید کردن"
+        },
+        {
+          "de": "das Geschenk",
+          "en": "present, gift",
+          "tr": "hediye",
+          "sq": "dhurata",
+          "uk": "подарунок",
+          "ar": "الهدية",
+          "fa": "هدیه"
+        },
+        {
+          "de": "der Preis",
+          "en": "price",
+          "tr": "fiyat",
+          "sq": "çmimi",
+          "uk": "ціна",
+          "ar": "السعر",
+          "fa": "قیمت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Woher kommt der Black Friday?",
+          "o": [
+            "Aus Deutschland",
+            "Aus Amerika",
+            "Aus England"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wo kaufen viele Menschen ein?",
+          "o": [
+            "Im Internet",
+            "In der Schule",
+            "Im Kino"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was fragen manche Menschen?",
+          "o": [
+            "Wo ist die Stadt?",
+            "Wann ist Weihnachten?",
+            "Ist der Preis wirklich gut?"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Sind die Preise wirklich niedriger?",
+      "absaetze": [
+        "Der Black Friday ist ein bekannter Einkaufstag. Er kommt aus den USA und ist immer an einem Freitag Ende November. Im Jahr 2026 war er am 27. November. Drei Tage später, am Montag, folgte der Cyber Monday. An beiden Tagen *werben* viele Geschäfte mit niedrigen Preisen.",
+        "Die Geschäfte in Deutschland hofften 2026 auf sehr gute Tage. Sie rechneten mit *Einnahmen* von 6,2 Milliarden Euro. So viel Geld hatten sie an diesen beiden Tagen noch nie bekommen. Ungefähr die Hälfte der Leute wollte am Black Friday nach Angeboten suchen. Viele wollten schon Geschenke für Weihnachten kaufen.",
+        "Aber viele Deutsche waren *vorsichtig*. Nur 37 Prozent glaubten, dass die Sachen an diesem Tag wirklich billiger sind als sonst. Ein *Rabatt* von ungefähr 28 Prozent war für sie ein gutes Angebot. Wer etwas kaufen wollte, plante dafür ungefähr 313 Euro ein. Fast die Hälfte der Käufer wollte nur im Internet *bestellen*."
+      ],
+      "woerter": [
+        {
+          "de": "werben",
+          "en": "to advertise",
+          "tr": "reklam yapmak",
+          "sq": "reklamoj",
+          "uk": "рекламувати",
+          "ar": "يروّج، يعلن",
+          "fa": "تبلیغ کردن"
+        },
+        {
+          "de": "die Einnahmen",
+          "en": "takings, revenue",
+          "tr": "gelir, hasılat",
+          "sq": "të ardhurat",
+          "uk": "надходження, виторг",
+          "ar": "الإيرادات",
+          "fa": "درآمد"
+        },
+        {
+          "de": "vorsichtig",
+          "en": "cautious",
+          "tr": "temkinli, dikkatli",
+          "sq": "i kujdesshëm",
+          "uk": "обережний",
+          "ar": "حذِر",
+          "fa": "محتاط"
+        },
+        {
+          "de": "der Rabatt",
+          "en": "discount",
+          "tr": "indirim",
+          "sq": "zbritja",
+          "uk": "знижка",
+          "ar": "الخصم",
+          "fa": "تخفیف"
+        },
+        {
+          "de": "bestellen",
+          "en": "to order",
+          "tr": "sipariş vermek",
+          "sq": "porosit",
+          "uk": "замовляти",
+          "ar": "يطلب (بضاعة)",
+          "fa": "سفارش دادن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann war der Black Friday im Jahr 2026?",
+          "o": [
+            "Am 27. November",
+            "Am 30. November",
+            "Am 24. Dezember"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie viele Deutsche glaubten, dass die Sachen wirklich billiger sind?",
+          "o": [
+            "Fast alle",
+            "Ungefähr die Hälfte",
+            "Nur 37 Prozent"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wo wollte fast die Hälfte der Käufer einkaufen?",
+          "o": [
+            "Nur in der Stadt",
+            "Nur im Internet",
+            "Nur in den USA"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Rekord erwartet, Zweifel bleiben",
+      "absaetze": [
+        "Ende November 2026 standen im Handel wieder zwei wichtige *Aktionstage* an: der Black Friday am 27. November und der Cyber Monday drei Tage später. Der Handelsverband Deutschland, der die Interessen der Geschäfte vertritt, rechnete für beide Tage zusammen mit einem Umsatz von 6,2 Milliarden Euro. Das wäre ein Rekord gewesen und knapp sechs Prozent mehr als im Jahr davor. Seit 2016 war der Umsatz an diesen Tagen fast immer gewachsen; nur 2025 war er zum ersten Mal *gesunken*.",
+        "Laut einer *Umfrage* wollten 51 Prozent der Befragten am Black Friday nach Angeboten suchen. Viele dachten dabei schon an Weihnachten: Rund 1,9 Milliarden Euro, also knapp ein Drittel des Umsatzes, sollten für Geschenke ausgegeben werden.",
+        "Trotzdem waren viele Deutsche *misstrauisch*. In einer Studie mit rund 1.000 Teilnehmern glaubten nur 37 Prozent, dass die Produkte am Black Friday wirklich billiger sind als sonst. Kaum ein anderes Land war so skeptisch. Als echtes *Schnäppchen* galt den Deutschen erst ein Rabatt von etwa 28 Prozent. Wer etwas kaufen wollte, plante im Durchschnitt 313 Euro ein, und fast die Hälfte wollte ausschließlich online bestellen. Mehr als die Hälfte der Käufer wollte sich bei der Suche sogar von künstlicher Intelligenz helfen lassen."
+      ],
+      "woerter": [
+        {
+          "de": "der Aktionstag",
+          "en": "promotional sales day",
+          "tr": "kampanya günü",
+          "sq": "dita e ofertave",
+          "uk": "день акцій, день розпродажу",
+          "ar": "يوم العروض الترويجية",
+          "fa": "روز فروش ویژه"
+        },
+        {
+          "de": "sinken",
+          "en": "to fall, to drop",
+          "tr": "düşmek, azalmak",
+          "sq": "bie, ulem",
+          "uk": "знижуватися, падати",
+          "ar": "ينخفض",
+          "fa": "کاهش یافتن"
+        },
+        {
+          "de": "die Umfrage",
+          "en": "survey",
+          "tr": "anket",
+          "sq": "sondazhi",
+          "uk": "опитування",
+          "ar": "الاستطلاع",
+          "fa": "نظرسنجی"
+        },
+        {
+          "de": "misstrauisch",
+          "en": "distrustful, suspicious",
+          "tr": "şüpheci, güvensiz",
+          "sq": "mosbesues",
+          "uk": "недовірливий",
+          "ar": "مرتاب، غير واثق",
+          "fa": "بدگمان، بی‌اعتماد"
+        },
+        {
+          "de": "das Schnäppchen",
+          "en": "bargain",
+          "tr": "kelepir",
+          "sq": "pazari i mirë, blerje e lirë",
+          "uk": "вигідна покупка",
+          "ar": "الصفقة الرابحة",
+          "fa": "خرید ارزان و به‌صرفه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was war 2025 zum ersten Mal passiert?",
+          "o": [
+            "Der Black Friday fiel aus.",
+            "Der Umsatz an den Aktionstagen war gesunken.",
+            "Der Umsatz erreichte 6,2 Milliarden Euro."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wofür sollte knapp ein Drittel des Umsatzes ausgegeben werden?",
+          "o": [
+            "Für Weihnachtsgeschenke",
+            "Für künstliche Intelligenz",
+            "Für Reisen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Ab wann sprachen die Deutschen von einem echten Schnäppchen?",
+          "o": [
+            "Ab einem Rabatt von etwa 6 Prozent",
+            "Ab einem Preis von 313 Euro",
+            "Ab einem Rabatt von etwa 28 Prozent"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Große Umsätze, kritische Kundschaft",
+      "absaetze": [
+        "Was in den USA als Auftakt des Weihnachtsgeschäfts am Tag nach Thanksgiving entstand, hat sich auch im deutschen Einzelhandel fest *etabliert*. Für den Black Friday am 27. November 2026 und den Cyber Monday drei Tage später wurde vom Handelsverband Deutschland (HDE) ein gemeinsamer Umsatz von 6,2 Milliarden Euro prognostiziert. Das hätte einem Rekord und einem Plus von knapp sechs Prozent gegenüber dem Vorjahr entsprochen. Selbstverständlich war diese Erwartung nicht: Nachdem die Erlöse seit 2016 nahezu *durchgehend* gestiegen waren, hatten sie 2025 erstmals nachgegeben.",
+        "Einer im Auftrag des HDE durchgeführten Umfrage zufolge beabsichtigten 51 Prozent der Befragten, am Black Friday nach Angeboten zu suchen. Rund 1,9 Milliarden Euro, also knapp ein Drittel des erwarteten Umsatzes, sollten dabei auf Weihnachtsgeschenke *entfallen*.",
+        "Der Kauflust stand allerdings eine ausgeprägte Skepsis gegenüber. In einer Studie der Unternehmensberatung Boston Consulting Group, für die rund 1.000 Menschen in Deutschland befragt wurden, zeigten sich lediglich 37 Prozent überzeugt, dass die Waren am Black Friday tatsächlich günstiger angeboten werden als sonst. In kaum einem anderen Land fiel das Urteil so *nüchtern* aus. Als echtes Schnäppchen wurde hierzulande erst ein *Preisnachlass* von etwa 28 Prozent empfunden.",
+        "Auch beim Budget zeigten sich die Deutschen zurückhaltend: Im Schnitt wurden rund 313 Euro eingeplant, während es international 371 Euro waren. Knapp die Hälfte wollte ausschließlich online einkaufen, und 57 Prozent der Kaufwilligen gaben an, sich bei der Suche von künstlicher Intelligenz unterstützen zu lassen."
+      ],
+      "woerter": [
+        {
+          "de": "sich etablieren",
+          "en": "to become established",
+          "tr": "yerleşmek, kök salmak",
+          "sq": "zë vend, konsolidohem",
+          "uk": "утвердитися, закріпитися",
+          "ar": "يترسّخ",
+          "fa": "جا افتادن، تثبیت شدن"
+        },
+        {
+          "de": "durchgehend",
+          "en": "continuously, without interruption",
+          "tr": "kesintisiz olarak",
+          "sq": "pa ndërprerje",
+          "uk": "безперервно",
+          "ar": "بلا انقطاع",
+          "fa": "پیوسته، بی‌وقفه"
+        },
+        {
+          "de": "entfallen (auf)",
+          "en": "to be accounted for by, to go to",
+          "tr": "payına düşmek",
+          "sq": "i takon, bie mbi",
+          "uk": "припадати на",
+          "ar": "يكون من نصيب",
+          "fa": "سهمِ … بودن، تعلق گرفتن به"
+        },
+        {
+          "de": "nüchtern",
+          "en": "sober, matter-of-fact",
+          "tr": "soğukkanlı, gerçekçi",
+          "sq": "i kthjellët, realist",
+          "uk": "тверезий, розсудливий",
+          "ar": "واقعي، متّزن",
+          "fa": "واقع‌بینانه، هوشیارانه"
+        },
+        {
+          "de": "der Preisnachlass",
+          "en": "price reduction, discount",
+          "tr": "fiyat indirimi",
+          "sq": "ulja e çmimit",
+          "uk": "знижка з ціни",
+          "ar": "تخفيض السعر",
+          "fa": "کاهش قیمت، تخفیف"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum war die Rekorderwartung nicht selbstverständlich?",
+          "o": [
+            "Weil die Erlöse 2025 erstmals nachgegeben hatten",
+            "Weil der Cyber Monday abgeschafft wurde",
+            "Weil die Umfrage keine Kaufabsichten zeigte"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie viele Befragte der Studie waren überzeugt, dass die Waren tatsächlich günstiger sind?",
+          "o": [
+            "51 Prozent",
+            "57 Prozent",
+            "37 Prozent"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie hoch war das durchschnittliche Budget im internationalen Vergleich?",
+          "o": [
+            "In Deutschland höher als international",
+            "In Deutschland niedriger als international",
+            "In Deutschland und international gleich hoch"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Die Skepsis kauft mit",
+      "absaetze": [
+        "Kaum ein Termin im Kalender des Einzelhandels ist so *zwiespältig* besetzt wie der Black Friday. Einerseits hat sich der aus den Vereinigten Staaten übernommene Aktionstag, dort der Freitag nach dem Erntedankfest Thanksgiving, zu einer festen Größe des Vorweihnachtsgeschäfts entwickelt; andererseits begegnen ihm gerade die Deutschen mit einem Misstrauen, das im internationalen Vergleich kaum seinesgleichen findet.",
+        "Die Zahlen für 2026 spiegeln beides wider. Der Handelsverband Deutschland stellte für den Black Friday am 27. November und den Cyber Monday drei Tage darauf einen Umsatz von 6,2 Milliarden Euro in Aussicht – das wäre ein Rekord und knapp sechs Prozent mehr als im Vorjahr. Dabei war der Aufwärtstrend, der seit 2016 nahezu ununterbrochen angehalten hatte, 2025 erstmals *abgerissen*. Einer vom Verband beauftragten Umfrage zufolge wollten 51 Prozent der Befragten nach Angeboten Ausschau halten; knapp ein Drittel des Umsatzes, rund 1,9 Milliarden Euro, sei für Weihnachtsgeschenke vorgesehen.",
+        "Demgegenüber steht der *Befund* einer Studie der Boston Consulting Group unter rund 1.000 Befragten in Deutschland: Lediglich 37 Prozent hielten die Preise am Black Friday für tatsächlich niedriger als sonst. Kaum ein anderes Land zeigte sich derart skeptisch. Erst ab einem Nachlass von etwa 28 Prozent sei für die Deutschen von einem echten Schnäppchen die Rede. Auch das Budget fiel mit durchschnittlich 313 Euro bescheidener aus als der internationale Wert von 371 Euro.",
+        "Aufschlussreich sind schließlich die *Kaufabsichten* im Einzelnen. 49 Prozent wollten ausschließlich online einkaufen – wenig überraschend bei zwei Aktionstagen, von denen der zweite, der Cyber Monday, von vornherein als Tag des Internethandels gedacht war. Bemerkenswerter ist ein anderes Ergebnis: 57 Prozent der Kaufwilligen gaben an, bei der Suche nach Angeboten die Hilfe künstlicher Intelligenz in *Anspruch* nehmen zu wollen. Abgerechnet wird freilich erst danach: Die 6,2 Milliarden Euro waren eine Prognose, die Antworten der Befragten bloße Absichten."
+      ],
+      "woerter": [
+        {
+          "de": "zwiespältig",
+          "en": "ambivalent, conflicting",
+          "tr": "ikircikli, çelişkili",
+          "sq": "i dyzuar, kontradiktor",
+          "uk": "суперечливий, двоїстий",
+          "ar": "متناقض، مزدوج",
+          "fa": "دوگانه، دوپهلو"
+        },
+        {
+          "de": "abreißen",
+          "en": "to break off, to come to an end",
+          "tr": "kesilmek, kopmak",
+          "sq": "ndërpritet, këputet",
+          "uk": "обриватися",
+          "ar": "ينقطع",
+          "fa": "قطع شدن، گسستن"
+        },
+        {
+          "de": "der Befund",
+          "en": "finding",
+          "tr": "bulgu",
+          "sq": "gjetja",
+          "uk": "результат дослідження",
+          "ar": "النتيجة",
+          "fa": "یافته"
+        },
+        {
+          "de": "die Kaufabsicht",
+          "en": "intention to buy",
+          "tr": "satın alma niyeti",
+          "sq": "synimi për të blerë",
+          "uk": "намір купити",
+          "ar": "نية الشراء",
+          "fa": "قصد خرید"
+        },
+        {
+          "de": "in Anspruch nehmen",
+          "en": "to make use of",
+          "tr": "yararlanmak",
+          "sq": "përdor, shfrytëzoj",
+          "uk": "скористатися",
+          "ar": "يستفيد من",
+          "fa": "بهره گرفتن از"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Worin besteht laut dem ersten Absatz die Zwiespältigkeit des Black Friday?",
+          "o": [
+            "Er ist fest etabliert, stößt aber gerade in Deutschland auf Misstrauen.",
+            "Er findet in manchen Jahren statt und in anderen nicht.",
+            "Er ist im Internet beliebt, in den Geschäften aber verboten."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was geschah 2025 mit dem Aufwärtstrend der Umsätze?",
+          "o": [
+            "Er beschleunigte sich deutlich.",
+            "Er riss erstmals ab.",
+            "Er erreichte einen Rekord."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was sagen die genannten Umfragen aus?",
+          "o": [
+            "Sie bestätigen den tatsächlich erzielten Umsatz.",
+            "Sie beweisen, dass alle Rabatte echt waren.",
+            "Sie beschreiben unter anderem Kaufabsichten zum Befragungszeitpunkt."
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

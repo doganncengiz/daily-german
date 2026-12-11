@@ -1,0 +1,432 @@
+{
+  "id": "gummibaer",
+  "kurz": "Gummibärchen",
+  "untertitel": "Eine Erfindung aus Bonn",
+  "bereich": "Natur und Wissen",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Der Bär aus Bonn",
+      "absaetze": [
+        "Hans Riegel kommt aus Bonn. Er macht *Süßigkeiten*. Im Jahr 1920 hat er eine kleine *Firma*. Die Firma heißt Haribo. Hans hat nicht viel Geld. Er arbeitet in einer kleinen Küche. Dort kocht er Bonbons.",
+        "Im Jahr 1922 macht Hans einen kleinen Bären aus Fruchtgummi. Der Bär ist *süß* und weich. Seine Frau Gertrud hilft ihm. Sie fährt mit dem *Fahrrad* und bringt die Bären zu den Geschäften. Die Bären sind *billig*. Die Kinder kaufen sie gern.",
+        "Heute ist Haribo eine große Firma. Es gibt rote, gelbe, grüne, orange und weiße Bären. Kinder und Erwachsene auf der ganzen Welt essen Gummibärchen."
+      ],
+      "woerter": [
+        {
+          "de": "die Süßigkeit",
+          "en": "sweet, candy",
+          "tr": "şekerleme",
+          "sq": "ëmbëlsira",
+          "uk": "солодощі",
+          "ar": "الحلوى",
+          "fa": "شیرینی، آب‌نبات"
+        },
+        {
+          "de": "die Firma",
+          "en": "company",
+          "tr": "şirket, firma",
+          "sq": "firma",
+          "uk": "фірма, компанія",
+          "ar": "الشركة",
+          "fa": "شرکت"
+        },
+        {
+          "de": "süß",
+          "en": "sweet",
+          "tr": "tatlı",
+          "sq": "i ëmbël",
+          "uk": "солодкий",
+          "ar": "حلو",
+          "fa": "شیرین"
+        },
+        {
+          "de": "das Fahrrad",
+          "en": "bicycle",
+          "tr": "bisiklet",
+          "sq": "biçikleta",
+          "uk": "велосипед",
+          "ar": "الدراجة",
+          "fa": "دوچرخه"
+        },
+        {
+          "de": "billig",
+          "en": "cheap",
+          "tr": "ucuz",
+          "sq": "i lirë",
+          "uk": "дешевий",
+          "ar": "رخيص",
+          "fa": "ارزان"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Woher kommt Hans Riegel?",
+          "o": [
+            "Aus Berlin",
+            "Aus Wien",
+            "Aus Bonn"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was macht Hans im Jahr 1922?",
+          "o": [
+            "Einen Bären aus Fruchtgummi",
+            "Ein Fahrrad",
+            "Ein Geschäft in Berlin"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie bringt Gertrud die Bären zu den Geschäften?",
+          "o": [
+            "Mit dem Auto",
+            "Mit dem Fahrrad",
+            "Mit dem Bus"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Wer hat das Gummibärchen erfunden?",
+      "absaetze": [
+        "Gummibärchen kennt fast jeder. Aber wer hat sie *erfunden*? Es war Hans Riegel aus Bonn. Im Jahr 1920 gründete er seine eigene Firma. Der Name Haribo kommt von Hans Riegel Bonn. Am Anfang hatte er nicht viel: einen Sack *Zucker*, einen Herd und einen Topf aus Kupfer.",
+        "Zwei Jahre später hatte er eine Idee. Er machte kleine Bären aus Fruchtgummi und nannte sie „Tanzbären“. Seine Frau Gertrud war die erste *Mitarbeiterin*. Sie brachte die Süßigkeiten mit dem Fahrrad zu den Kunden. Die Bären waren billig, und die Kinder liebten sie. So wurde die kleine Firma schnell *bekannt*.",
+        "Der Bär ist bis heute das bekannteste Produkt der Firma. Er sieht aber ein bisschen anders aus als früher: Er ist kleiner und runder. Seit 1960 heißt er „Goldbär“. Heute kann man die Bären in vielen Ländern kaufen. Es gibt sie in verschiedenen Farben, und jede Farbe hat einen anderen *Geschmack*."
+      ],
+      "woerter": [
+        {
+          "de": "erfinden",
+          "en": "to invent",
+          "tr": "icat etmek",
+          "sq": "shpik",
+          "uk": "винаходити",
+          "ar": "يخترع",
+          "fa": "اختراع کردن"
+        },
+        {
+          "de": "der Zucker",
+          "en": "sugar",
+          "tr": "şeker",
+          "sq": "sheqeri",
+          "uk": "цукор",
+          "ar": "السكر",
+          "fa": "شکر"
+        },
+        {
+          "de": "die Mitarbeiterin",
+          "en": "(female) employee",
+          "tr": "(kadın) çalışan",
+          "sq": "punonjësja",
+          "uk": "працівниця",
+          "ar": "الموظفة",
+          "fa": "کارمند (زن)"
+        },
+        {
+          "de": "bekannt",
+          "en": "well-known",
+          "tr": "tanınmış, ünlü",
+          "sq": "i njohur",
+          "uk": "відомий",
+          "ar": "معروف",
+          "fa": "معروف، شناخته‌شده"
+        },
+        {
+          "de": "der Geschmack",
+          "en": "taste, flavour",
+          "tr": "tat",
+          "sq": "shija",
+          "uk": "смак",
+          "ar": "الطعم، المذاق",
+          "fa": "مزه، طعم"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Woher kommt der Name Haribo?",
+          "o": [
+            "Von einem Bären im Zoo",
+            "Von Hans Riegel Bonn",
+            "Von einem Dorf bei Bonn"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie nannte Hans Riegel seine ersten Bären?",
+          "o": [
+            "Tanzbären",
+            "Goldbären",
+            "Zuckerbären"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wer war die erste Mitarbeiterin der Firma?",
+          "o": [
+            "Seine Mutter",
+            "Eine Nachbarin",
+            "Seine Frau Gertrud"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Vom Tanzbären zum Goldbären",
+      "absaetze": [
+        "Die Geschichte des Gummibärchens beginnt 1920 in einer Waschküche in Bonn. Dort gründete der Bonbonkocher Hans Riegel seine eigene Firma und nannte sie Haribo – eine *Abkürzung* aus Hans Riegel Bonn. Sein Startkapital war *bescheiden*: ein Sack Zucker, eine Marmorplatte, ein Herd und ein Kupferkessel.",
+        "1922 erfand Riegel den „Tanzbären“, eine Figur aus Fruchtgummi. Als *Vorbild* dienten ihm die Tanzbären, die man damals auf Jahrmärkten sehen konnte. Der erste Bär war größer und schlanker als das heutige Gummibärchen. Riegels Frau Gertrud *lieferte* die Ware zunächst mit dem Fahrrad aus.",
+        "Das Geschäft lief gut, weil die Bären wenig kosteten und Kindern besonders gut schmeckten. In den 1930er-Jahren arbeiteten bereits mehrere hundert Menschen für die Firma. Aus dieser Zeit stammt auch der bekannte *Werbespruch* „Haribo macht Kinder froh“. Später kam ein zweiter Teil dazu: „und Erwachsene ebenso“.",
+        "Nach dem Tod des Gründers 1945 leitete zunächst Gertrud die Firma. 1946 übernahmen ihre Söhne Hans und Paul. Erst 1960 bekam das Produkt den Namen „Goldbären“, unter dem es heute weltweit verkauft wird. Die Bärenfigur blieb über die Jahrzehnte erhalten, während Form und Sortiment verändert wurden. Aus dem größeren Tanzbären wurde ein kleinerer, rundlicherer Bär."
+      ],
+      "woerter": [
+        {
+          "de": "die Abkürzung",
+          "en": "abbreviation",
+          "tr": "kısaltma",
+          "sq": "shkurtimi",
+          "uk": "скорочення, абревіатура",
+          "ar": "اختصار",
+          "fa": "مخفف، کوته‌نوشت"
+        },
+        {
+          "de": "bescheiden",
+          "en": "modest",
+          "tr": "mütevazı",
+          "sq": "modest",
+          "uk": "скромний",
+          "ar": "متواضع",
+          "fa": "اندک، ساده"
+        },
+        {
+          "de": "das Vorbild",
+          "en": "model, inspiration",
+          "tr": "örnek, model",
+          "sq": "shembulli, modeli",
+          "uk": "зразок, взірець",
+          "ar": "النموذج، القدوة",
+          "fa": "الگو"
+        },
+        {
+          "de": "ausliefern (lieferte … aus)",
+          "en": "to deliver",
+          "tr": "teslim etmek, dağıtmak",
+          "sq": "dorëzoj, shpërndaj",
+          "uk": "доставляти",
+          "ar": "يوصّل، يسلّم",
+          "fa": "تحویل دادن"
+        },
+        {
+          "de": "der Werbespruch",
+          "en": "advertising slogan",
+          "tr": "reklam sloganı",
+          "sq": "slogani reklamues",
+          "uk": "рекламний слоган",
+          "ar": "شعار إعلاني",
+          "fa": "شعار تبلیغاتی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo begann die Geschichte der Firma?",
+          "o": [
+            "In einer Waschküche in Bonn",
+            "Auf einem Jahrmarkt",
+            "In einer großen Fabrik"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was war das Vorbild für die Bärenfigur?",
+          "o": [
+            "Ein Bär aus einem Kinderbuch",
+            "Ein Teddybär seiner Kinder",
+            "Tanzbären auf Jahrmärkten"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Seit wann heißt das Produkt „Goldbären“?",
+          "o": [
+            "Seit 1920",
+            "Seit 1960",
+            "Seit 1922"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Ein Sack Zucker und eine Idee",
+      "absaetze": [
+        "Kaum eine Süßigkeit ist so eng mit Deutschland verbunden wie das Gummibärchen – dabei begann seine Geschichte denkbar bescheiden. Hans Riegel, ein gelernter Bonbonkocher, machte sich 1920 in einer Bonner Hinterhof-Waschküche *selbstständig*. Mehr als einen Sack Zucker, einen Kupferkessel und eine Marmorplatte konnte er sich nicht leisten.",
+        "Zwei Jahre später kam ihm der *Einfall*, der sein Unternehmen *prägen* sollte: eine Bärenfigur aus Fruchtgummi, angelehnt an die dressierten Tanzbären, die damals auf Jahrmärkten zur Unterhaltung vorgeführt wurden. Der „Tanzbär“ war weicher als die üblichen Bonbons, für wenig Geld zu haben und ließ sich deshalb auch in wirtschaftlich schwierigen Zeiten gut *absetzen*. Seine Frau Gertrud, die erste Angestellte des Betriebs, brachte die Ware anfangs mit dem Fahrrad zu den Händlern.",
+        "Als Hans Riegel 1945 starb, beschäftigte die Firma nur noch wenige Dutzend Mitarbeiter. Zunächst übernahm Gertrud die Leitung. Ab 1946 bauten ihre Söhne Hans und Paul den Betrieb wieder auf und teilten sich die Aufgaben: Der eine kümmerte sich um Verkauf und Werbung, der andere um Technik und Produktion. So wurde aus der regionalen Marke ein internationaler Konzern. Großen Anteil daran hatte das Fernsehen, in dem viele Jahre lang ein bekannter Showmaster für die Bären *warb*.",
+        "Der Bär selbst wurde dabei mehrfach überarbeitet: Er wurde kleiner und rundlicher und erhielt 1960 den Namen „Goldbär“. Heute stehen neben ihm zahlreiche weitere Produkte im Sortiment, doch der Bär ist das Aushängeschild geblieben, und an der Grundidee hat sich in über hundert Jahren nichts geändert."
+      ],
+      "woerter": [
+        {
+          "de": "sich selbstständig machen",
+          "en": "to start one's own business",
+          "tr": "kendi işini kurmak",
+          "sq": "hap biznesin e vet",
+          "uk": "розпочати власну справу",
+          "ar": "يبدأ عمله الخاص",
+          "fa": "کسب‌وکار خود را راه انداختن"
+        },
+        {
+          "de": "der Einfall",
+          "en": "idea, flash of inspiration",
+          "tr": "(ani) fikir, buluş",
+          "sq": "ideja e papritur",
+          "uk": "несподівана ідея, задум",
+          "ar": "فكرة مفاجئة، خاطرة",
+          "fa": "فکر ناگهانی، ایده"
+        },
+        {
+          "de": "prägen",
+          "en": "to shape, to leave its mark on",
+          "tr": "şekillendirmek, damga vurmak",
+          "sq": "formësoj, i lë gjurmë",
+          "uk": "формувати, визначати",
+          "ar": "يطبع، يشكّل",
+          "fa": "شکل دادن، اثر عمیق گذاشتن"
+        },
+        {
+          "de": "absetzen",
+          "en": "to sell (goods)",
+          "tr": "(mal) satmak",
+          "sq": "shes (mallra)",
+          "uk": "збувати, продавати",
+          "ar": "يسوّق، يبيع",
+          "fa": "فروختن (کالا)"
+        },
+        {
+          "de": "werben (für)",
+          "en": "to advertise, to promote",
+          "tr": "reklamını yapmak",
+          "sq": "reklamoj",
+          "uk": "рекламувати",
+          "ar": "يروّج لـ",
+          "fa": "تبلیغ کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie war Riegels Firma am Anfang ausgestattet?",
+          "o": [
+            "Mit modernen Maschinen aus dem Ausland",
+            "Mit einer großen Fabrikhalle",
+            "Nur mit dem Nötigsten, etwa Zucker und einem Kupferkessel"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum verkaufte sich der Tanzbär auch in schwierigen Zeiten gut?",
+          "o": [
+            "Weil er wenig kostete",
+            "Weil es keine anderen Bonbons gab",
+            "Weil er nur auf Jahrmärkten verkauft wurde"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wer machte aus der Marke einen internationalen Konzern?",
+          "o": [
+            "Hans Riegel allein",
+            "Riegels Söhne",
+            "Ein ausländischer Käufer"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Die Figur bleibt im Gedächtnis",
+      "absaetze": [
+        "Die Geschichte der Gummibärchen beginnt mit einem kleinen Bonbonbetrieb. Hans Riegel gründete 1920 in Bonn die Firma Haribo, deren Name aus Hans Riegel Bonn zusammengesetzt ist. Produziert wurde zunächst in einer Hinterhof-Waschküche. Die Ausstattung war *dürftig*: Zu ihr gehörten ein Sack Zucker, eine Marmorplatte, ein Herd und ein Kupferkessel. Riegels Frau Gertrud wurde die erste Mitarbeiterin und lieferte die Ware anfangs mit dem Fahrrad aus. Erst später kam ein Firmenwagen hinzu.",
+        "Das Produkt, das sich dauerhaft *durchsetzen* sollte, entwickelte Riegel 1922: den „Tanzbären“, eine Figur aus Fruchtgummi. Größer und schlanker als der spätere Goldbär, erinnerte er an die dressierten Bären, die damals auf Jahrmärkten vorgeführt wurden. Die Süßigkeit kostete wenig und war damit auch für Kinder *erschwinglich*. Aus dem kleinen Betrieb wurde in den folgenden Jahren ein Unternehmen mit mehreren hundert Beschäftigten.",
+        "Früh setzte die Firma auf Werbung. Der *eingängige* Reim „Haribo macht Kinder froh“ entstand in den Dreißigerjahren; die zweite Zeile, „und Erwachsene ebenso“, kam erst in den Sechzigerjahren hinzu, als auch im Fernsehen geworben wurde. Als der Gründer 1945 starb, war von dem Unternehmen wenig übrig: Nur noch wenige Dutzend Menschen arbeiteten dort. Zunächst führte Gertrud die Geschäfte, 1946 übernahmen ihre Söhne Hans und Paul, die aus der Kriegsgefangenschaft heimgekehrt waren. Hans kümmerte sich um das Kaufmännische und den Vertrieb, Paul um die Produktion, für die er selbst Maschinen entwickelte. Schon 1950 zählte die Firma wieder rund tausend Beschäftigte.",
+        "Die Bärenfigur blieb erhalten, wurde aber im Lauf der Jahrzehnte *abgewandelt*: Sie wurde kleiner und rundlicher, und seit 1960 heißt sie Goldbär. Hans Riegel junior stand bis zu seinem Tod im Jahr 2013 an der Spitze des Unternehmens, fast sieben Jahrzehnte lang. Hergestellt werden die Bären längst nicht mehr nur in Deutschland, sondern in Werken in mehreren Ländern."
+      ],
+      "woerter": [
+        {
+          "de": "dürftig",
+          "en": "meagre, scanty",
+          "tr": "yetersiz, kıt",
+          "sq": "i varfër, i pakët",
+          "uk": "убогий, мізерний",
+          "ar": "ضئيل، هزيل",
+          "fa": "ناچیز، فقیرانه"
+        },
+        {
+          "de": "sich durchsetzen",
+          "en": "to prevail, to catch on",
+          "tr": "tutunmak, kabul görmek",
+          "sq": "ia del të imponohet",
+          "uk": "утвердитися, пробитися",
+          "ar": "يفرض نفسه، ينجح",
+          "fa": "جا افتادن، موفق شدن"
+        },
+        {
+          "de": "erschwinglich",
+          "en": "affordable",
+          "tr": "uygun fiyatlı, alınabilir",
+          "sq": "i përballueshëm",
+          "uk": "доступний (за ціною)",
+          "ar": "ميسور التكلفة",
+          "fa": "مقرون‌به‌صرفه، قابل خرید"
+        },
+        {
+          "de": "eingängig",
+          "en": "catchy, easy to remember",
+          "tr": "akılda kalıcı",
+          "sq": "që të mbetet në mendje",
+          "uk": "такий, що легко запам’ятовується",
+          "ar": "سهل الحفظ، يعلق في الذهن",
+          "fa": "به‌یادماندنی، گوش‌نواز"
+        },
+        {
+          "de": "abwandeln",
+          "en": "to modify, to vary",
+          "tr": "değiştirmek, farklılaştırmak",
+          "sq": "ndryshoj, përshtat",
+          "uk": "видозмінювати",
+          "ar": "يعدّل، يغيّر",
+          "fa": "تغییر دادن، دگرگون کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie begann die Produktion?",
+          "o": [
+            "In einer bereits großen Fabrik",
+            "In einer Waschküche mit einfacher Ausstattung",
+            "Mit einem internationalen Vertriebsnetz"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wer leitete das Unternehmen unmittelbar nach dem Tod des Gründers?",
+          "o": [
+            "Ein Käufer aus dem Ausland",
+            "Sein Sohn Paul allein",
+            "Seine Frau Gertrud"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was änderte sich an der Bärenfigur?",
+          "o": [
+            "Sie wurde kleiner und rundlicher.",
+            "Sie erhielt acht Arme.",
+            "Sie blieb seit 1922 völlig unverändert."
+          ],
+          "c": 0
+        }
+      ]
+    }
+  }
+}

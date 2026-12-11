@@ -1,0 +1,429 @@
+{
+  "id": "parken",
+  "kurz": "Parken",
+  "untertitel": "Yasmin liest die Schilder vor der Bibliothek",
+  "bereich": "Unterwegs",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Ein Platz für das Auto",
+      "absaetze": [
+        "Yasmin fährt zur Bibliothek. Neben der Tür ist ein *Parkplatz* frei. Aber dort steht ein *Schild*: Nur Bewohner mit Parkausweis dürfen hier parken. Yasmin hat keinen solchen Ausweis. Sie fährt weiter. An der nächsten Straße findet sie einen anderen Platz.",
+        "Hier braucht sie einen *Parkschein*. Yasmin kauft ihn am *Automaten*. Sie legt den Zettel gut sichtbar ins Auto und geht zur Bibliothek. Danach fährt sie zur Bäckerei. Dort braucht sie eine blaue Parkscheibe. Sie kommt um 10:10 Uhr an und stellt 10:30 Uhr ein: die nächste halbe Stunde. Yasmin liest auch die erlaubte *Parkdauer*. Dann holt sie ihr Brot."
+      ],
+      "fragen": [
+        {
+          "q": "Warum parkt Yasmin nicht auf dem ersten Platz?",
+          "o": [
+            "Er ist nur für Bewohner mit passendem Ausweis.",
+            "Dort gilt ein Halteverbot für alle Fahrzeuge.",
+            "Der Automat an diesem Platz ist kaputt."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wo bekommt Yasmin ihren Parkschein?",
+          "o": [
+            "Am Ausleihschalter.",
+            "Am Automaten.",
+            "Bei einem Mitarbeiter auf dem Parkplatz."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welche Zeit stellt Yasmin an der Bäckerei ein?",
+          "o": [
+            "10:10 Uhr.",
+            "11:00 Uhr.",
+            "10:30 Uhr."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "der Parkplatz",
+          "en": "parking space",
+          "tr": "park yeri",
+          "sq": "vend parkimi",
+          "uk": "місце для паркування",
+          "ar": "موقف سيارة",
+          "fa": "جای پارک"
+        },
+        {
+          "de": "das Schild",
+          "en": "sign",
+          "tr": "tabela, levha",
+          "sq": "tabelë",
+          "uk": "табличка, вивіска",
+          "ar": "لافتة",
+          "fa": "تابلو"
+        },
+        {
+          "de": "der Parkschein",
+          "en": "parking ticket showing payment",
+          "tr": "park ödeme bileti",
+          "sq": "biletë pagese parkimi",
+          "uk": "талон про оплату паркування",
+          "ar": "تذكرة دفع رسوم الوقوف",
+          "fa": "برگه پرداخت پارک"
+        },
+        {
+          "de": "der Automat",
+          "en": "machine, ticket machine",
+          "tr": "otomat",
+          "sq": "automat",
+          "uk": "автомат",
+          "ar": "آلة، ماكينة",
+          "fa": "دستگاه خودکار"
+        },
+        {
+          "de": "die Parkdauer",
+          "en": "parking duration",
+          "tr": "park süresi",
+          "sq": "kohëzgjatje parkimi",
+          "uk": "тривалість паркування",
+          "ar": "مدة الوقوف",
+          "fa": "مدت پارک"
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Erst lesen, dann parken",
+      "absaetze": [
+        "Yasmin wollte Bücher zur Bibliothek bringen. Direkt am Eingang war ein Platz frei. Sie freute sich schon, aber dann las sie das Schild. Dieser Platz war nur für *Bewohner* mit dem passenden Parkausweis. Yasmin wohnte in einem anderen Stadtteil. Deshalb suchte sie weiter.",
+        "An der nächsten Straße fand sie einen Platz mit einem Automaten. Sie kaufte einen Parkschein und legte ihn hinter die *Windschutzscheibe*. Von außen musste man den Zettel gut lesen können. Sie sah noch einmal auf die Uhr, weil sie vor dem Ende der bezahlten Zeit zurück sein wollte.",
+        "Danach fuhr Yasmin zur Bäckerei. Dort war eine *Parkscheibe* nötig. Ihre *Ankunft* war um 10:10 Uhr, deshalb stellte sie die Scheibe auf 10:30 Uhr. Auch hier gab es eine Zeitgrenze. Nach dem Einkauf ging sie sofort zum Auto. Auf dem *Rückweg* lagen die Bücher nicht mehr im Wagen, dafür frisches Brot."
+      ],
+      "fragen": [
+        {
+          "q": "Warum sucht Yasmin einen anderen Parkplatz?",
+          "o": [
+            "Sie möchte näher an der Bäckerei stehen.",
+            "Sie wohnt in einem anderen Stadtteil.",
+            "Sie findet den Platz am Eingang zu klein."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum legt Yasmin den Parkschein hinter die Windschutzscheibe?",
+          "o": [
+            "Sie möchte ihn beim Fahren lesen können.",
+            "Man muss ihn beim Aussteigen mitnehmen.",
+            "Man muss ihn von außen lesen können."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum schaut Yasmin vor dem Bibliotheksbesuch auf die Uhr?",
+          "o": [
+            "Sie will vor dem Ende der bezahlten Zeit zurück sein.",
+            "Sie will vor dem Beginn ihrer bezahlten Zeit warten.",
+            "Sie will die Zeit für den nächsten Bus wissen."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "der Bewohner",
+          "en": "resident",
+          "tr": "sakin",
+          "sq": "banor",
+          "uk": "мешканець",
+          "ar": "ساكن",
+          "fa": "ساکن"
+        },
+        {
+          "de": "die Windschutzscheibe",
+          "en": "windscreen",
+          "tr": "ön cam",
+          "sq": "xham i përparmë i automjetit",
+          "uk": "лобове скло",
+          "ar": "الزجاج الأمامي",
+          "fa": "شیشه جلو"
+        },
+        {
+          "de": "die Parkscheibe",
+          "en": "parking disc showing arrival time",
+          "tr": "varış saatini gösteren park diski",
+          "sq": "disk parkimi që tregon orën e mbërritjes",
+          "uk": "паркувальний диск із часом прибуття",
+          "ar": "قرص وقوف يبيّن وقت الوصول",
+          "fa": "صفحه نشان‌دهنده زمان شروع پارک"
+        },
+        {
+          "de": "die Ankunft",
+          "en": "arrival",
+          "tr": "varış",
+          "sq": "mbërritje",
+          "uk": "прибуття",
+          "ar": "وصول",
+          "fa": "ورود، رسیدن"
+        },
+        {
+          "de": "der Rückweg",
+          "en": "way back",
+          "tr": "dönüş yolu",
+          "sq": "rrugë kthimi",
+          "uk": "зворотний шлях",
+          "ar": "طريق العودة",
+          "fa": "راه برگشت"
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Zwei Plätze, zwei Regeln",
+      "absaetze": [
+        "Als Yasmin ihre Bücher zurückgeben wollte, fand sie vor der Bibliothek sofort eine freie *Lücke*. Erst beim Aussteigen bemerkte sie das Zusatzschild. Der Platz war Bewohnern mit dem entsprechenden Parkausweis vorbehalten. Weil sie selbst in einem anderen Stadtteil wohnte und keinen solchen Ausweis besaß, setzte sie ihre Suche fort.",
+        "An der nächsten Straße durfte sie gegen Bezahlung parken. Am Automaten wählte sie eine passende Zeit und kontrollierte das Ende auf dem Parkschein. Anschließend legte sie ihn so ins Auto, dass die *Kontrolle* von außen möglich war. Sie fotografierte den Straßennamen, um den Wagen später leichter wiederzufinden. In der Bibliothek gab sie ihre Bücher ab und entdeckte noch einen neuen Roman. Ein Blick auf die Uhr zeigte ihr, dass sie sich mit der *Ausleihe* beeilen musste.",
+        "Auf dem Heimweg hielt sie an einer Bäckerei. Dort galt eine andere *Regelung*: Parken mit Parkscheibe. Yasmin kam um 10:10 Uhr an und stellte die nächste halbe Stunde, also 10:30 Uhr, ein. Die ausgeschilderte *Höchstparkdauer* behielt sie im Blick. Während sie auf ihr Brot wartete, suchte sie bereits den Autoschlüssel in ihrer Tasche. Nach dem Einkauf fuhr sie direkt nach Hause."
+      ],
+      "fragen": [
+        {
+          "q": "Wozu fotografiert Yasmin den Straßennamen?",
+          "o": [
+            "Damit sie die Parkgebühr später bezahlen kann.",
+            "Damit sie ihren Wohnort später nachweisen kann.",
+            "Damit sie ihr Auto später leichter wiederfindet."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Welche Folge hat die begrenzte Parkzeit für Yasmin in der Bibliothek?",
+          "o": [
+            "Sie muss sich beim Ausleihen des Romans beeilen.",
+            "Sie muss ihre zurückgegebenen Bücher wieder mitnehmen.",
+            "Sie muss den Roman an einem anderen Tag abholen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie unterscheidet sich das Parken an der Bäckerei vom zweiten Parkplatz?",
+          "o": [
+            "Dort gilt eine Bewohnerregelung statt Parken gegen Bezahlung.",
+            "Dort gilt eine Parkscheibenregelung statt Parken gegen Bezahlung.",
+            "Dort gilt eine unbegrenzte Parkzeit statt Parken gegen Bezahlung."
+          ],
+          "c": 1
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Lücke",
+          "en": "gap, free space",
+          "tr": "boşluk",
+          "sq": "hapësirë e lirë",
+          "uk": "вільне місце",
+          "ar": "فراغ",
+          "fa": "جای خالی"
+        },
+        {
+          "de": "die Kontrolle",
+          "en": "check, inspection",
+          "tr": "kontrol",
+          "sq": "kontroll",
+          "uk": "перевірка",
+          "ar": "فحص",
+          "fa": "بازرسی، کنترل"
+        },
+        {
+          "de": "die Ausleihe",
+          "en": "lending, borrowing",
+          "tr": "ödünç alma",
+          "sq": "huazim",
+          "uk": "видача, позичання",
+          "ar": "استعارة",
+          "fa": "امانت گرفتن"
+        },
+        {
+          "de": "die Regelung",
+          "en": "rule, regulation",
+          "tr": "düzenleme",
+          "sq": "rregullore",
+          "uk": "правило",
+          "ar": "لائحة، تنظيم",
+          "fa": "مقررات"
+        },
+        {
+          "de": "die Höchstparkdauer",
+          "en": "maximum permitted parking time",
+          "tr": "izin verilen en uzun park süresi",
+          "sq": "kohëzgjatje maksimale e lejuar e parkimit",
+          "uk": "максимальний дозволений час паркування",
+          "ar": "أقصى مدة مسموحة للوقوف",
+          "fa": "حداکثر زمان مجاز پارک"
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Was unter dem blauen P steht",
+      "absaetze": [
+        "Vor der Bibliothek schien Yasmins Parkplatzsuche zunächst beendet. Eine breite Lücke lag unmittelbar neben dem Eingang. Erst das kleine *Zusatzzeichen* unter dem Parkplatzschild machte deutlich, dass die Fläche ausschließlich für Bewohner mit passendem Ausweis vorgesehen war. Yasmin, die aus einem anderen Stadtteil kam, fuhr weiter. Der freie Platz allein sagte nichts darüber aus, ob sie ihn nutzen durfte.",
+        "Eine Straße weiter fand sie einen gebührenpflichtigen Stellplatz. Sie las die *Beschilderung*, kaufte am Automaten einen Parkschein und prüfte dessen Endzeit. Hinter der Windschutzscheibe wurde der Zettel gut sichtbar ausgelegt. Um sich den Standort zu merken, fotografierte sie das Straßenschild. Dann brachte sie ihre Bücher zurück. In der Bibliothek musste sie kurz warten, weil eine Schulklasse gerade am Ausleihschalter stand. Den Roman, den sie zusätzlich mitnehmen wollte, suchte sie deshalb gezielt im Katalog.",
+        "Später hielt Yasmin an einer Bäckerei, deren Parkplätze mit Parkscheibe benutzt werden durften. Sie erreichte den Platz um 10:10 Uhr und stellte 10:30 Uhr ein, die auf ihre Ankunft folgende halbe Stunde. Diese *Einstellung* bedeutete keine unbegrenzte Parkerlaubnis: Auf dem Schild stand auch eine Höchstparkdauer. Ein Kunde vor ihr wollte mehrere Brote schneiden lassen. Yasmin kontrollierte die *Restzeit*, blieb aber ruhig. Als sie zum Wagen zurückkehrte, lag die Scheibe noch unverändert hinter der Frontscheibe. Sie verstaute die Brottüte neben dem neuen Roman und fuhr nach Hause. Den *Bewohnerparkausweis* brauchte sie für keinen der beiden tatsächlich genutzten Plätze."
+      ],
+      "fragen": [
+        {
+          "q": "Welche Verzögerungen muss Yasmin an ihren beiden Stationen berücksichtigen?",
+          "o": [
+            "Eine Schulklasse am Ausleihschalter und das Brotschneiden für einen anderen Kunden.",
+            "Eine Störung am Parkautomaten und die Suche nach ihrem Bewohnerparkausweis.",
+            "Eine lange Suche nach ihrem Wagen und eine geschlossene Kasse in der Bäckerei."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie reagiert Yasmin auf die Verzögerung am Ausleihschalter?",
+          "o": [
+            "Sie verschiebt die Rückgabe ihrer Bücher auf den nächsten Tag.",
+            "Sie sucht den gewünschten Roman gezielt im Katalog.",
+            "Sie bittet die Schulklasse, den Roman für sie auszuleihen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was berücksichtigt Yasmin beim Warten in der Bäckerei trotz richtig eingestellter Parkscheibe?",
+          "o": [
+            "Die Parkscheibe muss während des Wartens regelmäßig weitergestellt werden.",
+            "Die Wartezeit an der Kasse verlängert automatisch die erlaubte Parkdauer.",
+            "Die Höchstparkdauer begrenzt weiterhin die verfügbare Zeit."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "das Zusatzzeichen",
+          "en": "supplementary road sign",
+          "tr": "ek trafik levhası",
+          "sq": "tabelë shtesë rrugore",
+          "uk": "додаткова дорожня табличка",
+          "ar": "لوحة مرورية إضافية",
+          "fa": "تابلوی تکمیلی راهنمایی"
+        },
+        {
+          "de": "die Beschilderung",
+          "en": "signage",
+          "tr": "tabelalar, işaretler",
+          "sq": "sinjalistikë",
+          "uk": "дорожні знаки",
+          "ar": "اللافتات والإشارات",
+          "fa": "تابلوها و علائم"
+        },
+        {
+          "de": "die Einstellung",
+          "en": "setting of a device",
+          "tr": "cihaz ayarı",
+          "sq": "rregullim i pajisjes",
+          "uk": "налаштування пристрою",
+          "ar": "ضبط الجهاز",
+          "fa": "تنظیم دستگاه"
+        },
+        {
+          "de": "die Restzeit",
+          "en": "remaining time",
+          "tr": "kalan süre",
+          "sq": "kohë e mbetur",
+          "uk": "час, що залишився",
+          "ar": "الوقت المتبقي",
+          "fa": "زمان باقی‌مانده"
+        },
+        {
+          "de": "der Bewohnerparkausweis",
+          "en": "residents' parking permit",
+          "tr": "mahalle sakinleri için park izni",
+          "sq": "leje parkimi për banorët",
+          "uk": "дозвіл на паркування для мешканців",
+          "ar": "تصريح وقوف للسكان",
+          "fa": "مجوز پارک ساکنان"
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Die freie Lücke ist nicht die ganze Auskunft",
+      "absaetze": [
+        "Mit einer Tasche voller Bücher steuerte Yasmin die Bibliothek an. Eine freie Lücke unmittelbar vor dem Eingang hätte ihr einen längeren Fußweg erspart. Das unter dem Parkplatzschild angebrachte Zusatzzeichen schränkte die *Nutzung* jedoch auf Bewohner mit entsprechendem Parkausweis ein. Sie besaß keinen solchen Ausweis und suchte eine Straße weiter. Ein Mann neben dem Wagen meinte, ein kurzer Bibliotheksbesuch werde schon niemanden stören. Yasmin wollte sich auf diese *Vermutung* nicht verlassen.",
+        "Am nächsten Stellplatz war das Parken gegen Gebühr möglich. Sie las die Hinweise am Automaten, wählte die benötigte Zeit und kontrollierte den ausgedruckten Parkschein. Diesen platzierte sie so hinter der Windschutzscheibe, dass die Endzeit von außen erkennbar blieb. Ein Foto des Straßennamens sollte verhindern, dass sie später durch die falsche Querstraße zurücklief. In der Bibliothek verzögerte eine Schulklasse die Rückgabe. Yasmin nutzte die Wartezeit, um im Katalog nach einem Roman zu suchen, dessen Titel ihre Kollegin empfohlen hatte. Als sie das Buch schließlich ausgeliehen hatte, blieb noch genügend Zeit für den Rückweg.",
+        "An der Bäckerei auf ihrer Heimfahrt galt keine Gebührenpflicht, sondern eine zeitlich begrenzte Parkerlaubnis mit Parkscheibe. Bei ihrer Ankunft um 10:10 Uhr stellte Yasmin den Zeiger auf 10:30 Uhr. Maßgeblich sei die nächste halbe Stunde nach dem Anhalten, hatte sie in den Verkehrsregeln nachgelesen. Daneben musste die ausgeschilderte Höchstparkdauer eingehalten werden. Sie würde die Scheibe also nicht einfach weiterdrehen, falls der Einkauf länger dauerte.",
+        "In der Bäckerei hatte ein Kunde eine umfangreiche Bestellung aufgegeben. Yasmin prüfte ihre Uhr und entschied, nur das bereits bereitliegende Brot mitzunehmen. Zurück am Wagen kontrollierte sie noch einmal den *Geltungsbereich* des Schildes. Die *Zeitbegrenzung* hatte sie eingehalten. Ihre beiden Einkäufe lagen nun auf dem Beifahrersitz; den Hinweis auf die *Ausnahme* für Bewohner am ersten Platz hatte sie richtig verstanden."
+      ],
+      "fragen": [
+        {
+          "q": "Weshalb folgt Yasmin dem Rat des Mannes am ersten Parkplatz nicht?",
+          "o": [
+            "Seine Einschätzung zur kurzen Besuchsdauer verpflichtet sie zum Kauf eines Parkscheins.",
+            "Seine Einschätzung zur kurzen Besuchsdauer ersetzt keine passende Parkberechtigung.",
+            "Seine Einschätzung zur kurzen Besuchsdauer widerspricht den Öffnungszeiten der Bibliothek."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welche Schlussfolgerung zieht Yasmin aus der Regelung an der Bäckerei?",
+          "o": [
+            "Ohne Gebühr bleibt nur die Ankunftszeit wichtig; eine spätere Begrenzung entfällt.",
+            "Ohne Gebühr darf sie die Scheibe weiterdrehen, solange sie noch in der Bäckerei wartet.",
+            "Auch ohne Gebühr bleibt die Parkzeit begrenzt; Weiterdrehen verlängert sie nicht einfach."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum beschränkt Yasmin sich auf das bereits bereitliegende Brot?",
+          "o": [
+            "Angesichts der umfangreichen Bestellung vor ihr will sie die Parkzeit einhalten.",
+            "Angesichts der umfangreichen Bestellung vor ihr will sie den Bewohnerausweis abholen.",
+            "Angesichts der umfangreichen Bestellung vor ihr will sie zuerst den Roman zurückgeben."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Nutzung",
+          "en": "use, usage",
+          "tr": "kullanım",
+          "sq": "përdorim",
+          "uk": "використання",
+          "ar": "استخدام",
+          "fa": "استفاده"
+        },
+        {
+          "de": "die Vermutung",
+          "en": "assumption, guess",
+          "tr": "tahmin, varsayım",
+          "sq": "supozim, hamendje",
+          "uk": "припущення",
+          "ar": "افتراض، تخمين",
+          "fa": "حدس، گمان"
+        },
+        {
+          "de": "der Geltungsbereich",
+          "en": "area of validity",
+          "tr": "geçerlilik alanı",
+          "sq": "fushë e vlefshmërisë",
+          "uk": "зона дії",
+          "ar": "نطاق الصلاحية",
+          "fa": "محدوده اعتبار"
+        },
+        {
+          "de": "die Zeitbegrenzung",
+          "en": "time limit",
+          "tr": "süre sınırı",
+          "sq": "kufizim kohor",
+          "uk": "обмеження часу",
+          "ar": "حد زمني",
+          "fa": "محدودیت زمانی"
+        },
+        {
+          "de": "die Ausnahme",
+          "en": "exception",
+          "tr": "istisna",
+          "sq": "përjashtim",
+          "uk": "виняток",
+          "ar": "استثناء",
+          "fa": "استثنا"
+        }
+      ]
+    }
+  }
+}

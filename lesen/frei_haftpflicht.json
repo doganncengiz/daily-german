@@ -1,0 +1,430 @@
+{
+  "id": "haftpflicht",
+  "kurz": "Private Haftpflicht",
+  "untertitel": "Nadia meldet einen Schaden am Laptop ihres Freundes",
+  "bereich": "Gesundheit und Alltag",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Wasser auf dem Laptop",
+      "absaetze": [
+        "Nadia besucht ihren Freund Tobias. Auf dem Tisch stehen Wasser und ein Laptop. Nadia bewegt ihren Arm und stößt ein *Glas* um. Das Wasser läuft auf Tobias' Laptop. Der Bildschirm bleibt schwarz. Nadia ist erschrocken. Der Laptop hat jetzt einen *Schaden*.",
+        "Nadia hat schon eine private Haftpflichtversicherung. Sie meldet den Schaden gleich bei ihrer *Versicherung*. Tobias macht Fotos. Gemeinsam beschreiben sie den Unfall. Die Versicherung prüft den Fall und fragt nach den Kosten einer *Reparatur*. Nadia verspricht Tobias noch keinen bestimmten Betrag. Später bestätigt die Versicherung in diesem Fall die Zahlung der Reparaturkosten. Tobias lässt das Gerät reparieren. Nadia hebt die Nachricht und die *Rechnung* auf."
+      ],
+      "fragen": [
+        {
+          "q": "Was wird beschädigt?",
+          "o": [
+            "Der Laptop von Tobias.",
+            "Nadias eigener Laptop.",
+            "Tobias’ Handy."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie passiert der Schaden?",
+          "o": [
+            "Tobias verschüttet selbst Wasser.",
+            "Nadia stößt ein Glas Wasser um.",
+            "Der Laptop fällt vom Tisch."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wem meldet Nadia den Schaden?",
+          "o": [
+            "Tobias’ Hausratversicherung.",
+            "Ihrer Krankenkasse.",
+            "Ihrer privaten Haftpflichtversicherung."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "das Glas",
+          "en": "drinking glass",
+          "tr": "bardak",
+          "sq": "gotë",
+          "uk": "склянка",
+          "ar": "كأس",
+          "fa": "لیوان"
+        },
+        {
+          "de": "der Schaden",
+          "en": "damage",
+          "tr": "hasar",
+          "sq": "dëm",
+          "uk": "пошкодження",
+          "ar": "ضرر",
+          "fa": "خسارت، آسیب"
+        },
+        {
+          "de": "die Versicherung",
+          "en": "insurance",
+          "tr": "sigorta",
+          "sq": "sigurim",
+          "uk": "страхування",
+          "ar": "تأمين",
+          "fa": "بیمه"
+        },
+        {
+          "de": "die Reparatur",
+          "en": "repair",
+          "tr": "tamir",
+          "sq": "riparim",
+          "uk": "ремонт",
+          "ar": "إصلاح",
+          "fa": "تعمیر"
+        },
+        {
+          "de": "die Rechnung",
+          "en": "bill",
+          "tr": "hesap, fatura",
+          "sq": "faturë, llogari",
+          "uk": "рахунок",
+          "ar": "فاتورة، حساب",
+          "fa": "صورت‌حساب"
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Das umgestoßene Glas",
+      "absaetze": [
+        "Nadia war bei ihrem Freund Tobias zu Besuch. Als sie nach ihrem Handy griff, stieß sie ein Glas Wasser um. Das Wasser lief auf Tobias' Laptop. Danach blieb der *Bildschirm* schwarz. Nadia entschuldigte sich sofort, weil sie das Glas versehentlich umgestoßen hatte.",
+        "Sie hatte bereits eine private Haftpflichtversicherung. Noch am selben Tag meldete sie den Schaden. Tobias fotografierte das Gerät. Beide beschrieben den *Unfall* genau. Die Versicherung prüfte, ob und in welcher Höhe sie den Schaden übernehmen musste. Sie bat um Informationen zu einer möglichen Reparatur.",
+        "Nadia schickte die angefragten Unterlagen. Sie versprach Tobias keinen festen *Betrag*, bevor die Prüfung abgeschlossen war. Später bestätigte der Versicherer in ihrem Fall die Reparaturkosten. Tobias brachte das *Gerät* zur Werkstatt. Als er es wieder abholen konnte, funktionierte es wieder. Nadia speicherte die *Nachricht* der Versicherung und die Rechnung. Das nächste Glas stellte sie weit vom Laptop entfernt ab."
+      ],
+      "fragen": [
+        {
+          "q": "Warum stößt Nadia das Glas um?",
+          "o": [
+            "Sie trägt den Laptop zur Werkstatt.",
+            "Sie greift nach ihrem Handy.",
+            "Sie stellt das Gerät in ihre Tasche."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was macht Nadia, nachdem die Versicherung nach Informationen zur Reparatur fragt?",
+          "o": [
+            "Sie verspricht Tobias sofort einen festen Betrag.",
+            "Sie kauft Tobias sofort einen neuen Laptop.",
+            "Sie schickt die angefragten Unterlagen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was passiert, bevor Tobias das Gerät wieder abholt?",
+          "o": [
+            "Die Werkstatt repariert den Laptop.",
+            "Nadia schließt erstmals eine Versicherung ab.",
+            "Tobias schreibt erstmals die Schadenmeldung."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "der Bildschirm",
+          "en": "screen",
+          "tr": "ekran",
+          "sq": "ekran",
+          "uk": "екран",
+          "ar": "شاشة",
+          "fa": "صفحه نمایش"
+        },
+        {
+          "de": "der Unfall",
+          "en": "accident",
+          "tr": "kaza",
+          "sq": "aksident",
+          "uk": "аварія, нещасний випадок",
+          "ar": "حادث",
+          "fa": "تصادف، حادثه"
+        },
+        {
+          "de": "der Betrag",
+          "en": "amount, sum",
+          "tr": "tutar",
+          "sq": "shumë",
+          "uk": "сума",
+          "ar": "مبلغ",
+          "fa": "مبلغ"
+        },
+        {
+          "de": "das Gerät",
+          "en": "device",
+          "tr": "cihaz, alet",
+          "sq": "pajisje, aparat",
+          "uk": "прилад, пристрій",
+          "ar": "جهاز",
+          "fa": "دستگاه"
+        },
+        {
+          "de": "die Nachricht",
+          "en": "message",
+          "tr": "mesaj",
+          "sq": "mesazh",
+          "uk": "повідомлення",
+          "ar": "رسالة",
+          "fa": "پیام"
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Ein Schaden wird nicht nur bezahlt, sondern geprüft",
+      "absaetze": [
+        "Nadia besuchte ihren Freund Tobias. Bei einer Bewegung zum Handy stieß sie versehentlich ein Glas Wasser um. Die Flüssigkeit lief auf seinen Laptop, der danach nicht mehr funktionierte. Nadia entschuldigte sich und wollte den Schaden sofort klären. Sie hatte bereits vor dem Besuch eine private Haftpflichtversicherung abgeschlossen.",
+        "Sie meldete den Vorfall bei ihrem *Versicherer*. Gemeinsam mit Tobias beschrieb sie den Ablauf und schickte Fotos. Eine private Haftpflichtversicherung prüft, ob berechtigte Ansprüche gegen die versicherte Person bestehen und der Vertrag den Schaden umfasst. Unberechtigte *Forderungen* werden abgewehrt. Es geht also nicht darum, jede beliebige Rechnung ohne Prüfung zu bezahlen. Schäden an Nadias eigenen Sachen wären dadurch normalerweise nicht versichert.",
+        "Der Versicherer verlangte weitere Informationen und einen *Kostenvoranschlag* für die Reparatur. Nadia leitete die Unterlagen weiter und versprach Tobias noch keinen festen Erstattungsbetrag. Sie wollte die Prüfung nicht durch ungenaue Aussagen erschweren. Nachdem die *Kostenübernahme* für diesen Fall bestätigt worden war, ließ Tobias das Gerät reparieren. Die Rechnung und die abschließende Nachricht bewahrten sie auf. Nadia war erleichtert, dass sie den Ablauf wahrheitsgemäß und nachvollziehbar beschrieben hatte. Beim nächsten Treffen stellte sie ihr Wasserglas auf einen anderen Tisch, weit weg von Tobias' *Arbeitsgerät*."
+      ],
+      "fragen": [
+        {
+          "q": "Was prüft die Haftpflichtversicherung vor einer Zahlung?",
+          "o": [
+            "Ob Tobias den Laptop künftig an einem anderen Tisch benutzt.",
+            "Ob Nadia bei jedem Besuch auch ihr eigenes Arbeitsgerät mitbringt.",
+            "Ob Ansprüche berechtigt sind und der Vertrag den Schaden umfasst."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was macht die Versicherung mit unberechtigten Forderungen?",
+          "o": [
+            "Sie wehrt diese Forderungen ab.",
+            "Sie bezahlt diese Forderungen ungeprüft.",
+            "Sie ersetzt diese Forderungen durch einen neuen Vertrag."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche Grenze nennt der Text für Nadias eigene Sachen?",
+          "o": [
+            "Schäden daran würden automatisch zusammen mit Tobias’ Reparatur bezahlt.",
+            "Schäden daran wären normalerweise nicht durch diese Haftpflichtversicherung gedeckt.",
+            "Schäden daran würden ohne Kostenvoranschlag grundsätzlich zum Neuwert ersetzt."
+          ],
+          "c": 1
+        }
+      ],
+      "woerter": [
+        {
+          "de": "der Versicherer",
+          "en": "insurer",
+          "tr": "sigortacı, sigorta şirketi",
+          "sq": "sigurues",
+          "uk": "страховик",
+          "ar": "شركة التأمين",
+          "fa": "شرکت بیمه"
+        },
+        {
+          "de": "die Forderung",
+          "en": "claim, demand",
+          "tr": "alacak, talep",
+          "sq": "pretendim, kërkesë",
+          "uk": "вимога",
+          "ar": "مطالبة",
+          "fa": "مطالبه، طلب"
+        },
+        {
+          "de": "der Kostenvoranschlag",
+          "en": "cost estimate",
+          "tr": "tahmini maliyet teklifi",
+          "sq": "preventiv, vlerësim paraprak i kostos",
+          "uk": "кошторис",
+          "ar": "تقدير مسبق للتكلفة",
+          "fa": "برآورد هزینه"
+        },
+        {
+          "de": "die Kostenübernahme",
+          "en": "cost coverage",
+          "tr": "masrafların karşılanması",
+          "sq": "mbulim i kostove",
+          "uk": "покриття витрат",
+          "ar": "تحمّل التكاليف",
+          "fa": "پوشش هزینه"
+        },
+        {
+          "de": "das Arbeitsgerät",
+          "en": "device used for work",
+          "tr": "iş için kullanılan cihaz",
+          "sq": "pajisje pune",
+          "uk": "робочий пристрій",
+          "ar": "جهاز للعمل",
+          "fa": "وسیله کار"
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Was nach dem Missgeschick geschieht",
+      "absaetze": [
+        "Bei einem Besuch bei Tobias stieß Nadia versehentlich ein Wasserglas um. Der Inhalt lief über den Laptop ihres Freundes, der anschließend nicht mehr funktionierte. Nadia hatte den Schaden nicht absichtlich verursacht. Sie entschuldigte sich und meldete den Vorfall noch am selben Tag ihrer bereits bestehenden privaten Haftpflichtversicherung. Tobias fotografierte das Gerät und notierte, was unmittelbar nach dem Unfall passiert war.",
+        "Die Versicherung sollte zunächst prüfen, ob Nadia für den Schaden haftete und ob ihr Vertrag den Fall abdeckte. Zur Aufgabe einer Haftpflichtversicherung gehört nicht nur die *Regulierung* berechtigter Ansprüche, sondern auch die Abwehr unberechtigter Forderungen. Nadia konnte deshalb nicht davon ausgehen, dass ohne weitere Prüfung einfach ein neuer Laptop bezahlt würde. Der konkrete *Versicherungsschutz* hing von den vereinbarten Bedingungen ab.",
+        "In der *Schadenmeldung* beschrieb sie die Bewegung zum Handy und das umgestoßene Glas. Sie ergänzte Tobias' Kontaktdaten und die angeforderten Fotos. Auf Nachfrage reichte sie einen Kostenvoranschlag für die Reparatur weiter. Eine feste Zahlung versprach sie ihrem Freund vor Abschluss der Prüfung nicht. Beide bewahrten die Unterlagen auf, damit sie den bisherigen Schriftwechsel später nachvollziehen konnten.",
+        "Schließlich bestätigte der Versicherer in diesem Fall die Übernahme der Reparaturkosten. Tobias ließ das Gerät instand setzen und schickte die Rechnung nach dem vereinbarten Verfahren. Nadia speicherte die *Bestätigung* zusammen mit der Schadennummer. Als sie ihren Freund erneut besuchte, stand dessen Laptop wieder auf dem Tisch. Ihr Glas stellte sie diesmal auf eine freie Fläche daneben. Für die spätere *Dokumentation* blieb der Vorgang in ihrem digitalen Ordner erhalten."
+      ],
+      "fragen": [
+        {
+          "q": "Welche beiden Fragen soll die Versicherung im Fall Nadia zuerst klären?",
+          "o": [
+            "Ob Nadia haftet und ob ihr Vertrag den Fall abdeckt.",
+            "Ob Tobias neu kaufen will und ob Nadia die Marke kennt.",
+            "Ob die Werkstatt geöffnet ist und ob Tobias dort schon Kunde ist."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum kann Nadia nicht einfach mit der Bezahlung eines neuen Laptops rechnen?",
+          "o": [
+            "Die Versicherung bezahlt neue Geräte grundsätzlich erst nach einem Wechsel des Vertrags.",
+            "Die Versicherung prüft Anspruch und Vertragsbedingungen, bevor sie den Fall reguliert.",
+            "Die Versicherung überlässt die Entscheidung über jedes neue Gerät allein dem Geschädigten."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wozu bewahren Nadia und Tobias die Unterlagen während der Prüfung auf?",
+          "o": [
+            "Damit sie jede weitere Anfrage durch den bloßen Hinweis auf ihren Ordner ersetzen können.",
+            "Damit sie die bestätigten Reparaturkosten später selbst ohne Rückfrage erhöhen können.",
+            "Damit sie den bisherigen Schriftwechsel später nachvollziehen können."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Regulierung",
+          "en": "settlement of an insurance claim",
+          "tr": "sigorta hasarının karşılanması",
+          "sq": "shlyerje e kërkesës për dëmshpërblim",
+          "uk": "врегулювання страхового випадку",
+          "ar": "تسوية مطالبة تأمينية",
+          "fa": "رسیدگی و پرداخت خسارت بیمه"
+        },
+        {
+          "de": "der Versicherungsschutz",
+          "en": "insurance cover",
+          "tr": "sigorta güvencesi",
+          "sq": "mbulim sigurimi",
+          "uk": "страхове покриття",
+          "ar": "تغطية تأمينية",
+          "fa": "پوشش بیمه"
+        },
+        {
+          "de": "die Schadenmeldung",
+          "en": "reporting damage to an insurer",
+          "tr": "sigortaya hasar bildirimi",
+          "sq": "njoftim i dëmit te siguruesi",
+          "uk": "повідомлення про страховий випадок",
+          "ar": "إبلاغ شركة التأمين بالضرر",
+          "fa": "اعلام خسارت به بیمه"
+        },
+        {
+          "de": "die Bestätigung",
+          "en": "confirmation",
+          "tr": "onay, teyit",
+          "sq": "konfirmim, vërtetim",
+          "uk": "підтвердження",
+          "ar": "تأكيد",
+          "fa": "تأییدیه"
+        },
+        {
+          "de": "die Dokumentation",
+          "en": "documentation",
+          "tr": "belgeleme",
+          "sq": "dokumentim",
+          "uk": "документування",
+          "ar": "توثيق",
+          "fa": "مستندسازی"
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Zwischen Entschuldigung und Kostenübernahme",
+      "absaetze": [
+        "Nadia wollte bei Tobias lediglich ihr Handy vom Tisch nehmen. Dabei stieß sie ein Glas um, dessen Wasser über den Laptop ihres Freundes lief. Das Gerät reagierte anschließend nicht mehr. Sie entschuldigte sich sofort und schlug vor, den Ablauf gemeinsam festzuhalten. Ihre private Haftpflichtversicherung bestand bereits vor dem Besuch; den Schaden meldete sie noch am selben Tag. Tobias machte Fotos und beschrieb, welche Funktionen seit dem Vorfall ausgefallen waren.",
+        "Eine Entschuldigung beantwortete jedoch noch nicht jede Frage zur *Haftung* und zur Höhe des Ersatzes. Der Versicherer müsse zunächst den Sachverhalt und den vertraglichen Schutz prüfen, wurde Nadia mitgeteilt. Die Haftpflichtversicherung übernimmt im vereinbarten Rahmen berechtigte Ansprüche und wehrt unbegründete ab. Die Prüfung gehörte damit zum Verfahren, nicht bloß die spätere Zahlung. Nadia ging auch nicht davon aus, dass ein beschädigtes gebrauchtes Gerät automatisch durch ein beliebiges neues Modell ersetzt würde.",
+        "Sie schilderte den *Schadenshergang* möglichst genau und trennte eigene Beobachtungen von Vermutungen. Ob ein bestimmtes Bauteil beschädigt war, konnte sie nicht selbst beurteilen. Auf Anforderung leitete sie den Kostenvoranschlag einer Werkstatt weiter. Hätte sie Tobias vorher einen festen Betrag zugesagt, hätte diese Zusage die *Deckungsprüfung* nicht ersetzt. Beide warteten deshalb auf die Rückmeldung, ohne den Vorfall anders darzustellen, als er sich tatsächlich ereignet hatte. Die Fotos, Nachrichten und Unterlagen blieben in einem gemeinsamen Vorgangsordner erreichbar.",
+        "Der Versicherer bestätigte schließlich für diesen Fall die Reparaturkosten. Tobias ließ den Laptop instand setzen und reichte die Rechnung nach dem besprochenen Verfahren ein. Nadia speicherte die abschließende Nachricht unter der *Schadennummer*. Als sie Tobias das nächste Mal besuchte, funktionierte das Gerät wieder. Ihr Glas stellte sie diesmal auf einen separaten Beistelltisch. Die *Korrespondenz* zur Reparatur bewahrte sie weiterhin auf, damit sie bei einer späteren Frage zum bereits abgeschlossenen Vorgang nicht erneut sämtliche E-Mails durchsuchen müsste."
+      ],
+      "fragen": [
+        {
+          "q": "Warum trennt Nadia bei der Schilderung eigene Beobachtungen von Vermutungen?",
+          "o": [
+            "Sie kann das beschädigte Bauteil bestimmen, aber den beobachteten Ablauf nicht angeben.",
+            "Sie kann den Ablauf beschreiben, aber nicht selbst ein bestimmtes beschädigtes Bauteil bestimmen.",
+            "Sie kann durch Vermutungen eine technische Prüfung ersetzen und so die Reparatur verbindlich festlegen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was hätte eine vorherige feste Zahlungszusage Nadias an Tobias nicht bewirkt?",
+          "o": [
+            "Sie hätte die Schadenschilderung durch Fotos und Beobachtungen nicht mehr erlaubt.",
+            "Sie hätte die bereits bestehende Haftpflichtversicherung automatisch beendet.",
+            "Sie hätte die Prüfung des vertraglichen Versicherungsschutzes nicht ersetzt."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum bewahrt Nadia die Korrespondenz auch nach Abschluss der Reparatur auf?",
+          "o": [
+            "Bei späteren Fragen kann sie auf den Vorgang zugreifen, ohne alle E-Mails erneut durchsuchen zu müssen.",
+            "Bei späteren Schäden kann sie dieselbe Reparaturbestätigung ohne neue Meldung erneut verwenden.",
+            "Bei späteren Fragen kann sie damit jede technische Vermutung als bereits bestätigte Tatsache behandeln."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Haftung",
+          "en": "legal responsibility for damage",
+          "tr": "zarardan hukuki sorumluluk",
+          "sq": "përgjegjësi ligjore për dëmin",
+          "uk": "юридична відповідальність за шкоду",
+          "ar": "مسؤولية قانونية عن الضرر",
+          "fa": "مسئولیت قانونی خسارت"
+        },
+        {
+          "de": "der Schadenshergang",
+          "en": "account of how the damage happened",
+          "tr": "hasarın oluşma şekli",
+          "sq": "mënyra si ndodhi dëmi",
+          "uk": "обставини виникнення шкоди",
+          "ar": "كيفية وقوع الضرر",
+          "fa": "شرح چگونگی وقوع خسارت"
+        },
+        {
+          "de": "die Deckungsprüfung",
+          "en": "check of insurance coverage",
+          "tr": "sigorta kapsamı incelemesi",
+          "sq": "verifikim i mbulimit nga sigurimi",
+          "uk": "перевірка страхового покриття",
+          "ar": "التحقق من التغطية التأمينية",
+          "fa": "بررسی شمول پوشش بیمه"
+        },
+        {
+          "de": "die Schadennummer",
+          "en": "insurance claim reference number",
+          "tr": "hasar dosya numarası",
+          "sq": "numër i dosjes së dëmit",
+          "uk": "номер страхової справи",
+          "ar": "رقم ملف المطالبة",
+          "fa": "شماره پرونده خسارت"
+        },
+        {
+          "de": "die Korrespondenz",
+          "en": "correspondence",
+          "tr": "yazışma",
+          "sq": "korrespondencë",
+          "uk": "листування",
+          "ar": "مراسلات",
+          "fa": "مکاتبه"
+        }
+      ]
+    }
+  }
+}

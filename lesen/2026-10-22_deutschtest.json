@@ -1,0 +1,433 @@
+{
+  "id": "deutschtest",
+  "kurz": "Deutsch-Test",
+  "untertitel": "Was man für das Gesamtergebnis B1 braucht",
+  "datum": "2026-10-22",
+  "bereich": "Ämter und Papiere",
+  "texte": {
+    "A1": {
+      "titel": "Die Prüfung am Ende vom Kurs",
+      "absaetze": [
+        "Viele Menschen lernen in Deutschland Deutsch. Sie besuchen einen Kurs. Am Ende machen sie eine *Prüfung*. Die Prüfung heißt „Deutsch-Test für Zuwanderer“.",
+        "Die Prüfung hat drei *Teile*: Sprechen, Hören/Lesen und Schreiben. Viele Menschen möchten das *Ergebnis* B1 bekommen.",
+        "Im Oktober 2026 plant man neue *Regeln* für November. Für B1 braucht man drei Dinge. Erstens: Man spricht gut. Das Sprechen ist B1. Zweitens: Noch ein Teil ist B1. Drittens: Der letzte Teil ist A2 oder besser.",
+        "Ein Beispiel: Eine Frau spricht gut und versteht viel. Aber sie schreibt nichts. Das Blatt ist *leer*. Nach dem Plan bekommt sie dann kein B1. Man übt also alles: sprechen, hören, lesen und schreiben."
+      ],
+      "woerter": [
+        {
+          "de": "die Prüfung",
+          "en": "exam, test",
+          "tr": "sınav",
+          "sq": "provimi",
+          "uk": "іспит",
+          "ar": "الامتحان",
+          "fa": "امتحان، آزمون"
+        },
+        {
+          "de": "der Teil",
+          "en": "part",
+          "tr": "bölüm",
+          "sq": "pjesa",
+          "uk": "частина",
+          "ar": "الجزء",
+          "fa": "بخش"
+        },
+        {
+          "de": "das Ergebnis",
+          "en": "result",
+          "tr": "sonuç",
+          "sq": "rezultati",
+          "uk": "результат",
+          "ar": "النتيجة",
+          "fa": "نتیجه"
+        },
+        {
+          "de": "die Regel",
+          "en": "rule",
+          "tr": "kural",
+          "sq": "rregulli",
+          "uk": "правило",
+          "ar": "القاعدة",
+          "fa": "قاعده، مقررات"
+        },
+        {
+          "de": "leer",
+          "en": "empty, blank",
+          "tr": "boş",
+          "sq": "bosh",
+          "uk": "порожній",
+          "ar": "فارغ",
+          "fa": "خالی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie viele Teile hat die Prüfung im Text?",
+          "o": [
+            "Zwei",
+            "Drei",
+            "Fünf"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was braucht man beim Sprechen für das Ergebnis B1?",
+          "o": [
+            "B1",
+            "A1",
+            "Nichts"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Die Frau schreibt nichts. Was passiert?",
+          "o": [
+            "Sie bekommt B1.",
+            "Sie macht den Kurs noch einmal.",
+            "Sie bekommt kein B1."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Neue Regeln für das Ergebnis B1",
+      "absaetze": [
+        "Der „Deutsch-Test für Zuwanderer“ ist eine wichtige Prüfung. Man macht sie am Ende von einem Integrationskurs. *Zuwanderer* sind Menschen, die aus einem anderen Land nach Deutschland gekommen sind. Der Test prüft Hören, Lesen, Schreiben und Sprechen.",
+        "Im Oktober 2026 wurde bekannt, dass ab dem 1. November neue Regeln gelten sollen. Sie sagen genau, wann jemand das Ergebnis B1 bekommt. Es gibt drei *Bereiche*: Sprechen, Hören/Lesen und Schreiben. Beim Sprechen muss man B1 *erreichen*. Auch in einem von den zwei anderen Bereichen braucht man B1. Im letzten Bereich braucht man *mindestens* A2. Wenn jemand beim Schreiben nichts schreibt, reicht das also nicht.",
+        "Warum gibt es die neuen Regeln? Es gab Berichte, dass einige Leute bei der Prüfung *betrogen* haben. Sie hatten die Aufgaben und Lösungen schon vorher. Das soll es nicht mehr geben. Für alle ist wichtig, dass sie jeden Teil üben."
+      ],
+      "woerter": [
+        {
+          "de": "der Zuwanderer",
+          "en": "immigrant",
+          "tr": "göçmen",
+          "sq": "imigranti, i ardhuri",
+          "uk": "іммігрант, переселенець",
+          "ar": "المهاجر الوافد",
+          "fa": "مهاجر"
+        },
+        {
+          "de": "der Bereich",
+          "en": "area, section",
+          "tr": "alan, bölüm",
+          "sq": "fusha",
+          "uk": "розділ, сфера",
+          "ar": "المجال، القسم",
+          "fa": "بخش، حوزه"
+        },
+        {
+          "de": "erreichen",
+          "en": "to reach, to achieve",
+          "tr": "ulaşmak, elde etmek",
+          "sq": "arrij",
+          "uk": "досягати",
+          "ar": "يبلغ، يحقّق",
+          "fa": "رسیدن به، به دست آوردن"
+        },
+        {
+          "de": "mindestens",
+          "en": "at least",
+          "tr": "en az",
+          "sq": "të paktën",
+          "uk": "щонайменше",
+          "ar": "على الأقل",
+          "fa": "دست‌کم"
+        },
+        {
+          "de": "betrügen (hat betrogen)",
+          "en": "to cheat",
+          "tr": "hile yapmak, kopya çekmek",
+          "sq": "mashtroj",
+          "uk": "шахраювати, обманювати",
+          "ar": "يغشّ",
+          "fa": "تقلب کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann macht man den Deutsch-Test für Zuwanderer?",
+          "o": [
+            "Am Anfang von einem Integrationskurs",
+            "Jedes Jahr im Oktober",
+            "Am Ende von einem Integrationskurs"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was braucht man im letzten Bereich?",
+          "o": [
+            "Mindestens A2",
+            "Mindestens B1",
+            "Nichts"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum gibt es die neuen Regeln?",
+          "o": [
+            "Weil die Prüfung zu leicht war",
+            "Weil es Berichte über Betrug gab",
+            "Weil der Kurs kürzer wird"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Wann bekommt man das Gesamtergebnis B1?",
+      "absaetze": [
+        "Der Deutsch-Test für Zuwanderer, kurz DTZ, steht am Ende der Integrationskurse und prüft die vier Fertigkeiten Hören, Lesen, Schreiben und Sprechen. Im Oktober 2026 wurde bestätigt, dass für diesen Test ab dem 1. November 2026 neue Regeln vorgesehen sind. Sie legen genauer fest, unter welchen Bedingungen jemand das *Gesamtergebnis* B1 erhält.",
+        "Die neue *Vorschrift* unterscheidet drei Bereiche: Sprechen, Hören/Lesen und Schreiben. Wer insgesamt B1 erreichen möchte, braucht im Sprechen auf jeden Fall B1. Außerdem muss mindestens einer der beiden anderen Bereiche das Niveau B1 haben, und im dritten Bereich ist mindestens A2 nötig. Wer also beim Sprechen und bei Hören/Lesen B1 schafft, braucht zusätzlich mindestens A2 im Schreiben. Ein leerer Schreibteil *genügt* dafür nicht.",
+        "Mit der Änderung soll Betrug verhindert werden. Es gab nämlich Berichte, nach denen Aufgaben und Lösungen *unerlaubt* weitergegeben oder gekauft worden waren. Das bedeutet aber nicht, dass alle Teilnehmenden betrogen haben.",
+        "Für die Vorbereitung heißt das vor allem, dass man keine Fertigkeit auslassen sollte: einen Text verstehen, verständlich sprechen und eine kurze Nachricht *verfassen*. Eine gute Übung ist zum Beispiel eine Nachricht über einen verschobenen Termin, in der steht, was sich geändert hat und welche Antwort man erwartet."
+      ],
+      "woerter": [
+        {
+          "de": "das Gesamtergebnis",
+          "en": "overall result",
+          "tr": "genel sonuç",
+          "sq": "rezultati i përgjithshëm",
+          "uk": "загальний результат",
+          "ar": "النتيجة الإجمالية",
+          "fa": "نتیجه‌ی کلی"
+        },
+        {
+          "de": "die Vorschrift",
+          "en": "regulation, rule",
+          "tr": "yönetmelik, kural",
+          "sq": "rregullorja, dispozita",
+          "uk": "припис, правило",
+          "ar": "اللائحة، النص التنظيمي",
+          "fa": "مقررات، آیین‌نامه"
+        },
+        {
+          "de": "genügen",
+          "en": "to be enough, to suffice",
+          "tr": "yetmek, yeterli olmak",
+          "sq": "mjafton",
+          "uk": "бути достатнім",
+          "ar": "يكفي",
+          "fa": "کافی بودن"
+        },
+        {
+          "de": "unerlaubt",
+          "en": "without permission, illicitly",
+          "tr": "izinsiz",
+          "sq": "pa leje",
+          "uk": "недозволено, без дозволу",
+          "ar": "دون إذن، بشكل غير مشروع",
+          "fa": "بدون اجازه، غیرمجاز"
+        },
+        {
+          "de": "verfassen",
+          "en": "to write, to compose",
+          "tr": "yazmak, kaleme almak",
+          "sq": "hartoj, shkruaj",
+          "uk": "складати, писати",
+          "ar": "يكتب، يحرّر",
+          "fa": "نوشتن، نگاشتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was legen die neuen Regeln genauer fest?",
+          "o": [
+            "Unter welchen Bedingungen jemand das Gesamtergebnis B1 erhält",
+            "Wie lange ein Integrationskurs dauert",
+            "Wie viel die Prüfung kostet"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Jemand schafft B1 im Sprechen und bei Hören/Lesen. Was braucht er zusätzlich?",
+          "o": [
+            "B1 im Schreiben",
+            "Nichts mehr",
+            "Mindestens A2 im Schreiben"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was sagt der Text über die Teilnehmenden?",
+          "o": [
+            "Alle haben betrogen.",
+            "Die Berichte bedeuten nicht, dass alle betrogen haben.",
+            "Niemand hat je betrogen."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Kein B1 mit leerem Schreibteil",
+      "absaetze": [
+        "Beim Deutsch-Test für Zuwanderer (DTZ), mit dem die Integrationskurse abgeschlossen werden, ist zum 1. November 2026 eine Neuregelung vorgesehen; der Termin wurde im Oktober bestätigt. Durch eine Änderung der zugrunde liegenden *Verordnung* wird präziser bestimmt, unter welchen Voraussetzungen das Gesamtergebnis B1 bescheinigt wird. Geprüft werden wie bisher die vier Fertigkeiten Hören, Lesen, Schreiben und Sprechen.",
+        "Maßgeblich sind künftig drei Bereiche: Sprechen, Hören/Lesen und Schreiben. Unverzichtbar ist das Niveau B1 im Sprechen. Hinzukommen muss B1 in mindestens einem der beiden übrigen Bereiche, während im verbleibenden Bereich wenigstens A2 nachgewiesen werden muss. Wer etwa im Sprechen und im Hören/Lesen B1 erzielt, benötigt folglich zusätzlich A2 im Schreiben. Ein leer abgegebener Schreibteil lässt sich durch gute Leistungen in den anderen Teilen nicht *ausgleichen*.",
+        "Begründet wird die Änderung mit dem Ziel, Betrug zu *unterbinden*. Anlass waren Berichte, denen zufolge Aufgaben und Lösungen unerlaubt weitergegeben oder gekauft worden waren. Ein *Pauschalurteil* über sämtliche Teilnehmenden ist damit nicht verbunden; *verbindlich* soll die geänderte Verordnung gleichwohl für alle betroffenen Prüfungen sein.",
+        "Für Lernende ergibt sich daraus eine einfache Konsequenz: Keine Fertigkeit darf bei der Vorbereitung vernachlässigt werden. Gerade in Lerngruppen, in denen die Mehrheit gern spricht, beim Schreiben aber unsicher ist, helfen alltagsnahe Aufgaben, etwa eine Nachricht über einen verschobenen Termin. Wer ist zuständig, was hat sich geändert, welche Antwort wird erwartet? Solche Fragen verbinden Prüfungsvorbereitung und Alltag. Organisatorische Einzelheiten sollten bei der jeweiligen Prüfungsstelle erfragt werden."
+      ],
+      "woerter": [
+        {
+          "de": "die Verordnung",
+          "en": "regulation, ordinance",
+          "tr": "yönetmelik",
+          "sq": "urdhëresa, rregullorja",
+          "uk": "постанова, розпорядження",
+          "ar": "اللائحة التنظيمية",
+          "fa": "آیین‌نامه"
+        },
+        {
+          "de": "ausgleichen",
+          "en": "to compensate for, to make up for",
+          "tr": "telafi etmek, dengelemek",
+          "sq": "kompensoj, balancoj",
+          "uk": "компенсувати, зрівноважити",
+          "ar": "يعوّض",
+          "fa": "جبران کردن"
+        },
+        {
+          "de": "unterbinden",
+          "en": "to prevent, to put a stop to",
+          "tr": "engellemek, önüne geçmek",
+          "sq": "ndaloj, pengoj",
+          "uk": "припиняти, не допускати",
+          "ar": "يمنع، يضع حدًّا لـ",
+          "fa": "جلوگیری کردن، متوقف کردن"
+        },
+        {
+          "de": "das Pauschalurteil",
+          "en": "sweeping judgement, blanket judgement",
+          "tr": "toptan yargı, genelleme",
+          "sq": "gjykimi përgjithësues",
+          "uk": "огульне судження, узагальнення",
+          "ar": "الحكم التعميمي",
+          "fa": "حکم کلی، قضاوت یک‌کاسه"
+        },
+        {
+          "de": "verbindlich",
+          "en": "binding, mandatory",
+          "tr": "bağlayıcı",
+          "sq": "i detyrueshëm",
+          "uk": "обов'язковий",
+          "ar": "مُلزِم",
+          "fa": "الزام‌آور"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was wird durch die Änderung der Verordnung präziser bestimmt?",
+          "o": [
+            "Welche Aufgaben im Schreibteil gestellt werden",
+            "Die Voraussetzungen für das Gesamtergebnis B1",
+            "Die Dauer der Integrationskurse"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was gilt für einen leer abgegebenen Schreibteil?",
+          "o": [
+            "Er kann durch gute Leistungen in anderen Teilen ausgeglichen werden.",
+            "Er wird als A2 gewertet.",
+            "Er lässt sich nicht durch andere Leistungen ausgleichen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was empfiehlt der Text für Lerngruppen, die beim Schreiben unsicher sind?",
+          "o": [
+            "Alltagsnahe Aufgaben wie eine Nachricht über einen verschobenen Termin",
+            "Nur noch das Sprechen zu üben",
+            "Die Prüfung zu verschieben"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Drei Bedingungen für ein Gesamtergebnis",
+      "absaetze": [
+        "Beim Deutsch-Test für Zuwanderer, mit dem die Integrationskurse enden, werden Hören, Lesen, Schreiben und Sprechen geprüft. Wie sich aus den Leistungen in den einzelnen Prüfungsteilen ein Gesamtergebnis ergibt, ist in einer Verordnung geregelt – und eben diese sollte, wie im Oktober 2026 bestätigt wurde, zum 1. November geändert werden. Im Kern geht es um die Frage, wann jemandem insgesamt das Niveau B1 bescheinigt werden darf.",
+        "Der Neufassung zufolge werde das Gesamtergebnis B1 nur unter drei Bedingungen *zuerkannt*. Im Sprechen müsse B1 erreicht sein; darüber hinaus sei B1 in mindestens einem der beiden anderen Bereiche, Hören/Lesen oder Schreiben, nachzuweisen; und im verbleibenden Bereich dürfe das Niveau A2 nicht *unterschritten* werden. Wer also mündlich überzeugt und Texte mühelos versteht, käme dennoch nicht ans Ziel, wenn er den Schreibteil leer abgäbe.",
+        "Als Begründung wurde angeführt, die Änderung solle Betrug unterbinden. Zuvor war berichtet worden, Aufgaben und Lösungen seien unerlaubt weitergereicht oder gegen Geld erworben worden. Daraus einen *Generalverdacht* gegen alle Prüflinge abzuleiten, wäre allerdings verfehlt. Die geänderte Verordnung solle für die betroffenen Prüfungen verbindlich sein.",
+        "Für die Vorbereitung folgt daraus, dass keine Fertigkeit *ausgeklammert* werden sollte: Texte verstehen, eine kurze Nachricht verfassen, verständlich sprechen – alles zählt. In mancher Lerngruppe spricht die Mehrheit gern und ist beim Schreiben trotzdem unsicher. *Abhilfe* schaffen Aufgaben, die dem Alltag entnommen sind – etwa eine Nachricht über einen verschobenen Termin, aus der hervorgeht, wer zuständig ist, was sich geändert hat und welche Antwort erwartet wird. Auf diese Weise ließe sich das Üben für die Prüfung mit dem verbinden, was man im Alltag ohnehin braucht. Da die Angaben den Stand von Oktober 2026 wiedergeben, empfiehlt es sich, organisatorische Einzelheiten von der zuständigen Prüfungsstelle bestätigen zu lassen."
+      ],
+      "woerter": [
+        {
+          "de": "zuerkennen (zuerkannt)",
+          "en": "to award, to grant",
+          "tr": "tanımak, vermek (resmen)",
+          "sq": "i njoh, i jap (zyrtarisht)",
+          "uk": "присуджувати, визнавати за кимось",
+          "ar": "يمنح، يُقرّ لـ",
+          "fa": "اعطا کردن، به رسمیت شناختن"
+        },
+        {
+          "de": "unterschreiten (unterschritten)",
+          "en": "to fall below",
+          "tr": "altına düşmek",
+          "sq": "bie nën (një kufi)",
+          "uk": "опускатися нижче (рівня)",
+          "ar": "ينزل دون (حدّ معيّن)",
+          "fa": "پایین‌تر رفتن از (حد)"
+        },
+        {
+          "de": "der Generalverdacht",
+          "en": "blanket suspicion",
+          "tr": "toptan şüphe, herkesi zan altında bırakma",
+          "sq": "dyshimi i përgjithshëm",
+          "uk": "загальна підозра (щодо всіх)",
+          "ar": "الاشتباه العام",
+          "fa": "سوءظن عمومی"
+        },
+        {
+          "de": "ausklammern (ausgeklammert)",
+          "en": "to leave out, to set aside",
+          "tr": "dışarıda bırakmak, kapsam dışı tutmak",
+          "sq": "lë jashtë, përjashtoj",
+          "uk": "залишати поза увагою, виключати",
+          "ar": "يستثني، يترك جانبًا",
+          "fa": "کنار گذاشتن، نادیده گرفتن"
+        },
+        {
+          "de": "die Abhilfe",
+          "en": "remedy, a way of fixing a problem",
+          "tr": "çare, çözüm",
+          "sq": "zgjidhja, ndreqja",
+          "uk": "зарада, вихід із ситуації",
+          "ar": "العلاج، الحلّ",
+          "fa": "چاره، راه‌حل"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was dürfte laut Neufassung im verbleibenden Bereich nicht geschehen?",
+          "o": [
+            "Das Niveau B1 dürfte nicht überschritten werden.",
+            "Das Niveau A2 dürfte nicht unterschritten werden.",
+            "Der Bereich dürfte nicht geprüft werden."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was wäre laut Text verfehlt?",
+          "o": [
+            "Einen Generalverdacht gegen alle Prüflinge abzuleiten",
+            "Das Schreiben zu üben",
+            "Sich an die Prüfungsstelle zu wenden"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum empfiehlt der Text, Einzelheiten von der Prüfungsstelle bestätigen zu lassen?",
+          "o": [
+            "Weil die Prüfungsstelle die Verordnung geschrieben hat",
+            "Weil dort die Lösungen ausgegeben werden",
+            "Weil die Angaben den Stand von Oktober 2026 wiedergeben"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

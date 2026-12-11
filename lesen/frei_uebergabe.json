@@ -1,0 +1,432 @@
+{
+  "id": "uebergabe",
+  "kurz": "Wohnungsübergabe",
+  "untertitel": "Luan entdeckt einen Kratzer vor dem Einzug",
+  "bereich": "Wohnen",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Die Schlüssel für Luan",
+      "absaetze": [
+        "Luan zieht in eine Wohnung in Dortmund. Am Freitag trifft er die Vermieterin vor der *Tür*. Sie gehen zusammen durch die Zimmer. Luan sieht einen langen *Kratzer* im Boden. Er zeigt ihn der Vermieterin. Sie schreibt die Stelle auf ein Blatt. Luan macht ein Foto.",
+        "Dann schauen beide die Fenster an. Alles lässt sich öffnen. Im Keller lesen sie die Zahlen auf den *Zählern*. Die Vermieterin schreibt sie ebenfalls auf. Luan liest das Blatt genau. Der Kratzer steht jetzt darauf.",
+        "Zum Schluss bekommt er drei *Schlüssel*. Beide unterschreiben das Blatt. Luan bekommt eine *Kopie*. Er legt sie zu seinem Mietvertrag. Danach kann er die ersten Kartons in die Wohnung tragen."
+      ],
+      "woerter": [
+        {
+          "de": "die Tür",
+          "en": "door",
+          "tr": "kapı",
+          "sq": "dera",
+          "uk": "двері",
+          "ar": "الباب",
+          "fa": "در"
+        },
+        {
+          "de": "der Kratzer",
+          "en": "scratch",
+          "tr": "çizik",
+          "sq": "gërvishtja",
+          "uk": "подряпина",
+          "ar": "الخدش",
+          "fa": "خراش"
+        },
+        {
+          "de": "der Zähler",
+          "en": "meter",
+          "tr": "sayaç",
+          "sq": "matësi",
+          "uk": "лічильник",
+          "ar": "العداد",
+          "fa": "کنتور"
+        },
+        {
+          "de": "der Schlüssel",
+          "en": "key",
+          "tr": "anahtar",
+          "sq": "çelësi",
+          "uk": "ключ",
+          "ar": "المفتاح",
+          "fa": "کلید"
+        },
+        {
+          "de": "die Kopie",
+          "en": "copy",
+          "tr": "kopya",
+          "sq": "kopja",
+          "uk": "копія",
+          "ar": "النسخة",
+          "fa": "نسخه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was entdeckt Luan im Boden?",
+          "o": [
+            "Ein Loch mit Wasser",
+            "Einen langen Kratzer",
+            "Einen verlorenen Schlüssel"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was notieren beide im Keller?",
+          "o": [
+            "Die Namen aller Nachbarn",
+            "Die Farbe der Fahrräder",
+            "Die Zählerstände"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was bekommt Luan außer den Schlüsseln?",
+          "o": [
+            "Eine Kopie des Blattes",
+            "Einen neuen Tisch",
+            "Eine Monatsmiete zurück"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Der Kratzer kommt ins Protokoll",
+      "absaetze": [
+        "Am Freitag bekam Luan seine neue Wohnung in Dortmund. Für die *Übergabe* traf er sich mit der Vermieterin. Bevor er die Kartons brachte, gingen beide durch alle Zimmer. Im Wohnzimmer lag ein langer Kratzer im Boden. Luan wollte die Stelle *festhalten*. Er zeigte sie der Vermieterin und machte ein Foto.",
+        "Die Frau schrieb den Kratzer ins *Protokoll*. Sie prüften auch die Fenster und Türen. Im Keller notierten sie die Zählerstände. Luan verglich die Zahlen mit seinen eigenen Fotos. Er wollte später noch wissen, wie die Werte beim Einzug waren.",
+        "Am Ende zählten sie die Schlüssel. Luan bekam drei Stück. Auch diese Zahl stand auf dem Blatt. Er las alles und setzte dann seine *Unterschrift* darunter. Die Vermieterin unterschrieb ebenfalls. Luan erhielt eine Kopie. Zu Hause wollte er die Bilder und das Protokoll zusammen *aufbewahren*. Erst danach holte er seine ersten Umzugskartons aus dem Auto."
+      ],
+      "woerter": [
+        {
+          "de": "die Übergabe",
+          "en": "handover",
+          "tr": "teslim",
+          "sq": "dorëzimi",
+          "uk": "передача",
+          "ar": "التسليم",
+          "fa": "تحویل"
+        },
+        {
+          "de": "festhalten",
+          "en": "to record",
+          "tr": "kayda geçirmek",
+          "sq": "regjistroj",
+          "uk": "фіксувати",
+          "ar": "يوثّق",
+          "fa": "ثبت کردن"
+        },
+        {
+          "de": "das Protokoll",
+          "en": "written record",
+          "tr": "tutanak",
+          "sq": "procesverbali",
+          "uk": "акт",
+          "ar": "المحضر",
+          "fa": "صورت‌جلسه"
+        },
+        {
+          "de": "die Unterschrift",
+          "en": "signature",
+          "tr": "imza",
+          "sq": "nënshkrimi",
+          "uk": "підпис",
+          "ar": "التوقيع",
+          "fa": "امضا"
+        },
+        {
+          "de": "aufbewahren",
+          "en": "to keep safely",
+          "tr": "saklamak",
+          "sq": "ruaj",
+          "uk": "зберігати",
+          "ar": "يحتفظ بـ",
+          "fa": "نگه‌داری کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann sahen sie sich die Räume an?",
+          "o": [
+            "Erst nach einem Jahr",
+            "Während der ersten Nacht",
+            "Vor dem Hineintragen der Kartons"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Womit verglich Luan die Zählerstände?",
+          "o": [
+            "Mit seinen Fotos",
+            "Mit einer Einkaufsliste",
+            "Mit seinem Ausweis"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wann unterschrieb Luan?",
+          "o": [
+            "Vor dem Betreten der Wohnung",
+            "Nachdem er alles gelesen hatte",
+            "Bevor der Kratzer notiert wurde"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Vor dem ersten Karton",
+      "absaetze": [
+        "Luan freute sich auf seine neue Wohnung in Dortmund. Für die Schlüsselübergabe hatte er einen Termin mit der Vermieterin vereinbart. Er brachte sein Handy und den Mietvertrag mit. Bevor Möbel und Kartons die Räume füllten, wollte er den *Zustand* der Wohnung genau ansehen.",
+        "Gemeinsam gingen sie von Zimmer zu Zimmer. Im Wohnzimmer entdeckte Luan einen langen Kratzer im Boden. Er zeigte ihn der Vermieterin, die ihn im Übergabeprotokoll beschrieb. Luan fotografierte die Stelle zusätzlich. So war festgehalten, dass der *Schaden* schon vor seinem Einzug vorhanden war. Eine ungenaue Bemerkung wie „Gebrauchsspuren“ wäre ihm dafür zu wenig gewesen.",
+        "Sie prüften auch, ob Fenster und Türen funktionierten. Danach notierten sie die *Zählerstände* und das Datum. Luan verglich jeden Wert mit seinem Foto, damit kein Zahlendreher unbemerkt blieb. Die Vermieterin gab ihm drei Schlüssel; Anzahl und Zuordnung wurden ebenfalls aufgeschrieben.",
+        "Zum Schluss las Luan das ganze Protokoll. Die Beschreibung des Kratzers war darin *enthalten*, und die übrigen Angaben stimmten. Beide unterschrieben und behielten eine Ausfertigung. Luan speicherte die Fotos in einem eigenen Ordner. Das Protokoll wollte er später mit den Unterlagen zur Rückgabe vergleichen können. Erst nachdem alles *geklärt* war, holte er die ersten Kartons aus dem Auto."
+      ],
+      "woerter": [
+        {
+          "de": "der Zustand",
+          "en": "condition",
+          "tr": "durum",
+          "sq": "gjendja",
+          "uk": "стан",
+          "ar": "الحالة",
+          "fa": "وضعیت"
+        },
+        {
+          "de": "der Schaden",
+          "en": "damage",
+          "tr": "hasar",
+          "sq": "dëmi",
+          "uk": "пошкодження",
+          "ar": "الضرر",
+          "fa": "آسیب"
+        },
+        {
+          "de": "der Zählerstand",
+          "en": "meter reading",
+          "tr": "sayaç endeksi",
+          "sq": "leximi i matësit",
+          "uk": "показник лічильника",
+          "ar": "قراءة العداد",
+          "fa": "عدد کنتور"
+        },
+        {
+          "de": "enthalten",
+          "en": "included",
+          "tr": "içerilmiş",
+          "sq": "i përfshirë",
+          "uk": "включений",
+          "ar": "مُدرج",
+          "fa": "درج‌شده"
+        },
+        {
+          "de": "klären",
+          "en": "to clarify",
+          "tr": "açıklığa kavuşturmak",
+          "sq": "sqaroj",
+          "uk": "з'ясовувати",
+          "ar": "يوضّح",
+          "fa": "روشن کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum wollte Luan vor dem Einräumen prüfen?",
+          "o": [
+            "Die Räume waren noch gut zu überblicken.",
+            "Die Schlüssel funktionierten nur morgens.",
+            "Die Vermieterin wollte seine Möbel kaufen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum genügte ihm „Gebrauchsspuren“ nicht?",
+          "o": [
+            "Das Wort war zu lang für das Formular.",
+            "Er wollte den Kratzer verschweigen.",
+            "Der konkrete Kratzer sollte genau beschrieben werden."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was wurde zu den Schlüsseln notiert?",
+          "o": [
+            "Der Kaufpreis seines Autos",
+            "Anzahl und Zuordnung",
+            "Nur die Farbe seines Schlüsselrings"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Eine Unterschrift erst nach der Prüfung",
+      "absaetze": [
+        "Als Luan die Schlüssel für seine Dortmunder Wohnung erhalten sollte, standen die Umzugskartons noch im Auto. Er hatte bewusst Zeit für die gemeinsame Besichtigung mit der Vermieterin eingeplant. Ein Übergabeprotokoll sollte den Zustand der Räume, die Zählerstände und die übergebenen Schlüssel *dokumentieren*. Luan wollte die Angaben nicht erst zwischen aufgebauten Möbeln überprüfen.",
+        "Im Wohnzimmer bemerkte er einen deutlichen Kratzer im Boden. Die Vermieterin nahm die Stelle in das Protokoll auf. Luan bat um eine genaue Beschreibung mit Angabe des Raums und machte ergänzende Fotos. Es ging ihm darum, den bereits vorhandenen *Mangel* festzuhalten. Aus dem bloßen Eintrag sollte keine von ihm übernommene Reparaturpflicht werden. Deshalb las er auch die Formulierungen neben den einzelnen Feststellungen sorgfältig.",
+        "Anschließend prüften beide Fenster und Türen und gingen zu den Zählern. Nummern, Stände und Datum wurden notiert. Luan verglich die Ziffern mit seinen Aufnahmen. Einen zunächst falsch geschriebenen Wert ließ er *berichtigen*, bevor das Dokument unterschrieben wurde. Auch die drei erhaltenen Schlüssel mussten eindeutig den jeweiligen Zugängen zugeordnet sein.",
+        "Zum Schluss las Luan das vollständige Protokoll noch einmal. Die Beschreibung des Kratzers entsprach nun dem gemeinsam festgestellten Zustand. Beide unterschrieben und erhielten eine *Ausfertigung*. Luan speicherte die Fotos zusammen mit den Unterlagen, damit sie später wiederzufinden wären. Erst dann trug er den ersten Karton hinauf. Der Kratzer war weiterhin sichtbar, aber sein Vorhandensein beim Einzug war nun *nachvollziehbar* festgehalten. Das Original legte er noch am selben Abend zum Mietvertrag."
+      ],
+      "woerter": [
+        {
+          "de": "dokumentieren",
+          "en": "to document",
+          "tr": "belgelemek",
+          "sq": "dokumentoj",
+          "uk": "документувати",
+          "ar": "يوثّق",
+          "fa": "مستند کردن"
+        },
+        {
+          "de": "der Mangel",
+          "en": "defect",
+          "tr": "kusur",
+          "sq": "mangësia",
+          "uk": "недолік",
+          "ar": "العيب",
+          "fa": "نقص"
+        },
+        {
+          "de": "berichtigen",
+          "en": "to correct",
+          "tr": "düzeltmek",
+          "sq": "korrigjoj",
+          "uk": "виправляти",
+          "ar": "يصحّح",
+          "fa": "اصلاح کردن"
+        },
+        {
+          "de": "die Ausfertigung",
+          "en": "copy of a document",
+          "tr": "belge nüshası",
+          "sq": "kopja e dokumentit",
+          "uk": "примірник",
+          "ar": "النسخة الرسمية",
+          "fa": "نسخه سند"
+        },
+        {
+          "de": "nachvollziehbar",
+          "en": "traceable, verifiable",
+          "tr": "anlaşılır, izlenebilir",
+          "sq": "i verifikueshëm",
+          "uk": "такий, що можна перевірити",
+          "ar": "قابل للتحقق",
+          "fa": "قابل پیگیری"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was sollte der Eintrag zum Kratzer festhalten?",
+          "o": [
+            "Dass Luan ihn später verursacht hatte",
+            "Dass der Boden ganz neu war",
+            "Dass er beim Einzug schon vorhanden war"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was ließ Luan vor der Unterschrift berichtigen?",
+          "o": [
+            "Seinen Geburtsort im Ausweis",
+            "Einen falsch geschriebenen Zählerwert",
+            "Den Namen seiner Umzugsfirma"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wo bewahrte er das Original auf?",
+          "o": [
+            "Beim Mietvertrag",
+            "Im Briefkasten",
+            "Im Keller neben dem Zähler"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Was mit der Unterschrift feststeht",
+      "absaetze": [
+        "Luan hätte die Schlüssel am liebsten sofort genommen und die ersten Kartons in seine neue Dortmunder Wohnung getragen. Stattdessen ließ er die Sachen im Auto und ging mit der Vermieterin zunächst durch die leeren Räume. Er wollte den Zustand sehen, bevor Schränke und Teppiche einzelne Stellen verdeckten. Für die gemeinsame *Bestandsaufnahme* hatte er genügend Zeit eingeplant und das Handy für ergänzende Fotos mitgebracht.",
+        "Im Wohnzimmer entdeckte er einen langen Kratzer im Boden. Die Vermieterin schlug vor, Gebrauchsspuren zu vermerken. Luan bat darum, die Stelle genauer zu beschreiben: Raum, Lage und sichtbarer Verlauf sollten aus dem Protokoll hervorgehen. Eine pauschale Formulierung wäre später schwerer *zuzuordnen* gewesen. Zugleich achtete er darauf, dass der Eintrag einen vorhandenen Zustand beschrieb und keine von ihm zugesagte Reparatur enthielt. Er wollte nichts unterschreiben, dessen *Tragweite* er nicht verstanden hatte.",
+        "Bei Fenstern und Türen fanden sie keine weiteren Auffälligkeiten. Im Keller notierten sie Zählernummern, Stände und Datum. Luan verglich die Angaben mit seinen Fotos und bemerkte einen Zahlendreher. Die Vermieterin korrigierte ihn, bevor beide weiterlasen. Anschließend wurden die drei Schlüssel gezählt und den entsprechenden Zugängen zugeordnet. Damit war auch festgehalten, was er tatsächlich erhalten hatte.",
+        "Zum Schluss gingen beide die *Niederschrift* vollständig durch. Wäre eine Formulierung unklar geblieben, hätte Luan sie vor der Unterschrift klären lassen. Nun entsprach die Beschreibung des Kratzers ihrer gemeinsamen Feststellung. Beide unterschrieben und behielten jeweils eine Ausfertigung. Luan legte das Dokument zum Mietvertrag und speicherte die Fotos in einem Ordner mit dem Einzugsdatum. Erst danach holte er den ersten Karton. Als er ihn im Wohnzimmer abstellte, sah er den Kratzer wieder. Er nahm sich vor, später einen Teppich daneben zu legen, die Stelle aber nicht aus seinen Unterlagen verschwinden zu lassen: Bei einer späteren Rückgabe wollte er den damaligen Zustand *belegen* können."
+      ],
+      "woerter": [
+        {
+          "de": "die Bestandsaufnahme",
+          "en": "assessment of the current condition",
+          "tr": "durum tespiti",
+          "sq": "evidentimi i gjendjes",
+          "uk": "фіксація поточного стану",
+          "ar": "حصر الحالة القائمة",
+          "fa": "ثبت وضعیت موجود"
+        },
+        {
+          "de": "zuordnen",
+          "en": "to identify or allocate",
+          "tr": "ilişkilendirmek",
+          "sq": "identifikoj e lidh",
+          "uk": "співвідносити",
+          "ar": "يربط ويحدّد",
+          "fa": "تطبیق دادن"
+        },
+        {
+          "de": "die Tragweite",
+          "en": "implications",
+          "tr": "kapsam ve sonuçlar",
+          "sq": "pasojat dhe rëndësia",
+          "uk": "наслідки та значення",
+          "ar": "الأبعاد والتبعات",
+          "fa": "پیامدها"
+        },
+        {
+          "de": "die Niederschrift",
+          "en": "written record",
+          "tr": "yazılı tutanak",
+          "sq": "procesverbali i shkruar",
+          "uk": "письмовий запис",
+          "ar": "المحضر المكتوب",
+          "fa": "صورت‌جلسه مکتوب"
+        },
+        {
+          "de": "belegen",
+          "en": "to substantiate",
+          "tr": "belgeyle kanıtlamak",
+          "sq": "dëshmoj me dokumente",
+          "uk": "підтверджувати",
+          "ar": "يثبت بالمستندات",
+          "fa": "با مدرک اثبات کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum wollte Luan vor dem Einräumen durch die Räume gehen?",
+          "o": [
+            "Die Wohnung durfte später nicht mehr betreten werden.",
+            "Möbel könnten Stellen verdecken.",
+            "Die Fotos sollten Möbel zeigen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Worauf achtete er bei der Beschreibung des Kratzers?",
+          "o": [
+            "Dass sie keine zugesagte Reparaturpflicht enthielt",
+            "Dass sie keinen Raum nannte",
+            "Dass sie den Zustand als neu bezeichnete"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was bemerkte er beim Vergleich der Zählerangaben?",
+          "o": [
+            "Einen fehlenden Teppich",
+            "Einen zweiten Mietvertrag",
+            "Einen Zahlendreher"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

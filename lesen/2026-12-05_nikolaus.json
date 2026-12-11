@@ -1,0 +1,432 @@
+{
+  "id": "nikolaus",
+  "kurz": "Nikolaus",
+  "untertitel": "Warum Kinder ihre Stiefel vor die Tür stellen",
+  "datum": "2026-12-05",
+  "artikel": "Freizeit",
+  "bereich": "Feste und Bräuche",
+  "texte": {
+    "A1": {
+      "titel": "Der Nikolaus kommt",
+      "absaetze": [
+        "Am 6. Dezember ist Nikolaustag. Am Abend vorher *putzen* die Kinder ihre *Stiefel*. Dann stellen sie die Stiefel vor die Tür. Danach gehen sie ins Bett.",
+        "In der Nacht kommt der Nikolaus. Er ist ein alter Mann mit einem langen, weißen *Bart*. Er trägt eine Bischofsmütze und einen Stab. Er legt *Geschenke* in die Stiefel: Nüsse, Mandarinen und Schokolade.",
+        "Am Morgen stehen die Kinder sehr früh auf. Sie laufen schnell zur Tür und schauen in ihre Stiefel. Sie *freuen* sich sehr. Der Nikolaustag ist kein Feiertag. 2026 fällt er auf einen Sonntag und auf den zweiten Advent. Viele Familien bleiben zu Hause."
+      ],
+      "woerter": [
+        {
+          "de": "putzen",
+          "en": "to clean, to polish",
+          "tr": "temizlemek",
+          "sq": "pastroj",
+          "uk": "чистити",
+          "ar": "ينظّف",
+          "fa": "تمیز کردن"
+        },
+        {
+          "de": "der Stiefel",
+          "en": "boot",
+          "tr": "çizme",
+          "sq": "çizmja",
+          "uk": "чобіт",
+          "ar": "الحذاء الطويل",
+          "fa": "چکمه"
+        },
+        {
+          "de": "der Bart",
+          "en": "beard",
+          "tr": "sakal",
+          "sq": "mjekra",
+          "uk": "борода",
+          "ar": "اللحية",
+          "fa": "ریش"
+        },
+        {
+          "de": "das Geschenk",
+          "en": "present, gift",
+          "tr": "hediye",
+          "sq": "dhurata",
+          "uk": "подарунок",
+          "ar": "الهدية",
+          "fa": "هدیه"
+        },
+        {
+          "de": "sich freuen",
+          "en": "to be happy, to be pleased",
+          "tr": "sevinmek",
+          "sq": "gëzohem",
+          "uk": "радіти",
+          "ar": "يفرح",
+          "fa": "خوشحال شدن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann ist Nikolaustag?",
+          "o": [
+            "Am 24. Dezember",
+            "Am 1. Dezember",
+            "Am 6. Dezember"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wohin stellen die Kinder ihre Stiefel?",
+          "o": [
+            "Vor die Tür",
+            "Unter das Bett",
+            "In die Schule"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was legt der Nikolaus in die Stiefel?",
+          "o": [
+            "Bücher und Hefte",
+            "Nüsse, Mandarinen und Schokolade",
+            "Einen roten Mantel"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Stiefel vor die Tür",
+      "absaetze": [
+        "Jedes Jahr am 6. Dezember feiern Familien in Deutschland den Nikolaustag. Der *Brauch* ist einfach: Am Abend vorher putzen die Kinder ihre Schuhe oder Stiefel und stellen sie vor die Tür. In der Nacht *füllt* der Nikolaus sie mit Nüssen, Mandarinen, Schokolade oder Lebkuchen. Im Jahr 2026 fällt der Nikolaustag auf einen Sonntag und zugleich auf den zweiten Advent.",
+        "Den Nikolaus hat es wirklich gegeben. Er lebte vor ungefähr 1.700 Jahren und war *Bischof* in der Stadt Myra. Myra liegt in der heutigen Türkei. Man erzählt, dass er armen Menschen oft *heimlich* geholfen hat. Deshalb bringt er bis heute Geschenke.",
+        "Viele Leute *verwechseln* den Nikolaus mit dem Weihnachtsmann, aber das sind zwei verschiedene Figuren. Der Nikolaus kommt am 6. Dezember und bringt nur kleine Dinge. Der Weihnachtsmann kommt erst am 24. Dezember mit den großen Geschenken."
+      ],
+      "woerter": [
+        {
+          "de": "der Brauch",
+          "en": "custom, tradition",
+          "tr": "gelenek, âdet",
+          "sq": "zakoni",
+          "uk": "звичай",
+          "ar": "العادة، التقليد",
+          "fa": "رسم، سنت"
+        },
+        {
+          "de": "füllen",
+          "en": "to fill",
+          "tr": "doldurmak",
+          "sq": "mbush",
+          "uk": "наповнювати",
+          "ar": "يملأ",
+          "fa": "پر کردن"
+        },
+        {
+          "de": "der Bischof",
+          "en": "bishop",
+          "tr": "piskopos",
+          "sq": "peshkopi",
+          "uk": "єпископ",
+          "ar": "الأسقف",
+          "fa": "اسقف"
+        },
+        {
+          "de": "heimlich",
+          "en": "secretly",
+          "tr": "gizlice",
+          "sq": "fshehurazi",
+          "uk": "таємно",
+          "ar": "سرًّا",
+          "fa": "مخفیانه"
+        },
+        {
+          "de": "verwechseln",
+          "en": "to confuse, to mix up",
+          "tr": "karıştırmak",
+          "sq": "ngatërroj",
+          "uk": "плутати",
+          "ar": "يخلط بين",
+          "fa": "اشتباه گرفتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was machen die Kinder am Abend vor dem 6. Dezember?",
+          "o": [
+            "Sie backen Lebkuchen.",
+            "Sie putzen ihre Schuhe und stellen sie vor die Tür.",
+            "Sie schreiben einen Brief."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wo war Nikolaus Bischof?",
+          "o": [
+            "In Myra, in der heutigen Türkei",
+            "In Bonn",
+            "In Rom"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wann kommt der Weihnachtsmann?",
+          "o": [
+            "Am 6. Dezember",
+            "Am 5. Dezember",
+            "Am 24. Dezember"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Woher kommt der Brauch mit den Stiefeln?",
+      "absaetze": [
+        "Am Abend des 5. Dezember stellen in vielen deutschen Familien die Kinder ihre frisch geputzten Stiefel vor die Tür. Am nächsten Morgen sind sie mit Nüssen, Mandarinen und Schokolade gefüllt. Der 6. Dezember ist der Nikolaustag. Ein gesetzlicher Feiertag ist er nicht, sondern ein kirchlicher *Gedenktag*: An einem Wochentag sind Schulen und Büros regulär geöffnet; 2026 fiel der Tag auf einen Sonntag.",
+        "Hinter dem Fest steht eine historische Person. Nikolaus war im 4. Jahrhundert Bischof von Myra, einer Stadt in der heutigen Türkei. Über sein Leben weiß man nur wenig sicher, aber es gibt viele *Legenden*. Die bekannteste erzählt von einem armen Vater und seinen drei Töchtern. Nikolaus soll ihnen nachts heimlich Gold durch das Fenster geworfen haben. Das Gold *landete* in den Schuhen und Strümpfen, die zum Trocknen am Feuer standen. Daher kommt vermutlich der Brauch mit den Stiefeln.",
+        "Oft kommt der Nikolaus nicht allein. Sein *Begleiter* heißt in Nord- und Mitteldeutschland Knecht Ruprecht, in Altbayern und Österreich Krampus. In der Schweiz heißt er Schmutzli. Bei manchen Besuchen *lobt* der Nikolaus die Kinder. Anders als der Weihnachtsmann wird er mit Bischofsmütze und Stab dargestellt. Der Weihnachtsmann bringt die großen Geschenke erst an Weihnachten."
+      ],
+      "woerter": [
+        {
+          "de": "der Gedenktag",
+          "en": "day of remembrance",
+          "tr": "anma günü",
+          "sq": "dita përkujtimore",
+          "uk": "день пам'яті",
+          "ar": "يوم الذكرى",
+          "fa": "روز یادبود"
+        },
+        {
+          "de": "die Legende",
+          "en": "legend",
+          "tr": "efsane",
+          "sq": "legjenda",
+          "uk": "легенда",
+          "ar": "الأسطورة",
+          "fa": "افسانه"
+        },
+        {
+          "de": "landen",
+          "en": "to land, to end up",
+          "tr": "düşmek, (bir yere) varmak",
+          "sq": "bie, përfundoj",
+          "uk": "потрапити, приземлитися",
+          "ar": "يسقط، ينتهي في",
+          "fa": "افتادن، سر درآوردن"
+        },
+        {
+          "de": "der Begleiter",
+          "en": "companion",
+          "tr": "refakatçi, yoldaş",
+          "sq": "shoqëruesi",
+          "uk": "супутник, супровідник",
+          "ar": "المرافق",
+          "fa": "همراه"
+        },
+        {
+          "de": "loben",
+          "en": "to praise",
+          "tr": "övmek",
+          "sq": "lavdëroj",
+          "uk": "хвалити",
+          "ar": "يمدح",
+          "fa": "تعریف کردن، ستودن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist der 6. Dezember in Deutschland?",
+          "o": [
+            "Ein kirchlicher Gedenktag, aber kein gesetzlicher Feiertag",
+            "Ein gesetzlicher Feiertag",
+            "Ein schulfreier Tag"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Woher kommt vermutlich der Brauch mit den Stiefeln?",
+          "o": [
+            "Nikolaus trug selbst immer Stiefel.",
+            "Die Kinder in Myra hatten keine Schuhe.",
+            "Das Gold landete in Schuhen und Strümpfen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie heißt der Begleiter in Altbayern und Österreich?",
+          "o": [
+            "Knecht Ruprecht",
+            "Krampus",
+            "Weihnachtsmann"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Vom Bischof zum Gabenbringer",
+      "absaetze": [
+        "Am Vorabend des 6. Dezember putzen Kinder in vielen Familien ihre Schuhe oder Stiefel und stellen sie vor die Tür. Nach dem Brauch füllt der Nikolaus sie über Nacht mit Nüssen, Mandarinen, Schokolade oder Lebkuchen. Der *Ursprung* dieser Tradition wird mit einer Legende über Nikolaus von Myra verbunden. Er war im 4. Jahrhundert Bischof in einer Stadt, die in der heutigen Türkei liegt. Über sein Leben ist wenig sicher bekannt.",
+        "Die *Überlieferung* erzählt, Nikolaus habe drei armen jungen Frauen heimlich Gold geschenkt, weil ihr Vater die Mitgift für eine Heirat nicht aufbringen konnte. Das Gold sei nachts in Schuhen und Strümpfen gelandet, die zum Trocknen bereitstanden. Mit dieser Geschichte wird erklärt, warum gerade Schuhe beim Nikolausbrauch verwendet werden.",
+        "Die kleine *Bescherung* am Nikolaustag darf nicht mit den Weihnachtsgeschenken verwechselt werden. Der Nikolaus wird mit Bischofsmütze und Stab dargestellt, der Weihnachtsmann dagegen mit rotem Mantel, und dieser kommt mit den großen Geschenken erst am 24. Dezember. Auch die Begleitfiguren des Nikolaus sind *regional* verschieden: In Nord- und Mitteldeutschland heißt sein Begleiter Knecht Ruprecht, in Altbayern und Österreich Krampus, in der Schweiz Schmutzli.",
+        "Der 6. Dezember ist ein kirchlicher Gedenktag und kein gesetzlicher Feiertag. Fällt er auf einen Werktag, sind Schulen und Büros regulär geöffnet. Im Jahr 2026 fiel er jedoch auf einen Sonntag und zugleich auf den zweiten Advent. Dieses *Zusammentreffen* ergab sich daraus, dass der erste Advent bereits am 29. November lag."
+      ],
+      "woerter": [
+        {
+          "de": "der Ursprung",
+          "en": "origin",
+          "tr": "köken",
+          "sq": "origjina",
+          "uk": "походження",
+          "ar": "الأصل",
+          "fa": "خاستگاه، ریشه"
+        },
+        {
+          "de": "die Überlieferung",
+          "en": "tradition, what has been handed down",
+          "tr": "rivayet, aktarılan gelenek",
+          "sq": "tradita e trashëguar, gojëdhëna",
+          "uk": "переказ, передання",
+          "ar": "الرواية المتوارثة",
+          "fa": "روایت، سنت منقول"
+        },
+        {
+          "de": "die Bescherung",
+          "en": "giving of (Christmas) presents",
+          "tr": "hediyelerin verilmesi",
+          "sq": "shpërndarja e dhuratave",
+          "uk": "вручення подарунків",
+          "ar": "توزيع الهدايا",
+          "fa": "هدیه دادن (در عید)"
+        },
+        {
+          "de": "regional",
+          "en": "regional",
+          "tr": "bölgesel",
+          "sq": "rajonal",
+          "uk": "регіональний",
+          "ar": "إقليمي",
+          "fa": "منطقه‌ای"
+        },
+        {
+          "de": "das Zusammentreffen",
+          "en": "coincidence, occurrence at the same time",
+          "tr": "aynı zamana denk gelme",
+          "sq": "përkimi në kohë",
+          "uk": "збіг у часі",
+          "ar": "التزامن",
+          "fa": "هم‌زمانی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie wird die Goldgeschichte eingeordnet?",
+          "o": [
+            "Als sicher belegter Bericht",
+            "Als Legende aus der Überlieferung",
+            "Als Geschichte über den Weihnachtsmann"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was kennzeichnet die Darstellung des Nikolaus?",
+          "o": [
+            "Bischofsmütze und Stab",
+            "Nur ein roter Mantel ohne weitere Merkmale",
+            "Eine Krampusmaske"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche Besonderheit gab es 2026?",
+          "o": [
+            "Nikolaus wurde zum gesetzlichen Feiertag.",
+            "Der erste Advent lag am 6. Dezember.",
+            "Nikolaus fiel auf den zweiten Advent."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein Brauch, der sich immer neu füllen lässt",
+      "absaetze": [
+        "Der Nikolausbrauch ist vielen Familien in Deutschland *geläufig*: Am Abend des 5. Dezember putzen die Kinder ihre Schuhe oder Stiefel und stellen sie vor die Tür. Am nächsten Morgen, dem Nikolaustag, finden sie darin kleine Gaben, etwa Nüsse, Mandarinen, Schokolade oder Lebkuchen.",
+        "Hinter der Figur steht Nikolaus von Myra, der im 4. Jahrhundert als Bischof in einer Stadt der heutigen Türkei wirkte. Gesichert ist über sein Leben wenig; nicht einmal Geburts- und Todesjahr stehen fest. Was man von ihm erzählt, ist daher als Legende *einzuordnen*. Die bekannteste berichtet, er habe drei armen jungen Frauen, deren Vater die Mitgift nicht aufbringen konnte, heimlich in der Nacht Gold geschenkt. Es sei in Schuhen und Strümpfen gelandet, die zum Trocknen bereitstanden – und eben daraus wird der Stiefelbrauch hergeleitet. Bis heute gilt der Heilige als Schutzpatron der Kinder.",
+        "Bei Besuchen kommt der Nikolaus oft nicht allein. Je nach Region trägt sein Begleiter einen anderen Namen: In Nord- und Mitteldeutschland ist Knecht Ruprecht bekannt, in Altbayern und Österreich der Krampus, in der Schweiz der Schmutzli. Gern verwechselt wird der Nikolaus mit dem Weihnachtsmann, obwohl beide leicht *auseinanderzuhalten* sind. Zur *Unterscheidung* genügt ein Blick auf die Ausstattung: Der Nikolaus trägt Bischofsmütze und Stab, der Weihnachtsmann einen roten Mantel – und er bringt die großen Geschenke erst am 24. Dezember.",
+        "Der Nikolaustag ist ein kirchlicher Gedenktag, kein gesetzlicher Feiertag: Fällt er auf einen Werktag, bleiben Schulen und Büros ganz normal geöffnet. Im Jahr 2026 stellte sich die Frage nicht, denn der 6. Dezember war ein Sonntag – und zugleich der zweite Advent, weil der erste auf den 29. November gefallen war. Die gefüllten Stiefel und die zweite Kerze am Adventskranz hatten ihren Auftritt also *zeitgleich*."
+      ],
+      "woerter": [
+        {
+          "de": "geläufig",
+          "en": "familiar, well known",
+          "tr": "bilinen, aşina",
+          "sq": "i njohur, i zakonshëm",
+          "uk": "знайомий, загальновідомий",
+          "ar": "مألوف، معروف",
+          "fa": "آشنا، رایج"
+        },
+        {
+          "de": "einordnen",
+          "en": "to classify, to place in context",
+          "tr": "sınıflandırmak, bağlamına yerleştirmek",
+          "sq": "klasifikoj, vendos në kontekst",
+          "uk": "класифікувати, визначати місце",
+          "ar": "يصنّف، يضع في سياق",
+          "fa": "دسته‌بندی کردن، در بافت قرار دادن"
+        },
+        {
+          "de": "auseinanderhalten",
+          "en": "to tell apart",
+          "tr": "birbirinden ayırt etmek",
+          "sq": "dalloj nga njëri-tjetri",
+          "uk": "розрізняти",
+          "ar": "يميّز بين",
+          "fa": "از هم تشخیص دادن"
+        },
+        {
+          "de": "die Unterscheidung",
+          "en": "distinction",
+          "tr": "ayrım",
+          "sq": "dallimi",
+          "uk": "розрізнення",
+          "ar": "التمييز",
+          "fa": "تمایز"
+        },
+        {
+          "de": "zeitgleich",
+          "en": "at the same time",
+          "tr": "eş zamanlı",
+          "sq": "njëkohësisht",
+          "uk": "одночасно",
+          "ar": "في الوقت نفسه",
+          "fa": "هم‌زمان"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was geschieht am Abend des 5. und am Morgen des 6. Dezember?",
+          "o": [
+            "Schuhe werden geputzt und hinausgestellt; am Morgen liegen kleine Gaben darin.",
+            "Der Weihnachtsmann bringt die großen Geschenke.",
+            "Schulen feiern einen gesetzlichen Feiertag."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie wird der Stiefelbrauch in der Legende erklärt?",
+          "o": [
+            "Durch einen Besuch des Krampus",
+            "Durch den ersten Advent",
+            "Durch Gold, das in bereitgestellten Schuhen und Strümpfen landete"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was traf 2026 zeitlich zusammen?",
+          "o": [
+            "Erster Advent und Weihnachten",
+            "Nikolaustag und zweiter Advent",
+            "Allerheiligen und Nikolaustag"
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

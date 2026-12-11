@@ -1,0 +1,433 @@
+{
+  "id": "besichtigung",
+  "kurz": "Besichtigung",
+  "untertitel": "Tarek sieht sich eine Wohnung in Köln an",
+  "bereich": "Wohnen",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Tarek sucht eine Wohnung",
+      "absaetze": [
+        "Tarek arbeitet seit zwei Monaten in Köln. Er wohnt bei einem Freund und sucht eine Wohnung. Im Internet findet er eine *Anzeige*: zwei Zimmer. Er schreibt eine Nachricht und bekommt einen Termin.",
+        "Am Samstag ist die *Besichtigung*. Vor dem Haus warten schon zwanzig Leute. Die Küche ist klein, aber *hell*. Er fragt die Vermieterin: „Wie hoch sind die Nebenkosten?“",
+        "Tarek hat eine *Mappe* dabei. Darin sind seine Papiere, zum Beispiel sein Arbeitsvertrag. Er gibt der Vermieterin nur seine Kontaktdaten. Sie sagt: „Danke. Ich melde mich nächste Woche.“ Am Mittwoch kommt eine E-Mail. Eine andere Person bekommt die Wohnung. Tarek ist *traurig*. Aber am Samstag hat er schon den nächsten Termin."
+      ],
+      "woerter": [
+        {
+          "de": "die Anzeige",
+          "en": "advertisement, listing",
+          "tr": "ilan",
+          "sq": "njoftimi, shpallja",
+          "uk": "оголошення",
+          "ar": "الإعلان",
+          "fa": "آگهی"
+        },
+        {
+          "de": "die Besichtigung",
+          "en": "viewing",
+          "tr": "ev gezme randevusu",
+          "sq": "vizita për të parë banesën",
+          "uk": "огляд (квартири)",
+          "ar": "معاينة الشقة",
+          "fa": "بازدید"
+        },
+        {
+          "de": "hell",
+          "en": "bright",
+          "tr": "aydınlık",
+          "sq": "i ndritshëm",
+          "uk": "світлий",
+          "ar": "مضيء",
+          "fa": "روشن"
+        },
+        {
+          "de": "die Mappe",
+          "en": "folder",
+          "tr": "dosya",
+          "sq": "dosja",
+          "uk": "папка",
+          "ar": "الملف",
+          "fa": "پوشه"
+        },
+        {
+          "de": "traurig",
+          "en": "sad",
+          "tr": "üzgün",
+          "sq": "i trishtuar",
+          "uk": "сумний",
+          "ar": "حزين",
+          "fa": "غمگین"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo wohnt Tarek jetzt?",
+          "o": [
+            "In einem Hotel",
+            "Bei einem Freund",
+            "Bei der Vermieterin"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie viele Leute warten vor dem Haus?",
+          "o": [
+            "Zwei",
+            "Zehn",
+            "Zwanzig"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was steht in der E-Mail am Mittwoch?",
+          "o": [
+            "Eine andere Person bekommt die Wohnung.",
+            "Tarek bekommt die Wohnung.",
+            "Der Termin ist am Sonntag."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Zwanzig Leute und eine Wohnung",
+      "absaetze": [
+        "Tarek arbeitet seit zwei Monaten in Köln und wohnt noch bei einem Freund. Er schrieb viele Nachrichten an Vermieter, aber meistens bekam er keine Antwort. Dann lud ihn eine Vermieterin zu einer Besichtigung am Samstag ein.",
+        "Tarek bereitete sich gut vor. Er wusste, dass Vermieter oft *Unterlagen* sehen wollen. Deshalb legte er seinen Arbeitsvertrag und seine letzten *Gehaltsabrechnungen* in eine Mappe. Einkommensbelege braucht der Vermieter erst kurz vor einem Vertrag.",
+        "Am Samstag warteten etwa zwanzig *Bewerber* vor dem Haus. Tarek war ein bisschen nervös, weil so viele Leute da waren. Er fragte nach den Nebenkosten und nach dem *Keller*. Dann gab er der Vermieterin nur seine Kontaktdaten. Sie sagte, dass sie sich in der nächsten Woche meldet.",
+        "Am Mittwoch kam eine E-Mail. Es war eine *Absage*: Eine andere Person bekam die Wohnung. Tarek war enttäuscht. Aber seine Mappe war fertig, und am Samstag hatte er schon die nächste Besichtigung."
+      ],
+      "woerter": [
+        {
+          "de": "die Unterlagen",
+          "en": "documents, paperwork",
+          "tr": "belgeler, evraklar",
+          "sq": "dokumentet",
+          "uk": "документи",
+          "ar": "الوثائق",
+          "fa": "مدارک"
+        },
+        {
+          "de": "die Gehaltsabrechnung",
+          "en": "payslip",
+          "tr": "maaş bordrosu",
+          "sq": "fletëpagesa e rrogës",
+          "uk": "розрахунковий лист із зарплати",
+          "ar": "كشف الراتب",
+          "fa": "فیش حقوقی"
+        },
+        {
+          "de": "der Bewerber",
+          "en": "applicant",
+          "tr": "başvuran, aday",
+          "sq": "aplikanti",
+          "uk": "претендент",
+          "ar": "المتقدّم",
+          "fa": "متقاضی"
+        },
+        {
+          "de": "der Keller",
+          "en": "cellar, basement",
+          "tr": "bodrum, kiler",
+          "sq": "bodrumi",
+          "uk": "підвал",
+          "ar": "القبو",
+          "fa": "زیرزمین، انباری"
+        },
+        {
+          "de": "die Absage",
+          "en": "rejection",
+          "tr": "ret cevabı",
+          "sq": "refuzimi",
+          "uk": "відмова",
+          "ar": "الرفض",
+          "fa": "جواب رد"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was legte Tarek in seine Mappe?",
+          "o": [
+            "Seinen Arbeitsvertrag und seine Gehaltsabrechnungen",
+            "Fotos von seiner alten Wohnung",
+            "Geld für die erste Miete"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum war Tarek ein bisschen nervös?",
+          "o": [
+            "Weil er zu spät kam",
+            "Weil so viele Leute da waren",
+            "Weil die Wohnung ihm nicht gefiel"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was hatte Tarek am nächsten Samstag?",
+          "o": [
+            "Einen Termin bei seinem Chef",
+            "Den Umzug in die neue Wohnung",
+            "Die nächste Besichtigung"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Mit der Mappe zur Besichtigung",
+      "absaetze": [
+        "Seit zwei Monaten arbeitete Tarek in Köln, wohnte aber noch im Gästezimmer eines Freundes. Auf die meisten Nachrichten, die er an Vermieter schickte, bekam er keine Antwort. Dann wurde er endlich zu einer Besichtigung eingeladen.",
+        "Weil er wusste, dass in großen Städten oft viele Menschen dieselbe Wohnung möchten, stellte er vorher eine Bewerbungsmappe zusammen. Sie enthielt seinen Arbeitsvertrag, die letzten Gehaltsabrechnungen und eine *Selbstauskunft*, also ein Formular mit Angaben zu Beruf und Einkommen. Viele Vermieter möchten außerdem einen Nachweis über die *Zahlungsfähigkeit* sehen, zum Beispiel von der Schufa. Da Tarek erst kurz in Deutschland lebte, gab es dort noch kaum Daten über ihn. Einkommensbelege sind erst unmittelbar vor dem Vertragsabschluss vorgesehen.",
+        "Am Samstag standen rund zwanzig *Interessenten* im Treppenhaus. Tarek sah sich die Räume genau an und stellte Fragen, die er sich notiert hatte: Wie hoch sind die Nebenkosten? Womit wird geheizt? Gehört die *Einbauküche* zur Wohnung? Die Vermieterin antwortete, notierte seine Kontaktdaten und versprach, sich zu melden.",
+        "Vier Tage später kam die Absage per E-Mail. Die Vermieterin hatte sich für jemand anderen entschieden; einen Grund nannte sie nicht. Tarek *ärgerte* sich kurz, dann druckte er seine Unterlagen noch einmal aus. Am Samstag hatte er den nächsten Termin."
+      ],
+      "woerter": [
+        {
+          "de": "die Selbstauskunft",
+          "en": "tenant self-disclosure form",
+          "tr": "kiracı bilgi formu",
+          "sq": "formulari me të dhënat e qiramarrësit",
+          "uk": "анкета орендаря",
+          "ar": "استمارة بيانات المستأجر",
+          "fa": "فرم اطلاعات شخصی مستأجر"
+        },
+        {
+          "de": "die Zahlungsfähigkeit",
+          "en": "ability to pay",
+          "tr": "ödeme gücü",
+          "sq": "aftësia paguese",
+          "uk": "платоспроможність",
+          "ar": "القدرة على الدفع",
+          "fa": "توان پرداخت"
+        },
+        {
+          "de": "der Interessent",
+          "en": "interested person, prospective tenant",
+          "tr": "ilgilenen kişi, aday kiracı",
+          "sq": "i interesuari",
+          "uk": "зацікавлена особа, охочий",
+          "ar": "المهتمّ",
+          "fa": "علاقه‌مند، متقاضی"
+        },
+        {
+          "de": "die Einbauküche",
+          "en": "fitted kitchen",
+          "tr": "ankastre mutfak",
+          "sq": "kuzhina e montuar",
+          "uk": "вбудована кухня",
+          "ar": "المطبخ المجهّز",
+          "fa": "آشپزخانهٔ توکار"
+        },
+        {
+          "de": "sich ärgern",
+          "en": "to be annoyed",
+          "tr": "sinirlenmek, canı sıkılmak",
+          "sq": "zemërohem, mërzitem",
+          "uk": "сердитися, дратуватися",
+          "ar": "ينزعج",
+          "fa": "ناراحت شدن، عصبانی شدن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist eine Selbstauskunft?",
+          "o": [
+            "Ein Brief vom Arbeitgeber",
+            "Ein Formular mit Angaben zu Beruf und Einkommen",
+            "Eine Rechnung für die Nebenkosten"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum gab es bei der Schufa kaum Daten über Tarek?",
+          "o": [
+            "Weil er seine Mappe vergessen hatte",
+            "Weil er keine Arbeit hatte",
+            "Weil er erst kurz in Deutschland lebte"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was tat Tarek nach der Absage?",
+          "o": [
+            "Er druckte seine Unterlagen noch einmal aus.",
+            "Er rief die Vermieterin an und fragte nach dem Grund.",
+            "Er hörte mit der Wohnungssuche auf."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Sammelbesichtigung in Köln",
+      "absaetze": [
+        "Zwei Monate nach seinem Arbeitsbeginn in Köln war Tarek noch immer im Gästezimmer eines Freundes untergebracht. Die meisten seiner Anfragen blieben unbeantwortet, was auf einem *angespannten* Wohnungsmarkt nicht ungewöhnlich ist. Als er schließlich zu einer Besichtigung eingeladen wurde, bereitete er sich entsprechend sorgfältig vor.",
+        "In einer Mappe wurden alle Unterlagen gesammelt, die üblicherweise verlangt werden: Arbeitsvertrag, Gehaltsabrechnungen und eine ausgefüllte Selbstauskunft. Schwieriger war der Nachweis seiner *Bonität*. Auskunfteien wie die Schufa speichern Daten zum Zahlungsverhalten; über jemanden, der erst seit Kurzem in Deutschland lebt, liegt dort meist wenig vor. Tarek legte deshalb zusätzlich ein Schreiben seines Arbeitgebers bei, in dem die unbefristete Anstellung bestätigt wurde. Einkommensbelege sind allerdings erst unmittelbar vor dem Vertragsabschluss *einzureichen*; bei einer Besichtigung muss sie noch niemand vorlegen.",
+        "Bei dem Termin handelte es sich um eine Sammelbesichtigung, zu der rund zwanzig Personen erschienen waren. Während andere nur kurz durch die Räume gingen, fragte Tarek gezielt nach: nach der Höhe der Nebenkosten, nach der Art der Heizung, nach dem Zustand der Fenster und danach, ob die Einbauküche vom Vormieter *übernommen* werden müsse. Die Antworten notierte er sich, bevor er der Vermieterin seine Kontaktdaten überließ.",
+        "Vier Tage später wurde ihm per E-Mail mitgeteilt, dass die Wohnung anderweitig vergeben worden sei. Eine Begründung enthielt die Nachricht nicht. Tarek war enttäuscht, ließ sich aber nicht *entmutigen*: Seine Unterlagen waren vollständig, die Fragen notiert, und für den folgenden Samstag war bereits die nächste Besichtigung vereinbart."
+      ],
+      "woerter": [
+        {
+          "de": "angespannt",
+          "en": "tight, strained (market)",
+          "tr": "sıkışık, gergin (piyasa)",
+          "sq": "i tensionuar (treg)",
+          "uk": "напружений (ринок)",
+          "ar": "متأزّم، شديد الضغط",
+          "fa": "پرفشار، پرتنش (بازار)"
+        },
+        {
+          "de": "die Bonität",
+          "en": "creditworthiness",
+          "tr": "kredi değerliliği",
+          "sq": "aftësia kreditore",
+          "uk": "кредитоспроможність",
+          "ar": "الجدارة الائتمانية",
+          "fa": "اعتبار مالی"
+        },
+        {
+          "de": "einreichen",
+          "en": "to submit",
+          "tr": "sunmak, teslim etmek",
+          "sq": "dorëzoj",
+          "uk": "подавати (документи)",
+          "ar": "يقدّم (وثائق)",
+          "fa": "ارائه دادن، تحویل دادن"
+        },
+        {
+          "de": "übernehmen",
+          "en": "to take over",
+          "tr": "devralmak",
+          "sq": "marr përsipër",
+          "uk": "перебирати, переймати",
+          "ar": "يستلم من غيره",
+          "fa": "تحویل گرفتن، به عهده گرفتن"
+        },
+        {
+          "de": "entmutigen",
+          "en": "to discourage",
+          "tr": "cesaretini kırmak",
+          "sq": "dekurajoj",
+          "uk": "знеохочувати",
+          "ar": "يثبّط العزيمة",
+          "fa": "دلسرد کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was legte Tarek zusätzlich in seine Mappe?",
+          "o": [
+            "Eine Liste mit den Nebenkosten seiner alten Wohnung",
+            "Einen Brief seines Freundes",
+            "Ein Schreiben seines Arbeitgebers über die unbefristete Anstellung"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wann sind laut Text Einkommensbelege einzureichen?",
+          "o": [
+            "Unmittelbar vor dem Vertragsabschluss.",
+            "Vor jeder Besichtigung.",
+            "Erst nach dem Einzug."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was erfuhr Tarek aus der E-Mail?",
+          "o": [
+            "Dass er einen zweiten Termin bekommt",
+            "Dass die Wohnung anderweitig vergeben wurde",
+            "Dass seine Unterlagen unvollständig waren"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Nichts dem Zufall überlassen",
+      "absaetze": [
+        "Wer in Köln eine Wohnung suche, brauche Geduld – das hatte man Tarek gesagt, noch bevor er seine Stelle antrat. Zwei Monate später wohnte er noch immer im Gästezimmer eines Freundes, und von den Anfragen, die er Abend für Abend verschickte, blieb die *überwiegende* Mehrheit ohne Antwort. Als endlich eine Einladung zur Besichtigung eintraf, nahm er sich vor, nichts dem Zufall zu überlassen.",
+        "Er stellte eine Mappe zusammen, für einen möglichen Vertragsabschluss: Arbeitsvertrag, Gehaltsabrechnungen, Selbstauskunft. Heikel war allein die Bonitätsauskunft. Ein Kollege hatte ihm erklärt, über Neuankömmlinge lägen bei Auskunfteien wie der Schufa kaum Daten vor, was Vermieter mitunter *stutzig* mache. Tarek bat daher seinen Arbeitgeber um eine Bestätigung, dass er unbefristet angestellt sei, und legte sie bei – ob die Vermieterin sich damit *begnügt*, blieb offen. Einkommensbelege durfte sie erst unmittelbar vor einem Vertragsabschluss verlangen.",
+        "Vor dem Haus drängten sich am Samstag rund zwanzig Mitbewerber. Die Vermieterin führte die Gruppe durch die Räume und erklärte, die Wohnung werde zum nächsten Ersten frei. Tarek, der sich seine Fragen aufgeschrieben hatte, wollte wissen, wie hoch die Nebenkosten zuletzt gewesen seien, womit geheizt werde und ob er die Einbauküche des Vormieters ablösen müsse. Letzteres, so die Vermieterin, sei Verhandlungssache zwischen den beiden; sie selbst *mische* sich da nicht ein. Tarek sah außerdem nach, ob es an den Fensterrahmen Spuren von Feuchtigkeit gab, und hinterließ schließlich seine Kontaktdaten.",
+        "Er hätte gern sofort eine Antwort gehabt, doch die Vermieterin bat um Geduld. Vier Tage später teilte sie ihm per E-Mail mit, sie habe die Wohnung anderweitig vergeben; Gründe nannte sie nicht. Tarek las die Nachricht zweimal, klappte den Laptop zu und ging eine Runde um den Block. Am Abend druckte er seine Unterlagen neu aus und *heftete* sie in die Mappe. Die nächste Besichtigung stand am Samstag an."
+      ],
+      "woerter": [
+        {
+          "de": "überwiegend",
+          "en": "predominant, overwhelming",
+          "tr": "büyük, ağırlıklı (çoğunluk)",
+          "sq": "mbizotërues",
+          "uk": "переважний",
+          "ar": "الغالب",
+          "fa": "عمده، غالب"
+        },
+        {
+          "de": "stutzig",
+          "en": "suspicious, taken aback",
+          "tr": "kuşkulanmış",
+          "sq": "dyshues",
+          "uk": "насторожений",
+          "ar": "مرتاب، متشكّك",
+          "fa": "مشکوک، بدگمان"
+        },
+        {
+          "de": "sich begnügen",
+          "en": "to be content with, settle for",
+          "tr": "yetinmek",
+          "sq": "mjaftohem me",
+          "uk": "задовольнятися",
+          "ar": "يكتفي بـ",
+          "fa": "بسنده کردن، اکتفا کردن"
+        },
+        {
+          "de": "sich einmischen (mischte sich … ein)",
+          "en": "to interfere",
+          "tr": "karışmak, müdahale etmek",
+          "sq": "ndërhyj",
+          "uk": "втручатися",
+          "ar": "يتدخّل",
+          "fa": "دخالت کردن"
+        },
+        {
+          "de": "heften",
+          "en": "to file (in a folder)",
+          "tr": "dosyaya takmak",
+          "sq": "fus në dosje",
+          "uk": "підшивати (в папку)",
+          "ar": "يضع في الملف",
+          "fa": "در پوشه گذاشتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was mache Vermieter laut Tareks Kollegen mitunter stutzig?",
+          "o": [
+            "Dass Bewerber zu viele Fragen stellten",
+            "Dass über Neuankömmlinge bei Auskunfteien kaum Daten vorlägen",
+            "Dass ein Arbeitsvertrag unbefristet sei"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was sagte die Vermieterin zur Einbauküche?",
+          "o": [
+            "Das sei Verhandlungssache zwischen Tarek und dem Vormieter.",
+            "Sie werde vor dem Einzug ausgebaut.",
+            "Sie sei in der Miete enthalten."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was tat Tarek am Abend nach der Absage?",
+          "o": [
+            "Er schrieb der Vermieterin eine Beschwerde.",
+            "Er sagte die nächste Besichtigung ab.",
+            "Er druckte seine Unterlagen neu aus."
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

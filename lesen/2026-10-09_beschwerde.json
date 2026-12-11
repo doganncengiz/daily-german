@@ -1,0 +1,431 @@
+{
+  "id": "beschwerde",
+  "kurz": "Beschwerde",
+  "untertitel": "Ein Restaurant entschuldigt sich bei einem Gast",
+  "datum": "2026-10-09",
+  "bereich": "Arbeit und Geld",
+  "texte": {
+    "A1": {
+      "titel": "Zwei Stunden warten",
+      "absaetze": [
+        "Ali Yılmaz besucht ein Restaurant in München. Er hat ein Lieblingsrestaurant. Er isst dort seit zehn Jahren. An einem Samstag hat er Geburtstag. Er *feiert* mit seiner Familie in dem Restaurant.",
+        "Aber an diesem Abend ist alles schlecht. Die Familie wartet zwei Stunden auf das Essen. Die *Vorspeise* ist kalt. Herr Yılmaz ist *sauer*. Er schreibt einen Brief an das Restaurant.",
+        "Die Chefin heißt Sabine Keller. Sie antwortet ihm. Sie schreibt: „Es tut uns sehr leid. Drei *Köche* fehlen wegen Krankheit.“ Sie schickt Herrn Yılmaz einen *Gutschein*. Beim nächsten Besuch bezahlt das Restaurant bis zu 80 Euro von der Rechnung."
+      ],
+      "woerter": [
+        {
+          "de": "feiern",
+          "en": "to celebrate",
+          "tr": "kutlamak",
+          "sq": "festoj",
+          "uk": "святкувати",
+          "ar": "يحتفل",
+          "fa": "جشن گرفتن"
+        },
+        {
+          "de": "die Vorspeise",
+          "en": "starter, appetizer",
+          "tr": "başlangıç yemeği, meze",
+          "sq": "antipasta, paragjella",
+          "uk": "закуска",
+          "ar": "المقبّلات",
+          "fa": "پیش‌غذا"
+        },
+        {
+          "de": "sauer",
+          "en": "angry, annoyed",
+          "tr": "kızgın",
+          "sq": "i zemëruar",
+          "uk": "сердитий",
+          "ar": "غاضب",
+          "fa": "عصبانی، دلخور"
+        },
+        {
+          "de": "der Koch",
+          "en": "cook, chef",
+          "tr": "aşçı",
+          "sq": "kuzhinieri",
+          "uk": "кухар",
+          "ar": "الطبّاخ",
+          "fa": "آشپز"
+        },
+        {
+          "de": "der Gutschein",
+          "en": "voucher",
+          "tr": "hediye çeki, kupon",
+          "sq": "kuponi",
+          "uk": "ваучер, купон",
+          "ar": "القسيمة",
+          "fa": "کوپن، بن خرید"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie lange wartet die Familie auf das Essen?",
+          "o": [
+            "Zwei Stunden",
+            "Zehn Minuten",
+            "Eine halbe Stunde"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie ist die Vorspeise?",
+          "o": [
+            "Sehr gut",
+            "Zu scharf",
+            "Kalt"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was schickt Frau Keller Herrn Yılmaz?",
+          "o": [
+            "Eine Rechnung",
+            "Einen Gutschein",
+            "Einen Kuchen"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Ein schlechter Abend im Restaurant",
+      "absaetze": [
+        "Ali Yılmaz ist seit zehn Jahren *Stammgast* in einem Restaurant in München. An einem Samstag im Herbst 2026 wollte er dort mit seiner Familie Geburtstag feiern. Aber der Abend war eine *Enttäuschung*. Das Essen kam erst nach zwei Stunden und die Vorspeise war kalt. Deshalb schrieb Herr Yılmaz eine *Beschwerde*.",
+        "Die Leiterin des Restaurants, Sabine Keller, antwortete ihm mit einem Brief. Sie schrieb, dass sie seinen Ärger gut verstehen kann, und sie *entschuldigte* sich. Dann erklärte sie die Gründe: An diesem Abend waren drei Köche krank. Außerdem gab es einen Fehler im Computer, deshalb wusste das Restaurant nicht, wie viele Gäste kommen.",
+        "Frau Keller versprach, dass so etwas nicht wieder passiert. Das Restaurant hat jetzt einen Plan: Was machen wir bei Krankheit im Team? Herr Yılmaz bekam auch einen Gutschein: Das Restaurant bezahlt seine nächste *Rechnung* bis 80 Euro. Frau Keller hofft, dass er bald wiederkommt."
+      ],
+      "woerter": [
+        {
+          "de": "der Stammgast",
+          "en": "regular (customer)",
+          "tr": "müdavim, devamlı müşteri",
+          "sq": "klienti i rregullt",
+          "uk": "постійний гість",
+          "ar": "الزبون الدائم",
+          "fa": "مشتری همیشگی"
+        },
+        {
+          "de": "die Enttäuschung",
+          "en": "disappointment",
+          "tr": "hayal kırıklığı",
+          "sq": "zhgënjimi",
+          "uk": "розчарування",
+          "ar": "خيبة الأمل",
+          "fa": "ناامیدی، دلسردی"
+        },
+        {
+          "de": "die Beschwerde",
+          "en": "complaint",
+          "tr": "şikâyet",
+          "sq": "ankesa",
+          "uk": "скарга",
+          "ar": "الشكوى",
+          "fa": "شکایت"
+        },
+        {
+          "de": "sich entschuldigen",
+          "en": "to apologise",
+          "tr": "özür dilemek",
+          "sq": "kërkoj falje",
+          "uk": "вибачатися",
+          "ar": "يعتذر",
+          "fa": "عذرخواهی کردن"
+        },
+        {
+          "de": "die Rechnung",
+          "en": "bill",
+          "tr": "hesap, fatura",
+          "sq": "fatura, llogaria",
+          "uk": "рахунок",
+          "ar": "الفاتورة",
+          "fa": "صورت‌حساب"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum schrieb Herr Yılmaz eine Beschwerde?",
+          "o": [
+            "Das Restaurant war geschlossen.",
+            "Das Essen war zu teuer.",
+            "Das Essen kam erst nach zwei Stunden und die Vorspeise war kalt."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Welchen Grund nannte Frau Keller?",
+          "o": [
+            "Drei Köche waren krank.",
+            "Es gab keinen Strom.",
+            "Die Familie kam zu spät."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was bekam Herr Yılmaz vom Restaurant?",
+          "o": [
+            "Sein Geld zurück",
+            "Einen Gutschein bis 80 Euro",
+            "Einen neuen Tisch"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Wie ein Restaurant auf eine Beschwerde antwortet",
+      "absaetze": [
+        "Seit zehn Jahren geht Ali Yılmaz regelmäßig in dasselbe Münchner Restaurant. Im Herbst 2026 wollte er dort an einem Samstag mit seiner Familie seinen Geburtstag feiern, doch der Abend verlief anders als geplant. Das Essen kam erst nach zwei Stunden, und die Vorspeise war kalt. Herr Yılmaz schrieb dem Restaurant, wie *verärgert* er war.",
+        "Die Restaurantleiterin Sabine Keller antwortete ihm in einem Brief. Sie schrieb, dass seine Beschwerde *berechtigt* sei, und bat ihn um Entschuldigung. Dann erklärte sie, was passiert war: Drei Köche waren an diesem Abend krank, sodass *unerfahrenes* Personal in der Küche arbeiten musste. Außerdem gab es eine *Störung* im Reservierungssystem, das die Zahl der Gäste nicht richtig anzeigte. So kam es zu chaotischen Zuständen.",
+        "Frau Keller beschrieb auch, was das Restaurant aus dem Fall gelernt hat. Es gibt jetzt Notfallpläne für Tage, an denen kurzfristig Mitarbeiter fehlen. Außerdem nimmt ab sofort ein neues Team alle Reservierungen an. Sie versprach, dass ähnliche Fehler in Zukunft nicht mehr vorkommen. Als kleine *Geste* schickte sie Herrn Yılmaz einen Gutschein zum Ausdrucken: Bei seinem nächsten Besuch übernimmt das Restaurant die Rechnung bis zu 80 Euro. Zum Schluss schrieb sie, dass seine Treue und seine offenen Worte das Team beeindruckt haben."
+      ],
+      "woerter": [
+        {
+          "de": "verärgert",
+          "en": "annoyed, angry",
+          "tr": "kızgın, öfkeli",
+          "sq": "i zemëruar, i mërzitur",
+          "uk": "роздратований, розсерджений",
+          "ar": "مستاء، منزعج",
+          "fa": "ناراحت، دلخور"
+        },
+        {
+          "de": "berechtigt",
+          "en": "justified, legitimate",
+          "tr": "haklı, yerinde",
+          "sq": "i drejtë, i arsyeshëm",
+          "uk": "обґрунтований, слушний",
+          "ar": "مُحِقّ، مبرَّر",
+          "fa": "به‌جا، موجه"
+        },
+        {
+          "de": "unerfahren",
+          "en": "inexperienced",
+          "tr": "deneyimsiz",
+          "sq": "i papërvojë",
+          "uk": "недосвідчений",
+          "ar": "عديم الخبرة",
+          "fa": "بی‌تجربه"
+        },
+        {
+          "de": "die Störung",
+          "en": "malfunction, fault",
+          "tr": "arıza",
+          "sq": "defekti, çrregullimi",
+          "uk": "збій, несправність",
+          "ar": "العطل، الخلل",
+          "fa": "اختلال، نقص فنی"
+        },
+        {
+          "de": "die Geste",
+          "en": "gesture",
+          "tr": "jest",
+          "sq": "gjesti",
+          "uk": "жест",
+          "ar": "اللفتة",
+          "fa": "ژست، حرکت محبت‌آمیز"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum arbeitete unerfahrenes Personal in der Küche?",
+          "o": [
+            "Weil das Restaurant neu war",
+            "Weil drei Köche krank waren",
+            "Weil es Samstag war"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was war mit dem Reservierungssystem los?",
+          "o": [
+            "Es war zu teuer.",
+            "Es löschte alle Reservierungen.",
+            "Es zeigte die Zahl der Gäste nicht richtig an."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was hat das Restaurant nach dem Fall geändert?",
+          "o": [
+            "Es gibt Notfallpläne und ein neues Team für Reservierungen.",
+            "Es nimmt keine Reservierungen mehr an.",
+            "Es hat samstags geschlossen."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Entschuldigen, erklären, wiedergutmachen",
+      "absaetze": [
+        "Wer einem Restaurant zehn Jahre lang die Treue hält, rechnet damit, dass ein besonderer Abend dort gelingt. Für Ali Yılmaz, Stammgast in einem Münchner Lokal, wurde die Geburtstagsfeier mit seiner Familie im Herbst 2026 jedoch zum Ärgernis: Erst nach zwei Stunden wurde das Essen serviert, und die Vorspeise kam kalt auf den Tisch. Er reichte eine schriftliche Beschwerde ein.",
+        "Im Antwortschreiben der Restaurantleiterin Sabine Keller wird die Beschwerde zunächst ohne *Einschränkung* als berechtigt anerkannt und um Entschuldigung für die entstandenen *Unannehmlichkeiten* gebeten. Darauf folgt eine Erklärung: Wegen der Erkrankung dreier Köche sei an jenem Samstagabend unerfahrenes Küchenpersonal eingesetzt worden; hinzugekommen sei eine Störung im Reservierungssystem, durch die die Gästezahl falsch angezeigt wurde. So sei es zu chaotischen Zuständen gekommen.",
+        "Bei der Entschuldigung bleibt es nicht. Keller kündigt konkrete *Maßnahmen* an, mit denen solche Probleme vermieden werden sollen: Für kurzfristige Personalausfälle seien Notfallpläne erstellt worden, und sämtliche Reservierungen würden ab sofort von einem neuen Team entgegengenommen. Ausdrücklich *sichert* sie zu, dass ähnliche Fehler künftig nicht mehr auftreten.",
+        "Schließlich wird dem Gast ein Ausgleich angeboten. Dem Schreiben liegt ein Gutschein zum Ausdrucken bei; aus den Unterlagen geht hervor, dass das Restaurant die nächste Rechnung bis zu einem Betrag von 80 Euro *übernimmt*. Am Ende steht ein persönlicher Satz: Seine Treue und seine offenen Worte hätten das Team beeindruckt, und man freue sich darauf, ihn bald wieder als Gast begrüßen zu dürfen."
+      ],
+      "woerter": [
+        {
+          "de": "die Einschränkung",
+          "en": "reservation, qualification",
+          "tr": "kısıtlama, çekince",
+          "sq": "kufizimi, rezerva",
+          "uk": "застереження, обмеження",
+          "ar": "التحفّظ، القيد",
+          "fa": "قید و شرط، محدودیت"
+        },
+        {
+          "de": "die Unannehmlichkeit",
+          "en": "inconvenience",
+          "tr": "rahatsızlık, sıkıntı",
+          "sq": "shqetësimi, bezdia",
+          "uk": "незручність, прикрість",
+          "ar": "الإزعاج",
+          "fa": "ناراحتی، دردسر"
+        },
+        {
+          "de": "die Maßnahme",
+          "en": "measure, step",
+          "tr": "önlem, tedbir",
+          "sq": "masa",
+          "uk": "захід",
+          "ar": "الإجراء، التدبير",
+          "fa": "اقدام، تدبیر"
+        },
+        {
+          "de": "zusichern (sichert … zu)",
+          "en": "to assure, to guarantee",
+          "tr": "güvence vermek, taahhüt etmek",
+          "sq": "siguroj, garantoj",
+          "uk": "запевняти, гарантувати",
+          "ar": "يؤكّد، يضمن",
+          "fa": "اطمینان دادن، تضمین کردن"
+        },
+        {
+          "de": "übernehmen",
+          "en": "to cover, to pay (costs)",
+          "tr": "(masrafı) üstlenmek",
+          "sq": "marr përsipër (shpenzimet)",
+          "uk": "брати на себе (витрати)",
+          "ar": "يتحمّل (التكاليف)",
+          "fa": "(هزینه را) بر عهده گرفتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie reagiert Keller zunächst auf die Beschwerde?",
+          "o": [
+            "Sie erkennt sie als berechtigt an und bittet um Entschuldigung.",
+            "Sie weist die Vorwürfe zurück.",
+            "Sie bittet um weitere Beweise."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche zwei Ursachen nennt das Schreiben?",
+          "o": [
+            "Einen Stromausfall und zu viele Gäste",
+            "Einen Streit in der Küche und fehlende Zutaten",
+            "Kranke Köche und eine Störung im Reservierungssystem"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Welchen Ausgleich bekommt der Gast?",
+          "o": [
+            "Ein kostenloses Geburtstagsessen für die ganze Familie",
+            "Einen Gutschein für die nächste Rechnung bis 80 Euro",
+            "Die Rückzahlung des gesamten Abends"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Die Kunst der Entschuldigung",
+      "absaetze": [
+        "Eine Beschwerde zu beantworten, ohne sich herauszureden und ohne sich *anzubiedern*, zählt zu den heikleren Aufgaben im Umgang mit Kunden. Wie das aussehen kann, zeigt ein Fall aus München vom Herbst 2026. Ali Yılmaz, seit einem Jahrzehnt Stammgast eines dortigen Restaurants, hatte an einem Samstag mit seiner Familie Geburtstag feiern wollen und stattdessen zwei Stunden auf das Essen gewartet; die Vorspeise sei obendrein kalt auf den Tisch gekommen. Seinem Unmut machte er in einem Beschwerdeschreiben Luft.",
+        "Die Erwiderung der Restaurantleiterin Sabine Keller folgt einem klaren Aufbau. Sie beginnt mit dem *Eingeständnis*, die Kritik sei berechtigt, man könne den Ärger sehr gut nachvollziehen und bitte um Entschuldigung. Erst danach wird erklärt, was vorgefallen war: Drei Köche seien an jenem Abend krank gewesen, weshalb man auf unerfahrenes Küchenpersonal habe zurückgreifen müssen, und eine Störung im Reservierungssystem habe die Gästezahl falsch ausgewiesen. Dass es daraufhin zu chaotischen Zuständen gekommen sei, wird nicht *beschönigt*.",
+        "Auf die Erklärung folgen Zusagen. Man habe aus dem Fall gelernt und werde Maßnahmen einleiten, schreibt Keller: Für kurzfristige Personalausfälle lägen nunmehr Notfallpläne vor, und ein neues Team nehme fortan sämtliche Reservierungen entgegen; ähnliche Fehler, so die Zusicherung, würden künftig nicht mehr auftreten. Hinzu kommt eine *Wiedergutmachung*, im Schreiben bescheiden „kleine Geste“ genannt, in Form eines Gutscheins, den der Gast selbst ausdrucken kann: Den beigefügten Unterlagen sei zu entnehmen, dass das Haus die nächste Rechnung bis zu einer Höhe von 80 Euro trage.",
+        "Den Schluss bildet eine Wendung, die über das rein Geschäftliche hinausgeht und den Gast persönlich anspricht. Die Treue des Gastes und seine offenen Worte hätten beeindruckt, heißt es, und man würde sich freuen, ihn bald wieder *bewirten* zu dürfen."
+      ],
+      "woerter": [
+        {
+          "de": "sich anbiedern",
+          "en": "to ingratiate oneself, to curry favour",
+          "tr": "yaranmaya çalışmak, yaltaklanmak",
+          "sq": "i bëj lajka, i servilosem",
+          "uk": "підлещуватися, запобігати",
+          "ar": "يتملّق، يتزلّف",
+          "fa": "چاپلوسی کردن، خودشیرینی کردن"
+        },
+        {
+          "de": "das Eingeständnis",
+          "en": "admission",
+          "tr": "itiraf, kabul",
+          "sq": "pranimi (i fajit)",
+          "uk": "визнання (провини)",
+          "ar": "الإقرار، الاعتراف",
+          "fa": "اذعان، اعتراف"
+        },
+        {
+          "de": "beschönigen",
+          "en": "to gloss over, to sugar-coat",
+          "tr": "olduğundan iyi göstermek, hafifletmek",
+          "sq": "zbukuroj, e paraqes më mirë se ç'është",
+          "uk": "прикрашати, применшувати",
+          "ar": "يجمّل، يهوّن من",
+          "fa": "ماست‌مالی کردن، بهتر جلوه دادن"
+        },
+        {
+          "de": "die Wiedergutmachung",
+          "en": "compensation, making amends",
+          "tr": "telafi, tazmin",
+          "sq": "dëmshpërblimi, ndreqja e gabimit",
+          "uk": "відшкодування, залагодження провини",
+          "ar": "التعويض، جبر الضرر",
+          "fa": "جبران"
+        },
+        {
+          "de": "bewirten",
+          "en": "to host, to serve (food and drink)",
+          "tr": "ağırlamak, ikram etmek",
+          "sq": "gostis, pres (mysafirë)",
+          "uk": "пригощати, приймати (гостей)",
+          "ar": "يستضيف، يُكرم الضيف",
+          "fa": "پذیرایی کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Womit beginnt Kellers Antwort?",
+          "o": [
+            "Mit einer Erklärung der technischen Störung",
+            "Mit dem Eingeständnis, dass die Kritik berechtigt ist",
+            "Mit dem Hinweis auf den Gutschein"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie geht das Schreiben mit den chaotischen Zuständen um?",
+          "o": [
+            "Es gibt dem Gast eine Mitschuld.",
+            "Es erwähnt sie gar nicht.",
+            "Es beschönigt sie nicht."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was geht aus den beigefügten Unterlagen hervor?",
+          "o": [
+            "Dass das Haus die nächste Rechnung bis 80 Euro trägt",
+            "Dass der Gast künftig bevorzugt reservieren darf",
+            "Dass die Köche wieder gesund sind"
+          ],
+          "c": 0
+        }
+      ]
+    }
+  }
+}

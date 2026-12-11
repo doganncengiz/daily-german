@@ -1,0 +1,430 @@
+{
+  "id": "herbstferien",
+  "kurz": "Herbstferien",
+  "untertitel": "Warum die Ferien nicht überall am gleichen Tag beginnen",
+  "datum": "2026-10-10",
+  "artikel": "Freizeit",
+  "bereich": "Unterwegs",
+  "texte": {
+    "A1": {
+      "titel": "Herbstferien in Deutschland",
+      "absaetze": [
+        "Im Oktober sind in Deutschland *Herbstferien*. Die Kinder haben frei und gehen nicht in die Schule. Aber die Ferien beginnen nicht überall am gleichen Tag. Deutschland hat 16 *Bundesländer*. Jedes Land hat eigene Termine.",
+        "Im Jahr 2026 beginnen die Ferien in Hessen schon am 5. Oktober. In Bayern beginnen sie erst am 2. November. Bayern ist das letzte Land.",
+        "Viele Familien machen in den Ferien eine *Reise*. Sie fahren ans Meer oder in die *Berge*. Manche fliegen nach Mallorca. Am Freitagnachmittag sind sehr viele Autos auf der *Autobahn*. Dann braucht man viel Zeit. An einem anderen Tag ist die Fahrt oft besser. Man kann auch mit dem Zug fahren."
+      ],
+      "woerter": [
+        {
+          "de": "die Herbstferien",
+          "en": "autumn holidays",
+          "tr": "sonbahar tatili",
+          "sq": "pushimet e vjeshtës",
+          "uk": "осінні канікули",
+          "ar": "عطلة الخريف",
+          "fa": "تعطیلات پاییزی"
+        },
+        {
+          "de": "das Bundesland",
+          "en": "federal state",
+          "tr": "eyalet",
+          "sq": "landi federal",
+          "uk": "федеральна земля",
+          "ar": "الولاية الاتحادية",
+          "fa": "ایالت"
+        },
+        {
+          "de": "die Reise",
+          "en": "trip, journey",
+          "tr": "seyahat, yolculuk",
+          "sq": "udhëtimi",
+          "uk": "подорож",
+          "ar": "الرحلة",
+          "fa": "سفر"
+        },
+        {
+          "de": "der Berg",
+          "en": "mountain",
+          "tr": "dağ",
+          "sq": "mali",
+          "uk": "гора",
+          "ar": "الجبل",
+          "fa": "کوه"
+        },
+        {
+          "de": "die Autobahn",
+          "en": "motorway",
+          "tr": "otoyol",
+          "sq": "autostrada",
+          "uk": "автомагістраль",
+          "ar": "الطريق السريع",
+          "fa": "بزرگراه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie viele Bundesländer hat Deutschland?",
+          "o": [
+            "12",
+            "16",
+            "20"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wo beginnen die Herbstferien 2026 zuletzt?",
+          "o": [
+            "In Bayern",
+            "In Hessen",
+            "Auf Mallorca"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wann sind sehr viele Autos auf der Autobahn?",
+          "o": [
+            "Am Sonntagmorgen",
+            "In der Nacht",
+            "Am Freitagnachmittag"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Wann beginnen die Herbstferien?",
+      "absaetze": [
+        "Im Herbst 2026 hatten die Schüler in Deutschland wieder Ferien. Die Termine waren aber sehr *unterschiedlich*, weil jedes Bundesland seine Ferien selbst plant. In Hessen, Rheinland-Pfalz und im Saarland begannen die Herbstferien schon am 5. Oktober. Eine Woche später folgten fünf weitere Länder, zum Beispiel Niedersachsen und Sachsen. Nordrhein-Westfalen startete am 17. Oktober, Berlin und Hamburg am 19. Oktober. Bayern kam zuletzt: Dort begannen die Ferien erst am 2. November.",
+        "Viele Familien *verreisten* in dieser Zeit. Beliebt waren die *Küste*, Seen, Städte und Regionen zum Wandern. Manche flogen auch nach Mallorca oder auf die Kanaren.",
+        "Der Automobilclub ADAC *erwartete* viel *Verkehr*, besonders am Freitagnachmittag. Er sagte aber auch, dass im Herbst meistens weniger Autos fahren als im Sommer. In den Alpen mussten Autofahrer aufpassen, weil dort im Oktober schon Schnee liegen kann. Ein Tipp war, nicht am Freitag zu fahren, sondern an einem anderen Tag."
+      ],
+      "woerter": [
+        {
+          "de": "unterschiedlich",
+          "en": "different, varying",
+          "tr": "farklı",
+          "sq": "i ndryshëm",
+          "uk": "різний",
+          "ar": "مختلف",
+          "fa": "متفاوت"
+        },
+        {
+          "de": "verreisen",
+          "en": "to go away on a trip",
+          "tr": "seyahate çıkmak",
+          "sq": "nisem për udhëtim",
+          "uk": "поїхати у подорож",
+          "ar": "يسافر",
+          "fa": "به سفر رفتن"
+        },
+        {
+          "de": "die Küste",
+          "en": "coast",
+          "tr": "sahil, kıyı",
+          "sq": "bregdeti",
+          "uk": "узбережжя",
+          "ar": "الساحل",
+          "fa": "ساحل"
+        },
+        {
+          "de": "erwarten",
+          "en": "to expect",
+          "tr": "beklemek",
+          "sq": "pres",
+          "uk": "очікувати",
+          "ar": "يتوقّع",
+          "fa": "انتظار داشتن"
+        },
+        {
+          "de": "der Verkehr",
+          "en": "traffic",
+          "tr": "trafik",
+          "sq": "trafiku",
+          "uk": "дорожній рух",
+          "ar": "حركة المرور",
+          "fa": "ترافیک"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum waren die Ferientermine unterschiedlich?",
+          "o": [
+            "Weil das Wetter überall anders ist",
+            "Weil der ADAC die Termine plant",
+            "Weil jedes Bundesland seine Ferien selbst plant"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wann begannen die Herbstferien 2026 in Hessen?",
+          "o": [
+            "Am 5. Oktober",
+            "Am 19. Oktober",
+            "Am 2. November"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welchen Tipp gab es für die Autofahrt?",
+          "o": [
+            "Nur nachts fahren",
+            "Nicht am Freitag fahren",
+            "Immer über die Alpen fahren"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Herbstferien: Hessen zuerst, Bayern zuletzt",
+      "absaetze": [
+        "In Deutschland legt jedes Bundesland seine Schulferien selbst fest. Deshalb beginnen die Herbstferien nicht überall gleichzeitig, sondern *verteilen* sich über mehrere Wochen. Im Jahr 2026 machten Hessen, Rheinland-Pfalz und das Saarland am 5. Oktober den Anfang. Am 12. Oktober folgten Bremen, Niedersachsen, Sachsen, Schleswig-Holstein und Thüringen, wo bis zum 24. Oktober schulfrei war. Danach kamen Nordrhein-Westfalen, Berlin, Brandenburg, Hamburg und Sachsen-Anhalt, Ende Oktober auch Baden-Württemberg. Bayern, das als letztes Bundesland an der Reihe war, startete erst am 2. November.",
+        "Der ADAC rechnete mit viel Verkehr, der aber meist geringer ausfällt als im Sommer. Am größten ist der *Andrang* auf den Autobahnen am Freitagnachmittag, vor allem auf langen Strecken wie der A1, der A3 oder der A7. Wer mit dem Auto in die Alpen fuhr, sollte wissen, dass Pässe kurzfristig *gesperrt* werden können und dass in den Bergen im Oktober schon Schnee liegen kann. Als *Alternative* nannte der ADAC das Deutschlandticket für Bus und Bahn.",
+        "Beliebte Ziele waren Wanderregionen, Küsten, Seen und Radwege, aber auch Städtereisen und Flüge nach Mallorca. Schwieriger war die Planung für alle, die gern einen *Brückentag* nutzen: 2026 fielen viele Feiertage auf ein Wochenende."
+      ],
+      "woerter": [
+        {
+          "de": "sich verteilen",
+          "en": "to be spread out",
+          "tr": "dağılmak, yayılmak",
+          "sq": "shpërndahem",
+          "uk": "розподілятися",
+          "ar": "يتوزّع",
+          "fa": "پخش شدن، توزیع شدن"
+        },
+        {
+          "de": "der Andrang",
+          "en": "rush, crowd",
+          "tr": "yoğunluk, izdiham",
+          "sq": "dyndja",
+          "uk": "наплив",
+          "ar": "الازدحام",
+          "fa": "ازدحام، هجوم"
+        },
+        {
+          "de": "sperren",
+          "en": "to close, to block",
+          "tr": "kapatmak (yolu)",
+          "sq": "mbyll, bllokoj",
+          "uk": "перекривати",
+          "ar": "يغلق",
+          "fa": "بستن، مسدود کردن"
+        },
+        {
+          "de": "die Alternative",
+          "en": "alternative",
+          "tr": "alternatif",
+          "sq": "alternativa",
+          "uk": "альтернатива",
+          "ar": "البديل",
+          "fa": "جایگزین"
+        },
+        {
+          "de": "der Brückentag",
+          "en": "bridge day (day off between a holiday and the weekend)",
+          "tr": "köprü günü (tatil ile hafta sonu arasındaki iş günü)",
+          "sq": "dita urë (ditë pune mes festës dhe fundjavës)",
+          "uk": "робочий день між святом і вихідними",
+          "ar": "يوم الجسر (يوم عمل بين عطلة رسمية ونهاية الأسبوع)",
+          "fa": "روز بین‌التعطیلین"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welche Bundesländer machten 2026 den Anfang?",
+          "o": [
+            "Hessen, Rheinland-Pfalz und das Saarland",
+            "Bayern und Baden-Württemberg",
+            "Berlin, Brandenburg und Hamburg"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was sollten Autofahrer wissen, die in die Alpen fuhren?",
+          "o": [
+            "Dass die Autobahnen dort kostenlos sind",
+            "Dass Pässe kurzfristig gesperrt werden können",
+            "Dass das Deutschlandticket dort nicht gilt"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum war die Planung mit Brückentagen 2026 schwieriger?",
+          "o": [
+            "Weil die Ferien kürzer waren",
+            "Weil es weniger Flüge gab",
+            "Weil viele Feiertage auf ein Wochenende fielen"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Versetzte Ferien, volle Autobahnen",
+      "absaetze": [
+        "Dass die Herbstferien in Deutschland nicht bundesweit *einheitlich* beginnen, liegt an der Zuständigkeit der Bundesländer für das Schulwesen: Jedes Land legt seine Ferientermine selbst fest. Im Herbst 2026 erstreckte sich die Ferienzeit dadurch über gut einen Monat. Den Auftakt machten am 5. Oktober Hessen, Rheinland-Pfalz und das Saarland, eine Woche später schlossen sich fünf weitere Länder an, darunter Niedersachsen und Sachsen. Mitte Oktober folgten unter anderem Nordrhein-Westfalen, Berlin und Hamburg, am 26. Oktober Baden-Württemberg. Den Schlusspunkt setzte Bayern, wo die Ferien erst am 2. November begannen.",
+        "Für den Reiseverkehr hat diese *Staffelung* Folgen. Der ADAC erwartete zwar ein hohes Verkehrsaufkommen, jedoch in der Regel ein geringeres als im Sommer. Besonders belastet sind die Freitagnachmittage, an denen sich der Verkehr auf den großen Fernstrecken wie der A1, A3, A7, A8 und A9 sowie auf dem Münchner Autobahnring *staut*. Autofahrern mit Ziel in den Alpen wurde geraten, sich auf kurzfristig gesperrte Pässe und auf ersten Schnee in den Bergen einzustellen. Als Alternative zum Auto wurde das Deutschlandticket genannt.",
+        "Gefragt waren Wanderregionen, Küsten, Seen und Radwege ebenso wie Städtereisen und Flüge nach Mallorca oder auf die Kanaren. Wer seinen Urlaub mit Brückentagen verlängern wollte, hatte es 2026 allerdings schwer, da viele Feiertage auf ein Wochenende fielen. Flexible Reisende konnten das Problem zumindest *entschärfen*, indem sie unter der Woche statt am Freitag aufbrachen. Einen leichten Rückgang hatte zuvor die Statistik gezeigt: Im August 2026 wurden in Deutschland 58,7 Millionen *Übernachtungen* gezählt, 1,1 Prozent weniger als im Vorjahresmonat."
+      ],
+      "woerter": [
+        {
+          "de": "einheitlich",
+          "en": "uniform, the same everywhere",
+          "tr": "tek tip, her yerde aynı",
+          "sq": "i njëjtë, i unifikuar",
+          "uk": "єдиний, однаковий",
+          "ar": "موحَّد",
+          "fa": "یکسان، یکدست"
+        },
+        {
+          "de": "die Staffelung",
+          "en": "staggering (spreading over time)",
+          "tr": "kademelendirme",
+          "sq": "shkallëzimi (në kohë)",
+          "uk": "поетапний розподіл",
+          "ar": "التوزيع على مراحل",
+          "fa": "زمان‌بندی پلکانی"
+        },
+        {
+          "de": "sich stauen",
+          "en": "to back up, to jam",
+          "tr": "sıkışmak, tıkanmak (trafik)",
+          "sq": "bllokohem (trafiku)",
+          "uk": "утворювати затор",
+          "ar": "يتكدّس، يزدحم",
+          "fa": "راه‌بندان شدن"
+        },
+        {
+          "de": "entschärfen",
+          "en": "to ease, to defuse",
+          "tr": "hafifletmek, yumuşatmak",
+          "sq": "zbut, lehtësoj",
+          "uk": "пом’якшити",
+          "ar": "يخفّف من حدّة",
+          "fa": "از شدت چیزی کاستن"
+        },
+        {
+          "de": "die Übernachtung",
+          "en": "overnight stay",
+          "tr": "geceleme, konaklama",
+          "sq": "bujtja, qëndrimi për natë",
+          "uk": "ночівля",
+          "ar": "المبيت، ليلة الإقامة",
+          "fa": "اقامت شبانه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum beginnen die Herbstferien nicht bundesweit einheitlich?",
+          "o": [
+            "Weil der ADAC es so empfiehlt",
+            "Weil die Bundesländer für das Schulwesen zuständig sind",
+            "Weil die Feiertage auf ein Wochenende fallen"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wann sind die Autobahnen besonders belastet?",
+          "o": [
+            "An den Freitagnachmittagen",
+            "Unter der Woche am Vormittag",
+            "Am 2. November"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was zeigte die Statistik für August 2026?",
+          "o": [
+            "58,7 Millionen Flüge nach Mallorca",
+            "1,1 Prozent mehr Übernachtungen als im Vorjahresmonat",
+            "1,1 Prozent weniger Übernachtungen als im Vorjahresmonat"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ferien wie eine Welle",
+      "absaetze": [
+        "Wer von außen auf den deutschen Ferienkalender blickt, könnte meinen, er sei mit Absicht unübersichtlich gestaltet worden. Tatsächlich ergibt er sich aus dem föderalen Aufbau des Landes: Da die Schulen *Ländersache* sind, bestimmt jedes der sechzehn Bundesländer selbst, wann seine Schüler freihaben. Im Herbst 2026 hatte das zur Folge, dass sich die Herbstferien wie eine Welle durch das Land bewegten. Hessen, Rheinland-Pfalz und das Saarland waren bereits seit dem 5. Oktober unterwegs, als am 12. Oktober fünf weitere Länder nachzogen; es folgten in kurzen Abständen Mecklenburg-Vorpommern, Nordrhein-Westfalen, dann Berlin, Brandenburg, Hamburg und Sachsen-Anhalt, schließlich Baden-Württemberg. Bayern bildete am 2. November das Schlusslicht – zu einem Zeitpunkt, als in vielen anderen Ländern längst wieder unterrichtet wurde.",
+        "Für den Verkehr bedeutet das eine zeitliche *Entzerrung*. Der ADAC ging zwar von lebhaftem Reiseverkehr aus, rechnete aber damit, dass er hinter dem des Sommers zurückbleiben werde. Am ehesten sei an Freitagnachmittagen mit Staus zu rechnen, insbesondere auf den Fernautobahnen A1, A3, A7, A8 und A9 sowie auf dem Münchner Ring. Wer mit dem Wagen in die Alpen wolle, müsse überdies *einkalkulieren*, dass Pässe kurzfristig gesperrt würden und in den Bergen bereits Schnee liegen könne. Als Ausweichmöglichkeit brachte der Club das Deutschlandticket ins Spiel.",
+        "Weniger günstig fiel 2026 der Kalender für jene aus, die ihren Urlaub gern mit Brückentagen strecken: Die meisten Feiertage fielen auf ein Wochenende, sodass sich kaum zusätzliche freie Tage herausholen ließen. Wer zeitlich *ungebunden* war, konnte dem Gedränge immerhin ausweichen, indem er unter der Woche losfuhr. An Zielen mangelte es nicht – Wanderregionen, Küsten und Seen standen ebenso hoch im Kurs wie Städtereisen oder Flüge nach Mallorca und auf die Kanaren. Die amtliche Statistik hatte für August 2026 allerdings einen leichten *Dämpfer* verzeichnet: 58,7 Millionen Übernachtungen in Deutschland, 1,1 Prozent weniger als im Vorjahresmonat."
+      ],
+      "woerter": [
+        {
+          "de": "die Ländersache",
+          "en": "matter for the federal states to decide",
+          "tr": "eyaletlerin yetki alanındaki konu",
+          "sq": "çështje në kompetencë të landeve",
+          "uk": "справа у компетенції федеральних земель",
+          "ar": "شأن من اختصاص الولايات",
+          "fa": "موضوعی در اختیار ایالت‌ها"
+        },
+        {
+          "de": "die Entzerrung",
+          "en": "spreading out, easing of peaks",
+          "tr": "yoğunluğun zamana yayılması",
+          "sq": "shpërndarja në kohë, shkarkimi i ngarkesës",
+          "uk": "розосередження в часі",
+          "ar": "توزيع الضغط زمنيًا",
+          "fa": "پخش کردن فشار در طول زمان"
+        },
+        {
+          "de": "einkalkulieren",
+          "en": "to factor in, to allow for",
+          "tr": "hesaba katmak",
+          "sq": "marr parasysh, llogaris paraprakisht",
+          "uk": "враховувати, закладати в розрахунок",
+          "ar": "يأخذ في الحسبان",
+          "fa": "در نظر گرفتن، به حساب آوردن"
+        },
+        {
+          "de": "ungebunden",
+          "en": "free, not tied down",
+          "tr": "bağımsız, serbest",
+          "sq": "i lirë, i palidhur",
+          "uk": "вільний, не зв’язаний",
+          "ar": "غير مقيَّد",
+          "fa": "آزاد، بدون قید"
+        },
+        {
+          "de": "der Dämpfer",
+          "en": "setback, damper",
+          "tr": "moral bozan gelişme, hafif düşüş",
+          "sq": "frenim, goditje e lehtë",
+          "uk": "спад, охолодження",
+          "ar": "انتكاسة خفيفة",
+          "fa": "افت، عامل دلسردکننده"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Woraus ergibt sich laut Text der unübersichtliche Ferienkalender?",
+          "o": [
+            "Aus dem föderalen Aufbau des Landes",
+            "Aus den Wünschen des ADAC",
+            "Aus der Lage der Feiertage im Jahr 2026"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Womit rechnete der ADAC?",
+          "o": [
+            "Mit mehr Verkehr als im Sommer",
+            "Mit gesperrten Autobahnen rund um München",
+            "Mit lebhaftem Verkehr, der aber hinter dem des Sommers zurückbleibt"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie konnten zeitlich ungebundene Reisende dem Gedränge ausweichen?",
+          "o": [
+            "Indem sie auf die Kanaren flogen",
+            "Indem sie unter der Woche losfuhren",
+            "Indem sie Brückentage nutzten"
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

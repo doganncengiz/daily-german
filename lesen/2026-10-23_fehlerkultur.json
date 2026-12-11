@@ -1,0 +1,431 @@
+{
+  "id": "fehlerkultur",
+  "kurz": "Fehlerkultur",
+  "untertitel": "Ein Team lernt aus einem falschen Paket",
+  "datum": "2026-10-23",
+  "bereich": "Arbeit und Geld",
+  "texte": {
+    "A1": {
+      "titel": "Ein Fehler im Lager",
+      "absaetze": [
+        "Diese Geschichte ist erfunden. Murat Aksoy arbeitet in einem *Lager* in Hannover. Er leitet ein Team. Das Team packt Pakete für eine Online-Firma. Eine Kundin bestellt eine *Jacke* für den Winter. Aber im Paket sind zwei Paar *Handschuhe*. Das ist ein *Fehler*.",
+        "Murat spricht mit seinem Team. Er ist nicht böse. Er sagt: „Fehler passieren. Wir lernen daraus.“ Das Team sucht den Grund. Der Grund ist einfach: Das Team liest die Liste nur einmal.",
+        "Jetzt gibt es eine neue Regel. Das Team *prüft* jede Liste zweimal. Die Firma gibt dem Team kleine Scanner. Neue Kollegen machen einen Kurs. Am Freitag sprechen alle über ihre Ideen. Und die Kundin? Sie bekommt ihre Jacke und einen Gutschein."
+      ],
+      "woerter": [
+        {
+          "de": "das Lager",
+          "en": "warehouse",
+          "tr": "depo",
+          "sq": "magazina",
+          "uk": "склад",
+          "ar": "المستودع",
+          "fa": "انبار"
+        },
+        {
+          "de": "die Jacke",
+          "en": "jacket",
+          "tr": "ceket, mont",
+          "sq": "xhaketa",
+          "uk": "куртка",
+          "ar": "السترة",
+          "fa": "کاپشن، ژاکت"
+        },
+        {
+          "de": "der Handschuh",
+          "en": "glove",
+          "tr": "eldiven",
+          "sq": "doreza",
+          "uk": "рукавичка",
+          "ar": "القفاز",
+          "fa": "دستکش"
+        },
+        {
+          "de": "der Fehler",
+          "en": "mistake",
+          "tr": "hata",
+          "sq": "gabimi",
+          "uk": "помилка",
+          "ar": "الخطأ",
+          "fa": "اشتباه"
+        },
+        {
+          "de": "prüfen",
+          "en": "to check",
+          "tr": "kontrol etmek",
+          "sq": "kontrolloj",
+          "uk": "перевіряти",
+          "ar": "يفحص، يراجع",
+          "fa": "بررسی کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo arbeitet Murat Aksoy?",
+          "o": [
+            "In einem Restaurant",
+            "In einem Lager",
+            "In einer Schule"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was ist im Paket der Kundin?",
+          "o": [
+            "Zwei Paar Handschuhe",
+            "Eine Jacke",
+            "Ein Scanner"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was ist die neue Regel?",
+          "o": [
+            "Das Team arbeitet auch am Sonntag.",
+            "Die Kundin bezahlt zweimal.",
+            "Das Team prüft jede Liste zweimal."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Falsches Paket, gute Lösung",
+      "absaetze": [
+        "In einem Lager in Hannover passierte ein Fehler. Eine Kundin hatte bei einem Online-Händler eine Winterjacke bestellt, aber sie bekam zwei Paar Handschuhe. Die Geschichte ist *erfunden*, aber so etwas kann in jeder Firma passieren.",
+        "Der Teamleiter Murat Aksoy machte eine kurze *Besprechung* mit seinem Team. Er suchte keinen *Schuldigen*. Er wollte nur wissen, warum der Fehler passiert war. Die Antwort war einfach: Niemand hatte die Packliste zweimal geprüft. „Fehler passieren“, sagte er. „Wichtig ist, dass wir daraus lernen.“",
+        "Danach änderte das Team seine Arbeit. Jede Packliste wird jetzt doppelt geprüft, und die Firma gab den Mitarbeitern Handscanner. Neue Kollegen bekommen eine *Schulung*, weil sie die Arbeit noch nicht gut kennen. Wenn jemand eine Idee hat, kann er sie am Freitag im Gespräch sagen. Die Kundin bekam am Ende ihre Jacke und dazu einen *Gutschein*."
+      ],
+      "woerter": [
+        {
+          "de": "erfunden",
+          "en": "invented, made up",
+          "tr": "uydurma, kurgusal",
+          "sq": "i shpikur",
+          "uk": "вигаданий",
+          "ar": "مُختلَق، خيالي",
+          "fa": "ساختگی، خیالی"
+        },
+        {
+          "de": "die Besprechung",
+          "en": "meeting",
+          "tr": "toplantı",
+          "sq": "mbledhja",
+          "uk": "нарада",
+          "ar": "الاجتماع",
+          "fa": "جلسه"
+        },
+        {
+          "de": "der Schuldige",
+          "en": "person to blame, culprit",
+          "tr": "suçlu",
+          "sq": "fajtori",
+          "uk": "винний",
+          "ar": "المذنب",
+          "fa": "مقصر"
+        },
+        {
+          "de": "die Schulung",
+          "en": "training course",
+          "tr": "eğitim, kurs",
+          "sq": "trajnimi",
+          "uk": "навчання, тренінг",
+          "ar": "الدورة التدريبية",
+          "fa": "دوره آموزشی"
+        },
+        {
+          "de": "der Gutschein",
+          "en": "voucher",
+          "tr": "hediye çeki, kupon",
+          "sq": "kuponi",
+          "uk": "ваучер, купон",
+          "ar": "القسيمة",
+          "fa": "کوپن، بن خرید"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was hatte die Kundin bestellt?",
+          "o": [
+            "Eine Winterjacke",
+            "Zwei Paar Handschuhe",
+            "Einen Handscanner"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum passierte der Fehler?",
+          "o": [
+            "Die Kundin hatte falsch bestellt.",
+            "Der Teamleiter war krank.",
+            "Niemand hatte die Packliste zweimal geprüft."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum bekommen neue Kollegen eine Schulung?",
+          "o": [
+            "Weil sie mehr Geld möchten",
+            "Weil sie die Arbeit noch nicht gut kennen",
+            "Weil sie am Freitag frei haben"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Fehler passieren – und dann?",
+      "absaetze": [
+        "Im Oktober 2026 veröffentlichte die Deutsche Gesetzliche Unfallversicherung (DGUV) eine Befragung von *Auszubildenden*. 98 Prozent von ihnen finden einen respektvollen *Umgang* im Betrieb wichtig oder sehr wichtig. 96 Prozent möchten bei der Arbeit Neues lernen und sich weiterentwickeln. Aber wie sieht das im Alltag aus? Ein erfundenes Beispiel zeigt eine Möglichkeit.",
+        "Im Lager eines Online-Händlers in Hannover bekam eine Kundin statt einer Winterjacke zwei Paar Handschuhe. Teamleiter Murat Aksoy berief eine kurze Besprechung ein. Er fragte nicht, wer schuld war, sondern konzentrierte sich auf den *Ablauf*. Dabei zeigte sich, dass niemand die Packliste zweimal geprüft hatte. „Fehler passieren“, sagte er. „Wichtig ist, dass wir daraus lernen, damit sie sich nicht wiederholen.“",
+        "Das Team schrieb das Ergebnis in ein *Protokoll*, das alle im Intranet lesen können, auch die Kollegen, die nicht dabei waren. Außerdem gilt seitdem eine neue Regel: Packlisten werden doppelt geprüft. Dafür stellt die Firma Handscanner zur Verfügung. Neue Mitarbeiter, die sich erst an die Arbeit *gewöhnen* müssen, bekommen Schulungen. Wer eine Idee hat, kann sie freitags im Feedback-Gespräch nennen. Die Kundin erhielt übrigens ihre Jacke und dazu einen Gutschein."
+      ],
+      "woerter": [
+        {
+          "de": "der/die Auszubildende",
+          "en": "apprentice, trainee",
+          "tr": "çırak, meslek eğitimi gören kişi",
+          "sq": "nxënësi në formim profesional, praktikanti",
+          "uk": "учень на виробництві, стажер",
+          "ar": "المتدرّب المهني",
+          "fa": "کارآموز"
+        },
+        {
+          "de": "der Umgang",
+          "en": "the way people treat each other",
+          "tr": "davranış biçimi, muamele",
+          "sq": "sjellja, mënyra e trajtimit",
+          "uk": "поводження, ставлення",
+          "ar": "التعامل",
+          "fa": "رفتار، برخورد"
+        },
+        {
+          "de": "der Ablauf",
+          "en": "process, procedure",
+          "tr": "süreç, işleyiş",
+          "sq": "rrjedha e punës, procesi",
+          "uk": "перебіг, процес",
+          "ar": "سير العمل",
+          "fa": "روند، جریان کار"
+        },
+        {
+          "de": "das Protokoll",
+          "en": "minutes, record",
+          "tr": "tutanak",
+          "sq": "procesverbali",
+          "uk": "протокол",
+          "ar": "المحضر",
+          "fa": "صورت‌جلسه"
+        },
+        {
+          "de": "sich gewöhnen an",
+          "en": "to get used to",
+          "tr": "alışmak",
+          "sq": "mësohem me",
+          "uk": "звикати до",
+          "ar": "يعتاد على",
+          "fa": "عادت کردن به"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was finden 98 Prozent der befragten Auszubildenden wichtig?",
+          "o": [
+            "Ein hohes Gehalt",
+            "Kurze Arbeitszeiten",
+            "Einen respektvollen Umgang"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Worauf konzentrierte sich Murat Aksoy in der Besprechung?",
+          "o": [
+            "Auf den Ablauf",
+            "Auf die Frage, wer schuld war",
+            "Auf die Kosten des Pakets"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wo können die Kollegen das Protokoll lesen?",
+          "o": [
+            "In der Zeitung",
+            "Im Intranet",
+            "Auf der Packliste"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Aus Fehlern lernen statt Schuldige suchen",
+      "absaetze": [
+        "Wie wichtig ein gutes Lernklima im Betrieb ist, zeigt eine Befragung der Deutschen Gesetzlichen Unfallversicherung (DGUV), deren Ergebnisse im Oktober 2026 veröffentlicht wurden. 98 Prozent der befragten Auszubildenden halten respektvollen Umgang und *Wertschätzung* für wichtig oder sehr wichtig; 96 Prozent legen Wert darauf, Neues zu lernen und sich weiterzuentwickeln. Wie sich das praktisch umsetzen lässt, veranschaulicht ein erfundenes Beispiel aus der Logistik.",
+        "Im Lager eines Online-Händlers in Hannover wurde einer Kundin statt der bestellten Winterjacke ein Paket mit zwei Paar Handschuhen zugeschickt. Teamleiter Murat Aksoy berief daraufhin eine kurze Besprechung ein. Statt einzelnen Kollegen Vorwürfe zu machen, nahm er den Arbeitsablauf unter die Lupe und fand die *Fehlerquelle* schnell: Die Packliste war nicht ein zweites Mal kontrolliert worden. „Fehler passieren“, stellte er fest. „Wichtig ist, dass wir daraus lernen, damit sie sich nicht wiederholen.“",
+        "Das Ergebnis wurde protokolliert und im Intranet abgelegt, sodass auch Abwesende es nachlesen können. Zudem wird nun jeder Arbeitsschritt dokumentiert. Als neue *Vorgabe* gilt die doppelte Prüfung der Packlisten, für die das Unternehmen Handscanner bereitstellt. Schulungen sollen dazu *beitragen*, dass alle bei Regeln, Technik und Methoden auf dem letzten Stand sind – besonders neue Mitarbeiter, die sich erst einarbeiten müssen.",
+        "Kritik wird dabei nicht ignoriert, sondern *berücksichtigt*: Verbesserungsvorschläge können im Feedback-Gespräch am Freitag eingebracht werden. Auf diese Weise lassen sich Abläufe optimieren, Kosten sparen und Zeit gewinnen. Am Ende fasste Aksoy die Regeln für die folgende Woche zusammen, sodass jeder wusste, wofür er zuständig war. Die Kundin erhielt ihre Jacke und dazu einen Gutschein."
+      ],
+      "woerter": [
+        {
+          "de": "die Wertschätzung",
+          "en": "appreciation, esteem",
+          "tr": "takdir, değer verme",
+          "sq": "vlerësimi, respekti",
+          "uk": "повага, визнання",
+          "ar": "التقدير",
+          "fa": "قدردانی، ارج نهادن"
+        },
+        {
+          "de": "die Fehlerquelle",
+          "en": "source of error",
+          "tr": "hata kaynağı",
+          "sq": "burimi i gabimit",
+          "uk": "джерело помилки",
+          "ar": "مصدر الخطأ",
+          "fa": "منشأ خطا"
+        },
+        {
+          "de": "die Vorgabe",
+          "en": "requirement, guideline",
+          "tr": "yönerge, kural",
+          "sq": "udhëzimi, kërkesa",
+          "uk": "вимога, настанова",
+          "ar": "التعليمات المُلزِمة",
+          "fa": "دستورالعمل، الزام"
+        },
+        {
+          "de": "beitragen zu",
+          "en": "to contribute to",
+          "tr": "katkıda bulunmak",
+          "sq": "kontribuoj në",
+          "uk": "сприяти",
+          "ar": "يساهم في",
+          "fa": "کمک کردن به، سهم داشتن در"
+        },
+        {
+          "de": "berücksichtigen",
+          "en": "to take into account",
+          "tr": "dikkate almak",
+          "sq": "marr parasysh",
+          "uk": "враховувати",
+          "ar": "يأخذ بعين الاعتبار",
+          "fa": "در نظر گرفتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was war die Fehlerquelle im Lager?",
+          "o": [
+            "Die Kundin hatte die falsche Adresse angegeben.",
+            "Die Packliste war nicht ein zweites Mal kontrolliert worden.",
+            "Die Handscanner waren defekt."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wozu sollen die Schulungen beitragen?",
+          "o": [
+            "Dass alle auf dem letzten Stand sind",
+            "Dass weniger Mitarbeiter gebraucht werden",
+            "Dass die Besprechungen kürzer werden"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie geht das Team mit Kritik um?",
+          "o": [
+            "Sie wird nur schriftlich angenommen.",
+            "Sie wird ignoriert.",
+            "Sie wird berücksichtigt und kann freitags eingebracht werden."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Fehlerkultur: Der Blick auf den Ablauf",
+      "absaetze": [
+        "Dass Auszubildende von ihrem Betrieb mehr erwarten als das bloße Einüben von Handgriffen, *belegt* eine Befragung der Deutschen Gesetzlichen Unfallversicherung (DGUV), die im Oktober 2026 vorgestellt wurde. Demnach seien respektvoller Umgang und Wertschätzung für 98 Prozent der Befragten wichtig oder sehr wichtig; 96 Prozent gaben an, sie wollten Neues lernen und sich weiterentwickeln. Wie ein Team diesem Anspruch im Alltag gerecht werden könnte, lässt sich an einem erfundenen Fall durchspielen.",
+        "Angenommen, im Lager eines Online-Händlers in Hannover wäre einer Kundin statt der bestellten Winterjacke ein Paket mit zwei Paar Handschuhen zugegangen. Der Teamleiter, er heiße Murat Aksoy, hätte nun die Wahl: Er könnte nach einem Schuldigen suchen, oder er könnte fragen, an welcher Stelle der Ablauf *versagt* hat. Im Beispiel entscheidet er sich für das Zweite und beruft eine kurze Besprechung ein. Dabei stellt sich heraus, dass die Packliste kein zweites Mal geprüft worden war. Fehler passierten nun einmal, sagt Aksoy; entscheidend sei, dass man daraus lerne, damit sie sich nicht wiederholten.",
+        "Das Ergebnis wird protokolliert und im Intranet hinterlegt, damit auch jene es *nachvollziehen* können, die an der Besprechung nicht teilgenommen haben. Jeder Arbeitsschritt wird dokumentiert, um eine Fehlerquelle später ausfindig zu machen. Packlisten sind fortan doppelt zu prüfen, wofür das Unternehmen Handscanner bereitstellt. Neue Kräfte, die mit den Abläufen noch nicht *vertraut* sind, werden geschult, und auch die übrige Belegschaft soll durch Schulungen bei Regeln, Technik und Methoden auf dem letzten Stand bleiben.",
+        "Hinzu kommt ein fester Ort für Einwände: Wer eine Idee oder Kritik hat, bringt sie freitags im Feedback-Gespräch vor, wo sie nicht übergangen, sondern berücksichtigt wird. So ließen sich Abläufe optimieren, Kosten sparen und Zeit gewinnen. Zum Schluss fasst Aksoy die Regeln für die kommende Woche zusammen, sodass die *Zuständigkeiten* geklärt sind. Die Kundin hat ihre Jacke erhalten, samt einem Gutschein."
+      ],
+      "woerter": [
+        {
+          "de": "belegen",
+          "en": "to prove, to show (with evidence)",
+          "tr": "kanıtlamak, ortaya koymak",
+          "sq": "dëshmoj, vërtetoj",
+          "uk": "підтверджувати, свідчити",
+          "ar": "يثبت، يدلّ على",
+          "fa": "ثابت کردن، نشان دادن"
+        },
+        {
+          "de": "versagen",
+          "en": "to fail",
+          "tr": "başarısız olmak, işlememek",
+          "sq": "dështoj",
+          "uk": "давати збій, підводити",
+          "ar": "يفشل، يتعطّل",
+          "fa": "ناکام ماندن، از کار افتادن"
+        },
+        {
+          "de": "nachvollziehen",
+          "en": "to follow, to understand how something came about",
+          "tr": "anlamak, takip edebilmek",
+          "sq": "kuptoj, ndjek arsyetimin",
+          "uk": "простежити, зрозуміти",
+          "ar": "يتتبّع، يفهم",
+          "fa": "پی بردن، درک کردن"
+        },
+        {
+          "de": "vertraut",
+          "en": "familiar (with)",
+          "tr": "aşina",
+          "sq": "i familjarizuar, i njohur me",
+          "uk": "обізнаний, знайомий (з)",
+          "ar": "مُلِمّ (بـ)، معتاد على",
+          "fa": "آشنا (با)"
+        },
+        {
+          "de": "die Zuständigkeit",
+          "en": "responsibility, remit",
+          "tr": "sorumluluk alanı, yetki",
+          "sq": "përgjegjësia, kompetenca",
+          "uk": "сфера відповідальності, компетенція",
+          "ar": "الاختصاص، المسؤولية",
+          "fa": "حوزه مسئولیت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Vor welcher Wahl steht der Teamleiter im Beispiel?",
+          "o": [
+            "Einen Schuldigen zu suchen oder zu fragen, wo der Ablauf versagt hat",
+            "Die Kundin anzurufen oder ihr zu schreiben",
+            "Das Team zu vergrößern oder zu verkleinern"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wozu wird das Ergebnis im Intranet hinterlegt?",
+          "o": [
+            "Damit die Kundin es lesen kann",
+            "Damit die DGUV es auswerten kann",
+            "Damit es auch jene nachvollziehen können, die nicht teilgenommen haben"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was geschieht mit Ideen und Kritik im Feedback-Gespräch?",
+          "o": [
+            "Sie werden an die Geschäftsführung weitergeleitet.",
+            "Sie werden berücksichtigt.",
+            "Sie werden erst im folgenden Monat besprochen."
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

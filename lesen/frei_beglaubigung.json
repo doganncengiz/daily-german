@@ -1,0 +1,430 @@
+{
+  "id": "beglaubigung",
+  "kurz": "Beglaubigte Kopien",
+  "untertitel": "Olena klärt, welche Fassung ihres Zeugnisses verlangt wird",
+  "bereich": "Ämter und Papiere",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Olena braucht eine Kopie",
+      "absaetze": [
+        "Olena wohnt in Berlin. Sie möchte eine staatliche Schule besuchen. Für die Bewerbung braucht sie ihr *Zeugnis*. Es ist nicht auf Deutsch. Die Schule verlangt in ihrem Fall eine deutsche *Übersetzung* und eine beglaubigte Kopie. Olena fragt zuerst nach den genauen Unterlagen.",
+        "Eine dafür ermächtigte Übersetzerin übersetzt das Zeugnis. Danach geht Olena mit dem *Original*, der Übersetzung und der Kopie zum Bürgeramt. Die Mitarbeiterin vergleicht die Papiere. Die *Beglaubigung* bestätigt: Die Kopie zeigt dasselbe wie das Original. Sie macht aus dem Zeugnis keinen deutschen Abschluss. Olena bezahlt und nimmt die Dokumente mit. Das Original bleibt in ihrer *Mappe*. Die verlangten Unterlagen schickt sie an die Schule."
+      ],
+      "fragen": [
+        {
+          "q": "Welches Dokument braucht Olena für ihre Bewerbung?",
+          "o": [
+            "Ihr Schulzeugnis.",
+            "Ihre Geburtsurkunde.",
+            "Ihren Arbeitsvertrag."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wer übersetzt das Zeugnis für Olena?",
+          "o": [
+            "Die Mitarbeiterin am Bürgeramt selbst.",
+            "Eine dafür ermächtigte Übersetzerin.",
+            "Eine Bekannte ohne entsprechende Ermächtigung."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was bestätigt die Beglaubigung der Kopie?",
+          "o": [
+            "Der Abschluss ist einem deutschen Abschluss gleichwertig.",
+            "Die Schule hat die Bewerbung angenommen.",
+            "Die Kopie stimmt mit dem Original überein."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "das Zeugnis",
+          "en": "certificate, school report",
+          "tr": "belge, karne",
+          "sq": "certifikatë, dëftesë",
+          "uk": "довідка, свідоцтво",
+          "ar": "شهادة",
+          "fa": "گواهی، کارنامه"
+        },
+        {
+          "de": "die Übersetzung",
+          "en": "translation",
+          "tr": "çeviri",
+          "sq": "përkthim",
+          "uk": "переклад",
+          "ar": "ترجمة",
+          "fa": "ترجمه"
+        },
+        {
+          "de": "das Original",
+          "en": "original",
+          "tr": "asıl, orijinal",
+          "sq": "origjinal",
+          "uk": "оригінал",
+          "ar": "النسخة الأصلية",
+          "fa": "نسخه اصلی"
+        },
+        {
+          "de": "die Beglaubigung",
+          "en": "official certification of a copy",
+          "tr": "kopyanın resmî onayı",
+          "sq": "vërtetim zyrtar i kopjes",
+          "uk": "офіційне засвідчення копії",
+          "ar": "تصديق رسمي على نسخة",
+          "fa": "تأیید رسمی برابر اصل بودن کپی"
+        },
+        {
+          "de": "die Mappe",
+          "en": "folder",
+          "tr": "dosya",
+          "sq": "dosje",
+          "uk": "папка",
+          "ar": "ملف",
+          "fa": "پوشه"
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Zwei verschiedene Aufgaben",
+      "absaetze": [
+        "Olena wollte sich bei einer staatlichen Schule in Berlin bewerben. Ihr Schulzeugnis war nicht auf Deutsch. Auf der Liste für ihre Bewerbung standen eine Übersetzung und eine beglaubigte Kopie. Olena fragte bei der Schule nach, weil sie die Dokumente nicht in der falschen Form schicken wollte.",
+        "Sie suchte eine *ermächtigte* Übersetzerin. Diese erklärte ihr den Auftrag und den Preis. Nach der Übersetzung vereinbarte Olena einen Termin beim Bürgeramt. Sie brachte das vollständige Original, die Übersetzung und die Kopie mit. Die Mitarbeiterin *verglich* die Kopie mit dem Original.",
+        "Der *Stempel* bestätigte die Übereinstimmung. Er bedeutete nicht, dass ihr Abschluss nun automatisch einem deutschen Abschluss entsprach. Olena kontrollierte alle *Seiten* und bezahlte die Gebühr. Das Original nahm sie wieder mit. Zu Hause legte sie die verlangten Dokumente in einen *Umschlag* für die Schule. Eine Kopie ihrer Bewerbung behielt sie selbst, damit sie später nichts verwechselte."
+      ],
+      "fragen": [
+        {
+          "q": "Warum fragt Olena zuerst bei der Schule nach?",
+          "o": [
+            "Sie möchte den Preis des Bürgeramts selbst bestimmen.",
+            "Sie möchte die Dokumente in der richtigen Form schicken.",
+            "Sie möchte die Übersetzung durch ihren eigenen Text ersetzen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wann vereinbart Olena den Termin beim Bürgeramt?",
+          "o": [
+            "Nachdem die Schule ihre Bewerbung erhalten hat.",
+            "Nachdem sie den Umschlag verschickt hat.",
+            "Nachdem die Übersetzung fertig ist."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum behält Olena eine Kopie ihrer Bewerbung?",
+          "o": [
+            "Sie möchte später nichts verwechseln.",
+            "Sie möchte später das Original wegwerfen.",
+            "Sie möchte später den Stempel selbst ändern."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "ermächtigt",
+          "en": "officially authorised",
+          "tr": "resmen yetkilendirilmiş",
+          "sq": "i autorizuar zyrtarisht",
+          "uk": "офіційно уповноважений",
+          "ar": "مخوّل رسميًا",
+          "fa": "دارای مجوز رسمی"
+        },
+        {
+          "de": "vergleichen",
+          "en": "compare",
+          "tr": "karşılaştırmak",
+          "sq": "krahasoj",
+          "uk": "порівнювати",
+          "ar": "قارن",
+          "fa": "مقایسه کردن"
+        },
+        {
+          "de": "der Stempel",
+          "en": "stamp",
+          "tr": "damga, mühür",
+          "sq": "vulë",
+          "uk": "печатка, штамп",
+          "ar": "ختم",
+          "fa": "مهر"
+        },
+        {
+          "de": "die Seite",
+          "en": "page, side",
+          "tr": "sayfa, taraf",
+          "sq": "faqe, anë",
+          "uk": "сторінка, бік",
+          "ar": "صفحة، جانب",
+          "fa": "صفحه، طرف"
+        },
+        {
+          "de": "der Umschlag",
+          "en": "envelope",
+          "tr": "zarf",
+          "sq": "zarf",
+          "uk": "конверт",
+          "ar": "ظرف",
+          "fa": "پاکت"
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Nicht jeder Stempel sagt dasselbe",
+      "absaetze": [
+        "Olena wollte sich an einer staatlichen Schule in Berlin bewerben. Für ihr ausländisches Schulzeugnis verlangte die Schule eine deutsche Übersetzung und eine beglaubigte Kopie. Bevor Olena Geld ausgab, fragte sie nach den genauen Anforderungen. Sie wollte vermeiden, dass eine gewöhnliche Fotokopie zurückgeschickt wurde und sie die Unterlagen erneut besorgen musste.",
+        "In der offiziellen Datenbank der Justiz suchte sie nach einer passenden Übersetzerin. Sie wählte eine Frau, die für solche Übersetzungen ermächtigt war, und klärte den *Umfang* des Auftrags. Danach kümmerte sie sich um die Kopie. Beim Berliner Bürgeramt legte sie das vollständige Original, die Übersetzung und die benötigte Abschrift vor. Die Mitarbeiterin prüfte die *Übereinstimmung* der Dokumente. Olena sah zu, wie die Seiten miteinander verbunden und mit einem Vermerk versehen wurden.",
+        "Die beglaubigte Kopie bestätigte nicht die *Gleichwertigkeit* ihres Abschlusses. Auch die Übersetzung war eine eigene Leistung und nicht einfach im Stempel enthalten. Olena kontrollierte, ob der Name richtig geschrieben war und keine Seite fehlte. Das Original nahm sie zurück und bewahrte es sicher auf. Die für die *Bewerbung* verlangten Fassungen verschickte sie an die Schule. Auf ihrer Liste notierte sie die *Abgabe*, damit sie später wusste, welche Schritte bereits erledigt waren."
+      ],
+      "fragen": [
+        {
+          "q": "Was möchte Olena durch die Nachfrage vor der Bezahlung vermeiden?",
+          "o": [
+            "Dass die Schule ihr Original behält und sie deshalb ihren Abschluss wiederholen muss.",
+            "Dass die Übersetzerin ihren Namen prüft und sie deshalb eine neue Bewerbung schreiben muss.",
+            "Dass eine gewöhnliche Fotokopie zurückkommt und sie Unterlagen neu besorgen muss."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie findet Olena eine Übersetzerin mit der passenden Berechtigung?",
+          "o": [
+            "Sie sucht in der offiziellen Datenbank der Justiz.",
+            "Sie wählt einen Namen aus dem Vermerk auf der Kopie.",
+            "Sie fragt eine andere Bewerberin in der Warteschlange."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was erklärt der Text zusätzlich zur Aufgabe des Beglaubigungsstempels?",
+          "o": [
+            "Die Übersetzung wird durch das Verbinden der Seiten automatisch erstellt.",
+            "Die Übersetzung ist eine eigene Leistung und nicht im Stempel enthalten.",
+            "Die Übersetzung entfällt, wenn die Kopie später bei der Schule ankommt."
+          ],
+          "c": 1
+        }
+      ],
+      "woerter": [
+        {
+          "de": "der Umfang",
+          "en": "extent, scope",
+          "tr": "kapsam, ölçü",
+          "sq": "masë, shtrirje",
+          "uk": "обсяг",
+          "ar": "نطاق، مدى",
+          "fa": "میزان، گستره"
+        },
+        {
+          "de": "die Übereinstimmung",
+          "en": "correspondence, matching content",
+          "tr": "uyuşma, aynı olma",
+          "sq": "përputhje",
+          "uk": "відповідність",
+          "ar": "تطابق",
+          "fa": "مطابقت"
+        },
+        {
+          "de": "die Gleichwertigkeit",
+          "en": "equivalence",
+          "tr": "denklik",
+          "sq": "barasvlershmëri",
+          "uk": "еквівалентність",
+          "ar": "تكافؤ",
+          "fa": "هم‌ارزی"
+        },
+        {
+          "de": "die Bewerbung",
+          "en": "application for admission to a school",
+          "tr": "okula kabul başvurusu",
+          "sq": "kërkesë për pranim në shkollë",
+          "uk": "заява на вступ до навчального закладу",
+          "ar": "طلب الالتحاق بمدرسة",
+          "fa": "درخواست پذیرش در مدرسه"
+        },
+        {
+          "de": "die Abgabe",
+          "en": "submission, handing in",
+          "tr": "teslim",
+          "sq": "dorëzim",
+          "uk": "здача",
+          "ar": "تسليم",
+          "fa": "تحویل"
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Erst die Anforderungen, dann der Auftrag",
+      "absaetze": [
+        "Für ihre Bewerbung an einer staatlichen Berliner Schule sollte Olena eine deutsche Übersetzung ihres ausländischen Schulzeugnisses sowie eine beglaubigte Kopie einreichen. Die Liste klang zunächst nach einer einzigen Dienstleistung. Bei einer Nachfrage wurde jedoch deutlich, dass die Übersetzung und die amtliche Beglaubigung unterschiedliche Aufgaben erfüllen. Olena klärte deshalb die gewünschte Form, bevor sie Termine vereinbarte und Kosten auslöste.",
+        "Über die offizielle Datenbank der Justiz fand sie eine ermächtigte Übersetzerin für ihre Sprache. Sie fragte nach Preis, Bearbeitungszeit und der erforderlichen Vorlage. Die fertige Übersetzung sollte die Schule später zusammen mit den anderen Unterlagen erhalten. Anschließend vereinbarte Olena einen Termin beim Bürgeramt. Für die *amtliche* Beglaubigung brachte sie das vollständige Original, die Übersetzung und die Kopie mit. Das Berliner Bürgeramt nennt für fremdsprachige Unterlagen grundsätzlich zusätzliche Anforderungen an die Übersetzung.",
+        "Beim Termin wurde die Kopie mit dem Original *abgeglichen*. Der Beglaubigungsvermerk bestätigte deren Übereinstimmung; eine Anerkennung des Schulabschlusses war damit nicht verbunden. Olena prüfte nach der Bearbeitung, ob sämtliche Seiten enthalten waren und ihr Name korrekt wiedergegeben wurde. Auch die *Vollständigkeit* der Übersetzung kontrollierte sie anhand der Seitenfolge, ohne selbst deren sprachliche Richtigkeit beurteilen zu können.",
+        "Zu Hause stellte sie die Unterlagen nach der Liste der *Empfängerstelle* zusammen. Das Original blieb in ihrer persönlichen Mappe. Bevor sie den Umschlag verschloss, fotografierte sie dessen Inhalt als Gedächtnisstütze für ihre eigene Ablage. Die *Versandbestätigung* legte sie später zur Bewerbungskopie. Falls die Schule noch etwas nachfragen würde, konnte sie auf den vorbereiteten Ordner zurückgreifen."
+      ],
+      "fragen": [
+        {
+          "q": "Welche ursprüngliche Vorstellung korrigiert Olena nach ihrer Nachfrage?",
+          "o": [
+            "Übersetzung und Beglaubigung erfüllen getrennte Aufgaben statt eine einzige Dienstleistung zu sein.",
+            "Übersetzung und Beglaubigung dürfen zusammen nur von der aufnehmenden Schule ausgeführt werden.",
+            "Übersetzung und Beglaubigung müssen erst nach der Anerkennung ihres Abschlusses beantragt werden."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche Grenze hat Olenas eigene Kontrolle der fertigen Übersetzung?",
+          "o": [
+            "Sie prüft die sprachliche Richtigkeit, kann aber die Zahl der Seiten nicht selbst feststellen.",
+            "Sie prüft die Seitenfolge, kann aber die sprachliche Richtigkeit nicht selbst beurteilen.",
+            "Sie prüft die Anerkennung des Abschlusses, kann aber die Schreibweise ihres Namens nicht vergleichen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum fotografiert Olena den Inhalt des Umschlags vor dem Verschließen?",
+          "o": [
+            "Das Foto dient als Ersatz für die verlangten Unterlagen der Schule.",
+            "Das Foto dient als neuer Beglaubigungsvermerk für die Übersetzerin.",
+            "Das Foto dient als Gedächtnisstütze für ihre eigene Ablage."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "amtlich",
+          "en": "official",
+          "tr": "resmî",
+          "sq": "zyrtar",
+          "uk": "офіційний",
+          "ar": "رسمي",
+          "fa": "رسمی"
+        },
+        {
+          "de": "abgleichen",
+          "en": "compare and check",
+          "tr": "karşılaştırıp kontrol etmek",
+          "sq": "krahasoj e kontrolloj",
+          "uk": "звіряти",
+          "ar": "طابق وقارن",
+          "fa": "تطبیق دادن"
+        },
+        {
+          "de": "die Vollständigkeit",
+          "en": "completeness",
+          "tr": "eksiksizlik",
+          "sq": "plotësi",
+          "uk": "повнота",
+          "ar": "اكتمال",
+          "fa": "کامل بودن"
+        },
+        {
+          "de": "die Empfängerstelle",
+          "en": "office receiving the documents",
+          "tr": "belgeleri alan kurum",
+          "sq": "institucion që merr dokumentet",
+          "uk": "установа-одержувач документів",
+          "ar": "الجهة المستلمة للمستندات",
+          "fa": "مرجع دریافت‌کننده مدارک"
+        },
+        {
+          "de": "die Versandbestätigung",
+          "en": "dispatch confirmation",
+          "tr": "gönderim onayı",
+          "sq": "konfirmim dërgimi",
+          "uk": "підтвердження відправлення",
+          "ar": "تأكيد الإرسال",
+          "fa": "تأیید ارسال"
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Eine Kopie ist noch keine Anerkennung",
+      "absaetze": [
+        "Olena hatte die Unterlagenliste einer staatlichen Berliner Schule vor sich, bei der sie sich bewerben wollte. Für ihr ausländisches Schulzeugnis wurden eine deutsche Übersetzung und eine beglaubigte Kopie verlangt. Zunächst hielt sie beides für einen einzigen Vorgang. Eine Nachfrage bei der Schule klärte jedoch, welche *Dokumentenfassung* jeweils benötigt wurde. Erst danach erteilte sie einen Übersetzungsauftrag, damit sie nicht für eine Fassung bezahlte, die später ungeeignet wäre.",
+        "In der offiziellen Datenbank der Justiz fand sie eine für ihre Sprache ermächtigte Übersetzerin. Sie besprach den Auftrag, die voraussichtliche Bearbeitung und die benötigten Vorlagen. Die Übersetzerin erläuterte, ihre Arbeit betreffe die sprachliche Übertragung des Dokuments; eine Entscheidung über die Anerkennung des Abschlusses werde dadurch nicht ersetzt. Olena notierte sich diese *Abgrenzung*. Sie hatte nicht nur einen Stempel gesucht, sondern musste verschiedene Anforderungen der Schule erfüllen.",
+        "Für die amtliche Beglaubigung vereinbarte sie anschließend einen Termin beim Bürgeramt. Sie legte das vollständige Original, die Übersetzung und die Kopie vor. Die Mitarbeiterin prüfte, ob die Abschrift dem vorgelegten Dokument entsprach. Der *Beglaubigungsvermerk* bescheinigte diese Übereinstimmung. Über die fachliche Gleichwertigkeit des Abschlusses sagte er nichts aus. Olena sah nach, ob alle Seiten erfasst waren und der Name in den verschiedenen Fassungen einheitlich geschrieben wurde. Eine fehlende Rückseite hätte sonst einen weiteren Termin erforderlich machen können.",
+        "Zu Hause ordnete sie die Dokumente entsprechend der Liste der Schule. Das Original nahm sie ausdrücklich aus dem Versandstapel heraus und legte es in ihre persönliche Mappe. Die verlangten Unterlagen wurden zusammen verschickt. Mit der *Empfangsbestätigung*, die später eintraf, ergänzte sie ihre Ablage. Für eine mögliche *Nachreichung* hatte sie außerdem die Kontaktdaten der Übersetzerin und eine Kopie der Unterlagenliste aufgehoben. Als sie ihren Ordner schloss, wusste sie genau, welche Fassung bei der Schule lag und welche weiterhin bei ihr zu Hause war."
+      ],
+      "fragen": [
+        {
+          "q": "Warum erteilt Olena den Übersetzungsauftrag erst nach der Rückfrage bei der Schule?",
+          "o": [
+            "Sie will die Schule zur Übernahme der Übersetzungskosten verpflichten.",
+            "Sie will Kosten für eine später ungeeignete Dokumentenfassung vermeiden.",
+            "Sie will die amtliche Beglaubigung schon durch die Rückfrage ersetzen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welche praktische Folge könnte eine bei der Kontrolle übersehene Rückseite haben?",
+          "o": [
+            "Die Anerkennung des Abschlusses könnte ohne weiteres Verfahren als erteilt gelten.",
+            "Die Übersetzerin könnte auf die Vorlage aller weiteren Dokumente verzichten.",
+            "Ein weiterer Termin könnte nötig werden, um die Unterlagen zu vervollständigen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie bereitet sich Olena auf eine mögliche Nachreichung vor?",
+          "o": [
+            "Sie bewahrt die Kontaktdaten der Übersetzerin und eine Kopie der Unterlagenliste auf.",
+            "Sie legt das Original vorsorglich in den Umschlag und verzichtet auf eine eigene Ablage.",
+            "Sie ersetzt die Empfangsbestätigung durch einen neuen Auftrag an eine andere Übersetzerin."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Dokumentenfassung",
+          "en": "version or form of a document",
+          "tr": "belgenin sürümü veya biçimi",
+          "sq": "version ose formë dokumenti",
+          "uk": "версія або форма документа",
+          "ar": "صيغة الوثيقة",
+          "fa": "نسخه یا شکل سند"
+        },
+        {
+          "de": "die Abgrenzung",
+          "en": "distinction, demarcation",
+          "tr": "ayrım, sınırlama",
+          "sq": "dallim, kufizim",
+          "uk": "розмежування",
+          "ar": "تمييز، تحديد",
+          "fa": "تفکیک، مرزبندی"
+        },
+        {
+          "de": "der Beglaubigungsvermerk",
+          "en": "certification statement on a copy",
+          "tr": "kopya onay şerhi",
+          "sq": "shënim zyrtar i vërtetimit të kopjes",
+          "uk": "засвідчувальний напис на копії",
+          "ar": "عبارة التصديق على النسخة",
+          "fa": "عبارت گواهی برابر اصل"
+        },
+        {
+          "de": "die Empfangsbestätigung",
+          "en": "acknowledgement of receipt",
+          "tr": "alındı teyidi",
+          "sq": "konfirmim marrjeje",
+          "uk": "підтвердження отримання",
+          "ar": "تأكيد الاستلام",
+          "fa": "تأیید دریافت"
+        },
+        {
+          "de": "die Nachreichung",
+          "en": "submitting documents later",
+          "tr": "belgeleri sonradan sunma",
+          "sq": "dorëzim i mëvonshëm i dokumenteve",
+          "uk": "додаткове подання документів",
+          "ar": "تقديم مستندات لاحقًا",
+          "fa": "ارائه مدارک در مرحله بعد"
+        }
+      ]
+    }
+  }
+}

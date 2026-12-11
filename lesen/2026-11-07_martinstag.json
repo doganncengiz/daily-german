@@ -1,0 +1,434 @@
+{
+  "id": "martinstag",
+  "kurz": "Martinstag",
+  "untertitel": "Laternen, ein geteilter Mantel und die Gans",
+  "datum": "2026-11-07",
+  "artikel": "Freizeit",
+  "bereich": "Feste und Bräuche",
+  "texte": {
+    "A1": {
+      "titel": "Kinder mit Laternen",
+      "absaetze": [
+        "Am 11. November ist Martinstag. Der Tag ist kein Feiertag. Die Kinder gehen in die Schule und die Eltern arbeiten. Aber am Abend feiern sie.",
+        "Es ist schon *dunkel*. Die Kinder gehen zusammen durch die Straßen. Jedes Kind hat eine *Laterne*. Die Laternen sind bunt. Viele Kinder *basteln* ihre Laterne selbst. Alle singen Lieder. Manchmal ist auch ein Mann auf einem *Pferd* dabei. Er trägt einen roten Mantel. Er spielt den heiligen Martin.",
+        "Am Ende gibt es ein großes *Feuer*. Dort ist es warm und hell. Die Kinder bekommen süßes Brot und warme Getränke. Zu Hause essen viele Familien eine Gans mit Rotkohl. Die Termine für die Umzüge sind nicht überall gleich."
+      ],
+      "woerter": [
+        {
+          "de": "dunkel",
+          "en": "dark",
+          "tr": "karanlık",
+          "sq": "errët",
+          "uk": "темно",
+          "ar": "مظلم",
+          "fa": "تاریک"
+        },
+        {
+          "de": "die Laterne",
+          "en": "lantern",
+          "tr": "fener",
+          "sq": "feneri",
+          "uk": "ліхтарик",
+          "ar": "الفانوس",
+          "fa": "فانوس"
+        },
+        {
+          "de": "basteln",
+          "en": "to make (by hand), to do crafts",
+          "tr": "elişi yapmak, kendi eliyle yapmak",
+          "sq": "punoj me dorë",
+          "uk": "майструвати",
+          "ar": "يصنع يدويًّا",
+          "fa": "کاردستی درست کردن"
+        },
+        {
+          "de": "das Pferd",
+          "en": "horse",
+          "tr": "at",
+          "sq": "kali",
+          "uk": "кінь",
+          "ar": "الحصان",
+          "fa": "اسب"
+        },
+        {
+          "de": "das Feuer",
+          "en": "fire",
+          "tr": "ateş",
+          "sq": "zjarri",
+          "uk": "вогонь, багаття",
+          "ar": "النار",
+          "fa": "آتش"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann feiern die Kinder am Martinstag?",
+          "o": [
+            "Am Morgen",
+            "Am Abend",
+            "Am Mittag"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was hat jedes Kind?",
+          "o": [
+            "Eine Laterne",
+            "Ein Pferd",
+            "Einen roten Mantel"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was gibt es am Ende?",
+          "o": [
+            "Ein Fußballspiel",
+            "Einen Film",
+            "Ein großes Feuer"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Martin und der halbe Mantel",
+      "absaetze": [
+        "Jedes Jahr am 11. November feiern viele Menschen in Deutschland den Martinstag. Der Tag ist kein Feiertag, deshalb gehen viele normal zur Arbeit oder zur Schule.",
+        "Der Tag erinnert an Martin von Tours. Er lebte vor ungefähr 1.700 Jahren und war zuerst *Soldat*. Eine bekannte Geschichte erzählt: An einem kalten Wintertag sah Martin einen armen Mann ohne warme Kleidung. Er *teilte* seinen Mantel mit dem Schwert und gab dem *Bettler* eine Hälfte.",
+        "Heute gehen die Kinder am Abend mit Laternen durch die Straßen und singen Lieder. Diesen *Umzug* gibt es in vielen Städten und Dörfern. Oft reitet ein Mann als Martin auf einem Pferd vor den Kindern. Am Ende brennt ein großes Feuer, und es gibt warme Getränke und süßes *Gebäck*.",
+        "Viele Familien essen eine Gans mit Rotkohl. Wenn man mitgehen möchte, sollte man früh fragen, weil jede Stadt und jeder Kindergarten einen eigenen Termin hat."
+      ],
+      "woerter": [
+        {
+          "de": "der Soldat",
+          "en": "soldier",
+          "tr": "asker",
+          "sq": "ushtari",
+          "uk": "солдат",
+          "ar": "الجندي",
+          "fa": "سرباز"
+        },
+        {
+          "de": "teilen",
+          "en": "to divide, to share",
+          "tr": "bölmek, paylaşmak",
+          "sq": "ndaj",
+          "uk": "ділити",
+          "ar": "يقسم، يتقاسم",
+          "fa": "تقسیم کردن، قسمت کردن"
+        },
+        {
+          "de": "der Bettler",
+          "en": "beggar",
+          "tr": "dilenci",
+          "sq": "lypësi",
+          "uk": "жебрак",
+          "ar": "المتسوّل",
+          "fa": "گدا"
+        },
+        {
+          "de": "der Umzug",
+          "en": "procession, parade",
+          "tr": "geçit, alay",
+          "sq": "parada, vargani",
+          "uk": "хода",
+          "ar": "الموكب",
+          "fa": "راهپیمایی جشن، کاروان"
+        },
+        {
+          "de": "das Gebäck",
+          "en": "pastries, baked goods",
+          "tr": "hamur işi, çörek",
+          "sq": "ëmbëlsirat e pjekura",
+          "uk": "випічка",
+          "ar": "المعجّنات",
+          "fa": "شیرینی، نان شیرین"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was war Martin zuerst von Beruf?",
+          "o": [
+            "Bäcker",
+            "Lehrer",
+            "Soldat"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was gab Martin dem armen Mann?",
+          "o": [
+            "Die Hälfte von seinem Mantel",
+            "Sein Pferd",
+            "Etwas Geld"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum sollte man früh nach dem Termin fragen?",
+          "o": [
+            "Weil der Umzug Eintritt kostet",
+            "Weil jede Stadt und jeder Kindergarten einen eigenen Termin hat",
+            "Weil es nur wenige Laternen gibt"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Warum Kinder im November mit Laternen gehen",
+      "absaetze": [
+        "Der 11. November ist in Deutschland der Martinstag. Obwohl er in keinem Bundesland ein gesetzlicher Feiertag ist, gehört er zu den Festen, auf die sich Kinder besonders freuen. Gefeiert wird nämlich abends, wenn Schule und Arbeit vorbei sind.",
+        "Der Tag ist nach Martin von Tours benannt, der um das Jahr 316 geboren wurde und als römischer Soldat diente. Der Legende nach *begegnete* er bei der Stadt Amiens einem Bettler, der in der Kälte fror. Martin zerschnitt seinen Mantel und gab ihm die Hälfte. Weil er nach der Überlieferung am 11. November 397 *beerdigt* wurde, erinnert man an diesem Datum an ihn.",
+        "Sobald es dunkel wird, ziehen die Kinder mit Laternen, die sie oft selbst gebastelt haben, durch die Straßen. Vorher findet eine *Andacht* statt, oder die Geschichte vom geteilten Mantel wird als kleines Theaterstück gespielt. Manchmal *führt* ein Reiter den Zug an. Am Ziel wartet das Martinsfeuer, und es werden warme Getränke und süßes Gebäck verteilt. Laterne und Feuer stehen für das Licht, das Martin in die Welt gebracht hat.",
+        "Zum Fest gehört auch die Martinsgans, die meistens mit Rotkohl und *Knödeln* serviert wird. Außerdem beginnt am 11.11. die Karnevalssession, auch wenn die großen Feiern für Februar 2027 geplant waren."
+      ],
+      "woerter": [
+        {
+          "de": "begegnen",
+          "en": "to meet, to encounter",
+          "tr": "karşılaşmak, rastlamak",
+          "sq": "takoj, ndesh",
+          "uk": "зустріти",
+          "ar": "يلتقي بـ، يصادف",
+          "fa": "برخوردن به، روبه‌رو شدن با"
+        },
+        {
+          "de": "beerdigen",
+          "en": "to bury",
+          "tr": "defnetmek",
+          "sq": "varros",
+          "uk": "ховати (померлого)",
+          "ar": "يدفن",
+          "fa": "به خاک سپردن"
+        },
+        {
+          "de": "die Andacht",
+          "en": "short church service, devotion",
+          "tr": "kısa ayin, dua toplantısı",
+          "sq": "lutja e shkurtër, shërbesa",
+          "uk": "коротке богослужіння, молитва",
+          "ar": "صلاة قصيرة",
+          "fa": "نیایش کوتاه، مراسم دعا"
+        },
+        {
+          "de": "anführen (führt … an)",
+          "en": "to lead, to head",
+          "tr": "başını çekmek, önderlik etmek",
+          "sq": "prij, udhëheq",
+          "uk": "очолювати",
+          "ar": "يقود، يتقدّم",
+          "fa": "پیشاپیش رفتن، رهبری کردن"
+        },
+        {
+          "de": "der Knödel",
+          "en": "dumpling",
+          "tr": "hamur köftesi (Knödel)",
+          "sq": "topthi i brumit (Knödel)",
+          "uk": "кнедлик, галушка",
+          "ar": "كرة العجين (كنودل)",
+          "fa": "کوفته خمیری (کنودل)"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum liegt der Martinstag am 11. November?",
+          "o": [
+            "Weil Martin an diesem Tag beerdigt wurde",
+            "Weil Martin an diesem Tag geboren wurde",
+            "Weil an diesem Tag der Winter beginnt"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wofür stehen Laterne und Feuer?",
+          "o": [
+            "Für die Wärme des Mantels",
+            "Für das Licht, das Martin in die Welt gebracht hat",
+            "Für den Beginn des Karnevals"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was beginnt außerdem traditionell am 11.11.?",
+          "o": [
+            "Die Adventszeit",
+            "Die Schulferien",
+            "Die Karnevalssession"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Vom römischen Soldaten zum Laternenfest",
+      "absaetze": [
+        "Wenn am Abend des 11. November Kinder mit leuchtenden Laternen durch die Straßen ziehen, wird an Martin von Tours erinnert. Der *Namensgeber* des Martinstags wurde um das Jahr 316 geboren, diente als römischer Soldat und wurde später Bischof von Tours. Der Legende zufolge teilte er bei Amiens seinen Mantel mit einem Bettler. Seine *Beisetzung* wird auf den 11. November 397 datiert; deshalb liegt der Gedenktag an diesem Datum.",
+        "Der Ablauf der Feiern ist vielerorts ähnlich. Häufig beginnt der Abend mit einer Andacht oder einem Martinsspiel, einer szenischen *Darstellung* der Mantelgeschichte. Anschließend ziehen die Kinder mit ihren bunten, oft selbst gebastelten Laternen durch die Straßen und singen Laternenlieder. Manchmal wird der Zug von einem Reiter angeführt, der Martin darstellt.",
+        "Die Termine werden *regional* und örtlich geplant: Jede Stadt und häufig jede Kita hat einen eigenen Umzugstermin. Am Ende wird oft ein Martinsfeuer *entzündet*. Dazu gibt es warme Getränke und süßes Gebäck. Die Laternen und das Feuer stehen für das Licht, das Martin nach der religiösen Deutung in die Welt gebracht hat. Viele Familien essen außerdem Martinsgans, meist mit Rotkohl und Knödeln. Auch dazu wird eine Legende erzählt: Martin soll sich in einem Gänsestall versteckt haben, um nicht Bischof zu werden, doch das Schnattern der Tiere habe ihn verraten.",
+        "Der Martinstag ist in keinem Bundesland ein gesetzlicher Feiertag. Die meisten Menschen arbeiten daher tagsüber oder besuchen die Schule. Am selben Datum beginnt traditionell die Karnevalssession; deren große Straßenfeiern folgen allerdings erst Monate später, 2027 ab dem 4. Februar."
+      ],
+      "woerter": [
+        {
+          "de": "der Namensgeber",
+          "en": "person after whom something is named",
+          "tr": "adını veren kişi",
+          "sq": "personi që i jep emrin",
+          "uk": "той, на честь кого названо",
+          "ar": "الشخص الذي سُمّي الشيء باسمه",
+          "fa": "شخصی که نامش بر چیزی گذاشته شده"
+        },
+        {
+          "de": "die Beisetzung",
+          "en": "burial",
+          "tr": "defin",
+          "sq": "varrimi",
+          "uk": "поховання",
+          "ar": "الدفن",
+          "fa": "خاک‌سپاری"
+        },
+        {
+          "de": "die Darstellung",
+          "en": "portrayal, enactment",
+          "tr": "canlandırma",
+          "sq": "paraqitja, vënia në skenë",
+          "uk": "зображення, інсценізація",
+          "ar": "التمثيل، التجسيد",
+          "fa": "بازنمایی، اجرای نمایشی"
+        },
+        {
+          "de": "regional",
+          "en": "regional",
+          "tr": "bölgesel",
+          "sq": "rajonal",
+          "uk": "регіональний",
+          "ar": "إقليمي",
+          "fa": "منطقه‌ای"
+        },
+        {
+          "de": "entzünden",
+          "en": "to light, to ignite",
+          "tr": "yakmak, tutuşturmak",
+          "sq": "ndez",
+          "uk": "запалювати",
+          "ar": "يشعل",
+          "fa": "برافروختن، روشن کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Worauf geht das Datum des Martinstags zurück?",
+          "o": [
+            "Auf den Beginn der Schulferien",
+            "Auf Martins Geburtstag",
+            "Auf das überlieferte Datum seiner Beisetzung"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was kann vor dem Laternenumzug stattfinden?",
+          "o": [
+            "Ein Straßenkarneval im Februar",
+            "Eine Andacht oder ein Martinsspiel",
+            "Die Eröffnung eines Weihnachtsmarkts"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welchen Status hat der Martinstag?",
+          "o": [
+            "Er ist ein Gedenktag und kein gesetzlicher Feiertag.",
+            "Er ist überall arbeitsfrei.",
+            "Er ist nur in Köln ein Feiertag."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Die Hälfte genügt",
+      "absaetze": [
+        "Der Martinstag am 11. November ist in Deutschland ein Gedenktag, jedoch in keinem Bundesland ein gesetzlicher Feiertag. Die meisten Menschen gehen daher wie üblich zur Arbeit oder zur Schule; gefeiert wird erst am Abend. Einen einheitlichen Termin gibt es dabei nicht, denn die Umzüge werden *örtlich* organisiert: Jede Stadt und häufig auch jede Kita legt ihren eigenen Abend fest. Für Familien ist deshalb die Ankündigung vor Ort entscheidend.",
+        "Der Name des Tages geht auf Martin von Tours zurück, der um das Jahr 316 geboren wurde, als Soldat im römischen Heer diente und später Bischof von Tours wurde. Der *Überlieferung* zufolge habe er bei Amiens seinen Mantel mit dem Schwert geteilt und die eine Hälfte einem frierenden Bettler gegeben. Diese Legende vom Teilen steht im Mittelpunkt der Feiern. Überliefert ist außerdem, Martin sei am 11. November 397 beerdigt worden; darauf geht das Datum seines Gedenktags zurück.",
+        "In der Dämmerung ziehen Kinder mit bunten, häufig selbst gebastelten Laternen durch die Straßen. Eine Andacht oder ein Martinsspiel, bei dem die Mantelszene nachgestellt wird, kann dem Umzug *vorausgehen*; manchmal führt ein Reiter in der Rolle Martins den Zug an. Am Ziel wartet oft ein Martinsfeuer, dazu werden warme Getränke und süßes Gebäck gereicht. Laternen und Feuer *versinnbildlichen* das Licht, das Martin nach der religiösen Deutung in die Welt gebracht hat.",
+        "Viele Familien essen zum Martinstag eine Martinsgans, meist mit Rotkohl und Knödeln. Auch dazu gibt es eine Legende: Martin habe sich in einem Gänsestall versteckt, um der Wahl zum Bischof zu entgehen, und sei durch das Geschnatter der Tiere verraten worden. Auf denselben Kalendertag fällt traditionell der Beginn der Karnevalssession, deren große Straßenfeiern allerdings erst Monate später folgen – 2027 ab dem 4. Februar. Wer an einem Laternenumzug teilnehmen möchte, tut gut daran, sich *im Vorfeld* nach Ort und Uhrzeit zu erkundigen."
+      ],
+      "woerter": [
+        {
+          "de": "örtlich",
+          "en": "local",
+          "tr": "yerel",
+          "sq": "vendor, lokal",
+          "uk": "місцевий",
+          "ar": "محلي",
+          "fa": "محلی"
+        },
+        {
+          "de": "die Überlieferung",
+          "en": "tradition, handed-down account",
+          "tr": "rivayet, aktarılan anlatı",
+          "sq": "tradita, rrëfimi i përcjellë",
+          "uk": "переказ, традиція",
+          "ar": "الرواية المتوارثة",
+          "fa": "روایت، سنت نقل‌شده"
+        },
+        {
+          "de": "vorausgehen",
+          "en": "to precede",
+          "tr": "öncesinde olmak",
+          "sq": "i paraprij",
+          "uk": "передувати",
+          "ar": "يسبق",
+          "fa": "پیش از چیزی رخ دادن"
+        },
+        {
+          "de": "versinnbildlichen",
+          "en": "to symbolise",
+          "tr": "simgelemek",
+          "sq": "simbolizoj",
+          "uk": "символізувати",
+          "ar": "يرمز إلى",
+          "fa": "نماد چیزی بودن"
+        },
+        {
+          "de": "im Vorfeld",
+          "en": "beforehand, in advance",
+          "tr": "önceden",
+          "sq": "paraprakisht",
+          "uk": "заздалегідь",
+          "ar": "مسبقًا",
+          "fa": "از پیش"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum ist die örtliche Ankündigung für Familien entscheidend?",
+          "o": [
+            "Städte und Kitas legen eigene Termine fest.",
+            "Alle Umzüge beginnen im Februar.",
+            "Martinstag ist überall arbeitsfrei."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie wird die Mantelerzählung eingeordnet?",
+          "o": [
+            "Als aktueller Augenzeugenbericht",
+            "Als Nachricht über den Karneval",
+            "Als überlieferte Legende"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was versinnbildlichen Laternen und Feuer?",
+          "o": [
+            "Den Beginn des Winters",
+            "Das Licht, das Martin nach religiöser Deutung in die Welt brachte",
+            "Die Arbeitszeiten der Eltern"
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

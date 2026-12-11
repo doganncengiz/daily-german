@@ -1,0 +1,431 @@
+{
+  "id": "supermarkt",
+  "kurz": "Supermarktkasse",
+  "untertitel": "Rami sortiert seinen Einkauf neu",
+  "bereich": "Gesundheit und Alltag",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Rami an der Kasse",
+      "absaetze": [
+        "Rami kauft in Bonn ein. Er braucht Brot, Milch und Tomaten. Vor der Kasse steht eine lange *Schlange*. Rami wartet und legt seine Sachen auf das *Band*. Die Kassiererin ist schnell. Rami sucht noch seine Tasche. Die Milch liegt schon neben dem Brot.",
+        "„Legen Sie erst alles in den Wagen“, sagt die Frau. Rami macht das. Dann gibt er ihr seinen *Pfandbon*. Er hat vorher leere Flaschen zurückgebracht. Der Betrag auf der Anzeige wird kleiner. Rami möchte mit *Karte* bezahlen. Er gibt seine Geheimzahl ein. Die Zahlung klappt. Am Fenster steht ein Tisch. Dort packt Rami in Ruhe ein. Die schweren Sachen kommen *unten* in die Tasche."
+      ],
+      "woerter": [
+        {
+          "de": "die Schlange",
+          "en": "queue",
+          "tr": "kuyruk",
+          "sq": "radha",
+          "uk": "черга",
+          "ar": "الطابور",
+          "fa": "صف"
+        },
+        {
+          "de": "das Band",
+          "en": "conveyor belt",
+          "tr": "kasa bandı",
+          "sq": "shiriti i arkës",
+          "uk": "касова стрічка",
+          "ar": "السير الناقل",
+          "fa": "نوار صندوق"
+        },
+        {
+          "de": "der Pfandbon",
+          "en": "deposit refund voucher",
+          "tr": "depozito fişi",
+          "sq": "kuponi i depozitës",
+          "uk": "чек на повернення застави",
+          "ar": "إيصال استرداد رهن العبوات",
+          "fa": "رسید بازپرداخت گرویی"
+        },
+        {
+          "de": "die Karte",
+          "en": "payment card",
+          "tr": "banka kartı",
+          "sq": "karta bankare",
+          "uk": "банківська картка",
+          "ar": "البطاقة المصرفية",
+          "fa": "کارت بانکی"
+        },
+        {
+          "de": "unten",
+          "en": "at the bottom",
+          "tr": "altta",
+          "sq": "poshtë",
+          "uk": "внизу",
+          "ar": "في الأسفل",
+          "fa": "پایین"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was sucht Rami an der Kasse?",
+          "o": [
+            "Sein Telefon",
+            "Seine Brille",
+            "Seine Tasche"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum wird der Betrag kleiner?",
+          "o": [
+            "Die Kassiererin nimmt den Pfandbon an.",
+            "Die Milch ist kostenlos.",
+            "Rami gibt das Brot zurück."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wo packt Rami am Ende ein?",
+          "o": [
+            "Auf dem Parkplatz",
+            "An einem Tisch am Fenster",
+            "Am Flaschenautomaten"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Erst bezahlen, dann sortieren",
+      "absaetze": [
+        "Am Freitag kaufte Rami nach der Arbeit in Bonn ein. Er hatte Brot, Milch und Tomaten im Wagen. Zuerst brachte er seine leeren Flaschen zum Automaten. Den Bon steckte er in die Jackentasche. An der Kasse legte er die *Waren* auf das Band und stellte einen kleinen Trenner dahinter.",
+        "Die Kassiererin war schneller als Rami. Er wollte alles sofort ordentlich *einpacken*, aber seine Tasche lag noch unter der Jacke. Die Frau sagte freundlich: „Sie können die Sachen erst in den Wagen legen.“ So ging es leichter. Rami gab ihr den Bon. Sie zog das *Guthaben* vom Einkauf ab.",
+        "In diesem Laden konnte er *bar* oder mit seiner Bankkarte bezahlen. Er wählte die Karte. Das Gerät verlangte seine Geheimzahl. Nach der Zahlung bekam er einen *Kassenbon*. Am Tisch neben dem Fenster sortierte er alles. Die Tomaten legte er zuletzt hinein, damit sie heil blieben."
+      ],
+      "woerter": [
+        {
+          "de": "die Ware",
+          "en": "goods",
+          "tr": "mal, ürün",
+          "sq": "malli",
+          "uk": "товар",
+          "ar": "البضاعة",
+          "fa": "کالا"
+        },
+        {
+          "de": "einpacken",
+          "en": "to pack",
+          "tr": "paketlemek",
+          "sq": "paketoj",
+          "uk": "пакувати",
+          "ar": "يحزم",
+          "fa": "بسته‌بندی کردن"
+        },
+        {
+          "de": "das Guthaben",
+          "en": "credit balance",
+          "tr": "alacak bakiyesi",
+          "sq": "shuma në favor",
+          "uk": "сума на користь покупця",
+          "ar": "الرصيد الدائن",
+          "fa": "بستانکاری"
+        },
+        {
+          "de": "bar",
+          "en": "in cash",
+          "tr": "nakit",
+          "sq": "me para në dorë",
+          "uk": "готівкою",
+          "ar": "نقدًا",
+          "fa": "نقدی"
+        },
+        {
+          "de": "der Kassenbon",
+          "en": "till receipt",
+          "tr": "kasa fişi",
+          "sq": "kuponi i arkës",
+          "uk": "касовий чек",
+          "ar": "إيصال الشراء",
+          "fa": "رسید خرید"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo hatte Rami den Pfandbon?",
+          "o": [
+            "In der Jackentasche",
+            "Im Einkaufswagen",
+            "In seiner Geldbörse"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was machte er auf Rat der Kassiererin?",
+          "o": [
+            "Er suchte eine andere Kasse.",
+            "Er ließ die Tomaten zurück.",
+            "Er legte die Sachen zunächst in den Wagen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum kamen die Tomaten zuletzt in die Tasche?",
+          "o": [
+            "Damit sie warm blieben",
+            "Damit sie nicht beschädigt wurden",
+            "Damit die Kassiererin sie sehen konnte"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Ein anderer Rhythmus",
+      "absaetze": [
+        "Rami hatte in Bonn einen neuen Arbeitsplatz gefunden und ging freitags auf dem Heimweg einkaufen. In seinem Wagen lagen Brot, Milch und Tomaten. Am Flaschenautomaten hatte er bereits seine leeren Flaschen abgegeben. Den Bon bewahrte er in der Jackentasche auf, damit er ihn später nicht vergaß.",
+        "An der Kasse merkte Rami, dass er beim Einpacken kaum *hinterherkam*. Während er noch die Tasche öffnete, hatte die Kassiererin schon mehrere Artikel über den Scanner gezogen. Er wollte die Milch zuerst verstauen, ohne dabei das Brot zu zerdrücken. Hinter ihm warteten weitere Kunden. Die Kassiererin schlug vor, zunächst alles in den Wagen zu legen und erst nach dem Bezahlen zu sortieren. Das nahm ihm den *Zeitdruck*.",
+        "Vor der Zahlung reichte Rami den Pfandbon über die Kasse. Sein Wert wurde vom *Gesamtbetrag* abgezogen. Rami entschied sich für die Bankkarte. Bei dieser Zahlung musste er die PIN eingeben. Er hielt dabei die freie Hand über die Tasten und wartete auf die Bestätigung.",
+        "An einem Tisch beim Fenster konnte er seinen Einkauf anschließend in Ruhe *verstauen*. Die Tomaten kamen obenauf. Den Kassenbon prüfte er kurz und steckte ihn dann zum Portemonnaie. Die Tasche war nun ordentlich gepackt, und nichts konnte *auslaufen*."
+      ],
+      "woerter": [
+        {
+          "de": "hinterherkommen (kam … hinterher)",
+          "en": "to keep up",
+          "tr": "yetişmek",
+          "sq": "arrij të mbaj ritmin",
+          "uk": "встигати",
+          "ar": "يواكب",
+          "fa": "پا به پا پیش رفتن"
+        },
+        {
+          "de": "der Zeitdruck",
+          "en": "time pressure",
+          "tr": "zaman baskısı",
+          "sq": "presioni i kohës",
+          "uk": "брак часу",
+          "ar": "ضغط الوقت",
+          "fa": "فشار زمانی"
+        },
+        {
+          "de": "der Gesamtbetrag",
+          "en": "total amount",
+          "tr": "toplam tutar",
+          "sq": "shuma totale",
+          "uk": "загальна сума",
+          "ar": "المبلغ الإجمالي",
+          "fa": "مبلغ کل"
+        },
+        {
+          "de": "verstauen",
+          "en": "to stow",
+          "tr": "yerleştirmek",
+          "sq": "sistemoj",
+          "uk": "укладати",
+          "ar": "يرتّب ويحفظ",
+          "fa": "جا دادن"
+        },
+        {
+          "de": "auslaufen",
+          "en": "to leak",
+          "tr": "sızmak",
+          "sq": "rrjedh jashtë",
+          "uk": "протікати",
+          "ar": "يتسرّب",
+          "fa": "نشت کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was nahm Rami den Zeitdruck?",
+          "o": [
+            "Eine zweite Kasse wurde geöffnet.",
+            "Ein Nachbar bezahlte für ihn.",
+            "Er durfte den Einkauf zuerst in den Wagen legen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was wurde vor der Kartenzahlung berücksichtigt?",
+          "o": [
+            "Eine Gutschrift seines Arbeitgebers",
+            "Der Wert des Pfandbons",
+            "Ein Preisnachlass auf Brot"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie schützte Rami seine PIN?",
+          "o": [
+            "Er deckte die Tasten mit der freien Hand ab.",
+            "Er sagte sie leise.",
+            "Er schrieb sie auf den Bon."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Platz zum Einpacken",
+      "absaetze": [
+        "Der Einkauf war beinahe erledigt, als Rami ins Stocken geriet. In seinem Bonner Supermarkt hatte sich an der Kasse eine Schlange gebildet. Er legte Brot, Milch und Tomaten auf das Band, zog seine Tasche aus dem Wagen und versuchte, die Waren gleich in der richtigen Reihenfolge einzupacken. Die Kassiererin scannte jedoch deutlich schneller, als er sortieren konnte.",
+        "Rami wollte niemanden *aufhalten*. Trotzdem landete das Brot beinahe unter der Milch. Die Kassiererin bemerkte seine Unsicherheit und zeigte auf den Wagen: Er könne die Artikel zunächst dort sammeln und später am Packtisch ordnen. Rami folgte dem Vorschlag. Er stellte die Milch aufrecht hinein und legte das Brot daneben. Seine Tasche konnte vorerst unter der Jacke bleiben.",
+        "Vor dem Bezahlen erinnerte er sich an den Pfandbon in seiner Jacke. Die Flaschen hatte er am Automaten desselben Marktes abgegeben. Der Bon wurde gescannt und sein Wert mit dem Einkauf *verrechnet*. Erst danach erschien der zu zahlende Betrag auf dem *Terminal*. Bargeld hätte der Laden ebenfalls angenommen; Rami griff jedoch zur Bankkarte. Obwohl kontaktloses Bezahlen möglich war, verlangte das Gerät diesmal die PIN. Er schirmte die Eingabe mit der Hand ab und wartete, bis die Zahlung bestätigt wurde.",
+        "Am Tisch neben dem Fenster kontrollierte Rami den Beleg. Anschließend packte er die schweren Waren nach unten und legte die *empfindlichen* Tomaten obenauf. Der Platz reichte sogar, um den Stoffbeutel bequem zu schließen. Rami steckte den Beleg ein, stellte den leeren Wagen zurück und ging *entspannt* zur Haltestelle."
+      ],
+      "woerter": [
+        {
+          "de": "aufhalten",
+          "en": "to hold up",
+          "tr": "geciktirmek",
+          "sq": "vonoj",
+          "uk": "затримувати",
+          "ar": "يعطّل",
+          "fa": "معطل کردن"
+        },
+        {
+          "de": "verrechnen",
+          "en": "to offset against",
+          "tr": "mahsup etmek",
+          "sq": "zbres nga shuma",
+          "uk": "зараховувати в рахунок",
+          "ar": "يخصم من",
+          "fa": "از حساب کم کردن"
+        },
+        {
+          "de": "das Terminal",
+          "en": "payment terminal",
+          "tr": "ödeme cihazı",
+          "sq": "terminali i pagesës",
+          "uk": "платіжний термінал",
+          "ar": "جهاز الدفع",
+          "fa": "دستگاه پرداخت"
+        },
+        {
+          "de": "empfindlich",
+          "en": "delicate",
+          "tr": "hassas",
+          "sq": "delikat",
+          "uk": "крихкий, вразливий",
+          "ar": "قابل للتلف",
+          "fa": "آسیب‌پذیر"
+        },
+        {
+          "de": "entspannt",
+          "en": "relaxed",
+          "tr": "rahat",
+          "sq": "i çlodhur",
+          "uk": "розслаблений",
+          "ar": "مرتاح",
+          "fa": "آرام"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum zeigte die Kassiererin auf den Wagen?",
+          "o": [
+            "Er hatte darin einen Artikel vergessen.",
+            "Dort konnte Rami die Waren zunächst sammeln.",
+            "Der Wagen war beschädigt."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was verlangte das Terminal diesmal?",
+          "o": [
+            "Die PIN",
+            "Einen Ausweis",
+            "Eine Telefonnummer"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was kontrollierte Rami am Packtisch?",
+          "o": [
+            "Den Busfahrplan",
+            "Den Preis eines Einkaufswagens",
+            "Den Kassenbeleg"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Der Moment hinter dem Scanner",
+      "absaetze": [
+        "An der Kasse seines Bonner Supermarktes fühlte Rami sich plötzlich wie ein Anfänger. Den Einkauf hatte er sorgfältig geplant: Flaschen zurückbringen, Brot, Milch und Tomaten besorgen, anschließend den Bus nach Hause nehmen. Bis zum letzten Schritt verlief alles *reibungslos*. Dann schob die Kassiererin die ersten Waren über den Scanner, während er noch nach den Henkeln seines Stoffbeutels suchte.",
+        "Er hätte die Milch gern sofort nach unten gestellt und die Tomaten geschützt darübergelegt. Doch bevor er dafür Platz geschaffen hatte, lagen weitere Artikel neben der Kasse. Rami warf einen Blick auf die wartenden Menschen und wurde hektisch. Die Kassiererin schlug vor, die Waren erst in den Wagen zu legen. Am Tisch beim Fenster könne er sie anschließend *umsichtig* einpacken. Er nahm den Vorschlag an und räumte die kleine Ablage frei, ohne das Brot zwischen die Milchpackungen zu drücken.",
+        "Nun fehlte noch der Pfandbon. Rami hatte ihn am Automaten desselben Marktes erhalten und in seine Jacke gesteckt. Die Kassiererin scannte den Bon; das Guthaben wurde vom Einkauf abgezogen. Als sie nach der gewünschten *Zahlungsart* fragte, zeigte Rami seine Bankkarte. Er hielt sie an das Gerät, das diesmal eine PIN verlangte. Kontaktlos bedeute nicht, dass die Eingabe grundsätzlich *entfalle*, erklärte die Kassiererin auf seine Frage. Rami verdeckte die Tasten mit der freien Hand und wartete auf die Bestätigung, bevor er die Karte einsteckte.",
+        "Am Packtisch war das Tempo ein anderes. Er verglich die berechneten Artikel mit seinem Einkauf und sah nach, ob der Pfandbetrag berücksichtigt worden war. Dann stellte er die Milch aufrecht in die Tasche, legte das Brot daneben und die Tomaten darüber. Erst als alles *griffbereit* verstaut war, faltete er den Beleg zusammen. Den Bus erreichte er trotzdem; unterwegs musste er nur noch darauf achten, die volle Tasche nicht auf den Boden kippen zu lassen."
+      ],
+      "woerter": [
+        {
+          "de": "reibungslos",
+          "en": "smoothly",
+          "tr": "sorunsuz",
+          "sq": "pa pengesa",
+          "uk": "безперешкодно",
+          "ar": "بسلاسة",
+          "fa": "بی‌دردسر"
+        },
+        {
+          "de": "umsichtig",
+          "en": "carefully, thoughtfully",
+          "tr": "özenli",
+          "sq": "me kujdes",
+          "uk": "обачно",
+          "ar": "بتأنٍّ",
+          "fa": "با دقت"
+        },
+        {
+          "de": "die Zahlungsart",
+          "en": "payment method",
+          "tr": "ödeme yöntemi",
+          "sq": "mënyra e pagesës",
+          "uk": "спосіб оплати",
+          "ar": "طريقة الدفع",
+          "fa": "روش پرداخت"
+        },
+        {
+          "de": "entfallen",
+          "en": "to be unnecessary",
+          "tr": "gerekmemek",
+          "sq": "nuk nevojitet",
+          "uk": "бути непотрібним",
+          "ar": "لا يعود مطلوبًا",
+          "fa": "لازم نبودن"
+        },
+        {
+          "de": "griffbereit",
+          "en": "within easy reach",
+          "tr": "el altında",
+          "sq": "pranë dorës",
+          "uk": "під рукою",
+          "ar": "في متناول اليد",
+          "fa": "دم دست"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was brachte Rami aus seinem Rhythmus?",
+          "o": [
+            "Das schnelle Scannen während seiner Taschensuche",
+            "Eine fehlende Preisauszeichnung",
+            "Eine nicht funktionierende Bankkarte"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was bedeutet kontaktloses Bezahlen hier nicht?",
+          "o": [
+            "Dass eine Karte verwendet wird",
+            "Dass niemals eine PIN nötig ist",
+            "Dass das Gerät eine Bestätigung zeigt"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was prüfte Rami zusätzlich zu den Artikeln?",
+          "o": [
+            "Ob sein Busticket gültig war",
+            "Ob sein Arbeitgeber Geld überwiesen hatte",
+            "Ob das Pfandguthaben abgezogen worden war"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

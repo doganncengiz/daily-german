@@ -1,0 +1,434 @@
+{
+  "id": "allerheiligen",
+  "kurz": "Allerheiligen",
+  "untertitel": "Ein stiller Tag auf dem Friedhof",
+  "datum": "2026-11-01",
+  "artikel": "Freizeit",
+  "bereich": "Feste und Bräuche",
+  "texte": {
+    "A1": {
+      "titel": "Ein stiller Tag",
+      "absaetze": [
+        "Der 1. November heißt Allerheiligen. In fünf Bundesländern ist dieser Tag ein *Feiertag*, zum Beispiel in Bayern. Dort arbeiten die meisten Menschen nicht. Die Geschäfte und Supermärkte sind geschlossen.",
+        "Viele Familien gehen an diesem Tag auf den *Friedhof*. Dort sind die *Gräber* von Oma, Opa oder anderen Verwandten. Die Familien bringen Blumen mit. Sie stellen auch eine *Kerze* auf das Grab. Am Abend sieht man auf dem Friedhof viele kleine Lichter.",
+        "Auf dem Friedhof sprechen die Menschen *leise*. Sie denken an ihre Toten und erzählen von früher. Danach gehen sie nach Hause. Im Jahr 2026 ist der 1. November ein Sonntag. Es ist ein ruhiger Tag."
+      ],
+      "woerter": [
+        {
+          "de": "der Feiertag",
+          "en": "public holiday",
+          "tr": "resmî tatil günü",
+          "sq": "dita e festës",
+          "uk": "святковий день",
+          "ar": "العطلة الرسمية",
+          "fa": "روز تعطیل رسمی"
+        },
+        {
+          "de": "der Friedhof",
+          "en": "cemetery",
+          "tr": "mezarlık",
+          "sq": "varreza",
+          "uk": "кладовище",
+          "ar": "المقبرة",
+          "fa": "قبرستان"
+        },
+        {
+          "de": "das Grab",
+          "en": "grave",
+          "tr": "mezar",
+          "sq": "varri",
+          "uk": "могила",
+          "ar": "القبر",
+          "fa": "قبر"
+        },
+        {
+          "de": "die Kerze",
+          "en": "candle",
+          "tr": "mum",
+          "sq": "qiriri",
+          "uk": "свічка",
+          "ar": "الشمعة",
+          "fa": "شمع"
+        },
+        {
+          "de": "leise",
+          "en": "quietly",
+          "tr": "alçak sesle, sessizce",
+          "sq": "me zë të ulët",
+          "uk": "тихо",
+          "ar": "بصوت منخفض",
+          "fa": "آهسته، آرام"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann ist Allerheiligen?",
+          "o": [
+            "Am 1. November",
+            "Am 11. November",
+            "Am 1. Dezember"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wohin gehen viele Familien an diesem Tag?",
+          "o": [
+            "In den Supermarkt",
+            "Zur Arbeit",
+            "Auf den Friedhof"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was stellen die Familien auf das Grab?",
+          "o": [
+            "Ein Foto",
+            "Eine Kerze",
+            "Einen Stuhl"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Nicht überall ein Feiertag",
+      "absaetze": [
+        "Am 1. November ist Allerheiligen. Das ist ein christlicher Feiertag, aber nicht überall in Deutschland. Nur in fünf *Bundesländern* ist er ein gesetzlicher Feiertag: in Baden-Württemberg, Bayern, Nordrhein-Westfalen, Rheinland-Pfalz und im Saarland. In den anderen elf Ländern ist es ein normaler Tag.",
+        "Im Jahr 2026 war der 1. November ein Sonntag. Deshalb gab es keinen *zusätzlichen* freien Tag, denn sonntags arbeiten die meisten Menschen sowieso nicht. Einen freien Montag gab es auch nicht.",
+        "An Allerheiligen besuchen viele Familien den Friedhof. Sie *schmücken* die Gräber mit Blumen und stellen kleine rote Lichter auf, weil sie an ihre *Verstorbenen* denken wollen. Oft erzählen sie Geschichten aus dem Leben dieser Menschen.",
+        "Wenn Feiertag ist, sind die Geschäfte geschlossen. Zum Beispiel haben *Tankstellen* und einige Apotheken geöffnet. Man muss also am Tag vorher einkaufen. Wichtig ist auch, dass man auf dem Friedhof leise spricht. Das zeigt Respekt."
+      ],
+      "woerter": [
+        {
+          "de": "das Bundesland",
+          "en": "federal state",
+          "tr": "eyalet",
+          "sq": "landi federal",
+          "uk": "федеральна земля",
+          "ar": "الولاية الاتحادية",
+          "fa": "ایالت"
+        },
+        {
+          "de": "zusätzlich",
+          "en": "additional, extra",
+          "tr": "ek, ilave",
+          "sq": "shtesë",
+          "uk": "додатковий",
+          "ar": "إضافي",
+          "fa": "اضافی"
+        },
+        {
+          "de": "schmücken",
+          "en": "to decorate",
+          "tr": "süslemek",
+          "sq": "zbukuroj",
+          "uk": "прикрашати",
+          "ar": "يزيّن",
+          "fa": "تزیین کردن"
+        },
+        {
+          "de": "der/die Verstorbene",
+          "en": "the deceased, dead person",
+          "tr": "merhum, ölen kişi",
+          "sq": "i ndjeri, e ndjera",
+          "uk": "померлий, покійний",
+          "ar": "المتوفّى",
+          "fa": "درگذشته، متوفی"
+        },
+        {
+          "de": "die Tankstelle",
+          "en": "petrol station",
+          "tr": "benzin istasyonu",
+          "sq": "pika e karburantit",
+          "uk": "автозаправка",
+          "ar": "محطة الوقود",
+          "fa": "پمپ بنزین"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "In wie vielen Bundesländern ist Allerheiligen ein Feiertag?",
+          "o": [
+            "In allen sechzehn",
+            "In fünf",
+            "In elf"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welcher Wochentag war der 1. November 2026?",
+          "o": [
+            "Ein Sonntag",
+            "Ein Montag",
+            "Ein Freitag"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was hat an einem Feiertag geöffnet?",
+          "o": [
+            "Alle Supermärkte",
+            "Die meisten Geschäfte",
+            "Tankstellen und einige Apotheken"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Friedhof statt Einkaufen",
+      "absaetze": [
+        "Allerheiligen, der 1. November, ist ein Tag, an dem die katholische Kirche an alle Heiligen erinnert. Ein *gesetzlicher* Feiertag ist er allerdings nur in fünf Bundesländern, nämlich in Baden-Württemberg, Bayern, Nordrhein-Westfalen, Rheinland-Pfalz und im Saarland. In den übrigen elf Ländern wird ganz normal gearbeitet, wenn der Tag auf einen Werktag fällt.",
+        "2026 fiel Allerheiligen auf einen Sonntag. Für Beschäftigte mit freiem Sonntag entstand dadurch kein zusätzlicher freier Werktag. Einen *Ersatz* am Montag gab es nicht; der Feiertag wurde also nicht auf den Wochenbeginn verschoben.",
+        "Viele Menschen nutzen den Tag, um auf den Friedhof zu gehen und die Gräber ihrer *Angehörigen* zu besuchen. Besonders in Regionen, die katholisch geprägt sind, gehören Grablichter und *Gestecke* aus Zweigen und Blumen zur Tradition. Die Familien erinnern sich gemeinsam an die Verstorbenen und erzählen, was sie mit ihnen erlebt haben.",
+        "Am 2. November folgt Allerseelen, ein Gedenktag für die Toten, der aber in keinem Bundesland ein gesetzlicher Feiertag ist. Die evangelische Kirche erinnert später an die Verstorbenen: Der Totensonntag war 2026 am 22. November. Praktisch bedeutet Allerheiligen vor allem, dass die Läden geschlossen bleiben. Geöffnet sind beispielsweise Tankstellen und Apotheken, die *Notdienst* haben."
+      ],
+      "woerter": [
+        {
+          "de": "gesetzlich",
+          "en": "statutory, by law",
+          "tr": "yasal, resmî",
+          "sq": "ligjor",
+          "uk": "законний, офіційний",
+          "ar": "قانوني، رسمي",
+          "fa": "قانونی، رسمی"
+        },
+        {
+          "de": "der Ersatz",
+          "en": "replacement, substitute",
+          "tr": "telafi, yerine geçen şey",
+          "sq": "zëvendësimi",
+          "uk": "заміна",
+          "ar": "البديل، التعويض",
+          "fa": "جایگزین"
+        },
+        {
+          "de": "der/die Angehörige",
+          "en": "relative, family member",
+          "tr": "yakın, aile ferdi",
+          "sq": "i afërmi, familjari",
+          "uk": "родич, близька людина",
+          "ar": "القريب، أحد أفراد العائلة",
+          "fa": "خویشاوند، عضو خانواده"
+        },
+        {
+          "de": "das Gesteck",
+          "en": "(flower) arrangement",
+          "tr": "çiçek aranjmanı",
+          "sq": "kompozimi me lule",
+          "uk": "квіткова композиція",
+          "ar": "تنسيق الزهور",
+          "fa": "گل‌آرایی، دسته‌گل تزیینی"
+        },
+        {
+          "de": "der Notdienst",
+          "en": "emergency (on-call) service",
+          "tr": "nöbet hizmeti",
+          "sq": "shërbimi i kujdestarisë",
+          "uk": "чергова служба",
+          "ar": "خدمة المناوبة",
+          "fa": "خدمت کشیک"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was passierte 2026 mit dem freien Tag in den fünf Ländern?",
+          "o": [
+            "Er wurde auf den Montag verschoben.",
+            "Er wurde auf den Samstag verschoben.",
+            "Es entstand kein zusätzlicher freier Werktag."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was gehört in katholisch geprägten Regionen zur Tradition?",
+          "o": [
+            "Grablichter und Gestecke",
+            "Ein Feuerwerk am Abend",
+            "Geschenke für die Kinder"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was ist Allerseelen?",
+          "o": [
+            "Ein Feiertag in ganz Deutschland",
+            "Ein Gedenktag am 2. November, aber kein Feiertag",
+            "Ein anderer Name für den Totensonntag"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Fünf Länder feiern, elf arbeiten",
+      "absaetze": [
+        "Kaum ein Feiertag zeigt die regionalen Unterschiede in Deutschland so deutlich wie Allerheiligen. Am 1. November ruht die Arbeit lediglich in fünf Bundesländern – Baden-Württemberg, Bayern, Nordrhein-Westfalen, Rheinland-Pfalz und dem Saarland –, während in den übrigen elf ein gewöhnlicher Tag begangen wird. Der Grund liegt in der Geschichte: Feiertage werden von den Ländern festgelegt, und Allerheiligen ist ein katholisches Fest, das sich vor allem dort gehalten hat, wo der Katholizismus traditionell stark *verwurzelt* ist.",
+        "Im Jahr 2026 fiel der Feiertag auf einen Sonntag. Ein solcher Tag wird in Deutschland nicht nachgeholt; ein *Anspruch* auf einen freien Montag besteht nicht. Wer in einem der fünf Länder arbeitet, gewann dadurch also keinen zusätzlichen freien Tag.",
+        "Im Mittelpunkt steht der Besuch auf dem Friedhof. Die Gräber werden gesäubert, mit Gestecken geschmückt und mit Grablichtern versehen, deren rote Hüllen in der *Dämmerung* weithin leuchten. Die Besuche sind *Anlässe*, gemeinsam an Angehörige zu denken und Geschichten aus deren Leben zu erzählen. Auf dem Friedhof sprechen die Menschen meist leise, um andere Besucher nicht zu stören.",
+        "Allerheiligen erinnert an die Heiligen. Am folgenden Tag, Allerseelen am 2. November, wird der Verstorbenen gedacht; dieser Tag ist in keinem Bundesland ein gesetzlicher Feiertag. Die Friedhofsbesuche gehören dennoch vielerorts bereits zu Allerheiligen. Die evangelische Entsprechung, der Totensonntag, fiel 2026 auf den 22. November. Wer an Allerheiligen in einem der fünf Länder unterwegs ist, sollte bedenken, dass der *Einzelhandel* geschlossen bleibt; geöffnet haben nur Ausnahmen wie Tankstellen und Apotheken im Notdienst."
+      ],
+      "woerter": [
+        {
+          "de": "verwurzelt",
+          "en": "rooted",
+          "tr": "kök salmış, köklü",
+          "sq": "i rrënjosur",
+          "uk": "укорінений",
+          "ar": "متجذّر",
+          "fa": "ریشه‌دار"
+        },
+        {
+          "de": "der Anspruch",
+          "en": "entitlement, claim",
+          "tr": "hak, talep hakkı",
+          "sq": "e drejta, pretendimi",
+          "uk": "право (на щось), претензія",
+          "ar": "الحق، الاستحقاق",
+          "fa": "حق، استحقاق"
+        },
+        {
+          "de": "die Dämmerung",
+          "en": "dusk, twilight",
+          "tr": "alacakaranlık",
+          "sq": "muzgu",
+          "uk": "сутінки",
+          "ar": "الغسق",
+          "fa": "گرگ‌ومیش، شامگاه"
+        },
+        {
+          "de": "der Anlass",
+          "en": "occasion",
+          "tr": "vesile, fırsat",
+          "sq": "rasti",
+          "uk": "нагода, привід",
+          "ar": "المناسبة",
+          "fa": "مناسبت"
+        },
+        {
+          "de": "der Einzelhandel",
+          "en": "retail trade, shops",
+          "tr": "perakende ticaret",
+          "sq": "tregtia me pakicë",
+          "uk": "роздрібна торгівля",
+          "ar": "تجارة التجزئة",
+          "fa": "خرده‌فروشی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum gilt Allerheiligen nur in einigen Bundesländern als Feiertag?",
+          "o": [
+            "Weil der Tag meistens auf einen Sonntag fällt",
+            "Weil die Länder Feiertage festlegen und das Fest katholisch ist",
+            "Weil die Friedhöfe in den anderen Ländern geschlossen sind"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was gilt, wenn der Feiertag auf einen Sonntag fällt?",
+          "o": [
+            "Der Montag ist automatisch frei.",
+            "Die Beschäftigten bekommen mehr Lohn.",
+            "Es besteht kein Anspruch auf einen freien Montag."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was sagt der Text über Allerseelen?",
+          "o": [
+            "Es ist in keinem Bundesland ein gesetzlicher Feiertag.",
+            "Alle Friedhöfe sind geschlossen.",
+            "Es fällt immer auf einen Sonntag."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein Feiertag, der das Land teilt",
+      "absaetze": [
+        "Allerheiligen am 1. November gehört zu den Festen, an denen sich der deutsche Kalender regional teilt. Gesetzlicher Feiertag ist der Tag lediglich in Baden-Württemberg, Bayern, Nordrhein-Westfalen, Rheinland-Pfalz und im Saarland; in den übrigen elf Bundesländern hat er diesen Status nicht. Dass die Grenze so verläuft, hat einen *konfessionellen* Hintergrund: Über Feiertage entscheiden die Länder selbst, und das katholische Fest hat sich vor allem dort gehalten, wo der Katholizismus seit Jahrhunderten prägend ist.",
+        "Im Jahr 2026 ergab sich eine Besonderheit: Allerheiligen und der Sonntag *fielen* zusammen. Da ein Feiertag in Deutschland nicht am Montag nachgeholt wird, gewannen die Beschäftigten in den fünf Ländern keinen zusätzlichen freien Tag. Im Alltag verwischte der Unterschied zwischen den Ländern dadurch beinahe: Die meisten Geschäfte und Supermärkte blieben überall geschlossen, geöffnet hatten etwa Tankstellen und Apotheken im Notdienst. Wer noch etwas brauchte, hätte am Samstag einkaufen müssen.",
+        "Bei den Friedhofsbesuchen erinnern sich Familien an verstorbene Angehörige. Sie schmücken die Gräber mit Blumen und Gestecken, stellen Grablichter auf und erzählen einander Geschichten aus dem Leben derer, die dort bestattet sind. Streng genommen wäre dafür erst der folgende Tag vorgesehen, denn die kirchliche *Abgrenzung* ist eindeutig: Allerheiligen gilt den Heiligen, Allerseelen am 2. November den Verstorbenen. Allerseelen ist jedoch in keinem Bundesland ein gesetzlicher Feiertag, und so gehört der Gang zum Grab vielerorts schon zum ersten Novembertag.",
+        "Auf dem Friedhof wird meist gedämpft gesprochen. Darin zeigt sich *Pietät*, also Respekt gegenüber den Toten und ihren Angehörigen. Der gemeinsame Besuch bietet Gelegenheit, *innezuhalten* und Erinnerungen auszutauschen. Evangelische Christen gedenken ihrer Toten später im Monat: Der Totensonntag fiel 2026 auf den 22. November. Wer in einem Land ohne Feiertag lebte, musste auf einen ruhigen Tag dennoch nicht verzichten, gilt doch der Sonntag ohnehin als traditioneller Ruhetag, den viele für die Familie, einen Spaziergang oder ein langes Frühstück nutzen."
+      ],
+      "woerter": [
+        {
+          "de": "konfessionell",
+          "en": "relating to a religious denomination",
+          "tr": "mezhepsel",
+          "sq": "konfesional, që lidhet me një bashkësi fetare",
+          "uk": "конфесійний",
+          "ar": "طائفي، متعلق بمذهب ديني",
+          "fa": "مربوط به مذهب"
+        },
+        {
+          "de": "zusammenfallen (fielen … zusammen)",
+          "en": "to coincide",
+          "tr": "aynı zamana denk gelmek",
+          "sq": "përkoj në kohë",
+          "uk": "збігатися в часі",
+          "ar": "يتزامن",
+          "fa": "هم‌زمان شدن"
+        },
+        {
+          "de": "die Abgrenzung",
+          "en": "distinction, differentiation",
+          "tr": "ayrım",
+          "sq": "dallimi, ndarja",
+          "uk": "розмежування",
+          "ar": "التمييز، الفصل",
+          "fa": "تمایز، تفکیک"
+        },
+        {
+          "de": "die Pietät",
+          "en": "reverence, respect for the dead",
+          "tr": "ölüye saygı, hürmet",
+          "sq": "nderimi, respekti për të vdekurit",
+          "uk": "шанобливість, пошана до померлих",
+          "ar": "التوقير، احترام الموتى",
+          "fa": "حرمت‌گذاری، احترام به مردگان"
+        },
+        {
+          "de": "innehalten",
+          "en": "to pause, to reflect",
+          "tr": "durup düşünmek",
+          "sq": "ndalem për të reflektuar",
+          "uk": "зупинитися й замислитися",
+          "ar": "يتوقف للتأمل",
+          "fa": "درنگ کردن، تأمل کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welche Besonderheit gab es 2026?",
+          "o": [
+            "Allerheiligen wurde überall Feiertag.",
+            "Allerseelen fiel aus.",
+            "Allerheiligen fiel auf einen Sonntag."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Welche Unterscheidung macht der Text?",
+          "o": [
+            "Allerheiligen gilt den Heiligen, Allerseelen den Verstorbenen.",
+            "Allerseelen ist überall arbeitsfrei.",
+            "Nur an Allerseelen dürfen Friedhöfe besucht werden."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Worin zeigt sich laut Text Pietät?",
+          "o": [
+            "Im Einkauf am Feiertag",
+            "Im gedämpften Sprechen auf dem Friedhof",
+            "In einem zusätzlichen freien Montag"
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

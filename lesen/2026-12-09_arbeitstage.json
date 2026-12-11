@@ -1,0 +1,432 @@
+{
+ "id": "arbeitstage",
+ "kurz": "Arbeitstage 2027",
+ "untertitel": "Warum 2027 mehr gearbeitet wird – und was das für Urlaub und Wirtschaft heißt",
+ "datum": "2026-12-09",
+ "bereich": "Arbeit und Geld",
+ "texte": {
+  "A1": {
+   "titel": "Mehr Arbeit im Jahr 2027",
+   "absaetze": [
+    "Ana arbeitet in einem Büro in Mainz. Im Dezember 2026 liest sie eine Nachricht: 2027 gibt es mehr Arbeitstage. Ana ist nicht froh.",
+    "Warum? Viele *Feiertage* sind 2027 am Wochenende. Der 1. Mai ist ein Samstag. Der erste Weihnachtstag, der 25. Dezember, ist auch ein Samstag. Der 3. Oktober ist ein Sonntag. Am Samstag und am Sonntag hat Ana sowieso *frei*.",
+    "Ana nimmt ihren *Kalender*. Sie sucht gute Tage. Christi Himmelfahrt ist immer an einem Donnerstag. Ana nimmt am Freitag danach *Urlaub*. So hat sie vier Tage frei. Sie fragt ihren *Chef* schon im Dezember."
+   ],
+   "woerter": [
+    {
+     "de": "der Feiertag",
+     "en": "public holiday",
+     "tr": "resmî tatil",
+     "sq": "festa zyrtare",
+     "uk": "святковий день",
+     "ar": "العطلة الرسمية",
+     "fa": "تعطیل رسمی"
+    },
+    {
+     "de": "frei haben",
+     "en": "to have the day off",
+     "tr": "izinli olmak, boş olmak",
+     "sq": "kam pushim",
+     "uk": "мати вихідний",
+     "ar": "يكون في إجازة (يوم عطلة)",
+     "fa": "تعطیل بودن، مرخصی داشتن"
+    },
+    {
+     "de": "der Kalender",
+     "en": "calendar",
+     "tr": "takvim",
+     "sq": "kalendari",
+     "uk": "календар",
+     "ar": "التقويم",
+     "fa": "تقویم"
+    },
+    {
+     "de": "der Urlaub",
+     "en": "holiday, vacation, leave",
+     "tr": "izin, tatil",
+     "sq": "pushimi",
+     "uk": "відпустка",
+     "ar": "الإجازة",
+     "fa": "مرخصی"
+    },
+    {
+     "de": "der Chef",
+     "en": "boss",
+     "tr": "patron, şef",
+     "sq": "shefi",
+     "uk": "начальник",
+     "ar": "المدير",
+     "fa": "رئیس"
+    }
+   ],
+   "fragen": [
+    {
+     "q": "Welcher Tag ist der 1. Mai 2027?",
+     "o": [
+      "Ein Sonntag",
+      "Ein Samstag",
+      "Ein Donnerstag"
+     ],
+     "c": 1
+    },
+    {
+     "q": "Wann nimmt Ana Urlaub?",
+     "o": [
+      "Am Freitag nach Christi Himmelfahrt",
+      "Am 3. Oktober",
+      "Am 25. Dezember"
+     ],
+     "c": 0
+    },
+    {
+     "q": "Wen fragt Ana schon im Dezember?",
+     "o": [
+      "Ihre Familie",
+      "Ihre Kollegin",
+      "Ihren Chef"
+     ],
+     "c": 2
+    }
+   ]
+  },
+  "A2": {
+   "titel": "Warum gibt es 2027 mehr Arbeitstage?",
+   "absaetze": [
+    "Im Dezember 2026 hörte Ana im Radio eine Nachricht vom Statistischen Bundesamt: 2027 gibt es im *Durchschnitt* 251,8 Arbeitstage. Das sind 1,3 Tage mehr als 2026. Ana arbeitet von Montag bis Freitag in einem Büro in Mainz. Sie war überrascht. Sie dachte zuerst, dass man einen Feiertag gestrichen hat. Aber das stimmte nicht.",
+    "Der Grund ist der Kalender. Wenn ein Feiertag auf einen Samstag oder Sonntag fällt, *verlieren* viele Menschen einen freien Tag. 2027 passiert das dreimal: am 1. Mai, am 3. Oktober und am 25. Dezember. Einen *Ersatz* am Montag gibt es in Deutschland nicht.",
+    "Die Zahl hat eine Stelle nach dem Komma, weil jedes *Bundesland* eigene Feiertage hat. Ana erzählte ihrer Kollegin davon. Die Kollegin lachte: „Dann planen wir unseren Urlaub eben besonders gut.“ Zusammen *trugen* sie ihre Wünsche gleich in die Urlaubsliste vom Team ein."
+   ],
+   "woerter": [
+    {
+     "de": "der Durchschnitt",
+     "en": "average",
+     "tr": "ortalama",
+     "sq": "mesatarja",
+     "uk": "середнє значення",
+     "ar": "المتوسط",
+     "fa": "میانگین"
+    },
+    {
+     "de": "verlieren",
+     "en": "to lose",
+     "tr": "kaybetmek",
+     "sq": "humbas",
+     "uk": "втрачати",
+     "ar": "يخسر",
+     "fa": "از دست دادن"
+    },
+    {
+     "de": "der Ersatz",
+     "en": "replacement, substitute",
+     "tr": "yerine konan şey, telafi",
+     "sq": "zëvendësimi",
+     "uk": "заміна",
+     "ar": "البديل",
+     "fa": "جایگزین"
+    },
+    {
+     "de": "das Bundesland",
+     "en": "federal state",
+     "tr": "eyalet",
+     "sq": "landi federal, krahina",
+     "uk": "федеральна земля",
+     "ar": "الولاية الاتحادية",
+     "fa": "ایالت"
+    },
+    {
+     "de": "eintragen (trugen … ein)",
+     "en": "to enter, to write down (in a list)",
+     "tr": "kaydetmek, yazmak",
+     "sq": "regjistroj, shënoj",
+     "uk": "вписувати",
+     "ar": "يُدوّن، يُسجّل",
+     "fa": "وارد کردن، نوشتن"
+    }
+   ],
+   "fragen": [
+    {
+     "q": "Wie viele Arbeitstage mehr als 2026 gibt es 2027?",
+     "o": [
+      "251,8",
+      "1,3",
+      "3"
+     ],
+     "c": 1
+    },
+    {
+     "q": "Warum gibt es 2027 mehr Arbeitstage?",
+     "o": [
+      "Weil man einen Feiertag gestrichen hat",
+      "Weil jedes Bundesland neue Feiertage hat",
+      "Weil drei Feiertage auf ein Wochenende fallen"
+     ],
+     "c": 2
+    },
+    {
+     "q": "Warum hat die Zahl eine Stelle nach dem Komma?",
+     "o": [
+      "Weil jedes Bundesland eigene Feiertage hat",
+      "Weil viele Menschen nur halbe Tage arbeiten",
+      "Weil 2027 ein Schaltjahr ist"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  "B1": {
+   "titel": "Ein langes Arbeitsjahr",
+   "absaetze": [
+    "Im Dezember 2026 veröffentlichte das Statistische Bundesamt in Wiesbaden eine Zahl, über die sich viele Beschäftigte nicht freuten: 2027 gibt es durchschnittlich 251,8 Arbeitstage, also 1,3 mehr als im Jahr davor. Abgeschafft wurde dafür kein Feiertag. Der Grund liegt allein im Kalender.",
+    "Der Tag der Arbeit und der erste Weihnachtstag *fallen* 2027 auf einen Samstag, der Tag der Deutschen Einheit auf einen Sonntag. Wer von Montag bis Freitag arbeitet, hat an diesen Tagen ohnehin frei und bekommt deshalb keinen zusätzlichen freien Tag. Einen Ersatztag am Montag, wie es ihn in manchen anderen Ländern gibt, kennt man in Deutschland nicht.",
+    "Ein Rekord ist das trotzdem nicht. Auch 2010 und 2021 kamen auf 251,8 Arbeitstage, und 2004 waren es mit 252,8 sogar noch mehr. Die wenigsten Arbeitstage gab es im Jahr 1991.",
+    "Für die *Wirtschaft* bedeutet ein zusätzlicher Arbeitstag, dass mehr produziert wird. Firmen, die viele Aufträge haben, freuen sich darüber. Ana, die in einem Büro in Mainz arbeitet, sieht es *gelassen*. Sie nutzt *Brückentage* und plant ihren Urlaub früh, damit sie trotzdem genug *Erholung* bekommt. Ihre Kollegin, die zwei Kinder hat, möchte dagegen vor allem in den Schulferien frei haben."
+   ],
+   "woerter": [
+    {
+     "de": "fallen auf (+ Akk.)",
+     "en": "to fall on (a day)",
+     "tr": "(bir güne) denk gelmek",
+     "sq": "bie në (një ditë)",
+     "uk": "припадати на (день)",
+     "ar": "يصادف (يومًا معيّنًا)",
+     "fa": "افتادن به (یک روز)"
+    },
+    {
+     "de": "die Wirtschaft",
+     "en": "economy",
+     "tr": "ekonomi",
+     "sq": "ekonomia",
+     "uk": "економіка",
+     "ar": "الاقتصاد",
+     "fa": "اقتصاد"
+    },
+    {
+     "de": "gelassen",
+     "en": "calm, relaxed",
+     "tr": "sakin, soğukkanlı",
+     "sq": "i qetë",
+     "uk": "спокійно",
+     "ar": "بهدوء، بهدوء أعصاب",
+     "fa": "آرام، خونسرد"
+    },
+    {
+     "de": "der Brückentag",
+     "en": "bridge day (day off between a holiday and the weekend)",
+     "tr": "köprü günü (tatil ile hafta sonu arasındaki gün)",
+     "sq": "dita urë (mes festës dhe fundjavës)",
+     "uk": "день-місток (між святом і вихідними)",
+     "ar": "يوم الجسر (بين العطلة ونهاية الأسبوع)",
+     "fa": "روز بین تعطیلی (بین تعطیل رسمی و آخر هفته)"
+    },
+    {
+     "de": "die Erholung",
+     "en": "rest, recovery",
+     "tr": "dinlenme",
+     "sq": "pushimi, çlodhja",
+     "uk": "відпочинок",
+     "ar": "الراحة، الاستجمام",
+     "fa": "استراحت"
+    }
+   ],
+   "fragen": [
+    {
+     "q": "In welchem Jahr gab es mehr Arbeitstage als 2027?",
+     "o": [
+      "2021",
+      "2004",
+      "1991"
+     ],
+     "c": 1
+    },
+    {
+     "q": "Warum bekommt man durch einen Feiertag am Wochenende keinen zusätzlichen freien Tag?",
+     "o": [
+      "Weil man an diesen Tagen ohnehin frei hat",
+      "Weil die Firmen dann mehr Aufträge haben",
+      "Weil der Feiertag auf den Montag verschoben wird"
+     ],
+     "c": 0
+    },
+    {
+     "q": "Wie reagiert Ana auf die Nachricht?",
+     "o": [
+      "Sie ärgert sich sehr über die Zahl",
+      "Sie arbeitet 2027 weniger Stunden",
+      "Sie bleibt gelassen und plant ihren Urlaub früh"
+     ],
+     "c": 2
+    }
+   ]
+  },
+  "B2": {
+   "titel": "Mehr Arbeitstage – wegen des Kalenders",
+   "absaetze": [
+    "Im kommenden Jahr wird in Deutschland mehr gearbeitet – nicht wegen neuer Regeln, sondern wegen des Kalenders. Nach Berechnungen des Statistischen Bundesamts, die im Dezember 2026 veröffentlicht wurden, kommt 2027 auf durchschnittlich 251,8 Arbeitstage, 1,3 mehr als 2026. Dass die Zahl eine Nachkommastelle hat, liegt an den Feiertagen, die von Bundesland zu Bundesland *unterschiedlich* geregelt sind.",
+    "*Ausschlaggebend* ist die Lage der bundesweiten Feiertage: Der 1. Mai und der 25. Dezember fallen 2027 auf einen Samstag, der 3. Oktober auf einen Sonntag. Ein Ausgleich an einem *Werktag* ist in Deutschland nicht vorgesehen. Wer eine Fünftagewoche hat, geht an diesen Tagen also leer aus.",
+    "Historisch gesehen ist 2027 kein Ausreißer. Schon 2010 und 2021 wurden 251,8 Arbeitstage gezählt, 2004 sogar 252,8. Den niedrigsten Wert *verzeichnete* das Jahr 1991 mit 246,9 Tagen. Die Statistiker erinnern außerdem daran, dass 1995 der Buß- und Bettag als gesetzlicher Feiertag in allen Bundesländern außer Sachsen abgeschafft wurde, was die Zahl der Arbeitstage seitdem erhöht.",
+    "Aus wirtschaftlicher Sicht sind zusätzliche Arbeitstage willkommen: Pro Arbeitstag liegt das Bruttoinlandsprodukt nach Angaben der Statistiker um etwa 0,1 Prozentpunkte höher. Allerdings ist nicht jeder Tag gleich viel wert. Zwischen Heiligabend und Neujahr wird in vielen Branchen ohnehin wenig produziert, sodass ein Feiertag am Wochenende dort kaum ins *Gewicht* fällt. Fällt dagegen der 1. Mai oder der 3. Oktober auf ein Wochenende, ist der Effekt größer. Für Beschäftigte heißt das vor allem: Wer seinen Urlaub geschickt um Brückentage herum plant, kann den Nachteil zumindest teilweise ausgleichen."
+   ],
+   "woerter": [
+    {
+     "de": "unterschiedlich",
+     "en": "different, varying",
+     "tr": "farklı",
+     "sq": "i ndryshëm",
+     "uk": "різний",
+     "ar": "مختلف",
+     "fa": "متفاوت"
+    },
+    {
+     "de": "ausschlaggebend",
+     "en": "decisive",
+     "tr": "belirleyici",
+     "sq": "vendimtar",
+     "uk": "вирішальний",
+     "ar": "حاسم",
+     "fa": "تعیین‌کننده"
+    },
+    {
+     "de": "der Werktag",
+     "en": "working day, weekday",
+     "tr": "iş günü",
+     "sq": "dita e punës",
+     "uk": "робочий день",
+     "ar": "يوم العمل",
+     "fa": "روز کاری"
+    },
+    {
+     "de": "verzeichnen",
+     "en": "to record, to register",
+     "tr": "kaydetmek",
+     "sq": "regjistroj, shënoj",
+     "uk": "фіксувати, реєструвати",
+     "ar": "يُسجّل",
+     "fa": "ثبت کردن"
+    },
+    {
+     "de": "ins Gewicht fallen",
+     "en": "to matter, to carry weight",
+     "tr": "önem taşımak, etkili olmak",
+     "sq": "ka rëndësi",
+     "uk": "мати значення",
+     "ar": "يكون له وزن، يُؤثّر",
+     "fa": "اهمیت داشتن"
+    }
+   ],
+   "fragen": [
+    {
+     "q": "Was ist laut Text der Grund für die höhere Zahl der Arbeitstage?",
+     "o": [
+      "Neue gesetzliche Regeln",
+      "Die Lage der Feiertage im Kalender",
+      "Ein zusätzlicher Feiertag in einigen Bundesländern"
+     ],
+     "c": 1
+    },
+    {
+     "q": "Um wie viel liegt das BIP pro zusätzlichem Arbeitstag höher?",
+     "o": [
+      "Um etwa 0,1 Prozentpunkte",
+      "Um etwa 1,3 Prozentpunkte",
+      "Um etwa 2,5 Prozentpunkte"
+     ],
+     "c": 0
+    },
+    {
+     "q": "Warum fällt ein Feiertag zwischen Heiligabend und Neujahr kaum ins Gewicht?",
+     "o": [
+      "Weil es dann einen Ausgleich an einem Werktag gibt",
+      "Weil die Bundesländer dann eigene Regeln haben",
+      "Weil in vielen Branchen ohnehin wenig produziert wird"
+     ],
+     "c": 2
+    }
+   ]
+  },
+  "C1": {
+   "titel": "Ein Jahr mit wenig Feiertagsglück",
+   "absaetze": [
+    "Wer im Dezember 2026 einen Blick in den Kalender des kommenden Jahres warf, dürfte wenig Grund zur Freude gehabt haben. Wer nämlich eine klassische Fünftagewoche hat, profitiert von einem Feiertag nur dann, wenn dieser auf einen Werktag fällt. Das Statistische Bundesamt teilte mit, 2027 gebe es im bundesweiten Mittel 251,8 Arbeitstage – 1,3 mehr als im Vorjahr. An einer Gesetzesänderung liege das nicht; verantwortlich sei vielmehr die *Verteilung* der Feiertage auf die Wochentage.",
+    "Konkret fallen der Tag der Arbeit und der erste Weihnachtstag auf einen Samstag, der Tag der Deutschen Einheit sogar auf einen Sonntag. Gäbe es eine Regel, nach der solche Feiertage am folgenden Montag *nachgeholt* würden, fiele die Bilanz für Beschäftigte deutlich freundlicher aus. Eine solche Regel kennt das deutsche Feiertagsrecht jedoch nicht, anders als etwa das britische.",
+    "Ein *Ausnahmejahr* ist 2027 dennoch nicht: 2010 und 2021 lagen auf demselben Niveau, und 2004 übertraf diesen Wert mit 252,8 Arbeitstagen sogar noch. Am anderen Ende der Skala steht 1991 mit lediglich 246,9 Tagen. Dass die Werte seit Mitte der Neunzigerjahre tendenziell höher ausfallen, hat auch einen historischen Grund: 1995 wurde der Buß- und Bettag als gesetzlicher Feiertag in allen Bundesländern außer Sachsen gestrichen.",
+    "Volkswirtschaftlich betrachtet sieht die Rechnung anders aus. Jeder zusätzliche Arbeitstag hebe das Bruttoinlandsprodukt um rund 0,1 Prozentpunkte, so die Statistiker. Es komme allerdings darauf an, wann ein Feiertag entfalle: Zwischen den Jahren *ruhe* in vielen Branchen ohnehin die Arbeit, weshalb ein Weihnachtsfeiertag am Samstag die Wirtschaftsleistung weit weniger *beeinflusse* als ein 1. Mai oder 3. Oktober am Wochenende. Ana, Sachbearbeiterin in Mainz, hat ihre Konsequenz längst gezogen: Ihre Urlaubstage für 2027 hat sie schon im Dezember mit dem Team abgestimmt."
+   ],
+   "woerter": [
+    {
+     "de": "die Verteilung",
+     "en": "distribution",
+     "tr": "dağılım",
+     "sq": "shpërndarja",
+     "uk": "розподіл",
+     "ar": "التوزيع",
+     "fa": "توزیع"
+    },
+    {
+     "de": "nachholen",
+     "en": "to make up for, to catch up on",
+     "tr": "telafi etmek, sonradan yapmak",
+     "sq": "e bëj më vonë, kompensoj",
+     "uk": "надолужувати, переносити",
+     "ar": "يُعوّض (لاحقًا)",
+     "fa": "جبران کردن، بعداً انجام دادن"
+    },
+    {
+     "de": "das Ausnahmejahr",
+     "en": "exceptional year",
+     "tr": "istisnai yıl",
+     "sq": "vit i jashtëzakonshëm",
+     "uk": "винятковий рік",
+     "ar": "سنة استثنائية",
+     "fa": "سال استثنایی"
+    },
+    {
+     "de": "ruhen",
+     "en": "to rest, to be at a standstill",
+     "tr": "durmak, duraklamak",
+     "sq": "pushon, ndalet",
+     "uk": "зупинятися, перебувати у спокої",
+     "ar": "يتوقف، يهدأ",
+     "fa": "متوقف بودن، آرام بودن"
+    },
+    {
+     "de": "beeinflussen",
+     "en": "to influence, to affect",
+     "tr": "etkilemek",
+     "sq": "ndikoj",
+     "uk": "впливати",
+     "ar": "يؤثّر",
+     "fa": "تأثیر گذاشتن"
+    }
+   ],
+   "fragen": [
+    {
+     "q": "Worauf führt das Statistische Bundesamt die höhere Zahl zurück?",
+     "o": [
+      "Auf eine Gesetzesänderung",
+      "Auf die Verteilung der Feiertage auf die Wochentage",
+      "Auf längere Arbeitszeiten in den Firmen"
+     ],
+     "c": 1
+    },
+    {
+     "q": "Was gilt in Deutschland für Feiertage, die auf ein Wochenende fallen?",
+     "o": [
+      "Sie werden am folgenden Montag nachgeholt",
+      "Sie werden auf den Freitag davor verlegt",
+      "Es gibt keinen Ausgleich dafür"
+     ],
+     "c": 2
+    },
+    {
+     "q": "Welches Jahr hatte die wenigsten Arbeitstage?",
+     "o": [
+      "1991",
+      "2004",
+      "2021"
+     ],
+     "c": 0
+    }
+   ]
+  }
+ }
+}

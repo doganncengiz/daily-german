@@ -1,0 +1,431 @@
+{
+  "id": "probezeit",
+  "kurz": "Probezeit",
+  "untertitel": "Diegos erste Monate in der Werkstatt",
+  "bereich": "Arbeit und Geld",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Diego hat eine neue Arbeit",
+      "absaetze": [
+        "Diego wohnt in Bremen. Er hat eine neue Arbeit in einer *Werkstatt*. Er repariert Autos. In seinem *Vertrag* steht: Die ersten sechs Monate sind die *Probezeit*.",
+        "In dieser Zeit lernt Diego die Firma kennen. Die Firma lernt auch Diego kennen. Passt die Arbeit? Passt Diego zum Team? Sein Geld bekommt er ganz normal jeden Monat.",
+        "Diego kommt jeden Tag pünktlich. Er fragt viel. Sein Kollege Jan zeigt ihm die Maschinen. Manchmal macht Diego einen Fehler. Dann sagt er es sofort. Nach drei Monaten spricht der Chef mit ihm. Er ist *zufrieden*. Nach sechs Monaten ist die Probezeit zu Ende. Diego *bleibt* in der Werkstatt. Am Abend ruft er seine Mutter an."
+      ],
+      "woerter": [
+        {
+          "de": "die Werkstatt",
+          "en": "workshop, garage",
+          "tr": "atölye, tamirhane",
+          "sq": "punishtja, servisi",
+          "uk": "майстерня",
+          "ar": "الورشة",
+          "fa": "تعمیرگاه"
+        },
+        {
+          "de": "der Vertrag",
+          "en": "contract",
+          "tr": "sözleşme",
+          "sq": "kontrata",
+          "uk": "договір",
+          "ar": "العقد",
+          "fa": "قرارداد"
+        },
+        {
+          "de": "die Probezeit",
+          "en": "probationary period",
+          "tr": "deneme süresi",
+          "sq": "periudha e provës",
+          "uk": "випробувальний термін",
+          "ar": "فترة التجربة",
+          "fa": "دورهٔ آزمایشی"
+        },
+        {
+          "de": "zufrieden",
+          "en": "satisfied",
+          "tr": "memnun",
+          "sq": "i kënaqur",
+          "uk": "задоволений",
+          "ar": "راضٍ",
+          "fa": "راضی"
+        },
+        {
+          "de": "bleiben",
+          "en": "to stay",
+          "tr": "kalmak",
+          "sq": "qëndroj",
+          "uk": "залишатися",
+          "ar": "يبقى",
+          "fa": "ماندن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was macht Diego in der Werkstatt?",
+          "o": [
+            "Er verkauft Autos.",
+            "Er putzt die Büros.",
+            "Er repariert Autos."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie lange ist die Probezeit in Diegos Vertrag?",
+          "o": [
+            "Sechs Monate",
+            "Drei Monate",
+            "Ein Jahr"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wer zeigt Diego die Maschinen?",
+          "o": [
+            "Der Chef",
+            "Sein Kollege Jan",
+            "Seine Mutter"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Sechs Monate zum Kennenlernen",
+      "absaetze": [
+        "Diego ist Mechaniker und wohnt in Bremen. Im Frühling begann er in einer Autowerkstatt. In seinem Vertrag stand, dass die ersten sechs Monate Probezeit sind. In der Probezeit können beide Seiten schneller *kündigen* als später. Die *Frist* dafür ist kurz. In Diegos Vertrag sind es zwei Wochen.",
+        "Diego wusste, dass diese Monate wichtig sind. Er kam pünktlich und war *zuverlässig*. Wenn er etwas nicht verstand, fragte er seinen Kollegen Jan. Jan zeigte ihm, wo jedes *Werkzeug* liegt und wie die Werkstatt arbeitet. Einmal machte Diego einen Fehler. Er sagte es sofort dem Chef, und sie fanden zusammen eine Lösung.",
+        "Nach drei Monaten hatte Diego ein Gespräch mit dem Chef. Der Chef sagte, dass er zufrieden ist. Er wünschte sich nur, dass Diego mehr mit den Kunden spricht. Diego übte das jeden Tag. Im Herbst war die Probezeit vorbei. Diego hatte sie *bestanden* und blieb in der Werkstatt."
+      ],
+      "woerter": [
+        {
+          "de": "kündigen",
+          "en": "to give notice, to end the job contract",
+          "tr": "iş sözleşmesini feshetmek",
+          "sq": "ndërpres kontratën e punës",
+          "uk": "розірвати трудовий договір",
+          "ar": "ينهي عقد العمل",
+          "fa": "قرارداد کار را فسخ کردن"
+        },
+        {
+          "de": "die Frist",
+          "en": "period, deadline",
+          "tr": "süre",
+          "sq": "afati",
+          "uk": "строк",
+          "ar": "المهلة",
+          "fa": "مهلت"
+        },
+        {
+          "de": "zuverlässig",
+          "en": "reliable",
+          "tr": "güvenilir",
+          "sq": "i besueshëm",
+          "uk": "надійний",
+          "ar": "موثوق",
+          "fa": "قابل اعتماد"
+        },
+        {
+          "de": "das Werkzeug",
+          "en": "tool",
+          "tr": "alet",
+          "sq": "vegla",
+          "uk": "інструмент",
+          "ar": "الأداة",
+          "fa": "ابزار"
+        },
+        {
+          "de": "bestehen",
+          "en": "to pass successfully",
+          "tr": "başarıyla geçmek",
+          "sq": "kaloj me sukses",
+          "uk": "успішно пройти",
+          "ar": "يجتاز",
+          "fa": "با موفقیت گذراندن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist in der Probezeit anders als später?",
+          "o": [
+            "Beide Seiten können schneller kündigen.",
+            "Diego arbeitet nur am Wochenende.",
+            "Diego darf keine Fragen stellen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was tat Diego nach seinem Fehler?",
+          "o": [
+            "Er wartete bis zum nächsten Tag.",
+            "Er sagte es sofort dem Chef.",
+            "Er ging nach Hause."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was wünschte sich der Chef im Gespräch?",
+          "o": [
+            "Dass Diego früher kommt",
+            "Dass Diego weniger fragt",
+            "Dass Diego mehr mit den Kunden spricht"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Was die Probezeit für Diego bedeutet",
+      "absaetze": [
+        "Als Diego im Frühling seine Stelle in einer Bremer Autowerkstatt antrat, las er seinen Arbeitsvertrag noch einmal genau. Dort war eine Probezeit von sechs Monaten *vereinbart*. Eine Probezeit muss vereinbart sein, etwa im Arbeits- oder Tarifvertrag. Ihre Dauer ist nicht überall gleich. In dieser Zeit prüfen beide Seiten, ob sie zueinander passen. Deshalb gilt eine kürzere *Kündigungsfrist*, die bei Diego zwei Wochen betrug. Sein Gehalt bekam er von Anfang an wie vereinbart.",
+        "In den ersten Wochen musste Diego vor allem die *Abläufe* kennenlernen: Wer nimmt die Autos an, wo werden Teile bestellt, wer spricht mit den Kunden? Sein Kollege Jan, der schon lange im Betrieb war, erklärte ihm alles. Diego fragte lieber einmal zu viel als zu wenig. Als ihm bei einer Reparatur ein Fehler passierte, meldete er ihn sofort, sodass er schnell behoben werden konnte.",
+        "Nach drei Monaten bat der Chef ihn zu einem Gespräch und gab ihm eine *Rückmeldung*. Er lobte Diegos Zuverlässigkeit und wünschte sich, dass er öfter direkt mit den Kunden sprach. Diego nahm das ernst und arbeitete bald *selbstständiger*. Im Herbst endete die Probezeit. Da sein Vertrag unbefristet war, brauchte er keinen neuen; das Arbeitsverhältnis lief einfach weiter."
+      ],
+      "woerter": [
+        {
+          "de": "vereinbaren",
+          "en": "to agree on",
+          "tr": "kararlaştırmak",
+          "sq": "bie dakord për",
+          "uk": "домовлятися, погоджувати",
+          "ar": "يتّفق على",
+          "fa": "توافق کردن"
+        },
+        {
+          "de": "die Kündigungsfrist",
+          "en": "notice period",
+          "tr": "fesih bildirim süresi",
+          "sq": "afati i njoftimit për ndërprerjen e kontratës",
+          "uk": "строк попередження про звільнення",
+          "ar": "مهلة الإشعار بإنهاء العقد",
+          "fa": "مهلت اعلام فسخ قرارداد"
+        },
+        {
+          "de": "der Ablauf",
+          "en": "process, routine",
+          "tr": "işleyiş, süreç",
+          "sq": "rrjedha e punës",
+          "uk": "робочий процес, порядок",
+          "ar": "سير العمل",
+          "fa": "روند کار"
+        },
+        {
+          "de": "die Rückmeldung",
+          "en": "feedback",
+          "tr": "geri bildirim",
+          "sq": "vlerësimi, feedback-u",
+          "uk": "відгук, зворотний зв'язок",
+          "ar": "التقييم والملاحظات",
+          "fa": "بازخورد"
+        },
+        {
+          "de": "selbstständig",
+          "en": "independently",
+          "tr": "bağımsız, kendi başına",
+          "sq": "në mënyrë të pavarur",
+          "uk": "самостійно",
+          "ar": "باستقلالية",
+          "fa": "مستقل، به‌تنهایی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann gibt es eine Probezeit?",
+          "o": [
+            "Immer, auch ohne Vertrag",
+            "Wenn sie vereinbart ist, etwa im Arbeits- oder Tarifvertrag",
+            "Nur in großen Firmen"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was musste Diego in den ersten Wochen vor allem kennenlernen?",
+          "o": [
+            "Die Familien der Kollegen",
+            "Die Stadt Bremen",
+            "Die Abläufe im Betrieb"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum brauchte Diego im Herbst keinen neuen Vertrag?",
+          "o": [
+            "Sein Vertrag war unbefristet.",
+            "Er wechselte die Werkstatt.",
+            "Die Probezeit wurde verlängert."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Sechs Monate mit verkürzter Frist",
+      "absaetze": [
+        "Im Frühling trat Diego eine *unbefristete* Stelle als Kfz-Mechatroniker in einer Bremer Werkstatt an. Im Arbeitsvertrag war eine Probezeit von sechs Monaten festgelegt. Eine solche Vereinbarung ist üblich, aber nicht selbstverständlich: Sie gilt nur, wenn sie ausdrücklich getroffen wurde, und ihre Dauer kann je nach Vertrag kürzer ausfallen. Während der Probezeit, die höchstens sechs Monate dauern darf, kann das Arbeitsverhältnis von beiden Seiten mit einer Frist von zwei Wochen beendet werden; Tarifverträge können davon abweichen. Eine Kündigung muss in jedem Fall schriftlich erfolgen. Sein Gehalt erhielt Diego von Beginn an wie vereinbart.",
+        "Für Diego bedeuteten die ersten Monate vor allem Einarbeitung. Ihm wurde mit Jan ein erfahrener Kollege zur Seite gestellt, der ihm die *Zuständigkeiten* im Betrieb erklärte: Annahme der Fahrzeuge, Bestellung von Ersatzteilen, Absprache mit den Kunden. Diego notierte sich vieles und fragte nach, wenn etwas unklar blieb. Als ihm bei einer Bremsenreparatur ein Fehler *unterlief*, wurde dieser von ihm selbst gemeldet und noch am selben Tag behoben.",
+        "Nach der Hälfte der Probezeit wurde er zu einem Gespräch gebeten, wie es in diesem Betrieb üblich war. Der Chef stellte fest, Diego habe sich fachlich *bewährt*, und regte an, er solle Kundengespräche künftig *eigenverantwortlich* führen. Diego übernahm diese Aufgabe schrittweise.",
+        "Im Herbst lief die Probezeit ab. Einer besonderen Erklärung bedurfte es dafür nicht; das Arbeitsverhältnis wurde ohne Unterbrechung fortgesetzt. Am folgenden Montag stand Diegos Name zum ersten Mal auf dem Plan für die Kundenannahme."
+      ],
+      "woerter": [
+        {
+          "de": "unbefristet",
+          "en": "permanent, open-ended",
+          "tr": "süresiz",
+          "sq": "pa afat",
+          "uk": "безстроковий",
+          "ar": "غير محدّد المدة",
+          "fa": "بدون مدت معین، دائمی"
+        },
+        {
+          "de": "die Zuständigkeit",
+          "en": "area of responsibility",
+          "tr": "görev alanı, sorumluluk",
+          "sq": "fusha e përgjegjësisë",
+          "uk": "сфера відповідальності",
+          "ar": "مجال المسؤولية",
+          "fa": "حوزهٔ مسئولیت"
+        },
+        {
+          "de": "unterlaufen",
+          "en": "to happen by mistake (of an error)",
+          "tr": "(hata) istemeden olmak",
+          "sq": "(gabimi) i ndodh dikujt pa dashje",
+          "uk": "трапитися (про помилку)",
+          "ar": "يقع (الخطأ) سهوًا",
+          "fa": "(اشتباه) ناخواسته سر زدن"
+        },
+        {
+          "de": "sich bewähren",
+          "en": "to prove oneself",
+          "tr": "kendini kanıtlamak",
+          "sq": "dëshmoj veten",
+          "uk": "добре себе зарекомендувати",
+          "ar": "يثبت جدارته",
+          "fa": "شایستگی خود را نشان دادن"
+        },
+        {
+          "de": "eigenverantwortlich",
+          "en": "on one's own responsibility",
+          "tr": "kendi sorumluluğunda",
+          "sq": "me përgjegjësi vetjake",
+          "uk": "під власну відповідальність",
+          "ar": "على مسؤوليته الخاصة",
+          "fa": "با مسئولیت شخصی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welche Frist war in Diegos Vertrag für die Probezeit genannt?",
+          "o": [
+            "Sechs Monate",
+            "Ein Tag",
+            "Zwei Wochen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wer meldete den Fehler bei der Bremsenreparatur?",
+          "o": [
+            "Diego selbst",
+            "Ein Kunde",
+            "Sein Kollege Jan"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was regte der Chef im Gespräch an?",
+          "o": [
+            "Diego solle die Werkstatt wechseln.",
+            "Diego solle Kundengespräche künftig eigenverantwortlich führen.",
+            "Diego solle die Probezeit wiederholen."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Erprobung in beide Richtungen",
+      "absaetze": [
+        "Dass die ersten sechs Monate als Probezeit gälten, hatte Diego bei der Unterschrift eher *beiläufig* zur Kenntnis genommen. Erst als er im Frühling seine Stelle als Kfz-Mechatroniker in einer Bremer Werkstatt antrat, las er den Abschnitt gründlich. Eine Probezeit, so verstand er ihn, bestehe nur, sofern sie vereinbart worden sei; in dieser Zeit könnten beide Seiten das Arbeitsverhältnis mit verkürzter Frist lösen, bei ihm mit zwei Wochen, und zwar schriftlich. Tarifverträge können andere Fristen vorsehen. Wäre nichts vereinbart gewesen, hätten von Anfang an die gewöhnlichen Fristen gegolten. Sein Gehalt blieb davon unberührt.",
+        "Jan, der ihm als erfahrener Kollege zur Seite gestellt wurde, sah die Sache nüchtern. Die Probezeit sei keine Prüfung, die man an einem bestimmten Tag ablege, sondern eine *Erprobung* im Alltag, und sie gelte in beide Richtungen: Auch Diego könne herausfinden, ob ihm der Betrieb zusage. Also achtete Diego nicht nur auf seine eigene Arbeit, sondern auch darauf, wie in der Werkstatt mit Zeitdruck und Fehlern umgegangen wurde. Gelegenheit dazu bot sich bald. Bei einer Bremsenreparatur unterlief ihm ein Versehen, das er, statt es zu *vertuschen*, sofort meldete. Der Meister ließ das Fahrzeug nachprüfen; damit war die Angelegenheit erledigt.",
+        "Zur Halbzeit bat ihn der Chef, wie im Betrieb üblich, zu einem Gespräch. Fachlich gebe es nichts zu *beanstanden*, sagte er; er wünsche sich allerdings, dass Diego die Gespräche mit Kunden nicht länger Jan überlasse. Diego, der sich seines Deutschs am Telefon noch nicht sicher war, hätte dem gern widersprochen, übernahm aber zunächst die einfacheren Anrufe und nach einigen Wochen auch die übrigen.",
+        "Im Herbst endete die Probezeit, ohne dass es dazu eines neuen Vertrags bedurft hätte; das unbefristete Arbeitsverhältnis bestand *nahtlos* fort. Am Montag darauf hing der neue Dienstplan aus. Diego stand zum ersten Mal in der Spalte für die Kundenannahme."
+      ],
+      "woerter": [
+        {
+          "de": "beiläufig",
+          "en": "in passing, casually",
+          "tr": "üstünkörü, laf arasında",
+          "sq": "kalimthi",
+          "uk": "побіжно, мимохідь",
+          "ar": "بشكل عابر",
+          "fa": "گذرا، سرسری"
+        },
+        {
+          "de": "die Erprobung",
+          "en": "trial, testing",
+          "tr": "deneme, sınama",
+          "sq": "prova, testimi",
+          "uk": "випробування",
+          "ar": "الاختبار والتجربة",
+          "fa": "آزمودن، آزمایش"
+        },
+        {
+          "de": "vertuschen",
+          "en": "to cover up",
+          "tr": "örtbas etmek",
+          "sq": "fsheh, mbuloj",
+          "uk": "приховувати, замовчувати",
+          "ar": "يتستّر على",
+          "fa": "لاپوشانی کردن"
+        },
+        {
+          "de": "beanstanden",
+          "en": "to find fault with, to object to",
+          "tr": "kusur bulmak, itiraz etmek",
+          "sq": "gjej të meta, kundërshtoj",
+          "uk": "висловлювати зауваження",
+          "ar": "يعيب، يعترض على",
+          "fa": "ایراد گرفتن"
+        },
+        {
+          "de": "nahtlos",
+          "en": "seamlessly",
+          "tr": "kesintisiz",
+          "sq": "pa ndërprerje",
+          "uk": "безперервно, без розриву",
+          "ar": "دون انقطاع",
+          "fa": "بی‌وقفه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie beschrieb Jan die Probezeit?",
+          "o": [
+            "Als Prüfung an einem bestimmten Tag",
+            "Als Erprobung im Alltag, die in beide Richtungen gelte",
+            "Als Zeit ohne feste Aufgaben"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was tat Diego nach dem Versehen bei der Bremsenreparatur?",
+          "o": [
+            "Er meldete es sofort.",
+            "Er verschwieg es.",
+            "Er bat Jan, es zu melden."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was wünschte sich der Chef zur Halbzeit?",
+          "o": [
+            "Dass Diego schneller arbeite",
+            "Dass Diego einen Sprachkurs bezahle",
+            "Dass Diego die Kundengespräche nicht länger Jan überlasse"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

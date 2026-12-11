@@ -1,0 +1,432 @@
+{
+  "id": "muelltrennung",
+  "kurz": "Mülltrennung",
+  "untertitel": "Oksana steht vor vier Tonnen im Hof",
+  "bereich": "Wohnen",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Vier Tonnen im Hof",
+      "absaetze": [
+        "Oksana wohnt in Dresden. Im Hof von ihrem Haus stehen vier *Tonnen*. Sie sind schwarz, braun, blau und gelb. Oksana hat eine Tüte mit *Müll*. Sie weiß nicht: Welche Tonne ist richtig?",
+        "Ein Nachbar kommt. Er heißt Herr Lange. Das Papier kommt in die blaue Tonne. Die Bananenschale kommt in die braune Tonne. Der Joghurtbecher ist eine *Verpackung*. Er kommt in die gelbe Tonne. Staub kommt in die schwarze Tonne. Batterien sammelt man extra.",
+        "Oksana hat auch zwei *leere* Gläser. Für Glas gibt es keine Tonne im Hof. Die Container für Glas stehen an der Straße. Herr Lange sagt: In anderen Städten sind die *Farben* manchmal anders. Oksana sagt Danke. Jetzt ist ihre Tüte leer."
+      ],
+      "woerter": [
+        {
+          "de": "die Tonne",
+          "en": "bin",
+          "tr": "çöp bidonu",
+          "sq": "kazani i mbeturinave",
+          "uk": "бак для сміття",
+          "ar": "الحاوية",
+          "fa": "سطل بزرگ زباله"
+        },
+        {
+          "de": "der Müll",
+          "en": "rubbish",
+          "tr": "çöp",
+          "sq": "mbeturinat",
+          "uk": "сміття",
+          "ar": "القمامة",
+          "fa": "زباله"
+        },
+        {
+          "de": "die Verpackung",
+          "en": "packaging",
+          "tr": "ambalaj",
+          "sq": "ambalazhi",
+          "uk": "упаковка",
+          "ar": "العبوة",
+          "fa": "بسته‌بندی"
+        },
+        {
+          "de": "leer",
+          "en": "empty",
+          "tr": "boş",
+          "sq": "bosh",
+          "uk": "порожній",
+          "ar": "فارغ",
+          "fa": "خالی"
+        },
+        {
+          "de": "die Farbe",
+          "en": "colour",
+          "tr": "renk",
+          "sq": "ngjyra",
+          "uk": "колір",
+          "ar": "اللون",
+          "fa": "رنگ"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie viele Tonnen stehen im Hof?",
+          "o": [
+            "Zwei",
+            "Drei",
+            "Vier"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wohin kommt das Papier in Oksanas Haus?",
+          "o": [
+            "In die blaue Tonne",
+            "In die gelbe Tonne",
+            "In die braune Tonne"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wo stehen die Container für Glas?",
+          "o": [
+            "Im Keller",
+            "An der Straße",
+            "Im Hof"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Welche Tonne ist richtig?",
+      "absaetze": [
+        "Oksana ist vor einer Woche nach Dresden gezogen. Am Samstag wollte sie ihren Müll wegbringen. Im Hof standen vier Tonnen mit verschiedenen Farben. Oksana war unsicher, weil es in ihrer alten Stadt nur eine Tonne für alles gab.",
+        "Ihr Nachbar Herr Lange hat ihr alles gezeigt. In die blaue Tonne kommen Papier und *Karton*. In die braune Tonne kommen Essensreste und *Schalen* von Obst und Gemüse. In die gelbe Tonne kommen Verpackungen aus Plastik und Metall, zum Beispiel Joghurtbecher. Staub ist *Restmüll* für die schwarze Tonne. Batterien und Elektrogeräte sammelt man getrennt.",
+        "Oksana hatte auch zwei leere Gläser. Herr Lange hat gesagt, dass Glas in die Container an der Straße kommt. Dort *trennt* man das Glas nach Farben: weiß, braun und grün. Er hat auch gesagt, dass die Tonnen nicht in jeder Stadt gleich sind. Wenn Oksana etwas nicht weiß, kann sie auf den *Aufkleber* an der Tonne schauen."
+      ],
+      "woerter": [
+        {
+          "de": "der Karton",
+          "en": "cardboard",
+          "tr": "karton",
+          "sq": "kartoni",
+          "uk": "картон",
+          "ar": "الكرتون",
+          "fa": "مقوا"
+        },
+        {
+          "de": "die Schale",
+          "en": "peel",
+          "tr": "kabuk",
+          "sq": "lëvorja",
+          "uk": "шкірка",
+          "ar": "القشرة",
+          "fa": "پوست میوه"
+        },
+        {
+          "de": "der Restmüll",
+          "en": "residual waste (not recyclable)",
+          "tr": "geri dönüşmeyen çöp",
+          "sq": "mbeturinat e tjera (jo të riciklueshme)",
+          "uk": "залишкове сміття",
+          "ar": "النفايات المتبقية (غير القابلة للتدوير)",
+          "fa": "زباله‌های باقی‌مانده (غیرقابل بازیافت)"
+        },
+        {
+          "de": "trennen",
+          "en": "to separate, to sort",
+          "tr": "ayırmak",
+          "sq": "ndaj",
+          "uk": "сортувати",
+          "ar": "يفرز",
+          "fa": "جدا کردن"
+        },
+        {
+          "de": "der Aufkleber",
+          "en": "sticker",
+          "tr": "çıkartma, etiket",
+          "sq": "ngjitësja",
+          "uk": "наліпка",
+          "ar": "الملصق",
+          "fa": "برچسب"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum war Oksana unsicher?",
+          "o": [
+            "Sie hatte keinen Schlüssel für den Hof.",
+            "In ihrer alten Stadt gab es nur eine Tonne.",
+            "Die Tonnen waren alle voll."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was kommt in die braune Tonne?",
+          "o": [
+            "Papier und Karton",
+            "Leere Gläser",
+            "Essensreste und Schalen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was kann Oksana tun, wenn sie etwas nicht weiß?",
+          "o": [
+            "Auf den Aufkleber an der Tonne schauen",
+            "Alles in die schwarze Tonne werfen",
+            "Den Müll in der Wohnung lassen"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Ein Nachbar erklärt die Tonnen",
+      "absaetze": [
+        "Als Oksana nach Dresden zog, kannte sie die Mülltrennung nur aus Erzählungen. Am ersten Samstag stand sie mit einer vollen Tüte im Hof, in dem vier Tonnen in verschiedenen Farben standen. Weil sie nichts falsch machen wollte, fragte sie Herrn Lange, einen Nachbarn, der gerade sein Altpapier brachte.",
+        "Er erklärte ihr, dass in diesem Haus Papier und Karton in die blaue Tonne gehören. *Küchenabfälle* wie Obstschalen und Kaffeesatz kommen in die braune Biotonne, und zwar ohne Plastiktüte. Leere Verpackungen aus Kunststoff und Metall wirft man in die gelbe Tonne. Man muss sie nicht spülen, aber sie sollten leer sein. Ein *Staubsaugerbeutel* ist Restmüll; Batterien und Elektrogeräte brauchen eigene Sammelstellen.",
+        "Oksana zeigte auf einen Pizzakarton, an dem noch Käse klebte. Herr Lange meinte, dass stark *verschmutztes* Papier nicht ins Altpapier gehört, sondern in den Restmüll. Für ihre leeren Gläser nannte er ihr die Glascontainer an der nächsten Ecke, in die man Glas nach Farben getrennt *einwirft*.",
+        "Zum Schluss wies er darauf hin, dass die Farben der Tonnen von Stadt zu Stadt verschieden sein können. Deshalb lohnt sich ein Blick in den *Abfallkalender* der Stadt, in dem auch die Tage der Abholung stehen."
+      ],
+      "woerter": [
+        {
+          "de": "die Küchenabfälle",
+          "en": "kitchen waste",
+          "tr": "mutfak atıkları",
+          "sq": "mbetjet e kuzhinës",
+          "uk": "кухонні відходи",
+          "ar": "نفايات المطبخ",
+          "fa": "پسماندهای آشپزخانه"
+        },
+        {
+          "de": "der Staubsaugerbeutel",
+          "en": "vacuum cleaner bag",
+          "tr": "elektrikli süpürge torbası",
+          "sq": "qesja e fshesës me korrent",
+          "uk": "мішок для пилососа",
+          "ar": "كيس المكنسة الكهربائية",
+          "fa": "کیسه جاروبرقی"
+        },
+        {
+          "de": "verschmutzt",
+          "en": "soiled, dirty",
+          "tr": "kirlenmiş",
+          "sq": "i ndotur",
+          "uk": "забруднений",
+          "ar": "متّسخ",
+          "fa": "کثیف، آلوده"
+        },
+        {
+          "de": "einwerfen",
+          "en": "to drop in",
+          "tr": "içine atmak",
+          "sq": "hedh brenda",
+          "uk": "вкидати",
+          "ar": "يرمي في الحاوية",
+          "fa": "داخل چیزی انداختن"
+        },
+        {
+          "de": "der Abfallkalender",
+          "en": "waste collection calendar",
+          "tr": "çöp toplama takvimi",
+          "sq": "kalendari i mbledhjes së mbeturinave",
+          "uk": "календар вивезення сміття",
+          "ar": "تقويم جمع النفايات",
+          "fa": "تقویم جمع‌آوری زباله"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum fragte Oksana ihren Nachbarn?",
+          "o": [
+            "Sie wollte nichts falsch machen.",
+            "Sie konnte die Tonnen nicht öffnen.",
+            "Sie suchte den Weg zum Hof."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wohin gehörte der Pizzakarton mit Käse?",
+          "o": [
+            "Ins Altpapier",
+            "In den Restmüll",
+            "In die gelbe Tonne"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was steht im Abfallkalender der Stadt?",
+          "o": [
+            "Die Namen der Nachbarn",
+            "Die Preise für neue Tonnen",
+            "Die Tage der Abholung"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Nicht alles aus Glas ist Altglas",
+      "absaetze": [
+        "Wenige Tage nach ihrem Umzug nach Dresden stand Oksana mit einer vollen Mülltüte im Hof ihres Hauses und betrachtete ratlos die vier verschiedenfarbigen Tonnen. In ihrer Heimatstadt war der gesamte Hausmüll in einem einzigen Behälter *entsorgt* worden. Ihr Nachbar Herr Lange, der gerade Altpapier wegbrachte, bot ihr an, den Inhalt der Tüte gemeinsam durchzugehen.",
+        "In diesem Haus, so erklärte er, werde Papier in der blauen, Bioabfall in der braunen und Restmüll in der schwarzen Tonne gesammelt. Die gelbe Tonne sei für Verpackungen aus Kunststoff, Metall oder *Verbundstoff* gedacht, etwa für Joghurtbecher, Konservendosen und Getränkekartons. Ob auch andere Gegenstände aus Kunststoff hineindürften, sei von Stadt zu Stadt unterschiedlich geregelt. Den Aluminiumdeckel solle sie vom Becher *abziehen*, damit beide Teile in der Sortieranlage besser erkannt würden.",
+        "Schwieriger wurde es beim Glas. Die beiden Marmeladengläser, erfuhr Oksana, müssten zu den Sammelcontainern an der Straße gebracht und dort nach Weiß-, Braun- und Grünglas sortiert werden. Ein zerbrochenes Trinkglas hingegen gehöre in den Restmüll, weil es eine andere *Zusammensetzung* habe und beim Einschmelzen störe. Pfandflaschen wiederum würden im Geschäft zurückgegeben. Auf den Containern sei außerdem angegeben, zu welchen Zeiten Glas eingeworfen werden dürfe, denn das Klirren sei in der Nachbarschaft weithin zu hören.",
+        "Dass die Zuordnung der Farben keineswegs bundesweit *einheitlich* ist, erwähnte Herr Lange ebenfalls. Wer umziehe, solle sich daher beim örtlichen Entsorgungsbetrieb informieren. Oksana fotografierte die Aufkleber auf den Tonnen und hängte das Bild später an ihren Kühlschrank."
+      ],
+      "woerter": [
+        {
+          "de": "entsorgen",
+          "en": "to dispose of",
+          "tr": "atmak, bertaraf etmek",
+          "sq": "hedh, asgjësoj (mbeturinat)",
+          "uk": "викидати, утилізувати",
+          "ar": "يتخلّص من",
+          "fa": "دور انداختن، دفع کردن"
+        },
+        {
+          "de": "der Verbundstoff",
+          "en": "composite material",
+          "tr": "kompozit malzeme",
+          "sq": "materiali i përbërë",
+          "uk": "композитний матеріал",
+          "ar": "مادة مركّبة",
+          "fa": "ماده مرکب چندلایه"
+        },
+        {
+          "de": "abziehen",
+          "en": "to peel off",
+          "tr": "çekip çıkarmak",
+          "sq": "heq, shkëput",
+          "uk": "знімати, відривати",
+          "ar": "ينزع",
+          "fa": "کندن، جدا کردن"
+        },
+        {
+          "de": "die Zusammensetzung",
+          "en": "composition",
+          "tr": "bileşim",
+          "sq": "përbërja",
+          "uk": "склад",
+          "ar": "التركيبة",
+          "fa": "ترکیب"
+        },
+        {
+          "de": "einheitlich",
+          "en": "uniform",
+          "tr": "tek tip, her yerde aynı",
+          "sq": "i njëjtë, i unifikuar",
+          "uk": "єдиний, однаковий",
+          "ar": "موحّد",
+          "fa": "یکسان"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was sollte Oksana mit dem Aluminiumdeckel tun?",
+          "o": [
+            "Ihn in den Restmüll werfen",
+            "Ihn zum Glascontainer bringen",
+            "Ihn vom Becher abziehen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum gehört ein zerbrochenes Trinkglas in den Restmüll?",
+          "o": [
+            "Es hat eine andere Zusammensetzung als Verpackungsglas.",
+            "Es ist zu klein für den Container.",
+            "Es klirrt beim Einwerfen zu laut."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was machte Oksana am Ende mit dem Foto der Aufkleber?",
+          "o": [
+            "Sie schickte es an den Entsorgungsbetrieb.",
+            "Sie hängte es an ihren Kühlschrank.",
+            "Sie zeigte es ihrem Vermieter."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Die Logik hinter den Farben",
+      "absaetze": [
+        "Hätte man Oksana vor ihrem Umzug nach Dresden gefragt, was ihr in Deutschland am meisten Kopfzerbrechen bereiten werde, sie hätte gewiss nicht den Müll genannt. Nun aber stand sie im Hof, eine volle Tüte in der Hand, vor vier Tonnen, deren Farben ihr nichts sagten. Herr Lange, ein Nachbar aus dem Erdgeschoss, erkannte ihre *Ratlosigkeit* und schlug vor, den Inhalt Stück für Stück durchzugehen.",
+        "Was wie eine bloße Farbenlehre wirke, folge einer einfachen Logik, sagte er: Getrennt werde, was sich getrennt verwerten lasse. Papier komme hier in die blaue, Bioabfall in die braune Tonne; die gelbe sei Verpackungen aus Kunststoff, Metall und Verbundstoffen *vorbehalten*, gewöhnlicher Restabfall komme in die schwarze Tonne. Batterien, Elektrogeräte und Schadstoffe hätten dagegen eigene Sammelwege. Tückisch seien die Grenzfälle. Ein fettiger Pizzakarton sei für das Altpapier ebenso ungeeignet wie ein Kassenbon aus Thermopapier, und ein Trinkglas habe im Glascontainer nichts verloren, obwohl es doch offenkundig aus Glas bestehe. Solche *Fehlwürfe* beeinträchtigten die Verwertung, und eine falsch befüllte Tonne könne im ungünstigsten Fall ungeleert stehen bleiben.",
+        "Oksana wandte ein, bei einer Freundin in einer anderen Stadt habe sie gelbe Säcke statt einer Tonne gesehen. Das sei durchaus möglich, erwiderte Herr Lange, denn die Abfuhr werde vor Ort organisiert, weshalb sich Farben, Behälter und Abholrhythmus von Ort zu Ort unterschieden. *Verbindlich* seien die gesetzlichen und örtlichen Vorgaben, die der Entsorgungsbetrieb erläutere. Auch für die Glascontainer an der Straße gälten Einwurfzeiten, die auf den Behältern angeschrieben seien; spätabends oder an Sonntagen solle sie ihre Marmeladengläser lieber zu Hause lassen.",
+        "Am Ende blieben in der Tüte nur die beiden Gläser übrig. Oksana stellte sie für den nächsten Werktag neben die Wohnungstür, lud den Abfallkalender der Stadt auf ihr Handy und *prägte* sich die vier Farben ein, wohl wissend, dass sie nach dem nächsten Umzug womöglich umlernen müsste."
+      ],
+      "woerter": [
+        {
+          "de": "die Ratlosigkeit",
+          "en": "perplexity, helplessness",
+          "tr": "ne yapacağını bilememe, çaresizlik",
+          "sq": "hutimi, pavendosmëria",
+          "uk": "розгубленість",
+          "ar": "الحيرة",
+          "fa": "سردرگمی"
+        },
+        {
+          "de": "vorbehalten sein",
+          "en": "to be reserved for",
+          "tr": "-e ayrılmış olmak",
+          "sq": "të jetë i rezervuar për",
+          "uk": "бути призначеним лише для",
+          "ar": "أن يكون مخصَّصًا لـ",
+          "fa": "مختصِ چیزی بودن"
+        },
+        {
+          "de": "der Fehlwurf",
+          "en": "item thrown into the wrong bin",
+          "tr": "yanlış kutuya atılan atık",
+          "sq": "hedhja në koshin e gabuar",
+          "uk": "сміття, викинуте не в той бак",
+          "ar": "رمي النفايات في الحاوية الخطأ",
+          "fa": "انداختن زباله در سطل اشتباه"
+        },
+        {
+          "de": "verbindlich",
+          "en": "binding",
+          "tr": "bağlayıcı",
+          "sq": "i detyrueshëm",
+          "uk": "обов'язковий",
+          "ar": "مُلزِم",
+          "fa": "الزام‌آور"
+        },
+        {
+          "de": "sich einprägen (prägte sich … ein)",
+          "en": "to memorise",
+          "tr": "aklına kazımak, ezberlemek",
+          "sq": "ngulit në mendje",
+          "uk": "запам'ятовувати",
+          "ar": "يحفظ في ذاكرته",
+          "fa": "به خاطر سپردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welcher Logik folgt die Trennung laut Herrn Lange?",
+          "o": [
+            "Getrennt wird, was am meisten Platz braucht.",
+            "Getrennt wird, was sich getrennt verwerten lässt.",
+            "Getrennt wird nach dem Gewicht des Abfalls."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was kann im ungünstigsten Fall mit einer falsch befüllten Tonne geschehen?",
+          "o": [
+            "Sie bleibt ungeleert stehen.",
+            "Sie wird durch einen Sack ersetzt.",
+            "Sie wird in eine andere Stadt gebracht."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was tat Oksana mit den beiden Gläsern?",
+          "o": [
+            "Sie warf sie in die schwarze Tonne.",
+            "Sie gab sie Herrn Lange mit.",
+            "Sie stellte sie für den nächsten Werktag neben die Wohnungstür."
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

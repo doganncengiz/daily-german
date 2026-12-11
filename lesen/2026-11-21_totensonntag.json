@@ -1,0 +1,432 @@
+{
+  "id": "totensonntag",
+  "kurz": "Totensonntag",
+  "untertitel": "Ein stiller Tag mit Tanzverbot",
+  "datum": "2026-11-21",
+  "artikel": "Freizeit",
+  "bereich": "Feste und Bräuche",
+  "texte": {
+    "A1": {
+      "titel": "Ein stiller Sonntag",
+      "absaetze": [
+        "Im November gibt es in Deutschland einen besonderen Sonntag. Er heißt Totensonntag. An diesem Tag denken viele Menschen an ihre *Toten*. Sie denken zum Beispiel an die Oma oder an den Opa.",
+        "Viele Familien gehen an diesem Tag auf den *Friedhof*. Dort sind die *Gräber*. Die Familien bringen Blumen mit. Manche bringen auch eine *Kerze* mit. Sie stehen am Grab und sind still.",
+        "Der Totensonntag ist ein ruhiger Tag. Für öffentliche Feste gibt es besondere Regeln. In Clubs gilt mehrere Stunden ein Tanzverbot. Auch viele Weihnachtsmärkte sind an diesem Tag *geschlossen*. Aber die Museen sind offen. Nach dem Totensonntag beginnt bald der Advent."
+      ],
+      "woerter": [
+        {
+          "de": "der Tote",
+          "en": "dead person",
+          "tr": "ölü, ölmüş kişi",
+          "sq": "i vdekuri",
+          "uk": "померлий",
+          "ar": "الميّت",
+          "fa": "مرده، درگذشته"
+        },
+        {
+          "de": "der Friedhof",
+          "en": "cemetery",
+          "tr": "mezarlık",
+          "sq": "varreza",
+          "uk": "кладовище, цвинтар",
+          "ar": "المقبرة",
+          "fa": "گورستان، قبرستان"
+        },
+        {
+          "de": "das Grab",
+          "en": "grave",
+          "tr": "mezar",
+          "sq": "varri",
+          "uk": "могила",
+          "ar": "القبر",
+          "fa": "قبر"
+        },
+        {
+          "de": "die Kerze",
+          "en": "candle",
+          "tr": "mum",
+          "sq": "qiriri",
+          "uk": "свічка",
+          "ar": "الشمعة",
+          "fa": "شمع"
+        },
+        {
+          "de": "geschlossen",
+          "en": "closed",
+          "tr": "kapalı",
+          "sq": "i mbyllur",
+          "uk": "зачинений",
+          "ar": "مغلق",
+          "fa": "بسته"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wohin gehen viele Familien am Totensonntag?",
+          "o": [
+            "Auf den Friedhof",
+            "In den Club",
+            "Auf den Weihnachtsmarkt"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was bringen die Familien mit?",
+          "o": [
+            "Musik",
+            "Geschenke",
+            "Blumen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was ist am Totensonntag offen?",
+          "o": [
+            "Viele Weihnachtsmärkte",
+            "Die Museen",
+            "Die Clubs zum Tanzen"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Warum man am Totensonntag nicht tanzt",
+      "absaetze": [
+        "Der Totensonntag ist der letzte Sonntag vor dem Advent. Im Jahr 2026 war das der 22. November. An diesem Tag denken viele *evangelische* Christen an Menschen aus ihrer Familie, die *gestorben* sind. Viele besuchen die Gräber auf dem Friedhof.",
+        "Der Totensonntag ist ein „stiller Tag“. Das bedeutet, dass *öffentliche* Feste ruhig sein sollen. In Clubs und Diskotheken darf man nicht tanzen. Diese Regel ist aber nicht überall gleich, weil jedes *Bundesland* selbst entscheidet. In Bayern galt sie fast den ganzen Tag, in Hamburg nur bis 17 Uhr. Zu Hause durften die Leute feiern. Wenn aber jemand eine öffentliche Party machte, musste er vielleicht eine *Strafe* bezahlen.",
+        "Auch viele Weihnachtsmärkte warteten bis nach dem Totensonntag. In Berlin öffneten die meisten erst am Montag danach. Wer am Sonntag trotzdem etwas machen wollte, konnte ins Museum gehen oder Schlittschuh laufen."
+      ],
+      "woerter": [
+        {
+          "de": "evangelisch",
+          "en": "Protestant",
+          "tr": "Protestan",
+          "sq": "protestant",
+          "uk": "протестантський, євангелічний",
+          "ar": "بروتستانتي",
+          "fa": "پروتستان"
+        },
+        {
+          "de": "sterben",
+          "en": "to die",
+          "tr": "ölmek",
+          "sq": "vdes",
+          "uk": "помирати",
+          "ar": "يموت",
+          "fa": "مردن"
+        },
+        {
+          "de": "öffentlich",
+          "en": "public",
+          "tr": "halka açık, kamusal",
+          "sq": "publik",
+          "uk": "публічний, громадський",
+          "ar": "عامّ، علني",
+          "fa": "عمومی"
+        },
+        {
+          "de": "das Bundesland",
+          "en": "federal state",
+          "tr": "eyalet",
+          "sq": "landi (shteti federal)",
+          "uk": "федеральна земля",
+          "ar": "الولاية الاتحادية",
+          "fa": "ایالت"
+        },
+        {
+          "de": "die Strafe",
+          "en": "fine, penalty",
+          "tr": "ceza",
+          "sq": "gjoba, dënimi",
+          "uk": "штраф, покарання",
+          "ar": "الغرامة، العقوبة",
+          "fa": "جریمه، مجازات"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann ist der Totensonntag?",
+          "o": [
+            "Am ersten Sonntag im Advent",
+            "Am letzten Sonntag vor dem Advent",
+            "Am ersten Sonntag im November"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum ist die Regel nicht überall gleich?",
+          "o": [
+            "Weil jedes Bundesland selbst entscheidet",
+            "Weil jeder Club selbst entscheidet",
+            "Weil die Regel nur in Bayern gilt"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was konnte man am Totensonntag machen?",
+          "o": [
+            "In der Diskothek tanzen",
+            "In Berlin die meisten Weihnachtsmärkte besuchen",
+            "Ins Museum gehen"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Ein Tag, an dem es leiser wird",
+      "absaetze": [
+        "Am 22. November 2026 war Totensonntag. An diesem Tag, der immer auf den letzten Sonntag vor dem ersten Advent fällt, denken viele evangelische Christen an ihre verstorbenen *Angehörigen*. Viele Familien besuchen die Gräber und schmücken sie mit Blumen und Kerzen. Einen zusätzlichen freien Werktag bringt der Totensonntag nicht mit sich: Er fällt immer auf einen Sonntag. Er gehört aber zu den sogenannten stillen Tagen.",
+        "An einem stillen Tag sollen öffentliche Veranstaltungen ruhig und *ernst* sein, und in Clubs und Diskotheken gilt ein Tanzverbot. Wie lange dieses Verbot dauert, entscheidet jedes Bundesland selbst. In Bayern galt es von 2 bis 24 Uhr, in Nordrhein-Westfalen war um 18 Uhr Schluss, in Hamburg und Bremen schon um 17 Uhr. Private Feiern waren davon nicht *betroffen*. Wer jedoch eine öffentliche Party organisierte, riskierte ein *Bußgeld*, das in Bayern bis zu 10.000 Euro betragen konnte. Verantwortlich war dabei der *Veranstalter* und nicht der Gast.",
+        "Auch viele Weihnachtsmärkte warteten bis nach dem Totensonntag. In Berlin öffneten die meisten erst am Montag, und in München blieb der Christkindlmarkt am Marienplatz am Sonntag geschlossen. Langweilig musste der Tag trotzdem nicht sein, denn Museen und Eisbahnen hatten geöffnet."
+      ],
+      "woerter": [
+        {
+          "de": "der Angehörige",
+          "en": "relative, family member",
+          "tr": "yakın, aile üyesi",
+          "sq": "i afërmi, familjari",
+          "uk": "родич, близька людина",
+          "ar": "القريب، أحد أفراد الأسرة",
+          "fa": "خویشاوند، عضو خانواده"
+        },
+        {
+          "de": "ernst",
+          "en": "serious, solemn",
+          "tr": "ciddi, ağırbaşlı",
+          "sq": "serioz",
+          "uk": "серйозний",
+          "ar": "جادّ، وقور",
+          "fa": "جدی، موقر"
+        },
+        {
+          "de": "betroffen",
+          "en": "affected",
+          "tr": "etkilenen, kapsama giren",
+          "sq": "i prekur",
+          "uk": "такий, якого це стосується",
+          "ar": "مشمول، متأثّر",
+          "fa": "مشمول، تحت تأثیر"
+        },
+        {
+          "de": "das Bußgeld",
+          "en": "fine (administrative penalty)",
+          "tr": "para cezası",
+          "sq": "gjoba",
+          "uk": "штраф",
+          "ar": "الغرامة المالية",
+          "fa": "جریمهٔ نقدی"
+        },
+        {
+          "de": "der Veranstalter",
+          "en": "organiser",
+          "tr": "organizatör, düzenleyen",
+          "sq": "organizatori",
+          "uk": "організатор",
+          "ar": "المنظِّم",
+          "fa": "برگزارکننده"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum bringt der Totensonntag keinen zusätzlichen freien Werktag?",
+          "o": [
+            "Weil er nur in Bayern begangen wird",
+            "Weil er immer am Montag ist",
+            "Weil er immer auf einen Sonntag fällt"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wer ist verantwortlich, wenn eine öffentliche Party stattfindet?",
+          "o": [
+            "Der Veranstalter",
+            "Jeder einzelne Gast",
+            "Das Bundesland"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was war in München am Totensonntag geschlossen?",
+          "o": [
+            "Die Museen",
+            "Der Christkindlmarkt am Marienplatz",
+            "Die Eisbahnen"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Stille per Gesetz",
+      "absaetze": [
+        "Der Totensonntag, der 2026 auf den 22. November fiel, ist der letzte Sonntag des Kirchenjahres und dem *Gedenken* an die Verstorbenen gewidmet. Eingeführt wurde er im 19. Jahrhundert in Preußen; in der evangelischen Kirche wird er auch Ewigkeitssonntag genannt. Katholiken erinnern dagegen bereits Anfang November, an Allerseelen, an ihre Toten. Viele Familien nutzen den Tag, um die Gräber ihrer Angehörigen aufzusuchen.",
+        "Rechtlich zählt der Totensonntag zu den stillen Tagen. Öffentliche Veranstaltungen müssen dem ernsten Charakter des Tages entsprechen, und in Clubs und Diskotheken ist das Tanzen untersagt. Die Einzelheiten werden von den Bundesländern festgelegt, sodass die Regeln sehr *uneinheitlich* ausfallen: In Bayern galt das Verbot von 2 bis 24 Uhr, in Hessen von 4 bis 24 Uhr, während es in Berlin um 21 Uhr, in Nordrhein-Westfalen um 18 Uhr und in Hamburg und Bremen schon um 17 Uhr endete.",
+        "Private Feiern bleiben von der Regelung *unberührt*. Wer hingegen eine öffentliche Tanzveranstaltung ausrichtet, muss mit einem Bußgeld rechnen, das in Bayern bis zu 10.000 Euro, in den meisten anderen Ländern bis zu 1.000 Euro betragen kann. *Haftbar* ist der Veranstalter, nicht der einzelne Gast.",
+        "Auch die Weihnachtsmärkte nehmen Rücksicht. In Berlin wurden die meisten der mehr als 100 Märkte erst am Montag danach eröffnet, und in München legten die meisten Märkte einen *Ruhetag* ein; zu den wenigen Ausnahmen zählte der Markt am Flughafen. Museen und Eisbahnen waren hingegen geöffnet, und auch Kabarett- und Zirkusvorstellungen waren erlaubt."
+      ],
+      "woerter": [
+        {
+          "de": "das Gedenken",
+          "en": "remembrance, commemoration",
+          "tr": "anma",
+          "sq": "përkujtimi",
+          "uk": "вшанування пам'яті",
+          "ar": "إحياء الذكرى",
+          "fa": "یادبود، گرامیداشت"
+        },
+        {
+          "de": "uneinheitlich",
+          "en": "inconsistent, not uniform",
+          "tr": "tek tip olmayan, farklılık gösteren",
+          "sq": "jo i njëtrajtshëm",
+          "uk": "неоднаковий, різний",
+          "ar": "غير موحَّد، متباين",
+          "fa": "ناهمگون، غیریکسان"
+        },
+        {
+          "de": "unberührt",
+          "en": "unaffected",
+          "tr": "etkilenmemiş, kapsam dışı",
+          "sq": "i paprekur",
+          "uk": "незачеплений, поза дією правила",
+          "ar": "غير متأثّر، غير مشمول",
+          "fa": "بی‌تأثیر، خارج از شمول"
+        },
+        {
+          "de": "haftbar",
+          "en": "liable",
+          "tr": "hukuken sorumlu",
+          "sq": "përgjegjës ligjërisht",
+          "uk": "юридично відповідальний",
+          "ar": "مسؤول قانونيًّا",
+          "fa": "مسئول (از نظر قانونی)"
+        },
+        {
+          "de": "der Ruhetag",
+          "en": "closing day, day of rest",
+          "tr": "kapalı gün, dinlenme günü",
+          "sq": "dita e pushimit",
+          "uk": "вихідний день (закладу)",
+          "ar": "يوم الإغلاق، يوم الراحة",
+          "fa": "روز تعطیل"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie wird der Totensonntag in der evangelischen Kirche auch genannt?",
+          "o": [
+            "Allerseelen",
+            "Ewigkeitssonntag",
+            "Erster Advent"
+          ],
+          "c": 1
+        },
+        {
+          "q": "In welchem der genannten Länder endete das Tanzverbot am frühesten?",
+          "o": [
+            "In Berlin",
+            "In Nordrhein-Westfalen",
+            "In Hamburg und Bremen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was gilt für private Feiern?",
+          "o": [
+            "Sie bleiben von der Regelung unberührt.",
+            "Sie kosten bis zu 1.000 Euro Bußgeld.",
+            "Sie sind nur in Bayern untersagt."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein Land hält inne",
+      "absaetze": [
+        "Der Totensonntag ist ein *Gedenktag*, an dem evangelische Christen an ihre verstorbenen Angehörigen erinnern; viele Familien besuchen dann die Gräber. Im Jahr 2026 fiel er auf den 22. November. Ein gesetzlicher Feiertag ist er nicht, fällt er doch ohnehin stets auf einen Sonntag. Als sogenannter stiller Tag ist er jedoch mit besonderen Regeln verbunden: Öffentliche Veranstaltungen sollen ruhig und ernst sein, und für Clubs und Diskotheken gelten zeitlich begrenzte Tanzverbote.",
+        "Wie streng diese Vorgabe gehandhabt wird, fällt von Bundesland zu Bundesland indes höchst unterschiedlich aus. In Bayern erstreckte sich das Verbot von 2 bis 24 Uhr, in Hessen von 4 bis 24 Uhr. Berlin gab die Tanzflächen um 21 Uhr wieder frei, Nordrhein-Westfalen um 18 Uhr, Hamburg und Bremen bereits um 17 Uhr. Ähnlich weit *klaffen* die Sanktionen auseinander: Während einem Veranstalter in Bayern bis zu 10.000 Euro Bußgeld drohten, waren es in den meisten anderen Ländern höchstens 1.000 Euro. Gäste hatten nichts zu befürchten, und private Feiern blieben ohnehin unbehelligt.",
+        "Bemerkenswert ist, dass die Rücksicht nicht an der Clubtür endet. Viele Weihnachtsmärkte warten mit der Eröffnung bis nach dem Totensonntag, als gälte es, zwischen Trauer und Vorfreude eine klare *Zäsur* zu setzen. In Berlin öffneten die meisten der mehr als hundert Märkte erst am Montag darauf. In München blieb der Christkindlmarkt am Marienplatz geschlossen, und die meisten übrigen Märkte legten einen Ruhetag ein; lediglich vereinzelt, etwa am Flughafen, hatte ein Markt geöffnet.",
+        "Eine vollständige *Starre* des öffentlichen Lebens bedeuteten die Regeln gleichwohl nicht. Museen und Eisbahnen waren geöffnet, Kabarett- und Zirkusvorstellungen erlaubt. Lange währte die Stille ohnehin nicht: Schon am Montag, dem 23. November, begann in Berlin der *betriebsame* Start der Weihnachtsmärkte, und am Sonntag darauf wurde die erste Adventskerze angezündet. Der Totensonntag ist nämlich der letzte Sonntag des Kirchenjahres, das mit dem ersten Advent neu beginnt."
+      ],
+      "woerter": [
+        {
+          "de": "der Gedenktag",
+          "en": "day of remembrance",
+          "tr": "anma günü",
+          "sq": "dita e përkujtimit",
+          "uk": "день пам’яті",
+          "ar": "يوم الذكرى",
+          "fa": "روز یادبود"
+        },
+        {
+          "de": "auseinanderklaffen (klaffen … auseinander)",
+          "en": "to diverge widely",
+          "tr": "birbirinden çok farklı olmak, arası açılmak",
+          "sq": "ndryshojnë shumë nga njëra-tjetra",
+          "uk": "сильно розходитися",
+          "ar": "يتباين بشدّة",
+          "fa": "بسیار متفاوت بودن، فاصلهٔ زیاد داشتن"
+        },
+        {
+          "de": "die Zäsur",
+          "en": "break, dividing line",
+          "tr": "kesin ayrım, kesinti",
+          "sq": "cezura, vija ndarëse",
+          "uk": "цезура, чітка межа",
+          "ar": "الحدّ الفاصل",
+          "fa": "گسست، مرز جداکننده"
+        },
+        {
+          "de": "die Starre",
+          "en": "rigidity, paralysis",
+          "tr": "donukluk, hareketsizlik",
+          "sq": "ngurtësia, palëvizshmëria",
+          "uk": "заціпеніння",
+          "ar": "الجمود",
+          "fa": "خشکی، بی‌حرکتی"
+        },
+        {
+          "de": "betriebsam",
+          "en": "busy, bustling",
+          "tr": "hareketli, yoğun",
+          "sq": "plot gjallëri, i ngarkuar",
+          "uk": "метушливий, клопіткий",
+          "ar": "حافل بالنشاط",
+          "fa": "پرجنب‌وجوش، پرمشغله"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wem gilt das Gedenken am Totensonntag?",
+          "o": [
+            "Den Weihnachtsmarktbetreibern",
+            "Den Veranstaltern",
+            "Den verstorbenen Angehörigen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wo zeigt sich laut Text, dass die Rücksicht nicht an der Clubtür endet?",
+          "o": [
+            "Bei den Weihnachtsmärkten, die mit der Eröffnung warten",
+            "Bei den Museen, die geschlossen bleiben",
+            "Bei privaten Feiern, die untersagt sind"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was blieb laut Text möglich?",
+          "o": [
+            "Jede öffentliche Tanzparty",
+            "Museumsbesuche und Eislaufen",
+            "Tanzen in allen Clubs während der Verbotszeiten"
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,433 @@
+{
+  "id": "gaehnen",
+  "kurz": "Gähnen",
+  "untertitel": "Warum machen wir das eigentlich?",
+  "bereich": "Natur und Wissen",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Alle gähnen",
+      "absaetze": [
+        "Alle Menschen gähnen. Wir gähnen am Morgen und am Abend. Oft sind wir dabei *müde*. Beim Gähnen machen wir den *Mund* weit auf. Dann *atmen* wir tief. Oft machen wir auch die Augen zu. Ein Gähnen ist kurz: Es dauert nur ein paar Sekunden.",
+        "Auch Tiere gähnen: Hunde, Katzen, Vögel und Fische. Sie machen das Maul weit auf, genau wie wir.",
+        "Gähnen ist *ansteckend*. Ein Mann gähnt im Bus. Dann gähnt auch die Frau neben ihm. Danach gähnt ein Kind. Sogar Babys gähnen schon im *Bauch* der Mutter. Gähnen ist nicht schlecht. Es ist ganz normal. Gähnst du jetzt auch?"
+      ],
+      "woerter": [
+        {
+          "de": "müde",
+          "en": "tired",
+          "tr": "yorgun",
+          "sq": "i lodhur",
+          "uk": "втомлений",
+          "ar": "متعب",
+          "fa": "خسته"
+        },
+        {
+          "de": "der Mund",
+          "en": "mouth",
+          "tr": "ağız",
+          "sq": "goja",
+          "uk": "рот",
+          "ar": "الفم",
+          "fa": "دهان"
+        },
+        {
+          "de": "atmen",
+          "en": "to breathe",
+          "tr": "nefes almak",
+          "sq": "marr frymë",
+          "uk": "дихати",
+          "ar": "يتنفّس",
+          "fa": "نفس کشیدن"
+        },
+        {
+          "de": "ansteckend",
+          "en": "contagious",
+          "tr": "bulaşıcı",
+          "sq": "ngjitës",
+          "uk": "заразний",
+          "ar": "مُعدٍ",
+          "fa": "مسری، واگیردار"
+        },
+        {
+          "de": "der Bauch",
+          "en": "belly, tummy",
+          "tr": "karın",
+          "sq": "barku",
+          "uk": "живіт",
+          "ar": "البطن",
+          "fa": "شکم"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann gähnen wir?",
+          "o": [
+            "Wenn wir müde sind",
+            "Wenn wir essen",
+            "Wenn wir laufen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was machen wir beim Gähnen?",
+          "o": [
+            "Wir machen die Augen auf.",
+            "Wir machen den Mund weit auf.",
+            "Wir machen die Hände zu."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wer gähnt auch?",
+          "o": [
+            "Nur Babys",
+            "Nur Menschen",
+            "Auch Tiere"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Warum gähnen wir?",
+      "absaetze": [
+        "Jeder Mensch gähnt mehrmals am Tag. Meistens gähnen wir, wenn wir müde sind oder wenn uns *langweilig* ist. Ein Gähnen dauert ungefähr sechs Sekunden. Auch viele Tiere gähnen, zum Beispiel Katzen, Vögel und sogar Fische.",
+        "Früher dachten viele Leute: Wir gähnen, weil wir mehr *Luft* brauchen. Aber das stimmt nicht. Einige Forscher vermuten, dass Gähnen den Kopf etwas *kühlt*. Vielleicht hilft das beim Denken. Sicher ist diese Erklärung noch nicht.",
+        "Interessant ist auch: Gähnen ist ansteckend. Wenn eine Person gähnt, müssen andere oft auch gähnen. Das passiert sogar, wenn wir nur über das Gähnen lesen. Auch Hunde gähnen manchmal, wenn ihr *Besitzer* gähnt.",
+        "Manche Menschen finden Gähnen *unhöflich*. Deshalb halten sie die Hand vor den Mund. Aber niemand muss sich schämen: Gähnen ist ganz normal, und man kann es fast nicht stoppen. Probier es einmal aus!"
+      ],
+      "woerter": [
+        {
+          "de": "langweilig",
+          "en": "boring (mir ist langweilig = I'm bored)",
+          "tr": "sıkıcı (mir ist langweilig = canım sıkılıyor)",
+          "sq": "i mërzitshëm (mir ist langweilig = jam i mërzitur)",
+          "uk": "нудний (mir ist langweilig = мені нудно)",
+          "ar": "مملّ (mir ist langweilig = أشعر بالملل)",
+          "fa": "کسل‌کننده (mir ist langweilig = حوصله‌ام سر رفته)"
+        },
+        {
+          "de": "die Luft",
+          "en": "air",
+          "tr": "hava",
+          "sq": "ajri",
+          "uk": "повітря",
+          "ar": "الهواء",
+          "fa": "هوا"
+        },
+        {
+          "de": "kühlen",
+          "en": "to cool",
+          "tr": "soğutmak, serinletmek",
+          "sq": "ftoh",
+          "uk": "охолоджувати",
+          "ar": "يبرّد",
+          "fa": "خنک کردن"
+        },
+        {
+          "de": "der Besitzer",
+          "en": "owner",
+          "tr": "sahip",
+          "sq": "pronari",
+          "uk": "власник",
+          "ar": "المالك، صاحب",
+          "fa": "صاحب، مالک"
+        },
+        {
+          "de": "unhöflich",
+          "en": "impolite, rude",
+          "tr": "kaba, saygısız",
+          "sq": "i pasjellshëm",
+          "uk": "неввічливий",
+          "ar": "غير مهذّب",
+          "fa": "بی‌ادبانه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie lange dauert ein Gähnen ungefähr?",
+          "o": [
+            "Eine Sekunde",
+            "Eine Minute",
+            "Sechs Sekunden"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was vermuten einige Forscher?",
+          "o": [
+            "Gähnen könnte den Kopf kühlen.",
+            "Gähnen bringt mehr Luft in den Körper.",
+            "Gähnen macht uns müde."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was machen Hunde manchmal?",
+          "o": [
+            "Sie schlafen, wenn ihr Besitzer liest.",
+            "Sie gähnen, wenn ihr Besitzer gähnt.",
+            "Sie bellen, wenn jemand gähnt."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Ein Rätsel, das wir täglich erleben",
+      "absaetze": [
+        "Wir tun es mehrmals am Tag, aber niemand weiß genau, warum: gähnen. Schon Babys gähnen im Bauch der Mutter, und auch viele Tiere tun es. Lange Zeit glaubte man, dass der Körper beim Gähnen zusätzlichen *Sauerstoff* aufnimmt. Diese Erklärung gilt heute als *widerlegt*. In Experimenten gähnten Menschen nämlich nicht seltener, wenn sie besonders sauerstoffreiche Luft atmeten.",
+        "Eine neuere Theorie besagt, dass Gähnen das Gehirn kühlt. Nach dieser Theorie könnten der tiefe Atemzug und eine veränderte Durchblutung Wärme abführen. Das Gehirn würde etwas kühler, und wir könnten dadurch *aufmerksamer* werden. Dazu passt, dass Menschen seltener gähnen, wenn die Luft draußen sehr heiß ist – dann kann sie den Kopf nicht kühlen.",
+        "Rätselhaft bleibt auch, warum Gähnen ansteckend ist. Viele Erwachsene gähnen mit, wenn sie andere dabei *beobachten*. Bei Kindern nimmt diese Reaktion im Vorschulalter zu. Sie wurde aber auch schon bei jüngeren Kindern beobachtet; eine feste Altersgrenze gibt es nicht.",
+        "Auch zwischen Mensch und Tier funktioniert die Ansteckung: Hunde gähnen häufig mit, wenn ihr Besitzer gähnt. Manche Forscher vermuten deshalb, dass ansteckendes Gähnen etwas mit *Mitgefühl* zu tun hat. Bewiesen ist das aber noch nicht."
+      ],
+      "woerter": [
+        {
+          "de": "der Sauerstoff",
+          "en": "oxygen",
+          "tr": "oksijen",
+          "sq": "oksigjeni",
+          "uk": "кисень",
+          "ar": "الأكسجين",
+          "fa": "اکسیژن"
+        },
+        {
+          "de": "widerlegen",
+          "en": "to disprove, to refute",
+          "tr": "çürütmek",
+          "sq": "hedh poshtë, përgënjeshtroj",
+          "uk": "спростовувати",
+          "ar": "يدحض، يفنّد",
+          "fa": "رد کردن، باطل کردن"
+        },
+        {
+          "de": "aufmerksam",
+          "en": "attentive, alert",
+          "tr": "dikkatli, uyanık",
+          "sq": "i vëmendshëm",
+          "uk": "уважний",
+          "ar": "منتبه، يقظ",
+          "fa": "هوشیار، بادقت"
+        },
+        {
+          "de": "beobachten",
+          "en": "to observe, to watch",
+          "tr": "gözlemlemek",
+          "sq": "vëzhgoj",
+          "uk": "спостерігати",
+          "ar": "يراقب، يلاحظ",
+          "fa": "مشاهده کردن، زیر نظر گرفتن"
+        },
+        {
+          "de": "das Mitgefühl",
+          "en": "compassion, empathy",
+          "tr": "empati, duygudaşlık",
+          "sq": "dhembshuria, empatia",
+          "uk": "співчуття",
+          "ar": "التعاطف",
+          "fa": "همدلی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welche Erklärung gilt heute als widerlegt?",
+          "o": [
+            "Gähnen kühlt das Gehirn.",
+            "Gähnen bringt zusätzlichen Sauerstoff.",
+            "Gähnen ist ansteckend."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was bewirkt das Gähnen laut der neueren Theorie?",
+          "o": [
+            "Wir schlafen schneller ein.",
+            "Das Herz schlägt langsamer.",
+            "Das Gehirn wird etwas kühler und wir werden aufmerksamer."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was sagt der Text über ansteckendes Gähnen bei Kindern?",
+          "o": [
+            "Es nimmt im Vorschulalter zu, hat aber keine feste Altersgrenze.",
+            "Es kommt nur bei Babys vor.",
+            "Es beginnt immer erst im Erwachsenenalter."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Alltäglich und doch unverstanden",
+      "absaetze": [
+        "Gähnen gehört zu den alltäglichsten Verhaltensweisen überhaupt – und zugleich zu den am wenigsten verstandenen. Schon Ungeborene gähnen im Mutterleib, und auch bei Fischen, Vögeln und Reptilien lässt sich das Verhalten beobachten. Etwas, das in der Evolution so lange erhalten geblieben ist, dürfte kaum nutzlos sein. Nur worin sein Nutzen besteht, ist bis heute *umstritten*.",
+        "Gut beschrieben ist dagegen, was beim Gähnen im Körper geschieht. Der Vorgang dauert im Durchschnitt rund sechs Sekunden und läuft weitgehend automatisch ab: Der Kiefer öffnet sich weit, wir atmen tief ein, die Muskeln im Gesicht spannen sich an, und häufig tränen die Augen. Wer einmal versucht hat, ein Gähnen zu *unterdrücken*, weiß, wie schwer sich dieser Ablauf aufhalten lässt.",
+        "Die populäre *Annahme*, Gähnen gleiche einen Sauerstoffmangel aus, hielt einer Überprüfung nicht stand: Versuchspersonen gähnten genauso häufig, wenn man den Sauerstoffgehalt der Atemluft erhöhte. Eine weitere Erklärung bietet die Hypothese, dass Gähnen das Gehirn kühlt und dadurch die Aufmerksamkeit steigert. Das würde erklären, warum wir nicht nur vor dem Einschlafen gähnen, sondern auch vor Prüfungen oder Wettkämpfen, also gerade dann, wenn wir hellwach sein müssen.",
+        "Ebenso ungeklärt ist die ansteckende Wirkung. Einige Studien berichten, dass Gähnen zwischen *vertrauten* Menschen leichter übertragen wird als zwischen Fremden. Manche Wissenschaftler sehen darin einen Zusammenhang mit dem Einfühlungsvermögen; andere halten diese Deutung für *voreilig*, weil die Studien dazu widersprüchliche Ergebnisse liefern. Dass sich offenbar sogar Hunde vom Gähnen ihrer Besitzer anstecken lassen, macht die Frage nicht einfacher."
+      ],
+      "woerter": [
+        {
+          "de": "umstritten",
+          "en": "disputed, controversial",
+          "tr": "tartışmalı",
+          "sq": "i diskutueshëm, i kontestuar",
+          "uk": "спірний",
+          "ar": "مثير للجدل، مختلف عليه",
+          "fa": "مورد اختلاف، بحث‌برانگیز"
+        },
+        {
+          "de": "unterdrücken",
+          "en": "to suppress",
+          "tr": "bastırmak",
+          "sq": "përmbaj, shtyp",
+          "uk": "стримувати, придушувати",
+          "ar": "يكبت، يكتم",
+          "fa": "جلوی چیزی را گرفتن، سرکوب کردن"
+        },
+        {
+          "de": "die Annahme",
+          "en": "assumption",
+          "tr": "varsayım",
+          "sq": "supozimi",
+          "uk": "припущення",
+          "ar": "الافتراض",
+          "fa": "فرض، گمان"
+        },
+        {
+          "de": "vertraut",
+          "en": "familiar, close",
+          "tr": "tanıdık, yakın",
+          "sq": "i afërt, i njohur",
+          "uk": "близький, знайомий",
+          "ar": "مألوف، مقرّب",
+          "fa": "آشنا، نزدیک"
+        },
+        {
+          "de": "voreilig",
+          "en": "hasty, premature",
+          "tr": "aceleci, erken varılmış",
+          "sq": "i nxituar",
+          "uk": "поспішний, передчасний",
+          "ar": "متسرّع",
+          "fa": "عجولانه، شتاب‌زده"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum dürfte Gähnen laut Text kaum nutzlos sein?",
+          "o": [
+            "Weil Ärzte es empfehlen",
+            "Weil nur Menschen gähnen",
+            "Weil es in der Evolution sehr lange erhalten geblieben ist"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was würde die Kühl-Hypothese erklären?",
+          "o": [
+            "Dass wir auch vor Prüfungen oder Wettkämpfen gähnen",
+            "Dass Fische nicht gähnen",
+            "Dass wir im Schlaf gähnen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Von wem lassen wir uns nach einigen Studien leichter anstecken?",
+          "o": [
+            "Von Fremden",
+            "Von vertrauten Menschen",
+            "Von Kindern"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Die Frage, an der die Forschung scheitert",
+      "absaetze": [
+        "Es klingt beinahe paradox: Über die Entstehung von Galaxien weiß die Wissenschaft inzwischen erstaunlich gut Bescheid, während sie an einer Frage *scheitert*, die jedes Kind stellen könnte – wozu gähnen wir eigentlich? Dabei ist das Phänomen allgegenwärtig: Menschen gähnen mehrmals täglich, Ungeborene tun es bereits im Mutterleib, und selbst Fische und Reptilien reißen auf vergleichbare Weise das Maul auf. An Erklärungsversuchen mangelt es nicht, wohl aber an solchen, die einer strengen Prüfung standhalten.",
+        "Am *hartnäckigsten* hält sich die Vorstellung, Gähnen versorge den Körper mit Sauerstoff, obwohl sie experimentell längst *entkräftet* wurde. Als aussichtsreicher gilt die These der Gehirnkühlung: Der tiefe Atemzug und die Dehnung des Kiefers sollen die Durchblutung des Kopfes anregen und überschüssige Wärme abführen. Zwar stützen etliche *Befunde* diese Annahme, doch ob der Effekt groß genug ist, um die Leistungsfähigkeit spürbar zu beeinflussen, bleibt fraglich.",
+        "Für die Kühlthese spricht immerhin ein vergleichender Blick ins Tierreich. Eine groß angelegte Untersuchung an zahlreichen Säugetier- und Vogelarten ergab, dass Tiere mit größeren Gehirnen und mehr Nervenzellen im Durchschnitt länger gähnen. Sollte das Gähnen tatsächlich der Temperaturregulierung dienen, wäre dieser Zusammenhang *naheliegend*: Ein größeres Organ benötigt mehr Kühlung. Zwingend ist der Schluss freilich nicht, denn eine Korrelation verrät bekanntlich noch nichts über die Ursache.",
+        "Noch weiter gehen die Meinungen beim ansteckenden Gähnen auseinander. Befunde, nach denen es häufiger zwischen nahestehenden Personen auftritt, wurden als Ausdruck von Empathie gedeutet. Kritiker wenden ein, hier werde womöglich Ursache mit Begleiterscheinung verwechselt: Wer jemandem nahesteht, schaut ihn schlicht häufiger und aufmerksamer an. Womöglich erfüllt das gemeinsame Gähnen dennoch einen sozialen Zweck, etwa indem es die Wachheit einer Gruppe aufeinander abstimmt. Belegt ist das nicht. Sicher ist nur, wie leicht sich der Reflex auslösen lässt: Oft genügt es schon, jemanden gähnen zu hören oder bloß über das Gähnen zu lesen."
+      ],
+      "woerter": [
+        {
+          "de": "scheitern (an)",
+          "en": "to fail (at, because of)",
+          "tr": "(bir şeyde) başarısız olmak",
+          "sq": "dështoj (në diçka)",
+          "uk": "зазнати невдачі (через щось)",
+          "ar": "يفشل (في شيء)",
+          "fa": "(در چیزی) شکست خوردن"
+        },
+        {
+          "de": "hartnäckig",
+          "en": "persistent, stubborn",
+          "tr": "inatçı, ısrarlı",
+          "sq": "këmbëngulës",
+          "uk": "впертий, стійкий",
+          "ar": "عنيد، مستمرّ",
+          "fa": "سرسخت، پایدار"
+        },
+        {
+          "de": "entkräften",
+          "en": "to refute, to invalidate",
+          "tr": "çürütmek, geçersiz kılmak",
+          "sq": "hedh poshtë, zhvlerësoj",
+          "uk": "спростувати",
+          "ar": "يفنّد، يبطل",
+          "fa": "رد کردن، بی‌اعتبار کردن"
+        },
+        {
+          "de": "der Befund",
+          "en": "finding, result",
+          "tr": "bulgu",
+          "sq": "gjetja, rezultati",
+          "uk": "результат дослідження",
+          "ar": "نتيجة علمية",
+          "fa": "یافته (علمی)"
+        },
+        {
+          "de": "naheliegend",
+          "en": "obvious, plausible",
+          "tr": "akla yatkın, apaçık",
+          "sq": "i natyrshëm, i kuptueshëm",
+          "uk": "очевидний, логічний",
+          "ar": "بديهي، منطقي",
+          "fa": "بدیهی، منطقی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Woran mangelt es laut Text?",
+          "o": [
+            "An Erklärungsversuchen überhaupt",
+            "An Erklärungen, die einer strengen Prüfung standhalten",
+            "An Interesse der Forschung"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was bleibt bei der These der Gehirnkühlung fraglich?",
+          "o": [
+            "Ob der Effekt groß genug ist, um die Leistung spürbar zu beeinflussen",
+            "Ob beim Gähnen überhaupt Luft eingeatmet wird",
+            "Ob Tiere ebenfalls gähnen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was wenden Kritiker gegen die Empathie-Deutung ein?",
+          "o": [
+            "Gähnen sei gar nicht ansteckend.",
+            "Empathie lasse sich nicht messen.",
+            "Nahestehende Menschen schauen einander einfach häufiger an."
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

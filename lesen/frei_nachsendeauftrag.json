@@ -1,0 +1,433 @@
+{
+  "id": "nachsendeauftrag",
+  "kurz": "Nachsendeauftrag",
+  "untertitel": "Safiya bringt ihre Post an die neue Adresse",
+  "bereich": "Wohnen",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Die Briefe ziehen mit",
+      "absaetze": [
+        "Safiya zieht in Würzburg um. Ihre neue Wohnung liegt in einer anderen Straße. Sie packt ihre Bücher in *Kartons*. Dann denkt sie an ihre Post. Ein wichtiger *Brief* soll nicht in der alten Wohnung bleiben.",
+        "Safiya bestellt bei der Post einen Nachsendeauftrag. Sie schreibt ihren Namen, die alte und die neue Adresse in das *Formular*. Der Auftrag soll zum Umzug beginnen. Safiya liest die Daten noch einmal.",
+        "Sie schreibt auch ihrer Bank und ihrer Versicherung. Beide brauchen ihre neue Adresse. An den neuen *Briefkasten* klebt sie ihren Namen. Nach dem Umzug kommt der erste Brief mit einem neuen Adressaufkleber. Safiya sieht den *Absender* und schickt auch ihm ihre neue Adresse."
+      ],
+      "woerter": [
+        {
+          "de": "der Karton",
+          "en": "cardboard box",
+          "tr": "koli",
+          "sq": "kutia prej kartoni",
+          "uk": "картонна коробка",
+          "ar": "الصندوق الكرتوني",
+          "fa": "کارتن"
+        },
+        {
+          "de": "der Brief",
+          "en": "letter",
+          "tr": "mektup",
+          "sq": "letra",
+          "uk": "лист",
+          "ar": "الرسالة",
+          "fa": "نامه"
+        },
+        {
+          "de": "das Formular",
+          "en": "form",
+          "tr": "form",
+          "sq": "formulari",
+          "uk": "бланк",
+          "ar": "الاستمارة",
+          "fa": "فرم"
+        },
+        {
+          "de": "der Briefkasten",
+          "en": "letterbox",
+          "tr": "posta kutusu",
+          "sq": "kutia postare",
+          "uk": "поштова скринька",
+          "ar": "صندوق البريد",
+          "fa": "صندوق پست"
+        },
+        {
+          "de": "der Absender",
+          "en": "sender",
+          "tr": "gönderen",
+          "sq": "dërguesi",
+          "uk": "відправник",
+          "ar": "المرسل",
+          "fa": "فرستنده"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum bestellt Safiya den Auftrag?",
+          "o": [
+            "Sie möchte Bücher verkaufen.",
+            "Sie fährt nur zum Einkaufen.",
+            "Ihre Briefe sollen an die neue Adresse kommen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wem schreibt sie zusätzlich?",
+          "o": [
+            "Bank und Versicherung",
+            "Allen Bewohnern ihrer alten Straße",
+            "Der Bücherei ihrer Schwester"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was macht sie nach dem ersten nachgesendeten Brief?",
+          "o": [
+            "Sie wirft ihn ungeöffnet weg.",
+            "Sie informiert den Absender über die neue Adresse.",
+            "Sie bringt ihn zurück zum alten Briefkasten."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Die neue Adresse muss bekannt werden",
+      "absaetze": [
+        "Safiya zog innerhalb von Würzburg um. Zwischen dem Packen fiel ihr ein, dass noch Briefe an die alte Adresse kommen könnten. Sie wollte die neue Mieterin nicht ständig nach ihrer Post fragen. Deshalb bestellte sie rechtzeitig einen *Nachsendeauftrag* bei der Deutschen Post.",
+        "Sie trug die alte und die neue *Anschrift* ein. Auch den gewünschten Beginn gab sie an. Bevor sie bezahlte, prüfte sie Namen und Hausnummer. Die *Bestätigung* speicherte sie in ihrem Umzugsordner.",
+        "Der Auftrag allein reichte für ihre Planung nicht. Safiya teilte der Bank, der Versicherung und ihrem Arbeitgeber die neue Adresse selbst mit. Auch in ihren Einkaufskonten änderte sie die *Lieferadresse*. An Briefkasten und Klingel brachte sie ihren Namen an.",
+        "Nach dem Umzug bekam sie einen weitergeleiteten Brief. Auf dem Umschlag war ein neuer Aufkleber. Safiya notierte den Absender auf ihrer *Liste*. Diesem Kontakt musste sie die Änderung noch mitteilen. Danach hakte sie den Namen ab."
+      ],
+      "woerter": [
+        {
+          "de": "der Nachsendeauftrag",
+          "en": "mail forwarding order",
+          "tr": "posta yönlendirme talimatı",
+          "sq": "porosia për ridërgimin e postës",
+          "uk": "замовлення переадресації пошти",
+          "ar": "طلب إعادة توجيه البريد",
+          "fa": "درخواست ارسال مجدد پست"
+        },
+        {
+          "de": "die Anschrift",
+          "en": "postal address",
+          "tr": "posta adresi",
+          "sq": "adresa postare",
+          "uk": "поштова адреса",
+          "ar": "العنوان البريدي",
+          "fa": "نشانی پستی"
+        },
+        {
+          "de": "die Bestätigung",
+          "en": "confirmation",
+          "tr": "onay",
+          "sq": "konfirmimi",
+          "uk": "підтвердження",
+          "ar": "التأكيد",
+          "fa": "تأییدیه"
+        },
+        {
+          "de": "die Lieferadresse",
+          "en": "delivery address",
+          "tr": "teslimat adresi",
+          "sq": "adresa e dorëzimit",
+          "uk": "адреса доставки",
+          "ar": "عنوان التسليم",
+          "fa": "نشانی تحویل"
+        },
+        {
+          "de": "die Liste",
+          "en": "list",
+          "tr": "liste",
+          "sq": "lista",
+          "uk": "список",
+          "ar": "القائمة",
+          "fa": "فهرست"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was prüfte Safiya vor der Zahlung?",
+          "o": [
+            "Namen und Hausnummer",
+            "Den Preis ihrer alten Miete",
+            "Den Beruf der neuen Mieterin"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was änderte sie in ihren Einkaufskonten?",
+          "o": [
+            "Ihre Schuhgröße",
+            "Alle bisherigen Bestellungen",
+            "Die Lieferadresse"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Woran erkannte sie den weitergeleiteten Brief?",
+          "o": [
+            "An einer blauen Schleife",
+            "An einem neuen Adressaufkleber",
+            "An einem anderen Papierformat"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Nachsenden ersetzt nicht Bescheid sagen",
+      "absaetze": [
+        "Safiya organisierte ihren Umzug innerhalb von Würzburg. Während sie Bücher einpackte, dachte sie an eine wichtige Rechnung, die vielleicht noch an die alte Wohnung geschickt würde. Sie beschloss, einen Nachsendeauftrag einzurichten. Dafür öffnete sie die Internetseite der Deutschen Post und prüfte den gewünschten Beginn. Der normale Auftrag sollte spätestens fünf *Werktage* vorher vorliegen.",
+        "Safiya trug ihren vollständigen Namen und beide Adressen ein. Die Angaben *kontrollierte* sie sorgfältig, bevor sie den Auftrag abschickte. Die Bestätigung speicherte sie zusammen mit den anderen Umzugsunterlagen. Damit hatte sie eine vorübergehende Hilfe für passende Briefsendungen organisiert.",
+        "Zusätzlich informierte sie wichtige *Vertragspartner* selbst. Bank, Versicherung und Arbeitgeber sollten künftig direkt an die richtige Adresse schreiben. Auch die gespeicherten Lieferadressen in ihren Einkaufskonten änderte sie. Pakete waren von diesem Nachsendeservice nicht umfasst. Die Anmeldung der neuen Wohnung beim Bürgeramt erledigte sie ebenfalls separat.",
+        "Am neuen Briefkasten und an der Klingel brachte Safiya gut lesbare *Namensschilder* an. Als der erste nachgesendete Brief eintraf, sah sie nach, wer ihn geschickt hatte. Diesen Absender hatte sie auf ihrer Liste vergessen. Sie teilte ihm die neue Adresse mit und setzte einen Haken daneben. So konnte sie die Liste nach und nach *ergänzen*."
+      ],
+      "woerter": [
+        {
+          "de": "der Werktag",
+          "en": "working day",
+          "tr": "iş günü",
+          "sq": "dita e punës",
+          "uk": "робочий день",
+          "ar": "يوم العمل",
+          "fa": "روز کاری"
+        },
+        {
+          "de": "kontrollieren",
+          "en": "to check",
+          "tr": "kontrol etmek",
+          "sq": "kontrolloj",
+          "uk": "перевіряти",
+          "ar": "يتحقّق",
+          "fa": "بررسی کردن"
+        },
+        {
+          "de": "der Vertragspartner",
+          "en": "contracting party",
+          "tr": "sözleşme tarafı",
+          "sq": "pala kontraktuese",
+          "uk": "сторона договору",
+          "ar": "الطرف المتعاقد",
+          "fa": "طرف قرارداد"
+        },
+        {
+          "de": "das Namensschild",
+          "en": "name label",
+          "tr": "isim etiketi",
+          "sq": "etiketa me emër",
+          "uk": "табличка з ім'ям",
+          "ar": "لوحة الاسم",
+          "fa": "برچسب نام"
+        },
+        {
+          "de": "ergänzen",
+          "en": "to add to",
+          "tr": "tamamlamak",
+          "sq": "plotësoj",
+          "uk": "доповнювати",
+          "ar": "يستكمل",
+          "fa": "تکمیل کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welchen Vorlauf las Safiya für den normalen Auftrag?",
+          "o": [
+            "Erst nach einem Jahr",
+            "Nur wenige Minuten",
+            "Spätestens fünf Werktage"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum änderte sie die Lieferadressen in Einkaufskonten?",
+          "o": [
+            "Ihre Bank hatte ihr Telefon gesperrt.",
+            "Pakete waren vom Nachsendeservice nicht umfasst.",
+            "Sie wollte ihre alten Bestellungen löschen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was zeigte ihr der erste nachgesendete Brief?",
+          "o": [
+            "Einen bisher vergessenen Kontakt",
+            "Eine falsche Wohnungsnummer im Mietvertrag",
+            "Dass kein Auftrag bestanden hatte"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Eine Übergangslösung für die Post",
+      "absaetze": [
+        "Beim Packen ihrer Würzburger Wohnung stieß Safiya auf einen alten Brief der Versicherung. Dabei fiel ihr auf, wie viele Stellen ihre bisherige Adresse gespeichert hatten. Sie wollte nach dem Umzug weder wichtige Schreiben verlieren noch ständig bei der neuen Mieterin nachfragen. Deshalb beauftragte sie rechtzeitig den Nachsendeservice der Deutschen Post.",
+        "Vor der Bestellung prüfte Safiya den *Leistungsumfang*. Der Dienst leitete geeignete Briefsendungen für einen begrenzten Zeitraum weiter. DHL-Pakete und Päckchen gehörten nicht dazu. Auch ein Brief mit dem Vermerk „Nicht nachsenden“ würde nicht einfach an ihre neue Anschrift gelangen. Für Safiya war der Auftrag deshalb eine *Überbrückung*, während sie ihre Kontaktdaten bei den einzelnen Stellen aktualisierte.",
+        "Sie gab ihren vollständigen Namen, beide Adressen und den gewünschten Beginn ein. Den normalen Auftrag stellte sie mit dem vorgesehenen Vorlauf von mindestens fünf Werktagen. Anschließend speicherte sie die *Auftragsnummer*. Bank, Versicherung und Arbeitgeber informierte sie selbst; in den Einkaufskonten änderte sie die Lieferadresse. Den Termin beim Bürgeramt behandelte sie als eigene Aufgabe auf ihrer Umzugsliste.",
+        "An der neuen Wohnung beschriftete sie Klingel und Briefkasten deutlich. Wenige Tage nach dem Umzug traf ein nachgesendeter Brief ein. Safiya erkannte den neuen Adressaufkleber und prüfte den Absender. Ein alter Vertragspartner war auf ihrer Liste noch nicht *berücksichtigt*. Sie meldete ihm die neue Anschrift und ergänzte das Datum ihrer Nachricht. Die übrigen Einträge ging sie anschließend noch einmal durch, damit nach Ablauf des Auftrags möglichst alle Schreiben direkt am richtigen Ort *eintrafen*."
+      ],
+      "woerter": [
+        {
+          "de": "der Leistungsumfang",
+          "en": "scope of service",
+          "tr": "hizmet kapsamı",
+          "sq": "shtrirja e shërbimit",
+          "uk": "обсяг послуги",
+          "ar": "نطاق الخدمة",
+          "fa": "دامنه خدمات"
+        },
+        {
+          "de": "die Überbrückung",
+          "en": "temporary bridging solution",
+          "tr": "geçici çözüm",
+          "sq": "zgjidhja kalimtare",
+          "uk": "тимчасове рішення",
+          "ar": "حل مؤقت",
+          "fa": "راه‌حل موقت"
+        },
+        {
+          "de": "die Auftragsnummer",
+          "en": "order number",
+          "tr": "sipariş numarası",
+          "sq": "numri i porosisë",
+          "uk": "номер замовлення",
+          "ar": "رقم الطلب",
+          "fa": "شماره سفارش"
+        },
+        {
+          "de": "berücksichtigen",
+          "en": "to take into account",
+          "tr": "dikkate almak",
+          "sq": "marr parasysh",
+          "uk": "враховувати",
+          "ar": "يأخذ في الحسبان",
+          "fa": "در نظر گرفتن"
+        },
+        {
+          "de": "eintreffen",
+          "en": "to arrive",
+          "tr": "ulaşmak",
+          "sq": "mbërrij",
+          "uk": "надходити",
+          "ar": "يصل",
+          "fa": "رسیدن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was verstand Safiya als Überbrückung?",
+          "o": [
+            "Den Kauf neuer Möbel",
+            "Den Nachsendeauftrag",
+            "Die Kündigung ihrer Versicherung"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welcher Brief würde nicht nachgesendet?",
+          "o": [
+            "Ein Brief mit dem Vermerk „Nicht nachsenden“",
+            "Jeder Brief der Versicherung",
+            "Jeder handgeschriebene Brief"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was ergänzte sie nach der Kontaktaufnahme?",
+          "o": [
+            "Die Größe des Briefkastens",
+            "Die Farbe des Umzugswagens",
+            "Das Datum ihrer Nachricht"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Die alte Adresse verschwindet nicht von selbst",
+      "absaetze": [
+        "Safiya hatte den Umzug innerhalb Würzburgs sorgfältig vorbereitet. Die Kartons waren beschriftet, der Transport organisiert, die Schlüsselübergabe vereinbart. Erst beim Sortieren eines Versicherungsbriefs wurde ihr bewusst, wie viele *Korrespondenzpartner* noch ausschließlich ihre bisherige Anschrift kannten. Sie wollte verhindern, dass wichtige Post in einem Briefkasten landete, zu dem sie keinen Zugang mehr hatte. Ein Nachsendeauftrag erschien ihr als sinnvoller nächster Schritt.",
+        "Auf der Internetseite der Deutschen Post las sie zunächst die Bedingungen. Der Service erfasse bestimmte Briefsendungen, nicht sämtliche Lieferungen. DHL-Pakete und Päckchen seien ausgeschlossen; auch eine entsprechende *Vorausverfügung* des Absenders, etwa „Nicht nachsenden“, stehe der Weiterleitung entgegen. Safiya hätte also zu viel erwartet, wenn sie den Auftrag als vollständigen Ersatz für eigene Adressänderungen betrachtet hätte. Sie wollte ihn als zeitlich begrenzte Unterstützung nutzen und parallel die gespeicherten Anschriften aktualisieren.",
+        "Bei der Bestellung prüfte sie Namen, Hausnummern und den gewünschten Beginn. Für den normalen Auftrag berücksichtigte sie den Vorlauf von mindestens fünf Werktagen. Die Bestätigung mit der Auftragsnummer legte sie ab, um eine spätere Anfrage eindeutig *zuordnen* zu können. Danach arbeitete sie ihre Liste durch: Bank, Versicherung, Arbeitgeber und weitere Kontakte erhielten die neue Anschrift direkt. In den Einkaufskonten änderte sie die Lieferdaten. Ihre melderechtliche Anmeldung blieb eine separate Aufgabe.",
+        "Nach dem Einzug beschriftete Safiya Klingel und Briefkasten. Der erste nachgesendete Brief trug einen Aufkleber mit der neuen Adresse. Sie öffnete ihn, las den Inhalt und kontrollierte anschließend den Absender. Diesen Kontakt hatte sie bisher *übersehen*. Noch am selben Abend teilte sie ihm die Änderung mit und dokumentierte das Datum. Der Umschlag kam zu den Umzugsunterlagen. Bei jedem weiteren nachgesendeten Schreiben wollte sie ebenso vorgehen, bis die alte Adresse aus den für sie wichtigen Kontakten möglichst vollständig *verschwunden* war."
+      ],
+      "woerter": [
+        {
+          "de": "der Korrespondenzpartner",
+          "en": "correspondent",
+          "tr": "yazışılan kişi veya kurum",
+          "sq": "personi ose institucioni me të cilin korrespondon",
+          "uk": "адресат листування",
+          "ar": "الجهة التي يراسلها",
+          "fa": "طرف مکاتبه"
+        },
+        {
+          "de": "die Vorausverfügung",
+          "en": "sender's delivery instruction",
+          "tr": "gönderenin ön talimatı",
+          "sq": "udhëzimi paraprak i dërguesit",
+          "uk": "попередня вказівка відправника",
+          "ar": "تعليمات المرسل المسبقة",
+          "fa": "دستور قبلی فرستنده"
+        },
+        {
+          "de": "zuordnen",
+          "en": "to link to the correct order",
+          "tr": "ilgili işlemle eşleştirmek",
+          "sq": "lidh me porosinë përkatëse",
+          "uk": "співвідносити із замовленням",
+          "ar": "يربط بالطلب الصحيح",
+          "fa": "به سفارش درست مرتبط کردن"
+        },
+        {
+          "de": "übersehen",
+          "en": "to overlook",
+          "tr": "gözden kaçırmak",
+          "sq": "nuk vë re",
+          "uk": "не помічати",
+          "ar": "يغفل عن",
+          "fa": "از نظر دور داشتن"
+        },
+        {
+          "de": "verschwinden",
+          "en": "to disappear",
+          "tr": "ortadan kalkmak",
+          "sq": "zhdukem",
+          "uk": "зникати",
+          "ar": "يختفي",
+          "fa": "ناپدید شدن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was löste Safiyas Überlegungen zur Post aus?",
+          "o": [
+            "Ein Versicherungsbrief",
+            "Ein kaputter Briefkasten",
+            "Eine verlorene Bankkarte"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was blieb trotz des Nachsendeauftrags separat nötig?",
+          "o": [
+            "Der Kauf neuer Briefmarken für alle Absender",
+            "Die Anmeldung der Wohnung",
+            "Die Kündigung sämtlicher Verträge"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie ging sie mit einem vergessenen Kontakt um?",
+          "o": [
+            "Sie verließ sich dauerhaft nur auf die Nachsendung.",
+            "Sie schickte den Brief ungeöffnet zurück.",
+            "Sie teilte ihm die Änderung mit und notierte das Datum."
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

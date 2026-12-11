@@ -1,0 +1,430 @@
+{
+  "id": "wohngeld",
+  "kurz": "Wohngeld",
+  "untertitel": "Selma ergänzt einen fehlenden Nachweis",
+  "bereich": "Ämter und Papiere",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Hilfe für die Wohnkosten",
+      "absaetze": [
+        "Selma lebt mit ihrem Sohn in Kassel. Sie arbeitet in einem Laden. Ihr *Einkommen* ist klein. Die Wohnung kostet viel. Selma fragt bei der Wohngeldstelle nach Hilfe. Wohngeld ist ein *Zuschuss* zu den Wohnkosten. Die Stelle prüft ihren Fall.",
+        "Selma stellt einen *Antrag*. Sie gibt an: Wer wohnt in der Wohnung? Wie hoch sind Miete und Einkommen? Ein Papier fehlt noch. Es ist ein *Nachweis* über ihren Lohn. Die Mitarbeiterin schreibt Selma eine Nachricht. Selma schickt das Papier danach. Später kommt der *Bescheid*. Darin steht: Selma bekommt einen Zuschuss. Sie liest auch den Zeitraum und legt den Brief in ihren Ordner."
+      ],
+      "fragen": [
+        {
+          "q": "Warum informiert sich Selma über Wohngeld?",
+          "o": [
+            "Ihr Einkommen reicht nur knapp für die Wohnkosten.",
+            "Sie möchte Geld für neue Möbel beantragen.",
+            "Ihr Vermieter verlangt einen Wohnberechtigungsschein."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was fehlt zunächst im Antrag?",
+          "o": [
+            "Der Mietvertrag.",
+            "Ein Nachweis über ihren Lohn.",
+            "Ein Nachweis über Stromkosten."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was steht später im Bescheid?",
+          "o": [
+            "Der Antrag ist wegen des fehlenden Papiers abgelehnt.",
+            "Die Stelle verlangt erneut dieselbe Lohnabrechnung.",
+            "Selma bekommt einen Zuschuss."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "das Einkommen",
+          "en": "income",
+          "tr": "gelir",
+          "sq": "të ardhura",
+          "uk": "дохід",
+          "ar": "دخل",
+          "fa": "درآمد"
+        },
+        {
+          "de": "der Zuschuss",
+          "en": "subsidy, allowance",
+          "tr": "katkı, sübvansiyon",
+          "sq": "subvencion, ndihmë",
+          "uk": "субсидія, доплата",
+          "ar": "منحة، إعانة",
+          "fa": "کمک‌هزینه"
+        },
+        {
+          "de": "der Antrag",
+          "en": "application",
+          "tr": "başvuru, dilekçe",
+          "sq": "kërkesë, aplikim",
+          "uk": "заява",
+          "ar": "طلب",
+          "fa": "درخواست"
+        },
+        {
+          "de": "der Nachweis",
+          "en": "proof",
+          "tr": "kanıt, belge",
+          "sq": "dëshmi, vërtetim",
+          "uk": "підтвердження",
+          "ar": "إثبات",
+          "fa": "مدرک، گواه"
+        },
+        {
+          "de": "der Bescheid",
+          "en": "official notice, decision",
+          "tr": "resmi karar yazısı",
+          "sq": "vendim zyrtar, njoftim",
+          "uk": "офіційне рішення",
+          "ar": "قرار رسمي، إشعار",
+          "fa": "ابلاغیه، حکم اداری"
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Ein Papier fehlt noch",
+      "absaetze": [
+        "Selma lebte mit ihrem Sohn in Kassel und arbeitete in einem Laden. Ihr Einkommen war klein, und die *Miete* nahm einen großen Teil davon weg. Deshalb informierte sie sich über Wohngeld. Bei der Wohngeldstelle erfuhr sie, welche Unterlagen sie für ihren Antrag brauchte.",
+        "Sie trug die Personen in ihrem *Haushalt* ein und machte Angaben zu Einkommen und Wohnkosten. Den Mietvertrag hatte sie schon bereitgelegt. Nach der Abgabe bekam sie eine Nachricht: Ein aktueller Lohnnachweis fehlte. Selma suchte die *Abrechnung* in ihren Unterlagen und schickte sie an die zuständige Stelle. Sie bewahrte eine Kopie auf, weil sie später sehen wollte, was sie bereits abgegeben hatte.",
+        "Nach der Prüfung erhielt Selma einen positiven Bescheid. Er nannte den Zuschuss und den *Zeitraum* der Zahlung. Selma las den Brief bis zum Ende. Auch die Hinweise zu möglichen *Änderungen* waren wichtig. Dann heftete sie ihn neben die Kopie ihres Antrags."
+      ],
+      "fragen": [
+        {
+          "q": "Was hatte Selma schon vor der Abgabe ihres Antrags bereitgelegt?",
+          "o": [
+            "Den positiven Bescheid über Wohngeld.",
+            "Den Mietvertrag für ihre Wohnung.",
+            "Die noch fehlende aktuelle Lohnabrechnung."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum behält Selma eine Kopie der nachgeschickten Abrechnung?",
+          "o": [
+            "Sie möchte später eine neue Abrechnung für den Laden schreiben.",
+            "Sie möchte später ihren Mietvertrag durch die Abrechnung ersetzen.",
+            "Sie möchte später sehen, was sie schon abgegeben hat."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was liest Selma im Bescheid außer Zuschuss und Zeitraum?",
+          "o": [
+            "Die Hinweise zu möglichen Änderungen.",
+            "Die Hinweise zu neuen Öffnungszeiten des Ladens.",
+            "Die Hinweise zu einem Umzug ihres Sohnes."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Miete",
+          "en": "rent",
+          "tr": "kira",
+          "sq": "qira",
+          "uk": "орендна плата",
+          "ar": "إيجار",
+          "fa": "اجاره"
+        },
+        {
+          "de": "der Haushalt",
+          "en": "people living together as a household",
+          "tr": "aynı evde yaşayan hane",
+          "sq": "familje ose persona që jetojnë së bashku",
+          "uk": "домогосподарство",
+          "ar": "أسرة معيشية",
+          "fa": "خانوار"
+        },
+        {
+          "de": "die Abrechnung",
+          "en": "pay statement",
+          "tr": "ücret hesap dökümü",
+          "sq": "fletëpagesë",
+          "uk": "розрахунковий лист",
+          "ar": "كشف الأجر",
+          "fa": "فیش حقوقی"
+        },
+        {
+          "de": "der Zeitraum",
+          "en": "period (of time)",
+          "tr": "dönem, süre",
+          "sq": "periudhë",
+          "uk": "період",
+          "ar": "فترة زمنية",
+          "fa": "بازه زمانی"
+        },
+        {
+          "de": "die Änderung",
+          "en": "change",
+          "tr": "değişiklik",
+          "sq": "ndryshim",
+          "uk": "зміна",
+          "ar": "تغيير",
+          "fa": "تغییر"
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Der Antrag ist erst mit den Angaben prüfbar",
+      "absaetze": [
+        "Selma arbeitete in einem Laden in Kassel und wohnte mit ihrem Sohn zur Miete. Nachdem ihre Arbeitszeit reduziert worden war, blieben ihr nach den Wohnkosten nur kleine Beträge übrig. Sie informierte sich bei der *Wohngeldstelle*, ob ein Zuschuss für ihren Haushalt infrage kam. Dort erhielt sie Hinweise zum Antrag und zu den benötigten Unterlagen.",
+        "Ob Wohngeld gezahlt wird, hängt unter anderem von Einkommen, berücksichtigten Haushaltsmitgliedern und Wohnkosten ab. Selma gab deshalb nicht nur ihre Miete an. Sie füllte auch die Fragen zu ihrem Sohn und zu ihren Einnahmen aus. Der Mietvertrag lag bereit, doch eine aktuelle *Lohnabrechnung* fehlte. Nach der ersten Durchsicht bat die Stelle sie darum, diesen Nachweis nachzureichen. Selma suchte das Dokument, fertigte eine Kopie an und vermerkte das *Versanddatum* auf ihrer Liste.",
+        "Erst nach der Prüfung stand das Ergebnis fest. Selma erhielt einen positiven *Bewilligungsbescheid*, in dem Höhe und Zeitraum des Zuschusses genannt wurden. Sie überprüfte, ob die Angaben zu ihrem Haushalt richtig waren. Anschließend las sie die Hinweise dazu, welche Veränderungen sie mitteilen musste. Den Brief legte sie in ihren Ordner. Für die nächste *Bearbeitung* hatte sie nun alle bisher verwendeten Dokumente an einer Stelle gesammelt."
+      ],
+      "fragen": [
+        {
+          "q": "Was hat Selmas finanzielle Situation vor dem Antrag verändert?",
+          "o": [
+            "Ihr Sohn ist aus der Wohnung ausgezogen.",
+            "Ihr Mietvertrag wurde gekündigt.",
+            "Ihre Arbeitszeit wurde reduziert."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum reichen Angaben zur Miete allein für Selmas Antrag nicht aus?",
+          "o": [
+            "Auch Einkommen und berücksichtigte Haushaltsmitglieder spielen eine Rolle.",
+            "Auch die Arbeitszeiten der Sachbearbeiterin bestimmen die Höhe des Zuschusses.",
+            "Auch die Versandkosten ihrer Unterlagen werden als Einkommen berücksichtigt."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was prüft Selma im positiven Bescheid vor der Ablage?",
+          "o": [
+            "Ob der Laden ihre Arbeitszeit wieder erhöht hat.",
+            "Ob die Angaben zu ihrem Haushalt richtig sind.",
+            "Ob die Behörde ihren Mietvertrag verlängert hat."
+          ],
+          "c": 1
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Wohngeldstelle",
+          "en": "housing benefit office",
+          "tr": "konut gideri yardımı dairesi",
+          "sq": "zyrë për ndihmën për shpenzimet e banimit",
+          "uk": "відділ житлової допомоги",
+          "ar": "مكتب إعانة السكن",
+          "fa": "اداره کمک‌هزینه مسکن"
+        },
+        {
+          "de": "die Lohnabrechnung",
+          "en": "payslip, payroll",
+          "tr": "maaş bordrosu",
+          "sq": "fletëpagesë",
+          "uk": "розрахунок зарплати",
+          "ar": "كشف الراتب",
+          "fa": "فیش حقوقی"
+        },
+        {
+          "de": "das Versanddatum",
+          "en": "dispatch date",
+          "tr": "gönderim tarihi",
+          "sq": "datë dërgimi",
+          "uk": "дата відправлення",
+          "ar": "تاريخ الإرسال",
+          "fa": "تاریخ ارسال"
+        },
+        {
+          "de": "der Bewilligungsbescheid",
+          "en": "official approval notice",
+          "tr": "yardımın onaylandığını bildiren resmî yazı",
+          "sq": "vendim zyrtar miratimi",
+          "uk": "офіційне рішення про призначення допомоги",
+          "ar": "قرار رسمي بالموافقة على الإعانة",
+          "fa": "ابلاغیه تأیید پرداخت کمک"
+        },
+        {
+          "de": "die Bearbeitung",
+          "en": "processing",
+          "tr": "işleme",
+          "sq": "përpunim",
+          "uk": "обробка",
+          "ar": "معالجة",
+          "fa": "فرآوری، پردازش"
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Warum die fehlende Abrechnung wichtig war",
+      "absaetze": [
+        "Seit der Reduzierung ihrer Arbeitszeit musste Selma ihre Ausgaben genauer planen. Sie wohnte mit ihrem Sohn in Kassel zur Miete und wollte prüfen lassen, ob sie Wohngeld erhalten konnte. Auf der Internetseite der zuständigen Stelle fand sie die Antragsunterlagen. Eine Liste half ihr, Angaben zum Haushalt, zum Einkommen und zu den Wohnkosten zusammenzustellen. Sie legte die Unterlagen auf dem Küchentisch in getrennte Stapel.",
+        "Bei der *Antragstellung* trug Selma ihren Sohn als Haushaltsmitglied ein und gab ihre Einnahmen an. Wohngeld ist ein Zuschuss zu den Wohnkosten; für Mieter geht es um einen Mietzuschuss, für selbst genutztes Eigentum kann ein Lastenzuschuss infrage kommen. Selma befasste sich mit dem Antrag für ihre Mietwohnung. Eine pauschale Zusage ließ sich aus ihrem niedrigen Einkommen allein nicht ableiten.",
+        "Die Behörde verlangte anschließend einen fehlenden *Einkommensnachweis*. Selma hatte den Mietvertrag beigelegt, die aktuelle Lohnabrechnung aber übersehen. Sie reichte eine Kopie nach und notierte, wann sie das Dokument versandt hatte. Dadurch konnte sie bei einer späteren Nachfrage eindeutig auf die betreffende *Einreichung* verweisen. Den Originalbeleg behielt sie in ihrem Ordner.",
+        "Nach Abschluss der Prüfung erhielt Selma den Bescheid über einen Zuschuss. Sie kontrollierte die Angaben zu den *Haushaltsmitgliedern* und den Bewilligungszeitraum. Auch die Hinweise auf ihre *Mitteilungspflichten* las sie aufmerksam, besonders zu Änderungen bei Einkommen oder Wohnsituation. Dann ergänzte sie ihre persönliche Unterlagenliste um den neuen Brief. Die noch offene Frage ihres Sohnes, ob sie am Wochenende ins Schwimmbad gingen, konnte sie nun in Ruhe mit ihm besprechen."
+      ],
+      "fragen": [
+        {
+          "q": "Warum befasst sich Selma mit einem Mietzuschuss und nicht mit einem Lastenzuschuss?",
+          "o": [
+            "Sie wohnt zur Miete; ein Lastenzuschuss betrifft selbst genutztes Eigentum.",
+            "Sie wohnt mit ihrem Sohn; ein Lastenzuschuss betrifft nur allein lebende Mieter.",
+            "Sie arbeitet im Laden; ein Lastenzuschuss betrifft nur Beschäftigte in einem Büro."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche Grenze hat Selmas Schlussfolgerung aus ihrem niedrigen Einkommen?",
+          "o": [
+            "Daraus allein lässt sich bereits der genaue Bewilligungszeitraum ablesen.",
+            "Daraus allein lässt sich noch keine pauschale Bewilligung ableiten.",
+            "Daraus allein lässt sich der verlangte Einkommensnachweis ersetzen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wozu notiert Selma den Versandtag der nachgereichten Kopie?",
+          "o": [
+            "Sie kann damit das Original der Lohnabrechnung durch die Behörde vernichten lassen.",
+            "Sie kann damit den bewilligten Zeitraum ohne weitere Entscheidung verlängern.",
+            "Sie kann sich bei Nachfragen eindeutig auf diese Einreichung beziehen."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Antragstellung",
+          "en": "filing an application",
+          "tr": "başvuru yapma",
+          "sq": "paraqitja e kërkesës",
+          "uk": "подання заяви",
+          "ar": "تقديم الطلب",
+          "fa": "ثبت درخواست"
+        },
+        {
+          "de": "der Einkommensnachweis",
+          "en": "proof of income",
+          "tr": "gelir belgesi",
+          "sq": "vërtetim të ardhurash",
+          "uk": "довідка про доходи",
+          "ar": "إثبات الدخل",
+          "fa": "مدرک درآمد"
+        },
+        {
+          "de": "die Einreichung",
+          "en": "submission",
+          "tr": "sunma, teslim etme",
+          "sq": "dorëzim",
+          "uk": "подання",
+          "ar": "تقديم",
+          "fa": "ارائه"
+        },
+        {
+          "de": "das Haushaltsmitglied",
+          "en": "household member",
+          "tr": "hane üyesi",
+          "sq": "anëtar i ekonomisë familjare",
+          "uk": "член домогосподарства",
+          "ar": "فرد من الأسرة المعيشية",
+          "fa": "عضو خانوار"
+        },
+        {
+          "de": "die Mitteilungspflicht",
+          "en": "duty to report changes",
+          "tr": "değişiklikleri bildirme yükümlülüğü",
+          "sq": "detyrim për njoftimin e ndryshimeve",
+          "uk": "обов’язок повідомляти про зміни",
+          "ar": "واجب الإبلاغ عن التغييرات",
+          "fa": "الزام اطلاع دادن تغییرات"
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein Lohnnachweis zwischen zwei Papierstapeln",
+      "absaetze": [
+        "Selmas Arbeitszeit im Laden war reduziert worden. Für ihren Haushalt in Kassel, zu dem auch ihr Sohn gehörte, wurde die laufende Miete dadurch schwerer zu tragen. Sie erkundigte sich bei der zuständigen Wohngeldstelle und stellte einen Antrag auf Mietzuschuss. Ob ein Anspruch bestehe, werde anhand ihrer konkreten Angaben geprüft, erläuterte ihr die Mitarbeiterin. Die Anzahl der berücksichtigten Haushaltsmitglieder, das *maßgebliche* Einkommen und die Wohnkosten spielten dabei eine Rolle.",
+        "Zu Hause sortierte Selma die Dokumente in zwei Stapel: Angaben zur Wohnung und Angaben zu den Einnahmen. Den Mietvertrag fand sie sofort. Die aktuelle Lohnabrechnung blieb dagegen zwischen älteren Briefen liegen und wurde bei der Abgabe übersehen. Eine spätere *Nachforderung* machte sie auf die Lücke aufmerksam. Sie las genau, auf welchen Monat sich die Anfrage bezog, und suchte nicht wahllos weitere Unterlagen zusammen. Dann fertigte sie die verlangte Kopie an, versandte sie und hielt das Datum auf ihrer Liste fest.",
+        "Für die Behörde war die Abrechnung keine bloße Formalität. Sie gehörte zur *Bemessungsgrundlage*, anhand derer Selmas Antrag beurteilt wurde. Aus dem Einkommen allein hätte Selma dennoch keinen sicheren Zahlbetrag ableiten können. Sie wartete deshalb auf die schriftliche Entscheidung, statt schon mit einer vermuteten Unterstützung zu rechnen. Eine Kopie des Antrags und des nachgereichten Belegs bewahrte sie zusammen auf. So hätte sie bei Rückfragen unmittelbar nachsehen können, welche Angaben bereits vorlagen.",
+        "Der spätere Bescheid bewilligte einen Zuschuss für einen bestimmten *Bewilligungszeitraum*. Selma verglich die zugrunde gelegten Angaben mit ihren Unterlagen und las die Hinweise auf mitzuteilende Veränderungen. Sollte sich ihre Arbeitszeit erneut ändern, würde sie die Auswirkungen auf ihr Einkommen nicht bis zum nächsten Antrag unerwähnt lassen. Sie schrieb die Kontaktdaten der Sachbearbeiterin auf die Innenseite ihres Ordners. Anschließend legte sie den Bescheid zu den übrigen *Antragsunterlagen* und räumte den Küchentisch für das gemeinsame Abendessen frei."
+      ],
+      "fragen": [
+        {
+          "q": "Wie vermeidet Selma bei der Nachforderung eine wahllose Zusammenstellung von Unterlagen?",
+          "o": [
+            "Sie legt zuerst sämtliche älteren Briefe bei, unabhängig vom angefragten Zeitraum.",
+            "Sie prüft zuerst, auf welchen Monat sich die verlangte Abrechnung bezieht.",
+            "Sie sendet zuerst den Mietvertrag erneut, statt die bezeichnete Abrechnung zu suchen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum behandelt Selma die nachgeforderte Abrechnung nicht als bloße Formalität?",
+          "o": [
+            "Sie bestätigt bereits die Bewilligung, lässt aber den Beginn des Zahlungszeitraums offen.",
+            "Sie ersetzt die Haushaltsangaben, legt aber allein noch nicht die Versandart des Bescheids fest.",
+            "Sie dient der Beurteilung des Antrags, bestimmt aber allein noch keinen sicheren Zahlbetrag."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was folgert Selma aus den Hinweisen für eine erneute Änderung ihrer Arbeitszeit?",
+          "o": [
+            "Sie würde deren Einkommensfolgen nicht erst beim nächsten Antrag mitteilen.",
+            "Sie würde deren Einkommensfolgen erst nach Ablauf des Bewilligungszeitraums prüfen.",
+            "Sie würde deren Einkommensfolgen ohne Mitteilung durch eine eigene Zuschussberechnung ausgleichen."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "maßgeblich",
+          "en": "relevant, decisive",
+          "tr": "belirleyici, esas alınan",
+          "sq": "përcaktues",
+          "uk": "визначальний",
+          "ar": "حاسم، معتمد",
+          "fa": "ملاک، تعیین‌کننده"
+        },
+        {
+          "de": "die Nachforderung",
+          "en": "request for additional documents",
+          "tr": "ek belge talebi",
+          "sq": "kërkesë për dokumente shtesë",
+          "uk": "вимога надати додаткові документи",
+          "ar": "طلب مستندات إضافية",
+          "fa": "درخواست مدارک تکمیلی"
+        },
+        {
+          "de": "die Bemessungsgrundlage",
+          "en": "basis for assessment or calculation",
+          "tr": "hesaplama esası",
+          "sq": "bazë llogaritjeje",
+          "uk": "база розрахунку",
+          "ar": "أساس الحساب",
+          "fa": "مبنای محاسبه"
+        },
+        {
+          "de": "der Bewilligungszeitraum",
+          "en": "period for which a benefit is approved",
+          "tr": "yardımın onaylandığı dönem",
+          "sq": "periudhë për të cilën miratohet ndihma",
+          "uk": "період призначення допомоги",
+          "ar": "فترة استحقاق الإعانة المعتمدة",
+          "fa": "دوره تأییدشده پرداخت کمک"
+        },
+        {
+          "de": "die Antragsunterlage",
+          "en": "application document",
+          "tr": "başvuru belgesi",
+          "sq": "dokument për kërkesën",
+          "uk": "документ до заяви",
+          "ar": "مستند للطلب",
+          "fa": "مدرک درخواست"
+        }
+      ]
+    }
+  }
+}

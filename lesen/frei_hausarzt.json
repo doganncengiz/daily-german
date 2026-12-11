@@ -1,0 +1,431 @@
+{
+  "id": "hausarzt",
+  "kurz": "Hausarzt",
+  "untertitel": "Sofia geht zum ersten Mal zu ihrer Hausärztin",
+  "bereich": "Gesundheit und Alltag",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Sofia geht zur Ärztin",
+      "absaetze": [
+        "Sofia wohnt seit drei Monaten in Nürnberg. Ihr *Knie* tut weh. Sie braucht einen Arzt. Sie ruft in einer Praxis in ihrer Straße an. Sie bekommt einen Termin am Donnerstag um neun Uhr.",
+        "Am Donnerstag geht Sofia in die Praxis. Sie gibt einer Mitarbeiterin ihre *Gesundheitskarte*. Die Karte ist von ihrer Krankenkasse. Dann sitzt Sofia im *Wartezimmer*. Dort warten noch vier Leute.",
+        "Die Ärztin heißt Frau Dr. Keller. Sie sieht das Knie an und fragt viel. Sofia bekommt ein *Rezept* für eine *Salbe*. Sie bekommt auch ein Papier für einen anderen Arzt. Das Papier heißt Überweisung. Sofia sagt Danke und geht. Die Salbe holt sie danach in der Apotheke."
+      ],
+      "woerter": [
+        {
+          "de": "das Knie",
+          "en": "knee",
+          "tr": "diz",
+          "sq": "gjuri",
+          "uk": "коліно",
+          "ar": "الركبة",
+          "fa": "زانو"
+        },
+        {
+          "de": "die Gesundheitskarte",
+          "en": "health insurance card",
+          "tr": "sağlık sigortası kartı",
+          "sq": "karta e sigurimit shëndetësor",
+          "uk": "картка медичного страхування",
+          "ar": "بطاقة التأمين الصحي",
+          "fa": "کارت بیمه درمانی"
+        },
+        {
+          "de": "das Wartezimmer",
+          "en": "waiting room",
+          "tr": "bekleme odası",
+          "sq": "dhoma e pritjes",
+          "uk": "кімната очікування",
+          "ar": "غرفة الانتظار",
+          "fa": "اتاق انتظار"
+        },
+        {
+          "de": "das Rezept",
+          "en": "prescription",
+          "tr": "reçete",
+          "sq": "receta",
+          "uk": "рецепт",
+          "ar": "الوصفة الطبية",
+          "fa": "نسخه"
+        },
+        {
+          "de": "die Salbe",
+          "en": "ointment",
+          "tr": "merhem",
+          "sq": "pomada",
+          "uk": "мазь",
+          "ar": "المرهم",
+          "fa": "پماد"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was tut Sofia weh?",
+          "o": [
+            "Der Kopf",
+            "Das Knie",
+            "Die Hand"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was gibt Sofia der Mitarbeiterin?",
+          "o": [
+            "Ihre Gesundheitskarte",
+            "Ihren Pass",
+            "Einen Brief"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wo holt Sofia die Salbe?",
+          "o": [
+            "In der Praxis",
+            "Im Supermarkt",
+            "In der Apotheke"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Der erste Termin bei der Hausärztin",
+      "absaetze": [
+        "Sofia wohnt seit drei Monaten in Nürnberg. Seit zwei Wochen hatte sie *Schmerzen* im Knie. Sie brauchte einen Hausarzt, aber sie kannte noch keine Praxis. Eine Kollegin nannte ihr eine Hausärztin in der Nähe. Sofia rief dort an und bekam einen Termin am Donnerstag.",
+        "In der Praxis zeigte sie zuerst ihre Gesundheitskarte. Die Mitarbeiterin am *Empfang* steckte die Karte in ein Gerät. Weil Sofia neu war, musste sie ein *Formular* ausfüllen. Dann wartete sie im Wartezimmer.",
+        "Die Ärztin untersuchte das Knie. Sie sagte, dass ein *Facharzt* das Knie genauer ansehen soll. Deshalb bekam Sofia eine *Überweisung* zum Orthopäden. Für eine Salbe schrieb die Ärztin ein Rezept. Das Rezept war elektronisch. Sofia brauchte dafür in der Apotheke nur ihre Gesundheitskarte. Am Empfang sagte die Mitarbeiterin noch: Wenn Sofia einmal nicht kommen kann, soll sie den Termin früh absagen."
+      ],
+      "woerter": [
+        {
+          "de": "die Schmerzen (Pl.)",
+          "en": "pain",
+          "tr": "ağrı",
+          "sq": "dhimbjet",
+          "uk": "біль",
+          "ar": "الألم",
+          "fa": "درد"
+        },
+        {
+          "de": "der Empfang",
+          "en": "reception desk",
+          "tr": "resepsiyon, danışma",
+          "sq": "recepsioni",
+          "uk": "реєстратура",
+          "ar": "الاستقبال",
+          "fa": "پذیرش"
+        },
+        {
+          "de": "das Formular",
+          "en": "form",
+          "tr": "form",
+          "sq": "formulari",
+          "uk": "бланк, формуляр",
+          "ar": "الاستمارة",
+          "fa": "فرم"
+        },
+        {
+          "de": "der Facharzt",
+          "en": "specialist doctor",
+          "tr": "uzman doktor",
+          "sq": "mjeku specialist",
+          "uk": "лікар-спеціаліст",
+          "ar": "الطبيب المختص",
+          "fa": "پزشک متخصص"
+        },
+        {
+          "de": "die Überweisung",
+          "en": "referral (to a specialist)",
+          "tr": "sevk",
+          "sq": "udhëzimi te specialisti",
+          "uk": "направлення",
+          "ar": "الإحالة الطبية",
+          "fa": "ارجاع‌نامه (معرفی به متخصص)"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wer nannte Sofia die Hausärztin?",
+          "o": [
+            "Eine Kollegin",
+            "Ihre Krankenkasse",
+            "Ein Nachbar"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum musste Sofia ein Formular ausfüllen?",
+          "o": [
+            "Weil sie ihre Karte vergessen hatte",
+            "Weil sie zu spät kam",
+            "Weil sie neu in der Praxis war"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was brauchte Sofia für das Rezept in der Apotheke?",
+          "o": [
+            "Ihren Pass",
+            "Ihre Gesundheitskarte",
+            "Das Formular aus der Praxis"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Karte, Überweisung, Rezept",
+      "absaetze": [
+        "Sofia lebte seit drei Monaten in Nürnberg, als ihr Knie anfing wehzutun. Nachdem die *Beschwerden* zwei Wochen lang nicht besser geworden waren, suchte sie eine Hausarztpraxis. Eine Kollegin empfahl ihr Frau Dr. Keller, deren Praxis nur zwei Straßen entfernt lag. Am Telefon fragte die Mitarbeiterin, ob Sofia gesetzlich oder privat *versichert* sei, und gab ihr einen Termin für Donnerstag. Manche Praxen vergeben Termine auch online oder haben eine offene Sprechstunde; das ist von Praxis zu Praxis verschieden.",
+        "Am Empfang wurde ihre Gesundheitskarte eingelesen. Das geschieht bei gesetzlich Versicherten beim ersten Besuch in jedem *Quartal*. Da Sofia zum ersten Mal kam, füllte sie einen Fragebogen zu früheren Krankheiten und Medikamenten aus.",
+        "Die Ärztin untersuchte das Knie und erklärte, dass ein Orthopäde es genauer prüfen sollte. Sie stellte eine Überweisung aus, die Sofia zum Facharzt mitnehmen sollte. Den Termin dort sollte Sofia selbst *vereinbaren*. Außerdem verschrieb die Ärztin eine Salbe. Das Rezept wurde elektronisch gespeichert, sodass Sofia in der Apotheke nur ihre Karte vorlegen musste. Dort würde sie in der Regel eine *Zuzahlung* leisten, wie die Ärztin sagte. Sofia steckte die Überweisung ein und ging zur Apotheke an der Ecke."
+      ],
+      "woerter": [
+        {
+          "de": "die Beschwerden (Pl.)",
+          "en": "symptoms, complaints",
+          "tr": "şikâyetler",
+          "sq": "shqetësimet shëndetësore",
+          "uk": "скарги (на здоров'я)",
+          "ar": "الشكاوى الصحية",
+          "fa": "ناراحتی‌های جسمی"
+        },
+        {
+          "de": "versichert",
+          "en": "insured",
+          "tr": "sigortalı",
+          "sq": "i siguruar",
+          "uk": "застрахований",
+          "ar": "مؤمَّن عليه",
+          "fa": "بیمه‌شده"
+        },
+        {
+          "de": "das Quartal",
+          "en": "quarter (three months)",
+          "tr": "çeyrek yıl (üç ay)",
+          "sq": "tremujori",
+          "uk": "квартал",
+          "ar": "ربع السنة",
+          "fa": "فصل (سه‌ماهه)"
+        },
+        {
+          "de": "vereinbaren",
+          "en": "to arrange (an appointment)",
+          "tr": "(randevu) ayarlamak",
+          "sq": "caktoj (një takim)",
+          "uk": "домовлятися (про прийом)",
+          "ar": "يحدّد (موعدًا)",
+          "fa": "(وقت) هماهنگ کردن"
+        },
+        {
+          "de": "die Zuzahlung",
+          "en": "co-payment",
+          "tr": "katkı payı",
+          "sq": "bashkëpagesa",
+          "uk": "доплата",
+          "ar": "المساهمة المالية للمريض",
+          "fa": "سهم پرداختی بیمار"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wonach fragte die Mitarbeiterin am Telefon?",
+          "o": [
+            "Nach Sofias Arbeitgeber",
+            "Nach der Art der Versicherung",
+            "Nach Sofias Adresse"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wann wird die Gesundheitskarte eingelesen?",
+          "o": [
+            "Nur einmal im Leben",
+            "Nur beim Facharzt",
+            "Beim ersten Besuch in jedem Quartal"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wer sollte den Termin beim Orthopäden vereinbaren?",
+          "o": [
+            "Sofia selbst",
+            "Die Hausärztin",
+            "Die Apotheke"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Von der Hausarztpraxis zum Facharzt",
+      "absaetze": [
+        "Als Sofia nach drei Monaten in Nürnberg Schmerzen im Knie bekam, hatte sie sich noch nicht um eine Hausarztpraxis gekümmert. Erst als die Beschwerden nach zwei Wochen *anhielten*, folgte sie der Empfehlung einer Kollegin und rief bei Frau Dr. Keller an. Die Mitarbeiterin erkundigte sich nach der Art ihrer Versicherung und bot ihr einen Termin am Donnerstag an. Wie Termine vergeben werden, unterscheidet sich von Praxis zu Praxis: Manche arbeiten mit Online-Buchung, andere bieten zusätzlich eine offene Sprechstunde ohne Termin an.",
+        "Am Empfang wurde zunächst Sofias Gesundheitskarte eingelesen, wie es bei gesetzlich Versicherten einmal im Quartal üblich ist. Als neue Patientin erhielt sie außerdem einen Fragebogen, in dem nach Vorerkrankungen, Allergien und regelmäßig eingenommenen Medikamenten gefragt wurde.",
+        "Nach der Untersuchung hielt die Ärztin eine *Abklärung* durch einen Orthopäden für sinnvoll und stellte eine Überweisung aus. Darauf wird vermerkt, an welche Fachrichtung überwiesen wird und welche Frage geklärt werden soll. Um den Termin beim Facharzt musste sich Sofia selbst kümmern. Zum Orthopäden ist eine Überweisung meist nicht vorgeschrieben; Sonderverträge können sie verlangen. Die *Wartezeiten* unterscheiden sich nach Region und Fachrichtung.",
+        "Zusätzlich wurde eine Salbe *verordnet*. Das Rezept wurde elektronisch ausgestellt und konnte in jeder Apotheke mit der Gesundheitskarte *eingelöst* werden. Sofia legte die Überweisung in ihre Tasche, bedankte sich am Empfang und machte sich auf den Weg zur Apotheke. Noch von unterwegs rief sie bei einer orthopädischen Praxis in ihrem Stadtteil an."
+      ],
+      "woerter": [
+        {
+          "de": "anhalten",
+          "en": "to persist",
+          "tr": "devam etmek, sürmek",
+          "sq": "vazhdoj, zgjat",
+          "uk": "тривати, не минати",
+          "ar": "يستمرّ",
+          "fa": "ادامه داشتن"
+        },
+        {
+          "de": "die Abklärung",
+          "en": "(medical) clarification, work-up",
+          "tr": "(tıbbi) netleştirme, tetkik",
+          "sq": "sqarimi (mjekësor)",
+          "uk": "з'ясування, обстеження",
+          "ar": "الاستيضاح الطبي",
+          "fa": "بررسی دقیق (پزشکی)"
+        },
+        {
+          "de": "die Wartezeit",
+          "en": "waiting time",
+          "tr": "bekleme süresi",
+          "sq": "koha e pritjes",
+          "uk": "час очікування",
+          "ar": "مدة الانتظار",
+          "fa": "زمان انتظار"
+        },
+        {
+          "de": "verordnen",
+          "en": "to prescribe",
+          "tr": "reçeteye yazmak",
+          "sq": "përshkruaj (ilaç)",
+          "uk": "призначати (ліки)",
+          "ar": "يصف (دواءً)",
+          "fa": "تجویز کردن"
+        },
+        {
+          "de": "einlösen",
+          "en": "to redeem (a prescription)",
+          "tr": "(reçeteyi) eczanede kullanmak",
+          "sq": "marr barnat me recetë",
+          "uk": "отримати ліки за рецептом",
+          "ar": "يصرف (الوصفة)",
+          "fa": "(نسخه را) تحویل دادن و دارو گرفتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann rief Sofia bei der Praxis an?",
+          "o": [
+            "Als die Beschwerden nach zwei Wochen anhielten",
+            "Gleich am ersten Tag",
+            "Nach dem Besuch beim Orthopäden"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was wird auf der Überweisung vermerkt?",
+          "o": [
+            "Die Höhe der Zuzahlung",
+            "Der Name der Apotheke",
+            "Die Fachrichtung und die zu klärende Frage"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Worauf wies die Ärztin bei Fachärzten hin?",
+          "o": [
+            "Dass man dort keine Karte braucht",
+            "Dass die Wartezeiten sehr unterschiedlich sein können",
+            "Dass sie den Termin selbst bucht"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Die erste Anlaufstelle",
+      "absaetze": [
+        "Dass sie in Nürnberg noch keine Hausärztin hatte, fiel Sofia erst auf, als ihr Knie nach zwei Wochen noch immer schmerzte. Eine Kollegin riet ihr, sich nicht auf gut Glück an irgendeine Facharztpraxis zu wenden, sondern zunächst eine Hausarztpraxis aufzusuchen; diese sei eine gute *Anlaufstelle* und behalte den Überblick über Befunde. Eine allgemeine Überweisungspflicht zum Orthopäden bestehe nicht; in besonderen Hausarzttarifen der Kassen könne sie aber vereinbart sein. Sofia rief bei der empfohlenen Praxis von Frau Dr. Keller an. Man teilte ihr mit, neue Patientinnen würden derzeit aufgenommen, was keineswegs überall der Fall sei, und nannte ihr einen Termin am Donnerstag.",
+        "Am Empfang wurde ihre Gesundheitskarte eingelesen, womit die Praxis den Versicherungsnachweis für das laufende Quartal erhielt. Hätte Sofia die Karte vergessen, hätte sie den Nachweis *nachreichen* müssen, erklärte die Mitarbeiterin beiläufig. Anschließend füllte Sofia einen Fragebogen zu Vorerkrankungen, Allergien und Medikamenten aus.",
+        "Die Ärztin ließ sich schildern, seit wann und bei welchen Bewegungen die Schmerzen aufträten, und untersuchte das Gelenk. Ohne weitere Untersuchung lasse sich die Ursache nicht *eingrenzen*, sagte sie; sie überweise Sofia daher an einen Orthopäden. Auf der Überweisung vermerkte sie die Fragestellung, damit der Facharzt wisse, was bereits untersucht worden sei. Dessen Bericht gehe später an die Hausarztpraxis zurück, sodass dort alle Ergebnisse *zusammenliefen*. Den Termin müsse Sofia allerdings selbst vereinbaren, und je nach Fachrichtung und Region sei mit sehr unterschiedlichen Wartezeiten zu rechnen.",
+        "Für die Zwischenzeit verordnete die Ärztin eine Salbe. Das Rezept werde elektronisch *hinterlegt*, erläuterte sie, und lasse sich in jeder Apotheke mit der Gesundheitskarte abrufen. Sofia verstaute die Überweisung in ihrer Tasche und ließ sich am Empfang die Sprechzeiten aufschreiben. Auf dem Weg zur Apotheke wählte sie bereits die Nummer einer orthopädischen Praxis."
+      ],
+      "woerter": [
+        {
+          "de": "die Anlaufstelle",
+          "en": "first point of contact",
+          "tr": "ilk başvuru noktası",
+          "sq": "pika e parë e kontaktit",
+          "uk": "місце першого звернення",
+          "ar": "جهة المراجعة الأولى",
+          "fa": "مرجع اولیه مراجعه"
+        },
+        {
+          "de": "nachreichen",
+          "en": "to hand in later",
+          "tr": "sonradan teslim etmek",
+          "sq": "dorëzoj më vonë",
+          "uk": "подати пізніше",
+          "ar": "يقدّم لاحقًا",
+          "fa": "بعداً ارائه دادن"
+        },
+        {
+          "de": "eingrenzen",
+          "en": "to narrow down",
+          "tr": "daraltmak, sınırlandırmak",
+          "sq": "ngushtoj, kufizoj",
+          "uk": "звузити, окреслити",
+          "ar": "يحصر، يحدّد بدقة",
+          "fa": "دقیق‌تر مشخص کردن"
+        },
+        {
+          "de": "zusammenlaufen",
+          "en": "to come together (in one place)",
+          "tr": "bir yerde toplanmak",
+          "sq": "mblidhen në një vend",
+          "uk": "сходитися (в одному місці)",
+          "ar": "تتجمّع في مكان واحد",
+          "fa": "در یک جا جمع شدن"
+        },
+        {
+          "de": "hinterlegen",
+          "en": "to store, to deposit",
+          "tr": "kaydedip saklamak",
+          "sq": "depozitoj, ruaj",
+          "uk": "зберігати, депонувати",
+          "ar": "يودِع، يحفظ",
+          "fa": "ثبت و ذخیره کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was riet die Kollegin Sofia?",
+          "o": [
+            "Direkt in ein Krankenhaus zu fahren",
+            "Zunächst eine Hausarztpraxis aufzusuchen",
+            "Noch zwei Wochen zu warten"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was wäre nötig gewesen, wenn Sofia die Karte vergessen hätte?",
+          "o": [
+            "Sie hätte den Nachweis nachreichen müssen.",
+            "Sie hätte die Krankenkasse wechseln müssen.",
+            "Sie hätte ein neues Rezept gebraucht."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wohin geht der Bericht des Facharztes später?",
+          "o": [
+            "An Sofias Arbeitgeber",
+            "An die Apotheke",
+            "Zurück an die Hausarztpraxis"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

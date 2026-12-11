@@ -1,0 +1,430 @@
+{
+  "id": "schulsystem",
+  "kurz": "Schulsystem",
+  "untertitel": "Lina kommt in die Schule",
+  "bereich": "Familie und Lernen",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Linas erster Schultag",
+      "absaetze": [
+        "Karim wohnt in Hannover. Seine Tochter Lina ist sechs Jahre alt. Im Sommer kommt sie in die *Grundschule*. In Deutschland müssen alle Kinder zur Schule gehen. Der Unterricht in der öffentlichen Schule kostet kein Geld.",
+        "Eines Tages kommt ein *Brief* von der Stadt. Karim geht mit Lina zur Schule und meldet sie an. Später untersucht eine Ärztin Lina. Alles ist gut.",
+        "Im Sommer ist der erste Schultag. Lina trägt eine große *Schultüte*. Darin sind Stifte und Schokolade. Die *Lehrerin* heißt Frau Sommer. Sie zeigt den Kindern den Raum. In Linas *Klasse* sind zwanzig Kinder. Lina sitzt neben einem Mädchen. Hier dauert die Grundschule vier Jahre. Dann geht sie in eine andere Schule."
+      ],
+      "woerter": [
+        {
+          "de": "die Grundschule",
+          "en": "primary school",
+          "tr": "ilkokul",
+          "sq": "shkolla fillore",
+          "uk": "початкова школа",
+          "ar": "المدرسة الابتدائية",
+          "fa": "دبستان"
+        },
+        {
+          "de": "der Brief",
+          "en": "letter",
+          "tr": "mektup",
+          "sq": "letra",
+          "uk": "лист",
+          "ar": "الرسالة",
+          "fa": "نامه"
+        },
+        {
+          "de": "die Schultüte",
+          "en": "cone of sweets and gifts for the first day of school",
+          "tr": "okulun ilk günü için hediye külahı",
+          "sq": "koni me dhurata për ditën e parë të shkollës",
+          "uk": "кульок із подарунками на перший шкільний день",
+          "ar": "مخروط الهدايا لليوم الدراسي الأول",
+          "fa": "قیف هدیه روز اول مدرسه"
+        },
+        {
+          "de": "die Lehrerin",
+          "en": "teacher (female)",
+          "tr": "öğretmen (kadın)",
+          "sq": "mësuesja",
+          "uk": "вчителька",
+          "ar": "المعلّمة",
+          "fa": "معلم زن"
+        },
+        {
+          "de": "die Klasse",
+          "en": "class",
+          "tr": "sınıf",
+          "sq": "klasa",
+          "uk": "клас",
+          "ar": "الصف",
+          "fa": "کلاس"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie alt ist Lina?",
+          "o": [
+            "Fünf Jahre",
+            "Sieben Jahre",
+            "Sechs Jahre"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was ist in der Schultüte?",
+          "o": [
+            "Stifte und Schokolade",
+            "Bücher und Hefte",
+            "Fotos von der Familie"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie lange bleibt Lina in der Grundschule?",
+          "o": [
+            "Zwei Jahre",
+            "Vier Jahre",
+            "Zehn Jahre"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Die Einschulung",
+      "absaetze": [
+        "Karim und seine Familie leben seit zwei Jahren in Hannover. Seine Tochter Lina ist sechs Jahre alt. Kinder in diesem Alter werden in Deutschland *schulpflichtig*. Die Stadt schickte einen Brief, und Karim meldete Lina in der Grundschule an. In vielen Orten bestimmt die Adresse die Schule.",
+        "Vor dem Schulanfang hatte Lina einen Termin bei einer Ärztin vom *Gesundheitsamt*. Die Ärztin prüfte, ob Lina gut sehen und hören kann. Lina musste auch ein Bild malen. Alles war in Ordnung.",
+        "Im Sommer war die *Einschulung*. Lina bekam eine Schultüte mit Stiften und Süßigkeiten, weil das in Deutschland Tradition ist. In der Aula sangen die älteren Kinder ein Lied. Dann ging Lina mit ihrer Klasse in den Klassenraum. Karim fragte eine andere Mutter, wie lange die Grundschule *dauert*. Sie sagte, dass es in Hannover vier Jahre sind; in Berlin sind es sechs. Danach wechseln die Kinder auf eine *weiterführende Schule*."
+      ],
+      "woerter": [
+        {
+          "de": "schulpflichtig",
+          "en": "required to attend school",
+          "tr": "okula gitmekle yükümlü",
+          "sq": "i detyruar të ndjekë shkollën",
+          "uk": "зобов'язаний відвідувати школу",
+          "ar": "مُلزَم بالذهاب إلى المدرسة",
+          "fa": "مشمول تحصیل اجباری"
+        },
+        {
+          "de": "das Gesundheitsamt",
+          "en": "public health office",
+          "tr": "sağlık dairesi",
+          "sq": "zyra e shëndetit publik",
+          "uk": "управління охорони здоров'я",
+          "ar": "مكتب الصحة العامة",
+          "fa": "اداره بهداشت"
+        },
+        {
+          "de": "die Einschulung",
+          "en": "start of school (with a ceremony on the first day)",
+          "tr": "okula başlama (ilk gün töreni)",
+          "sq": "fillimi i shkollës (festa e ditës së parë)",
+          "uk": "вступ до школи (свято першого дня)",
+          "ar": "الالتحاق بالمدرسة (حفل اليوم الأول)",
+          "fa": "آغاز مدرسه (جشن روز اول)"
+        },
+        {
+          "de": "dauern",
+          "en": "to last",
+          "tr": "sürmek",
+          "sq": "zgjat",
+          "uk": "тривати",
+          "ar": "يستمرّ",
+          "fa": "طول کشیدن"
+        },
+        {
+          "de": "die weiterführende Schule",
+          "en": "secondary school",
+          "tr": "ilkokuldan sonraki okul",
+          "sq": "shkolla pas fillores",
+          "uk": "школа після початкової",
+          "ar": "المدرسة التي تلي الابتدائية",
+          "fa": "مدرسه پس از دبستان"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was bestimmt in vielen Orten die Schule?",
+          "o": [
+            "Der Beruf der Eltern",
+            "Die Adresse",
+            "Das Gesundheitsamt"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was prüfte die Ärztin?",
+          "o": [
+            "Ob Lina gut sehen und hören kann",
+            "Ob Lina schon lesen kann",
+            "Ob Lina schnell laufen kann"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie lange dauert die Grundschule in Berlin?",
+          "o": [
+            "Drei Jahre",
+            "Vier Jahre",
+            "Sechs Jahre"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Was kommt nach der Grundschule?",
+      "absaetze": [
+        "Bevor Karims Tochter Lina in die Schule kam, erhielt die Familie in Hannover einen Brief, in dem die Stadt sie zur Schulanmeldung einlud. In Deutschland gilt die Schulpflicht: Jedes Kind muss eine Schule besuchen, und staatliche Schulen verlangen kein Schulgeld. Welche Grundschule *zuständig* ist, hängt in vielen Orten von der Adresse ab; anderswo dürfen Eltern die Schule frei wählen. Weil die *Bundesländer* für die Schulen verantwortlich sind, unterscheiden sich solche Regeln.",
+        "Vor dem ersten Schultag wurde Lina von einer Ärztin des Gesundheitsamts untersucht, die prüfte, wie gut sie sieht, hört und spricht. Im Sommer folgte die Einschulung, die mit einer kleinen Feier begann. Lina hielt ihre Schultüte fest im Arm, während die Lehrerin die Namen der Kinder *aufrief*.",
+        "Beim ersten *Elternabend* wollte Karim wissen, wie es nach der Grundschule weitergeht. Die Lehrerin erklärte, dass die Grundschule in Niedersachsen vier Jahre dauert, in Berlin und Brandenburg dagegen sechs. Danach wechseln die Kinder auf eine weiterführende Schule, zum Beispiel auf ein Gymnasium, das zum *Abitur* führt, oder auf eine andere Schulform. Deren Namen sind je nach Bundesland verschieden. Karim schrieb sich alles auf, obwohl Lina bis dahin noch viel Zeit hat. Zu Hause zeigte sie ihm stolz ihr erstes Heft."
+      ],
+      "woerter": [
+        {
+          "de": "zuständig",
+          "en": "responsible, in charge",
+          "tr": "yetkili, sorumlu",
+          "sq": "kompetent, përgjegjës",
+          "uk": "відповідальний, компетентний",
+          "ar": "مختصّ",
+          "fa": "مسئول، ذی‌صلاح"
+        },
+        {
+          "de": "das Bundesland",
+          "en": "federal state",
+          "tr": "eyalet",
+          "sq": "landi federal",
+          "uk": "федеральна земля",
+          "ar": "الولاية الاتحادية",
+          "fa": "ایالت"
+        },
+        {
+          "de": "aufrufen",
+          "en": "to call out (names)",
+          "tr": "(adını) yüksek sesle okumak",
+          "sq": "thërras (emrat)",
+          "uk": "викликати (за іменем)",
+          "ar": "ينادي (على الأسماء)",
+          "fa": "(نام را) صدا زدن"
+        },
+        {
+          "de": "der Elternabend",
+          "en": "parents' evening",
+          "tr": "veli toplantısı",
+          "sq": "mbledhja e prindërve",
+          "uk": "батьківські збори",
+          "ar": "اجتماع أولياء الأمور",
+          "fa": "جلسه اولیا"
+        },
+        {
+          "de": "das Abitur",
+          "en": "school-leaving qualification for university",
+          "tr": "üniversiteye giriş hakkı veren lise diploması",
+          "sq": "matura (diploma që hap rrugën për universitet)",
+          "uk": "атестат, що дає право вступу до університету",
+          "ar": "شهادة الثانوية المؤهِّلة للجامعة",
+          "fa": "دیپلم دبیرستان برای ورود به دانشگاه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum sind die Regeln für Schulen nicht überall gleich?",
+          "o": [
+            "Weil die Bundesländer für die Schulen verantwortlich sind",
+            "Weil jede Lehrerin eigene Regeln macht",
+            "Weil staatliche Schulen Geld kosten"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was machte die Lehrerin bei der Feier?",
+          "o": [
+            "Sie untersuchte die Kinder.",
+            "Sie verteilte Schultüten.",
+            "Sie rief die Namen der Kinder auf."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was wollte Karim beim Elternabend wissen?",
+          "o": [
+            "Wann die Ferien beginnen",
+            "Wie es nach der Grundschule weitergeht",
+            "Wie viel die Schule kostet"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Ein System, viele Varianten",
+      "absaetze": [
+        "Lange bevor Lina ihren ersten Schultag erlebte, lag bei Familie Haddad in Hannover ein Schreiben der Stadt im Briefkasten: die Aufforderung, das Kind an der Grundschule anzumelden. Karim, der selbst in einem anderen Land zur Schule gegangen war, musste sich erst einen *Überblick* verschaffen. Fest steht: In Deutschland besteht Schulpflicht, und öffentliche Schulen verlangen kein Schulgeld. Vieles andere wird jedoch von den Bundesländern geregelt und fällt entsprechend unterschiedlich aus. So wird die Grundschule in vielen Kommunen nach dem Wohnort *zugewiesen*, während Eltern anderswo zwischen mehreren Schulen wählen können.",
+        "Vor der Einschulung wurde Lina zur Schuleingangsuntersuchung eingeladen. Dabei wurden Seh- und Hörvermögen, Sprache und *Motorik* überprüft; Noten gibt es dabei nicht. Die Einschulung selbst wurde mit einer Feier in der Aula begangen. Wie die meisten Kinder trug Lina eine Schultüte, die ihre Eltern nach altem Brauch mit Stiften und Süßigkeiten gefüllt hatten.",
+        "Auf dem ersten Elternabend erkundigte sich Karim, wie es nach der Grundschule weitergeht. Die Klassenlehrerin erläuterte, dass die Grundschulzeit in den meisten Ländern vier Jahre umfasst, in Berlin und Brandenburg sechs. Anschließend wechseln die Kinder auf eine weiterführende Schule. Neben dem Gymnasium, das zum Abitur führt, gibt es weitere Schulformen, deren Bezeichnungen und Abschlüsse sich von Land zu Land unterscheiden. Auch die Frage, ob die Grundschule eine *Empfehlung* ausspricht und wie verbindlich diese ist, wird nicht überall gleich beantwortet. Ein späterer Wechsel zwischen den Schulformen ist grundsätzlich möglich. Zu Hause wartete Lina bereits mit ihrem *Ranzen* und wollte wissen, wann es endlich Hausaufgaben gibt."
+      ],
+      "woerter": [
+        {
+          "de": "der Überblick",
+          "en": "overview",
+          "tr": "genel bakış",
+          "sq": "pasqyra e përgjithshme",
+          "uk": "загальне уявлення",
+          "ar": "نظرة عامة",
+          "fa": "دید کلی"
+        },
+        {
+          "de": "zuweisen",
+          "en": "to assign",
+          "tr": "tahsis etmek, atamak",
+          "sq": "caktoj",
+          "uk": "призначати, закріплювати",
+          "ar": "يخصّص، يعيّن",
+          "fa": "اختصاص دادن"
+        },
+        {
+          "de": "die Motorik",
+          "en": "motor skills",
+          "tr": "motor beceriler",
+          "sq": "aftësitë motorike",
+          "uk": "моторика",
+          "ar": "المهارات الحركية",
+          "fa": "مهارت‌های حرکتی"
+        },
+        {
+          "de": "die Empfehlung",
+          "en": "recommendation",
+          "tr": "tavsiye",
+          "sq": "rekomandimi",
+          "uk": "рекомендація",
+          "ar": "التوصية",
+          "fa": "توصیه"
+        },
+        {
+          "de": "der Ranzen",
+          "en": "school satchel",
+          "tr": "okul çantası",
+          "sq": "çanta e shkollës",
+          "uk": "шкільний ранець",
+          "ar": "الحقيبة المدرسية",
+          "fa": "کیف مدرسه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was gilt in ganz Deutschland?",
+          "o": [
+            "Die Grundschule dauert sechs Jahre.",
+            "Eltern wählen die Grundschule frei.",
+            "Es besteht Schulpflicht."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was gibt es bei der Schuleingangsuntersuchung nicht?",
+          "o": [
+            "Eine Überprüfung der Sprache",
+            "Noten",
+            "Einen Sehtest"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was wollte Lina zu Hause wissen?",
+          "o": [
+            "Wann es Hausaufgaben gibt",
+            "Wann sie aufs Gymnasium kommt",
+            "Wo ihre Schultüte ist"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Sechzehn Varianten und eine Schultüte",
+      "absaetze": [
+        "Als das Schreiben der Stadt Hannover eintraf, mit dem Familie Haddad zur Schulanmeldung ihrer Tochter aufgefordert wurde, stellte Karim fest, wie wenig sich seine eigenen Schulerfahrungen auf das hiesige System übertragen ließen. Ein Kollege hatte ihm erklärt, im Grunde gebe es gar nicht das eine deutsche Schulsystem, sondern sechzehn Varianten davon, weil das Schulwesen in die Zuständigkeit der Länder falle. *Unstrittig* sei lediglich, dass Schulpflicht bestehe und öffentliche Schulen kein Schulgeld verlangten. Schon die Frage, ob die Grundschule durch den Wohnort *vorgegeben* sei oder von den Eltern gewählt werden könne, werde je nach Land und Kommune anders beantwortet.",
+        "Lina selbst beschäftigten andere Dinge. Die Schuleingangsuntersuchung, bei der eine Ärztin des Gesundheitsamts unter anderem Sehen, Hören und Sprache überprüfte, hielt sie für ein Spiel. Der Einschulungsfeier fieberte sie wochenlang entgegen, vor allem der Schultüte wegen. Dieser Brauch war Karim fremd gewesen; hätte ihn die Nachbarin nicht rechtzeitig darauf hingewiesen, wäre Lina wohl als einziges Kind mit leeren Händen erschienen.",
+        "Auf dem ersten Elternabend brachte Karim die Frage vor, die ihn am meisten umtrieb: wie es nach der Grundschule weitergehe. Die Klassenlehrerin *skizzierte* die Grundzüge. In den meisten Ländern ende die Grundschule nach vier, in Berlin und Brandenburg nach sechs Jahren. Danach verteilten sich die Kinder auf weiterführende Schulen: auf das Gymnasium, das zum Abitur führe, oder auf andere Schulformen, deren Namen und Abschlüsse von Land zu Land voneinander *abwichen*. Ob die Grundschule dabei eine verbindliche Empfehlung ausspreche oder die Eltern nach einer Beratung selbst entschieden, sei ebenfalls unterschiedlich geregelt. Ohnehin sei ein späterer Wechsel der Schulform nicht ausgeschlossen.",
+        "Karim notierte sich die Begriffe, um sie in Ruhe nachzuschlagen. Bis zur vierten Klasse blieb reichlich Zeit. Als er heimkam, saß Lina am Küchentisch, den Ranzen noch auf dem Rücken, und malte *hingebungsvoll* Buchstaben in ihr Heft."
+      ],
+      "woerter": [
+        {
+          "de": "unstrittig",
+          "en": "undisputed",
+          "tr": "tartışmasız",
+          "sq": "i padiskutueshëm",
+          "uk": "безперечний",
+          "ar": "لا خلاف عليه",
+          "fa": "بی‌چون‌وچرا"
+        },
+        {
+          "de": "vorgeben",
+          "en": "to determine in advance",
+          "tr": "önceden belirlemek",
+          "sq": "paracaktoj",
+          "uk": "заздалегідь визначати",
+          "ar": "يحدّد مسبقًا",
+          "fa": "از پیش تعیین کردن"
+        },
+        {
+          "de": "skizzieren",
+          "en": "to outline",
+          "tr": "ana hatlarıyla anlatmak",
+          "sq": "përvijoj",
+          "uk": "окреслювати",
+          "ar": "يوضّح الخطوط العريضة",
+          "fa": "طرح کلی را بیان کردن"
+        },
+        {
+          "de": "abweichen",
+          "en": "to differ",
+          "tr": "farklılık göstermek",
+          "sq": "ndryshoj, shmangem",
+          "uk": "відрізнятися",
+          "ar": "يختلف",
+          "fa": "تفاوت داشتن"
+        },
+        {
+          "de": "hingebungsvoll",
+          "en": "with devotion",
+          "tr": "kendini vererek",
+          "sq": "me përkushtim",
+          "uk": "самовіддано, захоплено",
+          "ar": "بتفانٍ",
+          "fa": "با تمام وجود"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was hatte der Kollege über das deutsche Schulsystem gesagt?",
+          "o": [
+            "Es sei überall gleich.",
+            "Es gebe im Grunde sechzehn Varianten davon.",
+            "Es werde von den Städten allein bestimmt."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wer wies Karim auf den Brauch der Schultüte hin?",
+          "o": [
+            "Die Nachbarin",
+            "Die Klassenlehrerin",
+            "Der Kollege"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wozu notierte sich Karim die Begriffe?",
+          "o": [
+            "Um sie Lina vorzulesen",
+            "Um die Schule zu wechseln",
+            "Um sie in Ruhe nachzuschlagen"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

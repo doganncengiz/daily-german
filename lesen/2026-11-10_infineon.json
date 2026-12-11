@@ -1,0 +1,431 @@
+{
+  "id": "infineon",
+  "kurz": "Infineon",
+  "untertitel": "Ein Chiphersteller mit Rekordzahlen",
+  "datum": "2026-11-10",
+  "bereich": "Arbeit und Geld",
+  "texte": {
+    "A1": {
+      "titel": "Eine Firma macht Chips",
+      "absaetze": [
+        "Infineon ist eine große Firma aus Deutschland. Ihr Sitz ist bei München. Die Firma macht *Chips*. Chips sind sehr klein. Sie sind in Autos, in Maschinen und in Computern. Viele moderne Autos brauchen solche kleinen Bauteile.",
+        "Bei Infineon arbeiten rund 58.100 Menschen. Die Firma *verkauft* ihre Chips an viele andere Firmen. Im November 2026 *zählt* Infineon die Verkäufe für das Geschäftsjahr. Das Jahr ist sehr gut. Die Firma bekommt mehr als 16 Milliarden Euro. Das ist mehr als im Jahr davor.",
+        "Auch für das nächste Jahr hat die Firma einen *Plan*. Sie will noch mehr Chips verkaufen. Viele Chips sind für sehr große Computer. Diese Computer brauchen viel *Strom*. Die Chips von Infineon helfen dabei."
+      ],
+      "woerter": [
+        {
+          "de": "der Chip",
+          "en": "chip (electronic part)",
+          "tr": "çip",
+          "sq": "çipi",
+          "uk": "чип, мікросхема",
+          "ar": "الشريحة الإلكترونية",
+          "fa": "تراشه"
+        },
+        {
+          "de": "verkaufen",
+          "en": "to sell",
+          "tr": "satmak",
+          "sq": "shes",
+          "uk": "продавати",
+          "ar": "يبيع",
+          "fa": "فروختن"
+        },
+        {
+          "de": "zählen",
+          "en": "to count",
+          "tr": "saymak",
+          "sq": "numëroj",
+          "uk": "рахувати",
+          "ar": "يعدّ",
+          "fa": "شمردن"
+        },
+        {
+          "de": "der Plan",
+          "en": "plan",
+          "tr": "plan",
+          "sq": "plani",
+          "uk": "план",
+          "ar": "الخطة",
+          "fa": "برنامه"
+        },
+        {
+          "de": "der Strom",
+          "en": "electricity",
+          "tr": "elektrik",
+          "sq": "rryma elektrike",
+          "uk": "електрика, струм",
+          "ar": "الكهرباء",
+          "fa": "برق"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was macht die Firma Infineon?",
+          "o": [
+            "Autos",
+            "Chips",
+            "Computer"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie viele Menschen arbeiten bei Infineon?",
+          "o": [
+            "Rund 58.100",
+            "Rund 16.000",
+            "Rund 2.026"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was brauchen die sehr großen Computer?",
+          "o": [
+            "Viel Wasser",
+            "Viele Autos",
+            "Viel Strom"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Ein sehr gutes Jahr für Infineon",
+      "absaetze": [
+        "Infineon ist ein großes deutsches *Unternehmen*. Es stellt Chips für Autos, für die Industrie und für große Computer her. Rund 58.100 Menschen arbeiten dort. Im November 2026 zeigte Infineon die Zahlen für sein Geschäftsjahr. Dieses Jahr war schon Ende September zu Ende.",
+        "Die Zahlen waren gut. Der *Umsatz* lag bei mehr als 16 Milliarden Euro. Das waren 12 Prozent mehr als im Jahr davor. Besonders gut waren die letzten drei Monate. In dieser Zeit verkaufte die Firma noch einmal viel mehr. Deshalb sprach Infineon von einem *Rekord*.",
+        "Der Chef *erwartet*, dass es so weitergeht. Im nächsten Jahr soll der Umsatz auf etwa 20 Milliarden Euro *steigen*. Das ist möglich, weil viele Firmen Chips für künstliche Intelligenz brauchen. Die großen Computer für diese Technik brauchen sehr viel Strom. Infineon baut Chips, die dabei helfen. Wenn der Plan klappt, wächst das Unternehmen weiter."
+      ],
+      "woerter": [
+        {
+          "de": "das Unternehmen",
+          "en": "company",
+          "tr": "şirket, işletme",
+          "sq": "ndërmarrja, kompania",
+          "uk": "підприємство, компанія",
+          "ar": "الشركة",
+          "fa": "شرکت"
+        },
+        {
+          "de": "der Umsatz",
+          "en": "turnover, sales",
+          "tr": "ciro",
+          "sq": "xhiroja",
+          "uk": "оборот, виторг",
+          "ar": "حجم المبيعات",
+          "fa": "گردش مالی، فروش"
+        },
+        {
+          "de": "der Rekord",
+          "en": "record",
+          "tr": "rekor",
+          "sq": "rekordi",
+          "uk": "рекорд",
+          "ar": "الرقم القياسي",
+          "fa": "رکورد"
+        },
+        {
+          "de": "erwarten",
+          "en": "to expect",
+          "tr": "beklemek",
+          "sq": "pres",
+          "uk": "очікувати",
+          "ar": "يتوقّع",
+          "fa": "انتظار داشتن"
+        },
+        {
+          "de": "steigen",
+          "en": "to rise, to go up",
+          "tr": "artmak, yükselmek",
+          "sq": "rritem, ngjitem",
+          "uk": "зростати",
+          "ar": "يرتفع",
+          "fa": "افزایش یافتن، بالا رفتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann war das Geschäftsjahr von Infineon zu Ende?",
+          "o": [
+            "Ende Dezember",
+            "Ende November",
+            "Ende September"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie hoch war der Umsatz?",
+          "o": [
+            "Mehr als 16 Milliarden Euro",
+            "Genau 12 Milliarden Euro",
+            "Etwa 58 Milliarden Euro"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum kann der Umsatz weiter steigen?",
+          "o": [
+            "Weil Autos billiger werden",
+            "Weil viele Firmen Chips für künstliche Intelligenz brauchen",
+            "Weil Infineon weniger Menschen beschäftigt"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Rekordquartal bei Infineon",
+      "absaetze": [
+        "Der Chiphersteller Infineon, der seinen Sitz in der Nähe von München hat, legte im November 2026 die Zahlen für sein Geschäftsjahr 2026 vor. Dieses Jahr endete bei Infineon schon Ende September, denn ein *Geschäftsjahr* muss nicht mit dem Kalenderjahr übereinstimmen. Der Umsatz lag bei rund 16,4 Milliarden Euro und war damit 12 Prozent höher als im Vorjahr.",
+        "Besonders gut lief das letzte *Quartal*, also die letzten drei Monate des Geschäftsjahres. In dieser Zeit stieg der Umsatz von etwa 4,2 auf 4,7 Milliarden Euro. Auch das Ergebnis aus dem laufenden Geschäft, das im Quartal davor noch unter einer Milliarde Euro gelegen hatte, wuchs deutlich. Das Unternehmen sprach deshalb von einem Rekordquartal. Die Zahlen waren allerdings noch *vorläufig*, weil sie noch nicht geprüft waren.",
+        "Für das folgende Jahr setzte sich Infineon ein *ehrgeiziges* Ziel: Der Umsatz sollte um mehr als 20 Prozent auf etwa 20 Milliarden Euro wachsen. Ein wichtiger Grund dafür sind Rechenzentren, die für künstliche Intelligenz gebraucht werden und sehr viel Strom verbrauchen. Infineon liefert Halbleiter für die Stromversorgung dieser Anlagen. Auch die *Aktionäre* sollten etwas davon haben: Der Vorstand wollte vorschlagen, die Dividende von 35 auf 38 Cent je Aktie zu erhöhen."
+      ],
+      "woerter": [
+        {
+          "de": "das Geschäftsjahr",
+          "en": "financial year",
+          "tr": "mali yıl",
+          "sq": "viti financiar",
+          "uk": "фінансовий рік",
+          "ar": "السنة المالية",
+          "fa": "سال مالی"
+        },
+        {
+          "de": "das Quartal",
+          "en": "quarter (three months)",
+          "tr": "çeyrek (üç aylık dönem)",
+          "sq": "tremujori",
+          "uk": "квартал",
+          "ar": "ربع السنة",
+          "fa": "فصل (دورهٔ سه‌ماهه)"
+        },
+        {
+          "de": "vorläufig",
+          "en": "provisional, preliminary",
+          "tr": "geçici, kesinleşmemiş",
+          "sq": "paraprak, i përkohshëm",
+          "uk": "попередній",
+          "ar": "مبدئي، مؤقت",
+          "fa": "موقت، مقدماتی"
+        },
+        {
+          "de": "ehrgeizig",
+          "en": "ambitious",
+          "tr": "iddialı, hırslı",
+          "sq": "ambicioz",
+          "uk": "амбітний",
+          "ar": "طموح",
+          "fa": "بلندپروازانه"
+        },
+        {
+          "de": "der Aktionär",
+          "en": "shareholder",
+          "tr": "hissedar",
+          "sq": "aksioneri",
+          "uk": "акціонер",
+          "ar": "المساهم",
+          "fa": "سهام‌دار"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum endete das Geschäftsjahr schon Ende September?",
+          "o": [
+            "Weil ein Geschäftsjahr nicht mit dem Kalenderjahr übereinstimmen muss",
+            "Weil Infineon im Herbst geschlossen ist",
+            "Weil die Zahlen noch nicht geprüft waren"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum waren die Zahlen noch vorläufig?",
+          "o": [
+            "Weil das Jahr noch nicht zu Ende war",
+            "Weil sie noch nicht geprüft waren",
+            "Weil der Vorstand sie nicht kannte"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welches Ziel setzte sich Infineon für das folgende Jahr?",
+          "o": [
+            "Eine Dividende von 20 Cent",
+            "Weniger Strom zu verbrauchen",
+            "Etwa 20 Milliarden Euro Umsatz"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Künstliche Intelligenz treibt das Chipgeschäft",
+      "absaetze": [
+        "Im November 2026 hat der Halbleiterhersteller Infineon die Zahlen für sein Geschäftsjahr 2026 vorgelegt, das bei dem Konzern bereits Ende September abgeschlossen wird. Der Umsatz belief sich auf 16,353 Milliarden Euro, was einem Zuwachs von 12 Prozent gegenüber dem Vorjahr entspricht. Das Segmentergebnis, eine unternehmenseigene *Kennzahl* für das operative Ergebnis, wurde mit 3,223 Milliarden Euro angegeben. Daraus ergibt sich eine *Marge* von 19,7 Prozent.",
+        "Noch besser fiel das Schlussquartal aus. Gegenüber dem Vorquartal kletterte der Umsatz von 4,172 auf 4,706 Milliarden Euro, und die Marge erreichte 23,8 Prozent. Infineon bezeichnete diesen Zeitraum deshalb als Rekordquartal. Zu beachten ist, dass sämtliche Angaben zum Zeitpunkt der Veröffentlichung noch vorläufig und nicht geprüft waren.",
+        "Für das neue Geschäftsjahr wurde ein ehrgeiziger *Ausblick* formuliert: Der Umsatz soll um mehr als 20 Prozent auf etwa 20 Milliarden Euro zulegen. Als wichtiger *Treiber* gilt die Stromversorgung von Rechenzentren, die für Anwendungen der künstlichen Intelligenz benötigt werden. Allein in diesem Bereich rechnet das Unternehmen mit annähernd vier Milliarden Euro Umsatz. Um die Nachfrage bedienen zu können, sollen 3,0 bis 3,5 Milliarden Euro in neue Fabriken und Maschinen investiert werden.",
+        "Auch die Anteilseigner sollen am Erfolg beteiligt werden. Der Vorstand kündigte an, der *Hauptversammlung* eine Erhöhung der Dividende von 0,35 auf 0,38 Euro je Aktie vorzuschlagen; die Entscheidung darüber liegt bei den Aktionären. Infineon beschäftigt rund 58.100 Menschen und fertigt Halbleiter, die unter anderem in Autos, Industrieanlagen und Rechenzentren eingesetzt werden."
+      ],
+      "woerter": [
+        {
+          "de": "die Kennzahl",
+          "en": "key figure, metric",
+          "tr": "gösterge, temel rakam",
+          "sq": "treguesi",
+          "uk": "показник",
+          "ar": "المؤشر (المالي)",
+          "fa": "شاخص"
+        },
+        {
+          "de": "die Marge",
+          "en": "margin",
+          "tr": "kâr marjı",
+          "sq": "marzhi",
+          "uk": "маржа",
+          "ar": "هامش الربح",
+          "fa": "حاشیهٔ سود"
+        },
+        {
+          "de": "der Ausblick",
+          "en": "outlook, forecast",
+          "tr": "görünüm, beklenti",
+          "sq": "perspektiva, parashikimi",
+          "uk": "прогноз, перспектива",
+          "ar": "التوقعات المستقبلية",
+          "fa": "چشم‌انداز"
+        },
+        {
+          "de": "der Treiber",
+          "en": "driver (of growth)",
+          "tr": "itici güç",
+          "sq": "shtytësi, forca lëvizëse",
+          "uk": "рушій, рушійна сила",
+          "ar": "المحرّك، الدافع",
+          "fa": "محرک، عامل پیش‌برنده"
+        },
+        {
+          "de": "die Hauptversammlung",
+          "en": "annual general meeting (of shareholders)",
+          "tr": "genel kurul",
+          "sq": "asambleja e përgjithshme e aksionerëve",
+          "uk": "загальні збори акціонерів",
+          "ar": "الجمعية العامة للمساهمين",
+          "fa": "مجمع عمومی سهام‌داران"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist das Segmentergebnis?",
+          "o": [
+            "Der Umsatz eines einzelnen Quartals",
+            "Eine unternehmenseigene Kennzahl für das operative Ergebnis",
+            "Die Summe aller Investitionen"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wofür sollen 3,0 bis 3,5 Milliarden Euro ausgegeben werden?",
+          "o": [
+            "Für die Dividende",
+            "Für die Prüfung der Zahlen",
+            "Für neue Fabriken und Maschinen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wer entscheidet über die Erhöhung der Dividende?",
+          "o": [
+            "Die Aktionäre",
+            "Der Vorstand allein",
+            "Die Beschäftigten"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Zwischen Rekord und hohen Erwartungen",
+      "absaetze": [
+        "Wer wissen will, wo der Boom der künstlichen Intelligenz handfeste Spuren in deutschen Unternehmenszahlen hinterlässt, wird bei Infineon fündig. Der Halbleiterkonzern meldete im November 2026 für sein Ende September abgeschlossenes Geschäftsjahr einen Umsatz von 16,353 Milliarden Euro, zwölf Prozent mehr als im Vorjahr. Das Segmentergebnis habe 3,223 Milliarden Euro betragen, teilte das Unternehmen mit, was einer Marge von 19,7 Prozent entspreche. Allerdings standen die Angaben unter *Vorbehalt*: Sie seien vorläufig und noch nicht geprüft.",
+        "Bemerkenswerter als die Jahreswerte war die Dynamik zum Schluss. Im letzten Quartal stieg der Umsatz gegenüber dem Vorquartal von 4,172 auf 4,706 Milliarden Euro, das Segmentergebnis von 797 Millionen auf 1,119 Milliarden; die Marge lag bei 23,8 Prozent. Infineon sprach von einem Rekordquartal, und Konzernchef Jochen Hanebeck ließ erkennen, dass er auch künftig mit einer deutlichen Steigerung rechne.",
+        "Entsprechend selbstbewusst fiel die *Prognose* aus. Der Umsatz solle im neuen Geschäftsjahr um mehr als 20 Prozent auf etwa 20 Milliarden Euro wachsen. *Maßgeblich* dazu beitragen soll die Stromversorgung von Rechenzentren, in denen Anwendungen der künstlichen Intelligenz laufen; allein hier erwarte man annähernd vier Milliarden Euro. Dahinter steht ein technischer Zusammenhang: Solche Rechenzentren verbrauchen enorme Mengen Strom, und Leistungshalbleiter, wie Infineon sie fertigt, sorgen dafür, dass er möglichst verlustarm umgewandelt und verteilt wird. Für neue Fabriken und Maschinen plant der Konzern Ausgaben von 3,0 bis 3,5 Milliarden Euro.",
+        "Wie ehrgeizig das Ziel ist, zeigt die *Bezugsgröße*: Gemessen am Jahresumsatz von 16,353 Milliarden Euro müssten binnen zwölf Monaten gut dreieinhalb Milliarden hinzukommen – mehr als das Doppelte des jüngsten Zuwachses. Der Vorstand will zudem der Hauptversammlung empfehlen, die Dividende von 0,35 auf 0,38 Euro je Aktie *anzuheben*; darüber entscheiden die Aktionäre im Februar 2027. Das Unternehmen, 1999 aus der Halbleitersparte von Siemens hervorgegangen, beschäftigt rund 58.100 Menschen und produziert Halbleiter für Autos, Industrie und Rechenzentren."
+      ],
+      "woerter": [
+        {
+          "de": "der Vorbehalt",
+          "en": "reservation, proviso",
+          "tr": "çekince, ihtiyat kaydı",
+          "sq": "rezerva",
+          "uk": "застереження",
+          "ar": "التحفّظ",
+          "fa": "قید احتیاط، شرط"
+        },
+        {
+          "de": "die Prognose",
+          "en": "forecast",
+          "tr": "tahmin, öngörü",
+          "sq": "parashikimi",
+          "uk": "прогноз",
+          "ar": "التنبّؤ، التوقّع",
+          "fa": "پیش‌بینی"
+        },
+        {
+          "de": "maßgeblich",
+          "en": "significantly, decisively",
+          "tr": "belirleyici ölçüde",
+          "sq": "në mënyrë vendimtare",
+          "uk": "вирішальною мірою, суттєво",
+          "ar": "بشكل حاسم",
+          "fa": "به‌طور تعیین‌کننده"
+        },
+        {
+          "de": "die Bezugsgröße",
+          "en": "reference value, baseline",
+          "tr": "referans değer",
+          "sq": "vlera e referimit",
+          "uk": "базова величина",
+          "ar": "القيمة المرجعية",
+          "fa": "مقدار مبنا"
+        },
+        {
+          "de": "anheben",
+          "en": "to raise, to increase",
+          "tr": "yükseltmek, artırmak",
+          "sq": "rrit, ngre",
+          "uk": "підвищувати",
+          "ar": "يرفع، يزيد",
+          "fa": "بالا بردن، افزایش دادن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Unter welchem Vorbehalt standen die gemeldeten Zahlen?",
+          "o": [
+            "Sie waren vorläufig und noch nicht geprüft.",
+            "Sie galten nur für das letzte Quartal.",
+            "Sie waren vom Konzernchef nicht bestätigt."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche Investitionen waren vorgesehen?",
+          "o": [
+            "Nur Ausgaben für Dividenden",
+            "Keine neuen Maschinen",
+            "3,0 bis 3,5 Milliarden Euro für Fabriken und Maschinen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Woran misst der letzte Absatz das Umsatzziel?",
+          "o": [
+            "An der Zahl der Beschäftigten",
+            "Am Umsatz des abgeschlossenen Geschäftsjahres",
+            "An der Höhe der Dividende"
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

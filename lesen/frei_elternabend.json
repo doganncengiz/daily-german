@@ -1,0 +1,432 @@
+{
+  "id": "elternabend",
+  "kurz": "Elternabend",
+  "untertitel": "Lejla bringt zwei Fragen mit in die Schule",
+  "bereich": "Familie und Lernen",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Lejla geht in die Schule",
+      "absaetze": [
+        "Lejla wohnt in Hamburg. Ihr Sohn Emir geht in die Grundschule. In seiner Tasche liegt eine *Einladung*. Am Donnerstag ist Elternabend. Lejla schreibt zwei Fragen auf einen *Zettel*. Sie möchte mehr über die Hausaufgaben wissen. Auch Emir ist in letzter Zeit oft still.",
+        "Am Abend sitzt Lejla im *Klassenraum*. Die Lehrerin begrüßt die Eltern. Sie erklärt die Hausaufgaben und spricht über einen Ausflug. Lejla fragt nach der Zeit für das Lesen. Die Antwort hilft ihr.",
+        "Über Emir möchte sie nicht vor allen sprechen. Nach dem Elternabend fragt sie die Lehrerin nach einem *Gespräch*. Sie bekommt einen Termin. Zu Hause erzählt Lejla ihrem Sohn von dem geplanten *Ausflug*."
+      ],
+      "woerter": [
+        {
+          "de": "die Einladung",
+          "en": "invitation",
+          "tr": "davet",
+          "sq": "ftesa",
+          "uk": "запрошення",
+          "ar": "الدعوة",
+          "fa": "دعوت‌نامه"
+        },
+        {
+          "de": "der Zettel",
+          "en": "slip of paper",
+          "tr": "not kağıdı",
+          "sq": "copëza e letrës",
+          "uk": "записка",
+          "ar": "الورقة الصغيرة",
+          "fa": "یادداشت"
+        },
+        {
+          "de": "der Klassenraum",
+          "en": "classroom",
+          "tr": "sınıf odası",
+          "sq": "klasa",
+          "uk": "класна кімната",
+          "ar": "غرفة الصف",
+          "fa": "کلاس درس"
+        },
+        {
+          "de": "das Gespräch",
+          "en": "conversation",
+          "tr": "görüşme",
+          "sq": "biseda",
+          "uk": "розмова",
+          "ar": "المحادثة",
+          "fa": "گفت‌وگو"
+        },
+        {
+          "de": "der Ausflug",
+          "en": "outing",
+          "tr": "gezi",
+          "sq": "ekskursioni",
+          "uk": "екскурсія",
+          "ar": "الرحلة",
+          "fa": "گردش گروهی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie heißt Lejlas Sohn?",
+          "o": [
+            "Deniz",
+            "Emir",
+            "Milan"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was fragt Lejla vor allen Eltern?",
+          "o": [
+            "Nach der Zeit für das Lesen",
+            "Nach Emirs stillen Tagen",
+            "Nach einem neuen Schulplatz"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was bekommt sie nach dem Elternabend?",
+          "o": [
+            "Eine neue Schultasche",
+            "Ein Zeugnis",
+            "Einen Termin für ein Gespräch"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Zwei Fragen, zwei Gespräche",
+      "absaetze": [
+        "Lejlas Sohn Emir besucht eine Grundschule in Hamburg. Eines Tages brachte er eine Einladung zum *Elternabend* mit. Lejla freute sich darauf, die Lehrerin besser kennenzulernen. Sie wollte wissen, wie lange Emir zu Hause lesen sollte. Außerdem war ihr Sohn in letzter Zeit sehr *still*. Auch darüber wollte sie sprechen.",
+        "Am Donnerstag saß Lejla mit den anderen Eltern im Klassenraum. Die Lehrerin erklärte zuerst den Ablauf des Schulalltags. Dann sprach sie über die *Hausaufgaben* und einen Ausflug. Lejla fragte nach dem Lesen. Die Lehrerin gab ein Beispiel für eine kurze Übung zu Hause. Lejla machte sich eine *Notiz*.",
+        "Die persönliche Frage zu Emir stellte sie nicht vor der ganzen Gruppe. Nach dem Abend bat sie die Lehrerin um einen eigenen Termin. Die Frau hatte am folgenden Dienstag Zeit. Lejla trug den Termin ein. Zu Hause konnte sie Emir von dem Ausflug *erzählen* und ihm zeigen, was sie notiert hatte."
+      ],
+      "woerter": [
+        {
+          "de": "der Elternabend",
+          "en": "parents' evening",
+          "tr": "veli toplantısı",
+          "sq": "mbledhja e prindërve",
+          "uk": "батьківські збори",
+          "ar": "اجتماع أولياء الأمور",
+          "fa": "جلسه اولیا"
+        },
+        {
+          "de": "still",
+          "en": "quiet",
+          "tr": "sessiz",
+          "sq": "i heshtur",
+          "uk": "мовчазний",
+          "ar": "صامت",
+          "fa": "ساکت"
+        },
+        {
+          "de": "die Hausaufgabe",
+          "en": "homework task",
+          "tr": "ev ödevi",
+          "sq": "detyra e shtëpisë",
+          "uk": "домашнє завдання",
+          "ar": "الواجب المنزلي",
+          "fa": "تکلیف خانه"
+        },
+        {
+          "de": "die Notiz",
+          "en": "note",
+          "tr": "not",
+          "sq": "shënimi",
+          "uk": "нотатка",
+          "ar": "الملاحظة المكتوبة",
+          "fa": "یادداشت"
+        },
+        {
+          "de": "erzählen",
+          "en": "to tell",
+          "tr": "anlatmak",
+          "sq": "tregoj",
+          "uk": "розповідати",
+          "ar": "يروي",
+          "fa": "تعریف کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welche allgemeine Frage hatte Lejla?",
+          "o": [
+            "Wie lange Emir zu Hause lesen sollte",
+            "Wann die Schule gebaut wurde",
+            "Wo man ein neues Fahrrad kauft"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wann fand sie Zeit für die persönliche Frage?",
+          "o": [
+            "Während des Ausflugs",
+            "Nach dem Elternabend",
+            "Am Eingang des Supermarktes"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Für wann vereinbarte sie einen Termin?",
+          "o": [
+            "Für denselben Donnerstagmorgen",
+            "Für Sonntagabend",
+            "Für den folgenden Dienstag"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Was gehört in die große Runde?",
+      "absaetze": [
+        "Als Emir die Einladung aus seiner Schultasche zog, trug Lejla den Termin sofort in ihren Kalender ein. Ihr Sohn besuchte eine Grundschule in Hamburg, und sie kannte bislang nur wenige andere Eltern. Für den Elternabend hatte sie zwei *Anliegen*: Sie wollte die Erwartungen beim Lesen zu Hause verstehen und erfahren, weshalb Emir in letzter Zeit so schweigsam wirkte.",
+        "Am Donnerstag begrüßte die Klassenlehrerin die Eltern und erklärte die *Tagesordnung*. Zuerst ging es um den Unterricht und die Hausaufgaben, später um einen Ausflug. Auch die Elternvertretung stellte sich vor. Sie sammelt Fragen, die die Klasse betreffen, und hält Kontakt zur Lehrkraft. Lejla notierte die Kontaktmöglichkeit.",
+        "Als es um das Lesen ging, bat sie um ein konkretes Beispiel. Die Lehrerin beschrieb eine kurze gemeinsame Leseübung. Mehrere Eltern stellten ähnliche Fragen, und Lejla merkte, dass ihre Unsicherheit *verständlich* war. Die Antwort schrieb sie neben ihre erste Frage.",
+        "Über Emirs Verhalten wollte sie nicht *öffentlich* sprechen. Sie wartete bis zum Ende und vereinbarte ein Einzelgespräch für Dienstag. Dort würde sie ihre Beobachtungen schildern und nach dem Verhalten in der Schule fragen können. Auf dem Heimweg hatte Lejla zwar noch keine Erklärung für Emirs Schweigen, aber einen Termin, an dem sie das Thema *ansprechen* konnte."
+      ],
+      "woerter": [
+        {
+          "de": "das Anliegen",
+          "en": "concern, matter to discuss",
+          "tr": "konu, talep",
+          "sq": "çështja që dëshiron të ngrejë",
+          "uk": "питання, з яким звертаються",
+          "ar": "المسألة المراد طرحها",
+          "fa": "موضوع مورد نظر"
+        },
+        {
+          "de": "die Tagesordnung",
+          "en": "agenda",
+          "tr": "gündem",
+          "sq": "rendi i ditës",
+          "uk": "порядок денний",
+          "ar": "جدول الأعمال",
+          "fa": "دستور جلسه"
+        },
+        {
+          "de": "verständlich",
+          "en": "understandable",
+          "tr": "anlaşılır",
+          "sq": "i kuptueshëm",
+          "uk": "зрозумілий",
+          "ar": "مفهوم",
+          "fa": "قابل فهم"
+        },
+        {
+          "de": "öffentlich",
+          "en": "in front of everyone",
+          "tr": "herkesin önünde",
+          "sq": "publikisht",
+          "uk": "публічно",
+          "ar": "علانية",
+          "fa": "علنی"
+        },
+        {
+          "de": "ansprechen",
+          "en": "to bring up",
+          "tr": "dile getirmek",
+          "sq": "ngre një çështje",
+          "uk": "порушувати питання",
+          "ar": "يطرح موضوعًا",
+          "fa": "مطرح کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welche zwei Anliegen hatte Lejla?",
+          "o": [
+            "Schulessen und neue Möbel",
+            "Lesen zu Hause und Emirs Verhalten",
+            "Ferien und Busfahrkarten"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welche Aufgabe wird der Elternvertretung zugeschrieben?",
+          "o": [
+            "Die Zeugnisse schreiben",
+            "Die Hausaufgaben aller Kinder korrigieren",
+            "Fragen der Klasse sammeln und Kontakt halten"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum wartet Lejla mit ihrer zweiten Frage?",
+          "o": [
+            "Sie möchte nicht öffentlich über Emir sprechen.",
+            "Sie hat die Frage vergessen.",
+            "Emir ist bereits im Raum."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Eine Frage für alle, eine für später",
+      "absaetze": [
+        "Lejla hatte die Einladung zum Elternabend zweimal gelesen. In der Hamburger Grundschule ihres Sohnes Emir sollte über Unterricht, Hausaufgaben und einen Ausflug gesprochen werden. Sie wollte vorbereitet sein und notierte zwei Fragen. Die erste betraf das Lesen zu Hause; die zweite war persönlicher. Emir wirkte seit einigen Tagen ungewöhnlich zurückgezogen, ohne dass sie den Grund kannte.",
+        "Im Klassenraum erläuterte die Lehrerin zunächst die vorgesehenen Themen. Die Elternvertretung stellte sich als *Ansprechpartner* für Anliegen der Elternschaft vor. Allgemeine Fragen könnten gesammelt und gemeinsam mit der Lehrkraft besprochen werden. Lejla schrieb sich die Kontaktmöglichkeit auf, bevor das Gespräch zu den Hausaufgaben wechselte.",
+        "Sie fragte, wie eine sinnvolle Leseübung aussehen könne, wenn Emir am Nachmittag schon müde sei. Die Lehrerin beschrieb eine kurze gemeinsame Übung und betonte, dass die Rückmeldungen der Eltern hilfreich seien. Dadurch wurde aus einer allgemeinen Erklärung ein *anschauliches* Beispiel. Andere Eltern berichteten von ähnlichen Situationen. Lejla konnte nun besser *einschätzen*, was zu Hause erwartet wurde, und hielt die Antwort in ihren Notizen fest.",
+        "Bei ihrer zweiten Frage war sie vorsichtiger. Emirs Verhalten sollte nicht vor der gesamten Elternschaft erörtert werden. Nach dem offiziellen Ende vereinbarte sie deshalb einen Termin für ein *Einzelgespräch*. Bis Dienstag wollte sie konkrete Beobachtungen notieren, statt lediglich zu sagen, mit Emir stimme etwas nicht. Auf dem Heimweg ordnete sie ihre Zettel. Die allgemeinen Informationen würde sie ihrem Sohn gleich erzählen; ihre Sorge wollte sie zunächst *vertraulich* mit der Lehrerin besprechen."
+      ],
+      "woerter": [
+        {
+          "de": "der Ansprechpartner",
+          "en": "contact person",
+          "tr": "irtibat kişisi",
+          "sq": "personi i kontaktit",
+          "uk": "контактна особа",
+          "ar": "جهة التواصل",
+          "fa": "شخص رابط"
+        },
+        {
+          "de": "anschaulich",
+          "en": "clear and concrete",
+          "tr": "somut, açıklayıcı",
+          "sq": "konkret e i qartë",
+          "uk": "наочний",
+          "ar": "واضح وملموس",
+          "fa": "روشن و ملموس"
+        },
+        {
+          "de": "einschätzen",
+          "en": "to assess",
+          "tr": "değerlendirmek",
+          "sq": "vlerësoj",
+          "uk": "оцінювати",
+          "ar": "يقيّم",
+          "fa": "ارزیابی کردن"
+        },
+        {
+          "de": "das Einzelgespräch",
+          "en": "individual meeting",
+          "tr": "bireysel görüşme",
+          "sq": "biseda individuale",
+          "uk": "індивідуальна розмова",
+          "ar": "المقابلة الفردية",
+          "fa": "گفت‌وگوی فردی"
+        },
+        {
+          "de": "vertraulich",
+          "en": "confidentially",
+          "tr": "gizli olarak",
+          "sq": "në mirëbesim",
+          "uk": "конфіденційно",
+          "ar": "بسرية",
+          "fa": "محرمانه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was machte die Erklärung zum Lesen für Lejla hilfreich?",
+          "o": [
+            "Eine Liste aller Noten",
+            "Ein neues Lehrbuch als Geschenk",
+            "Ein konkretes Beispiel"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was wollte sie bis Dienstag notieren?",
+          "o": [
+            "Konkrete Beobachtungen zu Emir",
+            "Die Adressen sämtlicher Eltern",
+            "Die Preise für den Ausflug"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie sollte ihre Sorge zunächst besprochen werden?",
+          "o": [
+            "Vor der gesamten Elternschaft",
+            "Vertraulich mit der Lehrerin",
+            "Mit allen Kindern der Klasse"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Nicht jede Sorge gehört auf die Tagesordnung",
+      "absaetze": [
+        "Lejla hätte den Elternabend beinahe ausschließlich als Gelegenheit betrachtet, endlich nach Emir zu fragen. Ihr Sohn, der eine Hamburger Grundschule besuchte, war seit einigen Tagen auffallend schweigsam. Gleichzeitig wusste sie nicht genau, welche Unterstützung beim Lesen zu Hause erwartet wurde. Sie schrieb beide Fragen auf denselben Zettel, obwohl ihr bereits beim Formulieren auffiel, dass sie unterschiedliche Gespräche erforderten.",
+        "Im Klassenraum stellte die Lehrerin den Ablauf vor. Unterricht, Hausaufgaben und ein geplanter Ausflug bildeten die *Schwerpunkte*. Die Elternvertretung erläuterte, sie könne gemeinsame Anliegen sammeln und den Austausch mit der Lehrkraft unterstützen. Lejla notierte die Kontaktmöglichkeit. Ihr wurde klar, dass die Runde vor allem Fragen behandeln sollte, die mehrere Familien beschäftigten. Für eine ausführliche Besprechung von Emirs persönlicher Situation würde sie einen eigenen Rahmen brauchen.",
+        "Zunächst fragte sie nach dem Lesen. Ob eine kurze gemeinsame Übung genüge, wenn Emir nachmittags müde sei, wollte sie wissen. Die Lehrerin beschrieb ein Beispiel und bat die Eltern, Schwierigkeiten zurückzumelden. Andere griffen die Frage auf; offenbar hatte Lejla ein Thema angesprochen, das auch sie beschäftigte. Ihre anfängliche *Zurückhaltung* ließ nach. Neben die erste Frage schrieb sie sich einige konkrete Hinweise, die sie zu Hause ausprobieren wollte.",
+        "Die zweite Frage strich sie nicht, sondern *vertagte* sie. Nach dem offiziellen Ende bat sie um ein vertrauliches Gespräch. Die Lehrerin bot ihr einen Termin am Dienstag an. Bis dahin wolle Lejla Situationen festhalten, in denen ihr das veränderte Verhalten aufgefallen sei. So könnten beide Beobachtungen aus Schule und Elternhaus *gegenüberstellen*, ohne vorschnell eine Erklärung festzulegen. Auf dem Heimweg faltete sie die Einladung zusammen und steckte sie zu ihren Notizen. Zu Hause erzählte sie Emir vom Ausflug. Ihren Gesprächstermin vermerkte sie im Kalender, damit er zwischen Arbeit und Familienalltag nicht *unterging*."
+      ],
+      "woerter": [
+        {
+          "de": "der Schwerpunkt",
+          "en": "main focus",
+          "tr": "ağırlık noktası",
+          "sq": "pika kryesore",
+          "uk": "головний акцент",
+          "ar": "محور أساسي",
+          "fa": "محور اصلی"
+        },
+        {
+          "de": "die Zurückhaltung",
+          "en": "reserve, hesitation",
+          "tr": "çekingenlik",
+          "sq": "ngurrimi",
+          "uk": "стриманість",
+          "ar": "التحفّظ",
+          "fa": "خویشتن‌داری"
+        },
+        {
+          "de": "vertagen",
+          "en": "to postpone",
+          "tr": "ertelemek",
+          "sq": "shtyj për më vonë",
+          "uk": "відкладати",
+          "ar": "يؤجّل",
+          "fa": "به تعویق انداختن"
+        },
+        {
+          "de": "gegenüberstellen",
+          "en": "to compare side by side",
+          "tr": "karşılaştırmak",
+          "sq": "vë përballë për krahasim",
+          "uk": "зіставляти",
+          "ar": "يقارن",
+          "fa": "مقایسه کردن"
+        },
+        {
+          "de": "untergehen (ging … unter)",
+          "en": "to get overlooked",
+          "tr": "gözden kaçmak",
+          "sq": "kaloj pa u vënë re",
+          "uk": "загубитися серед справ",
+          "ar": "يضيع وسط الانشغال",
+          "fa": "در میان کارها فراموش شدن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was bemerkte Lejla schon beim Formulieren?",
+          "o": [
+            "Ihre beiden Fragen brauchten unterschiedliche Gesprächsrahmen.",
+            "Die Einladung enthielt ein falsches Datum.",
+            "Emir wollte die Schule wechseln."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was geschah, als sie nach dem Lesen fragte?",
+          "o": [
+            "Die Lehrerin beendete den Abend.",
+            "Die Elternvertretung verließ den Raum.",
+            "Andere Eltern griffen das Thema auf."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wozu wollte Lejla Beobachtungen festhalten?",
+          "o": [
+            "Zur Veröffentlichung im Klassenchat",
+            "Zum Vergleich mit Beobachtungen aus der Schule",
+            "Zur sofortigen Bewertung aller Kinder"
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

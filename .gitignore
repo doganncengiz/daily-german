@@ -20,3 +20,8 @@ voice-samples/
 
 # Some ONNX Runtime builds leave this harmless telemetry-session marker.
 :memory:.ses
+
+# Local secrets (Azure speech key). Never commit.
+.env
+# Voice samples for choosing the reader voice
+stimmproben/

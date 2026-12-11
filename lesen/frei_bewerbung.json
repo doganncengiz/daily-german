@@ -1,0 +1,431 @@
+{
+  "id": "bewerbung",
+  "kurz": "Bewerbung",
+  "untertitel": "Olena bewirbt sich als Buchhalterin",
+  "bereich": "Arbeit und Geld",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Olena schreibt eine Bewerbung",
+      "absaetze": [
+        "Olena wohnt in Nürnberg. Sie ist Buchhalterin und sucht Arbeit. Im Internet findet sie eine *Stelle* in einem Büro. Die Firma möchte eine Bewerbung per E-Mail.",
+        "Olena braucht drei Dinge. Zuerst schreibt sie einen kurzen Brief an die Firma. Sie schreibt: Das kann ich gut. Ich möchte bei Ihnen arbeiten. Dann macht sie ihren *Lebenslauf*. Das ist eine Liste. Dort stehen ihre Schule und ihre Arbeit bis heute. Am Ende braucht sie ihre *Zeugnisse*.",
+        "Eine Freundin liest alles und findet zwei *Fehler*. Olena macht sie weg. Dann *schickt* sie die E-Mail mit den drei Papieren. Nach einer Woche kommt eine Antwort. Die Firma lädt Olena zu einem Gespräch ein. Olena freut sich sehr."
+      ],
+      "woerter": [
+        {
+          "de": "die Stelle",
+          "en": "job, position",
+          "tr": "iş, pozisyon",
+          "sq": "vendi i punës",
+          "uk": "вакансія, посада",
+          "ar": "الوظيفة",
+          "fa": "شغل، موقعیت شغلی"
+        },
+        {
+          "de": "der Lebenslauf",
+          "en": "CV, résumé",
+          "tr": "özgeçmiş",
+          "sq": "CV-ja, jetëshkrimi",
+          "uk": "резюме",
+          "ar": "السيرة الذاتية",
+          "fa": "رزومه"
+        },
+        {
+          "de": "das Zeugnis",
+          "en": "certificate, reference",
+          "tr": "diploma, belge",
+          "sq": "dëftesa, certifikata",
+          "uk": "свідоцтво, атестат",
+          "ar": "الشهادة",
+          "fa": "مدرک، گواهی‌نامه"
+        },
+        {
+          "de": "der Fehler",
+          "en": "mistake",
+          "tr": "hata",
+          "sq": "gabimi",
+          "uk": "помилка",
+          "ar": "الخطأ",
+          "fa": "اشتباه"
+        },
+        {
+          "de": "schicken",
+          "en": "to send",
+          "tr": "göndermek",
+          "sq": "dërgoj",
+          "uk": "надсилати",
+          "ar": "يرسل",
+          "fa": "فرستادن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist Olena von Beruf?",
+          "o": [
+            "Lehrerin",
+            "Buchhalterin",
+            "Ärztin"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was steht im Lebenslauf?",
+          "o": [
+            "Ihre Schule und ihre Arbeit bis heute",
+            "Die Adresse der Firma",
+            "Der Preis für die Bewerbung"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was passiert nach einer Woche?",
+          "o": [
+            "Olena schreibt einen neuen Brief.",
+            "Die Freundin findet zwei Fehler.",
+            "Die Firma lädt Olena zu einem Gespräch ein."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Drei Teile in einer E-Mail",
+      "absaetze": [
+        "Olena kommt aus der Ukraine und wohnt seit einem Jahr in Nürnberg. Sie ist Buchhalterin und suchte lange Arbeit. Letzte Woche fand sie im Internet eine *Stellenanzeige* von einer Firma. Dort stand, dass die Firma eine Bewerbung per E-Mail möchte.",
+        "Zu einer Bewerbung gehören meistens drei Teile. Im *Anschreiben* erklärte Olena, warum sie die Stelle möchte und was sie gut kann. Es war nur eine Seite lang. Im Lebenslauf standen ihre Schule, ihr Studium und ihre *Erfahrung* im Beruf. Das Neueste stand oben. Dazu kamen ihre Zeugnisse. Weil sie auf Ukrainisch waren, ließ Olena sie *übersetzen*.",
+        "Eine Freundin las alles und fand zwei Fehler. Olena korrigierte sie. Dann machte sie aus allen Papieren eine PDF-Datei und schickte sie als *Anhang* mit einer kurzen E-Mail. Am nächsten Tag schrieb die Firma, dass die Bewerbung angekommen war. Eine Woche später bekam Olena eine Einladung zum Gespräch."
+      ],
+      "woerter": [
+        {
+          "de": "die Stellenanzeige",
+          "en": "job advertisement",
+          "tr": "iş ilanı",
+          "sq": "shpallja e punës",
+          "uk": "оголошення про вакансію",
+          "ar": "إعلان الوظيفة",
+          "fa": "آگهی استخدام"
+        },
+        {
+          "de": "das Anschreiben",
+          "en": "cover letter",
+          "tr": "ön yazı",
+          "sq": "letra motivuese",
+          "uk": "супровідний лист",
+          "ar": "خطاب التقديم",
+          "fa": "نامهٔ درخواست کار"
+        },
+        {
+          "de": "die Erfahrung",
+          "en": "experience",
+          "tr": "deneyim",
+          "sq": "përvoja",
+          "uk": "досвід",
+          "ar": "الخبرة",
+          "fa": "تجربه"
+        },
+        {
+          "de": "übersetzen",
+          "en": "to translate",
+          "tr": "çevirmek",
+          "sq": "përkthej",
+          "uk": "перекладати",
+          "ar": "يترجم",
+          "fa": "ترجمه کردن"
+        },
+        {
+          "de": "der Anhang",
+          "en": "attachment",
+          "tr": "e-posta eki",
+          "sq": "bashkëngjitja",
+          "uk": "вкладення",
+          "ar": "المرفق",
+          "fa": "پیوست"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie möchte die Firma die Bewerbung bekommen?",
+          "o": [
+            "Per E-Mail",
+            "Per Post",
+            "Am Telefon"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum ließ Olena ihre Zeugnisse übersetzen?",
+          "o": [
+            "Sie waren zu lang.",
+            "Die Freundin fand Fehler darin.",
+            "Sie waren auf Ukrainisch."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was schrieb die Firma am nächsten Tag?",
+          "o": [
+            "Dass die Stelle schon weg war",
+            "Dass die Bewerbung angekommen war",
+            "Dass ein Zeugnis fehlte"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Was in die Bewerbung gehört",
+      "absaetze": [
+        "Olena, die in der Ukraine als Buchhalterin gearbeitet hatte, lebte seit einem Jahr in Nürnberg. Als sie im Internet die Anzeige einer mittelgroßen Firma entdeckte, las sie zuerst genau, welche *Anforderungen* dort genannt wurden: Erfahrung in der Buchhaltung, gute Deutschkenntnisse und sicherer Umgang mit Zahlen. In der Anzeige stand auch, wie man sich bewerben sollte, nämlich per E-Mail mit einer einzigen PDF-Datei. Andere Firmen benutzen dafür ein Formular auf ihrer Internetseite.",
+        "Das Anschreiben richtete Olena an die *Ansprechpartnerin*, deren Name in der Anzeige stand. Auf einer Seite erklärte sie, warum sie sich für diese Stelle interessierte und welche Aufgaben sie schon kannte. Den Lebenslauf schrieb sie *tabellarisch*, also als Liste mit Daten, wobei die letzte Stelle ganz oben stand. Das Jahr, in dem sie umgezogen war und Deutsch gelernt hatte, ließ sie nicht weg, damit keine *Lücke* entstand. Ein Foto verlangte die Firma nicht.",
+        "Zu den *Unterlagen* gehörten außerdem ihr Diplom und zwei Arbeitszeugnisse, die sie hatte übersetzen lassen. Nachdem eine Freundin alles gelesen und zwei Fehler gefunden hatte, schickte Olena die Bewerbung ab. Am nächsten Tag bestätigte die Firma den Eingang, und eine Woche später wurde Olena zu einem Gespräch eingeladen."
+      ],
+      "woerter": [
+        {
+          "de": "die Anforderung",
+          "en": "requirement",
+          "tr": "aranan nitelik, gereklilik",
+          "sq": "kërkesa",
+          "uk": "вимога",
+          "ar": "المتطلَّب",
+          "fa": "شرط لازم"
+        },
+        {
+          "de": "die Ansprechpartnerin",
+          "en": "contact person (female)",
+          "tr": "irtibat kişisi (kadın)",
+          "sq": "personi i kontaktit (femër)",
+          "uk": "контактна особа (жінка)",
+          "ar": "المسؤولة عن التواصل",
+          "fa": "شخص رابط (زن)"
+        },
+        {
+          "de": "tabellarisch",
+          "en": "in table form",
+          "tr": "tablo biçiminde",
+          "sq": "në formë tabele",
+          "uk": "у формі таблиці",
+          "ar": "على شكل جدول",
+          "fa": "به‌صورت جدولی"
+        },
+        {
+          "de": "die Lücke",
+          "en": "gap",
+          "tr": "boşluk",
+          "sq": "boshllëku",
+          "uk": "прогалина",
+          "ar": "الفجوة",
+          "fa": "خلأ، جای خالی"
+        },
+        {
+          "de": "die Unterlagen",
+          "en": "documents",
+          "tr": "belgeler, evraklar",
+          "sq": "dokumentet",
+          "uk": "документи",
+          "ar": "المستندات",
+          "fa": "مدارک"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie sollte man sich bei dieser Firma bewerben?",
+          "o": [
+            "Über ein Formular auf der Internetseite",
+            "Per E-Mail mit einer einzigen PDF-Datei",
+            "Mit einer Mappe per Post"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum nannte Olena im Lebenslauf auch das Jahr des Umzugs?",
+          "o": [
+            "Die Firma hatte danach gefragt.",
+            "Sie wollte den Lebenslauf länger machen.",
+            "Es sollte keine Lücke entstehen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "An wen richtete Olena das Anschreiben?",
+          "o": [
+            "An die Ansprechpartnerin aus der Anzeige",
+            "An ihre Freundin",
+            "An ihre frühere Chefin"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Eine Bewerbung für genau diese Stelle",
+      "absaetze": [
+        "Seit einem Jahr lebte Olena in Nürnberg, als sie auf die Anzeige eines mittelständischen Unternehmens stieß, das eine Buchhalterin suchte. Bevor sie zu schreiben begann, verglich sie die genannten Anforderungen mit ihrer eigenen Berufserfahrung. Verlangt wurde eine *aussagekräftige* Bewerbung mit Anschreiben, Lebenslauf und Zeugnissen, die als eine PDF-Datei per E-Mail eingereicht werden sollte. Wie Bewerbungen entgegengenommen werden, legt jedes Unternehmen selbst fest; häufig wird auch ein Online-Formular verwendet.",
+        "Im Anschreiben, das an die in der Anzeige genannte Ansprechpartnerin gerichtet war, wiederholte Olena nicht einfach ihren Lebenslauf. Stattdessen nannte sie zwei Aufgaben aus ihrer letzten Stelle, die genau zu den Anforderungen passten, und beschränkte sich auf eine Seite. Ihr beruflicher *Werdegang* wurde im Lebenslauf tabellarisch dargestellt, beginnend mit der jüngsten Station. Auch das Jahr des Umzugs und des Sprachkurses wurde aufgeführt, sodass keine unerklärte Lücke blieb.",
+        "Mehr Zeit kostete die Zusammenstellung der Zeugnisse. Olenas Diplom und ihre Arbeitszeugnisse waren auf Ukrainisch ausgestellt und mussten übersetzt werden. Ob eine einfache Übersetzung genügt oder eine *beglaubigte* erwartet wird, ist von Arbeitgeber zu Arbeitgeber verschieden; Olena erkundigte sich deshalb telefonisch und erfuhr, dass in ihrem Fall eine einfache Übersetzung ausreichte.",
+        "Nachdem eine Freundin die Texte *gegengelesen* und zwei Fehler entdeckt hatte, wurde die Bewerbung abgeschickt. Schon am folgenden Tag traf eine *Eingangsbestätigung* ein. Eine Woche später wurde Olena zu einem Vorstellungsgespräch eingeladen. Sie trug den Termin sofort in ihren Kalender ein."
+      ],
+      "woerter": [
+        {
+          "de": "aussagekräftig",
+          "en": "informative, meaningful",
+          "tr": "yeterli bilgi veren, açıklayıcı",
+          "sq": "domethënës, me informacion të plotë",
+          "uk": "змістовний, інформативний",
+          "ar": "وافٍ وذو دلالة",
+          "fa": "گویا، پرمحتوا"
+        },
+        {
+          "de": "der Werdegang",
+          "en": "career path",
+          "tr": "kariyer geçmişi",
+          "sq": "rrugëtimi profesional",
+          "uk": "професійний шлях",
+          "ar": "المسار المهني",
+          "fa": "سابقه و مسیر شغلی"
+        },
+        {
+          "de": "beglaubigt",
+          "en": "certified, officially attested",
+          "tr": "onaylı, tasdikli",
+          "sq": "i vërtetuar zyrtarisht",
+          "uk": "офіційно засвідчений",
+          "ar": "مصدَّق رسميًا",
+          "fa": "دارای تأیید رسمی"
+        },
+        {
+          "de": "gegenlesen",
+          "en": "to proofread",
+          "tr": "kontrol amacıyla okumak",
+          "sq": "lexoj për kontroll",
+          "uk": "вичитувати текст",
+          "ar": "يراجع النص",
+          "fa": "بازخوانی کردن"
+        },
+        {
+          "de": "die Eingangsbestätigung",
+          "en": "confirmation of receipt",
+          "tr": "alındı teyidi",
+          "sq": "konfirmimi i marrjes",
+          "uk": "підтвердження отримання",
+          "ar": "تأكيد الاستلام",
+          "fa": "تأییدیهٔ دریافت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was tat Olena, bevor sie zu schreiben begann?",
+          "o": [
+            "Sie verglich die Anforderungen mit ihrer Berufserfahrung.",
+            "Sie ließ ein neues Foto machen.",
+            "Sie rief ihre frühere Firma an."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was nannte sie im Anschreiben?",
+          "o": [
+            "Alle Stationen ihres Lebenslaufs",
+            "Zwei passende Aufgaben aus ihrer letzten Stelle",
+            "Die Namen ihrer Lehrer"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was erfuhr Olena am Telefon?",
+          "o": [
+            "Die Stelle war bereits besetzt.",
+            "Sie musste alle Zeugnisse im Original schicken.",
+            "Eine einfache Übersetzung reichte in ihrem Fall aus."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Der zweite Entwurf",
+      "absaetze": [
+        "Als Olena, seit einem Jahr in Nürnberg ansässig, auf die Ausschreibung eines mittelständischen Unternehmens stieß, das eine Buchhalterin mit *einschlägiger* Berufserfahrung suchte, widerstand sie der Versuchung, sofort eine ältere Bewerbung umzuschreiben. Eine Bekannte aus dem Sprachkurs hatte ihr geraten, jede Bewerbung so zu behandeln, als gäbe es nur diese eine Stelle. Also las Olena die Ausschreibung zweimal und notierte, was das Unternehmen erwartete und in welcher Form es die Unterlagen wünschte: Anschreiben, Lebenslauf und Zeugnisse, zusammengefasst in einer einzigen PDF-Datei. Andernorts, das wusste sie, wäre ein Online-Formular auszufüllen gewesen.",
+        "Das Anschreiben bereitete ihr die meiste Mühe. Der erste Entwurf bestand fast nur aus *Floskeln*, wie sie in jedem Musterbrief stehen; sie sei teamfähig und belastbar, hieß es dort. Im zweiten Entwurf beschrieb sie stattdessen, wie sie in ihrer letzten Stelle den Monatsabschluss vorbereitet hatte, und *schnitt* den Text damit auf die genannten Aufgaben zu. Mehr als eine Seite brauchte sie dafür nicht. Den Lebenslauf legte sie tabellarisch an, die jüngste Station zuerst, und achtete darauf, dass er *lückenlos* blieb: Auch das Jahr, in dem sie umgezogen war und Deutsch gelernt hatte, erhielt eine eigene Zeile.",
+        "Blieben die Zeugnisse. Diplom und Arbeitszeugnisse lagen nur auf Ukrainisch vor. Da sie nicht wusste, ob eine einfache Übersetzung genüge oder eine beglaubigte verlangt werde, rief sie im Unternehmen an. Man teilte ihr mit, eine einfache Übersetzung reiche zunächst aus; sollte es zu einer Einstellung kommen, könne sie weitere Nachweise *nachreichen*.",
+        "Eine Freundin las alles gegen und strich zwei Fehler an, die Olena selbst überlesen hatte. Am Abend schickte sie die Datei ab. Tags darauf wurde der Eingang bestätigt, eine Woche später folgte die Einladung zum Gespräch. Olena druckte die Ausschreibung aus und legte sie zu ihren Notizen."
+      ],
+      "woerter": [
+        {
+          "de": "einschlägig",
+          "en": "relevant to the field",
+          "tr": "alanla ilgili",
+          "sq": "përkatës, i fushës",
+          "uk": "профільний, відповідний",
+          "ar": "ذو صلة بالمجال",
+          "fa": "مرتبط با همان رشته"
+        },
+        {
+          "de": "die Floskel",
+          "en": "empty phrase, cliché",
+          "tr": "basmakalıp söz",
+          "sq": "fraza boshe",
+          "uk": "шаблонна фраза",
+          "ar": "عبارة جوفاء",
+          "fa": "عبارت کلیشه‌ای"
+        },
+        {
+          "de": "zuschneiden (schnitt … zu)",
+          "en": "to tailor to",
+          "tr": "-e göre uyarlamak",
+          "sq": "përshtat sipas",
+          "uk": "підлаштовувати під",
+          "ar": "يكيّف وفق",
+          "fa": "متناسب کردن با"
+        },
+        {
+          "de": "lückenlos",
+          "en": "without gaps, complete",
+          "tr": "boşluksuz, eksiksiz",
+          "sq": "pa boshllëqe, i plotë",
+          "uk": "без прогалин, повний",
+          "ar": "بلا ثغرات، كامل",
+          "fa": "بدون خلأ، کامل"
+        },
+        {
+          "de": "nachreichen",
+          "en": "to submit later",
+          "tr": "sonradan teslim etmek",
+          "sq": "dorëzoj më vonë",
+          "uk": "подати пізніше",
+          "ar": "يقدّم لاحقًا",
+          "fa": "بعداً ارائه دادن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was hatte die Bekannte aus dem Sprachkurs geraten?",
+          "o": [
+            "Möglichst viele Bewerbungen gleichzeitig zu verschicken",
+            "Eine ältere Bewerbung umzuschreiben",
+            "Jede Bewerbung so zu behandeln, als gäbe es nur diese eine Stelle"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wodurch unterschied sich der zweite Entwurf des Anschreibens vom ersten?",
+          "o": [
+            "Er beschrieb eine konkrete Aufgabe aus ihrer letzten Stelle.",
+            "Er war zwei Seiten länger.",
+            "Er enthielt mehr Musterformulierungen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was erfuhr Olena beim Anruf im Unternehmen?",
+          "o": [
+            "Beglaubigte Übersetzungen seien sofort nötig.",
+            "Eine einfache Übersetzung reiche zunächst aus.",
+            "Zeugnisse würden gar nicht gelesen."
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

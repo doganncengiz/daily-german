@@ -1,0 +1,432 @@
+{
+  "id": "girokonto",
+  "kurz": "Girokonto",
+  "untertitel": "Diego braucht eine IBAN für sein Gehalt",
+  "bereich": "Arbeit und Geld",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Diego braucht ein Konto",
+      "absaetze": [
+        "Diego ist neu in Freiburg. Er arbeitet als Koch in einem Restaurant. Seine Chefin sagt: „Ich brauche deine IBAN. Dann kann ich dein Gehalt überweisen.“ Aber Diego hat noch kein *Konto* in Deutschland.",
+        "Am Dienstag geht er zu einer Bank. Er nimmt seinen *Reisepass* mit. Er hat auch das Papier vom Bürgeramt mit seiner Adresse. Eine Mitarbeiterin sieht den Pass an. Diego unterschreibt den *Vertrag*.",
+        "Dann bekommt Diego ein Blatt. Darauf steht seine IBAN. Das ist die Nummer von seinem Konto. Sie beginnt mit DE. Die *Karte* kommt später mit der Post. Auch die *Geheimzahl* kommt in einem Brief. Am Abend gibt Diego seiner Chefin die IBAN."
+      ],
+      "woerter": [
+        {
+          "de": "das Konto",
+          "en": "bank account",
+          "tr": "(banka) hesabı",
+          "sq": "llogaria (bankare)",
+          "uk": "рахунок",
+          "ar": "الحساب (المصرفي)",
+          "fa": "حساب (بانکی)"
+        },
+        {
+          "de": "der Reisepass",
+          "en": "passport",
+          "tr": "pasaport",
+          "sq": "pasaporta",
+          "uk": "паспорт",
+          "ar": "جواز السفر",
+          "fa": "گذرنامه"
+        },
+        {
+          "de": "der Vertrag",
+          "en": "contract",
+          "tr": "sözleşme",
+          "sq": "kontrata",
+          "uk": "договір",
+          "ar": "العقد",
+          "fa": "قرارداد"
+        },
+        {
+          "de": "die Karte",
+          "en": "(bank) card",
+          "tr": "(banka) kartı",
+          "sq": "karta (bankare)",
+          "uk": "(банківська) картка",
+          "ar": "البطاقة (المصرفية)",
+          "fa": "کارت (بانکی)"
+        },
+        {
+          "de": "die Geheimzahl",
+          "en": "PIN",
+          "tr": "şifre (PIN)",
+          "sq": "kodi sekret (PIN)",
+          "uk": "ПІН-код",
+          "ar": "الرقم السري",
+          "fa": "رمز کارت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was braucht Diegos Chefin?",
+          "o": [
+            "Seinen Reisepass",
+            "Seine Adresse",
+            "Seine IBAN"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was nimmt Diego zur Bank mit?",
+          "o": [
+            "Seinen Reisepass und das Papier vom Bürgeramt",
+            "Sein erstes Gehalt",
+            "Einen Brief von seiner Chefin"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie bekommt Diego die Karte?",
+          "o": [
+            "Die Chefin gibt sie ihm.",
+            "Sie kommt mit der Post.",
+            "Er holt sie am Abend im Restaurant ab."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Ein Dienstag in der Bank",
+      "absaetze": [
+        "Diego wohnt seit drei Wochen in Freiburg und arbeitet als Koch in einem Restaurant. Seine Chefin wollte ihm das Gehalt überweisen, aber er hatte noch kein deutsches Konto. Auch sein *Vermieter* fragte nach einer Bankverbindung, weil die Miete jeden Monat vom Konto bezahlt werden soll.",
+        "Deshalb ging Diego am Dienstag zu einer Bank. Er brachte seinen Reisepass und seine Meldebescheinigung mit. Welche Papiere man genau braucht, ist nicht bei jeder Bank gleich. Die Mitarbeiterin prüfte den Pass, weil die Bank wissen muss, wer der neue *Kunde* ist. Dann *eröffnete* sie ein Girokonto für ihn. Das Konto kostet jeden Monat etwas. Die *Gebühren* sind bei jeder Bank anders.",
+        "Diego bekam sofort seine IBAN. Die Bankkarte und die Geheimzahl kamen einige Tage später in zwei Briefen. Mit der Karte kann er im Supermarkt bezahlen und am *Geldautomaten* Geld holen. Am Abend gab er seiner Chefin und dem Vermieter die IBAN."
+      ],
+      "woerter": [
+        {
+          "de": "der Vermieter",
+          "en": "landlord",
+          "tr": "ev sahibi",
+          "sq": "qiradhënësi",
+          "uk": "орендодавець",
+          "ar": "المؤجّر",
+          "fa": "صاحبخانه"
+        },
+        {
+          "de": "der Kunde",
+          "en": "customer",
+          "tr": "müşteri",
+          "sq": "klienti",
+          "uk": "клієнт",
+          "ar": "العميل",
+          "fa": "مشتری"
+        },
+        {
+          "de": "eröffnen",
+          "en": "to open (an account)",
+          "tr": "(hesap) açmak",
+          "sq": "hap (një llogari)",
+          "uk": "відкривати (рахунок)",
+          "ar": "يفتح (حسابًا)",
+          "fa": "باز کردن (حساب)"
+        },
+        {
+          "de": "die Gebühr",
+          "en": "fee",
+          "tr": "ücret, masraf",
+          "sq": "tarifa",
+          "uk": "плата, комісія",
+          "ar": "الرسوم",
+          "fa": "کارمزد"
+        },
+        {
+          "de": "der Geldautomat",
+          "en": "cash machine, ATM",
+          "tr": "bankamatik, ATM",
+          "sq": "bankomati",
+          "uk": "банкомат",
+          "ar": "الصرّاف الآلي",
+          "fa": "خودپرداز"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum fragte der Vermieter nach einer Bankverbindung?",
+          "o": [
+            "Die Miete soll jeden Monat vom Konto bezahlt werden.",
+            "Er wollte Diego Geld leihen.",
+            "Er arbeitet selbst bei der Bank."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum prüfte die Mitarbeiterin den Pass?",
+          "o": [
+            "Weil Diego ins Ausland reisen wollte",
+            "Weil die Bank wissen muss, wer der neue Kunde ist",
+            "Weil der Pass bald nicht mehr gültig war"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was kam einige Tage später mit der Post?",
+          "o": [
+            "Die IBAN",
+            "Der Arbeitsvertrag",
+            "Die Bankkarte und die Geheimzahl"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Online klappt es nicht, in der Filiale schon",
+      "absaetze": [
+        "Drei Wochen nachdem Diego nach Freiburg gezogen war, bat ihn seine Chefin um seine Bankverbindung. Das Restaurant, in dem er als Koch arbeitet, zahlt die Gehälter nur per Überweisung. Auch die Miete sollte bald von einem Konto *abgebucht* werden. Diego brauchte schnell ein Girokonto.",
+        "Zuerst versuchte er es online bei einer Bank, die er aus der Werbung kannte. Das Formular war schnell ausgefüllt, doch dann musste er seine *Identität* in einem Videoanruf nachweisen. Dabei stellte sich heraus, dass sein Reisepass für dieses Verfahren nicht akzeptiert wurde. Das ist je nach Bank und Land unterschiedlich.",
+        "Am Dienstag ging Diego deshalb in die *Filiale* einer anderen Bank. Er hatte seinen Reisepass, seine Meldebescheinigung und seinen Aufenthaltstitel dabei. Die Beraterin, die ihn empfing, verglich das Foto im Pass mit seinem Gesicht und kopierte die Dokumente. Außerdem fragte sie nach seiner Steuer-Identifikationsnummer, die er bei dieser Bank auch später *nachreichen* durfte. Nachdem er den Vertrag unterschrieben hatte, bekam er ein Blatt mit seiner IBAN.",
+        "Die Karte und die Geheimzahl wurden ihm in zwei getrennten Briefen geschickt. Für das Onlinebanking musste er eine App auf seinem Handy *einrichten*. Die IBAN gab er noch am selben Tag an seine Chefin und an den Vermieter weiter."
+      ],
+      "woerter": [
+        {
+          "de": "abbuchen",
+          "en": "to debit (from an account)",
+          "tr": "hesaptan çekmek",
+          "sq": "tërheq nga llogaria",
+          "uk": "списувати (з рахунку)",
+          "ar": "يخصم من الحساب",
+          "fa": "از حساب برداشت کردن"
+        },
+        {
+          "de": "die Identität",
+          "en": "identity",
+          "tr": "kimlik",
+          "sq": "identiteti",
+          "uk": "особа, ідентичність",
+          "ar": "الهوية",
+          "fa": "هویت"
+        },
+        {
+          "de": "die Filiale",
+          "en": "branch",
+          "tr": "şube",
+          "sq": "dega",
+          "uk": "відділення",
+          "ar": "الفرع",
+          "fa": "شعبه"
+        },
+        {
+          "de": "nachreichen",
+          "en": "to hand in later",
+          "tr": "sonradan teslim etmek",
+          "sq": "dorëzoj më vonë",
+          "uk": "подати пізніше",
+          "ar": "يقدّم لاحقًا",
+          "fa": "بعداً تحویل دادن"
+        },
+        {
+          "de": "einrichten",
+          "en": "to set up",
+          "tr": "kurmak, ayarlamak",
+          "sq": "konfiguroj",
+          "uk": "налаштовувати",
+          "ar": "يُعِدّ، يضبط",
+          "fa": "راه‌اندازی کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum klappte die Kontoeröffnung online nicht?",
+          "o": [
+            "Das Formular war zu lang.",
+            "Sein Reisepass wurde im Videoverfahren nicht akzeptiert.",
+            "Die Bank hatte keine App."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was durfte Diego bei dieser Bank später nachreichen?",
+          "o": [
+            "Seinen Reisepass",
+            "Seine Meldebescheinigung",
+            "Seine Steuer-Identifikationsnummer"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie kamen Karte und Geheimzahl zu Diego?",
+          "o": [
+            "In zwei getrennten Briefen",
+            "Zusammen mit der IBAN in der Filiale",
+            "Über die App auf dem Handy"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Ohne IBAN kein Gehalt",
+      "absaetze": [
+        "Als seine Chefin ihn nach der Bankverbindung fragte, wurde Diego klar, wie wenig sich in Deutschland ohne Girokonto regeln lässt. Der Koch war erst vor drei Wochen nach Freiburg gezogen; sein Gehalt sollte überwiesen, die Miete künftig per *Lastschrift* eingezogen werden. Beides setzt eine IBAN voraus.",
+        "Den ersten Versuch unternahm er bei einer Onlinebank. Der Antrag selbst war in wenigen Minuten gestellt, scheiterte aber an der Identitätsprüfung, zu der Banken gesetzlich verpflichtet sind: Im Videoverfahren wurde sein Reisepass nicht anerkannt. Welche Ausweisdokumente auf welchem Weg *zugelassen* sind, unterscheidet sich von Anbieter zu Anbieter.",
+        "Diego vereinbarte daraufhin einen Termin in der Filiale einer anderen Bank und legte dort Reisepass, Aufenthaltstitel und Meldebescheinigung vor. Die Beraterin glich die Angaben ab, fertigte Kopien an und erfasste seine Steuer-Identifikationsnummer. Anschließend wurden ihm die Kontomodelle vorgestellt, deren monatliche Kosten und Leistungen im Preisverzeichnis *aufgeschlüsselt* sind. Nebenbei erwähnte sie, dass Menschen, denen ein gewöhnliches Konto verweigert wird, ein sogenanntes Basiskonto beantragen können, auf das bei rechtmäßigem EU-Aufenthalt grundsätzlich ein gesetzlicher *Anspruch* besteht; gesetzliche Ablehnungsgründe bleiben möglich. In Diegos Fall war das nicht nötig; der Vertrag wurde noch am selben Vormittag unterschrieben.",
+        "Die IBAN erhielt er sofort. Die Debitkarte und die Geheimzahl wurden aus Sicherheitsgründen getrennt *versandt* und trafen in der folgenden Woche ein. Bis dahin hatte er das Onlinebanking über die App der Bank freigeschaltet. Seine Chefin und der Vermieter bekamen die neue Bankverbindung noch am Tag der Kontoeröffnung, und am Monatsende ging das erste Gehalt ein."
+      ],
+      "woerter": [
+        {
+          "de": "die Lastschrift",
+          "en": "direct debit",
+          "tr": "otomatik ödeme (doğrudan borçlandırma)",
+          "sq": "debitimi direkt",
+          "uk": "пряме дебетування",
+          "ar": "الخصم المباشر",
+          "fa": "برداشت مستقیم از حساب"
+        },
+        {
+          "de": "zulassen",
+          "en": "to permit, to accept",
+          "tr": "kabul etmek, izin vermek",
+          "sq": "lejoj, pranoj",
+          "uk": "допускати",
+          "ar": "يعتمد، يسمح بـ",
+          "fa": "مجاز دانستن"
+        },
+        {
+          "de": "aufschlüsseln",
+          "en": "to break down, to itemise",
+          "tr": "dökümünü vermek",
+          "sq": "zbërthej, detajoj",
+          "uk": "розписувати за пунктами",
+          "ar": "يفصّل",
+          "fa": "به تفکیک آوردن"
+        },
+        {
+          "de": "der Anspruch",
+          "en": "entitlement, legal right",
+          "tr": "hak, talep hakkı",
+          "sq": "e drejta (ligjore)",
+          "uk": "право (на щось)",
+          "ar": "الحق، الاستحقاق",
+          "fa": "حق (قانونی)"
+        },
+        {
+          "de": "versenden",
+          "en": "to send, to dispatch",
+          "tr": "göndermek",
+          "sq": "dërgoj",
+          "uk": "надсилати",
+          "ar": "يرسل",
+          "fa": "ارسال کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Woran scheiterte der Antrag bei der Onlinebank?",
+          "o": [
+            "An der Identitätsprüfung",
+            "An den monatlichen Kosten",
+            "An der fehlenden Meldebescheinigung"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was können Menschen beantragen, denen ein gewöhnliches Konto verweigert wird?",
+          "o": [
+            "Einen Aufenthaltstitel",
+            "Eine zweite Debitkarte",
+            "Ein Basiskonto"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum wurden Karte und Geheimzahl getrennt versandt?",
+          "o": [
+            "Weil die Karte aus dem Ausland kam",
+            "Aus Sicherheitsgründen",
+            "Weil Diego umgezogen war"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein Antrag im Sande, ein Termin in der Altstadt",
+      "absaetze": [
+        "Dass sich ein Alltag in Deutschland ohne Girokonto kaum *bewerkstelligen* lässt, begriff Diego, als seine Chefin ihn drei Wochen nach seinem Umzug nach Freiburg um die Bankverbindung bat. Bar werde im Restaurant niemand bezahlt, sagte sie, und auch sein Vermieter hatte bereits angekündigt, er wolle die Miete per Lastschrift einziehen. Der Koch nahm sich vor, die Sache noch in derselben Woche zu erledigen.",
+        "Naheliegend erschien ihm eine Onlinebank, bei der sich der Antrag vom Sofa aus stellen ließ. Tatsächlich war das Formular rasch ausgefüllt, doch bei der Identitätsprüfung per Video teilte ihm die Mitarbeiterin mit, sein Reisepass könne in diesem Verfahren nicht akzeptiert werden. Ob ein Dokument anerkannt wird, hängt vom Anbieter und vom Ausstellungsland ab; hätte Diego das vorher gewusst, hätte er sich den Abend sparen können. Der Antrag *verlief im Sande*.",
+        "Am Dienstag saß er stattdessen in der Filiale einer Bank am Rand der Altstadt. Die Beraterin ließ sich Reisepass, Aufenthaltstitel und Meldebescheinigung zeigen und erklärte, die Bank sei verpflichtet, die Identität jedes Kunden *zweifelsfrei* festzustellen, bevor ein Konto eröffnet werde. Auch die Steuer-Identifikationsnummer nahm sie auf. Die Kontomodelle unterschieden sich vor allem in den Gebühren, die dem Preisverzeichnis zu entnehmen seien; Diego entschied sich für das einfachste. Bei rechtmäßigem EU-Aufenthalt könne er sich grundsätzlich auf den Basiskontoanspruch *berufen*; ein bereits nutzbares deutsches Konto könne jedoch ein Ablehnungsgrund sein.",
+        "Mit der IBAN in der Tasche verließ er die Filiale. Karte und Geheimzahl würden getrennt per Post kommen, hatte man ihm gesagt, und so war es: Die beiden Briefe lagen in der folgenden Woche im Kasten. Das Onlinebanking hatte er da längst in der App *freigeschaltet*. Seiner Chefin diktierte er die IBAN noch am Dienstagabend in der Küche, dem Vermieter schickte er sie per E-Mail. Am Monatsende stand das erste Gehalt auf dem Konto."
+      ],
+      "woerter": [
+        {
+          "de": "bewerkstelligen",
+          "en": "to manage, to accomplish",
+          "tr": "üstesinden gelmek, başarmak",
+          "sq": "ia dal, realizoj",
+          "uk": "упоратися, здійснити",
+          "ar": "يتدبّر، ينجز",
+          "fa": "از پس چیزی برآمدن"
+        },
+        {
+          "de": "im Sande verlaufen",
+          "en": "to come to nothing, to fizzle out",
+          "tr": "sonuçsuz kalmak",
+          "sq": "përfundoj pa rezultat",
+          "uk": "зійти нанівець",
+          "ar": "ينتهي بلا نتيجة",
+          "fa": "بی‌نتیجه ماندن"
+        },
+        {
+          "de": "zweifelsfrei",
+          "en": "beyond doubt",
+          "tr": "şüpheye yer bırakmayacak şekilde",
+          "sq": "pa asnjë dyshim",
+          "uk": "безсумнівно",
+          "ar": "بما لا يدع مجالًا للشك",
+          "fa": "بدون هیچ تردیدی"
+        },
+        {
+          "de": "sich berufen (auf)",
+          "en": "to invoke, to cite",
+          "tr": "-e dayanmak, öne sürmek",
+          "sq": "thirrem në, mbështetem te",
+          "uk": "посилатися на",
+          "ar": "يستند إلى",
+          "fa": "استناد کردن به"
+        },
+        {
+          "de": "freischalten",
+          "en": "to activate",
+          "tr": "etkinleştirmek",
+          "sq": "aktivizoj",
+          "uk": "активувати",
+          "ar": "يفعّل",
+          "fa": "فعال کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wovon hängt ab, ob ein Dokument im Videoverfahren anerkannt wird?",
+          "o": [
+            "Vom Alter des Kunden",
+            "Vom Anbieter und vom Ausstellungsland",
+            "Von der Höhe des Gehalts"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Worin unterschieden sich die Kontomodelle vor allem?",
+          "o": [
+            "In der Farbe der Karte",
+            "In der Länge der IBAN",
+            "In den Gebühren"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie erfuhr die Chefin die IBAN?",
+          "o": [
+            "Diego diktierte sie ihr am Dienstagabend in der Küche.",
+            "Die Bank schickte sie ihr per Post.",
+            "Der Vermieter leitete sie per E-Mail weiter."
+          ],
+          "c": 0
+        }
+      ]
+    }
+  }
+}

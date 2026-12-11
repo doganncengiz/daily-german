@@ -1,0 +1,429 @@
+{
+  "id": "hauptuntersuchung",
+  "kurz": "Hauptuntersuchung",
+  "untertitel": "Murat entdeckt den nächsten Prüftermin seines Autos",
+  "bereich": "Unterwegs",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Murats Auto hat einen Termin",
+      "absaetze": [
+        "Murat fährt jeden Tag mit dem Auto zur Arbeit. Am hinteren *Kennzeichen* sieht er eine runde Plakette. Sie zeigt den Monat und das Jahr für die nächste Prüfung. Murat macht einen *Termin* bei einer Prüfstelle. Viele Leute sagen dazu: Das Auto muss zum TÜV.",
+        "Vorher schaut Murat sein Auto genau an. Eine *Lampe* ist kaputt. Seine Werkstatt repariert sie. Zum Termin nimmt er den *Fahrzeugschein* mit. Der Prüfer kontrolliert das Auto. Murat wartet mit einem Kaffee. Dann kommt die gute Nachricht: Das Auto besteht die Prüfung. Es bekommt eine neue *Plakette*. Murat nimmt auch den Bericht mit nach Hause."
+      ],
+      "fragen": [
+        {
+          "q": "Was ist vor der Prüfung kaputt?",
+          "o": [
+            "Eine Lampe am Auto.",
+            "Ein Reifen.",
+            "Die Bremse."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welches Dokument nimmt Murat mit?",
+          "o": [
+            "Den Fahrzeugbrief statt des Fahrzeugscheins.",
+            "Den Fahrzeugschein.",
+            "Nur seinen Führerschein."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was bekommt Murats Auto nach der erfolgreichen Prüfung?",
+          "o": [
+            "Ein neues Kennzeichen.",
+            "Einen neuen Fahrzeugschein.",
+            "Eine neue Plakette."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "das Kennzeichen",
+          "en": "number plate",
+          "tr": "plaka",
+          "sq": "targë",
+          "uk": "номерний знак",
+          "ar": "لوحة أرقام المركبة",
+          "fa": "پلاک خودرو"
+        },
+        {
+          "de": "der Termin",
+          "en": "appointment",
+          "tr": "randevu",
+          "sq": "takim, termin",
+          "uk": "запис, призначений час",
+          "ar": "موعد",
+          "fa": "نوبت، قرار"
+        },
+        {
+          "de": "die Lampe",
+          "en": "lamp, light",
+          "tr": "lamba",
+          "sq": "llambë",
+          "uk": "лампа",
+          "ar": "مصباح",
+          "fa": "چراغ، لامپ"
+        },
+        {
+          "de": "der Fahrzeugschein",
+          "en": "vehicle registration document",
+          "tr": "araç ruhsatı",
+          "sq": "leje qarkullimi",
+          "uk": "свідоцтво про реєстрацію авто",
+          "ar": "رخصة المركبة",
+          "fa": "کارت خودرو"
+        },
+        {
+          "de": "die Plakette",
+          "en": "inspection sticker",
+          "tr": "muayene etiketi",
+          "sq": "etiketë kontrolli teknik",
+          "uk": "наклейка техогляду",
+          "ar": "ملصق الفحص",
+          "fa": "برچسب معاینه فنی"
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Vor dem Besuch bei der Prüfstelle",
+      "absaetze": [
+        "Murat braucht sein Auto für den Weg zur Arbeit. Beim Waschen sah er auf die runde Plakette am hinteren Kennzeichen. Die nächste *Hauptuntersuchung* war bald nötig. Im Alltag sagen viele Menschen einfach TÜV dazu. Murat suchte eine Prüfstelle in seiner Nähe und vereinbarte einen Termin.",
+        "Vor dem Termin prüfte er die Beleuchtung. Eine Lampe war kaputt. Er brachte das Auto zur *Werkstatt*, weil er den Fehler vorher reparieren lassen wollte. Außerdem suchte er seinen Fahrzeugschein. Das Dokument lag noch in der Jacke vom letzten Wochenende.",
+        "An der Prüfstelle kontrollierte ein Mitarbeiter unter anderem die *Bremsen* und das Licht. Murat wartete neben der Halle und las eine Zeitschrift. Sein Auto bestand die Untersuchung. Der Prüfer brachte eine neue Plakette an und gab ihm einen *Bericht*. Murat legte ihn zu seinen Unterlagen. Den nächsten *Prüftermin* schrieb er sofort in seinen Kalender."
+      ],
+      "fragen": [
+        {
+          "q": "Warum bringt Murat das Auto zuerst in die Werkstatt?",
+          "o": [
+            "Er will den nächsten Prüftermin erst nach der Untersuchung buchen.",
+            "Er will die kaputte Lampe vor der Untersuchung reparieren lassen.",
+            "Er will die neue Plakette schon vor der Untersuchung abholen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wo findet Murat den Fahrzeugschein vor dem Termin?",
+          "o": [
+            "Im Ordner mit dem neuen Prüfbericht.",
+            "Im Auto neben der gelesenen Zeitschrift.",
+            "In der Jacke vom letzten Wochenende."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was macht Murat, nachdem er den Bericht bekommen hat?",
+          "o": [
+            "Er legt ihn ab und notiert den nächsten Prüftermin.",
+            "Er gibt ihn zurück und sucht seinen Fahrzeugschein.",
+            "Er bringt ihn zur Werkstatt und lässt die Lampe reparieren."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Hauptuntersuchung",
+          "en": "periodic vehicle inspection",
+          "tr": "periyodik araç muayenesi",
+          "sq": "kontroll teknik periodik i automjetit",
+          "uk": "періодичний технічний огляд автомобіля",
+          "ar": "الفحص الفني الدوري للمركبة",
+          "fa": "معاینه فنی دوره‌ای خودرو"
+        },
+        {
+          "de": "die Werkstatt",
+          "en": "workshop, garage",
+          "tr": "atölye, tamirhane",
+          "sq": "punishte, servis",
+          "uk": "майстерня",
+          "ar": "ورشة",
+          "fa": "کارگاه، تعمیرگاه"
+        },
+        {
+          "de": "die Bremse",
+          "en": "brake",
+          "tr": "fren",
+          "sq": "frenë",
+          "uk": "гальмо",
+          "ar": "مكبح",
+          "fa": "ترمز"
+        },
+        {
+          "de": "der Bericht",
+          "en": "report",
+          "tr": "rapor",
+          "sq": "raport",
+          "uk": "звіт",
+          "ar": "تقرير",
+          "fa": "گزارش"
+        },
+        {
+          "de": "der Prüftermin",
+          "en": "inspection appointment or due date",
+          "tr": "muayene tarihi",
+          "sq": "datë kontrolli teknik",
+          "uk": "дата техогляду",
+          "ar": "موعد الفحص",
+          "fa": "زمان معاینه فنی"
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Die runde Erinnerung am Kennzeichen",
+      "absaetze": [
+        "Als Murat sein Auto wusch, bemerkte er die Plakette am hinteren Kennzeichen. Der darauf angegebene Monat rückte näher. Für seinen gewöhnlichen Pkw war wieder eine Hauptuntersuchung fällig. Nach der ersten Untersuchung bei einem Neuwagen stehen solche Prüfungen normalerweise im *Abstand* von zwei Jahren an. Murat vereinbarte einen Termin, der zu seinem Dienstplan passte.",
+        "Bevor er zur Prüfstelle fuhr, kontrollierte er selbst einige Dinge. Dabei entdeckte er eine defekte Lampe. Die Werkstatt ersetzte sie. Den Fahrzeugschein, dessen amtlicher Name *Zulassungsbescheinigung* Teil I lautet, legte er am Vorabend neben den Autoschlüssel. Auch den letzten Prüfbericht nahm er aus seinem Ordner. So musste er vor der Abfahrt nicht lange suchen.",
+        "Bei der Untersuchung wurden unter anderem Bremsen, Lenkung und Beleuchtung geprüft. Murat durfte Fragen stellen und ließ sich erklären, worauf der Prüfer bei der *Sicherheit* achtete. Er hatte Sorge, dass noch ein versteckter *Mangel* auftauchen könnte. Doch sein Wagen bestand die Prüfung. Er erhielt den Untersuchungsbericht, und am Kennzeichen wurde die neue Plakette angebracht. Zu Hause notierte er die nächste *Fälligkeit* im Kalender. Den Bericht legte er nicht ins Handschuhfach, sondern in seinen Ordner mit den anderen Fahrzeugunterlagen."
+      ],
+      "fragen": [
+        {
+          "q": "Wann stehen nach der ersten Untersuchung bei einem gewöhnlichen Pkw normalerweise weitere Prüfungen an?",
+          "o": [
+            "Im Abstand von einem Jahr.",
+            "Im Abstand von drei Jahren.",
+            "Im Abstand von zwei Jahren."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was erreicht Murat dadurch, dass er die Unterlagen am Vorabend bereitlegt?",
+          "o": [
+            "Er muss vor der Abfahrt nicht lange danach suchen.",
+            "Er muss die Unterlagen bei der Prüfstelle nicht zeigen.",
+            "Er muss nach der Untersuchung keinen Bericht ablegen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche Sorge hat Murat während der Untersuchung?",
+          "o": [
+            "Dass der Termin nicht zu seinem Dienstplan passt.",
+            "Dass ein bisher unbemerkter Mangel gefunden wird.",
+            "Dass die Werkstatt die Lampe noch nicht ersetzt hat."
+          ],
+          "c": 1
+        }
+      ],
+      "woerter": [
+        {
+          "de": "der Abstand",
+          "en": "time interval",
+          "tr": "zaman aralığı",
+          "sq": "interval kohor",
+          "uk": "проміжок часу",
+          "ar": "فاصل زمني",
+          "fa": "فاصله زمانی"
+        },
+        {
+          "de": "die Zulassungsbescheinigung",
+          "en": "vehicle registration certificate",
+          "tr": "araç tescil belgesi",
+          "sq": "certifikatë regjistrimi e automjetit",
+          "uk": "свідоцтво про реєстрацію автомобіля",
+          "ar": "شهادة تسجيل المركبة",
+          "fa": "گواهی ثبت خودرو"
+        },
+        {
+          "de": "die Sicherheit",
+          "en": "safety",
+          "tr": "güvenlik",
+          "sq": "siguri",
+          "uk": "безпека",
+          "ar": "سلامة",
+          "fa": "ایمنی"
+        },
+        {
+          "de": "der Mangel",
+          "en": "defect",
+          "tr": "kusur, arıza",
+          "sq": "defekt, mangësi",
+          "uk": "несправність",
+          "ar": "عيب",
+          "fa": "نقص، خرابی"
+        },
+        {
+          "de": "die Fälligkeit",
+          "en": "due date",
+          "tr": "son tarih",
+          "sq": "afat i kryerjes",
+          "uk": "строк виконання",
+          "ar": "موعد الاستحقاق",
+          "fa": "موعد مقرر"
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Ein genauer Blick vor der Untersuchung",
+      "absaetze": [
+        "Murat entdeckte den anstehenden Untersuchungstermin beim Autowaschen. Auf der Plakette am hinteren Kennzeichen waren Monat und Jahr der nächsten Hauptuntersuchung abzulesen. Er nutzte seinen Pkw täglich für den Arbeitsweg und wollte die Prüfung rechtzeitig organisieren. Einen Termin in der Nähe konnte er mit einer freien Schicht verbinden. Dass Bekannte von einem TÜV-Termin sprachen, verstand er als die übliche Bezeichnung für die Untersuchung, die auch andere *anerkannte* Organisationen durchführen.",
+        "Zur *Vorbereitung* sah Murat die Beleuchtung durch und bemerkte eine ausgefallene Lampe. Diese ließ er in der Werkstatt ersetzen. Die Zulassungsbescheinigung Teil I, umgangssprachlich Fahrzeugschein, lag bereits neben dem Schlüssel. In seinem Fahrzeugordner fand er außerdem den früheren Untersuchungsbericht. Er wollte wissen, ob darin Hinweise standen, denen er bisher nicht nachgegangen war. Die damalige Prüfung war ohne auffälligen Befund abgeschlossen worden.",
+        "An der Prüfstelle wurde der Wagen auf *Verkehrssicherheit* und weitere vorgeschriebene Anforderungen untersucht. Murat beobachtete die Kontrolle der Bremsen und fragte nach dem Zweck einzelner Schritte. Der Prüfer erläuterte ihm die *Beleuchtungsanlage*, bevor er den Wagen weiter durch die Halle bewegte. Nach der erfolgreichen Untersuchung erhielt Murat eine neue Plakette und den Bericht. Bei seinem gewöhnlichen Pkw war die nächste Prüfung regulär nach zwei Jahren vorgesehen. Zurück zu Hause übertrug er den Monat in seinen Kalender und bewahrte den Bericht zusammen mit der Werkstattrechnung auf. Die kleine Reparatur hatte er damit ebenso dokumentiert wie das *Prüfergebnis*. Am nächsten Arbeitstag musste er nicht mehr an den offenen Termin denken."
+      ],
+      "fragen": [
+        {
+          "q": "Was bedeutet die Bezeichnung „TÜV-Termin“ für Murat?",
+          "o": [
+            "Sie bezeichnet die Hauptuntersuchung, die auch andere anerkannte Organisationen durchführen.",
+            "Sie bezeichnet eine Werkstattreparatur, die nur vor der Hauptuntersuchung stattfinden darf.",
+            "Sie bezeichnet eine Beleuchtungskontrolle, die die übrige Hauptuntersuchung ersetzen kann."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum liest Murat den früheren Untersuchungsbericht?",
+          "o": [
+            "Er möchte prüfen, ob er die nächste Hauptuntersuchung dadurch ersetzen kann.",
+            "Er möchte prüfen, ob er damaligen Hinweisen noch nachgehen muss.",
+            "Er möchte prüfen, ob er die aktuelle Werkstattrechnung dadurch bezahlen kann."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was dokumentiert Murat durch die gemeinsame Ablage von Bericht und Werkstattrechnung?",
+          "o": [
+            "Sowohl die ausgefallene Untersuchung als auch den geplanten Fahrzeugverkauf.",
+            "Sowohl die nächste Untersuchung als auch die dafür bereits bezahlte Gebühr.",
+            "Sowohl die durchgeführte Reparatur als auch das Ergebnis der Untersuchung."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "anerkannt",
+          "en": "officially recognised",
+          "tr": "resmen tanınmış",
+          "sq": "i njohur zyrtarisht",
+          "uk": "офіційно визнаний",
+          "ar": "معترف به رسميًا",
+          "fa": "به‌رسمیت‌شناخته‌شده"
+        },
+        {
+          "de": "die Vorbereitung",
+          "en": "preparation",
+          "tr": "hazırlık",
+          "sq": "përgatitje",
+          "uk": "підготовка",
+          "ar": "تحضير، إعداد",
+          "fa": "آمادگی"
+        },
+        {
+          "de": "die Verkehrssicherheit",
+          "en": "road safety",
+          "tr": "trafik güvenliği",
+          "sq": "siguri rrugore",
+          "uk": "безпека дорожнього руху",
+          "ar": "السلامة المرورية",
+          "fa": "ایمنی ترافیک"
+        },
+        {
+          "de": "die Beleuchtungsanlage",
+          "en": "vehicle lighting system",
+          "tr": "araç aydınlatma sistemi",
+          "sq": "sistem ndriçimi i automjetit",
+          "uk": "система освітлення автомобіля",
+          "ar": "نظام إضاءة المركبة",
+          "fa": "سامانه روشنایی خودرو"
+        },
+        {
+          "de": "das Prüfergebnis",
+          "en": "inspection result",
+          "tr": "muayene sonucu",
+          "sq": "rezultat kontrolli",
+          "uk": "результат перевірки",
+          "ar": "نتيجة الفحص",
+          "fa": "نتیجه بازرسی"
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein fälliger Termin zwischen zwei Schichten",
+      "absaetze": [
+        "Murat hätte die runde Prüfplakette beinahe übersehen, als er sein Auto wusch. Der dort vermerkte Monat lag jedoch näher, als er angenommen hatte. Sein Pkw wurde ausschließlich privat genutzt; nach der ersten Hauptuntersuchung eines Neuwagens ist für solche Fahrzeuge normalerweise ein zweijähriger *Prüfrhythmus* vorgesehen. Er buchte einen Termin an einem freien Vormittag und fragte zugleich, welche Unterlagen mitzubringen seien. Die Mitarbeiterin nannte die Zulassungsbescheinigung Teil I, also den Fahrzeugschein.",
+        "Noch vor dem Besuch ging Murat die Beleuchtung durch. Eine Lampe war ausgefallen und wurde in seiner Werkstatt ersetzt. Den früheren Untersuchungsbericht nahm er ebenfalls zur Hand, um nachzusehen, ob darin ein bislang übersehener Hinweis enthalten war. Es gab keinen. Die Reparaturrechnung legte er in denselben Ordner, während der Fahrzeugschein für die Fahrt griffbereit neben dem Autoschlüssel blieb. Seinem Kollegen sagte er, er fahre zum TÜV. Damit meinte er die Hauptuntersuchung; diese ist nicht ausschließlich einer einzigen *Prüforganisation* vorbehalten.",
+        "In der Halle wurden unter anderem Bremsen, Lenkung und Beleuchtung untersucht. Murat fragte, ob die neue Lampe automatisch bedeute, dass das Auto bestehe. Der Prüfer verneinte: Die Beleuchtung sei nur ein Teil des vorgeschriebenen *Prüfumfangs*. Murat trat zurück, damit die weiteren Kontrollen ungestört vorgenommen werden konnten. Während er wartete, betrachtete er die Hinweise zur Plakette, deren Monat und Jahr er künftig gezielter ablesen wollte.",
+        "Schließlich wurde ihm das erfolgreiche Ergebnis mitgeteilt. Der Wagen erhielt eine neue Plakette; den schriftlichen Bericht nahm Murat entgegen und kontrollierte das eingetragene Kennzeichen. Den nächsten Monat der *Vorführung* übertrug er zu Hause in seinen Kalender. Wäre ihm bei der Vorbereitung ein weiterer Defekt aufgefallen, hätte er ihn ebenfalls fachlich prüfen lassen. Im Bericht stand keine *Beanstandung*. Murat legte die Unterlagen geordnet ab und steckte den Schlüssel in seine Jacke. Die Rechnung der Werkstatt heftete er direkt dahinter."
+      ],
+      "fragen": [
+        {
+          "q": "Warum verneint der Prüfer Murats Frage nach dem automatischen Bestehen?",
+          "o": [
+            "Die erneuerte Lampe darf erst nach Abschluss der Hauptuntersuchung eingebaut werden.",
+            "Die erneuerte Lampe betrifft nur einen Teil des vorgeschriebenen Prüfumfangs.",
+            "Die erneuerte Lampe macht eine Prüfung des früheren Untersuchungsberichts überflüssig."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was lässt sich aus Murats Überlegung zu einem weiteren Defekt schließen?",
+          "o": [
+            "Er hätte auch diesen allein anhand der Plakette beurteilt.",
+            "Er hätte auch diesen erst nach der nächsten Zweijahresfrist gemeldet.",
+            "Er hätte auch diesen vorab fachlich prüfen lassen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wozu dient Murats Kontrolle des Kennzeichens im neuen Bericht?",
+          "o": [
+            "Er vergewissert sich, dass das dokumentierte Prüfergebnis seinem Fahrzeug zugeordnet ist.",
+            "Er vergewissert sich, dass die Werkstattrechnung bereits durch die Prüfstelle bezahlt wurde.",
+            "Er vergewissert sich, dass der Bericht die nächste Hauptuntersuchung dauerhaft ersetzt."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "der Prüfrhythmus",
+          "en": "interval between inspections",
+          "tr": "muayene aralığı",
+          "sq": "interval ndërmjet kontrolleve",
+          "uk": "періодичність перевірок",
+          "ar": "دورية الفحص",
+          "fa": "فاصله زمانی معاینات"
+        },
+        {
+          "de": "die Prüforganisation",
+          "en": "inspection organisation",
+          "tr": "muayene kuruluşu",
+          "sq": "organizatë kontrolli teknik",
+          "uk": "організація технічного контролю",
+          "ar": "جهة فحص فني",
+          "fa": "سازمان بازرسی فنی"
+        },
+        {
+          "de": "der Prüfumfang",
+          "en": "scope of the inspection",
+          "tr": "muayenenin kapsamı",
+          "sq": "shtrirje e kontrollit",
+          "uk": "обсяг перевірки",
+          "ar": "نطاق الفحص",
+          "fa": "دامنه بازرسی"
+        },
+        {
+          "de": "die Vorführung",
+          "en": "presenting a vehicle for inspection",
+          "tr": "aracı muayeneye götürme",
+          "sq": "paraqitje e automjetit për kontroll",
+          "uk": "подання автомобіля на техогляд",
+          "ar": "تقديم المركبة للفحص",
+          "fa": "ارائه خودرو برای معاینه"
+        },
+        {
+          "de": "die Beanstandung",
+          "en": "reported fault, objection",
+          "tr": "tespit edilen kusur",
+          "sq": "vërejtje për mangësi",
+          "uk": "зауваження щодо недоліку",
+          "ar": "ملاحظة على عيب",
+          "fa": "ایراد ثبت‌شده"
+        }
+      ]
+    }
+  }
+}

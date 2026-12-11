@@ -1,0 +1,430 @@
+{
+  "id": "einladung",
+  "kurz": "Essenseinladung",
+  "untertitel": "Navid fragt nach, statt die Hausregeln zu erraten",
+  "bereich": "Feste und Bräuche",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Navid geht zu Freunden",
+      "absaetze": [
+        "Eva und Jan laden Navid zum Essen ein. Sie erwarten ihn um halb sieben. Navid sagt zu. Er fragt: „Soll ich etwas *mitbringen*?“ Eva freut sich über Apfelsaft. Navid kauft eine *Flasche*. Er sagt auch: „Ich esse kein Fleisch.“ Jan kocht deshalb etwas mit Gemüse.",
+        "Am Abend hat Navids Bus *Verspätung*. Er schreibt sofort eine Nachricht: „Ich komme etwa zehn Minuten später.“ Eva antwortet: „Danke für die Information!“ An der Wohnungstür fragt Navid nach den *Schuhen*. Eva bittet ihn, sie auszuziehen. Sie gibt ihm Hausschuhe. Dann setzt sich Navid an den *Tisch*. Das Essen duftet gut. Nach dem Essen bedankt er sich bei beiden."
+      ],
+      "fragen": [
+        {
+          "q": "Was bringt Navid mit?",
+          "o": [
+            "Eine Flasche Apfelsaft.",
+            "Eine Flasche Wein.",
+            "Einen selbst gebackenen Kuchen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum schreibt er vor dem Essen eine Nachricht?",
+          "o": [
+            "Er möchte früher kommen.",
+            "Sein Bus hat Verspätung.",
+            "Er möchte die Einladung absagen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was macht Navid mit seinen Schuhen?",
+          "o": [
+            "Er lässt sie ohne Nachfrage an.",
+            "Er fragt erst nach dem Essen danach.",
+            "Er zieht sie auf Evas Bitte aus."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "mitbringen",
+          "en": "bring along",
+          "tr": "yanında getirmek",
+          "sq": "sjell me vete",
+          "uk": "приносити з собою",
+          "ar": "أحضر",
+          "fa": "با خود آوردن"
+        },
+        {
+          "de": "die Flasche",
+          "en": "bottle",
+          "tr": "şişe",
+          "sq": "shishe",
+          "uk": "пляшка",
+          "ar": "زجاجة، قنينة",
+          "fa": "بطری"
+        },
+        {
+          "de": "die Verspätung",
+          "en": "delay",
+          "tr": "gecikme, rötar",
+          "sq": "vonesë",
+          "uk": "запізнення",
+          "ar": "تأخير",
+          "fa": "تأخیر"
+        },
+        {
+          "de": "der Schuh",
+          "en": "shoe",
+          "tr": "ayakkabı",
+          "sq": "këpucë",
+          "uk": "черевик, взуття",
+          "ar": "حذاء",
+          "fa": "کفش"
+        },
+        {
+          "de": "der Tisch",
+          "en": "table",
+          "tr": "masa",
+          "sq": "tavolinë",
+          "uk": "стіл",
+          "ar": "طاولة",
+          "fa": "میز"
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Eine kurze Nachricht genügt",
+      "absaetze": [
+        "Eva und Jan hatten Navid zum Abendessen eingeladen. Sie wollten um halb sieben essen. Navid sagte zu und fragte, ob er etwas mitbringen sollte. Eva wünschte sich Apfelsaft. Navid kaufte eine Flasche. Außerdem erklärte er, dass er kein Fleisch aß. Jan plante deshalb ein Gericht mit *Gemüse*.",
+        "Am Abend kam Navids Bus nicht rechtzeitig. Er schrieb den beiden eine *Nachricht*, weil er ungefähr zehn Minuten später ankommen würde. So mussten sie nicht ohne Information auf ihn warten. Eva bedankte sich für den Hinweis.",
+        "An der Tür war Navid unsicher. Er fragte, ob er die Schuhe ausziehen sollte. Eva bat darum und gab ihm ein Paar *Hausschuhe*. Navid stellte den Saft in die Küche und setzte sich zu den anderen. Das Essen war lecker. Beim *Abschied* bedankte er sich für den schönen Abend. Später schickte er noch eine kurze *Antwort* auf Evas Nachricht."
+      ],
+      "fragen": [
+        {
+          "q": "Warum plant Jan ein Gericht mit Gemüse?",
+          "o": [
+            "Eva hat gesagt, dass kein Apfelsaft mehr da ist.",
+            "Navid hat gesagt, dass er kein Fleisch isst.",
+            "Navid hat gesagt, dass er zehn Minuten später kommt."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum schreibt Navid schon aus dem Bus eine Nachricht?",
+          "o": [
+            "Die Gastgeber sollen den verspäteten Bus für ihn suchen.",
+            "Die Gastgeber sollen das Gemüsegericht nicht mehr kochen.",
+            "Die Gastgeber sollen nicht ohne Information auf ihn warten."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was macht Navid nach dem Abschied noch?",
+          "o": [
+            "Er schickt eine kurze Antwort auf Evas Nachricht.",
+            "Er bringt die leere Saftflasche in die Küche zurück.",
+            "Er fragt Jan noch einmal nach einem Paar Hausschuhen."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "das Gemüse",
+          "en": "vegetables",
+          "tr": "sebze",
+          "sq": "perime",
+          "uk": "овочі",
+          "ar": "خضار",
+          "fa": "سبزیجات"
+        },
+        {
+          "de": "die Nachricht",
+          "en": "message",
+          "tr": "mesaj",
+          "sq": "mesazh",
+          "uk": "повідомлення",
+          "ar": "رسالة",
+          "fa": "پیام"
+        },
+        {
+          "de": "der Hausschuh",
+          "en": "slipper",
+          "tr": "ev terliği",
+          "sq": "pantofël",
+          "uk": "домашній капець",
+          "ar": "شبشب منزلي",
+          "fa": "دمپایی روفرشی"
+        },
+        {
+          "de": "der Abschied",
+          "en": "farewell, goodbye",
+          "tr": "veda",
+          "sq": "lamtumirë",
+          "uk": "прощання",
+          "ar": "وداع",
+          "fa": "خداحافظی"
+        },
+        {
+          "de": "die Antwort",
+          "en": "answer",
+          "tr": "cevap, yanıt",
+          "sq": "përgjigje",
+          "uk": "відповідь",
+          "ar": "جواب، إجابة",
+          "fa": "پاسخ، جواب"
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Nicht alles muss man vorher wissen",
+      "absaetze": [
+        "Als Eva und Jan ihn zum Abendessen einluden, freute sich Navid. Er kannte beide aus seinem Sprachkurs, war aber noch nie in ihrer Wohnung gewesen. Er bestätigte den Termin um halb sieben und fragte nach einem passenden *Gastgeschenk*. Eva schlug Apfelsaft vor. Navid erklärte außerdem, dass er kein Fleisch aß. Jan konnte das bei der Planung des Essens berücksichtigen.",
+        "Am Abend verzögerte sich Navids Busfahrt. Statt erst bei der Ankunft eine Erklärung zu geben, schrieb er eine kurze Nachricht. Er würde ungefähr zehn Minuten später kommen. Eva antwortete, sie hätten die Information gelesen und könnten das Essen entsprechend vorbereiten. Navid musste nicht während der ganzen Fahrt auf sein Handy schauen.",
+        "An der Wohnungstür fragte er nach den Schuhen. Eva bat ihn, sie auszuziehen, und reichte ihm Hausschuhe. Diese *Hausregel* musste Navid nicht aus einem allgemeinen Bild über Deutschland erraten. Er stellte den Saft in die Küche und setzte sich zu seinen *Gastgebern*. Beim Essen erzählten sie von ihren Familien und ihren letzten Kurstagen. Navid lobte das Gemüsegericht und bat um das *Rezept*. Nach dem Essen bot er Hilfe beim Aufräumen an. Zum Abschied bedankte er sich für die *Gastfreundschaft* und nahm die notierten Zutaten mit."
+      ],
+      "fragen": [
+        {
+          "q": "Welche Folge hat Evas Antwort auf Navids Nachricht für ihn?",
+          "o": [
+            "Er weiß, dass sie abgefahren sind, und muss sie an der nächsten Haltestelle suchen.",
+            "Er weiß, dass sie nicht mehr essen wollen, und muss unterwegs etwas kaufen.",
+            "Er weiß, dass sie informiert sind, und muss nicht ständig aufs Handy schauen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was lernt Navid durch seine Frage an der Tür über die Hausregel?",
+          "o": [
+            "Er kann sie direkt erfragen, statt sie aus einem Bild über Deutschland abzuleiten.",
+            "Er muss sie aus seinem Sprachkurs kennen, bevor er die Wohnung betreten darf.",
+            "Er kann sie selbst festlegen, weil er die Wohnung zum ersten Mal besucht."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum nimmt Navid beim Abschied notierte Zutaten mit?",
+          "o": [
+            "Er hat die Zutaten selbst gekauft und möchte die Kosten teilen.",
+            "Er hat das Gericht gelobt und um das Rezept gebeten.",
+            "Er hat das Gericht nicht gegessen und soll die Zutaten prüfen."
+          ],
+          "c": 1
+        }
+      ],
+      "woerter": [
+        {
+          "de": "das Gastgeschenk",
+          "en": "small gift for the host",
+          "tr": "ev sahibine götürülen hediye",
+          "sq": "dhuratë për mikpritësin",
+          "uk": "подарунок господареві",
+          "ar": "هدية للمضيف",
+          "fa": "هدیه برای میزبان"
+        },
+        {
+          "de": "die Hausregel",
+          "en": "rule in a particular home",
+          "tr": "evde uygulanan kural",
+          "sq": "rregull i shtëpisë",
+          "uk": "правило в оселі",
+          "ar": "قاعدة في المنزل",
+          "fa": "قاعده خانه"
+        },
+        {
+          "de": "der Gastgeber",
+          "en": "host",
+          "tr": "ev sahibi",
+          "sq": "mikpritës",
+          "uk": "господар, який приймає гостей",
+          "ar": "مضيف",
+          "fa": "میزبان"
+        },
+        {
+          "de": "das Rezept",
+          "en": "cooking recipe",
+          "tr": "yemek tarifi",
+          "sq": "recetë gatimi",
+          "uk": "кулінарний рецепт",
+          "ar": "وصفة طبخ",
+          "fa": "دستور پخت"
+        },
+        {
+          "de": "die Gastfreundschaft",
+          "en": "hospitality",
+          "tr": "misafirperverlik",
+          "sq": "mikpritje",
+          "uk": "гостинність",
+          "ar": "حسن الضيافة",
+          "fa": "مهمان‌نوازی"
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Eine Nachfrage macht den Abend leichter",
+      "absaetze": [
+        "Eva und Jan luden Navid zum Abendessen in ihre Wohnung ein. Er kannte sie aus dem Sprachkurs und wollte nicht raten, was sie von ihrem Gast erwarteten. Deshalb bestätigte er die vereinbarte Zeit um halb sieben und fragte, ob er etwas mitbringen könne. Eva wünschte sich Apfelsaft. Navid erwähnte zugleich seine *Ernährungsweise*: Er aß kein Fleisch. Jan berücksichtigte das bei der Auswahl des Gerichts.",
+        "Auf dem Weg verspätete sich der Bus. Navid teilte den beiden mit, dass er ungefähr zehn Minuten später eintreffen würde. Die Nachricht war konkret genug, damit sie ihre *Vorbereitungen* anpassen konnten. Er entschuldigte sich kurz und wartete auf die nächste Haltestelle, statt nervös mehrere widersprüchliche Zeitangaben hinterherzuschicken. Eva bestätigte, dass sie Bescheid wusste.",
+        "An der Wohnungstür fragte Navid, ob er die Schuhe ausziehen solle. Eva bat darum und gab ihm Hausschuhe. Die persönliche *Vorliebe* der Gastgeber war für diesen Besuch entscheidend. Navid musste weder eine allgemeine Pflicht annehmen noch darauf bestehen, seine Straßenschuhe anzubehalten. Er stellte die Saftflasche in die Küche und setzte sich an den gedeckten Tisch.",
+        "Beim Essen entwickelte sich eine lebhafte Unterhaltung über den Sprachkurs. Navid fragte nach dem Rezept und schrieb einige Zutaten auf. Nach dem Essen bot er an, beim *Abwasch* zu helfen; Jan bat ihn stattdessen, die Teller zur Spülmaschine zu bringen. Zum Abschied bedankte sich Navid bei beiden. Auf dem Heimweg kamen ihm noch *Rückfragen* zum Rezept. Er notierte sie für das nächste Treffen."
+      ],
+      "fragen": [
+        {
+          "q": "Warum schickt Navid nicht mehrere neue Zeitangaben hinter seiner ersten Nachricht her?",
+          "o": [
+            "Die konkrete Schätzung ermöglicht Planung; widersprüchliche Angaben würden sie erschweren.",
+            "Die konkrete Schätzung ersetzt die Fahrt; weitere Nachrichten würden die Fahrt verzögern.",
+            "Die konkrete Schätzung gilt als Absage; weitere Nachrichten würden die Einladung erneuern."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie reagiert Navid auf Evas Bitte, die Schuhe auszuziehen?",
+          "o": [
+            "Er betrachtet ihre persönliche Vorliebe als verbindliche Regel für alle deutschen Wohnungen.",
+            "Er berücksichtigt ihre persönliche Vorliebe, ohne daraus eine allgemeine Pflicht zu machen.",
+            "Er lehnt ihre persönliche Vorliebe ab, weil Gäste grundsätzlich selbst über Hausregeln entscheiden."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie wird Navids Angebot, beim Abwasch zu helfen, konkret umgesetzt?",
+          "o": [
+            "Eva bittet ihn stattdessen, die Zutaten für das nächste Gericht einzukaufen.",
+            "Jan bittet ihn stattdessen, das Gemüsegericht für die anderen aufzuschreiben.",
+            "Jan bittet ihn stattdessen, die Teller zur Spülmaschine zu bringen."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Ernährungsweise",
+          "en": "diet, way of eating",
+          "tr": "beslenme biçimi",
+          "sq": "mënyrë ushqyerjeje",
+          "uk": "спосіб харчування",
+          "ar": "نمط التغذية",
+          "fa": "شیوه تغذیه"
+        },
+        {
+          "de": "die Vorbereitung",
+          "en": "preparation",
+          "tr": "hazırlık",
+          "sq": "përgatitje",
+          "uk": "підготовка",
+          "ar": "تحضير",
+          "fa": "آماده‌سازی"
+        },
+        {
+          "de": "die Vorliebe",
+          "en": "preference, liking",
+          "tr": "tercih, düşkünlük",
+          "sq": "parapëlqim",
+          "uk": "уподобання",
+          "ar": "تفضيل، ميل",
+          "fa": "علاقه، ترجیح"
+        },
+        {
+          "de": "der Abwasch",
+          "en": "washing-up",
+          "tr": "bulaşık yıkama",
+          "sq": "larje enësh",
+          "uk": "миття посуду",
+          "ar": "غسل الأطباق",
+          "fa": "ظرف شستن"
+        },
+        {
+          "de": "die Rückfrage",
+          "en": "follow-up question",
+          "tr": "ek soru",
+          "sq": "pyetje sqaruese",
+          "uk": "уточнювальне запитання",
+          "ar": "سؤال استيضاحي",
+          "fa": "پرسش تکمیلی"
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Der Besuch beginnt mit einer Absprache",
+      "absaetze": [
+        "Navid freute sich über die Einladung von Eva und Jan. Beide kannte er aus dem Sprachkurs; ihre Wohnung hatte er noch nicht besucht. Als Beginn war halb sieben vereinbart. Er bestätigte den Termin und fragte, was er mitbringen könne. Eva schlug Apfelsaft vor. Gleichzeitig erläuterte Navid, dass er kein Fleisch esse. Diese frühzeitige *Rückmeldung* erlaubte Jan, das Menü entsprechend zu planen, ohne erst beim Servieren nach einer Alternative suchen zu müssen.",
+        "Am Abend verzögerte sich Navids Busfahrt. Er schätzte die zusätzliche Wartezeit ab und schrieb, er werde voraussichtlich zehn Minuten später eintreffen. Die Information war für die Gastgeber hilfreicher als eine lange Erklärung darüber, weshalb er den Verkehr nicht beeinflussen könne. Eva bestätigte die Nachricht. Navid konnte sich nun auf den restlichen Weg konzentrieren und musste nicht befürchten, dass die beiden seine Verspätung als kommentarloses Fernbleiben verstanden.",
+        "Vor der Wohnungstür entstand eine weitere kleine Unsicherheit: Sollte er die Straßenschuhe anlassen? Statt eine vermeintlich allgemeingültige *Umgangsform* anzuwenden, fragte er Eva. Sie bat ihn, die Schuhe auszuziehen, und stellte Hausschuhe bereit. Navid folgte ihrer Bitte. Es ging um die *Gepflogenheit* in dieser Wohnung, nicht um eine Regel für sämtliche Besuche in Deutschland. Er übergab die Saftflasche und erkundigte sich, wo er seine Jacke ablegen könne. Wenig später saßen alle am Tisch.",
+        "Das Gemüsegericht schmeckte Navid, und aus seiner Frage nach dem Rezept entwickelte sich ein Gespräch über verschiedene Gewürze. Nach dem Essen bot er Unterstützung beim Aufräumen an. Jan bat ihn, die Teller zur Spülmaschine zu tragen, während Eva die Reste verpackte. Navid bedankte sich beim Abschied für das Essen und den gemeinsamen Abend. Für ein weiteres Treffen wollten sie neue *Absprachen* im Kurs treffen. Navid würde dann ein Gericht aus seiner Heimat mitbringen. Die notierte *Zutatenliste* steckte er zu seinem Handy, bevor er sich auf den Heimweg machte."
+      ],
+      "fragen": [
+        {
+          "q": "Welche Schwierigkeit vermeidet Navid durch seine frühe Mitteilung zur Ernährungsweise?",
+          "o": [
+            "Jan muss nicht erst bei der Ankunft die vereinbarte Uhrzeit bestätigen.",
+            "Jan muss nicht erst beim Servieren nach einer passenden Alternative suchen.",
+            "Jan muss nicht erst beim Aufräumen die Zutatenliste des Gerichts ergänzen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Weshalb ist die geschätzte Ankunftszeit hilfreicher als eine lange Erklärung zum Verkehr?",
+          "o": [
+            "Sie verschiebt die Verantwortung für die Verspätung vollständig auf die Gastgeber.",
+            "Sie macht eine Rückmeldung der Gastgeber überflüssig und garantiert eine pünktliche Ankunft.",
+            "Sie erleichtert die Planung und verhindert den Eindruck eines kommentarlosen Fernbleibens."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie unterscheidet sich Navids Planung für das nächste Treffen von seinem Mitbringsel bei diesem Besuch?",
+          "o": [
+            "Nach neuen Absprachen will er ein Heimatgericht mitbringen; diesmal brachte er den gewünschten Saft.",
+            "Ohne neue Absprachen will er dasselbe Gemüsegericht mitbringen; diesmal brachte er dessen Zutaten.",
+            "Nach neuen Absprachen will er wieder nur Saft mitbringen; diesmal brachte er bereits ein Heimatgericht."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Rückmeldung",
+          "en": "reply, response",
+          "tr": "yanıt",
+          "sq": "përgjigje",
+          "uk": "відповідь",
+          "ar": "رد",
+          "fa": "پاسخ"
+        },
+        {
+          "de": "die Umgangsform",
+          "en": "social convention, manner",
+          "tr": "görgü kuralı",
+          "sq": "mënyrë sjelljeje",
+          "uk": "правило поведінки",
+          "ar": "قاعدة تعامل اجتماعي",
+          "fa": "شیوه رفتار اجتماعی"
+        },
+        {
+          "de": "die Gepflogenheit",
+          "en": "custom, usual practice",
+          "tr": "alışkanlık, âdet",
+          "sq": "zakon",
+          "uk": "звичай",
+          "ar": "عادة",
+          "fa": "رسم، عادت"
+        },
+        {
+          "de": "die Absprache",
+          "en": "agreement, arrangement",
+          "tr": "anlaşma",
+          "sq": "marrëveshje",
+          "uk": "домовленість",
+          "ar": "اتفاق",
+          "fa": "توافق"
+        },
+        {
+          "de": "die Zutatenliste",
+          "en": "list of ingredients",
+          "tr": "malzeme listesi",
+          "sq": "listë përbërësish",
+          "uk": "список інгредієнтів",
+          "ar": "قائمة المكونات",
+          "fa": "فهرست مواد اولیه"
+        }
+      ]
+    }
+  }
+}

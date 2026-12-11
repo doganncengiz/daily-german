@@ -1,0 +1,430 @@
+{
+  "id": "minijob",
+  "kurz": "Minijob",
+  "untertitel": "Leyla klärt Urlaub und Versicherung vor der ersten Schicht",
+  "bereich": "Arbeit und Geld",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Leylas neuer Samstag",
+      "absaetze": [
+        "Leyla beginnt einen Minijob in einer *Bäckerei*. Sie arbeitet dort am Samstag. Vor dem ersten Tag liest sie den *Vertrag*. Darin stehen ihre Aufgaben, die Arbeitszeit und der Lohn. Leyla fragt auch nach *Urlaub*. Auch bei einem Minijob gibt es bezahlten Urlaub.",
+        "Eine Frage hat sie noch: Wie ist sie bei Krankheit versichert? Nur mit diesem Job ist sie noch nicht *krankenversichert*. Leyla ruft deshalb ihre Krankenkasse an. Dort klärt sie ihre persönliche Situation. Danach spricht sie mit der Chefin über den Dienstplan. Am ersten Samstag trägt Leyla eine frische Schürze. Sie steht hinter der Theke und begrüßt den ersten *Kunden*. Jetzt kann ihre Schicht beginnen."
+      ],
+      "fragen": [
+        {
+          "q": "Wo beginnt Leyla ihren Minijob?",
+          "o": [
+            "In einer Bäckerei.",
+            "In einem Supermarkt.",
+            "In einem Café."
+          ],
+          "c": 0
+        },
+        {
+          "q": "An welchem Tag arbeitet sie regelmäßig?",
+          "o": [
+            "Am Freitag.",
+            "Am Samstag.",
+            "Am Montag."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Mit wem klärt Leyla ihre Krankenversicherung?",
+          "o": [
+            "Nur mit der Chefin.",
+            "Nur mit ihrer Kollegin in der Bäckerei.",
+            "Mit ihrer Krankenkasse."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Bäckerei",
+          "en": "bakery",
+          "tr": "fırın, ekmekçi",
+          "sq": "furrë buke",
+          "uk": "пекарня",
+          "ar": "مخبز",
+          "fa": "نانوایی"
+        },
+        {
+          "de": "der Vertrag",
+          "en": "contract",
+          "tr": "sözleşme",
+          "sq": "kontratë",
+          "uk": "договір, контракт",
+          "ar": "عقد",
+          "fa": "قرارداد"
+        },
+        {
+          "de": "der Urlaub",
+          "en": "holiday, vacation",
+          "tr": "tatil, izin",
+          "sq": "pushime",
+          "uk": "відпустка",
+          "ar": "إجازة، عطلة",
+          "fa": "تعطیلات، مرخصی"
+        },
+        {
+          "de": "krankenversichert",
+          "en": "covered by health insurance",
+          "tr": "sağlık sigortalı",
+          "sq": "i siguruar nga ana shëndetësore",
+          "uk": "застрахований у медичному страхуванні",
+          "ar": "مغطى بالتأمين الصحي",
+          "fa": "دارای بیمه درمانی"
+        },
+        {
+          "de": "der Kunde",
+          "en": "customer",
+          "tr": "müşteri",
+          "sq": "klient",
+          "uk": "клієнт",
+          "ar": "زبون، عميل",
+          "fa": "مشتری"
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Vor dem ersten Samstag",
+      "absaetze": [
+        "Leyla fand einen Minijob in einer Bäckerei. Sie sollte regelmäßig samstags arbeiten. Vor dem ersten Tag las sie den Vertrag. Ihre *Chefin* erklärte ihr den Lohn, die Aufgaben und die vereinbarten Stunden. Leyla schrieb die Arbeitszeit in ihren Kalender.",
+        "Sie fragte auch nach bezahltem Urlaub. Der gehört grundsätzlich auch zu einem Minijob. Die Zahl der Urlaubstage richtet sich nach den Arbeitstagen, nicht einfach nach der Zahl der Stunden. Für Leyla war das wichtig, weil sie nur an einem festen Tag pro Woche arbeitete.",
+        "Danach rief sie ihre *Krankenkasse* an. Durch den Minijob allein entstand kein eigener Krankenversicherungsschutz. Leyla wollte ihre bestehende *Versicherung* deshalb genau klären. Als auch diese Frage besprochen war, legte sie den Vertrag in ihren Ordner. Am ersten Samstag zog sie ihre *Schürze* an und stellte sich an die *Theke*. Eine Kollegin zeigte ihr, wo die Brötchentüten lagen."
+      ],
+      "fragen": [
+        {
+          "q": "Warum ist für Leylas Urlaub die Zahl der Arbeitstage wichtig?",
+          "o": [
+            "Sie arbeitet jede Woche an unterschiedlich vielen Tagen.",
+            "Sie arbeitet regelmäßig nur an einem Tag pro Woche.",
+            "Sie arbeitet jeden Tag dieselbe Zahl von Stunden."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was trägt Leyla nach dem Gespräch mit der Chefin in den Kalender ein?",
+          "o": [
+            "Den Termin für eine neue Versicherung.",
+            "Die Namen aller neuen Kunden.",
+            "Die vereinbarte Arbeitszeit."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was zeigt die Kollegin Leyla am ersten Samstag?",
+          "o": [
+            "Wo die Brötchentüten liegen.",
+            "Wo der Vertrag unterschrieben wird.",
+            "Wo der Urlaub beantragt wurde."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Chefin",
+          "en": "boss (female)",
+          "tr": "patron, şef (kadın)",
+          "sq": "shefe",
+          "uk": "начальниця",
+          "ar": "مديرة، رئيسة",
+          "fa": "رئیس (زن)"
+        },
+        {
+          "de": "die Krankenkasse",
+          "en": "health insurance fund",
+          "tr": "sağlık sigortası kurumu",
+          "sq": "institucion i sigurimit shëndetësor",
+          "uk": "лікарняна каса",
+          "ar": "صندوق التأمين الصحي",
+          "fa": "صندوق بیمه درمانی"
+        },
+        {
+          "de": "die Versicherung",
+          "en": "insurance",
+          "tr": "sigorta",
+          "sq": "sigurim",
+          "uk": "страхування",
+          "ar": "تأمين",
+          "fa": "بیمه"
+        },
+        {
+          "de": "die Schürze",
+          "en": "apron",
+          "tr": "önlük",
+          "sq": "përparëse",
+          "uk": "фартух",
+          "ar": "مئزر",
+          "fa": "پیش‌بند"
+        },
+        {
+          "de": "die Theke",
+          "en": "counter, bar",
+          "tr": "tezgâh",
+          "sq": "banak",
+          "uk": "прилавок, стійка",
+          "ar": "منضدة",
+          "fa": "پیشخوان"
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Wenige Stunden, klare Vereinbarungen",
+      "absaetze": [
+        "Leyla hatte eine Stelle als Minijobberin in einer Bäckerei gefunden. Jeden Samstag sollte sie hinter der Theke arbeiten. Vor dem Beginn ging sie den Vertrag mit der Chefin durch. Neben Aufgaben und Arbeitszeiten interessierte sie besonders der *Stundenlohn*. Die vereinbarten Stunden mussten zusammen mit dem Verdienst zur geltenden Minijobgrenze passen.",
+        "Leyla fragte, ob sie auch bezahlten Urlaub nehmen konnte. Die Chefin bestätigte das. Für die Berechnung waren die regelmäßigen Arbeitstage entscheidend. Dass Leyla nur wenige Stunden arbeitete, beseitigte ihren *Urlaubsanspruch* nicht. Gemeinsam besprachen sie, wie sie Urlaubswünsche rechtzeitig mitteilen sollte. Leyla notierte die Ansprechpartnerin und die vereinbarte Vorgehensweise.",
+        "Bei der Krankenversicherung wollte sie sich nicht auf Vermutungen verlassen. Sie rief ihre Krankenkasse an und schilderte ihre persönliche Situation. Ein Minijob allein begründet keinen eigenen Versicherungsschutz in der Krankenversicherung. Auch die Hinweise zur *Rentenversicherung* las sie aufmerksam, bevor sie eine Entscheidung über einen möglichen Befreiungsantrag traf. Den unterschriebenen Vertrag und ihre Notizen legte sie zusammen ab. Am ersten Samstag kam sie etwas früher, damit eine Kollegin ihr die Abläufe zeigen konnte. Leyla zog die Schürze an, betrachtete den *Dienstplan* und begann mit dem Einräumen der *Auslage*. Die erste Kundin bestellte zwei Brötchen."
+      ],
+      "fragen": [
+        {
+          "q": "Was muss bei Leylas vereinbarten Stunden und ihrem Verdienst zusammenpassen?",
+          "o": [
+            "Beides muss genau dem Vertrag einer Vollzeitkraft entsprechen.",
+            "Beides muss unabhängig vom vereinbarten Stundenlohn bleiben.",
+            "Beides muss zur geltenden Minijobgrenze passen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was hält Leyla zum Einreichen ihrer Urlaubswünsche fest?",
+          "o": [
+            "Die Ansprechpartnerin und die vereinbarte Vorgehensweise.",
+            "Die Kontonummer der Krankenkasse und den Preis der Schürze.",
+            "Die Namen der Kunden und die Zahl der verkauften Brötchen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum kommt Leyla am ersten Samstag etwas früher?",
+          "o": [
+            "Die Chefin soll vor Arbeitsbeginn den Jahresurlaub auszahlen.",
+            "Eine Kollegin soll ihr vor Arbeitsbeginn die Abläufe zeigen.",
+            "Die Krankenkasse soll vor Arbeitsbeginn ihren Vertrag ändern."
+          ],
+          "c": 1
+        }
+      ],
+      "woerter": [
+        {
+          "de": "der Stundenlohn",
+          "en": "hourly wage",
+          "tr": "saatlik ücret",
+          "sq": "pagë për orë",
+          "uk": "погодинна оплата",
+          "ar": "أجر بالساعة",
+          "fa": "دستمزد ساعتی"
+        },
+        {
+          "de": "der Urlaubsanspruch",
+          "en": "holiday entitlement",
+          "tr": "izin hakkı",
+          "sq": "e drejta për pushim",
+          "uk": "право на відпустку",
+          "ar": "الحق في الإجازة",
+          "fa": "حق مرخصی"
+        },
+        {
+          "de": "die Rentenversicherung",
+          "en": "pension insurance",
+          "tr": "emeklilik sigortası",
+          "sq": "sigurim pensional",
+          "uk": "пенсійне страхування",
+          "ar": "تأمين التقاعد",
+          "fa": "بیمه بازنشستگی"
+        },
+        {
+          "de": "der Dienstplan",
+          "en": "duty roster",
+          "tr": "nöbet çizelgesi",
+          "sq": "orari i turneve",
+          "uk": "графік змін",
+          "ar": "جدول المناوبات",
+          "fa": "برنامه شیفت"
+        },
+        {
+          "de": "die Auslage",
+          "en": "goods on display",
+          "tr": "ürün vitrini",
+          "sq": "mallra të ekspozuara",
+          "uk": "викладка товарів",
+          "ar": "معروضات البيع",
+          "fa": "اجناس ویترین"
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Was Leyla vor der ersten Schicht wissen wollte",
+      "absaetze": [
+        "Für Leyla passte der Minijob in der Bäckerei gut zu ihrem Wochenplan. Sie sollte regelmäßig samstags arbeiten und hatte deshalb vor allem die Verteilung der Stunden im Blick. Im Gespräch mit der Chefin prüfte sie den Vertrag: Welche Aufgaben waren vereinbart, wann begann die Schicht, und welcher Verdienst ergab sich daraus? Die jeweils geltende *Verdienstgrenze* musste bei der Planung berücksichtigt werden.",
+        "Leyla wollte außerdem wissen, wie Urlaub und Krankheit behandelt wurden. Minijobber haben grundsätzlich Anspruch auf bezahlten Erholungsurlaub und unter den gesetzlichen Voraussetzungen auf *Entgeltfortzahlung*. Die Anzahl der regelmäßigen Arbeitstage ist für den Urlaub entscheidend. Leyla arbeitete nur samstags; eine pauschale Übernahme der Urlaubstage einer Vollzeitkraft wäre deshalb nicht passend gewesen. Die Chefin erklärte, wie Urlaubswünsche im Betrieb abgestimmt wurden, und zeigte ihr den dafür vorgesehenen Kalender.",
+        "Anschließend klärte Leyla ihre *Absicherung* mit der Krankenkasse. Der Minijob begründete für sich genommen keinen eigenen Krankenversicherungsschutz. Sie schilderte deshalb ihre bisherige Versicherungssituation und ließ sich erklären, was sie beachten musste. Auch zur Rentenversicherung las sie die Hinweise: Bei einem Minijob mit Verdienstgrenze besteht grundsätzlich Versicherungspflicht; eine *Befreiung* kann beantragt werden. Leyla wollte die Folgen verstehen, bevor sie etwas unterschrieb.",
+        "Die *Arbeitsbedingungen* und ihre Gesprächsnotizen legte sie zu Hause in einen Ordner. Am ersten Samstag kam sie rechtzeitig, zog ihre Schürze an und ließ sich von einer Kollegin die Auslage zeigen. Zunächst lernte sie, welche Tüten für welche Brote gedacht waren. Dann übernahm sie die erste Bestellung und begrüßte die Kundin."
+      ],
+      "fragen": [
+        {
+          "q": "Warum wäre eine pauschale Übernahme der Urlaubstage einer Vollzeitkraft für Leyla unpassend?",
+          "o": [
+            "Die Berechnung richtet sich nach regelmäßigen Arbeitstagen; Leyla arbeitet nur samstags.",
+            "Die Berechnung richtet sich allein nach dem Lohn; Leyla hat noch keinen Lohn erhalten.",
+            "Die Berechnung entfällt bei Samstagsarbeit; Leyla müsste dafür an einem Werktag arbeiten."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche Aussage trifft der Text zur Entgeltfortzahlung im Minijob?",
+          "o": [
+            "Ein Anspruch entfällt grundsätzlich bei geringfügiger Beschäftigung.",
+            "Ein Anspruch besteht unter den gesetzlichen Voraussetzungen.",
+            "Ein Anspruch entsteht allein durch die Ablage des Arbeitsvertrags."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welche Möglichkeit erwägt Leyla bei der Rentenversicherung?",
+          "o": [
+            "Eine automatische Befreiung ohne Antrag durch die Samstagsschicht zu erhalten.",
+            "Eine Befreiung von der Krankenversicherung durch die Rentenversicherung zu ersetzen.",
+            "Eine Befreiung von der grundsätzlich bestehenden Versicherungspflicht zu beantragen."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Verdienstgrenze",
+          "en": "earnings limit",
+          "tr": "kazanç sınırı",
+          "sq": "kufi i të ardhurave nga puna",
+          "uk": "межа заробітку",
+          "ar": "حد الدخل من العمل",
+          "fa": "سقف درآمد شغلی"
+        },
+        {
+          "de": "die Entgeltfortzahlung",
+          "en": "continued payment of wages",
+          "tr": "ücret ödemesinin devamı",
+          "sq": "vazhdim i pagesës së pagës",
+          "uk": "збереження виплати зарплати",
+          "ar": "استمرار دفع الأجر",
+          "fa": "تداوم پرداخت دستمزد"
+        },
+        {
+          "de": "die Absicherung",
+          "en": "insurance protection",
+          "tr": "sigorta güvencesi",
+          "sq": "mbulim sigurimi",
+          "uk": "страховий захист",
+          "ar": "حماية تأمينية",
+          "fa": "پوشش بیمه"
+        },
+        {
+          "de": "die Befreiung",
+          "en": "exemption from an obligation",
+          "tr": "yükümlülükten muafiyet",
+          "sq": "përjashtim nga detyrimi",
+          "uk": "звільнення від обов’язку",
+          "ar": "إعفاء من التزام",
+          "fa": "معافیت از تعهد"
+        },
+        {
+          "de": "die Arbeitsbedingung",
+          "en": "working condition",
+          "tr": "çalışma koşulu",
+          "sq": "kusht pune",
+          "uk": "умова праці",
+          "ar": "شرط عمل",
+          "fa": "شرط کاری"
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein kleiner Job mit konkreten Bedingungen",
+      "absaetze": [
+        "Leyla hatte sich auf einen Minijob in einer Bäckerei beworben, weil die regelmäßige Samstagsschicht in ihren Wochenplan passte. Vor dem ersten Einsatz ging sie die Vertragsunterlagen mit der Chefin durch. Entscheidend waren nicht nur der Stundenlohn und die einzelnen Aufgaben, sondern auch die vereinbarte Arbeitszeit. Aus beidem ergab sich der regelmäßige Verdienst, der mit der jeweils geltenden Minijobgrenze vereinbar sein musste. Eine feste monatliche Stundenzahl ließ sich deshalb nicht unabhängig vom Lohn betrachten.",
+        "Beim Thema Urlaub fragte Leyla genauer nach. Auch geringfügig Beschäftigte hätten grundsätzlich Anspruch auf bezahlten Erholungsurlaub, erklärte die Chefin. Für dessen Berechnung seien die regelmäßigen Arbeitstage maßgeblich. Leylas Samstagstätigkeit erforderte also eine passende *Umrechnung*; der Anspruch verschwand nicht deshalb, weil sie nur wenige Stunden pro Woche arbeitete. Die betrieblichen Abläufe für Urlaubswünsche wurden ebenfalls besprochen. Leyla schrieb auf, wen sie bei Krankheit informieren sollte. Für die Lohnfortzahlung gelten auch im Minijob gesetzliche *Voraussetzungen*.",
+        "Offen war noch ihre Krankenversicherung. Leyla rief ihre Krankenkasse an und schilderte die bisherige Absicherung. Der *Pauschalbeitrag* eines Arbeitgebers begründet im Minijob keinen eigenen Krankenversicherungsschutz als Arbeitnehmerin. Sie wollte daher nicht erst im Krankheitsfall feststellen, dass sie ihre Situation falsch eingeschätzt hatte. Die Hinweise zur grundsätzlich bestehenden Rentenversicherungspflicht las sie ebenfalls. Einen möglichen *Befreiungsantrag* würde sie erst stellen, nachdem sie sich über dessen Folgen informiert hatte. Ihre Fragen notierte sie neben der entsprechenden Vertragsseite.",
+        "Am Abend ordnete Leyla Vertrag und Gesprächsnotizen. Für die erste Schicht legte sie eine saubere Schürze bereit und stellte den Wecker früher als gewöhnlich. In der Bäckerei zeigte eine Kollegin ihr, wie die Auslage eingeräumt und eine Bestellung weitergegeben wurde. Leyla wiederholte die Namen der verschiedenen Brote leise, während sie die Tüten sortierte. Als die erste Kundin eintrat, war die *Einarbeitung* gerade weit genug fortgeschritten, dass sie deren Bestellung selbst aufnehmen konnte."
+      ],
+      "fragen": [
+        {
+          "q": "Warum lässt sich Leylas monatliche Stundenzahl nicht unabhängig vom Stundenlohn festlegen?",
+          "o": [
+            "Beide bestimmen die Zahl ihrer Arbeitstage, die in jedem Minijob einer Vollzeitstelle entsprechen muss.",
+            "Beide bestimmen den regelmäßigen Verdienst, der mit der Minijobgrenze vereinbar sein muss.",
+            "Beide bestimmen den eigenen Krankenversicherungsschutz, der durch jede Samstagsschicht neu entsteht."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welchen möglichen Fehlschluss vermeidet Leyla durch das Gespräch mit ihrer Krankenkasse?",
+          "o": [
+            "Dass der Pauschalbeitrag des Arbeitgebers ihr bereits die Zahl der Urlaubstage einer Vollzeitkraft sichere.",
+            "Dass der Pauschalbeitrag des Arbeitgebers ihr grundsätzlich jeden Anspruch auf Lohnfortzahlung nehme.",
+            "Dass der Pauschalbeitrag des Arbeitgebers ihr schon eigenen Krankenversicherungsschutz verschaffe."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Welche Überlegung bestimmt Leylas Umgang mit dem möglichen Befreiungsantrag?",
+          "o": [
+            "Sie will die Folgen kennen, bevor sie sich für eine Befreiung entscheidet.",
+            "Sie hält die Befreiung für bereits wirksam, weil ihre Schicht nur samstags stattfindet.",
+            "Sie erwartet durch die Befreiung einen eigenen Krankenversicherungsschutz aus dem Minijob."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Umrechnung",
+          "en": "conversion, recalculation",
+          "tr": "yeniden hesaplama",
+          "sq": "rillogaritje",
+          "uk": "перерахунок",
+          "ar": "إعادة حساب",
+          "fa": "محاسبه مجدد"
+        },
+        {
+          "de": "die Voraussetzung",
+          "en": "requirement, condition",
+          "tr": "ön koşul, şart",
+          "sq": "kusht, parakusht",
+          "uk": "передумова, умова",
+          "ar": "شرط، متطلّب",
+          "fa": "پیش‌شرط، شرط"
+        },
+        {
+          "de": "der Pauschalbeitrag",
+          "en": "flat-rate contribution",
+          "tr": "sabit oranlı katkı payı",
+          "sq": "kontribut me normë fikse",
+          "uk": "внесок за фіксованою ставкою",
+          "ar": "اشتراك بنسبة ثابتة",
+          "fa": "حق بیمه با نرخ ثابت"
+        },
+        {
+          "de": "der Befreiungsantrag",
+          "en": "application for exemption",
+          "tr": "muafiyet başvurusu",
+          "sq": "kërkesë për përjashtim nga detyrimi",
+          "uk": "заява про звільнення від обов’язку",
+          "ar": "طلب إعفاء",
+          "fa": "درخواست معافیت"
+        },
+        {
+          "de": "die Einarbeitung",
+          "en": "induction, onboarding",
+          "tr": "işe alıştırma",
+          "sq": "trajnim fillestar në punë",
+          "uk": "введення в посаду",
+          "ar": "تدريب الموظف الجديد",
+          "fa": "آموزش اولیه کار"
+        }
+      ]
+    }
+  }
+}

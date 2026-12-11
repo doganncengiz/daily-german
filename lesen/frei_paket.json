@@ -1,0 +1,431 @@
+{
+  "id": "paket",
+  "kurz": "Paket abholen",
+  "untertitel": "Elira sucht ihre Lieferung am richtigen Ort",
+  "bereich": "Gesundheit und Alltag",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Wo ist Eliras Paket?",
+      "absaetze": [
+        "Elira wohnt in Essen. Sie wartet auf ein *Paket*. Darin sind neue Schuhe. Am Dienstag arbeitet sie lange. Zu Hause findet sie eine *Karte* im Briefkasten. Ihr Paket liegt nicht vor der Tür. Es ist in einer Filiale.",
+        "Elira liest die *Adresse* auf der Karte. Die Filiale ist neben einem Bäcker. Sie öffnet am Mittwoch um neun Uhr. Elira nimmt die Karte und ihren *Ausweis* mit. Am Schalter zeigt sie beides. Die Mitarbeiterin sucht im Regal und findet den Karton. Elira darf das Paket *mitnehmen*. Zu Hause öffnet sie es. Die Schuhe passen. Die Benachrichtigung legt sie zu ihrer Bestellung."
+      ],
+      "woerter": [
+        {
+          "de": "das Paket",
+          "en": "parcel",
+          "tr": "paket",
+          "sq": "pakoja",
+          "uk": "посилка",
+          "ar": "الطرد",
+          "fa": "بسته"
+        },
+        {
+          "de": "die Karte",
+          "en": "notification card",
+          "tr": "bildirim kartı",
+          "sq": "kartela e njoftimit",
+          "uk": "картка-повідомлення",
+          "ar": "بطاقة الإشعار",
+          "fa": "کارت اطلاع‌رسانی"
+        },
+        {
+          "de": "die Adresse",
+          "en": "address",
+          "tr": "adres",
+          "sq": "adresa",
+          "uk": "адреса",
+          "ar": "العنوان",
+          "fa": "نشانی"
+        },
+        {
+          "de": "der Ausweis",
+          "en": "identity document",
+          "tr": "kimlik",
+          "sq": "dokumenti i identitetit",
+          "uk": "посвідчення особи",
+          "ar": "وثيقة الهوية",
+          "fa": "مدرک شناسایی"
+        },
+        {
+          "de": "mitnehmen",
+          "en": "to take with oneself",
+          "tr": "yanına almak",
+          "sq": "marr me vete",
+          "uk": "забирати із собою",
+          "ar": "يأخذ معه",
+          "fa": "با خود بردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist im Paket?",
+          "o": [
+            "Neue Schuhe",
+            "Bücher",
+            "Eine Lampe"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wo liegt das Paket?",
+          "o": [
+            "Vor Eliras Tür",
+            "Bei ihrer Kollegin",
+            "In einer Filiale"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was zeigt Elira am Schalter?",
+          "o": [
+            "Nur ihr Telefon",
+            "Die Karte und ihren Ausweis",
+            "Ihren Mietvertrag"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Die Nachricht im Briefkasten",
+      "absaetze": [
+        "Elira aus Essen bestellte Schuhe im Internet. Als der Paketbote am Dienstag kam, war sie bei der Arbeit. Am Abend lag eine *Benachrichtigung* im Briefkasten. Elira dachte zuerst, dass ihr Paket bei einer Nachbarin sei. Auf der Karte stand aber eine Filiale neben einem Bäcker.",
+        "Sie prüfte auch die *Öffnungszeiten*. Am nächsten Morgen konnte sie vor der Arbeit dort vorbeigehen. Für die *Abholung* nahm sie die Karte und ihren Ausweis mit. Am Schalter fragte die Mitarbeiterin nach ihrem Namen und suchte den Karton im Regal. Elira bekam ihre Schuhe.",
+        "Ihre Kollegin hatte einmal ein Paket an einer *Packstation* abgeholt. Deshalb hatte Elira zuerst nach einem Automaten gesucht. Jetzt wusste sie: Auf der Nachricht steht, wo die eigene Sendung liegt. Auch der Zeitpunkt ist wichtig. Elira wollte nicht zu früh kommen. Sie steckte den Karton in eine große Tasche und trug ihn *vorsichtig* nach Hause."
+      ],
+      "woerter": [
+        {
+          "de": "die Benachrichtigung",
+          "en": "notification",
+          "tr": "bildirim",
+          "sq": "njoftimi",
+          "uk": "повідомлення",
+          "ar": "الإشعار",
+          "fa": "اطلاع‌رسانی"
+        },
+        {
+          "de": "die Öffnungszeiten",
+          "en": "opening hours",
+          "tr": "açılış saatleri",
+          "sq": "orari i hapjes",
+          "uk": "години роботи",
+          "ar": "ساعات العمل",
+          "fa": "ساعات کاری"
+        },
+        {
+          "de": "die Abholung",
+          "en": "collection",
+          "tr": "teslim alma",
+          "sq": "marrja e pakos",
+          "uk": "отримання",
+          "ar": "الاستلام",
+          "fa": "دریافت"
+        },
+        {
+          "de": "die Packstation",
+          "en": "automated parcel locker",
+          "tr": "paket otomatı",
+          "sq": "automati i pakove",
+          "uk": "поштомат",
+          "ar": "خزانة الطرود الآلية",
+          "fa": "کمد خودکار تحویل بسته"
+        },
+        {
+          "de": "vorsichtig",
+          "en": "carefully",
+          "tr": "dikkatlice",
+          "sq": "me kujdes",
+          "uk": "обережно",
+          "ar": "بحذر",
+          "fa": "با احتیاط"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo vermutete Elira das Paket zuerst?",
+          "o": [
+            "Im Büro",
+            "Im Schuhgeschäft",
+            "Bei einer Nachbarin"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum prüfte sie die Öffnungszeiten?",
+          "o": [
+            "Sie wollte den Bäcker anrufen.",
+            "Sie wollte vor der Arbeit zur Filiale.",
+            "Sie wollte dort eine Stelle suchen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was hatte ihre Kollegin benutzt?",
+          "o": [
+            "Eine Packstation",
+            "Einen Lieferwagen",
+            "Einen Briefkasten in der Schule"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Nicht jeder Abholort ist gleich",
+      "absaetze": [
+        "Als Elira am Dienstag von ihrer Arbeit in Essen zurückkam, suchte sie vergeblich nach dem bestellten Schuhkarton. Stattdessen fand sie eine Karte im Briefkasten. DHL hatte die *Sendung* nach dem erfolglosen Zustellversuch in einer Filiale hinterlegt. Elira las zunächst nur den Namen der Straße und dachte an die Packstation, die ihre Kollegin dort einmal benutzt hatte.",
+        "Erst beim genaueren Lesen erkannte sie, dass sie zu einem Schalter neben dem Bäcker musste. In der *Sendungsverfolgung* prüfte sie, ob das Paket bereits zur Abholung bereitlag. Außerdem sah sie nach, ab wann sie kommen konnte und welche Öffnungszeiten für die Filiale galten. Sie wollte den Weg nicht umsonst machen.",
+        "Am Mittwoch nahm sie ihren Ausweis und die Benachrichtigung mit. Die Mitarbeiterin verglich den Namen und holte den Karton aus dem Regal. Elira fragte, was sie beim nächsten Mal tun könne, wenn sie selbst verhindert sei. Eine andere Person brauche zur Abholung eine *Vollmacht* und ihren eigenen Ausweis; Einzelheiten könne sie auf der Benachrichtigung nachlesen.",
+        "Zu Hause konnte Elira die Schuhe endlich *anprobieren*. Sie passten. Die Karte hob sie noch auf, bis sie die Lieferung vollständig geprüft hatte. Bei der nächsten Bestellung wollte sie die Liefernachricht von Anfang an *aufmerksam* lesen."
+      ],
+      "woerter": [
+        {
+          "de": "die Sendung",
+          "en": "consignment",
+          "tr": "gönderi",
+          "sq": "dërgesa",
+          "uk": "відправлення",
+          "ar": "الإرسالية",
+          "fa": "مرسوله"
+        },
+        {
+          "de": "die Sendungsverfolgung",
+          "en": "parcel tracking",
+          "tr": "gönderi takibi",
+          "sq": "gjurmimi i dërgesës",
+          "uk": "відстеження посилки",
+          "ar": "تتبّع الشحنة",
+          "fa": "رهگیری مرسوله"
+        },
+        {
+          "de": "die Vollmacht",
+          "en": "authorization",
+          "tr": "vekalet, yetki belgesi",
+          "sq": "autorizimi",
+          "uk": "доручення",
+          "ar": "التفويض",
+          "fa": "وکالت‌نامه"
+        },
+        {
+          "de": "anprobieren",
+          "en": "to try on",
+          "tr": "denemek",
+          "sq": "provoj veshjen",
+          "uk": "приміряти",
+          "ar": "يجرّب للقياس",
+          "fa": "پرو کردن"
+        },
+        {
+          "de": "aufmerksam",
+          "en": "attentively",
+          "tr": "dikkatle",
+          "sq": "me vëmendje",
+          "uk": "уважно",
+          "ar": "بانتباه",
+          "fa": "با دقت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum dachte Elira zunächst an eine Packstation?",
+          "o": [
+            "Auf der Karte stand nur Packstation.",
+            "Ihre Kollegin hatte in dieser Straße eine benutzt.",
+            "Ihr Paket war zu groß für die Filiale."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was prüfte sie online?",
+          "o": [
+            "Ob das Paket abholbereit war",
+            "Ob der Bäcker Schuhe verkaufte",
+            "Ob die Nachbarin Urlaub hatte"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was braucht eine andere abholende Person laut Gespräch?",
+          "o": [
+            "Eliras Hausschlüssel",
+            "Eine Kopie der Schuhrechnung allein",
+            "Eine Vollmacht und ihren eigenen Ausweis"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Ein genauer Blick auf den Abholhinweis",
+      "absaetze": [
+        "Elira hatte den Liefertermin ihrer neuen Schuhe nicht mit ihrer Arbeitsschicht in Essen vereinbaren können. Nach dem erfolglosen *Zustellversuch* lag eine Benachrichtigung in ihrem Briefkasten. Darauf wurde eine Filiale als Abholort genannt. Weil eine Kollegin kurz zuvor von einer Packstation in derselben Straße erzählt hatte, wäre Elira beinahe zum falschen Ort gegangen.",
+        "Sie öffnete die Sendungsverfolgung und verglich die Angaben. Das Paket war in einer Filiale neben dem Bäcker *hinterlegt*, nicht im Automaten auf der anderen Straßenseite. Außerdem wurde angegeben, ab wann es abgeholt werden konnte. Elira prüfte die Öffnungszeiten und legte den Ausweis zur Benachrichtigung. Damit hatte sie am nächsten Morgen alles zur Hand.",
+        "Am Schalter erkundigte sie sich, wie eine Abholung durch ihre Nachbarin funktionieren würde. Dazu sei eine schriftliche Bevollmächtigung nötig, erklärte die Mitarbeiterin; die Nachbarin müsse ihren eigenen amtlichen Lichtbildausweis mitbringen. Für bestimmte Sendungen könnten zusätzliche Anforderungen gelten. Elira entschied, ihre Schuhe diesmal selbst mitzunehmen und die Hinweise für einen späteren Fall aufzubewahren.",
+        "Auch bei einer Packstation müsste sie zuerst unterscheiden, ob ein Paket direkt dorthin adressiert oder nach einem Zustellversuch dorthin *umgeleitet* worden wäre. Für benachrichtigte Sendungen lässt sich die Abholung ohne Kundenkonto durchführen; an einem Automaten ohne Bildschirm wird zusätzlich die App benötigt. Elira hatte bisher angenommen, jede Abholung verlange dieselben Schritte. Nun *beachtete* sie die Nachricht genauer. Zu Hause prüfte sie die Schuhe und legte die Unterlagen zur Bestellung. Ein unnötiger Weg war ihr immerhin *erspart* geblieben."
+      ],
+      "woerter": [
+        {
+          "de": "der Zustellversuch",
+          "en": "attempted delivery",
+          "tr": "teslimat girişimi",
+          "sq": "përpjekja për dorëzim",
+          "uk": "спроба доставки",
+          "ar": "محاولة التسليم",
+          "fa": "تلاش برای تحویل"
+        },
+        {
+          "de": "hinterlegen",
+          "en": "to leave for collection",
+          "tr": "teslim alınmak üzere bırakmak",
+          "sq": "lë për t'u marrë",
+          "uk": "залишати для отримання",
+          "ar": "يودع للاستلام",
+          "fa": "برای دریافت گذاشتن"
+        },
+        {
+          "de": "umleiten",
+          "en": "to redirect",
+          "tr": "başka yere yönlendirmek",
+          "sq": "ridrejtoj",
+          "uk": "перенаправляти",
+          "ar": "يعيد توجيه",
+          "fa": "تغییر مسیر دادن"
+        },
+        {
+          "de": "beachten",
+          "en": "to pay attention to",
+          "tr": "dikkate almak",
+          "sq": "i kushtoj vëmendje",
+          "uk": "зважати на",
+          "ar": "يراعي",
+          "fa": "توجه کردن به"
+        },
+        {
+          "de": "ersparen",
+          "en": "to spare",
+          "tr": "kurtarmak",
+          "sq": "kursej",
+          "uk": "позбавляти необхідності",
+          "ar": "يوفّر عناء",
+          "fa": "از زحمت رهانیدن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was verhinderte den Weg zum falschen Ort?",
+          "o": [
+            "Der Vergleich von Karte und Sendungsverfolgung",
+            "Ein Anruf beim Schuhhersteller",
+            "Ein Brief ihrer Kollegin"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was müsste ihre Nachbarin zusätzlich zur Vollmacht mitbringen?",
+          "o": [
+            "Eliras Bankkarte",
+            "Ihren eigenen Lichtbildausweis",
+            "Einen neuen Karton"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wann benötigt man für eine benachrichtigte Sendung zusätzlich die App?",
+          "o": [
+            "An jedem Filialschalter",
+            "Nur bei sehr kleinen Paketen",
+            "An einer Packstation ohne Bildschirm"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein Paket, zwei denkbare Wege",
+      "absaetze": [
+        "Die Benachrichtigung lag zwischen Werbung und einer Rechnung. Elira hatte in Essen neue Schuhe bestellt, war beim Zustellversuch jedoch noch bei der Arbeit gewesen. Sie überflog die Karte und erkannte einen Straßennamen. Dort stehe die Packstation, von der ihre Kollegin erzählt habe, dachte sie. Erst als sie die genaue Bezeichnung las, fiel ihr auf, dass sie einen anderen Abholort *vorausgesetzt* hatte: Das Paket wartete in einer Filiale neben dem Bäcker.",
+        "Bevor sie losging, verglich Elira die Nachricht mit der Sendungsverfolgung. Dort war bereits vermerkt, dass die Lieferung zur Abholung bereitliege. Die Öffnungszeiten passten zu ihrem Arbeitsbeginn am Mittwoch. Sie legte Ausweis und Benachrichtigung in die Tasche und notierte vorsichtshalber die Hausnummer. Wäre sie nur ihrer ersten Vermutung gefolgt, hätte sie am Automaten vergeblich nach einer passenden Auswahl gesucht.",
+        "Am Schalter fragte sie, ob künftig auch ihre Nachbarin eine Sendung abholen könne. Dafür müsse eine *Bevollmächtigung* vorliegen, erläuterte die Mitarbeiterin, und die abholende Person müsse sich selbst ausweisen. Elira wollte ihrer Nachbarin ohnehin nicht einfach den eigenen Ausweis überlassen. Sie nahm sich vor, bei Bedarf die für die konkrete Sendung geltenden Hinweise zu prüfen und die erforderlichen Unterlagen vorzubereiten.",
+        "Die Erfahrung mit ihrer Kollegin ließ sich also nicht *ohne Weiteres* übertragen. Direkt an eine Packstation adressierte Pakete und nach einem erfolglosen Zustellversuch dort hinterlegte Sendungen werden unterschiedlich abgeholt. Für Letztere ist kein Kundenkonto erforderlich; bei einer Station ohne Bildschirm braucht man allerdings die App zur Bedienung. Auch die *Aufbewahrungsfrist* verdient einen Blick, damit eine Sendung nicht zurückgeschickt wird, während man noch auf eine Gelegenheit wartet. Elira nahm ihren Karton entgegen und trug ihn nach Hause. Nachdem sie die Schuhe anprobiert hatte, verstaute sie den Bestellbeleg. Den Abholhinweis legte sie daneben, um den Ablauf bei einer Rückfrage *rekonstruieren* zu können."
+      ],
+      "woerter": [
+        {
+          "de": "voraussetzen",
+          "en": "to assume",
+          "tr": "varsaymak",
+          "sq": "supozoj",
+          "uk": "припускати",
+          "ar": "يفترض",
+          "fa": "فرض گرفتن"
+        },
+        {
+          "de": "die Bevollmächtigung",
+          "en": "authorization",
+          "tr": "yetkilendirme",
+          "sq": "autorizimi",
+          "uk": "уповноваження",
+          "ar": "التفويض",
+          "fa": "اعطای اختیار"
+        },
+        {
+          "de": "ohne Weiteres",
+          "en": "just like that, automatically",
+          "tr": "öylece, doğrudan",
+          "sq": "pa tjetër",
+          "uk": "беззастережно",
+          "ar": "دون تمحيص",
+          "fa": "به‌سادگی"
+        },
+        {
+          "de": "die Aufbewahrungsfrist",
+          "en": "storage period",
+          "tr": "saklama süresi",
+          "sq": "afati i ruajtjes",
+          "uk": "строк зберігання",
+          "ar": "مدة الاحتفاظ",
+          "fa": "مهلت نگهداری"
+        },
+        {
+          "de": "rekonstruieren",
+          "en": "to reconstruct",
+          "tr": "yeniden oluşturmak",
+          "sq": "rindërtoj",
+          "uk": "відтворювати",
+          "ar": "يعيد بناء التسلسل",
+          "fa": "بازسازی کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was hatte Elira voreilig vorausgesetzt?",
+          "o": [
+            "Dass die Schuhe zurückgeschickt seien",
+            "Dass sie zu einer Packstation müsse",
+            "Dass die Nachbarin unterschrieben habe"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum sollte die Nachbarin nicht einfach Eliras Ausweis nehmen?",
+          "o": [
+            "Eliras Ausweis war abgelaufen.",
+            "Die Nachbarin wohnte in einer anderen Stadt.",
+            "Die abholende Person muss sich selbst ausweisen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Weshalb ist die Aufbewahrungsfrist wichtig?",
+          "o": [
+            "Damit die Sendung nicht vor der Abholung zurückgeht",
+            "Damit der Schuhpreis sinkt",
+            "Damit die App kostenlos bleibt"
+          ],
+          "c": 0
+        }
+      ]
+    }
+  }
+}

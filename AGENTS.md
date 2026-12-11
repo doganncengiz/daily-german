@@ -22,18 +22,18 @@ The end goal (not yet fully reached — see Gaps below): every lesson page
 should let a student read the text *and* do an exercise with instant
 feedback, not just read.
 
-## Status snapshot (2026-12-06)
+## Status snapshot (2026-12-11)
 
-- 138 lessons exist (2026-07-09 → 2026-12-06), all as HTML in `lektionen/`.
+- 143 lessons exist (2026-07-09 → 2026-12-11), all as HTML in `lektionen/`.
   The first 14 (07-09 → 07-23) started as plain `.md` and were backfilled
   into the standard HTML lesson format by `convert_md_lessons.py` — see
   Build pipeline. Both the `.md` source and the generated `.html` are kept.
 - There is intentionally no lesson for 2026-11-14/15. The user decided on
   2026-11-17 to skip that weekend, so it should not be backfilled.
-- **85 lessons** (2026-09-10 → 2026-12-06) have a real exercise
+- **90 lessons** (2026-09-10 → 2026-12-11) have a real exercise
   (multiple-choice + a "Lösungen" answers tab). The other 53 have five tabs
   but no graded exercise — see Gaps.
-- `vocab.json` has 1015 entries. Six target languages cover all 138 lessons;
+- `vocab.json` has 1047 entries. Six target languages cover all 143 lessons;
   Spanish, French, and Italian begin with the 2026-09-17 lesson and continue
   forward. The July gap was closed on 2026-09-16 by adding 91 deduplicated
   entries with merged date arrays.
@@ -59,6 +59,101 @@ feedback, not just read.
   `sprechen_teil23.json`. Its two `"offiziell": true` tasks are copied from
   the official Übungstest 1 (pp. 28–29); the format text follows pp. 26 and
   44–45. All other content is written by Codex (brief: `CODEX_SPRECHEN_3.md`).
+- A **Lesen A1–C1** graded reader (added 2026-12-06, modelled on the app
+  "Readle") offers each topic as five short texts, one per level A1, A2, B1,
+  B2 and C1 (about 105 / 140 / 190 / 235 / 280 words; the user found a
+  first, shorter version too short). 103 topics as of 2026-12-11 (newest lesson-based: Firmenpleiten, 2026-12-11, and Organspende, 2026-12-10, told through a nurse without the vote, parties or names; neither has narration yet because the December reader budget is used up). Topics should come
+  from **our own daily lesson preparations** (user's wish, 2026-12-06):
+  Wölfe (lesson 2026-11-24), Stromautobahn (2026-12-04) and Nikolaus
+  (2026-12-05) do; Oktopus, Gummibärchen and Gähnen are older free topics.
+  **No politics** (user's rule): pick lesson topics about nature,
+  technology, everyday life, customs or sport, and retell them so they stay
+  true later (say "im Dezember 2026", not "heute"). Each text has five
+  tappable vocabulary words, three multiple-choice questions and narration. Source data:
+  `lesen/*.json`, one file per topic; `build_lesen.py` generates `website/lesen.html`. See
+  Data schemas. Texts and translations were written by Claude and are not
+  yet reviewed by Codex or a teacher. A **trial back to the start of
+  November 2026** was produced on 2026-12-07 by Claude subagents: 16 more
+  lesson-based topics (1 November to 7 December), with narration. The
+  purpose is to **build up a stock of levelled texts** for a Readle-like
+  app while credit is available (user, 2026-12-07); publishing them is not
+  the goal yet. Names of politicians, ministries and one arms-industry
+  sponsor (BVB topic) were left out on purpose; several C1 texts end with a
+  sentence or two of commentary that is not from the lesson.
+  `CODEX_LESEN.md` holds the production rules and the lesson list; reuse it
+  for further batches and for the still-open review of all 22 topics.
+- **Reader content on 2026-12-09: 101 topics, 505 texts.** 39 retell a
+  lesson (October to December 2026), 62 are "evergreen" everyday-life topics
+  (`frei_*`: Anmeldung, Mietvertrag, Krankmeldung, Kita ...) written from
+  general knowledge, not from a lesson. Codex reviewed the first 37 topics
+  (`lesen/REVIEW_TASK2.md`); Claude then did a fluency pass on all B2/C1
+  texts because that review left filler sentences and references to "die
+  Lektion". Working pattern the user agreed to: **Claude writes, Codex
+  reviews** (the user pastes a one-line prompt into Codex; tasks live in
+  `CODEX_LESEN.md`). Codex fact-checked the 33 evergreen topics against
+  official sources on 2026-12-08 (`lesen/REVIEW_TASK3.md`, 27 files
+  changed); Claude read the result, removed 78 in-text "(Stand 2026)" marks
+  (the date now lives in the field `stand`) and repaired a dozen clumsy
+  sentences. Codex then wrote 14 more evergreen topics (Task 4, `lesen/REVIEW_TASK4.md`;
+  Claude read them, no changes needed): 85 topics, 425 texts. Codex checked the word dictionary on 2026-12-09 (Task 5,
+  `lesen/REVIEW_TASK5.md`: all Albanian entries, 643 legal terms, all
+  lemmas); Claude applied 522 of its 538 corrections and kept plural lemmas
+  such as `die Möbel (Pl.)`. Codex wrote 15 more evergreen topics the same day (Task 6,
+  `lesen/REVIEW_TASK6.md`); Claude read all A1 and C1 texts: facts and
+  language hold, but all five levels share the same three questions and the
+  C1 texts read hedged, like disclaimers. Codex then rewrote the A2–C1
+  questions per level (Task 7, `lesen/REVIEW_TASK7.md`; Claude checked
+  them). Still open: the hedged C1 style of those 15 topics; the new C1
+  questions rest on those sentences, so text and questions must be revised
+  together. No Codex task is open. The user's checklist of all work, in
+  Turkish, is `app/TAKIP.md`; keep it current. The same list is
+  published for the user as an artifact
+  (https://claude.ai/artifact/HdoS8c8xVEqdzV5khcygnc; Claude updates its
+  task rows after each change). Positioning: topics from real life in
+  Germany, sorted by `bereich`.
+- **Reader word dictionary, started 2026-12-08** (for the app's "tap any
+  word", see `app/PLAN.md` phase 1). `lesen_woerterbuch.json` maps a word
+  form as it appears in a text to `lemma` plus `en`, `tr`, `sq`, `uk`, `ar`,
+  `fa`. Lookup: exact form, then with a lower-case first letter. On
+  2026-12-11 it holds 10,968 forms and covers every word of all 103 topics
+  including titles, questions and options (`python3 lesen_woerter.py --all`
+  shows 0 unresolved; Codex Task 9 added the 1,037 title/question forms,
+  sampled by Claude). The 918 forms before that were
+  checked in full by Codex, Task 8: 40 forms corrected, 7 rejected because
+  they split holiday names or gave a rare technical base verb)
+  (written by Opus subagents, sampled by Claude, not yet checked by native
+  speakers; the agents named Albanian as their weakest language). Forms
+  from topics added later are missing until the next top-up. `python3 lesen_woerter.py` reports coverage, `--tsv <level>`
+  lists the missing forms with an example sentence. Rule for entries: a
+  verb stem or prefix that occurs detached (`ruft … an`) gets the base
+  verb's meaning plus the separable verb in brackets, never only the
+  separable verb; prepositions keep their general meaning. Not yet read by
+  the build or the website.
+- **Azure speech, 2026-12-09:** key and region are in `.env` (git-ignored;
+  Python's `urllib` fails on this machine's TLS chain, call the API with
+  `curl`). Voice samples are in `stimmproben/` (git-ignored). The user
+  chose the standard de-DE voices except Bernd and Gisela (15 voices; no Austrian or Swiss accents). Reader audio is made by
+  `generate_lesen_audio.py` (voice pools per level: naturally slow voices for
+  A1/A2, fast ones for B2/C1, picked by hash of topic id and level; small
+  rate correction per voice; monthly character budget logged in
+  `azure_usage.json`); `generate_audio.py` now only makes lesson audio
+  (still Piper) and keeps the `lesen-*` manifest entries. December 2026:
+  A1–B1 generated (303 files, 48 kbit, 134 MB); B2–C1 follow in January. Decided: stay on the free tier (500,000
+  characters a month), spend at most 350,000 a month on reader texts and
+  keep the rest for the daily lessons, which will also move to Azure.
+- **Reader narration is paused (user, 2026-12-07).** The user wants a more
+  natural voice than Piper and chose **Microsoft Azure neural voices** for
+  the reader (free tier: 0.5 million characters a month for standard neural
+  voices; our 185 texts are about 250,000). Waiting for the user's Azure
+  Speech key and region; nothing is implemented yet. Until then do **not**
+  generate more `audio/lesen-*.mp3` with Piper: 151 of 185 texts have Piper
+  audio, the 34 missing ones are October topics, and Piper aborted
+  (SIGABRT) on repeated runs there. Lesson narration stays on Piper.
+- A **mobile app** version of the reader is being planned (user,
+  2026-12-07): public App Store, iPhone first. It lives in `app/` and has
+  its own brief, **`app/AGENTS.md`**; read that before touching anything
+  there. Planning only so far, no code. October 2026 was added to the reader
+  the same day (15 topics), so there are 37 topics.
 - Existing translations are machine-generated and **not yet checked by
   native speakers**. `PROMPTS.md` has a ready-to-use ChatGPT prompt for a
   first-pass QA sweep.
@@ -115,60 +210,43 @@ card's paragraph text, read aloud in German.
 **v1 was browser-based `window.speechSynthesis` (no files, but poor/uneven
 quality and no punctuation-aware pacing). Replaced same-day** after hearing
 the actual quality — too inconsistent across devices, didn't pause properly
-at commas/periods. v2 uses a local neural TTS engine instead:
+at commas/periods. v2 (2026-09-30) used Piper, a local offline TTS engine
+with the voice "Thorsten". **v3 (2026-12-10, user: "from now on") uses
+Azure neural voices:**
 
-- **`generate_audio.py`** synthesizes one MP3 per Lesetext card using
-  **Piper** (github.com/OHF-Voice/piper1-gpl), an open-source offline neural
-  TTS engine. Genuinely free — no API key, no per-character cost, runs
-  entirely on this machine. Output: `audio/<lesson-date>-<card-index>.mp3`
-  (48kbps mono, via `lameenc` — no `ffmpeg` needed either).
-- **Voice: `thorsten-high` by default**, confirmed by ear on 2026-09-30
-  against 5 alternatives (a medium-quality Thorsten variant + 4 speakers
-  from a 236-speaker multi-voice model) — stays the default because it's
-  the only "high" quality-tier German voice available and clearly the most
-  natural overall. `thorsten-emotional-medium` (same speaker, different
-  model, lower quality tier) sounded more natural for *some* specific texts
-  despite that, so it's available as a **per-lesson opt-in override**, not
-  a wholesale switch: add `{"YYYY-MM-DD": "thorsten-emotional-medium"}` to
-  `voice_overrides.json` (project root, git-tracked, `{}` by default) —
-  applies to every card in that lesson. `VOICES` in `generate_audio.py` is
-  the registry of known voices if a third one is ever added. Changes to a
-  lesson's reading text, voice override, model, or synthesis settings are
-  detected through `audio/manifest.json`; rerunning the generator rebuilds
-  only the affected MP3s.
-- It needs its own Python environment because piper-tts/lameenc are real
-  dependencies, unlike every other script in this repo (stdlib-only by
-  design): `.venv-audio/` (gitignored, created by
-  `python3 -m venv .venv-audio && ./.venv-audio/bin/pip install piper-tts lameenc`).
-  Run generation with `./.venv-audio/bin/python3 generate_audio.py`, **not**
-  plain `python3`. The venv is macOS-only: the scheduled Cowork task's Linux shell
-  cannot execute it, so lessons it creates (2026-11-12 onward) stay without
-  narration until `generate_audio.py` is run on the Mac and the site rebuilt.
-- First run downloads the ~114MB voice model into `.tts-voices/`
-  (gitignored) automatically. Downloads are written atomically and verified
-  against the SHA-256 checksums in `VOICES`. Piper's macOS wheel (1.8.0) has
-  a packaging bug where its own bundled espeak-ng phoneme data fails to load in place;
-  the fix is a *copy* of that data at `.tts-espeak-data/` (gitignored, also
-  built automatically), pointed to via the `ESPEAK_DATA_PATH` env var. This
-  was found by trial and error, not fully understood — if a future
-  piper-tts release fixes the underlying bug, this workaround can go.
-- **`audio/*.mp3` files and `audio/manifest.json` ARE committed** (unlike `.venv-audio/`,
-  `.tts-voices/`, `.tts-espeak-data/`) — they're lesson content that took
-  real local compute to produce, not reproducible tooling, same reasoning
-  as committing `lektionen/*.html` rather than regenerating it from
-  scratch each time.
-- Generation is idempotent and incremental: it fingerprints normalized text,
-  the selected voice, model checksum, and synthesis settings. It skips an MP3
-  only when the stored fingerprint still matches, so edits automatically
-  regenerate stale narration while unchanged files remain untouched
-  (~15–25 seconds of local compute per changed card).
+- **`generate_audio.py`** (plain `python3`, no venv) writes one MP3 per
+  Lesetext card to `audio/<lesson-date>-<card-index>.mp3` with Azure. The
+  Azure plumbing (`.env` key, curl, `VOICES`, usage log) is imported from
+  `generate_lesen_audio.py`. Voice: `LESSON_VOICE` (Seraphina, normal pace;
+  picked by Claude, the user may change it); `voice_overrides.json` (`{}` by
+  default) can map a lesson date to another `VOICES` key.
+- **Old lessons keep their Piper MP3** as long as the card text is
+  unchanged: the script still computes the old Piper fingerprint to
+  recognise them, but Piper itself is no longer needed. A new card or a
+  changed text gets Azure audio. Converting all 186 old cards would cost
+  about 330,000 characters; not decided yet. From 2026-12-10 on, lessons are
+  Azure. `.venv-audio/`, `.tts-voices/`, `.tts-espeak-data/` are leftovers
+  of Piper and can be deleted once nobody wants Piper back.
+- **Budget:** reader (`generate_lesen_audio.py`, up to 350,000 a month) plus
+  "other" (lessons and Sprechen dialogues) stop at `TOTAL_MONTHLY_LIMIT`
+  (490,000; free tier is 500,000), logged in `azure_usage.json`. A lesson
+  card costs about 2,000 characters.
+- **`generate_sprechen_audio.py`** narrates the Sprechen Teil 2/3 model
+  dialogues as `audio/sprechen-t<teil>-<aufgabe>.mp3`, A and B with two
+  voices (pair picked by hash from `PAIRS`), slightly slow (B1 pace). The
+  Sprechen page shows a native `<audio>` player above a dialogue whose MP3
+  exists.
+- **`audio/*.mp3` files and `audio/manifest.json` ARE committed** — they cost
+  budget to produce. Each generator keeps the other generators' manifest
+  entries (`lesen-*`, `sprechen-*`, lesson dates).
+- Generation is incremental: a fingerprint of text, voice, rate and format
+  is stored per file, so a rerun only requests new or changed texts.
 - `build_site.py` copies `audio/*.mp3` into `website/audio/` before running
   `patch_audio.py`, which only inserts a player for a card if that MP3
   already exists in the target — a lesson with no generated audio yet
   simply gets no player (same "best effort" pattern as `patch_uebung.py`
   and its `uebungen/uebung_*.json` files). **So: after adding a new lesson, run
-  `./.venv-audio/bin/python3 generate_audio.py` before `python3
-  build_site.py`**, or the new lesson will publish without narration until
+  `python3 generate_audio.py` before `python3 build_site.py`**, or the new lesson will publish without narration until
   the next time both are run.
 
 `patch_audio.py` only touches `website/*.html` (like the other patch
@@ -182,21 +260,26 @@ very next build with no extra step.
 
 ```
 lektionen/                      all source lesson files, see below
-vocab.json                      master dictionary: vocab from all 138 lessons
+vocab.json                      master dictionary: vocab from all 142 lessons
 praepositionsverben.json        154 verb/preposition entries imported from the teacher workbook
 uebungen/                       dated exercise data, kept out of the project root
-  uebung_YYYY-MM-DD.json        exercise content for one lesson (85 exist so far)
+  uebung_YYYY-MM-DD.json        exercise content for one lesson (90 exist so far)
 build_site.py                   orchestrator: builds website/index.html + copies lessons, then calls the five scripts below
 build_dict.py                   generates website/woerterbuch.html from vocab.json
 build_prep_verbs.py             generates website/verben-mit-praepositionen.html (reference + 10-question game)
 sprechen_themen.json            B2 speaking-exam phrase bank: general Redemittel + the 8 official Teil 1A topics
 sprechen_teil23.json            B2 speaking exam Teil 2 and 3: Redemittel, practice tasks, model dialogues
 build_sprechen.py               generates website/sprechen-b2.html from both sprechen_*.json files
+lesen/                          graded reader: one JSON file per topic, five texts each (A1, A2, B1, B2, C1)
+build_lesen.py                  generates website/lesen.html from lesen/*.json
+build_feed.py                   app content feed website/feed/v1/ (index + one file per topic), run by build_site.py with --strict; spec in app/FEED.md
+lesen_trennbar.json             separable-verb pairs per topic/level for the feed (check with check_trennbar.py)
 patch_vocab_lang.py             injects the language dropdown into each lesson's vocab table (mutates website/*.html)
 patch_uebung.py                 converts a lesson's exercise into a/b/c multiple choice + adds a Lösungen tab (mutates website/*.html), only for lessons with a matching uebungen/uebung_*.json
 patch_audio.py                  inserts an <audio> player into every Lesetext card that has a matching audio/*.mp3 (mutates website/*.html) — see below
-generate_audio.py               generates audio/<date>-<i>.mp3 lesson narration via local Piper TTS — needs .venv-audio/, see below
-voice_overrides.json            {} by default — maps specific lesson dates to a non-default TTS voice, see below
+generate_audio.py               generates audio/<date>-<i>.mp3 lesson narration with Azure (Piper until 2026-12-09), see below
+generate_sprechen_audio.py      generates audio/sprechen-t<teil>-<nr>.mp3 for the Sprechen model dialogues (Azure, two voices)
+voice_overrides.json            {} by default — maps specific lesson dates to another Azure voice key, see below
 audio/                          generated MP3 narration, one file per Lesetext card — COMMITTED (unlike website/), see below
 audio/manifest.json             generated fingerprints that keep MP3 narration in sync with lesson text and voice settings — COMMITTED
 convert_md_lessons.py           one-off/rerunnable: turns a lektionen/German_Lesson_*.md into the standard *.html format (see below)
@@ -210,7 +293,7 @@ material/                       background reference only — NOT wired into the
 ### `lektionen/` — source lesson files
 
 ```
-German_Lesson_YYYY-MM-DD.html   one per lesson, 138 total (2026-07-09 → 2026-12-06)
+German_Lesson_YYYY-MM-DD.html   one per lesson, 143 total (2026-07-09 → 2026-12-11)
 German_Lesson_YYYY-MM-DD.md     the 14 earliest lessons (07-09..07-23) in their original
                                  plain-Markdown form, kept alongside the .html generated
                                  from them — treat the .md as the source of truth for
@@ -290,7 +373,8 @@ This regenerates everything under `website/`:
 4. Calls `build_dict.py` → `website/woerterbuch.html`.
 5. Calls `build_prep_verbs.py` → generates the searchable prepositional-verbs
    reference and its random ten-question game.
-   It then calls `build_sprechen.py` → `website/sprechen-b2.html`.
+   It then calls `build_sprechen.py` → `website/sprechen-b2.html` and
+   `build_lesen.py` → `website/lesen.html`.
 6. Calls `patch_vocab_lang.py` → adds the language dropdown to every lesson's
    vocab table in `website/`.
 7. Calls `patch_uebung.py` → adds the MCQ exercise + Lösungen tab to any
@@ -444,6 +528,54 @@ Never edit the `"offiziell": true` entries (official telc wording). The
 page keeps the last Teil/step in `dg-sprechen-view` and the chosen card per
 Teil in `dg-sprechen-t2` / `dg-sprechen-t3`.
 
+**`lesen/*.json`** — graded reader (page "Lesen A1–C1"), one topic per
+file. A topic that retells a lesson is named `<lesson date>_<id>.json` and
+carries that date; a free topic is named `frei_<id>.json` and has no date:
+```json
+{
+  "id": "woelfe", "kurz": "Wölfe", "untertitel": "...",
+  "datum": "2026-11-24",
+  "artikel": "Freizeit",
+  "bereich": "Natur und Wissen",
+  "texte": { "A1": {
+    "titel": "...",
+    "absaetze": ["paragraph with *marked* words", "..."],
+    "woerter": [ {"de": "das Meer", "en": "...", "tr": "...", "sq": "...", "uk": "...", "ar": "...", "fa": "..."} ],
+    "fragen": [ {"q": "...", "o": ["a", "b", "c"], "c": 1} ]
+  } }
+}
+```
+`artikel` is only set when the source is one article of a weekend lesson.
+`bereich` is required (added 2026-12-07) and is the area of life the topic
+belongs to: `Ämter und Papiere`, `Unterwegs`, `Arbeit und Geld`,
+`Feste und Bräuche`, `Freizeit und Sport`, `Natur und Wissen`, `Wohnen`,
+`Gesundheit und Alltag` or `Familie und Lernen`. The website
+does not show it yet; the planned app (`app/AGENTS.md`) sorts topics by it.
+`stand` (optional, `"2026-12"`) is the month in which the rules in an
+evergreen topic were last checked against official sources; the build
+ignores it, the app can show it. Never write "(Stand 2026)" inside a text.
+The page lists topics in a dropdown grouped by the month of `datum`, newest
+first, with free topics last under "Weitere Themen", and links each dated
+topic back to its lesson. (The first version used one chip per topic; the
+dropdown replaced it so the list can grow to dozens of topics.)
+Every topic needs all five levels. A word between `*asterisks*` in
+`absaetze` becomes a tappable word; the n-th marked word belongs to
+`woerter[n]` (dictionary form, nouns with article), so the counts must match
+— `build_lesen.py` stops with an error if they don't, or if a translation
+is missing. `id` is used in file names and localStorage, so keep it
+lowercase ASCII and never rename it. The page offers English, Turkish,
+Albanian, Ukrainian, Arabic and Persian through the shared `dg-lang` key
+(es/fr/it fall back to English without being overwritten, as on Sprechen
+B2). Tapping a word shows its translation in a bar fixed to the bottom of
+the screen. A level counts as done (✓ on its chip) once all three questions
+are answered correctly; state lives in `localStorage["dg-lesen-thema"]`,
+`["dg-lesen-niveau"]` and `["dg-lesen-done"]`. Narration comes from
+`generate_lesen_audio.py` (Azure), which writes `audio/lesen-<id>-<level>.mp3`;
+the page shows a player only for texts whose MP3 exists, and shares the
+saved speed `dg-audio-rate` with the lessons.
+**After adding or editing reader texts, run
+`python3 generate_lesen_audio.py` before `python3 build_site.py`.**
+
 ## Design system / hard constraints
 
 These are load-bearing — breaking any of them breaks the site for students on
@@ -478,7 +610,7 @@ Design prompt; keep both in sync if either changes.)
 
 Roughly in priority order for reaching the "read + do an exercise" goal:
 
-1. **53 of 138 lessons have no exercise.** Only 2026-09-10 through 2026-12-06
+1. **53 of 141 lessons have no exercise.** Only 2026-09-10 through 2026-12-09
    have an `uebungen/uebung_*.json`. Backfilling older lessons (or accepting that
    exercises start from Sep 10 onward) is an open decision, not made yet.
 2. **887 existing vocab translations are unreviewed machine output.**
@@ -504,8 +636,22 @@ Roughly in priority order for reaching the "read + do an exercise" goal:
   `python3 build_site.py` and spot-check the relevant page in `website/`
   before considering the task done.
 - After adding a new lesson, also run
-  `./.venv-audio/bin/python3 generate_audio.py` (before `build_site.py`) so
+  `python3 generate_audio.py` (before `build_site.py`) so
   it gets narration too — it's a separate step on purpose, see "Read-aloud".
+- **Daily reader topic (user's wish, 2026-12-07).** When you prepare a new
+  lesson, also write its five-level reader version as
+  `lesen/<date>_<id>.json`, following the rules in `CODEX_LESEN.md`
+  ("Rules for each topic") and the `lesen/*.json` schema. On weekends use
+  the Freizeit article unless another one suits better. Skip the day if the
+  topic is political (coalitions, budget, pensions, strikes, taxes, defence,
+  court rulings) or a match report, or if the same subject already has a
+  reader topic. Check with `python3 build_lesen.py website`. Narration for
+  it comes from `generate_lesen_audio.py` (Azure, monthly budget).
+  Since the feed build runs with `--strict`, `build_site.py` now **stops**
+  if any word of the new topic is missing from `lesen_woerterbuch.json`:
+  add the forms that `python3 lesen_woerter.py --tsv-all <level>` lists,
+  and add detached separable verbs of the topic to `lesen_trennbar.json`
+  (check with `python3 check_trennbar.py`).
 - If you're about to do something structural (restructure folders, change the
   hosting target, rewrite a build script's approach), check with the user
   first — this file documents current state, it doesn't pre-authorize

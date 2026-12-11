@@ -1,0 +1,432 @@
+{
+  "id": "volkshochschule",
+  "kurz": "Volkshochschule",
+  "untertitel": "Amira sucht einen Nähkurs nach der Arbeit",
+  "bereich": "Familie und Lernen",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Amira möchte nähen lernen",
+      "absaetze": [
+        "Amira lebt in Leipzig. An ihrer Jacke ist ein Loch. Sie möchte die Jacke selbst reparieren. Im Internet findet sie einen *Nähkurs* an der Volkshochschule. Der Kurs ist am Abend. Das passt zu ihrer *Arbeit*.",
+        "Amira ruft dort an. Im ersten Kurs ist kein *Platz* mehr frei. Die Mitarbeiterin zeigt ihr einen anderen Termin. Amira meldet sich dafür an. Sie bekommt eine Nachricht und liest sie genau. Sie soll eine Schere und ein Stück *Stoff* mitbringen.",
+        "Am ersten Abend sitzt Amira neben einem anderen Anfänger. Die Lehrerin erklärt die Maschine. Amira übt an dem Stoffstück. Ihre erste *Naht* ist schief. Sie lacht und versucht es noch einmal."
+      ],
+      "woerter": [
+        {
+          "de": "der Nähkurs",
+          "en": "sewing course",
+          "tr": "dikiş kursu",
+          "sq": "kursi i qepjes",
+          "uk": "курс шиття",
+          "ar": "دورة خياطة",
+          "fa": "دوره خیاطی"
+        },
+        {
+          "de": "die Arbeit",
+          "en": "work",
+          "tr": "iş",
+          "sq": "puna",
+          "uk": "робота",
+          "ar": "العمل",
+          "fa": "کار"
+        },
+        {
+          "de": "der Platz",
+          "en": "available place",
+          "tr": "kontenjan",
+          "sq": "vendi",
+          "uk": "місце",
+          "ar": "المقعد المتاح",
+          "fa": "جای خالی"
+        },
+        {
+          "de": "der Stoff",
+          "en": "fabric",
+          "tr": "kumaş",
+          "sq": "pëlhura",
+          "uk": "тканина",
+          "ar": "القماش",
+          "fa": "پارچه"
+        },
+        {
+          "de": "die Naht",
+          "en": "seam",
+          "tr": "dikiş",
+          "sq": "tegeli",
+          "uk": "шов",
+          "ar": "الدرزة",
+          "fa": "درز"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum sucht Amira einen Nähkurs?",
+          "o": [
+            "Sie möchte eine neue Stelle finden.",
+            "Ihre Jacke hat ein Loch.",
+            "Ihre Freundin braucht ein Geschenk."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was ist mit dem ersten Kurs?",
+          "o": [
+            "Er findet morgens statt.",
+            "Er wurde schon beendet.",
+            "Er ist voll."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie sieht ihre erste Naht aus?",
+          "o": [
+            "Schief",
+            "Ganz gerade",
+            "Unsichtbar"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Ein anderer Kurs passt auch",
+      "absaetze": [
+        "Amira aus Leipzig wollte eine alte Jacke reparieren. Dafür suchte sie einen Kurs für *Anfänger*. Auf der Internetseite der Volkshochschule fand sie ein passendes Angebot. Die *Kursbeschreibung* erklärte, was man dort lernte und welche Materialien man mitbringen sollte.",
+        "Als Amira anrief, war der Kurs schon voll. Die Mitarbeiterin bot ihr einen anderen Abendkurs an. Amira prüfte die Termine, weil sie tagsüber arbeitete. Der neue Kurs passte. Sie meldete sich an und bekam eine *Bestätigung*. Darin standen der Raum, die Gebühr und die nötigen Sachen. Amira schrieb alles in ihren Kalender.",
+        "Zum ersten Abend brachte sie eine Schere und ein Stück Stoff mit. Die *Kursleiterin* zeigte ihr, wie die Nähmaschine funktionierte. Amira durfte zuerst eine gerade Linie üben. Das war schwieriger als gedacht. Ihr Nachbar im Kurs hatte das gleiche Problem. Sie mussten beide lachen. Amira arbeitete langsam weiter und wurde am Ende etwas *sicherer*."
+      ],
+      "woerter": [
+        {
+          "de": "der Anfänger",
+          "en": "beginner",
+          "tr": "yeni başlayan",
+          "sq": "fillestari",
+          "uk": "початківець",
+          "ar": "المبتدئ",
+          "fa": "مبتدی"
+        },
+        {
+          "de": "die Kursbeschreibung",
+          "en": "course description",
+          "tr": "kurs açıklaması",
+          "sq": "përshkrimi i kursit",
+          "uk": "опис курсу",
+          "ar": "وصف الدورة",
+          "fa": "شرح دوره"
+        },
+        {
+          "de": "die Bestätigung",
+          "en": "confirmation",
+          "tr": "onay",
+          "sq": "konfirmimi",
+          "uk": "підтвердження",
+          "ar": "التأكيد",
+          "fa": "تأییدیه"
+        },
+        {
+          "de": "die Kursleiterin",
+          "en": "course instructor",
+          "tr": "kurs eğitmeni",
+          "sq": "drejtuesja e kursit",
+          "uk": "викладачка курсу",
+          "ar": "مدرّبة الدورة",
+          "fa": "مدرس دوره"
+        },
+        {
+          "de": "sicher",
+          "en": "confident",
+          "tr": "kendinden emin",
+          "sq": "i sigurt",
+          "uk": "впевнений",
+          "ar": "واثق",
+          "fa": "مطمئن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welche Art von Kurs suchte Amira?",
+          "o": [
+            "Eine Prüfung für Schneiderinnen",
+            "Einen Sprachkurs",
+            "Einen Kurs für Anfänger"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum prüfte sie die Termine genau?",
+          "o": [
+            "Sie arbeitete tagsüber.",
+            "Sie wollte ihre Ferien verlängern.",
+            "Sie hatte keine Schere."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was übte sie zuerst?",
+          "o": [
+            "Einen Mantel zuzuschneiden",
+            "Eine gerade Linie zu nähen",
+            "Eine Rechnung zu schreiben"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Vor der Anmeldung genau lesen",
+      "absaetze": [
+        "Das Loch in Amiras Jacke wurde mit jedem Tragen größer. Statt die Jacke wegzuwerfen, wollte sie lernen, kleine Reparaturen selbst auszuführen. Im *Programm* der Leipziger Volkshochschule entdeckte sie einen Nähkurs. Solche Einrichtungen bieten Erwachsenen viele unterschiedliche Lernmöglichkeiten, beispielsweise Sprachen, berufliche Themen und kreative Kurse.",
+        "Amira las die Beschreibung und achtete besonders auf die *Vorkenntnisse*. Der Kurs richtete sich an Anfänger. Als sie anrief, waren allerdings alle Plätze belegt. Man konnte sie auf eine Warteliste setzen oder ihr einen anderen Abendkurs anbieten. Amira entschied sich für das zweite Angebot, nachdem sie die Termine mit ihrem Dienstplan verglichen hatte.",
+        "Vor der *Buchung* prüfte sie die Gebühr und die Hinweise zu Materialien. Außerdem las sie, unter welchen Bedingungen sie von der Anmeldung zurücktreten konnte. Einfach nicht hinzugehen würde eine Anmeldung nicht automatisch beenden. Amira speicherte die Bestätigung und notierte den Unterrichtsraum.",
+        "Zum ersten Abend brachte sie die verlangte Schere und ein Stück Übungsstoff mit. Die Leiterin erklärte die Maschine und gab jedem Zeit zum *Ausprobieren*. Amiras erste Naht verlief schief, doch die nächste war schon besser. Ihre Jacke blieb noch in der Tasche. Zuerst wollte sie die grundlegenden Handgriffe *beherrschen*, bevor sie sich an den beschädigten Stoff wagte."
+      ],
+      "woerter": [
+        {
+          "de": "das Programm",
+          "en": "programme of courses",
+          "tr": "kurs programı",
+          "sq": "programi",
+          "uk": "програма курсів",
+          "ar": "برنامج الدورات",
+          "fa": "برنامه دوره‌ها"
+        },
+        {
+          "de": "die Vorkenntnisse",
+          "en": "prior knowledge",
+          "tr": "ön bilgi",
+          "sq": "njohuritë paraprake",
+          "uk": "попередні знання",
+          "ar": "المعارف السابقة",
+          "fa": "دانش قبلی"
+        },
+        {
+          "de": "die Buchung",
+          "en": "booking",
+          "tr": "rezervasyon",
+          "sq": "rezervimi",
+          "uk": "бронювання",
+          "ar": "الحجز",
+          "fa": "رزرو"
+        },
+        {
+          "de": "das Ausprobieren",
+          "en": "trying something out",
+          "tr": "deneme",
+          "sq": "të provuarit",
+          "uk": "випробування",
+          "ar": "التجربة",
+          "fa": "امتحان کردن"
+        },
+        {
+          "de": "beherrschen",
+          "en": "to master",
+          "tr": "hakim olmak",
+          "sq": "zotëroj",
+          "uk": "опановувати",
+          "ar": "يتقن",
+          "fa": "مسلط بودن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum wählte Amira den anderen Abendkurs?",
+          "o": [
+            "Die Termine passten zu ihrem Dienstplan.",
+            "Er verlangte fortgeschrittene Kenntnisse.",
+            "Sie wollte keine Maschine benutzen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was würde die Anmeldung nicht automatisch beenden?",
+          "o": [
+            "Ein bestätigter Rücktritt nach den Bedingungen",
+            "Eine Absage durch den Veranstalter",
+            "Einfach nicht zum Kurs zu gehen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum blieb die Jacke zuerst in der Tasche?",
+          "o": [
+            "Sie hatte die Jacke verkauft.",
+            "Amira wollte zunächst die Handgriffe üben.",
+            "Der Kurs behandelte nur Papierarbeiten."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Vom Programm zur ersten Übung",
+      "absaetze": [
+        "Amira hatte ihre beschädigte Jacke schon mehrfach wieder in den Schrank gehängt. In Leipzig suchte sie schließlich nach einer Möglichkeit, kleinere Reparaturen selbst zu lernen. Im Onlineprogramm der Volkshochschule fand sie einen Nähkurs, dessen Beschreibung ausdrücklich keine Vorkenntnisse voraussetzte. Die Abendtermine schienen sich mit ihrem Dienstplan vereinbaren zu lassen.",
+        "Bei ihrer telefonischen Anfrage erfuhr sie jedoch, dass das Angebot *ausgebucht* war. Die Mitarbeiterin schlug eine Warteliste vor und nannte zusätzlich einen anderen Kurs. Amira verglich dessen Termine, Lernziele und Materialhinweise mit dem ersten Angebot. Eine andere Kursnummer bedeutete nicht unbedingt einen anderen Schwierigkeitsgrad. Nach dem Vergleich entschied sie sich für den noch verfügbaren Platz.",
+        "Vor der verbindlichen Anmeldung beschäftigte sie sich mit den *Teilnahmebedingungen*. Neben der Kursgebühr konnten je nach Angebot Materialkosten entstehen. Auch die Möglichkeiten eines *Rücktritts* wollte sie kennen, falls sich ihre Arbeitszeiten änderten. Ein bloßes Fernbleiben würde den gebuchten Platz nicht automatisch stornieren. Amira stellte eine Rückfrage, speicherte die Bestätigung und trug alle Unterrichtsabende in ihren Kalender ein.",
+        "Beim ersten Termin legte die Kursleiterin Wert auf eine ruhige Einführung in die Maschine. Amira übte zunächst an einem Stoffrest. Die erste Naht verlief schief, weil sie den Stoff zu stark zog. Nach einem Hinweis führte sie ihn *gleichmäßiger*. Neben ihr saß ein Mann, der ebenfalls noch nie genäht hatte. Sie verglichen ihre Übungsstücke und lachten über die ersten Versuche. Die eigentliche Reparatur verschob Amira auf später; sie wollte die Jacke nicht durch *Ungeduld* weiter beschädigen."
+      ],
+      "woerter": [
+        {
+          "de": "ausgebucht",
+          "en": "fully booked",
+          "tr": "kontenjanı dolmuş",
+          "sq": "me vende të zëna",
+          "uk": "без вільних місць",
+          "ar": "مكتمل الحجز",
+          "fa": "تکمیل ظرفیت‌شده"
+        },
+        {
+          "de": "die Teilnahmebedingungen",
+          "en": "conditions of participation",
+          "tr": "katılım koşulları",
+          "sq": "kushtet e pjesëmarrjes",
+          "uk": "умови участі",
+          "ar": "شروط المشاركة",
+          "fa": "شرایط شرکت"
+        },
+        {
+          "de": "der Rücktritt",
+          "en": "withdrawal from a booking",
+          "tr": "kayıttan vazgeçme",
+          "sq": "tërheqja nga regjistrimi",
+          "uk": "відмова від запису",
+          "ar": "الانسحاب من التسجيل",
+          "fa": "انصراف از ثبت‌نام"
+        },
+        {
+          "de": "gleichmäßig",
+          "en": "evenly",
+          "tr": "düzenli biçimde",
+          "sq": "në mënyrë të njëtrajtshme",
+          "uk": "рівномірно",
+          "ar": "بانتظام",
+          "fa": "یکنواخت"
+        },
+        {
+          "de": "die Ungeduld",
+          "en": "impatience",
+          "tr": "sabırsızlık",
+          "sq": "padurimi",
+          "uk": "нетерпіння",
+          "ar": "نفاد الصبر",
+          "fa": "بی‌صبری"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was verglich Amira beim Ersatzangebot?",
+          "o": [
+            "Nur die Farbe des Programmhefts",
+            "Die Namen aller Teilnehmenden",
+            "Termine, Lernziele und Materialhinweise"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum fragte sie nach den Rücktrittsmöglichkeiten?",
+          "o": [
+            "Sie wollte sofort abreisen.",
+            "Ihre Arbeitszeiten könnten sich ändern.",
+            "Sie hatte die Jacke bereits repariert."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was verbesserte die zweite Übung?",
+          "o": [
+            "Sie führte den Stoff gleichmäßiger.",
+            "Sie zog stärker am Stoff.",
+            "Sie nähte ohne Maschine."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein freier Platz und eine schiefe Naht",
+      "absaetze": [
+        "Die Jacke war zu schade zum Wegwerfen, aber das kleine Loch ließ sich längst nicht mehr übersehen. Amira nahm sich vor, die Reparatur selbst zu lernen. Im Onlineprogramm der Leipziger Volkshochschule stieß sie auf einen Nähkurs, der sich ausdrücklich an Menschen ohne Vorkenntnisse richtete. Hätte sie nur die Überschrift gelesen, hätte sie sich vielleicht sofort angemeldet. Stattdessen prüfte sie Termine, Lernziele und die Hinweise zur *Ausstattung*.",
+        "Der erste Kurs war bereits voll. Am Telefon erläuterte die Mitarbeiterin, Amira könne sich auf die Warteliste setzen lassen oder ein ähnliches Angebot an einem anderen Abend wählen. Sie entschied nicht sofort, sondern verglich beide Beschreibungen. Der alternative Kurs schien dieselben Grundlagen zu vermitteln und passte zu ihrem Dienstplan. Damit war die Frage nach dem Platz gelöst; offen blieb, welche *Verpflichtungen* die Anmeldung mit sich bringen würde.",
+        "Amira las die Bedingungen und fragte nach möglichen zusätzlichen Materialkosten. Auch die Rücktrittsregelung wollte sie verstehen. Falls ihr Arbeitgeber den Dienstplan änderte, müsste sie sich rechtzeitig an die Verwaltung wenden; bloßes *Fernbleiben* wäre keine wirksame Abmeldung. Nachdem sie ihre Fragen geklärt hatte, buchte sie den Kurs, speicherte die Bestätigung und notierte die Raumangabe. Schere und Übungsstoff legte sie schon am Vorabend bereit.",
+        "Im Unterricht merkte Amira, dass eine gerade Naht mehr Aufmerksamkeit verlangte als erwartet. Sie zog am Stoff, statt ihn ruhig durch die Maschine zu führen, und erhielt eine deutlich schiefe Linie. Die Leiterin zeigte ihr den Handgriff noch einmal. Beim zweiten Versuch arbeitete Amira *bedächtiger*. Ihr Nachbar betrachtete sein eigenes Übungsstück und musste ebenfalls lachen. Gemeinsam verglichen sie die Nähte, bis Amira den Unterschied zwischen Ziehen und Führen wirklich spürte. Die Jacke blieb vorerst in der Tasche. Erst wenn die Grundlagen saßen, wollte sie sich an die Reparatur *heranwagen*."
+      ],
+      "woerter": [
+        {
+          "de": "die Ausstattung",
+          "en": "equipment",
+          "tr": "donanım",
+          "sq": "pajisjet",
+          "uk": "оснащення",
+          "ar": "التجهيزات",
+          "fa": "تجهیزات"
+        },
+        {
+          "de": "die Verpflichtung",
+          "en": "obligation",
+          "tr": "yükümlülük",
+          "sq": "detyrimi",
+          "uk": "зобов'язання",
+          "ar": "الالتزام",
+          "fa": "تعهد"
+        },
+        {
+          "de": "das Fernbleiben",
+          "en": "non-attendance",
+          "tr": "katılmama",
+          "sq": "mosparaqitja",
+          "uk": "неявка",
+          "ar": "عدم الحضور",
+          "fa": "حاضر نشدن"
+        },
+        {
+          "de": "bedächtig",
+          "en": "deliberately, carefully",
+          "tr": "ağırbaşlı ve dikkatli",
+          "sq": "me kujdes e ngadalë",
+          "uk": "неквапливо",
+          "ar": "بتأنٍّ",
+          "fa": "با تأنی"
+        },
+        {
+          "de": "sich heranwagen",
+          "en": "to venture to attempt",
+          "tr": "yapmaya cesaret etmek",
+          "sq": "guxoj të provoj",
+          "uk": "наважуватися спробувати",
+          "ar": "يجرؤ على المحاولة",
+          "fa": "جرئت امتحان کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum meldete Amira sich nicht nach der Überschrift sofort an?",
+          "o": [
+            "Sie konnte die Überschrift nicht lesen.",
+            "Sie wollte die Einzelheiten prüfen.",
+            "Sie wollte eine andere Sprache lernen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was wäre keine wirksame Abmeldung?",
+          "o": [
+            "Bloßes Fernbleiben",
+            "Ein nach den Bedingungen bestätigter Rücktritt",
+            "Eine rechtzeitig bearbeitete Stornierung"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welchen Unterschied lernte Amira praktisch kennen?",
+          "o": [
+            "Den zwischen zwei Sprachen",
+            "Den zwischen Barzahlung und Überweisung",
+            "Den zwischen Ziehen und Führen des Stoffes"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

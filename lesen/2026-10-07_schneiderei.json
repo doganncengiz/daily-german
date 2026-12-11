@@ -1,0 +1,429 @@
+{
+  "id": "schneiderei",
+  "kurz": "Schneiderei",
+  "untertitel": "Den Versand selbst machen oder abgeben?",
+  "datum": "2026-10-07",
+  "bereich": "Arbeit und Geld",
+  "texte": {
+    "A1": {
+      "titel": "Zu viele Pakete",
+      "absaetze": [
+        "Sabine Weber hat eine kleine *Schneiderei* in Köln. Dort *nähen* sie und ihr Team Kleidung. Viele Kunden bestellen im Internet. Jeden Tag kommen neue Bestellungen.",
+        "Das Team packt jede Bestellung selbst in einen *Karton*. Dann bringt eine Mitarbeiterin die *Pakete* zur Post. Das dauert jeden Tag viele Stunden. Das Team hat wenig Zeit für das Nähen.",
+        "Frau Weber hat eine Idee. Vielleicht kann eine andere Firma die Pakete *schicken*. Dann hat das Team mehr Zeit. Aber das kostet am Anfang mehr Geld. Frau Weber ist nicht sicher. Die Entscheidung ist schwer. Sie möchte zuerst mit allen Mitarbeiterinnen sprechen."
+      ],
+      "woerter": [
+        {
+          "de": "die Schneiderei",
+          "en": "tailor's shop",
+          "tr": "terzi dükkânı",
+          "sq": "rrobaqepësia",
+          "uk": "кравецька майстерня, ательє",
+          "ar": "محل الخياطة",
+          "fa": "خیاطی (مغازه)"
+        },
+        {
+          "de": "nähen",
+          "en": "to sew",
+          "tr": "dikmek",
+          "sq": "qep",
+          "uk": "шити",
+          "ar": "يخيط",
+          "fa": "دوختن"
+        },
+        {
+          "de": "der Karton",
+          "en": "cardboard box",
+          "tr": "karton kutu, koli",
+          "sq": "kutia e kartonit",
+          "uk": "картонна коробка",
+          "ar": "العلبة الكرتونية",
+          "fa": "کارتن، جعبهٔ مقوایی"
+        },
+        {
+          "de": "das Paket",
+          "en": "parcel, package",
+          "tr": "paket, koli",
+          "sq": "pakoja",
+          "uk": "посилка",
+          "ar": "الطرد",
+          "fa": "بسته"
+        },
+        {
+          "de": "schicken",
+          "en": "to send",
+          "tr": "göndermek",
+          "sq": "dërgoj",
+          "uk": "надсилати",
+          "ar": "يرسل",
+          "fa": "فرستادن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo ist die Schneiderei von Frau Weber?",
+          "o": [
+            "In München",
+            "In Berlin",
+            "In Köln"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wer packt die Bestellungen in Kartons?",
+          "o": [
+            "Das Team",
+            "Die Kunden",
+            "Die Post"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was ist die Idee von Frau Weber?",
+          "o": [
+            "Sie will die Schneiderei schließen.",
+            "Eine andere Firma schickt die Pakete.",
+            "Die Kunden holen die Kleidung selbst ab."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Wer verschickt die Bestellungen?",
+      "absaetze": [
+        "Sabine Weber ist die *Inhaberin* einer kleinen Schneiderei in Köln. Ihr Geschäft bekam im Herbst 2026 immer mehr Bestellungen aus dem Internet. Aber es gab ein Problem: Das Team *verpackte* jede Bestellung selbst und brachte sie zur Post. Das kostete jeden Tag viele Stunden.",
+        "Deshalb hatte Frau Weber eine Idee. Sie wollte den *Versand* an eine andere Firma geben. Sie dachte: „Dann hat mein Team mehr Zeit für das Nähen und für die *Beratung* der Kunden.“ Sie wusste aber, dass das am Anfang mehr Geld kostet.",
+        "Die Mitarbeiterinnen im Versand hatten Fragen. Sie wollten wissen, was dann mit ihrer Arbeit passiert. Frau Weber wollte ihnen neue *Aufgaben* geben, zum Beispiel im Kundenservice. Sie versprach dem Team ein Treffen. Bei diesem Treffen dürfen alle ihre Fragen stellen. Frau Weber sagte, dass die Entscheidung sehr schwer für sie ist."
+      ],
+      "woerter": [
+        {
+          "de": "die Inhaberin",
+          "en": "owner (female)",
+          "tr": "(kadın) işletme sahibi",
+          "sq": "pronarja",
+          "uk": "власниця",
+          "ar": "المالكة، صاحبة المحل",
+          "fa": "صاحب (زن) مغازه، مالک"
+        },
+        {
+          "de": "verpacken",
+          "en": "to pack, to wrap",
+          "tr": "paketlemek",
+          "sq": "paketoj",
+          "uk": "пакувати",
+          "ar": "يعبّئ، يغلّف",
+          "fa": "بسته‌بندی کردن"
+        },
+        {
+          "de": "der Versand",
+          "en": "shipping, dispatch",
+          "tr": "gönderim, sevkiyat",
+          "sq": "dërgimi (i mallrave)",
+          "uk": "відправлення, доставка",
+          "ar": "الشحن، الإرسال",
+          "fa": "ارسال (کالا)"
+        },
+        {
+          "de": "die Beratung",
+          "en": "advice, consultation",
+          "tr": "danışmanlık",
+          "sq": "këshillimi",
+          "uk": "консультація",
+          "ar": "تقديم المشورة",
+          "fa": "مشاوره، راهنمایی"
+        },
+        {
+          "de": "die Aufgabe",
+          "en": "task, duty",
+          "tr": "görev",
+          "sq": "detyra",
+          "uk": "завдання",
+          "ar": "المهمة",
+          "fa": "وظیفه، کار"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was war das Problem in der Schneiderei?",
+          "o": [
+            "Es gab zu wenige Kunden.",
+            "Der Versand kostete jeden Tag viele Stunden.",
+            "Die Post war geschlossen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was wusste Frau Weber über die Kosten?",
+          "o": [
+            "Am Anfang kostet es mehr Geld.",
+            "Es kostet gar nichts.",
+            "Es ist sofort billiger."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was versprach Frau Weber dem Team?",
+          "o": [
+            "Mehr Urlaub",
+            "Ein neues Lager",
+            "Ein Treffen für alle Fragen"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Auslagern oder selbst machen?",
+      "absaetze": [
+        "Sabine Weber führt eine kleine Schneiderei in Köln und stand im Herbst 2026 vor einer schwierigen Entscheidung. Bis dahin verpackte und verschickte ihr Team jede Bestellung selbst. Das kostete viel Zeit, denn jeden Tag gingen mehrere Stunden für *Etiketten*, Kartons und den Weg zur Post verloren. Weil gleichzeitig immer mehr Online-Bestellungen kamen, wurde die Arbeit im *Lager* jede Woche mehr.",
+        "Deshalb überlegte Frau Weber, den Versand *auszulagern*. Sie suchte nach einem Partner, der sich auf den Versand von Textilien spezialisiert hat. Ob sich das finanziell *lohnen* würde, wusste sie noch nicht, denn am Anfang wäre es sogar teurer. Dafür könnte sich ihr Team auf die wichtigen Aufgaben konzentrieren: das Nähen und die Beratung. Außerdem könnte die Schneiderei dann einen Änderungsservice für Kunden anbieten. *Reklamationen* gab es bisher fast keine, und so sollte es auch bleiben.",
+        "Die Mitarbeiterinnen aus dem Versand fragten sich natürlich, was die Änderung für sie bedeutet. Frau Weber wollte auf ihre Wünsche achten und ihnen neue Aufgaben anbieten, zum Beispiel im Kundenservice. Sie versprach ein Treffen, bei dem alle Fragen offen besprochen werden können. „Ich habe völlig unterschätzt, wie schwer so eine Entscheidung ist“, sagte sie."
+      ],
+      "woerter": [
+        {
+          "de": "das Etikett",
+          "en": "label",
+          "tr": "etiket",
+          "sq": "etiketa",
+          "uk": "етикетка, наліпка",
+          "ar": "الملصق",
+          "fa": "برچسب"
+        },
+        {
+          "de": "das Lager",
+          "en": "warehouse, stockroom",
+          "tr": "depo",
+          "sq": "magazina, depoja",
+          "uk": "склад",
+          "ar": "المستودع",
+          "fa": "انبار"
+        },
+        {
+          "de": "auslagern",
+          "en": "to outsource",
+          "tr": "dışarıya yaptırmak, dış kaynağa devretmek",
+          "sq": "ia kaloj një firme të jashtme",
+          "uk": "передавати на аутсорсинг",
+          "ar": "يسند إلى جهة خارجية",
+          "fa": "برون‌سپاری کردن"
+        },
+        {
+          "de": "sich lohnen",
+          "en": "to be worthwhile, to pay off",
+          "tr": "değmek, kârlı olmak",
+          "sq": "ia vlen",
+          "uk": "бути вартим, окупатися",
+          "ar": "يكون مجديًا",
+          "fa": "ارزیدن، به‌صرفه بودن"
+        },
+        {
+          "de": "die Reklamation",
+          "en": "customer complaint",
+          "tr": "(ürün) şikâyeti, reklamasyon",
+          "sq": "ankesa (për mallin)",
+          "uk": "рекламація, скарга на товар",
+          "ar": "شكوى الزبون",
+          "fa": "شکایت مشتری (از کالا)"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum wurde die Arbeit im Lager jede Woche mehr?",
+          "o": [
+            "Weil immer mehr Online-Bestellungen kamen",
+            "Weil Mitarbeiterinnen krank waren",
+            "Weil die Post langsamer wurde"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was wusste Frau Weber noch nicht?",
+          "o": [
+            "Ob es Partner für Textilien gibt",
+            "Wie viele Reklamationen es gab",
+            "Ob sich das Auslagern finanziell lohnt"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was wollte Frau Weber den Mitarbeiterinnen aus dem Versand anbieten?",
+          "o": [
+            "Eine Stelle bei der Post",
+            "Neue Aufgaben, zum Beispiel im Kundenservice",
+            "Ein höheres Gehalt"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Eine Schneiderei prüft ihren Versand",
+      "absaetze": [
+        "Wenn ein kleiner Betrieb wächst, kann der eigene Erfolg zur *Belastung* werden. Diese Erfahrung machte im Herbst 2026 Sabine Weber, Inhaberin einer Schneiderei in Köln. Bislang wurde dort jede Bestellung vom eigenen Team verpackt und verschickt – ein *Aufwand*, der erheblich Zeit kostete: Täglich gingen viele Stunden für Etiketten, Kartons und den Gang zur Post drauf. Da die Zahl der Online-Bestellungen stetig wuchs, nahm die Arbeit im Lager von Woche zu Woche zu.",
+        "Weber erwog deshalb, den Versand an einen Dienstleister abzugeben, und sah sich nach einem Partner um, der auf Textilien spezialisiert ist. Ob sich der Schritt rechnen würde, war offen; fest stand lediglich, dass die Kosten zunächst steigen würden. Dem stand ein klarer Vorteil gegenüber: Das Team könnte sich wieder seinen *Kernaufgaben* widmen, dem Nähen und der Beratung. Zudem ließe sich das Angebot erweitern, etwa um einen Änderungsservice. An der Qualität sollte sich dabei nichts ändern, denn Reklamationen gab es bis dahin so gut wie keine.",
+        "Hinzu kam die Frage, was aus den Mitarbeiterinnen der Versandabteilung wird. Sie wollten wissen, wie sich die Umstellung auf ihre Arbeit auswirkt. Weber kündigte an, in allen Gesprächen *Rücksicht* auf ihre Wünsche zu nehmen und ihnen neue Aufgaben anzubieten, beispielsweise im Kundenservice. Außerdem *sagte* sie ein Treffen zu, bei dem sämtliche Fragen offen besprochen werden sollten. Wie schwer eine solche Entscheidung sei, habe sie völlig unterschätzt, räumte sie ein."
+      ],
+      "woerter": [
+        {
+          "de": "die Belastung",
+          "en": "burden, strain",
+          "tr": "yük, külfet",
+          "sq": "barra, ngarkesa",
+          "uk": "тягар, навантаження",
+          "ar": "العبء",
+          "fa": "بار، فشار"
+        },
+        {
+          "de": "der Aufwand",
+          "en": "effort, expenditure (of time)",
+          "tr": "zahmet, emek ve zaman harcaması",
+          "sq": "mundimi, shpenzimi (i kohës)",
+          "uk": "затрати (часу й зусиль)",
+          "ar": "الجهد والوقت المبذول",
+          "fa": "زحمت، صرف وقت و انرژی"
+        },
+        {
+          "de": "die Kernaufgabe",
+          "en": "core task",
+          "tr": "asıl görev, temel iş",
+          "sq": "detyra kryesore",
+          "uk": "основне завдання",
+          "ar": "المهمة الأساسية",
+          "fa": "وظیفهٔ اصلی"
+        },
+        {
+          "de": "die Rücksicht",
+          "en": "consideration",
+          "tr": "saygı, (birini) gözetme",
+          "sq": "konsiderata, kujdesi (për dikë)",
+          "uk": "зважання, уважність (до когось)",
+          "ar": "المراعاة",
+          "fa": "ملاحظه، رعایت حال"
+        },
+        {
+          "de": "zusagen (sagte … zu)",
+          "en": "to promise, to agree to",
+          "tr": "söz vermek, taahhüt etmek",
+          "sq": "premtoj, jap fjalën",
+          "uk": "обіцяти, давати згоду",
+          "ar": "يتعهّد بـ، يَعِد",
+          "fa": "قول دادن، وعده دادن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was stand bei den Kosten von Anfang an fest?",
+          "o": [
+            "Dass sie zunächst steigen würden",
+            "Dass sie sofort sinken würden",
+            "Dass der Partner sie übernimmt"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welchen Vorteil hätte die Auslagerung für das Team?",
+          "o": [
+            "Es müsste weniger beraten.",
+            "Es könnte sich wieder dem Nähen und der Beratung widmen.",
+            "Es bekäme kürzere Arbeitszeiten."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was räumte Weber ein?",
+          "o": [
+            "Dass sie schon einen Partner gefunden habe",
+            "Dass es viele Reklamationen gebe",
+            "Dass sie die Schwere der Entscheidung unterschätzt habe"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Mehr als eine Rechenaufgabe",
+      "absaetze": [
+        "Ob ein Betrieb eine Aufgabe selbst erledigt oder sie einem Dritten überlässt, erscheint auf den ersten Blick als reine Rechenaufgabe. Dass weit mehr daran hängt, erfuhr im Herbst 2026 Sabine Weber, die in Köln eine kleine Schneiderei führt. Bis dahin hatte ihr Team sämtliche Bestellungen eigenhändig verpackt und zur Post gebracht, was Tag für Tag etliche Stunden *verschlang*. Mit dem wachsenden Online-Geschäft nahm die Arbeit im Lager von Woche zu Woche zu – auf Kosten dessen, was Weber als die eigentlich wichtigen Aufgaben ansieht: des Nähens und der Beratung.",
+        "Weber spielte daher mit dem Gedanken, den Versand einem Dienstleister *anzuvertrauen*, und hielt nach einem Partner Ausschau, der sich auf Textilien spezialisiert hat. Leicht machte sie es sich nicht. Zunächst, so ihre Einschätzung, käme die Auslagerung sogar teurer; ob sie sich je rechnen werde, lasse sich vorab nicht sagen. Demgegenüber stünde ein Gewinn an *Spielraum*: Das Team hätte den Kopf frei für sein eigentliches Handwerk, und das Angebot ließe sich um einen Änderungsservice für Kunden ergänzen. Zugleich wollte sie nichts aufs Spiel setzen, was bislang reibungslos lief – Reklamationen habe es so gut wie keine gegeben, und dabei solle es bleiben.",
+        "Blieb die menschliche Seite. Die Mitarbeiterinnen der Versandabteilung fragten sich verständlicherweise, wie sich die Umstellung auf ihre Arbeit auswirken würde. Weber versicherte, sie werde in allen Gesprächen auf deren Wünsche Rücksicht nehmen und ihnen neue Aufgaben anbieten, etwa im Kundenservice. Überdies stellte sie ein Treffen in Aussicht, bei dem alles *unverblümt* zur Sprache kommen könne. Sie habe, gestand sie, völlig unterschätzt, wie schwer eine solche Entscheidung falle. Entschieden hatte sie sich bis dahin nicht. Wer vor einer ähnlichen Wahl steht, tut gut daran, Vor- und Nachteile zunächst schriftlich *gegenüberzustellen*."
+      ],
+      "woerter": [
+        {
+          "de": "verschlingen",
+          "en": "to swallow up, to consume",
+          "tr": "yutmak, (zaman) alıp götürmek",
+          "sq": "gëlltit, përpin",
+          "uk": "поглинати",
+          "ar": "يلتهم، يستنزف",
+          "fa": "بلعیدن، هدر دادن"
+        },
+        {
+          "de": "anvertrauen",
+          "en": "to entrust",
+          "tr": "emanet etmek, teslim etmek",
+          "sq": "ia besoj",
+          "uk": "довіряти (комусь щось)",
+          "ar": "يأتمن، يعهد بـ",
+          "fa": "سپردن، واگذار کردن"
+        },
+        {
+          "de": "der Spielraum",
+          "en": "leeway, room for manoeuvre",
+          "tr": "hareket alanı, serbestlik payı",
+          "sq": "hapësira e veprimit",
+          "uk": "простір для дій, свобода маневру",
+          "ar": "هامش التحرّك",
+          "fa": "مجال عمل، آزادی عمل"
+        },
+        {
+          "de": "unverblümt",
+          "en": "bluntly, frankly",
+          "tr": "açık açık, dolandırmadan",
+          "sq": "pa dorashka, hapur",
+          "uk": "без натяків, відверто",
+          "ar": "بصراحة تامة، دون مواربة",
+          "fa": "رک و بی‌پرده"
+        },
+        {
+          "de": "gegenüberstellen",
+          "en": "to set side by side, to compare",
+          "tr": "karşılaştırmak, yan yana koymak",
+          "sq": "ballafaqoj, krahasoj",
+          "uk": "зіставляти",
+          "ar": "يقابل بين، يقارن",
+          "fa": "کنار هم گذاشتن، مقایسه کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie schätzte Weber die Kosten der Auslagerung ein?",
+          "o": [
+            "Sie werde sich mit Sicherheit schnell rechnen.",
+            "Zunächst käme sie teurer; ob sie sich rechnet, sei offen.",
+            "Sie sei von Anfang an billiger als der eigene Versand."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was sollte laut Weber so bleiben, wie es ist?",
+          "o": [
+            "Die Zahl der Stunden im Lager",
+            "Der tägliche Gang zur Post",
+            "Dass es so gut wie keine Reklamationen gibt"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was stellte Weber den Mitarbeiterinnen in Aussicht?",
+          "o": [
+            "Ein Treffen, bei dem alles offen besprochen werden kann",
+            "Eine Beteiligung am Gewinn",
+            "Einen Wechsel zum neuen Partner"
+          ],
+          "c": 0
+        }
+      ]
+    }
+  }
+}

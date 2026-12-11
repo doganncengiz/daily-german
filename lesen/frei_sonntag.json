@@ -1,0 +1,431 @@
+{
+  "id": "sonntag",
+  "kurz": "Sonntag",
+  "untertitel": "Linh will einkaufen, aber alle Läden sind zu",
+  "bereich": "Gesundheit und Alltag",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Am Sonntag ist der Supermarkt zu",
+      "absaetze": [
+        "Linh wohnt seit einem Monat in Leipzig. Heute ist Sonntag. Am Abend kommen zwei Freundinnen zum Essen. Linh will kochen. Aber der *Kühlschrank* ist fast leer. Sie braucht Reis und *Gemüse*.",
+        "Linh geht zum Supermarkt an der Ecke. Die Tür ist zu. Auch der kleine Laden daneben ist zu. Linh versteht das nicht. Im Haus trifft sie ihren *Nachbarn*, Herrn Brandt. Er sagt: „Am Sonntag sind die meisten Geschäfte in Deutschland geschlossen.“",
+        "Herr Brandt hat eine Idee. Im *Hauptbahnhof* gibt es einen Laden. Er ist auch am Sonntag offen. Linh fährt mit der Straßenbahn zum Bahnhof. Dort kauft sie Reis und Gemüse. Am Abend kocht sie für ihre Freundinnen. Das Essen *schmeckt* gut."
+      ],
+      "woerter": [
+        {
+          "de": "der Kühlschrank",
+          "en": "fridge",
+          "tr": "buzdolabı",
+          "sq": "frigoriferi",
+          "uk": "холодильник",
+          "ar": "الثلاجة",
+          "fa": "یخچال"
+        },
+        {
+          "de": "das Gemüse",
+          "en": "vegetables",
+          "tr": "sebze",
+          "sq": "perimet",
+          "uk": "овочі",
+          "ar": "الخضروات",
+          "fa": "سبزیجات"
+        },
+        {
+          "de": "der Nachbar",
+          "en": "neighbour",
+          "tr": "komşu",
+          "sq": "fqinji",
+          "uk": "сусід",
+          "ar": "الجار",
+          "fa": "همسایه"
+        },
+        {
+          "de": "der Hauptbahnhof",
+          "en": "main station",
+          "tr": "ana tren garı",
+          "sq": "stacioni qendror i trenit",
+          "uk": "головний вокзал",
+          "ar": "محطة القطار الرئيسية",
+          "fa": "ایستگاه مرکزی قطار"
+        },
+        {
+          "de": "schmecken",
+          "en": "to taste (good)",
+          "tr": "tadı (güzel) olmak",
+          "sq": "ka shije (të mirë)",
+          "uk": "смакувати",
+          "ar": "يكون طعمه لذيذًا",
+          "fa": "خوشمزه بودن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wer kommt am Abend zu Linh?",
+          "o": [
+            "Ihr Nachbar",
+            "Ihre Eltern",
+            "Zwei Freundinnen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was sagt Herr Brandt über den Sonntag?",
+          "o": [
+            "Die meisten Geschäfte sind geschlossen.",
+            "Alle Läden sind bis Mittag offen.",
+            "Die Straßenbahn fährt nicht."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wo kauft Linh am Sonntag ein?",
+          "o": [
+            "Im Supermarkt an der Ecke",
+            "Im Hauptbahnhof",
+            "Bei Herrn Brandt"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Was am Sonntag trotzdem offen hat",
+      "absaetze": [
+        "Linh wohnt seit einem Monat in Leipzig. Am Sonntag wollte sie für zwei Freundinnen kochen. Am Morgen sah sie, dass Reis und Gemüse fehlten. Sie ging zum Supermarkt an der Ecke, aber er war geschlossen. Auch die anderen Läden in der Straße waren zu.",
+        "Im *Treppenhaus* traf sie ihren Nachbarn, Herrn Brandt. Er erklärte ihr, dass die meisten Geschäfte in Deutschland am Sonntag nicht öffnen. Das gilt auch an *Feiertagen*. Es gibt aber *Ausnahmen*: Bäckereien sind oft am Sonntagmorgen ein paar Stunden offen. An einer *Tankstelle* kann man auch einige Lebensmittel kaufen. Und in großen Bahnhöfen haben manche Läden am Sonntag geöffnet.",
+        "Linh fuhr mit der Straßenbahn zum Hauptbahnhof. Dort fand sie alles, was sie brauchte. Am Abend kochte sie für ihre Freundinnen. Jetzt hat sie einen Plan: Wenn sie am Sonntag kochen will, kauft sie schon am Samstag ein. Sie schreibt dann einen *Einkaufszettel*."
+      ],
+      "woerter": [
+        {
+          "de": "das Treppenhaus",
+          "en": "stairwell",
+          "tr": "apartman merdiveni",
+          "sq": "shkallët e pallatit",
+          "uk": "сходова клітка",
+          "ar": "بيت الدرج",
+          "fa": "راه‌پله"
+        },
+        {
+          "de": "der Feiertag",
+          "en": "public holiday",
+          "tr": "resmî tatil günü",
+          "sq": "dita e festës zyrtare",
+          "uk": "святковий день",
+          "ar": "العطلة الرسمية",
+          "fa": "تعطیل رسمی"
+        },
+        {
+          "de": "die Ausnahme",
+          "en": "exception",
+          "tr": "istisna",
+          "sq": "përjashtimi",
+          "uk": "виняток",
+          "ar": "الاستثناء",
+          "fa": "استثنا"
+        },
+        {
+          "de": "die Tankstelle",
+          "en": "petrol station",
+          "tr": "benzin istasyonu",
+          "sq": "pika e karburantit",
+          "uk": "автозаправка",
+          "ar": "محطة الوقود",
+          "fa": "پمپ بنزین"
+        },
+        {
+          "de": "der Einkaufszettel",
+          "en": "shopping list",
+          "tr": "alışveriş listesi",
+          "sq": "lista e blerjeve",
+          "uk": "список покупок",
+          "ar": "قائمة التسوق",
+          "fa": "فهرست خرید"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was fehlte Linh am Sonntagmorgen?",
+          "o": [
+            "Reis und Gemüse",
+            "Brot und Milch",
+            "Geld für den Einkauf"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche Läden sind oft am Sonntagmorgen ein paar Stunden offen?",
+          "o": [
+            "Kleidungsgeschäfte",
+            "Bäckereien",
+            "Alle Supermärkte"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was ist Linhs Plan für die Zukunft?",
+          "o": [
+            "Sie kocht am Sonntag nicht mehr.",
+            "Sie geht immer zur Tankstelle.",
+            "Sie kauft schon am Samstag ein."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Einkaufen am Sonntag: die Regel und die Ausnahmen",
+      "absaetze": [
+        "Linh, die vor einem Monat nach Leipzig gezogen war, hatte für Sonntagabend zwei Freundinnen zum Essen eingeladen. Als sie am Vormittag ihre *Vorräte* prüfte, merkte sie, dass Reis und Gemüse fehlten. Der Supermarkt an der Ecke war jedoch geschlossen, und auch in den anderen Läden der Straße brannte kein Licht.",
+        "Im Treppenhaus begegnete sie ihrem Nachbarn, Herrn Brandt, der ihr die Regel erklärte: In Deutschland bleiben die meisten Geschäfte an Sonn- und Feiertagen geschlossen. Die genauen *Öffnungszeiten* regelt jedes Bundesland selbst, deshalb gibt es kleine Unterschiede. Fast überall dürfen Bäckereien am Sonntag für einige Stunden öffnen. Tankstellen verkaufen ebenfalls Lebensmittel, wenn auch nur eine kleine *Auswahl*. Außerdem haben Geschäfte in großen Bahnhöfen und Flughäfen oft sonntags geöffnet. Restaurants, Cafés, Kinos und Museen sind von der Regel nicht *betroffen*.",
+        "Herr Brandt erwähnte auch, dass es einige verkaufsoffene Sonntage im Jahr gibt, an denen die Läden für einige Stunden öffnen dürfen. Die Termine sind in jeder Stadt anders. An diesem Sonntag war das aber nicht der Fall. Linh fuhr deshalb mit der Straßenbahn zum Hauptbahnhof, wo sie in einem vollen Laden alles Nötige fand. Am Abend kochte sie wie geplant. Seitdem *erledigt* sie ihren Einkauf für das Wochenende schon am Samstag."
+      ],
+      "woerter": [
+        {
+          "de": "der Vorrat",
+          "en": "supply, stock (of food)",
+          "tr": "stok, erzak",
+          "sq": "rezerva, furnizimi",
+          "uk": "запас",
+          "ar": "المؤونة، المخزون",
+          "fa": "ذخیره، آذوقه"
+        },
+        {
+          "de": "die Öffnungszeiten (Pl.)",
+          "en": "opening hours",
+          "tr": "açılış saatleri",
+          "sq": "orari i hapjes",
+          "uk": "години роботи",
+          "ar": "ساعات العمل",
+          "fa": "ساعات کاری"
+        },
+        {
+          "de": "die Auswahl",
+          "en": "selection, range",
+          "tr": "seçenek, çeşit",
+          "sq": "përzgjedhja",
+          "uk": "вибір, асортимент",
+          "ar": "التشكيلة، الخيارات",
+          "fa": "تنوع، انتخاب"
+        },
+        {
+          "de": "betroffen",
+          "en": "affected",
+          "tr": "etkilenen",
+          "sq": "i prekur",
+          "uk": "той, кого це стосується",
+          "ar": "مشمول، متأثر",
+          "fa": "مشمول، تحت تأثیر"
+        },
+        {
+          "de": "erledigen",
+          "en": "to get done, to take care of",
+          "tr": "halletmek",
+          "sq": "kryej, rregulloj",
+          "uk": "залагоджувати, виконувати",
+          "ar": "ينجز",
+          "fa": "انجام دادن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wer regelt die genauen Öffnungszeiten?",
+          "o": [
+            "Jeder Laden allein",
+            "Jedes Bundesland selbst",
+            "Die Bahn"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welche Orte sind von der Sonntagsregel nicht betroffen?",
+          "o": [
+            "Supermärkte und Kaufhäuser",
+            "Möbelhäuser",
+            "Restaurants, Cafés, Kinos und Museen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum fuhr Linh zum Hauptbahnhof?",
+          "o": [
+            "Weil an diesem Sonntag kein verkaufsoffener Sonntag war",
+            "Weil sie eine Freundin abholen wollte",
+            "Weil die Tankstelle geschlossen war"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Sonntagsruhe im Einzelhandel",
+      "absaetze": [
+        "Vier Wochen nach ihrem Umzug nach Leipzig hatte Linh zwei Freundinnen für Sonntagabend zum Essen eingeladen. Erst am Vormittag stellte sie fest, dass ihr wesentliche *Zutaten* fehlten. Vor dem Supermarkt an der Ecke stand sie jedoch vor verschlossenen Türen, und auch die übrigen Geschäfte der Straße waren dunkel.",
+        "Ihr Nachbar, Herr Brandt, dem sie im Treppenhaus begegnete, klärte sie auf: An Sonn- und Feiertagen bleibt der Einzelhandel in Deutschland *grundsätzlich* geschlossen. Die Einzelheiten werden von den Bundesländern in eigenen Gesetzen geregelt, weshalb sich die erlaubten Zeiten von Land zu Land unterscheiden; auch an Werktagen gelten nicht überall dieselben Grenzen.",
+        "Von der Sonntagsregel sind bestimmte Verkaufsstellen *ausgenommen*. Bäckereien dürfen in der Regel einige Stunden öffnen, je nach Landesrecht auch Blumenläden und Kioske. Tankstellen bieten ein begrenztes *Sortiment* an Lebensmitteln an, und in großen Bahnhöfen und Flughäfen sind Geschäfte für den Reisebedarf häufig auch sonntags geöffnet. Gastronomie, Kinos und Museen fallen ohnehin nicht unter diese Vorschriften. Hinzu kommen einzelne verkaufsoffene Sonntage, die von den Städten und Gemeinden häufig aus besonderem Anlass, etwa zu einem Stadtfest, *genehmigt* werden.",
+        "Da an diesem Tag kein solcher Sonntag war, fuhr Linh auf Herrn Brandts Rat mit der Straßenbahn zum Hauptbahnhof. Das Geschäft dort war gut besucht, und an der Kasse hatte sich eine lange Schlange gebildet. Linh bekam trotzdem alles, was auf ihrem Zettel stand, und konnte abends wie geplant kochen. In ihrem Kalender trug sie anschließend für jeden Samstag eine feste Erinnerung an den Wochenendeinkauf ein."
+      ],
+      "woerter": [
+        {
+          "de": "die Zutat",
+          "en": "ingredient",
+          "tr": "malzeme",
+          "sq": "përbërësi",
+          "uk": "інгредієнт",
+          "ar": "المكوّن",
+          "fa": "ماده لازم (برای غذا)"
+        },
+        {
+          "de": "grundsätzlich",
+          "en": "as a general rule",
+          "tr": "kural olarak",
+          "sq": "në parim",
+          "uk": "як правило, в принципі",
+          "ar": "من حيث المبدأ",
+          "fa": "اصولاً، به‌طور کلی"
+        },
+        {
+          "de": "ausgenommen",
+          "en": "exempt, excluded",
+          "tr": "muaf, hariç",
+          "sq": "i përjashtuar",
+          "uk": "виключений (з правила)",
+          "ar": "مستثنى",
+          "fa": "مستثنا"
+        },
+        {
+          "de": "das Sortiment",
+          "en": "product range",
+          "tr": "ürün yelpazesi",
+          "sq": "asortimenti",
+          "uk": "асортимент",
+          "ar": "تشكيلة البضائع",
+          "fa": "مجموعه کالاها"
+        },
+        {
+          "de": "genehmigen",
+          "en": "to approve, to authorise",
+          "tr": "onaylamak, izin vermek",
+          "sq": "miratoj, lejoj",
+          "uk": "дозволяти, затверджувати",
+          "ar": "يرخّص، يوافق على",
+          "fa": "مجوز دادن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wer regelt die Einzelheiten der Ladenöffnung?",
+          "o": [
+            "Die Bundesländer in eigenen Gesetzen",
+            "Die einzelnen Supermärkte",
+            "Die Nachbarn eines Geschäfts"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was bieten Tankstellen an?",
+          "o": [
+            "Alles, was ein Supermarkt hat",
+            "Nur Benzin",
+            "Ein begrenztes Sortiment an Lebensmitteln"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wer genehmigt verkaufsoffene Sonntage?",
+          "o": [
+            "Die Bahnhöfe",
+            "Die Städte und Gemeinden",
+            "Die Bäckereien"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Vor verschlossenen Türen",
+      "absaetze": [
+        "Dass der Sonntag in Deutschland anderen Regeln folgt als die übrigen Wochentage, erfuhr Linh, als sie vier Wochen nach ihrem Umzug nach Leipzig vor einem verschlossenen Supermarkt stand. Für den Abend hatte sie zwei Freundinnen eingeladen, und es fehlte ihr ausgerechnet an den Zutaten, ohne die das geplante Gericht nicht *auskam*. Auch die anderen Läden ihrer Straße waren geschlossen.",
+        "Im Treppenhaus traf sie Herrn Brandt, ihren Nachbarn, der ihre Ratlosigkeit sofort einzuordnen wusste. Sonn- und Feiertage seien in Deutschland als Tage der Arbeitsruhe gesetzlich geschützt, erklärte er; der Einzelhandel bleibe deshalb grundsätzlich geschlossen. Wie lange Geschäfte an Werktagen öffnen dürften und welche Ausnahmen sonntags gälten, lege jedes Bundesland in einem eigenen Gesetz fest. Wer von einem Land in ein anderes ziehe, müsse sich daher mitunter *umstellen*.",
+        "Für Leipzig nannte er ihr allerdings einige Einkaufsmöglichkeiten. Bäckereien dürften nach den örtlichen Regeln zeitweise verkaufen, Tankstellen hielten ein schmales Sortiment bereit, und in großen Bahnhöfen und Flughäfen seien Geschäfte für den Reisebedarf vielfach geöffnet. Daneben gebe es einige verkaufsoffene Sonntage im Jahr, die von den *Kommunen* meist aus Anlass eines Festes oder Marktes freigegeben würden; man erfahre die Termine aus der Lokalpresse oder von der Stadtverwaltung. Gaststätten, Kinos und Museen seien von alldem *unberührt*.",
+        "Linh hätte das Essen notfalls in ein Restaurant verlegen können, entschied sich aber für den Hauptbahnhof. Das Lebensmittelgeschäft dort war so voll, als hätte die halbe Stadt denselben Einfall gehabt. Sie fand dennoch alles, was sie brauchte, und stand rechtzeitig am Herd. Als die Freundinnen beim Essen von ihren eigenen ersten Sonntagen in Deutschland erzählten, holte Linh ihr Handy hervor. Sie richtete eine wöchentliche Erinnerung für den Samstagvormittag ein und *vermerkte* darin, was im Haus nie ausgehen sollte."
+      ],
+      "woerter": [
+        {
+          "de": "auskommen (ohne etwas)",
+          "en": "to manage, to do (without something)",
+          "tr": "(bir şey olmadan) idare etmek",
+          "sq": "ia dal (pa diçka)",
+          "uk": "обходитися (без чогось)",
+          "ar": "يستغني (عن شيء)",
+          "fa": "(بدون چیزی) سر کردن"
+        },
+        {
+          "de": "sich umstellen",
+          "en": "to adjust, to adapt",
+          "tr": "yeni duruma uyum sağlamak",
+          "sq": "përshtatem",
+          "uk": "пристосовуватися, перелаштовуватися",
+          "ar": "يتكيّف",
+          "fa": "خود را وفق دادن"
+        },
+        {
+          "de": "die Kommune",
+          "en": "municipality",
+          "tr": "belediye",
+          "sq": "komuna, bashkia",
+          "uk": "громада, муніципалітет",
+          "ar": "البلدية",
+          "fa": "شهرداری (واحد محلی)"
+        },
+        {
+          "de": "unberührt",
+          "en": "unaffected",
+          "tr": "etkilenmemiş",
+          "sq": "i paprekur",
+          "uk": "такий, якого це не стосується",
+          "ar": "غير متأثر",
+          "fa": "تأثیرنپذیرفته، بدون تغییر"
+        },
+        {
+          "de": "vermerken",
+          "en": "to note down",
+          "tr": "not etmek",
+          "sq": "shënoj",
+          "uk": "занотувати",
+          "ar": "يدوّن",
+          "fa": "یادداشت کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie sind Sonn- und Feiertage laut Herrn Brandt geschützt?",
+          "o": [
+            "Als Tage ohne Straßenbahnverkehr",
+            "Als Tage der Arbeitsruhe",
+            "Als Tage für Stadtfeste"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Woher erfährt man die Termine verkaufsoffener Sonntage?",
+          "o": [
+            "Aus der Lokalpresse oder von der Stadtverwaltung",
+            "Von der Krankenkasse",
+            "Nur im Hauptbahnhof"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was hätte Linh notfalls tun können?",
+          "o": [
+            "Die Freundinnen wieder ausladen",
+            "Bei Herrn Brandt kochen",
+            "Das Essen in ein Restaurant verlegen"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

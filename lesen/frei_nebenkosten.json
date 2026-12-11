@@ -1,0 +1,433 @@
+{
+  "id": "nebenkosten",
+  "kurz": "Nebenkosten",
+  "untertitel": "Ioana bekommt die Abrechnung für das letzte Jahr",
+  "bereich": "Wohnen",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Ein Brief vom Vermieter",
+      "absaetze": [
+        "Ioana wohnt in Nürnberg. Sie zahlt jeden Monat Miete und Nebenkosten. Die Nebenkosten sind zum Beispiel für Heizung, Wasser und *Müll*. Aber wie viel kostet das in einem Jahr? Das weiß am Anfang niemand.",
+        "Im Oktober findet Ioana einen Brief vom Vermieter im *Briefkasten*. Es ist die Abrechnung für das letzte Jahr. Der Vermieter *rechnet*: Wie viel Geld ist von Ioana gekommen? Wie teuer waren Heizung und Wasser wirklich?",
+        "Manchmal ist es zu viel Geld. Dann bekommt man etwas zurück. Das heißt *Guthaben*. Manchmal ist es zu wenig. Dann muss man noch etwas zahlen. Das heißt *Nachzahlung*. Bei Ioana steht unten: Nachzahlung 180 Euro. Der Winter war sehr kalt. Ioana zahlt das Geld."
+      ],
+      "woerter": [
+        {
+          "de": "der Müll",
+          "en": "rubbish, waste",
+          "tr": "çöp",
+          "sq": "mbeturinat",
+          "uk": "сміття",
+          "ar": "النفايات",
+          "fa": "زباله"
+        },
+        {
+          "de": "der Briefkasten",
+          "en": "letterbox",
+          "tr": "posta kutusu",
+          "sq": "kutia postare",
+          "uk": "поштова скринька",
+          "ar": "صندوق البريد",
+          "fa": "صندوق پست"
+        },
+        {
+          "de": "rechnen",
+          "en": "to calculate",
+          "tr": "hesaplamak",
+          "sq": "llogarit",
+          "uk": "рахувати",
+          "ar": "يحسب",
+          "fa": "حساب کردن"
+        },
+        {
+          "de": "das Guthaben",
+          "en": "credit (money you get back)",
+          "tr": "alacak bakiyesi",
+          "sq": "teprica në favorin tuaj",
+          "uk": "переплата, залишок на вашу користь",
+          "ar": "الرصيد الدائن",
+          "fa": "بستانکاری، طلب"
+        },
+        {
+          "de": "die Nachzahlung",
+          "en": "additional payment",
+          "tr": "ek ödeme",
+          "sq": "pagesa shtesë",
+          "uk": "доплата",
+          "ar": "الدفعة الإضافية",
+          "fa": "پرداخت تکمیلی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Von wem kommt der Brief?",
+          "o": [
+            "Von der Bank",
+            "Von einer Nachbarin",
+            "Vom Vermieter"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was ist ein Guthaben?",
+          "o": [
+            "Man bekommt Geld zurück.",
+            "Man muss noch etwas zahlen.",
+            "Man zahlt mehr Miete."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was steht bei Ioana unten im Brief?",
+          "o": [
+            "Guthaben 180 Euro",
+            "Nachzahlung 180 Euro",
+            "Miete 180 Euro"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Ioana muss nachzahlen",
+      "absaetze": [
+        "Ioana wohnt seit zwei Jahren in Nürnberg. Jeden Monat zahlt sie mit der Miete auch Geld für die Nebenkosten. Das ist eine Vorauszahlung, weil der Vermieter die genauen Kosten erst später kennt.",
+        "Im Oktober bekam Ioana einen Brief von der Hausverwaltung. Es war die Abrechnung für das letzte Jahr. Auf zwei Seiten standen viele Zahlen: Heizung, Wasser, Müll, *Hausmeister* und die *Reinigung* vom Treppenhaus. Die Kosten waren höher als Ioanas Vorauszahlungen. Deshalb musste sie 180 Euro nachzahlen.",
+        "Ioana war zuerst *erschrocken*. Die Heizkosten waren hoch, weil der Winter lang und kalt war. Sie *verglich* auch die Vorauszahlungen mit den Zahlen auf ihrem Konto. Alles stimmte. Eine Nachbarin erzählte, dass sie in diesem Jahr Geld zurückbekommt, weil sie wenig geheizt hatte.",
+        "Ioana überwies die 180 Euro. In dem Brief stand auch, dass ihre Vorauszahlung ab Januar ein bisschen *steigt*. So ist die Nachzahlung im nächsten Jahr vielleicht kleiner."
+      ],
+      "woerter": [
+        {
+          "de": "der Hausmeister",
+          "en": "caretaker",
+          "tr": "kapıcı, bina görevlisi",
+          "sq": "kujdestari i ndërtesës",
+          "uk": "доглядач будинку",
+          "ar": "حارس المبنى",
+          "fa": "سرایدار"
+        },
+        {
+          "de": "die Reinigung",
+          "en": "cleaning",
+          "tr": "temizlik",
+          "sq": "pastrimi",
+          "uk": "прибирання",
+          "ar": "التنظيف",
+          "fa": "نظافت"
+        },
+        {
+          "de": "erschrocken",
+          "en": "shocked, startled",
+          "tr": "irkilmiş, korkmuş",
+          "sq": "i tronditur",
+          "uk": "наляканий",
+          "ar": "مفزوع",
+          "fa": "جاخورده، وحشت‌زده"
+        },
+        {
+          "de": "vergleichen",
+          "en": "to compare",
+          "tr": "karşılaştırmak",
+          "sq": "krahasoj",
+          "uk": "порівнювати",
+          "ar": "يقارن",
+          "fa": "مقایسه کردن"
+        },
+        {
+          "de": "steigen",
+          "en": "to rise, go up",
+          "tr": "artmak, yükselmek",
+          "sq": "rritet",
+          "uk": "зростати",
+          "ar": "يرتفع",
+          "fa": "بالا رفتن، افزایش یافتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum zahlt Ioana eine Vorauszahlung?",
+          "o": [
+            "Weil der Vermieter die genauen Kosten erst später kennt",
+            "Weil sie neu in Nürnberg ist",
+            "Weil sie keine Kaution gezahlt hat"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum waren die Heizkosten hoch?",
+          "o": [
+            "Weil die Heizung kaputt war",
+            "Weil Ioana eine größere Wohnung hat",
+            "Weil der Winter lang und kalt war"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was ändert sich ab Januar?",
+          "o": [
+            "Ioana bekommt jeden Monat Geld zurück.",
+            "Ioanas Vorauszahlung steigt ein bisschen.",
+            "Ioana zahlt keine Nebenkosten mehr."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Die Abrechnung genau gelesen",
+      "absaetze": [
+        "Ioana lebte seit zwei Jahren in Nürnberg, als im Oktober ein Brief der Hausverwaltung kam: die Nebenkostenabrechnung für das vergangene Jahr. Mit ihrer Miete überwies sie jeden Monat eine Vorauszahlung für Heizung, Wasser und andere Kosten des Hauses. Einmal im Jahr prüft der Vermieter, ob dieses Geld gereicht hat.",
+        "Die Abrechnung zeigte zuerst die *Gesamtkosten* des Hauses und danach Ioanas *Anteil*. Die Heizkosten wurden zum großen Teil nach ihrem eigenen Verbrauch berechnet, den ein Gerät am Heizkörper gemessen hatte. Andere Kosten, etwa für die Müllabfuhr, wurden in ihrem Haus nach der *Wohnfläche* verteilt. Wie verteilt wird, steht im Mietvertrag und kann von Haus zu Haus anders sein.",
+        "Am Ende stand eine Nachzahlung von 180 Euro. Ioana kontrollierte die Angaben: den Zeitraum, die Größe ihrer Wohnung und die Summe ihrer Vorauszahlungen. Alles war richtig. Nur die Kosten für den Hausmeister, die deutlich gestiegen waren, verstand sie nicht. Sie schrieb der Hausverwaltung und bat darum, die *Belege* sehen zu dürfen. Dieses Recht haben Mieter.",
+        "Eine Woche später sah sie die Rechnungen im Büro der Verwaltung. Der Hausmeister hatte im Winter oft Schnee geräumt. Ioana überwies die Nachzahlung vor dem Datum, das im Brief stand. Ihre Vorauszahlung wurde ab Januar leicht *erhöht*."
+      ],
+      "woerter": [
+        {
+          "de": "die Gesamtkosten",
+          "en": "total costs",
+          "tr": "toplam masraf",
+          "sq": "kostot totale",
+          "uk": "загальні витрати",
+          "ar": "التكاليف الإجمالية",
+          "fa": "هزینهٔ کل"
+        },
+        {
+          "de": "der Anteil",
+          "en": "share",
+          "tr": "pay",
+          "sq": "pjesa",
+          "uk": "частка",
+          "ar": "الحصّة",
+          "fa": "سهم"
+        },
+        {
+          "de": "die Wohnfläche",
+          "en": "living area, floor space",
+          "tr": "konut alanı (metrekare)",
+          "sq": "sipërfaqja e banesës",
+          "uk": "житлова площа",
+          "ar": "مساحة السكن",
+          "fa": "متراژ واحد مسکونی"
+        },
+        {
+          "de": "der Beleg",
+          "en": "receipt, supporting document",
+          "tr": "belge, makbuz",
+          "sq": "dëshmia, fatura",
+          "uk": "підтвердний документ, квитанція",
+          "ar": "المستند، الإيصال",
+          "fa": "سند، رسید"
+        },
+        {
+          "de": "erhöhen",
+          "en": "to increase",
+          "tr": "artırmak",
+          "sq": "rrit",
+          "uk": "підвищувати",
+          "ar": "يرفع، يزيد",
+          "fa": "افزایش دادن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wonach wurden Ioanas Heizkosten zum großen Teil berechnet?",
+          "o": [
+            "Nach der Zahl der Personen im Haus",
+            "Nach ihrem eigenen Verbrauch",
+            "Nach der Höhe ihrer Kaltmiete"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welchen Punkt der Abrechnung verstand Ioana nicht?",
+          "o": [
+            "Die gestiegenen Kosten für den Hausmeister",
+            "Die Größe ihrer Wohnung",
+            "Die Summe ihrer Vorauszahlungen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum waren die Kosten für den Hausmeister gestiegen?",
+          "o": [
+            "Er hatte das Treppenhaus neu gestrichen.",
+            "Er hatte neue Geräte an den Heizkörpern angebracht.",
+            "Er hatte im Winter oft Schnee geräumt."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Zwei Seiten Zahlen und eine Rückfrage",
+      "absaetze": [
+        "Im Oktober wurde Ioana, die seit zwei Jahren in Nürnberg wohnt, die Nebenkostenabrechnung für das vergangene Kalenderjahr zugestellt. Dass der Brief erst so spät kam, war zulässig: Dem Vermieter stehen nach dem Ende des Abrechnungszeitraums zwölf Monate zur Verfügung. Wird diese Frist *versäumt*, kann er in der Regel keine Nachzahlung mehr verlangen.",
+        "Die Abrechnung folgte dem üblichen Aufbau. Zunächst wurden die Gesamtkosten des Hauses nach Kostenarten aufgeführt, dann wurde der *Verteilerschlüssel* genannt und schließlich Ioanas Anteil berechnet. Die Heizkosten wurden überwiegend nach dem gemessenen Verbrauch verteilt, die übrigen Posten in ihrem Haus nach der Wohnfläche. Von der Summe wurden die geleisteten Vorauszahlungen abgezogen. Übrig blieb ein *Fehlbetrag* von 180 Euro, der vor allem auf den langen Winter zurückzuführen war.",
+        "Ioana prüfte die Angaben Schritt für Schritt: Zeitraum, Wohnfläche, Vorauszahlungen. Außerdem verglich sie die Posten mit der Liste in ihrem Mietvertrag, denn abgerechnet werden dürfen nur Kostenarten, die dort vereinbart sind. Kosten für die Verwaltung oder für Reparaturen gehören nicht dazu. *Auffällig* erschien ihr lediglich der Posten „Hausmeister“, der sich gegenüber dem Vorjahr deutlich erhöht hatte. Sie bat die Hausverwaltung schriftlich um Einsicht in die Belege.",
+        "Im Büro der Verwaltung wurden ihr die Rechnungen vorgelegt. Daraus ging hervor, dass der Winterdienst häufiger als sonst beauftragt worden war. Damit war die Frage geklärt. Ioana überwies den Betrag fristgerecht. Zugleich wurde ihre monatliche Vorauszahlung *angepasst*, damit eine größere Nachzahlung im kommenden Jahr möglichst vermieden wird. Die Abrechnung legte sie zu ihren Unterlagen."
+      ],
+      "woerter": [
+        {
+          "de": "versäumen",
+          "en": "to miss (a deadline)",
+          "tr": "kaçırmak (süreyi)",
+          "sq": "humbas (afatin)",
+          "uk": "пропускати (строк)",
+          "ar": "يفوّت (مهلة)",
+          "fa": "از دست دادن (مهلت)"
+        },
+        {
+          "de": "der Verteilerschlüssel",
+          "en": "allocation formula",
+          "tr": "dağıtım anahtarı",
+          "sq": "çelësi i ndarjes së kostove",
+          "uk": "ключ розподілу витрат",
+          "ar": "مفتاح توزيع التكاليف",
+          "fa": "فرمول تقسیم هزینه"
+        },
+        {
+          "de": "der Fehlbetrag",
+          "en": "shortfall",
+          "tr": "açık, eksik tutar",
+          "sq": "shuma e munguar",
+          "uk": "недоплата, нестача",
+          "ar": "المبلغ الناقص",
+          "fa": "کسری"
+        },
+        {
+          "de": "auffällig",
+          "en": "conspicuous, striking",
+          "tr": "göze çarpan, dikkat çekici",
+          "sq": "që bie në sy",
+          "uk": "помітний, що впадає в око",
+          "ar": "لافت للنظر",
+          "fa": "چشمگیر، غیرعادی"
+        },
+        {
+          "de": "anpassen",
+          "en": "to adjust",
+          "tr": "uyarlamak, ayarlamak",
+          "sq": "përshtat",
+          "uk": "коригувати",
+          "ar": "يعدّل",
+          "fa": "تعدیل کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was gilt in der Regel, wenn der Vermieter die Frist von zwölf Monaten versäumt?",
+          "o": [
+            "Er kann keine Nachzahlung mehr verlangen.",
+            "Die Mieterin muss die doppelte Vorauszahlung leisten.",
+            "Der Mietvertrag endet automatisch."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche Kosten dürfen laut Text nicht abgerechnet werden?",
+          "o": [
+            "Kosten für Heizung und Wasser",
+            "Kosten für den Winterdienst",
+            "Kosten für die Verwaltung oder für Reparaturen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was ging aus den Rechnungen hervor?",
+          "o": [
+            "Der Hausmeister war durch eine andere Firma ersetzt worden.",
+            "Der Winterdienst war häufiger als sonst beauftragt worden.",
+            "Ioanas Wohnfläche war falsch angegeben."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein Abend mit dem Zahlenwerk",
+      "absaetze": [
+        "Als Ioana im Oktober den Umschlag der Hausverwaltung öffnete, ahnte sie bereits, was er enthielt. Die Nebenkostenabrechnung für das vergangene Jahr stand noch aus, und eine Kollegin hatte ihr erzählt, Vermieter schöpften die Frist von zwölf Monaten nach Ende des Abrechnungszeitraums nicht selten aus. Wäre der Brief erst nach deren Ablauf eingetroffen, hätte der Vermieter eine Nachzahlung in aller Regel nicht mehr *einfordern* können.",
+        "Die Abrechnung endete mit einer Forderung von 180 Euro. Ioana, die seit zwei Jahren in Nürnberg lebt, nahm sich einen Abend Zeit, um das Zahlenwerk *nachzuvollziehen*. Aufgeführt waren die Gesamtkosten des Hauses, der jeweilige Umlageschlüssel und ihr Anteil. Dass die Heizkosten den größten Posten bildeten, überraschte sie nach dem langen Winter nicht; sie wurden überwiegend nach ihrem gemessenen Verbrauch berechnet. Die übrigen Kosten wurden nach der Wohnfläche *umgelegt*, wie es ihr Mietvertrag vorsah. Dort schlug sie auch nach, ob jede Kostenart vereinbart war – andernfalls hätte sie nicht abgerechnet werden dürfen, ebenso wenig wie Verwaltungskosten oder Reparaturen.",
+        "Einzig der Hausmeister gab ihr Rätsel auf: Der Posten hatte sich gegenüber dem Vorjahr deutlich erhöht. Ioana schrieb der Verwaltung, sie bitte um Einsicht in die Belege, und wies vorsorglich darauf hin, dass sie sich *Einwände* vorbehalte. Sie wusste, dass ihr dafür nach Zugang der Abrechnung zwölf Monate blieben.",
+        "Die Sachbearbeiterin legte ihr im Büro einen Ordner vor. Aus den Rechnungen ging hervor, dass der Winterdienst weit häufiger ausgerückt war als im Jahr zuvor; die Summe sei korrekt, versicherte sie. Damit war die Sache für Ioana *erledigt*. Sie überwies den Betrag vor dem genannten Termin und nahm zur Kenntnis, dass ihre Vorauszahlung vom Januar an etwas höher ausfallen würde. Die Abrechnung heftete sie hinter die des Vorjahres."
+      ],
+      "woerter": [
+        {
+          "de": "einfordern",
+          "en": "to demand, claim",
+          "tr": "talep etmek",
+          "sq": "kërkoj (një pagesë)",
+          "uk": "вимагати (сплати)",
+          "ar": "يطالب بـ",
+          "fa": "مطالبه کردن"
+        },
+        {
+          "de": "nachvollziehen",
+          "en": "to follow, work through and understand",
+          "tr": "adım adım izleyip anlamak",
+          "sq": "kuptoj hap pas hapi",
+          "uk": "простежити й зрозуміти",
+          "ar": "يتتبّع ويستوعب",
+          "fa": "پی گرفتن و درک کردن"
+        },
+        {
+          "de": "umlegen",
+          "en": "to apportion (costs)",
+          "tr": "paylaştırmak (masrafı)",
+          "sq": "ndaj (kostot)",
+          "uk": "розподіляти (витрати)",
+          "ar": "يوزّع (التكاليف)",
+          "fa": "سرشکن کردن (هزینه)"
+        },
+        {
+          "de": "der Einwand",
+          "en": "objection",
+          "tr": "itiraz",
+          "sq": "kundërshtimi",
+          "uk": "заперечення",
+          "ar": "الاعتراض",
+          "fa": "اعتراض"
+        },
+        {
+          "de": "erledigt",
+          "en": "settled, dealt with",
+          "tr": "halledilmiş, kapanmış",
+          "sq": "i mbyllur, i kryer",
+          "uk": "залагоджений, вирішений",
+          "ar": "محسوم، منتهٍ",
+          "fa": "حل‌وفصل‌شده"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was wäre geschehen, wenn der Brief erst nach Ablauf der Frist eingetroffen wäre?",
+          "o": [
+            "Ioana hätte die doppelte Summe zahlen müssen.",
+            "Der Vermieter hätte die Nachzahlung in aller Regel nicht mehr einfordern können.",
+            "Ioana hätte ihre Wohnung kündigen müssen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Worauf wies Ioana in ihrem Schreiben vorsorglich hin?",
+          "o": [
+            "Dass sie die Nachzahlung nicht leisten werde",
+            "Dass sie ihre Vorauszahlung senken wolle",
+            "Dass sie sich Einwände vorbehalte"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was tat Ioana am Ende mit der Abrechnung?",
+          "o": [
+            "Sie heftete sie hinter die des Vorjahres.",
+            "Sie schickte sie an die Hausverwaltung zurück.",
+            "Sie gab sie ihrer Kollegin."
+          ],
+          "c": 0
+        }
+      ]
+    }
+  }
+}

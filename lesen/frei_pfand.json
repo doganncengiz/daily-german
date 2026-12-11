@@ -1,0 +1,432 @@
+{
+  "id": "pfand",
+  "kurz": "Pfand",
+  "untertitel": "Karim bringt Flaschen und Dosen zum Automaten",
+  "bereich": "Wohnen",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Karim bringt Flaschen zurück",
+      "absaetze": [
+        "Karim wohnt in Bremen. In seiner Küche stehen viele leere *Flaschen* und Dosen. Karim wirft sie nicht in den Müll. Für diese Flaschen gibt es *Pfand*. Das heißt: Er bekommt Geld zurück.",
+        "Karim nimmt eine große Tasche und geht zum Supermarkt. Am Eingang steht ein Automat. Karim steckt die Flaschen in das Loch. Der Automat nimmt eine Flasche nach der anderen. Eine Dose ist ganz *kaputt*. Der Automat gibt sie zurück.",
+        "Am Ende *drückt* Karim den grünen Knopf. Er bekommt einen Zettel. Dann kauft Karim Brot und Milch. An der *Kasse* gibt er den Zettel ab. Jetzt muss er weniger bezahlen. Die kaputte Dose nimmt er wieder mit nach Hause."
+      ],
+      "woerter": [
+        {
+          "de": "die Flasche",
+          "en": "bottle",
+          "tr": "şişe",
+          "sq": "shishja",
+          "uk": "пляшка",
+          "ar": "الزجاجة",
+          "fa": "بطری"
+        },
+        {
+          "de": "das Pfand",
+          "en": "deposit (on bottles and cans)",
+          "tr": "depozito",
+          "sq": "depozita (për shishe)",
+          "uk": "застава за тару",
+          "ar": "رهن العبوة (مبلغ يُستردّ)",
+          "fa": "گرویی بطری"
+        },
+        {
+          "de": "kaputt",
+          "en": "broken, damaged",
+          "tr": "bozuk, hasarlı",
+          "sq": "i prishur",
+          "uk": "пошкоджений",
+          "ar": "تالف",
+          "fa": "خراب"
+        },
+        {
+          "de": "drücken",
+          "en": "to press",
+          "tr": "basmak",
+          "sq": "shtyp",
+          "uk": "натискати",
+          "ar": "يضغط",
+          "fa": "فشار دادن"
+        },
+        {
+          "de": "die Kasse",
+          "en": "checkout",
+          "tr": "kasa",
+          "sq": "arka",
+          "uk": "каса",
+          "ar": "صندوق الدفع",
+          "fa": "صندوق فروشگاه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was macht Karim mit den leeren Flaschen?",
+          "o": [
+            "Er wirft sie in den Müll.",
+            "Er bringt sie zum Supermarkt.",
+            "Er gibt sie einem Nachbarn."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was passiert mit der kaputten Dose?",
+          "o": [
+            "Der Automat gibt sie zurück.",
+            "Der Automat nimmt sie.",
+            "Karim wirft sie in den Automaten daneben."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wo gibt Karim den Zettel ab?",
+          "o": [
+            "Am Eingang",
+            "Am Automaten",
+            "An der Kasse"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Der Automat im Supermarkt",
+      "absaetze": [
+        "Karim hatte am Wochenende Besuch von Freunden. Am Montag standen viele leere Flaschen und Dosen in seiner Küche in Bremen. Karim wusste schon, dass man in Deutschland für viele Getränke Pfand bezahlt. Wenn man die leeren Flaschen zurückbringt, bekommt man das Geld wieder.",
+        "Er ging mit einer großen Tasche zum Supermarkt. Der Pfandautomat stand neben dem *Eingang*. Karim legte die Flaschen einzeln hinein. Der Automat suchte auf jeder Flasche das *Zeichen* für Pfand. Eine Dose kam wieder heraus, weil sie *zerdrückt* war. Der Automat konnte das Zeichen nicht mehr lesen. Auch eine Weinflasche aus Glas kam zurück, weil es für sie kein Pfand gab.",
+        "Zum Schluss drückte Karim auf den Knopf und bekam einen *Bon*. Danach kaufte er ein. An der Kasse gab er den Bon ab. Deshalb war der *Preis* für seinen Einkauf niedriger. Die Weinflasche brachte Karim später zum Glascontainer."
+      ],
+      "woerter": [
+        {
+          "de": "der Eingang",
+          "en": "entrance",
+          "tr": "giriş",
+          "sq": "hyrja",
+          "uk": "вхід",
+          "ar": "المدخل",
+          "fa": "ورودی"
+        },
+        {
+          "de": "das Zeichen",
+          "en": "symbol, mark",
+          "tr": "işaret",
+          "sq": "shenja",
+          "uk": "знак",
+          "ar": "العلامة",
+          "fa": "علامت"
+        },
+        {
+          "de": "zerdrückt",
+          "en": "crushed",
+          "tr": "ezilmiş",
+          "sq": "i shtypur",
+          "uk": "зім'ятий",
+          "ar": "مهروس",
+          "fa": "له‌شده"
+        },
+        {
+          "de": "der Bon",
+          "en": "receipt slip",
+          "tr": "fiş",
+          "sq": "kuponi",
+          "uk": "чек",
+          "ar": "الإيصال",
+          "fa": "رسید"
+        },
+        {
+          "de": "der Preis",
+          "en": "price",
+          "tr": "fiyat",
+          "sq": "çmimi",
+          "uk": "ціна",
+          "ar": "السعر",
+          "fa": "قیمت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum hatte Karim so viele leere Flaschen?",
+          "o": [
+            "Er hatte Besuch von Freunden.",
+            "Er arbeitet in einem Supermarkt.",
+            "Er sammelt Flaschen für die Nachbarn."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum kam die Dose wieder heraus?",
+          "o": [
+            "Sie war noch voll.",
+            "Der Automat war kaputt.",
+            "Sie war zerdrückt."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wohin brachte Karim die Weinflasche aus Glas?",
+          "o": [
+            "Zur Kasse",
+            "Zum Glascontainer",
+            "Zurück in die Küche"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Einweg oder Mehrweg?",
+      "absaetze": [
+        "Nachdem Karim am Wochenende Freunde zu Besuch gehabt hatte, standen in seiner Küche in Bremen zwei Taschen voller leerer Flaschen und Dosen. Er wusste, dass man beim Kauf vieler Getränke Pfand bezahlt, das man bei der *Rückgabe* wiederbekommt. Also machte er sich am Montag auf den Weg zum Supermarkt.",
+        "Am Pfandautomaten legte er die Flaschen einzeln mit dem Boden voran in die Öffnung. Das Gerät drehte jede Flasche, bis es den Strichcode und das Pfandzeichen erkannte. Eine Dose, die jemand zerdrückt hatte, kam jedoch wieder heraus, weil der Automat das Zeichen nicht lesen konnte. Dasselbe passierte mit einer Flasche, deren *Etikett* fehlte.",
+        "Eine Mitarbeiterin, die gerade Getränke ins Regal stellte, erklärte ihm den Unterschied zwischen zwei Arten von Flaschen. *Einwegflaschen* und Dosen werden nach der Rückgabe zerkleinert und recycelt; für sie beträgt das Pfand 25 Cent. *Mehrwegflaschen* aus Glas oder dickem Plastik werden gewaschen und wieder gefüllt, und ihr Pfand ist meist niedriger. Eine Mehrweg-Saftflasche nahm der Automat nicht an, weil der Markt diese Flaschenart nicht führt.",
+        "Am Ende druckte der Automat einen Bon, den Karim an der Kasse *einlöste*. Die Weinflasche aus Glas, für die es kein Pfand gab, brachte er zum Glascontainer."
+      ],
+      "woerter": [
+        {
+          "de": "die Rückgabe",
+          "en": "return (of an item)",
+          "tr": "iade",
+          "sq": "kthimi",
+          "uk": "повернення",
+          "ar": "الإرجاع",
+          "fa": "پس دادن"
+        },
+        {
+          "de": "das Etikett",
+          "en": "label",
+          "tr": "etiket",
+          "sq": "etiketa",
+          "uk": "етикетка",
+          "ar": "الملصق على الزجاجة",
+          "fa": "برچسب بطری"
+        },
+        {
+          "de": "die Einwegflasche",
+          "en": "single-use bottle",
+          "tr": "tek kullanımlık şişe",
+          "sq": "shishja njëpërdorimshe",
+          "uk": "одноразова пляшка",
+          "ar": "زجاجة للاستعمال مرة واحدة",
+          "fa": "بطری یک‌بارمصرف"
+        },
+        {
+          "de": "die Mehrwegflasche",
+          "en": "refillable bottle",
+          "tr": "yeniden doldurulan şişe",
+          "sq": "shishja e ripërdorshme",
+          "uk": "багаторазова пляшка",
+          "ar": "زجاجة قابلة لإعادة التعبئة",
+          "fa": "بطری چندبارمصرف"
+        },
+        {
+          "de": "einlösen",
+          "en": "to redeem",
+          "tr": "bozdurmak, kullanmak",
+          "sq": "këmbej, shfrytëzoj",
+          "uk": "обміняти, використати",
+          "ar": "يصرف (الإيصال)",
+          "fa": "نقد کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was muss der Automat auf einer Flasche erkennen?",
+          "o": [
+            "Den Namen des Käufers",
+            "Den Strichcode und das Pfandzeichen",
+            "Das Datum des Kaufs"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was geschieht mit Mehrwegflaschen nach der Rückgabe?",
+          "o": [
+            "Sie werden zerkleinert.",
+            "Sie kommen in den Glascontainer.",
+            "Sie werden gewaschen und wieder gefüllt."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum nahm der Automat die Saftflasche nicht an?",
+          "o": [
+            "Der Markt führt diese Mehrweg-Flaschenart nicht.",
+            "Die Flasche war zerdrückt.",
+            "Für Saft gibt es nie Pfand."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Sonderfälle am Pfandautomaten",
+      "absaetze": [
+        "Nach einem Wochenende mit Gästen hatte sich in Karims Bremer Wohnung reichlich *Leergut* angesammelt. Dass beim Kauf der meisten Getränke ein Pfand *erhoben* wird, das bei der Rückgabe erstattet wird, hatte er bereits kurz nach seiner Ankunft gelernt. Wie viele Sonderfälle es dabei gibt, zeigte sich allerdings erst am Automaten im Supermarkt.",
+        "Die meisten Flaschen wurden problemlos angenommen: Das Gerät drehte sie, las Strichcode und Pfandzeichen und verbuchte den Betrag. Eine zerdrückte Dose und eine Flasche ohne Etikett wurden dagegen zurückgeschoben, da die Kennzeichnung nicht mehr lesbar war. Eine Mitarbeiterin riet ihm, Dosen künftig nicht mehr zusammenzudrücken.",
+        "Bei dieser Gelegenheit erläuterte sie den Unterschied zwischen den beiden Systemen. Pfandpflichtige Einwegbehälter, etwa Plastikflaschen und Dosen, würden nach der Rücknahme gepresst und als Rohstoff *wiederverwertet*; das Pfand dafür sei gesetzlich mindestens 25 Cent. Mehrwegflaschen hingegen würden gereinigt und viele Male neu befüllt, wobei das Pfand je nach Flasche unterschiedlich hoch, in der Regel aber niedriger sei. Größere Märkte müssten pfandpflichtige Einwegbehälter der geführten Materialarten auch aus anderen Geschäften zurücknehmen. Bei Mehrweg dagegen nehme ein Geschäft üblicherweise nur an, was es selbst im *Sortiment* habe, weshalb der Automat eine von Karims Saftflaschen ablehnte.",
+        "Für die Weinflasche aus Glas gab es gar kein Pfand; sie gehörte in den Glascontainer. Den ausgedruckten Bon löste Karim an der Kasse desselben Marktes ein, wo der Betrag mit seinem Einkauf *verrechnet* wurde. Die Saftflasche nahm er wieder mit, um sie in dem Getränkemarkt abzugeben, in dem er sie gekauft hatte."
+      ],
+      "woerter": [
+        {
+          "de": "das Leergut",
+          "en": "empties (returnable empty bottles and cans)",
+          "tr": "boş depozitolu şişeler",
+          "sq": "ambalazhet bosh të kthyeshme",
+          "uk": "порожня тара",
+          "ar": "العبوات الفارغة المرتجعة",
+          "fa": "بطری‌ها و قوطی‌های خالی برگشتی"
+        },
+        {
+          "de": "erheben",
+          "en": "to charge, to levy",
+          "tr": "tahsil etmek, almak",
+          "sq": "vjel, mbledh (një pagesë)",
+          "uk": "стягувати",
+          "ar": "يفرض، يحصّل",
+          "fa": "دریافت کردن، وضع کردن"
+        },
+        {
+          "de": "wiederverwerten",
+          "en": "to recycle",
+          "tr": "geri dönüştürmek",
+          "sq": "ricikloj",
+          "uk": "переробляти",
+          "ar": "يعيد تدوير",
+          "fa": "بازیافت کردن"
+        },
+        {
+          "de": "das Sortiment",
+          "en": "product range",
+          "tr": "ürün yelpazesi",
+          "sq": "asortimenti",
+          "uk": "асортимент",
+          "ar": "تشكيلة البضائع",
+          "fa": "مجموعه کالاهای فروشگاه"
+        },
+        {
+          "de": "verrechnen (mit)",
+          "en": "to offset against",
+          "tr": "mahsup etmek",
+          "sq": "zbres nga, kompensoj me",
+          "uk": "зараховувати в рахунок",
+          "ar": "يخصم من",
+          "fa": "کسر کردن از"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was riet die Mitarbeiterin Karim?",
+          "o": [
+            "Dosen künftig nicht mehr zusammenzudrücken",
+            "Etiketten vor der Rückgabe abzulösen",
+            "Flaschen nur noch im Getränkemarkt zu kaufen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was gilt laut der Mitarbeiterin für größere Märkte?",
+          "o": [
+            "Sie müssen jede Mehrwegflasche annehmen.",
+            "Sie zahlen für eine Weinflasche aus Glas ein niedrigeres Pfand.",
+            "Sie müssen pfandpflichtige Einwegbehälter ihrer Materialarten auch aus anderen Geschäften annehmen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was geschah mit dem Bon?",
+          "o": [
+            "Karim bekam dafür eine neue Saftflasche.",
+            "Der Betrag wurde an der Kasse mit dem Einkauf verrechnet.",
+            "Karim warf ihn in den Glascontainer."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Was der Automat nicht schluckt",
+      "absaetze": [
+        "Wer Karim in seinen ersten Wochen in Bremen beobachtet hätte, wäre Zeuge geworden, wie er leere Dosen *arglos* zusammendrückte, um Platz im Mülleimer zu sparen. Inzwischen wusste er es besser, und doch hielt der Pfandautomat nach einem Wochenende mit Gästen noch einige Überraschungen für ihn bereit.",
+        "Der Großteil des Leerguts verschwand ohne Weiteres im Gerät. Eine Dose jedoch, die ein Gast platt getreten hatte, wurde ebenso beharrlich zurückgeschoben wie eine Flasche, von der sich das Etikett gelöst hatte. Der Automat, erklärte eine Mitarbeiterin, sei darauf *angewiesen*, Strichcode und Pfandzeichen zu erfassen. Bei Problemen solle Karim das Personal fragen: Auch beschädigte Behälter seien zurückzunehmen, sofern sie als pfandpflichtig erkennbar seien.",
+        "Karim wollte wissen, weshalb dann auch eine *unversehrte* Saftflasche abgelehnt worden sei. Das liege am Nebeneinander zweier Systeme, entgegnete sie. Für Einwegbehälter, die nach der Rücknahme gepresst und zu neuem Material verarbeitet würden, gelte ein gesetzliches Mindestpfand von 25 Cent. Größere Märkte müssten sie unabhängig vom Kaufort zurücknehmen, sofern sie dieselbe Materialart führten. Mehrwegflaschen dagegen würden gespült und erneut befüllt; ihr Pfand falle je nach Flasche unterschiedlich aus, und ein Händler nehme gewöhnlich nur solche an, die er selbst führe. Wäre die Saftflasche eine der weit verbreiteten Standardflaschen gewesen, hätte der Automat sie vermutlich *anstandslos* geschluckt.",
+        "Blieb noch die Weinflasche aus Glas, für die, wie Karim erfuhr, in aller Regel kein Pfand *anfalle* und die folglich in den Glascontainer gehöre. Er ließ sich den Bon ausdrucken, löste ihn an der Kasse ein und trug Saftflasche, Weinflasche und die platte Dose wieder hinaus. Die Saftflasche gab er zwei Straßen weiter in dem Getränkemarkt ab, aus dem sie stammte; die Dose legte er beiseite, um sie beim nächsten Einkauf dem Personal zu zeigen."
+      ],
+      "woerter": [
+        {
+          "de": "arglos",
+          "en": "unsuspecting",
+          "tr": "hiçbir şeyden şüphelenmeden",
+          "sq": "pa dyshuar asgjë",
+          "uk": "нічого не підозрюючи",
+          "ar": "دون أن يشكّ في شيء",
+          "fa": "بی‌خبر از همه‌جا"
+        },
+        {
+          "de": "angewiesen sein (auf)",
+          "en": "to depend on",
+          "tr": "-e bağlı olmak, -e muhtaç olmak",
+          "sq": "varet nga",
+          "uk": "залежати від",
+          "ar": "يعتمد على",
+          "fa": "وابسته بودن به"
+        },
+        {
+          "de": "unversehrt",
+          "en": "undamaged",
+          "tr": "hasarsız, sağlam",
+          "sq": "i padëmtuar",
+          "uk": "неушкоджений",
+          "ar": "سليم",
+          "fa": "سالم، آسیب‌ندیده"
+        },
+        {
+          "de": "anstandslos",
+          "en": "without any fuss",
+          "tr": "itirazsız, sorunsuzca",
+          "sq": "pa asnjë kundërshtim",
+          "uk": "без жодних заперечень",
+          "ar": "دون أي اعتراض",
+          "fa": "بی‌چون‌وچرا"
+        },
+        {
+          "de": "anfallen",
+          "en": "to be due, to arise (of a charge)",
+          "tr": "doğmak, söz konusu olmak (ücret)",
+          "sq": "lind, del (një pagesë)",
+          "uk": "нараховуватися",
+          "ar": "يُستحَق، يترتّب",
+          "fa": "تعلق گرفتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum braucht der Automat eine lesbare Kennzeichnung?",
+          "o": [
+            "Um das Alter der Flasche zu bestimmen",
+            "Um den Namen des Käufers zu speichern",
+            "Um festzustellen, ob für den Behälter Pfand gezahlt wurde"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was nimmt ein Händler bei Mehrweg gewöhnlich an?",
+          "o": [
+            "Nur Flaschen, die er selbst führt",
+            "Jede Flasche aus Glas",
+            "Nur Flaschen ohne Etikett"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was tat Karim am Ende mit der platten Dose?",
+          "o": [
+            "Er gab sie im Getränkemarkt ab.",
+            "Er legte sie für eine Prüfung durch das Ladenpersonal beiseite.",
+            "Er ließ sie am Automaten liegen."
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

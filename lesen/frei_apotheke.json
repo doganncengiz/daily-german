@@ -1,0 +1,431 @@
+{
+  "id": "apotheke",
+  "kurz": "Apotheke",
+  "untertitel": "Tomasz braucht am Samstagabend ein Medikament",
+  "bereich": "Gesundheit und Alltag",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Die Apotheke ist zu",
+      "absaetze": [
+        "Tomasz wohnt in Bremen. Er ist krank und hat ein Rezept von seinem Arzt. Er braucht ein *Medikament*. Es ist Samstagabend, neun Uhr. Tomasz geht zur Apotheke in seiner Straße. Aber die Apotheke ist *geschlossen*.",
+        "An der Tür hängt ein *Schild*. Tomasz liest: Heute hat die Linden-Apotheke Notdienst. Sie ist die ganze Nacht da. Die Adresse steht auch auf dem Schild. Tomasz fährt mit dem Bus dorthin.",
+        "Die Tür ist zu, aber innen ist Licht. Tomasz drückt auf die *Klingel*. Eine Apothekerin kommt und öffnet ein kleines Fenster. Tomasz gibt ihr seine Gesundheitskarte. Sie holt das Medikament. Tomasz *bezahlt* ein paar Euro und fährt nach Hause."
+      ],
+      "woerter": [
+        {
+          "de": "das Medikament",
+          "en": "medicine",
+          "tr": "ilaç",
+          "sq": "ilaçi",
+          "uk": "ліки",
+          "ar": "الدواء",
+          "fa": "دارو"
+        },
+        {
+          "de": "geschlossen",
+          "en": "closed",
+          "tr": "kapalı",
+          "sq": "i mbyllur",
+          "uk": "зачинений",
+          "ar": "مغلق",
+          "fa": "بسته"
+        },
+        {
+          "de": "das Schild",
+          "en": "sign",
+          "tr": "tabela",
+          "sq": "tabela",
+          "uk": "табличка",
+          "ar": "اللافتة",
+          "fa": "تابلو"
+        },
+        {
+          "de": "die Klingel",
+          "en": "doorbell",
+          "tr": "zil",
+          "sq": "zilja",
+          "uk": "дзвінок",
+          "ar": "الجرس",
+          "fa": "زنگ"
+        },
+        {
+          "de": "bezahlen",
+          "en": "to pay",
+          "tr": "ödemek",
+          "sq": "paguaj",
+          "uk": "платити",
+          "ar": "يدفع",
+          "fa": "پرداخت کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann geht Tomasz zur Apotheke?",
+          "o": [
+            "Am Samstagabend",
+            "Am Montagmorgen",
+            "Am Freitagmittag"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was steht auf dem Schild?",
+          "o": [
+            "Der Preis vom Medikament",
+            "Der Name von seinem Arzt",
+            "Die Apotheke mit Notdienst"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was gibt Tomasz der Apothekerin?",
+          "o": [
+            "Seinen Pass",
+            "Seine Gesundheitskarte",
+            "Einen Brief vom Arzt"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Eine Apotheke hat immer Notdienst",
+      "absaetze": [
+        "Tomasz wohnt in Bremen. Am Freitag war er beim Arzt und bekam ein Rezept für ein Medikament. Am Samstag musste er lange arbeiten. Erst am Abend ging er zur Apotheke in seiner Straße, aber sie hatte schon zu.",
+        "Im *Schaufenster* hing ein Schild. Darauf stand, dass die Linden-Apotheke in dieser Nacht *Notdienst* hatte. In jeder Nacht und an jedem Sonntag ist in der Region mindestens eine Apotheke offen. Die Apotheken *wechseln* sich ab. Man findet die Adresse auch im Internet.",
+        "Tomasz fuhr mit dem Bus zur Linden-Apotheke. Die Tür war zu, deshalb klingelte er. Eine Apothekerin öffnete ein kleines Fenster in der Tür. Tomasz gab ihr seine Gesundheitskarte, weil sein Rezept elektronisch war. Sie holte die *Tabletten* und sagte ihm noch einmal, wie er sie nehmen soll. Tomasz bezahlte seinen Anteil und eine kleine *Gebühr* für den Notdienst. Dann fuhr er nach Hause."
+      ],
+      "woerter": [
+        {
+          "de": "das Schaufenster",
+          "en": "shop window",
+          "tr": "vitrin",
+          "sq": "vitrina",
+          "uk": "вітрина",
+          "ar": "واجهة المحل",
+          "fa": "ویترین"
+        },
+        {
+          "de": "der Notdienst",
+          "en": "out-of-hours emergency service",
+          "tr": "nöbet hizmeti (nöbetçi eczane)",
+          "sq": "shërbimi i kujdestarisë",
+          "uk": "чергування (чергова аптека)",
+          "ar": "خدمة المناوبة",
+          "fa": "کشیک (خدمت شبانه)"
+        },
+        {
+          "de": "sich abwechseln (wechselt sich … ab)",
+          "en": "to take turns",
+          "tr": "nöbetleşmek, sırayla yapmak",
+          "sq": "ndërrohem me radhë",
+          "uk": "чергуватися",
+          "ar": "يتناوب",
+          "fa": "نوبتی کار کردن"
+        },
+        {
+          "de": "die Tablette",
+          "en": "tablet, pill",
+          "tr": "tablet, hap",
+          "sq": "tableta",
+          "uk": "таблетка",
+          "ar": "القرص، الحبة",
+          "fa": "قرص"
+        },
+        {
+          "de": "die Gebühr",
+          "en": "fee",
+          "tr": "ücret",
+          "sq": "tarifa",
+          "uk": "збір, плата",
+          "ar": "الرسم",
+          "fa": "هزینه، کارمزد"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum ging Tomasz erst am Abend zur Apotheke?",
+          "o": [
+            "Er hatte das Rezept verloren.",
+            "Er musste lange arbeiten.",
+            "Er war noch beim Arzt."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was machen die Apotheken beim Notdienst?",
+          "o": [
+            "Sie wechseln sich ab.",
+            "Sie sind alle die ganze Nacht offen.",
+            "Sie schließen am Sonntag alle."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wofür bezahlte Tomasz eine kleine Gebühr?",
+          "o": [
+            "Für den Bus",
+            "Für die Gesundheitskarte",
+            "Für den Notdienst"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Nachts zur Notdienst-Apotheke",
+      "absaetze": [
+        "Am Freitag war Tomasz, der seit einem Jahr in Bremen lebt, bei seinem Hausarzt gewesen. Dieser hatte ihm ein Medikament verschrieben, das er noch am Wochenende *einnehmen* sollte. Weil Tomasz am Samstag bis zum Abend arbeitete, stand er erst gegen neun Uhr vor seiner Apotheke – und die war längst geschlossen.",
+        "Im Schaufenster entdeckte er einen *Aushang*, auf dem die Apotheke genannt wurde, die in dieser Nacht Notdienst hatte. In Deutschland ist nachts sowie an Sonn- und Feiertagen immer eine Apotheke in der Region *erreichbar*. Die Apotheken wechseln sich dabei nach einem festen Plan ab. Welche gerade Dienst hat, kann man auch online oder telefonisch herausfinden. Auf dem Land ist der Weg dorthin allerdings oft länger als in der Stadt.",
+        "Tomasz fuhr mit dem Bus zur Linden-Apotheke. Die Tür blieb verschlossen, doch nachdem er geklingelt hatte, öffnete eine Apothekerin eine kleine Klappe. Er reichte ihr seine Gesundheitskarte, mit der sie das elektronische Rezept abrufen konnte. Sie brachte die Tabletten und wiederholte, wie der Arzt die Einnahme *angeordnet* hatte. Tomasz zahlte die übliche Zuzahlung und zusätzlich eine kleine Notdienstgebühr, die nachts *anfallen* kann. Die Apothekerin sagte noch, dass der Notdienst für dringende Fälle gedacht sei. Erleichtert fuhr Tomasz nach Hause."
+      ],
+      "woerter": [
+        {
+          "de": "einnehmen",
+          "en": "to take (medicine)",
+          "tr": "(ilaç) almak, içmek",
+          "sq": "marr (ilaç)",
+          "uk": "приймати (ліки)",
+          "ar": "يتناول (دواءً)",
+          "fa": "(دارو) مصرف کردن"
+        },
+        {
+          "de": "der Aushang",
+          "en": "posted notice",
+          "tr": "asılı duyuru",
+          "sq": "njoftimi i afishuar",
+          "uk": "оголошення (вивішене)",
+          "ar": "الإعلان المعلّق",
+          "fa": "اطلاعیه نصب‌شده"
+        },
+        {
+          "de": "erreichbar",
+          "en": "reachable, available",
+          "tr": "ulaşılabilir",
+          "sq": "i arritshëm",
+          "uk": "доступний",
+          "ar": "يمكن الوصول إليه",
+          "fa": "در دسترس"
+        },
+        {
+          "de": "anordnen",
+          "en": "to order, to instruct",
+          "tr": "talimat vermek",
+          "sq": "urdhëroj, udhëzoj",
+          "uk": "призначати, розпоряджатися",
+          "ar": "يأمر، يحدّد",
+          "fa": "دستور دادن"
+        },
+        {
+          "de": "anfallen",
+          "en": "to be incurred (of a charge)",
+          "tr": "(ücret) doğmak, çıkmak",
+          "sq": "lind (një kosto)",
+          "uk": "нараховуватися (про плату)",
+          "ar": "يُستحَقّ (رسم)",
+          "fa": "تعلق گرفتن (هزینه)"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo erfuhr Tomasz, welche Apotheke Notdienst hatte?",
+          "o": [
+            "Bei seinem Hausarzt",
+            "Auf einem Aushang im Schaufenster",
+            "Von einem Busfahrer"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie wurde Tomasz in der Linden-Apotheke bedient?",
+          "o": [
+            "Im Laden an der Kasse",
+            "Am Telefon",
+            "Durch eine kleine Klappe"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wofür ist der Notdienst gedacht?",
+          "o": [
+            "Für dringende Fälle",
+            "Für den normalen Wocheneinkauf",
+            "Nur für Kinder"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Wie der Apothekennotdienst funktioniert",
+      "absaetze": [
+        "Das Rezept hatte Tomasz bereits am Freitag bekommen, nach einer Untersuchung wegen einer Entzündung beim Hausarzt in Bremen. Er sollte die Tabletten noch am Wochenende nehmen. Da er am Samstag jedoch eine lange Schicht hatte, erreichte er seine Apotheke erst gegen neun Uhr abends, lange nach Ladenschluss.",
+        "Ein Aushang im Schaufenster verwies auf die Linden-Apotheke, die in dieser Nacht für den Notdienst *eingeteilt* war. Dieser Dienst wird in jedem Bundesland von der zuständigen Apothekerkammer organisiert: Nach einem festgelegten Plan bleibt außerhalb der üblichen Öffnungszeiten stets mindestens eine Apotheke in der Region geöffnet. Die diensthabende Apotheke lässt sich auch über das Internet oder telefonisch *ermitteln*. In ländlichen Gebieten müssen dafür mitunter deutlich längere Wege in Kauf genommen werden.",
+        "Vor der Linden-Apotheke war die Tür verschlossen, wie es im Notdienst üblich ist. Nach dem Klingeln wurde Tomasz durch eine Klappe bedient. Die Apothekerin las seine Gesundheitskarte ein, rief das elektronische Rezept ab und händigte ihm die Tabletten aus. Dabei erläuterte sie die *Dosierung*, die der Arzt festgelegt hatte.",
+        "Neben der gesetzlichen Zuzahlung wurde eine geringe Notdienstgebühr berechnet, die nachts sowie an Sonn- und Feiertagen erhoben werden kann. Tomasz erkundigte sich, ob er dort auch Hustensaft bekommen könne. Rezeptfreie Mittel würden im Notdienst ebenfalls abgegeben, antwortete die Apothekerin; *verschreibungspflichtige* Medikamente dürften dagegen grundsätzlich nur auf ärztliche Verschreibung abgegeben werden. Bei *akuten*, nicht lebensbedrohlichen Beschwerden, die nicht bis zur nächsten Sprechzeit warten können, sei der ärztliche Bereitschaftsdienst unter der Nummer 116 117 erreichbar. Tomasz bedankte sich und nahm den nächsten Bus nach Hause."
+      ],
+      "woerter": [
+        {
+          "de": "einteilen",
+          "en": "to assign, to schedule (for duty)",
+          "tr": "görevlendirmek",
+          "sq": "caktoj (në detyrë)",
+          "uk": "призначати (на чергування)",
+          "ar": "يكلّف بنوبة",
+          "fa": "(برای شیفت) تعیین کردن"
+        },
+        {
+          "de": "ermitteln",
+          "en": "to find out, to determine",
+          "tr": "tespit etmek",
+          "sq": "gjej, përcaktoj",
+          "uk": "з'ясувати",
+          "ar": "يتحرّى، يحدّد",
+          "fa": "مشخص کردن، پیدا کردن"
+        },
+        {
+          "de": "die Dosierung",
+          "en": "dosage",
+          "tr": "doz, dozaj",
+          "sq": "dozimi",
+          "uk": "дозування",
+          "ar": "الجرعة",
+          "fa": "مقدار مصرف (دوز)"
+        },
+        {
+          "de": "verschreibungspflichtig",
+          "en": "prescription-only",
+          "tr": "reçeteye tabi",
+          "sq": "që jepet vetëm me recetë",
+          "uk": "рецептурний (лише за рецептом)",
+          "ar": "يُصرف بوصفة طبية فقط",
+          "fa": "نیازمند نسخه"
+        },
+        {
+          "de": "akut",
+          "en": "acute, sudden and urgent",
+          "tr": "akut, ani başlayan",
+          "sq": "akut",
+          "uk": "гострий",
+          "ar": "حادّ",
+          "fa": "حاد"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wer organisiert den Notdienst der Apotheken?",
+          "o": [
+            "Die Hausärzte der Stadt",
+            "Die Krankenkasse des Patienten",
+            "Die Apothekerkammer des Bundeslandes"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was erläuterte die Apothekerin bei der Abgabe?",
+          "o": [
+            "Die Dosierung, die der Arzt festgelegt hatte",
+            "Den Fahrplan der Busse",
+            "Die Öffnungszeiten am Montag"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was gilt für verschreibungspflichtige Medikamente?",
+          "o": [
+            "Sie werden im Notdienst nie abgegeben.",
+            "Sie benötigen grundsätzlich eine ärztliche Verschreibung.",
+            "Sie sind nachts kostenlos."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein Rezept, das bis Samstagnacht wartete",
+      "absaetze": [
+        "Hätte Tomasz das Rezept gleich am Freitag eingelöst, wäre ihm der Weg durch das nächtliche Bremen erspart geblieben. So aber stand er am Samstagabend gegen neun vor der dunklen Apotheke in seiner Straße, während das Medikament, mit dessen Einnahme er laut seinem Hausarzt *umgehend* beginnen sollte, noch immer nur als elektronischer Eintrag existierte.",
+        "Ein Aushang im Schaufenster half ihm weiter: Den Notdienst versehe in dieser Nacht die Linden-Apotheke, hieß es dort. Hinter dem Hinweis steht ein System, das die Apothekerkammern der Bundesländer organisieren. Nach einem im Voraus festgelegten *Turnus* hält sich außerhalb der regulären Öffnungszeiten stets mindestens eine Apotheke je Region bereit, sodass die Versorgung mit Arzneimitteln rund um die Uhr *gewährleistet* ist. Wie dicht dieses Netz ist, hängt allerdings stark von der Gegend ab; auf dem Land kann die nächste diensthabende Apotheke etliche Kilometer entfernt liegen. Welche es jeweils ist, lässt sich online oder telefonisch erfragen.",
+        "Tomasz hatte Glück und brauchte nur wenige Haltestellen zu fahren. Die Tür der Linden-Apotheke blieb verschlossen; erst auf sein Klingeln hin öffnete eine Apothekerin eine kleine Klappe. Sie las die Gesundheitskarte ein, rief das Rezept ab und reichte ihm die Packung heraus, nicht ohne die verordnete Dosierung zu wiederholen. Zur Zuzahlung komme eine geringe Notdienstgebühr hinzu, sagte sie, wie sie nachts sowie an Sonn- und Feiertagen *erhoben* werden könne.",
+        "Auf seine Frage, ob man im Notdienst auch ohne Rezept etwas bekomme, erwiderte sie, rezeptfreie Mittel gebe sie selbstverständlich ab. Die Nachtversorgung solle dringenden Fällen *vorbehalten* bleiben; planbare Einkäufe erledige man besser tagsüber. Wer nachts bei nicht lebensbedrohlichen Beschwerden nicht bis zur nächsten Sprechzeit warten könne, erreiche den ärztlichen Bereitschaftsdienst unter der 116 117; bei lebensbedrohlichen Notfällen gelte die 112. Tomasz verstaute die Packung in der Jackentasche. An der Haltestelle las er noch einmal den Beipackzettel, bis der Bus kam."
+      ],
+      "woerter": [
+        {
+          "de": "umgehend",
+          "en": "immediately",
+          "tr": "derhal",
+          "sq": "menjëherë",
+          "uk": "негайно",
+          "ar": "فورًا",
+          "fa": "فوراً"
+        },
+        {
+          "de": "der Turnus",
+          "en": "rota, rotation",
+          "tr": "dönüşümlü sıra",
+          "sq": "rotacioni, radha",
+          "uk": "черговість, ротація",
+          "ar": "نظام التناوب",
+          "fa": "نوبت چرخشی"
+        },
+        {
+          "de": "gewährleisten",
+          "en": "to guarantee, to ensure",
+          "tr": "güvence altına almak",
+          "sq": "garantoj",
+          "uk": "забезпечувати, гарантувати",
+          "ar": "يضمن",
+          "fa": "تضمین کردن"
+        },
+        {
+          "de": "erheben",
+          "en": "to charge, to levy (a fee)",
+          "tr": "(ücret) tahsil etmek",
+          "sq": "vjel (një tarifë)",
+          "uk": "стягувати (плату)",
+          "ar": "يفرض، يحصّل (رسمًا)",
+          "fa": "(هزینه) دریافت کردن"
+        },
+        {
+          "de": "vorbehalten",
+          "en": "reserved (for)",
+          "tr": "-e ayrılmış, -e mahsus",
+          "sq": "i rezervuar (për)",
+          "uk": "призначений лише (для)",
+          "ar": "مخصَّص لـ، مقصور على",
+          "fa": "مختص به، ویژهٔ"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie wäre Tomasz der nächtliche Weg erspart geblieben?",
+          "o": [
+            "Wenn er das Rezept gleich am Freitag eingelöst hätte",
+            "Wenn er privat versichert gewesen wäre",
+            "Wenn er den Arzt angerufen hätte"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wovon hängt ab, wie dicht das Netz der Notdienst-Apotheken ist?",
+          "o": [
+            "Von der Krankenkasse",
+            "Von der Gegend",
+            "Von der Jahreszeit"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wen erreicht man laut der Apothekerin unter der 116 117?",
+          "o": [
+            "Die nächste Notdienst-Apotheke",
+            "Die Krankenkasse",
+            "Den ärztlichen Bereitschaftsdienst"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

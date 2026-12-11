@@ -1,0 +1,432 @@
+{
+  "id": "schwimmbad",
+  "kurz": "Schwimmkurs",
+  "untertitel": "Mila übt für ihr erstes Schwimmabzeichen",
+  "bereich": "Freizeit und Sport",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Mila lernt schwimmen",
+      "absaetze": [
+        "Mila lebt mit ihrem Vater Anton in Hannover. Sie spielt gern im Wasser. Aber sie kann noch nicht *schwimmen*. Anton findet einen Kurs im Schwimmbad. Er meldet Mila an. Zum ersten Termin bringt sie ihren Badeanzug und ein *Handtuch* mit.",
+        "Die Trainerin heißt Eva. Sie zeigt den Kindern das kleine *Becken*. Zuerst üben sie mit dem Gesicht im Wasser. Mila hat etwas Angst. Eva bleibt bei ihr. Nach einigen Wochen kann Mila eine kurze Strecke schwimmen. Sie holt auch einen *Ring* aus dem Wasser.",
+        "Am Ende bekommt Mila das Seepferdchen. Sie ist sehr *stolz*. Anton freut sich mit ihr. Beim nächsten Schwimmbadbesuch bleibt er trotzdem nah bei seiner Tochter."
+      ],
+      "woerter": [
+        {
+          "de": "schwimmen",
+          "en": "to swim",
+          "tr": "yüzmek",
+          "sq": "notoj",
+          "uk": "плавати",
+          "ar": "يسبح",
+          "fa": "شنا کردن"
+        },
+        {
+          "de": "das Handtuch",
+          "en": "towel",
+          "tr": "havlu",
+          "sq": "peshqiri",
+          "uk": "рушник",
+          "ar": "المنشفة",
+          "fa": "حوله"
+        },
+        {
+          "de": "das Becken",
+          "en": "pool",
+          "tr": "havuz",
+          "sq": "pishina",
+          "uk": "басейн",
+          "ar": "الحوض",
+          "fa": "استخر"
+        },
+        {
+          "de": "der Ring",
+          "en": "ring",
+          "tr": "halka",
+          "sq": "unaza",
+          "uk": "кільце",
+          "ar": "الحلقة",
+          "fa": "حلقه"
+        },
+        {
+          "de": "stolz",
+          "en": "proud",
+          "tr": "gururlu",
+          "sq": "krenar",
+          "uk": "гордий",
+          "ar": "فخور",
+          "fa": "سربلند"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum meldet Anton Mila zum Kurs an?",
+          "o": [
+            "Sie kann noch nicht schwimmen.",
+            "Sie möchte Trainerin werden.",
+            "Sie braucht ein neues Handtuch."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was holt Mila aus dem Wasser?",
+          "o": [
+            "Einen Ball",
+            "Einen Schlüssel",
+            "Einen Ring"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was macht Anton beim nächsten Besuch?",
+          "o": [
+            "Er lässt Mila allein im Wasser.",
+            "Er bleibt nah bei Mila.",
+            "Er wartet draußen am Auto."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Das erste Abzeichen",
+      "absaetze": [
+        "Mila ging in Hannover gern mit ihrem Vater Anton ins Schwimmbad. Bisher blieb sie im flachen Wasser. Anton suchte deshalb einen *Schwimmkurs* für Anfänger. Er fragte nach einem freien Platz und meldete seine Tochter an. Die Trainerin Eva erklärte beim ersten Termin den Ablauf.",
+        "Zuerst sollte Mila sich an Wasser im Gesicht gewöhnen. Sie übte, ins Wasser *auszuatmen*. Später lernte sie die Bewegungen mit Armen und Beinen. Eva machte alles langsam vor. Mila übte jede Woche. Bald konnte sie ohne Hilfe eine kurze Strecke schaffen.",
+        "Für das *Seepferdchen* zeigte sie schließlich mehrere Aufgaben: ins Wasser springen, schwimmen und einen Gegenstand heraufholen. Auch wichtige Regeln gehörten dazu. Nach der Prüfung bekam sie ein *Abzeichen*. Anton nähte es an ihren Badeanzug. Eva sagte ihm aber, dass Mila noch keine sichere Schwimmerin sei. Sie brauche weiter Übung und *Aufsicht*. Deshalb blieb Anton beim nächsten gemeinsamen Besuch direkt in ihrer Nähe."
+      ],
+      "woerter": [
+        {
+          "de": "der Schwimmkurs",
+          "en": "swimming course",
+          "tr": "yüzme kursu",
+          "sq": "kursi i notit",
+          "uk": "курс плавання",
+          "ar": "دورة السباحة",
+          "fa": "دوره شنا"
+        },
+        {
+          "de": "ausatmen",
+          "en": "to breathe out",
+          "tr": "nefes vermek",
+          "sq": "nxjerr frymën",
+          "uk": "видихати",
+          "ar": "يزفر",
+          "fa": "بازدم کردن"
+        },
+        {
+          "de": "das Seepferdchen",
+          "en": "beginner swimming badge",
+          "tr": "başlangıç yüzme rozeti",
+          "sq": "distinktivi fillestar i notit",
+          "uk": "початковий значок із плавання",
+          "ar": "شارة السباحة للمبتدئين",
+          "fa": "نشان شنای مقدماتی"
+        },
+        {
+          "de": "das Abzeichen",
+          "en": "badge",
+          "tr": "rozet",
+          "sq": "distinktivi",
+          "uk": "значок",
+          "ar": "الشارة",
+          "fa": "نشان"
+        },
+        {
+          "de": "die Aufsicht",
+          "en": "supervision",
+          "tr": "gözetim",
+          "sq": "mbikëqyrja",
+          "uk": "нагляд",
+          "ar": "الإشراف",
+          "fa": "نظارت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was übte Mila zunächst?",
+          "o": [
+            "Vom höchsten Brett zu springen",
+            "Eine andere Person zu retten",
+            "Ins Wasser auszuatmen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was gehörte außer den Wasseraufgaben dazu?",
+          "o": [
+            "Eine schriftliche Hausarbeit",
+            "Wichtige Regeln",
+            "Eine lange Radtour"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was erklärte Eva nach der Prüfung?",
+          "o": [
+            "Mila braucht weiter Übung und Aufsicht.",
+            "Mila kann jetzt allein an jeden See gehen.",
+            "Mila braucht nie wieder einen Kurs."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Ein Anfang, kein Abschluss",
+      "absaetze": [
+        "Anton wollte, dass seine Tochter Mila sich im Wasser sicherer fühlte. In Hannover fand er einen Anfängerkurs und fragte nach einem Platz. Beim ersten Termin brachte Mila Badeanzug und Handtuch mit. Trainerin Eva erklärte, dass die Kinder sich zunächst an das Wasser *gewöhnen* sollten. Niemand musste sofort eine ganze Bahn schwimmen.",
+        "Mila hatte anfangs Angst, das Gesicht unterzutauchen. Sie übte deshalb zuerst, ins Wasser auszuatmen. Später kamen die Bewegungen von Armen und Beinen hinzu. Eva zeigte ihr, wie sie ruhig weiterschwimmen konnte. Mit der Zeit schaffte Mila längere Strecken ohne Hilfe.",
+        "Für das Frühschwimmerabzeichen Seepferdchen musste sie vom Beckenrand springen und anschließend 25 Meter schwimmen. Außerdem holte sie einen Gegenstand aus *schultertiefem* Wasser. Die Kenntnis wichtiger *Baderegeln* gehörte ebenfalls dazu. Mila hatte geübt und bestand die Aufgaben. Anton nähte das Abzeichen an ihren Badeanzug.",
+        "Eva erklärte ihm, dass dieses erste Abzeichen noch kein Nachweis für *sicheres* Schwimmen sei. Mila sollte weiter üben und im Wasser aufmerksam beaufsichtigt werden. Anton nahm sich deshalb beim nächsten gemeinsamen Besuch Zeit für sie. Er blieb in ihrer Nähe und ließ sich zeigen, was sie gelernt hatte. Mila konnte ihren Erfolg genießen, ohne schon allein *zurechtkommen* zu müssen."
+      ],
+      "woerter": [
+        {
+          "de": "sich gewöhnen",
+          "en": "to get used to",
+          "tr": "alışmak",
+          "sq": "mësohem",
+          "uk": "звикати",
+          "ar": "يعتاد",
+          "fa": "عادت کردن"
+        },
+        {
+          "de": "schultertief",
+          "en": "shoulder-deep",
+          "tr": "omuz derinliğinde",
+          "sq": "deri te shpatullat",
+          "uk": "завглибшки до плечей",
+          "ar": "بعمق الكتفين",
+          "fa": "تا عمق شانه"
+        },
+        {
+          "de": "die Baderegel",
+          "en": "swimming safety rule",
+          "tr": "yüzme güvenlik kuralı",
+          "sq": "rregulli i sigurisë në ujë",
+          "uk": "правило безпеки на воді",
+          "ar": "قاعدة السلامة في الماء",
+          "fa": "قانون ایمنی شنا"
+        },
+        {
+          "de": "sicher",
+          "en": "safe, competent",
+          "tr": "güvenli",
+          "sq": "i sigurt",
+          "uk": "безпечний, упевнений",
+          "ar": "آمن ومتمكّن",
+          "fa": "ایمن و مسلط"
+        },
+        {
+          "de": "zurechtkommen",
+          "en": "to manage on one’s own",
+          "tr": "kendi başına yapabilmek",
+          "sq": "ia dal vetë",
+          "uk": "давати собі раду",
+          "ar": "يتدبّر أمره",
+          "fa": "از عهده برآمدن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie weit schwamm Mila für das Seepferdchen nach dem Sprung?",
+          "o": [
+            "Eine halbe Bahn von unbekannter Länge",
+            "25 Meter",
+            "Einen Kilometer"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Aus welchem Wasser holte sie den Gegenstand?",
+          "o": [
+            "Aus schultertiefem Wasser",
+            "Aus einem tiefen See",
+            "Aus einem leeren Becken"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum blieb Anton beim nächsten Besuch in ihrer Nähe?",
+          "o": [
+            "Er hatte sein Handtuch verloren.",
+            "Mila sollte ihm Schwimmen beibringen.",
+            "Das Abzeichen bedeutet noch keine sichere Schwimmfähigkeit."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Was das Seepferdchen wirklich zeigt",
+      "absaetze": [
+        "Mila liebte die Besuche im Hannoveraner Schwimmbad, hielt sich aber bislang meist am Rand des flachen Beckens auf. Ihr Vater Anton suchte einen Anfängerkurs und meldete sie nach einer Anfrage an. Beim ersten Termin erklärte Trainerin Eva, dass nicht das Abzeichen, sondern zunächst die *Wassergewöhnung* im Mittelpunkt stehe.",
+        "Mila lernte, mit dem Gesicht im Wasser auszuatmen und sich ruhig zu bewegen. Anfangs musste Eva jeden Schritt vormachen. Später gelangen Mila zusammenhängende Bewegungen, und sie konnte längere Strecken ohne Hilfe zurücklegen. Anton bemerkte, dass ihre anfängliche Angst allmählich in *Zutrauen* überging.",
+        "Für das Seepferdchen wurde schließlich geprüft, ob Mila die Baderegeln kannte, vom Beckenrand springen und anschließend 25 Meter in Bauch- oder Rückenlage schwimmen konnte. Außerdem musste sie einen Gegenstand aus schultertiefem Wasser holen. Beim Schwimmen in Bauchlage sollte das Ausatmen ins Wasser erkennbar sein. Mila bewältigte die Aufgaben und nahm ihr erstes Abzeichen *strahlend* entgegen.",
+        "Anton hätte den Erfolg gern mit einem Besuch im großen Becken gefeiert. Eva machte ihn jedoch auf einen entscheidenden Punkt aufmerksam: Das Frühschwimmerabzeichen ist noch kein Beleg für sicheres Schwimmen. Die erworbenen Fähigkeiten müssen weiter *gefestigt* werden. Für Anton bedeutete das, seine Tochter weiterhin aufmerksam zu beaufsichtigen. Beim nächsten Besuch blieb er deshalb nah bei ihr und übte mit ihr im passenden Bereich. Das Abzeichen hatte er inzwischen an den Badeanzug genäht. Mila zeigte es stolz, bevor sie Eva die nächste geübte Bewegung vorführte. Eine längere Strecke blieb ihr nächstes *Vorhaben*."
+      ],
+      "woerter": [
+        {
+          "de": "die Wassergewöhnung",
+          "en": "getting accustomed to water",
+          "tr": "suya alışma",
+          "sq": "mësimi me ujin",
+          "uk": "звикання до води",
+          "ar": "التعوّد على الماء",
+          "fa": "عادت به آب"
+        },
+        {
+          "de": "das Zutrauen",
+          "en": "confidence",
+          "tr": "güven",
+          "sq": "besimi në vete",
+          "uk": "упевненість",
+          "ar": "الثقة",
+          "fa": "اعتماد به نفس"
+        },
+        {
+          "de": "strahlend",
+          "en": "beaming",
+          "tr": "yüzü gülerek",
+          "sq": "duke shkëlqyer nga gëzimi",
+          "uk": "сяючи від радості",
+          "ar": "مشرق الوجه فرحًا",
+          "fa": "درخشان از شادی"
+        },
+        {
+          "de": "festigen",
+          "en": "to consolidate",
+          "tr": "pekiştirmek",
+          "sq": "forcoj",
+          "uk": "закріплювати",
+          "ar": "يرسّخ",
+          "fa": "تثبیت کردن"
+        },
+        {
+          "de": "das Vorhaben",
+          "en": "plan, intention",
+          "tr": "plan",
+          "sq": "synimi",
+          "uk": "намір",
+          "ar": "الخطة",
+          "fa": "برنامه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Womit begann der Kurs?",
+          "o": [
+            "Mit Wassergewöhnung",
+            "Mit einem Wettkampf",
+            "Mit Sprüngen vom höchsten Brett"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was sollte beim Schwimmen in Bauchlage erkennbar sein?",
+          "o": [
+            "Das Tragen einer Schwimmbrille",
+            "Das Ausatmen ins Wasser",
+            "Das Festhalten am Rand"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was änderte der Hinweis der Trainerin an Antons Plan?",
+          "o": [
+            "Er ließ sie allein ins große Becken.",
+            "Er meldete sie sofort vom Schwimmen ab.",
+            "Er übte weiter nah bei Mila im passenden Bereich."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Der Stoffaufnäher ersetzt keine Aufsicht",
+      "absaetze": [
+        "Für Mila war das Schwimmbad in Hannover zunächst ein Ort zum Planschen gewesen. Sobald das Wasser höher reichte, suchte sie den Beckenrand. Ihr Vater Anton wollte ihr ermöglichen, sich freier zu bewegen, und meldete sie nach einer Anfrage zu einem Anfängerkurs an. Trainerin Eva erläuterte beim ersten Treffen, man werde die Kinder schrittweise an das Wasser *heranführen*. Ein bestimmter Prüfungserfolg zu einem festen Zeitpunkt lasse sich daraus nicht versprechen.",
+        "Mila brauchte anfangs Geduld. Das Gesicht ins Wasser zu halten kostete sie mehr *Überwindung* als die Bewegungen mit den Armen. Eva zeigte ihr, wie sie unter Wasser ausatmen konnte, und ließ sie die Übung wiederholen. Nach einigen Wochen wirkten ihre Bewegungen ruhiger. Anton hätte am liebsten schon von einer kleinen Schwimmerin gesprochen; Eva beschrieb stattdessen genau, welche Fähigkeiten bereits vorhanden waren und was noch geübt werden sollte.",
+        "Schließlich absolvierte Mila die Aufgaben für das Seepferdchen. Dazu gehörten Kenntnisse der Baderegeln, ein Sprung vom Beckenrand mit anschließendem Schwimmen über 25 Meter sowie das Heraufholen eines Gegenstands aus schultertiefem Wasser. Die Strecke konnte in Bauch- oder Rückenlage bewältigt werden; in Bauchlage musste das Ausatmen ins Wasser erkennbar sein. Mila schaffte die Anforderungen und hielt ihr Abzeichen voller Freude fest.",
+        "Eva *beglückwünschte* sie, sprach anschließend jedoch nochmals mit Anton. Das Seepferdchen bescheinige einen ersten Lernschritt, keine sichere Schwimmfähigkeit. Wer daraus ableite, ein Kind könne nun ohne aufmerksame Begleitung baden, würde den Nachweis *überbewerten*. Anton nähte das Abzeichen an den Badeanzug, plante für den nächsten Besuch aber weiterhin gemeinsame Übungen. Er blieb nah bei Mila und ließ sich ihre Fortschritte zeigen. Sie schwamm eine kurze Strecke, drehte sich zu ihm um und fragte nach einem weiteren Versuch. Anton nickte. Den nächsten Schritt würden sie ebenso *behutsam* angehen wie den ersten."
+      ],
+      "woerter": [
+        {
+          "de": "heranführen",
+          "en": "to introduce gradually",
+          "tr": "adım adım alıştırmak",
+          "sq": "afroj gradualisht",
+          "uk": "поступово знайомити",
+          "ar": "يدرّب تدريجيًا",
+          "fa": "به‌تدریج آشنا کردن"
+        },
+        {
+          "de": "die Überwindung",
+          "en": "effort to overcome fear",
+          "tr": "korkuyu aşma çabası",
+          "sq": "kapërcimi i frikës",
+          "uk": "подолання страху",
+          "ar": "التغلّب على الخوف",
+          "fa": "غلبه بر ترس"
+        },
+        {
+          "de": "beglückwünschen",
+          "en": "to congratulate",
+          "tr": "kutlamak",
+          "sq": "përgëzoj",
+          "uk": "вітати",
+          "ar": "يهنّئ",
+          "fa": "تبریک گفتن"
+        },
+        {
+          "de": "überbewerten",
+          "en": "to overestimate",
+          "tr": "gereğinden fazla değer vermek",
+          "sq": "mbivlerësoj",
+          "uk": "переоцінювати",
+          "ar": "يبالغ في التقييم",
+          "fa": "بیش از حد ارزش دادن"
+        },
+        {
+          "de": "behutsam",
+          "en": "gently, carefully",
+          "tr": "özenle",
+          "sq": "me kujdes",
+          "uk": "обережно",
+          "ar": "برفق",
+          "fa": "با ملایمت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was fiel Mila besonders schwer?",
+          "o": [
+            "Die Tasche zu tragen",
+            "Das Gesicht ins Wasser zu halten",
+            "Das Abzeichen anzunähen"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was bescheinigt das Seepferdchen im Text?",
+          "o": [
+            "Sicheres Schwimmen ohne weitere Übung",
+            "Die Fähigkeit, andere Kinder zu beaufsichtigen",
+            "Einen ersten Lernschritt"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was tat Anton nach dem Erfolg?",
+          "o": [
+            "Er plante weitere gemeinsame Übungen.",
+            "Er ließ Mila allein ins Schwimmbad gehen.",
+            "Er hörte auf, beim Baden auf sie zu achten."
+          ],
+          "c": 0
+        }
+      ]
+    }
+  }
+}

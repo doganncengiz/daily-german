@@ -1,0 +1,430 @@
+{
+  "id": "fuehrungszeugnis",
+  "kurz": "Führungszeugnis",
+  "untertitel": "Mina braucht ein Dokument für die Arbeit in einer Kita",
+  "bereich": "Ämter und Papiere",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Ein Dokument für die Kita",
+      "absaetze": [
+        "Mina bekommt eine neue *Stelle* in einer Kita. Dort arbeitet sie mit Kindern. Der Arbeitgeber braucht von ihr ein erweitertes *Führungszeugnis*. Das Dokument enthält bestimmte Informationen aus dem Strafregister. Mina bekommt dafür eine schriftliche Aufforderung.",
+        "Sie macht einen Termin beim Bürgeramt. Zum Termin nimmt sie ihren *Ausweis* und den Brief des Arbeitgebers mit. Am Schalter sagt sie genau, welches Dokument sie braucht. Die Mitarbeiterin prüft ihre Daten und den *Brief*. Mina bestellt das Dokument auf Papier. Sie braucht es für ihren privaten Arbeitgeber. Das Dokument kommt später per *Post* zu ihr nach Hause. Mina kontrolliert ihren Namen und zeigt das Führungszeugnis anschließend der Kita."
+      ],
+      "fragen": [
+        {
+          "q": "Wo möchte Mina arbeiten?",
+          "o": [
+            "In einer Kita.",
+            "In einem Pflegeheim.",
+            "In einem Büro der Stadtverwaltung."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was gibt ihr der Arbeitgeber für den Antrag?",
+          "o": [
+            "Das fertige Führungszeugnis.",
+            "Eine schriftliche Aufforderung.",
+            "Eine Kopie seines eigenen Ausweises."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welche Variante beantragt Mina?",
+          "o": [
+            "Nur ein einfaches Führungszeugnis.",
+            "Eine beglaubigte Kopie des Arbeitsvertrags.",
+            "Ein erweitertes Führungszeugnis."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Stelle",
+          "en": "job, position",
+          "tr": "iş, pozisyon",
+          "sq": "vend pune",
+          "uk": "вакансія, посада",
+          "ar": "وظيفة",
+          "fa": "شغل، موقعیت شغلی"
+        },
+        {
+          "de": "das Führungszeugnis",
+          "en": "criminal record certificate",
+          "tr": "adli sicil belgesi",
+          "sq": "dëshmi penaliteti",
+          "uk": "довідка про судимість",
+          "ar": "شهادة السجل الجنائي",
+          "fa": "گواهی سابقه کیفری"
+        },
+        {
+          "de": "der Ausweis",
+          "en": "ID card",
+          "tr": "kimlik",
+          "sq": "letërnjoftim, kartë identiteti",
+          "uk": "посвідчення особи",
+          "ar": "بطاقة هوية",
+          "fa": "کارت شناسایی"
+        },
+        {
+          "de": "der Brief",
+          "en": "letter",
+          "tr": "mektup",
+          "sq": "letër",
+          "uk": "лист",
+          "ar": "رسالة",
+          "fa": "نامه"
+        },
+        {
+          "de": "die Post",
+          "en": "mail, postal service",
+          "tr": "posta",
+          "sq": "postë",
+          "uk": "пошта",
+          "ar": "البريد",
+          "fa": "پست"
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Der Brief kommt mit zum Termin",
+      "absaetze": [
+        "Mina freute sich über ihre neue Stelle in einer Kita. Vor dem Arbeitsbeginn brauchte ihr Arbeitgeber ein erweitertes Führungszeugnis. Diese *Variante* enthält zusätzliche Angaben zu bestimmten Verurteilungen, die bei der Arbeit mit Kindern wichtig sein können. Mina erhielt eine schriftliche *Aufforderung* für den Antrag.",
+        "Sie vereinbarte einen Termin beim Bürgeramt. Den Brief legte sie zu ihrem Ausweis, weil sie beides mitnehmen wollte. Am Schalter erklärte sie, dass sie ein erweitertes Führungszeugnis für ihren privaten Arbeitgeber beantragen wollte. Die Mitarbeiterin prüfte die *Daten* und die schriftliche Aufforderung.",
+        "Mina entschied sich für die Papierfassung. Sie kontrollierte ihre *Anschrift* und bezahlte die Gebühr. Später bekam sie das Dokument nach Hause geschickt. Sie las ihren Namen und ihr Geburtsdatum genau. Danach zeigte sie es wie vereinbart in der Kita. Den nächsten *Arbeitsschritt* besprach sie mit der Leitung. Jetzt konnte sie sich auch um ihren ersten Dienstplan kümmern."
+      ],
+      "fragen": [
+        {
+          "q": "Was ist an der erweiterten Variante besonders?",
+          "o": [
+            "Sie enthält zusätzliche Angaben zu Minas erster Arbeitszeit.",
+            "Sie enthält zusätzliche Angaben zu bestimmten Verurteilungen.",
+            "Sie enthält zusätzliche Angaben zum Gehalt in der Kita."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was kontrolliert Mina am Schalter, bevor der Brief später verschickt wird?",
+          "o": [
+            "Ihre Arbeitszeit für den Dienstplan.",
+            "Ihre Bestellung für die Gesundheitskarte.",
+            "Ihre Anschrift für die Zustellung."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was prüft Mina nach der Zustellung außer ihrem Namen?",
+          "o": [
+            "Ihr Geburtsdatum auf dem Dokument.",
+            "Ihre Urlaubszeit auf dem Dienstplan.",
+            "Ihre Arbeitsstunden auf der Abrechnung."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Variante",
+          "en": "version, type",
+          "tr": "tür, seçenek",
+          "sq": "variant",
+          "uk": "варіант",
+          "ar": "نوع، نسخة",
+          "fa": "نوع، نسخه"
+        },
+        {
+          "de": "die Aufforderung",
+          "en": "request, demand",
+          "tr": "talep, çağrı",
+          "sq": "kërkesë, ftesë",
+          "uk": "вимога, запрошення",
+          "ar": "طلب، دعوة",
+          "fa": "درخواست، فراخوان"
+        },
+        {
+          "de": "die Daten (Pl.)",
+          "en": "data, details",
+          "tr": "veriler, bilgiler",
+          "sq": "të dhëna",
+          "uk": "дані",
+          "ar": "بيانات",
+          "fa": "اطلاعات، داده‌ها"
+        },
+        {
+          "de": "die Anschrift",
+          "en": "address",
+          "tr": "adres",
+          "sq": "adresë",
+          "uk": "адреса",
+          "ar": "عنوان",
+          "fa": "نشانی"
+        },
+        {
+          "de": "der Arbeitsschritt",
+          "en": "work step",
+          "tr": "iş adımı",
+          "sq": "hap pune",
+          "uk": "робочий етап",
+          "ar": "خطوة عمل",
+          "fa": "مرحله کار"
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Nicht jede Variante ist die richtige",
+      "absaetze": [
+        "Mina hatte eine neue Stelle bei einem privaten Kita-Träger gefunden. Vor ihrem Arbeitsbeginn verlangte der Arbeitgeber ein erweitertes Führungszeugnis. Sie sollte mit Kindern arbeiten und erhielt dafür eine schriftliche Aufforderung, die die Voraussetzungen für diese Form des Dokuments bestätigte. Mina legte den Brief sofort in ihre Mappe.",
+        "Bei der Terminbuchung las sie, dass Führungszeugnisse bei der örtlichen *Meldebehörde* oder über das offizielle Onlineportal beantragt werden können. Für den digitalen Weg wäre ein geeigneter elektronischer *Identitätsnachweis* nötig. Mina entschied sich für einen persönlichen Besuch im Bürgeramt. Zum Termin nahm sie ihren Ausweis und die Aufforderung des Arbeitgebers mit. Sie wollte vermeiden, versehentlich nur die einfache Variante zu bestellen.",
+        "Am Schalter wurden ihre Angaben geprüft. Mina beantragte die Papierfassung zur *Vorlage* beim privaten Arbeitgeber und kontrollierte ihre Adresse. Ein Führungszeugnis für eine Behörde hätte einen anderen Versandweg. Nach dem Termin wartete sie auf die *Zustellung* nach Hause. Als das Dokument eintraf, verglich sie Namen und Geburtsdatum mit ihrem Ausweis. Anschließend zeigte sie es der Kita-Leitung wie vereinbart. In ihrem Kalender vermerkte sie den *Arbeitsbeginn* und die Uhrzeit des ersten Treffens mit dem Team. Den Brief für die Antragstellung legte sie zu ihren übrigen Bewerbungsunterlagen."
+      ],
+      "fragen": [
+        {
+          "q": "Was wäre für Minas Antrag über das Onlineportal nötig?",
+          "o": [
+            "Eine bereits unterschriebene Kopie ihres Dienstplans.",
+            "Eine bereits erhaltene Papierfassung des Führungszeugnisses.",
+            "Ein geeigneter elektronischer Identitätsnachweis."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Welchen Fehler will Mina durch die genaue Bezeichnung am Schalter vermeiden?",
+          "o": [
+            "Dass sie nur die einfache statt der erweiterten Variante bestellt.",
+            "Dass sie die Arbeit bereits vor der Terminbuchung beginnt.",
+            "Dass sie ihr Geburtsdatum erst nach dem Arbeitsbeginn erfährt."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was wäre bei einem Führungszeugnis für eine Behörde anders?",
+          "o": [
+            "Die Identität müsste im Unterschied zu Minas Variante nicht geprüft werden.",
+            "Der Versandweg würde sich von Minas gewählter Variante unterscheiden.",
+            "Der Arbeitgeber müsste im Unterschied zu Minas Variante keinen Zweck nennen."
+          ],
+          "c": 1
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Meldebehörde",
+          "en": "residents' registration office",
+          "tr": "nüfus kayıt dairesi",
+          "sq": "zyra e regjistrimit të banimit",
+          "uk": "реєстраційна служба",
+          "ar": "مكتب تسجيل السكن",
+          "fa": "اداره‌ی ثبت محل سکونت"
+        },
+        {
+          "de": "der Identitätsnachweis",
+          "en": "proof of identity",
+          "tr": "kimlik kanıtı",
+          "sq": "dëshmi identiteti",
+          "uk": "документ для підтвердження особи",
+          "ar": "إثبات الهوية",
+          "fa": "مدرک احراز هویت"
+        },
+        {
+          "de": "die Vorlage",
+          "en": "presentation of a document",
+          "tr": "belgeyi sunma",
+          "sq": "paraqitje dokumenti",
+          "uk": "пред’явлення документа",
+          "ar": "تقديم وثيقة",
+          "fa": "ارائه مدرک"
+        },
+        {
+          "de": "die Zustellung",
+          "en": "delivery",
+          "tr": "teslimat",
+          "sq": "dorëzim",
+          "uk": "доставка",
+          "ar": "تسليم",
+          "fa": "تحویل"
+        },
+        {
+          "de": "der Arbeitsbeginn",
+          "en": "start of work",
+          "tr": "işe başlama",
+          "sq": "fillimi i punës",
+          "uk": "початок роботи",
+          "ar": "بدء العمل",
+          "fa": "شروع کار"
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Eine genaue Bezeichnung auf dem Antrag",
+      "absaetze": [
+        "Mina sollte bei einem privaten Kita-Träger anfangen. Vor dem ersten Arbeitstag bat die Personalstelle um ein erweitertes Führungszeugnis. Da ihre Tätigkeit den Umgang mit Kindern umfasste, erhielt sie eine schriftliche Aufforderung, mit der die Voraussetzungen für die Erteilung dieser Variante bestätigt wurden. Sie las die Bezeichnung sorgfältig, bevor sie einen Termin vereinbarte.",
+        "Auf der offiziellen Informationsseite fand Mina mehrere Wege zur *Beantragung*. Neben dem persönlichen Besuch bei der Meldebehörde war ein Antrag im Onlineportal möglich. Dort hätte sie sich mit einem geeigneten elektronischen Ausweisdokument identifizieren müssen. Sie wählte den Termin im Bürgeramt und legte den Ausweis gemeinsam mit der Arbeitgeberaufforderung bereit. Für Rückfragen notierte sie die Telefonnummer der *Personalstelle* auf einem separaten Blatt.",
+        "Am Schalter erklärte Mina, dass sie die Papierfassung eines erweiterten Führungszeugnisses für den privaten Arbeitgeber benötigte. Diese enthält gegenüber der einfachen Fassung zusätzliche bestimmte *Registereinträge*. Die Mitarbeiterin kontrollierte ihre Personalien und die beigefügte Aufforderung. Mina prüfte besonders die Anschrift, an die das Dokument geschickt werden sollte. Die *Versandart* unterschied sich damit von einem Führungszeugnis, das direkt zur Vorlage bei einer Behörde bestimmt ist.",
+        "Als der Brief später zu Hause eintraf, kontrollierte Mina Namen und Geburtsdatum. Sie vereinbarte mit der Kita-Leitung die Einsichtnahme und brachte das Dokument zum besprochenen Termin mit. Ob noch weitere Unterlagen fehlten, fragte sie bei dieser Gelegenheit ebenfalls. Die Leitung bestätigte ihr die nächsten Schritte und gab ihr den Dienstplan. Mina trug den ersten Einsatz in ihren Kalender ein und ordnete die *Antragsbestätigung* ihren Unterlagen zu."
+      ],
+      "fragen": [
+        {
+          "q": "Welche Funktion hat die Arbeitgeberaufforderung bei Minas Antrag?",
+          "o": [
+            "Sie bestätigt die Voraussetzungen für die Erteilung der erweiterten Variante.",
+            "Sie ersetzt die Prüfung von Minas Personalien bei der Antragstellung.",
+            "Sie bestimmt, welche Registereinträge die Behörde aus dem Zeugnis entfernt."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie unterscheiden sich die beschriebenen Möglichkeiten der Beantragung?",
+          "o": [
+            "Online entfällt die Identifizierung vollständig; Mina wählt trotzdem den persönlichen Termin.",
+            "Online ist eine geeignete elektronische Identifizierung nötig; Mina wählt den persönlichen Termin.",
+            "Online wird nur die einfache Fassung angeboten; Mina wählt deshalb den persönlichen Termin."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie organisiert Mina nach der Zustellung die Vorlage in der Kita?",
+          "o": [
+            "Sie wartet darauf, dass die Behörde das Zeugnis direkt an die Leitung schickt, und bringt nur ihren Dienstplan mit.",
+            "Sie beantragt eine weitere Fassung bei der Personalstelle und lässt das Dokument ungeprüft liegen.",
+            "Sie vereinbart die Einsichtnahme mit der Leitung und bringt das Dokument zum Termin mit."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Beantragung",
+          "en": "applying for something",
+          "tr": "başvuruda bulunma",
+          "sq": "paraqitje kërkese",
+          "uk": "подання заяви",
+          "ar": "تقديم طلب",
+          "fa": "درخواست دادن"
+        },
+        {
+          "de": "die Personalstelle",
+          "en": "personnel office",
+          "tr": "personel birimi",
+          "sq": "zyrë personeli",
+          "uk": "відділ кадрів",
+          "ar": "قسم شؤون الموظفين",
+          "fa": "واحد امور کارکنان"
+        },
+        {
+          "de": "der Registereintrag",
+          "en": "entry in an official register",
+          "tr": "resmî sicil kaydı",
+          "sq": "shënim në regjistrin zyrtar",
+          "uk": "запис в офіційному реєстрі",
+          "ar": "قيد في سجل رسمي",
+          "fa": "ثبت در دفتر رسمی"
+        },
+        {
+          "de": "die Versandart",
+          "en": "method of dispatch",
+          "tr": "gönderim şekli",
+          "sq": "mënyrë dërgimi",
+          "uk": "спосіб відправлення",
+          "ar": "طريقة الإرسال",
+          "fa": "روش ارسال"
+        },
+        {
+          "de": "die Antragsbestätigung",
+          "en": "application confirmation",
+          "tr": "başvuru onayı",
+          "sq": "konfirmim i paraqitjes së kërkesës",
+          "uk": "підтвердження подання заяви",
+          "ar": "تأكيد تقديم الطلب",
+          "fa": "تأیید ثبت درخواست"
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Der Verwendungszweck bestimmt den Antrag",
+      "absaetze": [
+        "Die Zusage des privaten Kita-Trägers lag bereits vor, als Mina die Liste der noch benötigten Unterlagen erhielt. Darauf stand ausdrücklich ein erweitertes Führungszeugnis. Für die vorgesehene Arbeit mit Kindern hatte der Arbeitgeber eine schriftliche Aufforderung beigefügt, die die Voraussetzungen dieser besonderen Variante bestätigte. Mina legte beide Schreiben nebeneinander und prüfte den *Verwendungszweck*, bevor sie sich um die Antragstellung kümmerte.",
+        "Sie informierte sich zunächst auf der offiziellen Seite über die möglichen Zugangswege. Der Antrag lasse sich auch online stellen, sofern die elektronische Identifizierung mit einem geeigneten Ausweisdokument möglich sei. Mina entschied sich dennoch für das Bürgeramt. Dort wollte sie die vorhandenen Schreiben unmittelbar vorlegen und ihre Fragen zur richtigen Fassung klären. Ausweis, Terminbestätigung und Arbeitgeberaufforderung kamen in dieselbe Mappe. Eine kostenpflichtige Vermittlungsseite brauchte sie dafür nicht.",
+        "Am Schalter beantragte sie die Papierfassung des erweiterten Führungszeugnisses zur Vorlage bei ihrem privaten Arbeitgeber. Ein *Behördenführungszeugnis* wäre für ihren Fall nicht die passende Bezeichnung gewesen; dieses wird grundsätzlich direkt an die angegebene Behörde versandt. Die Mitarbeiterin prüfte Minas *Personalien* und die schriftliche Aufforderung. Das erweiterte Zeugnis enthält bestimmte zusätzliche Verurteilungen, die in der einfachen Fassung unter Umständen nicht erscheinen. Mina musste deshalb nicht selbst beurteilen, welche Einträge für ihre Tätigkeit relevant wären, sondern die verlangte Variante korrekt beantragen.",
+        "Vor Abschluss des Vorgangs verglich sie die angegebene Wohnanschrift mit ihrem Ausweis. Ein Schreibfehler hätte die Zustellung unnötig erschweren können. Als das Dokument später zu Hause eintraf, kontrollierte sie erneut Namen und Geburtsdatum. Mit der Kita-Leitung vereinbarte sie einen Termin zur *Einsichtnahme*. Sie nahm das Zeugnis persönlich mit und fragte zugleich nach ihrem ersten Dienstplan. Die Leitung erläuterte ihr, wann die Einführung ins Team stattfinde. Mina vermerkte diese Uhrzeit im Kalender, legte die Unterlagen geordnet zurück und hatte damit den nächsten Punkt ihrer *Einstellungsvorbereitung* erledigt."
+      ],
+      "fragen": [
+        {
+          "q": "Was gibt für Minas persönlichen Besuch trotz möglichem Onlineantrag den Ausschlag?",
+          "o": [
+            "Sie möchte die elektronische Identifizierung durch eine kostenpflichtige Vermittlung ersetzen.",
+            "Sie möchte die Schreiben unmittelbar vorlegen und Fragen zur richtigen Fassung klären.",
+            "Sie möchte die schriftliche Aufforderung umgehen und nur die mündliche Zusage vorlegen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Weshalb wäre „Behördenführungszeugnis“ für Minas Antrag nicht die passende Bezeichnung?",
+          "o": [
+            "Es ist grundsätzlich zur Vorlage bei jedem Arbeitgeber bestimmt, aber nicht für Tätigkeiten mit Kindern.",
+            "Es ist grundsätzlich nur elektronisch verfügbar und daher für einen persönlichen Bürgeramtsbesuch ungeeignet.",
+            "Es ist grundsätzlich zum direkten Versand an eine Behörde bestimmt, nicht für ihren privaten Arbeitgeber."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Welche Aufgabe übernimmt Mina hinsichtlich der zusätzlichen Verurteilungen im erweiterten Zeugnis?",
+          "o": [
+            "Sie beantragt die verlangte Variante, statt selbst die relevanten Einträge auszuwählen.",
+            "Sie wählt die relevanten Einträge selbst aus und beantragt anschließend deren Aufnahme.",
+            "Sie lässt die relevanten Einträge von der Kita auswählen und ergänzt damit die einfache Fassung."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "der Verwendungszweck",
+          "en": "intended purpose",
+          "tr": "kullanım amacı",
+          "sq": "qëllim përdorimi",
+          "uk": "мета використання",
+          "ar": "غرض الاستخدام",
+          "fa": "هدف استفاده"
+        },
+        {
+          "de": "das Behördenführungszeugnis",
+          "en": "criminal record certificate sent to an authority",
+          "tr": "resmî makama gönderilen adli sicil belgesi",
+          "sq": "dëshmi penaliteti që i dërgohet autoritetit",
+          "uk": "довідка про судимість для державного органу",
+          "ar": "شهادة سجل جنائي تُرسل إلى جهة رسمية",
+          "fa": "گواهی سابقه کیفری ارسالی به مرجع رسمی"
+        },
+        {
+          "de": "die Personalien (Pl.)",
+          "en": "personal identification details",
+          "tr": "kimlik bilgileri",
+          "sq": "të dhëna personale të identitetit",
+          "uk": "особисті дані",
+          "ar": "بيانات الهوية الشخصية",
+          "fa": "مشخصات فردی"
+        },
+        {
+          "de": "die Einsichtnahme",
+          "en": "inspection of a document",
+          "tr": "belgeyi inceleme",
+          "sq": "shqyrtim i dokumentit",
+          "uk": "ознайомлення з документом",
+          "ar": "الاطلاع على وثيقة",
+          "fa": "مشاهده و بررسی سند"
+        },
+        {
+          "de": "die Einstellungsvorbereitung",
+          "en": "preparation for starting a job",
+          "tr": "işe başlama hazırlığı",
+          "sq": "përgatitje për fillimin e punës",
+          "uk": "підготовка до прийняття на роботу",
+          "ar": "التحضير لبدء الوظيفة",
+          "fa": "آمادگی برای شروع کار"
+        }
+      ]
+    }
+  }
+}

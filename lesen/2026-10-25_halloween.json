@@ -1,0 +1,431 @@
+{
+  "id": "halloween",
+  "kurz": "Halloween",
+  "untertitel": "Mehr Umsatz, aber nicht mehr Käufer",
+  "datum": "2026-10-25",
+  "artikel": "Freizeit",
+  "bereich": "Feste und Bräuche",
+  "texte": {
+    "A1": {
+      "titel": "Süßes oder Saures!",
+      "absaetze": [
+        "Am 31. Oktober ist Halloween. Es ist ein Fest im *Herbst*. Die Kinder *verkleiden* sich. Sie sind zum Beispiel ein *Geist* oder eine Hexe. Am Abend gehen sie von Haus zu Haus. Sie *klingeln* und rufen: „Süßes oder Saures!“ Dann bekommen sie *Süßigkeiten*.",
+        "Viele Familien kaufen Sachen für das Fest. Ein Beispiel: Familie Berger wohnt in einem großen Haus mit vielen Nachbarn. Sie hängt eine Girlande ins Fenster. Sie kauft Getränke und eine Packung Süßigkeiten. Am Abend kommen die Kinder von den Nachbarn.",
+        "Nicht alle Menschen feiern Halloween. Das ist kein Problem. Sie sagen freundlich: „Heute leider nicht.“ Für die Geschäfte in Deutschland ist Halloween ein guter Tag. Sie verkaufen sehr viel."
+      ],
+      "woerter": [
+        {
+          "de": "der Herbst",
+          "en": "autumn",
+          "tr": "sonbahar",
+          "sq": "vjeshta",
+          "uk": "осінь",
+          "ar": "الخريف",
+          "fa": "پاییز"
+        },
+        {
+          "de": "sich verkleiden",
+          "en": "to dress up",
+          "tr": "kılık değiştirmek, kostüm giymek",
+          "sq": "maskohem, vishem me kostum",
+          "uk": "переодягатися в костюм",
+          "ar": "يتنكّر",
+          "fa": "لباس مبدل پوشیدن"
+        },
+        {
+          "de": "der Geist",
+          "en": "ghost",
+          "tr": "hayalet",
+          "sq": "fantazma",
+          "uk": "привид",
+          "ar": "الشبح",
+          "fa": "روح، شبح"
+        },
+        {
+          "de": "klingeln",
+          "en": "to ring the doorbell",
+          "tr": "zili çalmak",
+          "sq": "i bie ziles",
+          "uk": "дзвонити у двері",
+          "ar": "يرنّ الجرس",
+          "fa": "زنگ زدن"
+        },
+        {
+          "de": "die Süßigkeit",
+          "en": "sweet, candy",
+          "tr": "şekerleme",
+          "sq": "ëmbëlsira",
+          "uk": "солодощі",
+          "ar": "الحلوى",
+          "fa": "شیرینی، آب‌نبات"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann ist Halloween?",
+          "o": [
+            "Am 1. Oktober",
+            "Am 6. Dezember",
+            "Am 31. Oktober"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was rufen die Kinder?",
+          "o": [
+            "„Heute leider nicht.“",
+            "„Süßes oder Saures!“",
+            "„Guten Abend!“"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was hängt Familie Berger ins Fenster?",
+          "o": [
+            "Eine Girlande",
+            "Eine Jacke",
+            "Ein Bild"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Ein Fest für Kinder und Geschäfte",
+      "absaetze": [
+        "Halloween ist am 31. Oktober. Für viele Familien in Deutschland gehört das Fest heute zum Herbst. Die Kinder ziehen am Abend in *Kostümen* von Haus zu Haus und rufen „Süßes oder Saures!“.",
+        "Auch für die Geschäfte ist Halloween wichtig. Der Handelsverband Deutschland rechnete im Jahr 2026 mit einem *Umsatz* von 537 Millionen Euro. Das war etwas mehr als im Jahr 2025. Aber es wollten nicht mehr Menschen einkaufen: Nur ungefähr 15 von 100 Personen wollten Geld für Halloween *ausgeben*. Sie wollten weniger Süßigkeiten und *Schminke* kaufen, aber mehr Dekoration, Getränke und Essen.",
+        "Ein erfundenes Beispiel: Familie Berger wohnt in einem Haus mit vielen Wohnungen. Sie hängte eine *Girlande* ins Fenster und kaufte Getränke für eine kleine Feier. Am Abend klingelten die Nachbarkinder. Wenn jemand nicht mitmachen möchte, sagt er freundlich: „Heute leider nicht.“ Wer neu im Haus ist, kann die Nachbarn vorher fragen, ob Kinder klingeln dürfen."
+      ],
+      "woerter": [
+        {
+          "de": "das Kostüm",
+          "en": "costume",
+          "tr": "kostüm",
+          "sq": "kostumi",
+          "uk": "костюм",
+          "ar": "الزيّ التنكّري",
+          "fa": "لباس مبدل"
+        },
+        {
+          "de": "der Umsatz",
+          "en": "turnover, sales",
+          "tr": "ciro",
+          "sq": "xhiroja",
+          "uk": "оборот, виторг",
+          "ar": "حجم المبيعات",
+          "fa": "فروش، گردش مالی"
+        },
+        {
+          "de": "ausgeben",
+          "en": "to spend (money)",
+          "tr": "harcamak",
+          "sq": "shpenzoj",
+          "uk": "витрачати",
+          "ar": "يُنفق",
+          "fa": "خرج کردن"
+        },
+        {
+          "de": "die Schminke",
+          "en": "make-up, face paint",
+          "tr": "makyaj, yüz boyası",
+          "sq": "grimi",
+          "uk": "грим",
+          "ar": "مساحيق التجميل، ألوان الوجه",
+          "fa": "گریم، لوازم آرایش"
+        },
+        {
+          "de": "die Girlande",
+          "en": "garland",
+          "tr": "süs zinciri, girland",
+          "sq": "girlanda, vargu zbukurues",
+          "uk": "гірлянда",
+          "ar": "حبل الزينة",
+          "fa": "ریسه تزئینی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Mit welchem Umsatz rechnete der Handelsverband im Jahr 2026?",
+          "o": [
+            "Mit 537 Millionen Euro",
+            "Mit 15 Millionen Euro",
+            "Mit 100 Millionen Euro"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wofür wollten die Menschen weniger Geld ausgeben?",
+          "o": [
+            "Für Dekoration und Getränke",
+            "Für Süßigkeiten und Schminke",
+            "Für Essen"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was kann man machen, wenn man neu im Haus ist?",
+          "o": [
+            "Die Tür nicht öffnen",
+            "Eine große Feier machen",
+            "Die Nachbarn vorher fragen"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Mehr Umsatz, aber nicht mehr Käufer",
+      "absaetze": [
+        "Am 31. Oktober ist Halloween. Für viele Familien in Deutschland gehört das Fest inzwischen fest zum Herbst: Kinder verkleiden sich, ziehen von Haus zu Haus und rufen „Süßes oder Saures!“. Auch der *Einzelhandel* freut sich darüber. Der Handelsverband Deutschland (HDE) rechnete für 2026 mit einem Umsatz von 537 Millionen Euro. Das waren etwa 3,3 Prozent mehr als im Jahr davor und rund 69 Prozent mehr als 2019.",
+        "Der Anteil der geplanten Käufer wuchs *allerdings* nicht. In einer *Umfrage*, für die im Oktober mehr als 1.000 Menschen zwischen 18 und 69 Jahren befragt wurden, planten nur 14,9 Prozent Ausgaben für Halloween. Ein Jahr vorher waren es 15,2 Prozent gewesen. Die Befragten wollten weniger Geld für Süßigkeiten und Schminke ausgeben, dafür aber mehr für *Dekoration*, Getränke und andere Lebensmittel.",
+        "Wie das Fest im Alltag aussehen kann, zeigt ein erfundenes Beispiel. Familie Berger, die in einem Mehrfamilienhaus wohnt, hängt eine Girlande ins Fenster, kauft Getränke für eine kleine Feier und legt eine Packung Süßigkeiten bereit. Am Abend klingeln die Nachbarkinder. Wer nicht mitmachen möchte, sagt einfach freundlich: „Heute leider nicht.“ Wer neu im Haus wohnt, kann vorher kurz fragen, ob Kinder klingeln dürfen. So bleibt das *Verhältnis* zwischen den Nachbarn gut."
+      ],
+      "woerter": [
+        {
+          "de": "der Einzelhandel",
+          "en": "retail trade",
+          "tr": "perakende ticaret",
+          "sq": "tregtia me pakicë",
+          "uk": "роздрібна торгівля",
+          "ar": "تجارة التجزئة",
+          "fa": "خرده‌فروشی"
+        },
+        {
+          "de": "allerdings",
+          "en": "however",
+          "tr": "ancak, ne var ki",
+          "sq": "megjithatë",
+          "uk": "однак, проте",
+          "ar": "لكن، غير أنّ",
+          "fa": "با این حال، البته"
+        },
+        {
+          "de": "die Umfrage",
+          "en": "survey",
+          "tr": "anket",
+          "sq": "anketa, sondazhi",
+          "uk": "опитування",
+          "ar": "الاستطلاع",
+          "fa": "نظرسنجی"
+        },
+        {
+          "de": "die Dekoration",
+          "en": "decoration",
+          "tr": "süsleme, dekorasyon",
+          "sq": "dekorimi, zbukurimi",
+          "uk": "прикраси, декор",
+          "ar": "الزينة",
+          "fa": "تزئینات"
+        },
+        {
+          "de": "das Verhältnis",
+          "en": "relationship",
+          "tr": "ilişki",
+          "sq": "marrëdhënia",
+          "uk": "стосунки",
+          "ar": "العلاقة",
+          "fa": "رابطه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie entwickelte sich der erwartete Umsatz im Vergleich zum Jahr davor?",
+          "o": [
+            "Er sank um 3,3 Prozent.",
+            "Er stieg um etwa 3,3 Prozent.",
+            "Er blieb gleich."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie viel Prozent der Befragten planten 2026 Ausgaben für Halloween?",
+          "o": [
+            "69 Prozent",
+            "15,2 Prozent",
+            "14,9 Prozent"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wofür wollten die Befragten mehr Geld ausgeben?",
+          "o": [
+            "Für Dekoration, Getränke und andere Lebensmittel",
+            "Für Süßigkeiten",
+            "Für Schminke"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Halloween: ein fester Platz im Handelsjahr",
+      "absaetze": [
+        "Halloween, der Abend vor Allerheiligen, hat sich in Deutschland längst etabliert. Am 31. Oktober ziehen verkleidete Kinder von Tür zu Tür und fordern mit dem Ruf „Süßes oder Saures!“ ihre *Beute* ein. Dem Handel beschert der Brauch, der aus Irland stammt und über die USA nach Europa zurückkam, ein willkommenes Zusatzgeschäft.",
+        "Für 2026 wurde vom Handelsverband Deutschland (HDE) ein Umsatz von 537 Millionen Euro *prognostiziert*. Gegenüber dem Vorjahr entspricht das einem Zuwachs von etwa 3,3 Prozent, gegenüber 2019 sogar einem Plus von rund 69 Prozent. Nach Einschätzung des Verbands hat sich Halloween damit einen festen Platz im Einzelhandelsjahr erarbeitet.",
+        "Mehr Käufer stehen allerdings nicht hinter dieser Prognose. Einer Umfrage des Instituts IFH Köln zufolge, die im Auftrag des HDE unter mehr als 1.000 Personen zwischen 18 und 69 Jahren durchgeführt wurde, planten lediglich 14,9 Prozent der Befragten Ausgaben für das Fest – *geringfügig* weniger als die 15,2 Prozent des Vorjahres. Verschoben haben sich zudem die Schwerpunkte: Für Süßigkeiten und Schminke sollte weniger ausgegeben werden, während mehr Geld in Dekoration, Getränke und andere Lebensmittel fließen sollte.",
+        "Ein erfundenes Beispiel macht das anschaulich. Familie Berger, wohnhaft in einem Mehrfamilienhaus, schmückt das Fenster mit einer Girlande, besorgt Getränke für eine kleine Feier und hält Süßigkeiten für die Nachbarkinder bereit. Wer sich nicht *beteiligen* möchte, lehnt freundlich ab: „Heute leider nicht.“ Wer neu eingezogen ist, kann sich vorab erkundigen, ob Kinder klingeln dürfen. Solche kleinen *Absprachen* tragen dazu bei, dass das Verhältnis im Haus gut bleibt."
+      ],
+      "woerter": [
+        {
+          "de": "die Beute",
+          "en": "loot, haul",
+          "tr": "ganimet",
+          "sq": "preja, plaçka",
+          "uk": "здобич",
+          "ar": "الغنيمة",
+          "fa": "غنیمت"
+        },
+        {
+          "de": "prognostizieren",
+          "en": "to forecast",
+          "tr": "öngörmek, tahmin etmek",
+          "sq": "parashikoj",
+          "uk": "прогнозувати",
+          "ar": "يتوقّع، يتنبّأ",
+          "fa": "پیش‌بینی کردن"
+        },
+        {
+          "de": "geringfügig",
+          "en": "slightly, marginally",
+          "tr": "çok az, önemsiz ölçüde",
+          "sq": "paksa, në masë të vogël",
+          "uk": "незначно",
+          "ar": "بشكل طفيف",
+          "fa": "اندکی، به میزان ناچیز"
+        },
+        {
+          "de": "sich beteiligen",
+          "en": "to take part",
+          "tr": "katılmak",
+          "sq": "marr pjesë",
+          "uk": "брати участь",
+          "ar": "يشارك",
+          "fa": "شرکت کردن، مشارکت کردن"
+        },
+        {
+          "de": "die Absprache",
+          "en": "arrangement, agreement",
+          "tr": "önceden anlaşma, sözleşme",
+          "sq": "marrëveshja paraprake",
+          "uk": "домовленість",
+          "ar": "الاتفاق المسبق",
+          "fa": "هماهنگی، قرار قبلی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie hoch war der für 2026 prognostizierte Umsatz im Vergleich zu 2019?",
+          "o": [
+            "Rund 69 Prozent höher",
+            "Etwa 3,3 Prozent höher",
+            "Etwa 15 Prozent niedriger"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Worauf geht das Wachstum laut Text nicht zurück?",
+          "o": [
+            "Auf höhere Ausgaben für Dekoration",
+            "Auf den Handelsverband",
+            "Auf eine größere Käuferschaft"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was trägt laut Text zu einem guten Verhältnis im Haus bei?",
+          "o": [
+            "Möglichst viele Süßigkeiten",
+            "Kleine Absprachen unter den Nachbarn",
+            "Eine gemeinsame Feier aller Bewohner"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein Fest wächst – nur nicht an Anhängern",
+      "absaetze": [
+        "Der Abend vor Allerheiligen, an dem verkleidete Kinder von Haus zu Haus ziehen und „Süßes oder Saures!“ rufen, gehört für viele Familien in Deutschland inzwischen so selbstverständlich zum Herbst wie das bunte Laub. Auch der Handel hat das Fest längst für sich entdeckt: Der Handelsverband Deutschland (HDE) *veranschlagte* den Umsatz für 2026 auf 537 Millionen Euro, rund 3,3 Prozent mehr als im Vorjahr. Misst man die Summe am Jahr 2019, so ergibt sich gar ein Zuwachs von etwa 69 Prozent. Der Hauptgeschäftsführer des Verbands erklärte, Halloween habe sich einen festen Platz im Einzelhandelsjahr erarbeitet.",
+        "Wer daraus schlösse, das Fest gewinne immer mehr Anhänger, läge jedoch falsch. Eine vom HDE in Auftrag gegebene Umfrage des Instituts IFH Köln, für die im Oktober mehr als 1.000 Menschen im Alter von 18 bis 69 Jahren befragt wurden, kommt zu einem *ernüchternden* Befund: Nur 14,9 Prozent hätten Ausgaben für Halloween eingeplant, nach 15,2 Prozent im Jahr zuvor. Der Anteil der Kaufinteressierten *stagniert* demnach, während der erwartete Umsatz steigt. Zugleich verschieben sich die Gewichte im Einkaufskorb: Für Süßigkeiten und Schminke wollten die Befragten weniger ausgeben, wohingegen mehr Geld in Dekoration, Getränke und sonstige Lebensmittel fließen solle.",
+        "Wie sich das im Kleinen ausnehmen könnte, zeigt ein erfundenes Beispiel. Familie Berger, die in einem Mehrfamilienhaus lebt, hängt eine Girlande ins Fenster, besorgt Getränke für eine kleine Feier und legt eine Packung Süßigkeiten bereit, denn am Abend werden die Nachbarkinder klingeln. Nicht jeder im Haus muss sich dem Treiben anschließen: Wer lieber seine Ruhe hätte, weist die kleinen Besucher mit einem freundlichen „Heute leider nicht“ ab, ohne dass ihm das jemand *verübeln* dürfte. Und wer erst kürzlich eingezogen ist, tut gut daran, sich vorab zu erkundigen, ob Kinder im Haus klingeln dürfen. Auf diese Weise bleibe, so der Gedanke, das nachbarschaftliche Verhältnis *ungetrübt*."
+      ],
+      "woerter": [
+        {
+          "de": "veranschlagen",
+          "en": "to estimate (at a certain sum)",
+          "tr": "tahmin etmek, (bir tutar olarak) hesaplamak",
+          "sq": "vlerësoj, parallogaris",
+          "uk": "оцінювати (в певну суму)",
+          "ar": "يقدّر (بمبلغ)",
+          "fa": "برآورد کردن"
+        },
+        {
+          "de": "ernüchternd",
+          "en": "sobering",
+          "tr": "hayal kırıcı, ayıltıcı",
+          "sq": "zhgënjyes, kthjellues",
+          "uk": "невтішний, протверезний",
+          "ar": "مخيّب للآمال",
+          "fa": "مأیوس‌کننده، هشیارکننده"
+        },
+        {
+          "de": "stagnieren",
+          "en": "to stagnate",
+          "tr": "durgunlaşmak, yerinde saymak",
+          "sq": "ngec në vend, stanjoj",
+          "uk": "стагнувати, не зростати",
+          "ar": "يركد",
+          "fa": "راکد ماندن، درجا زدن"
+        },
+        {
+          "de": "verübeln",
+          "en": "to hold something against someone",
+          "tr": "(birine bir şey yüzünden) darılmak, kınamak",
+          "sq": "ia marr për të keqe",
+          "uk": "ставити на карб, ображатися за щось",
+          "ar": "يأخذ على (شخص)، يلومه",
+          "fa": "به دل گرفتن، خرده گرفتن بر"
+        },
+        {
+          "de": "ungetrübt",
+          "en": "untroubled, unclouded",
+          "tr": "bozulmamış, gölgelenmemiş",
+          "sq": "i paturbulluar, i pacenuar",
+          "uk": "безхмарний, незатьмарений",
+          "ar": "صافٍ، لا يعكّره شيء",
+          "fa": "بی‌کدورت، بی‌خدشه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welcher Schluss wäre laut Text falsch?",
+          "o": [
+            "Dass der Handel mit mehr Umsatz rechnete",
+            "Dass das Fest immer mehr Anhänger gewinnt",
+            "Dass Kinder an Halloween verkleidet sind"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was ergab die Umfrage des Instituts IFH Köln?",
+          "o": [
+            "Der Anteil derer, die Ausgaben planten, lag etwas niedriger als im Vorjahr.",
+            "Mehr als die Hälfte der Befragten wollte Halloween feiern.",
+            "Die Befragten wollten mehr Geld für Süßigkeiten ausgeben."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was sollte tun, wer erst kürzlich eingezogen ist?",
+          "o": [
+            "Eine Girlande ins Fenster hängen",
+            "Am Abend nicht zu Hause sein",
+            "Sich vorab erkundigen, ob Kinder im Haus klingeln dürfen"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

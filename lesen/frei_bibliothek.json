@@ -1,0 +1,432 @@
+{
+  "id": "bibliothek",
+  "kurz": "Bibliothek",
+  "untertitel": "Danylo findet Bücher und einen ruhigen Tisch",
+  "bereich": "Familie und Lernen",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Ein Platz zum Lesen",
+      "absaetze": [
+        "Danylo wohnt in Hamburg. Zu Hause ist es oft laut. Er möchte Deutsch lernen. Eine Freundin zeigt ihm die *Bibliothek*. Hier stehen viele Bücher. An einem Fenster ist ein freier *Tisch*. Danylo setzt sich und liest.",
+        "Ein Buch gefällt ihm besonders gut. Er möchte es mit nach Hause nehmen. Dafür braucht er einen Bibliotheksausweis. Am Schalter fragt er nach der Anmeldung. Am nächsten Tag bringt er seinen Pass und die Meldebestätigung mit. Er bezahlt die *Gebühr* und bekommt seine Karte.",
+        "Jetzt kann er das Buch *ausleihen*. Die Mitarbeiterin zeigt ihm das Datum für die *Rückgabe*. Danylo schreibt es in seinen Kalender. Dann geht er wieder zu dem Tisch am Fenster."
+      ],
+      "woerter": [
+        {
+          "de": "die Bibliothek",
+          "en": "library",
+          "tr": "kütüphane",
+          "sq": "biblioteka",
+          "uk": "бібліотека",
+          "ar": "المكتبة",
+          "fa": "کتابخانه"
+        },
+        {
+          "de": "der Tisch",
+          "en": "table",
+          "tr": "masa",
+          "sq": "tavolina",
+          "uk": "стіл",
+          "ar": "الطاولة",
+          "fa": "میز"
+        },
+        {
+          "de": "die Gebühr",
+          "en": "fee",
+          "tr": "ücret",
+          "sq": "tarifa",
+          "uk": "плата",
+          "ar": "الرسم",
+          "fa": "هزینه"
+        },
+        {
+          "de": "ausleihen",
+          "en": "to borrow",
+          "tr": "ödünç almak",
+          "sq": "marr hua",
+          "uk": "брати на певний час",
+          "ar": "يستعير",
+          "fa": "امانت گرفتن"
+        },
+        {
+          "de": "die Rückgabe",
+          "en": "return",
+          "tr": "iade",
+          "sq": "kthimi",
+          "uk": "повернення",
+          "ar": "الإرجاع",
+          "fa": "پس دادن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum sucht Danylo einen Lernort?",
+          "o": [
+            "Zu Hause ist es oft laut.",
+            "Sein Arbeitsplatz ist geschlossen.",
+            "Er hat keine Bücherregale."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was braucht er, um das Buch mitzunehmen?",
+          "o": [
+            "Eine Zugfahrkarte",
+            "Einen Bibliotheksausweis",
+            "Eine Einladung der Schule"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was schreibt er in den Kalender?",
+          "o": [
+            "Den Geburtstag seiner Freundin",
+            "Den Preis eines neuen Tisches",
+            "Das Rückgabedatum"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Das Buch darf mit nach Hause",
+      "absaetze": [
+        "In Danylos Hamburger Wohnung war es oft unruhig. Seine Freundin empfahl ihm eine Bücherhalle. Dort konnte er ohne Anmeldung Bücher lesen. Danylo fand einen freien Tisch am Fenster und arbeitete an seinen Deutschübungen. In einem *Regal* entdeckte er eine kurze Geschichte, die er weiter lesen wollte.",
+        "Um das Buch mitzunehmen, brauchte er eine Karte der Bücherhallen. Am Schalter erklärte man ihm die *Anmeldung*. Er kam am nächsten Tag mit seinem Reisepass und der amtlichen Meldebestätigung zurück. Nach der Anmeldung und der Zahlung der Gebühr konnte er Bücher ausleihen.",
+        "Die Mitarbeiterin zeigte ihm den *Beleg* mit dem Rückgabedatum. Danylo fragte, ob er das Buch länger *behalten* könne. Eine Verlängerung sei unter bestimmten Bedingungen möglich. Er sollte rechtzeitig in seinem Konto nachsehen. Danylo wollte keine zusätzliche Gebühr bezahlen. Deshalb stellte er eine Erinnerung ein und brachte das Buch später *pünktlich* zurück. Den Tisch am Fenster nutzte er weiterhin zum Lernen."
+      ],
+      "woerter": [
+        {
+          "de": "das Regal",
+          "en": "shelf",
+          "tr": "raf",
+          "sq": "rafti",
+          "uk": "стелаж",
+          "ar": "الرف",
+          "fa": "قفسه"
+        },
+        {
+          "de": "die Anmeldung",
+          "en": "registration",
+          "tr": "kayıt",
+          "sq": "regjistrimi",
+          "uk": "реєстрація",
+          "ar": "التسجيل",
+          "fa": "ثبت‌نام"
+        },
+        {
+          "de": "der Beleg",
+          "en": "receipt",
+          "tr": "belge, fiş",
+          "sq": "dëftesa",
+          "uk": "квитанція",
+          "ar": "الإيصال",
+          "fa": "رسید"
+        },
+        {
+          "de": "behalten",
+          "en": "to keep",
+          "tr": "elinde tutmak",
+          "sq": "mbaj",
+          "uk": "залишати в себе",
+          "ar": "يحتفظ بـ",
+          "fa": "نگه داشتن"
+        },
+        {
+          "de": "pünktlich",
+          "en": "on time",
+          "tr": "zamanında",
+          "sq": "në kohë",
+          "uk": "вчасно",
+          "ar": "في الموعد",
+          "fa": "سر وقت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was konnte Danylo ohne Anmeldung tun?",
+          "o": [
+            "Jedes Buch mitnehmen",
+            "In der Bücherhalle lesen",
+            "Eine Karte für Freunde bestellen"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welche Unterlagen brachte er mit?",
+          "o": [
+            "Arbeitsvertrag und Rechnung",
+            "Führerschein und Zeugnis",
+            "Reisepass und Meldebestätigung"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wozu stellte er eine Erinnerung ein?",
+          "o": [
+            "Für die rechtzeitige Rückgabe",
+            "Für den Einkauf seiner Freundin",
+            "Für einen Termin im Möbelhaus"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Mehr als ein Regal voller Bücher",
+      "absaetze": [
+        "Danylo hatte zu Hause kaum Ruhe für seine Deutschübungen. Seine Freundin nahm ihn deshalb mit in eine Hamburger Bücherhalle. Zwischen den Regalen standen Tische, und am Fenster fand er einen freien *Arbeitsplatz*. Zum Lesen vor Ort brauchte er keine Anmeldung. Er blieb bis zum Nachmittag und entdeckte dabei eine Geschichte, die zu seinem Sprachniveau passte.",
+        "Das Buch wollte er zu Hause weiterlesen. Für die *Ausleihe* benötigte er eine Bücherhallen-Karte. Danylo erkundigte sich am Schalter und brachte am folgenden Tag seinen Pass sowie die amtliche Meldebestätigung mit. Nach der Anmeldung bezahlte er die passende Servicegebühr. Anschließend wurde das Buch auf seinem Konto verbucht.",
+        "Die Mitarbeiterin machte ihn auf die *Leihfrist* aufmerksam. Danylo konnte das Rückgabedatum auf dem Beleg sehen und später im Onlinekonto kontrollieren. Falls er mehr Zeit brauche, solle er prüfen, ob eine Verlängerung möglich sei. Ein von jemand anderem vorbestelltes Buch könne beispielsweise nicht einfach länger behalten werden.",
+        "Danylo legte eine Erinnerung in seinem Handy an. Einige Tage vor der Rückgabe hatte er die Geschichte beendet. Er brachte das Buch zurück und nahm sich eine weitere kurze Erzählung mit. Den freien Tisch am Fenster nutzte er *regelmäßig*. Dort konnte er sich besser *konzentrieren* als in seiner gemeinsamen Wohnung."
+      ],
+      "woerter": [
+        {
+          "de": "der Arbeitsplatz",
+          "en": "place to study or work",
+          "tr": "çalışma yeri",
+          "sq": "vendi i punës",
+          "uk": "робоче місце",
+          "ar": "مكان العمل أو الدراسة",
+          "fa": "محل مطالعه"
+        },
+        {
+          "de": "die Ausleihe",
+          "en": "borrowing",
+          "tr": "ödünç alma",
+          "sq": "huazimi",
+          "uk": "видача в користування",
+          "ar": "الإعارة",
+          "fa": "امانت گرفتن"
+        },
+        {
+          "de": "die Leihfrist",
+          "en": "loan period",
+          "tr": "ödünç süresi",
+          "sq": "afati i huazimit",
+          "uk": "строк користування",
+          "ar": "مدة الإعارة",
+          "fa": "مهلت امانت"
+        },
+        {
+          "de": "regelmäßig",
+          "en": "regularly",
+          "tr": "düzenli",
+          "sq": "rregullisht",
+          "uk": "регулярно",
+          "ar": "بانتظام",
+          "fa": "منظم"
+        },
+        {
+          "de": "sich konzentrieren",
+          "en": "to concentrate",
+          "tr": "odaklanmak",
+          "sq": "përqendrohem",
+          "uk": "зосереджуватися",
+          "ar": "يركّز",
+          "fa": "تمرکز کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was entdeckte Danylo beim ersten Besuch?",
+          "o": [
+            "Ein verlorenes Telefon",
+            "Einen Arbeitsvertrag",
+            "Eine Geschichte auf passendem Sprachniveau"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was kann eine Verlängerung verhindern?",
+          "o": [
+            "Die Vorbestellung durch eine andere Person",
+            "Ein neuer Einband",
+            "Dass das Buch auf Deutsch ist"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was tat Danylo nach der Rückgabe?",
+          "o": [
+            "Er kündigte seine Karte sofort.",
+            "Er lieh eine weitere Erzählung aus.",
+            "Er verschenkte das Buch."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Ein Lernort mit Rückgabedatum",
+      "absaetze": [
+        "Danylo konnte in seiner Hamburger Wohngemeinschaft selten ungestört lernen. Mal wurde gekocht, mal telefonierte jemand im Flur. Auf Empfehlung einer Freundin besuchte er eine Bücherhalle. Die Nutzung der Bestände vor Ort war ohne Anmeldung möglich. Er fand einen freien Tisch am Fenster, breitete sein Heft aus und begann mit den Übungen, die zu Hause liegen geblieben waren.",
+        "Später entdeckte er im *Katalog* eine kurze Erzählung und suchte sie im Regal. Nach den ersten Seiten wollte er das Buch mitnehmen. Dafür musste er sich anmelden und eine gültige Bücherhallen-Karte erwerben. Am folgenden Tag legte er seinen Reisepass und die amtliche Meldebestätigung vor. Die Mitarbeiterin erläuterte ihm die Servicegebühr und richtete sein *Benutzerkonto* ein.",
+        "Mit der Ausleihe erhielt Danylo ein verbindliches Rückgabedatum. Er notierte es sofort. Eine Verlängerung komme infrage, sofern die jeweiligen Bedingungen erfüllt seien; insbesondere dürfe keine *Vorbestellung* für den Titel vorliegen. Die Mitarbeiterin zeigte ihm, wo er den Status im Konto kontrollieren konnte. Auf eine mögliche Erinnerungsnachricht wollte Danylo sich nicht allein verlassen. Bei einer verspäteten Rückgabe könnten weitere Gebühren *anfallen*.",
+        "Noch vor dem angegebenen Termin hatte er die Erzählung beendet. Er brachte sie zurück, kontrollierte den Rückgabebeleg und suchte nach einem neuen Buch. Der Tisch am Fenster war diesmal besetzt, aber in einem anderen Bereich fand er einen ruhigen Platz. Danylo setzte sich, schrieb einige unbekannte Wörter aus seiner Lektüre auf und versuchte, ihre Bedeutung aus dem Zusammenhang zu *erschließen*."
+      ],
+      "woerter": [
+        {
+          "de": "der Katalog",
+          "en": "catalogue",
+          "tr": "katalog",
+          "sq": "katalogu",
+          "uk": "каталог",
+          "ar": "الفهرس",
+          "fa": "فهرست"
+        },
+        {
+          "de": "das Benutzerkonto",
+          "en": "user account",
+          "tr": "kullanıcı hesabı",
+          "sq": "llogaria e përdoruesit",
+          "uk": "обліковий запис",
+          "ar": "حساب المستخدم",
+          "fa": "حساب کاربری"
+        },
+        {
+          "de": "die Vorbestellung",
+          "en": "reservation",
+          "tr": "ön rezervasyon",
+          "sq": "rezervimi paraprak",
+          "uk": "попереднє замовлення",
+          "ar": "الحجز المسبق",
+          "fa": "رزرو قبلی"
+        },
+        {
+          "de": "anfallen",
+          "en": "to be incurred",
+          "tr": "doğmak",
+          "sq": "lind si shpenzim",
+          "uk": "нараховуватися",
+          "ar": "تترتب تكاليف",
+          "fa": "تعلق گرفتن"
+        },
+        {
+          "de": "erschließen",
+          "en": "to infer",
+          "tr": "çıkarım yapmak",
+          "sq": "nxjerr nga konteksti",
+          "uk": "з'ясовувати з контексту",
+          "ar": "يستنتج",
+          "fa": "از قرینه فهمیدن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wozu ging Danylo zuerst in die Bücherhalle?",
+          "o": [
+            "Um ungestört zu lernen",
+            "Um eine Arbeitsstelle anzutreten",
+            "Um seine Freundin abzuholen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Worauf wollte er sich nicht allein verlassen?",
+          "o": [
+            "Auf den Titel des Buches",
+            "Auf die Busverbindung",
+            "Auf eine Erinnerungsnachricht"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was machte er am Ende mit unbekannten Wörtern?",
+          "o": [
+            "Er strich sie im Bibliotheksbuch durch.",
+            "Er versuchte, sie aus dem Zusammenhang zu verstehen.",
+            "Er übersetzte nur den Buchtitel."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein anderer Platz für dieselben Aufgaben",
+      "absaetze": [
+        "Wenn Danylo abends in seiner Hamburger Wohngemeinschaft das Deutschheft aufschlug, verlor er häufig schon nach wenigen Minuten den Faden. Aus der Küche drangen Gespräche, im Flur klingelte ein Telefon. Eine Freundin schlug vor, es in einer Bücherhalle zu versuchen. Dort könne er die Bestände vor Ort kostenlos nutzen, ohne sich zunächst anmelden zu müssen. Danylo packte sein Heft ein und fand am Fenster einen Tisch, an dem er seine Aufgaben endlich *ungestört* bearbeiten konnte.",
+        "Zwischen zwei Übungen stöberte er im Katalog. Eine kurze Erzählung klang interessant; im Regal fand er den Band und las die ersten Seiten. Hätte er ihn nur vor Ort gelesen, wäre keine Ausleihkarte nötig gewesen. Für die Mitnahme musste er sich dagegen registrieren. Die Mitarbeiterin erklärte, welche Unterlagen erforderlich seien. Am nächsten Tag brachte Danylo seinen Reisepass und die amtliche Meldebestätigung mit, bezahlte die Servicegebühr und erhielt seine Karte.",
+        "Bei der ersten Ausleihe ging es nicht nur um das Buch, sondern auch um den *Fälligkeitstermin*. Danylo hielt ihn im Kalender fest. Eine Verlängerung sei nicht uneingeschränkt möglich, erläuterte die Mitarbeiterin: Wenn jemand den Titel vorbestellt habe, müsse er rechtzeitig zurückgegeben werden. Danylo ließ sich zeigen, wie er sein Konto einsehen konnte. Eine zusätzliche Erinnerungsnachricht wäre hilfreich, würde ihm die eigene *Verantwortung* für die fristgerechte Rückgabe jedoch nicht abnehmen.",
+        "Die Geschichte las er schneller als erwartet. Noch vor Ablauf der Frist brachte er sie zurück und prüfte den Beleg, um die Rückgabe *nachweisen* zu können. Am Fenster saß inzwischen jemand anderes. Danylo fand einen zweiten ruhigen Platz, nahm sein Heft heraus und verglich die neuen Wörter aus der Erzählung mit seinen Notizen. Einige Bedeutungen hatte er aus dem Zusammenhang richtig erschlossen, andere musste er nachschlagen. Als er die Bücherhalle verließ, waren die Aufgaben für den nächsten Kurstag vollständig *erledigt*."
+      ],
+      "woerter": [
+        {
+          "de": "ungestört",
+          "en": "undisturbed",
+          "tr": "rahatsız edilmeden",
+          "sq": "pa u shqetësuar",
+          "uk": "без перешкод",
+          "ar": "دون إزعاج",
+          "fa": "بدون مزاحمت"
+        },
+        {
+          "de": "der Fälligkeitstermin",
+          "en": "due date",
+          "tr": "son tarih",
+          "sq": "data e afatit",
+          "uk": "кінцевий термін",
+          "ar": "موعد الاستحقاق",
+          "fa": "موعد سررسید"
+        },
+        {
+          "de": "die Verantwortung",
+          "en": "responsibility",
+          "tr": "sorumluluk",
+          "sq": "përgjegjësia",
+          "uk": "відповідальність",
+          "ar": "المسؤولية",
+          "fa": "مسئولیت"
+        },
+        {
+          "de": "nachweisen",
+          "en": "to provide proof",
+          "tr": "kanıtlamak",
+          "sq": "dëshmoj",
+          "uk": "доводити документально",
+          "ar": "يثبت",
+          "fa": "اثبات کردن"
+        },
+        {
+          "de": "erledigt",
+          "en": "completed",
+          "tr": "tamamlanmış",
+          "sq": "i kryer",
+          "uk": "виконаний",
+          "ar": "منجَز",
+          "fa": "انجام‌شده"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was konnte Danylo ohne Karte tun?",
+          "o": [
+            "Bücher dauerhaft behalten",
+            "Für andere Personen ausleihen",
+            "Bestände vor Ort lesen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was verhindert im beschriebenen Beispiel eine Verlängerung?",
+          "o": [
+            "Ein freier Tisch am Fenster",
+            "Eine Vorbestellung des Titels",
+            "Ein noch nicht gelesener Schluss"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wofür kontrollierte Danylo den Rückgabebeleg?",
+          "o": [
+            "Um die Rückgabe belegen zu können",
+            "Um die Adresse seiner Freundin zu finden",
+            "Um den Kaufpreis des Buches zu erfahren"
+          ],
+          "c": 0
+        }
+      ]
+    }
+  }
+}

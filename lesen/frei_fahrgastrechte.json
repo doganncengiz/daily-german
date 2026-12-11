@@ -1,0 +1,432 @@
+{
+  "id": "fahrgastrechte",
+  "kurz": "Zugverspätung",
+  "untertitel": "Linh verpasst ihren Anschluss und beantragt eine Entschädigung",
+  "bereich": "Unterwegs",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Linhs Zug kommt zu spät",
+      "absaetze": [
+        "Linh wohnt in Kassel. Am Samstag fährt sie mit dem Zug zu ihrer Schwester nach Dresden. In Leipzig muss sie *umsteigen*. Aber ihr Zug hat eine große *Verspätung*. Der zweite Zug ist schon weg.",
+        "Linh fragt eine Mitarbeiterin am *Bahnsteig*. Die Frau sagt: „Sie können mit Ihrer Fahrkarte den nächsten Zug nehmen.“ Linh wartet. Sie kommt mehr als eine Stunde zu spät in Dresden an.",
+        "Ihre Schwester holt sie ab. Sie sagt: „Du kannst Geld zurückbekommen. Das ist grundsätzlich dein *Recht*.“ Am Abend öffnen sie zusammen die App von der Bahn. Linh schreibt den Tag und den Zug in ein *Formular*. Dann schickt sie es ab. Jetzt wartet sie auf die Antwort."
+      ],
+      "woerter": [
+        {
+          "de": "umsteigen",
+          "en": "to change (trains)",
+          "tr": "aktarma yapmak",
+          "sq": "ndërroj trenin",
+          "uk": "пересідати",
+          "ar": "يبدّل القطار",
+          "fa": "قطار عوض کردن"
+        },
+        {
+          "de": "die Verspätung",
+          "en": "delay",
+          "tr": "gecikme, rötar",
+          "sq": "vonesa",
+          "uk": "запізнення",
+          "ar": "التأخير",
+          "fa": "تأخیر"
+        },
+        {
+          "de": "der Bahnsteig",
+          "en": "platform",
+          "tr": "peron",
+          "sq": "platforma",
+          "uk": "платформа, перон",
+          "ar": "رصيف المحطة",
+          "fa": "سکو"
+        },
+        {
+          "de": "das Recht",
+          "en": "right",
+          "tr": "hak",
+          "sq": "e drejta",
+          "uk": "право",
+          "ar": "الحقّ",
+          "fa": "حق"
+        },
+        {
+          "de": "das Formular",
+          "en": "form",
+          "tr": "form",
+          "sq": "formulari",
+          "uk": "бланк, формуляр",
+          "ar": "الاستمارة",
+          "fa": "فرم"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo muss Linh umsteigen?",
+          "o": [
+            "In Kassel",
+            "In Leipzig",
+            "In Dresden"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was sagt die Mitarbeiterin am Bahnsteig?",
+          "o": [
+            "Linh muss eine neue Fahrkarte kaufen.",
+            "Linh muss nach Kassel zurückfahren.",
+            "Linh kann den nächsten Zug nehmen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was macht Linh am Abend?",
+          "o": [
+            "Sie schreibt den Tag und den Zug in ein Formular.",
+            "Sie fährt zurück nach Kassel.",
+            "Sie kauft eine neue Fahrkarte."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Geld zurück nach der Verspätung",
+      "absaetze": [
+        "Linh wohnt in Kassel. Samstags fuhr sie mit dem Zug zu ihrer Schwester nach Dresden. In Leipzig wollte sie umsteigen. Aber ihr erster Zug hatte Verspätung, und sie *verpasste* den *Anschluss*.",
+        "Am Bahnsteig fragte sie eine Mitarbeiterin der Bahn. Die Frau erklärte, dass Linh mit ihrer Fahrkarte den nächsten Zug nehmen darf. Linh wartete. In Dresden kam sie mehr als eine Stunde zu spät an. Wichtig ist die Verspätung am *Ziel*, nicht am Anfang der Reise.",
+        "Ihre Schwester wusste: Wenn man eine Stunde oder mehr zu spät ankommt, bekommt man grundsätzlich einen Teil vom Fahrpreis zurück. Das Geld kommt aber nicht automatisch. Man muss es *beantragen*. Linh hatte ihre Fahrkarte online gekauft. Deshalb konnte sie den Antrag in der App stellen. Sie brauchte nur das Datum, den Zug und ihre *Kontonummer*. Nach einigen Wochen war das Geld auf ihrem Konto. Bei anderen Bahnfirmen kann der Weg anders sein."
+      ],
+      "woerter": [
+        {
+          "de": "verpassen",
+          "en": "to miss",
+          "tr": "kaçırmak",
+          "sq": "humbas (trenin)",
+          "uk": "пропустити, не встигнути на",
+          "ar": "يفوّت",
+          "fa": "از دست دادن"
+        },
+        {
+          "de": "der Anschluss",
+          "en": "connection (connecting train)",
+          "tr": "aktarma bağlantısı",
+          "sq": "lidhja (treni pasues)",
+          "uk": "пересадка, стикувальний поїзд",
+          "ar": "قطار المواصلة",
+          "fa": "قطار اتصالی"
+        },
+        {
+          "de": "das Ziel",
+          "en": "destination",
+          "tr": "varış yeri",
+          "sq": "destinacioni",
+          "uk": "пункт призначення",
+          "ar": "الوجهة",
+          "fa": "مقصد"
+        },
+        {
+          "de": "beantragen",
+          "en": "to apply for",
+          "tr": "başvurmak, talep etmek",
+          "sq": "aplikoj për, kërkoj",
+          "uk": "подавати заяву на",
+          "ar": "يتقدّم بطلب للحصول على",
+          "fa": "درخواست دادن برای"
+        },
+        {
+          "de": "die Kontonummer",
+          "en": "bank account number",
+          "tr": "hesap numarası",
+          "sq": "numri i llogarisë",
+          "uk": "номер рахунку",
+          "ar": "رقم الحساب",
+          "fa": "شماره حساب"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welche Verspätung ist wichtig?",
+          "o": [
+            "Die Verspätung am Ziel",
+            "Die Verspätung am Anfang der Reise",
+            "Die Verspätung beim Umsteigen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie bekommt man das Geld?",
+          "o": [
+            "Es kommt automatisch.",
+            "Man muss es beantragen.",
+            "Die Schwester muss es abholen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum konnte Linh den Antrag in der App stellen?",
+          "o": [
+            "Sie arbeitet bei der Bahn.",
+            "Sie hatte kein Bankkonto.",
+            "Sie hatte die Fahrkarte online gekauft."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Über eine Stunde zu spät in Dresden",
+      "absaetze": [
+        "An einem Samstag im Herbst wollte Linh, die in Kassel wohnt, ihre Schwester in Dresden besuchen. Sie hatte eine günstige Fahrkarte gekauft, die nur für bestimmte Züge galt. Doch schon der erste Zug fuhr mit großer Verspätung ab, sodass sie in Leipzig ihren Anschluss nicht mehr *erreichte*.",
+        "Eine Zugbegleiterin *beruhigte* sie: Wenn man wegen einer Verspätung den Anschlusszug verpasst, darf man mit derselben Fahrkarte einen anderen Zug nehmen. Linh stieg in die nächste Verbindung und kam schließlich über eine Stunde später als geplant in Dresden an.",
+        "Am Abend erklärte ihr die Schwester die Fahrgastrechte. Wer mindestens sechzig Minuten zu spät am Zielbahnhof ankommt, kann grundsätzlich eine *Entschädigung* verlangen, also einen Teil des Fahrpreises. Entscheidend ist dabei die Ankunft, nicht die Abfahrt. Das Geld wird allerdings nur gezahlt, wenn man einen Antrag stellt, und dafür gibt es eine Frist.",
+        "Weil Linh ihre Fahrkarte im Internet gekauft hatte, konnte sie den Antrag in ihrem Kundenkonto *ausfüllen*. Sie gab die Zugnummern und die tatsächliche Ankunftszeit an. Es gibt auch ein Formular aus Papier, das man am Bahnhof bekommt und per Post schickt. Bei anderen Bahnunternehmen kann das Verfahren etwas anders sein. Drei Wochen später wurde der *Betrag* auf Linhs Konto überwiesen."
+      ],
+      "woerter": [
+        {
+          "de": "erreichen",
+          "en": "to catch, to reach",
+          "tr": "yetişmek",
+          "sq": "arrij (të kap)",
+          "uk": "встигнути на",
+          "ar": "يلحق بـ",
+          "fa": "رسیدن به"
+        },
+        {
+          "de": "beruhigen",
+          "en": "to reassure, to calm",
+          "tr": "içini rahatlatmak, sakinleştirmek",
+          "sq": "qetësoj",
+          "uk": "заспокоювати",
+          "ar": "يطمئن",
+          "fa": "خاطرجمع کردن، آرام کردن"
+        },
+        {
+          "de": "die Entschädigung",
+          "en": "compensation",
+          "tr": "tazminat",
+          "sq": "dëmshpërblimi",
+          "uk": "компенсація",
+          "ar": "التعويض",
+          "fa": "غرامت"
+        },
+        {
+          "de": "ausfüllen",
+          "en": "to fill in",
+          "tr": "doldurmak",
+          "sq": "plotësoj",
+          "uk": "заповнювати",
+          "ar": "يملأ (استمارة)",
+          "fa": "پر کردن (فرم)"
+        },
+        {
+          "de": "der Betrag",
+          "en": "amount (of money)",
+          "tr": "tutar",
+          "sq": "shuma",
+          "uk": "сума",
+          "ar": "المبلغ",
+          "fa": "مبلغ"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was für eine Fahrkarte hatte Linh gekauft?",
+          "o": [
+            "Eine Monatskarte",
+            "Eine Fahrkarte für die erste Klasse",
+            "Eine günstige Fahrkarte nur für bestimmte Züge"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was ist für die Entschädigung entscheidend?",
+          "o": [
+            "Die Abfahrt in Kassel",
+            "Die Ankunft am Zielbahnhof",
+            "Die Wartezeit in Leipzig"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wo stellte Linh den Antrag?",
+          "o": [
+            "In ihrem Kundenkonto",
+            "Am Schalter in Dresden",
+            "Bei der Zugbegleiterin"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Wenn die Zugbindung aufgehoben ist",
+      "absaetze": [
+        "Linh aus Kassel hatte für den Besuch bei ihrer Schwester in Dresden einen Sparpreis mit *Zugbindung* gebucht, also eine Fahrkarte, die nur in den gebuchten Zügen gilt. An jenem Samstag im Herbst verließ jedoch schon der erste Zug den Bahnhof mit erheblicher Verspätung, und in Leipzig war der Anschluss längst abgefahren.",
+        "Von einer Zugbegleiterin erfuhr sie, dass die Zugbindung in einem solchen Fall *aufgehoben* ist: Wird der Anschluss wegen einer Verspätung verpasst, darf die Reise mit einem anderen Zug fortgesetzt werden. Linh nahm die nächste Verbindung und traf mit gut achtzig Minuten Verspätung in Dresden ein. Die Zugbegleiterin hatte ihr geraten, die tatsächliche Ankunftszeit zu notieren.",
+        "Ihre Schwester kannte die Fahrgastrechte, die in der gesamten Europäischen Union gelten. Grundsätzlich wird ab sechzig Minuten Verspätung am Zielbahnhof ein Viertel des Fahrpreises *erstattet*, ab hundertzwanzig Minuten die Hälfte. Maßgeblich ist stets die Ankunft am Ziel der gesamten Reise. Ausnahmen, etwa außergewöhnliche Unwetter, können die Entschädigung ausschließen. Linh beantragte sie sofort, um keine Frist zu verpassen.",
+        "Da Linh online gebucht hatte, ließ sich der Antrag mit wenigen Angaben im Kundenkonto stellen; die Buchung war dort bereits *hinterlegt*. Alternativ hätte sie das Fahrgastrechte-Formular ausfüllen und mit der Fahrkarte per Post einsenden können. Bei anderen Bahnunternehmen und bei Zeitkarten wie Monatstickets gelten teilweise eigene Regelungen. Linh schickte den Antrag noch am selben Abend ab. Knapp drei Wochen später ging die *Gutschrift* auf ihrem Konto ein."
+      ],
+      "woerter": [
+        {
+          "de": "die Zugbindung",
+          "en": "restriction of a ticket to a specific train",
+          "tr": "biletin belirli bir trene bağlı olması",
+          "sq": "detyrimi për të udhëtuar me një tren të caktuar",
+          "uk": "прив'язка квитка до певного поїзда",
+          "ar": "إلزام التذكرة بقطار محدد",
+          "fa": "محدود بودن بلیت به قطار مشخص"
+        },
+        {
+          "de": "aufheben",
+          "en": "to lift, to cancel (a restriction)",
+          "tr": "(kısıtlamayı) kaldırmak",
+          "sq": "heq (një kufizim)",
+          "uk": "скасовувати (обмеження)",
+          "ar": "يلغي (قيدًا)",
+          "fa": "لغو کردن (محدودیت)"
+        },
+        {
+          "de": "erstatten",
+          "en": "to refund",
+          "tr": "iade etmek",
+          "sq": "rimbursoj",
+          "uk": "відшкодовувати, повертати",
+          "ar": "يردّ (المبلغ)",
+          "fa": "بازپرداخت کردن"
+        },
+        {
+          "de": "hinterlegen",
+          "en": "to store, to keep on file",
+          "tr": "kaydetmek, kayıtlı tutmak",
+          "sq": "ruaj, regjistroj",
+          "uk": "зберігати (дані)",
+          "ar": "يحفظ (البيانات)",
+          "fa": "ذخیره کردن، ثبت کردن"
+        },
+        {
+          "de": "die Gutschrift",
+          "en": "credit (payment into an account)",
+          "tr": "hesaba alacak kaydı",
+          "sq": "kreditimi i llogarisë",
+          "uk": "зарахування коштів",
+          "ar": "قيد دائن في الحساب",
+          "fa": "واریز به حساب"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was bedeutet Zugbindung?",
+          "o": [
+            "Die Fahrkarte gilt nur in den gebuchten Zügen.",
+            "Die Fahrkarte gilt in allen Zügen des Tages.",
+            "Die Fahrkarte gilt nur mit Sitzplatz."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wozu hatte die Zugbegleiterin Linh geraten?",
+          "o": [
+            "Den Sparpreis zurückzugeben",
+            "In Leipzig zu übernachten",
+            "Die tatsächliche Ankunftszeit zu notieren"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie wird die Entschädigung ausgezahlt?",
+          "o": [
+            "Automatisch nach der Ankunft",
+            "Erst nach einem Antrag innerhalb einer Frist",
+            "Bar im Zug"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Achtzig Minuten und ein Antrag",
+      "absaetze": [
+        "Eigentlich hätte Linh an jenem Herbstsamstag kurz nach Mittag in Dresden sein sollen. Für die Fahrt von Kassel zu ihrer Schwester hatte sie einen Sparpreis gebucht, der an bestimmte Züge gebunden war. Bereits bei der Abfahrt zeichnete sich jedoch ab, dass der Plan nicht *aufgehen* würde: Der erste Zug setzte sich mit beträchtlicher Verspätung in Bewegung, und als er Leipzig erreichte, war der Anschluss längst fort.",
+        "Die Zugbegleiterin, an die sie sich wandte, versicherte ihr, sie brauche keine neue Fahrkarte zu kaufen. Werde ein Anschluss verspätungsbedingt verpasst, entfalle die Bindung an den gebuchten Zug, sodass sie ihre Reise mit dem nächsten geeigneten Zug fortsetzen könne. Sie solle sich lediglich die tatsächliche Ankunftszeit merken. Mit gut achtzig Minuten Verspätung traf Linh schließlich in Dresden ein.",
+        "Dass ihr damit eine Entschädigung *zustand*, erfuhr sie erst von ihrer Schwester. Nach den europaweit geltenden Fahrgastrechten werde ab sechzig Minuten Verspätung am Zielort ein Viertel, ab hundertzwanzig Minuten die Hälfte des Fahrpreises erstattet, erklärte diese; ausschlaggebend sei die Ankunft am Ende der gesamten Reisekette. Von sich aus zahle das Unternehmen allerdings nichts aus. Den *Anspruch* solle Linh bald geltend machen, denn dafür liefen Fristen, die je nach Unternehmen und Strecke verschieden seien. Bei extremem Unwetter könne die Entschädigung entfallen.",
+        "Da die Buchung in Linhs Kundenkonto gespeichert war, ließ sich der Antrag dort in wenigen Minuten stellen. Hätte sie die Fahrkarte am Schalter gekauft, wäre das Fahrgastrechte-Formular in Papierform der übliche Weg gewesen. Bei anderen Bahnunternehmen sowie bei Zeitkarten könnten die *Modalitäten* anders aussehen, merkte die Schwester noch an. Linh trug die Zugnummern ein, bestätigte ihre Bankverbindung und sandte den Antrag ab. Knapp drei Wochen später war der Betrag auf ihrem Konto *verbucht*."
+      ],
+      "woerter": [
+        {
+          "de": "aufgehen",
+          "en": "to work out (of a plan)",
+          "tr": "(plan) tutmak, yolunda gitmek",
+          "sq": "del mbarë (plani)",
+          "uk": "вдатися, спрацювати (про план)",
+          "ar": "ينجح (المخطّط)",
+          "fa": "درست از آب درآمدن (نقشه)"
+        },
+        {
+          "de": "zustehen",
+          "en": "to be entitled to (something is due to someone)",
+          "tr": "hakkı olmak",
+          "sq": "i takon (dikujt)",
+          "uk": "належати (комусь) за правом",
+          "ar": "يحقّ لـ",
+          "fa": "حقِ (کسی) بودن"
+        },
+        {
+          "de": "der Anspruch",
+          "en": "entitlement, claim",
+          "tr": "talep hakkı",
+          "sq": "e drejta për të kërkuar",
+          "uk": "право вимоги",
+          "ar": "الحقّ في المطالبة",
+          "fa": "حق مطالبه"
+        },
+        {
+          "de": "die Modalität",
+          "en": "procedure, arrangement",
+          "tr": "usul, koşullar",
+          "sq": "mënyra e procedurës, modaliteti",
+          "uk": "порядок, умови",
+          "ar": "الإجراءات والشروط",
+          "fa": "شیوه و شرایط"
+        },
+        {
+          "de": "verbuchen",
+          "en": "to post, to book (to an account)",
+          "tr": "hesaba geçirmek",
+          "sq": "regjistroj në llogari",
+          "uk": "зараховувати на рахунок",
+          "ar": "يقيّد في الحساب",
+          "fa": "در حساب ثبت کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was versichert die Zugbegleiterin Linh?",
+          "o": [
+            "Sie bekomme sofort ihr Geld zurück.",
+            "Sie brauche keine neue Fahrkarte zu kaufen.",
+            "Der Anschluss warte in Leipzig auf sie."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was ist für die Höhe der Entschädigung ausschlaggebend?",
+          "o": [
+            "Die Ankunft am Ende der gesamten Reisekette",
+            "Die Verspätung bei der Abfahrt",
+            "Der Ort des Umsteigens"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was wäre nach einem Kauf am Schalter der übliche Weg gewesen?",
+          "o": [
+            "Ein Anruf bei der Zugbegleiterin",
+            "Gar kein Antrag",
+            "Das Fahrgastrechte-Formular in Papierform"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

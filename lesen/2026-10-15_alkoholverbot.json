@@ -1,0 +1,429 @@
+{
+  "id": "alkoholverbot",
+  "kurz": "Alkoholverbot",
+  "untertitel": "An 5.700 Bahnhöfen darf man keinen Alkohol mehr trinken",
+  "datum": "2026-10-15",
+  "bereich": "Unterwegs",
+  "texte": {
+    "A1": {
+      "titel": "Kein Bier am Bahnhof",
+      "absaetze": [
+        "Seit dem 15. Oktober 2026 gibt es eine neue *Regel* an Bahnhöfen der Deutschen Bahn. Man darf dort keinen Alkohol trinken. Bier und Wein sind am *Bahnsteig* *verboten*. Die Regel gilt an etwa 5.700 Bahnhöfen.",
+        "Aber man darf Alkohol mitnehmen. Die *Flasche* bleibt zu. Sie ist in der Tasche oder im Koffer. Das ist kein Problem. Im Restaurant im Bahnhof kann man auch weiter ein Bier trinken.",
+        "Mitarbeiter von der Bahn gehen durch den Bahnhof und schauen. Trinkt eine Person Alkohol? Dann sprechen sie mit ihr. Manchmal muss die Person den Bahnhof *verlassen*. Im Zug ist die Regel anders. Im ICE kann man ein Bier kaufen und trinken."
+      ],
+      "woerter": [
+        {
+          "de": "die Regel",
+          "en": "rule",
+          "tr": "kural",
+          "sq": "rregulli",
+          "uk": "правило",
+          "ar": "القاعدة",
+          "fa": "قانون، قاعده"
+        },
+        {
+          "de": "der Bahnsteig",
+          "en": "platform",
+          "tr": "peron",
+          "sq": "peroni",
+          "uk": "платформа, перон",
+          "ar": "رصيف المحطة",
+          "fa": "سکوی قطار"
+        },
+        {
+          "de": "verboten",
+          "en": "forbidden",
+          "tr": "yasak",
+          "sq": "i ndaluar",
+          "uk": "заборонений",
+          "ar": "ممنوع",
+          "fa": "ممنوع"
+        },
+        {
+          "de": "die Flasche",
+          "en": "bottle",
+          "tr": "şişe",
+          "sq": "shishja",
+          "uk": "пляшка",
+          "ar": "الزجاجة",
+          "fa": "بطری"
+        },
+        {
+          "de": "verlassen",
+          "en": "to leave (a place)",
+          "tr": "terk etmek, ayrılmak",
+          "sq": "largohem nga",
+          "uk": "залишити (місце)",
+          "ar": "يغادر",
+          "fa": "ترک کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist seit dem 15. Oktober 2026 am Bahnsteig verboten?",
+          "o": [
+            "Essen",
+            "Telefonieren",
+            "Alkohol trinken"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was darf man weiter machen?",
+          "o": [
+            "Eine geschlossene Flasche in der Tasche mitnehmen",
+            "Wein am Bahnsteig trinken",
+            "Bier am Gleis öffnen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wo kann man ein Bier kaufen und trinken?",
+          "o": [
+            "Am Bahnsteig",
+            "Im ICE",
+            "Am Eingang vom Bahnhof"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Neue Regel an 5.700 Bahnhöfen",
+      "absaetze": [
+        "Seit dem 15. Oktober 2026 ist das Trinken von Alkohol an rund 5.700 Bahnhöfen der Deutschen Bahn verboten. Das Verbot gilt in ganz Deutschland, und zwar auf den Bahnsteigen, an den Eingängen und in anderen *Bereichen*, die für alle offen sind. Wer dort Bier, Wein oder Schnaps trinkt, hält sich nicht an die *Hausordnung*.",
+        "Einiges bleibt aber *erlaubt*. Man darf geschlossene Flaschen in der Tasche oder im Koffer mitnehmen. Auch Restaurants und Bars im Bahnhof verkaufen weiter Alkohol. Wenn ein *Gast* sein Getränk aber mit auf den Bahnsteig nimmt, gilt das Verbot wieder.",
+        "Die Bahn sagte, dass sie mehr *Sicherheit* für Fahrgäste und Mitarbeiter will. Sie hofft auf weniger Gewalt und weniger Müll. Sicherheitsleute gehen durch die Bahnhöfe und sprechen Personen an, die trotzdem trinken. Diese Personen müssen den Bahnhof dann vielleicht verlassen. In den Zügen änderte sich nichts: Im ICE verkauft das Bordbistro weiter Bier und Wein."
+      ],
+      "woerter": [
+        {
+          "de": "der Bereich",
+          "en": "area",
+          "tr": "alan, bölüm",
+          "sq": "zona, hapësira",
+          "uk": "зона, ділянка",
+          "ar": "المنطقة",
+          "fa": "محدوده، بخش"
+        },
+        {
+          "de": "die Hausordnung",
+          "en": "house rules",
+          "tr": "iç tüzük, bina kuralları",
+          "sq": "rregullorja e brendshme",
+          "uk": "правила внутрішнього розпорядку",
+          "ar": "قواعد المكان",
+          "fa": "مقررات داخلی محل"
+        },
+        {
+          "de": "erlaubt",
+          "en": "allowed",
+          "tr": "serbest, izinli",
+          "sq": "i lejuar",
+          "uk": "дозволений",
+          "ar": "مسموح",
+          "fa": "مجاز"
+        },
+        {
+          "de": "der Gast",
+          "en": "guest, customer (in a restaurant)",
+          "tr": "misafir, müşteri",
+          "sq": "mysafiri, klienti",
+          "uk": "гість, відвідувач",
+          "ar": "الضيف، الزبون",
+          "fa": "مهمان، مشتری"
+        },
+        {
+          "de": "die Sicherheit",
+          "en": "safety",
+          "tr": "güvenlik",
+          "sq": "siguria",
+          "uk": "безпека",
+          "ar": "الأمان",
+          "fa": "ایمنی، امنیت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo gilt das Verbot?",
+          "o": [
+            "Nur in den Zügen",
+            "Auf Bahnsteigen, an Eingängen und in anderen offenen Bereichen",
+            "Nur in den Restaurants im Bahnhof"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was passiert, wenn ein Gast sein Getränk mit auf den Bahnsteig nimmt?",
+          "o": [
+            "Das Verbot gilt wieder.",
+            "Das ist erlaubt.",
+            "Er bekommt ein neues Getränk."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was will die Bahn mit der Regel erreichen?",
+          "o": [
+            "Mehr Gäste in den Restaurants",
+            "Billigere Fahrkarten",
+            "Mehr Sicherheit für Fahrgäste und Mitarbeiter"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Alkoholverbot an Bahnhöfen: Was gilt?",
+      "absaetze": [
+        "Seit dem 15. Oktober 2026 gilt an rund 5.700 Bahnhöfen der Deutschen Bahn ein *bundesweites* Alkoholverbot. Es betrifft Bahnsteige, Zugänge und andere Bereiche, die öffentlich zugänglich sind. Wer dort Bier, Wein oder Schnaps trinkt, *verstößt* gegen die Hausordnung. Erlaubt bleibt es dagegen, verschlossene Flaschen in der Tasche oder im Koffer zu transportieren. Auch Restaurants und Bars, die sich im Bahnhof befinden, dürfen weiterhin Alkohol ausschenken. Sobald ein Gast sein Getränk aber mit auf den Bahnsteig nimmt, gilt das Verbot wieder.",
+        "Die Bahn setzt die Regel mit ihrem *Hausrecht* durch. Sicherheitskräfte, die auf *Streife* durch die Bahnhöfe gehen, sprechen Personen an, die sich nicht daran halten. Wer gegen das Verbot verstößt, kann einen Platzverweis bekommen, muss den Bahnhof also verlassen. Bei wiederholten Verstößen droht ein *Hausverbot*. Von Geldstrafen war in den Berichten nicht die Rede. Die Bahn erklärte, sie wolle vor allem die Sicherheit für Fahrgäste und Personal verbessern.",
+        "In den Zügen änderte sich nichts. Im Fernverkehr gibt es kein allgemeines Verbot, und die Bordbistros verkaufen weiter Alkohol. Im Regionalverkehr gelten je nach Anbieter unterschiedliche Regeln; einige hatten Alkohol schon vorher verboten. Für Pendler bedeutete das: Das Feierabendbier am Gleis war vorbei, die geschlossene Flasche in der Tasche blieb erlaubt."
+      ],
+      "woerter": [
+        {
+          "de": "bundesweit",
+          "en": "nationwide",
+          "tr": "ülke çapında",
+          "sq": "në mbarë vendin",
+          "uk": "загальнонаціональний, по всій країні",
+          "ar": "على مستوى البلاد",
+          "fa": "سراسری (در کل کشور)"
+        },
+        {
+          "de": "verstoßen (gegen)",
+          "en": "to violate, to break (a rule)",
+          "tr": "ihlal etmek, (kurala) aykırı davranmak",
+          "sq": "shkel (rregullin)",
+          "uk": "порушувати",
+          "ar": "يخالف",
+          "fa": "نقض کردن، تخلف کردن از"
+        },
+        {
+          "de": "das Hausrecht",
+          "en": "owner's right to set rules on their premises",
+          "tr": "mülk sahibinin kendi alanında kural koyma hakkı",
+          "sq": "e drejta e pronarit për të vendosur rregulla në ambientet e veta",
+          "uk": "право власника встановлювати правила у своїх приміщеннях",
+          "ar": "حق صاحب المكان في فرض قواعده",
+          "fa": "حق صاحب محل برای تعیین مقررات"
+        },
+        {
+          "de": "die Streife",
+          "en": "patrol",
+          "tr": "devriye",
+          "sq": "patrulla",
+          "uk": "патруль",
+          "ar": "الدورية",
+          "fa": "گشت"
+        },
+        {
+          "de": "das Hausverbot",
+          "en": "ban from the premises",
+          "tr": "mekâna giriş yasağı",
+          "sq": "ndalimi i hyrjes në ambient",
+          "uk": "заборона входу",
+          "ar": "منع دخول المكان",
+          "fa": "ممنوعیت ورود به محل"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was bleibt an den Bahnhöfen erlaubt?",
+          "o": [
+            "Verschlossene Flaschen in der Tasche zu transportieren",
+            "Bier auf dem Bahnsteig zu trinken",
+            "Getränke aus der Bar mit ans Gleis zu nehmen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was droht bei wiederholten Verstößen?",
+          "o": [
+            "Eine hohe Geldstrafe",
+            "Ein Verbot, Zug zu fahren",
+            "Ein Hausverbot"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was gilt in den Zügen des Fernverkehrs?",
+          "o": [
+            "Alkohol ist dort jetzt auch verboten.",
+            "Es gibt kein allgemeines Verbot.",
+            "Die Bordbistros sind geschlossen."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Hausrecht statt Bußgeld",
+      "absaetze": [
+        "Mit dem 15. Oktober 2026 ist an rund 5.700 Bahnhöfen der Deutschen Bahn ein bundesweites Alkoholverbot in Kraft getreten. Untersagt ist der *Konsum* auf Bahnsteigen, in Zugängen und in allen übrigen öffentlich zugänglichen Bereichen. Nicht betroffen ist dagegen das bloße Mitführen: Verschlossene Flaschen dürfen weiterhin im Gepäck transportiert werden. Ebenso ist es den Restaurants und Bars in den Bahnhöfen nach wie vor gestattet, Alkohol *auszuschenken* – allerdings endet die Ausnahme an der Tür, denn wer sein Glas mit auf den Bahnsteig nimmt, fällt wieder unter das Verbot.",
+        "Durchgesetzt wird die Regelung über das Hausrecht des Unternehmens. Sicherheitskräfte sprechen bei ihren Streifen Personen an, die gegen die Hausordnung verstoßen. Als *Sanktion* kommt zunächst ein Platzverweis in Betracht, bei wiederholten Verstößen ein Hausverbot; von Geldbußen war dagegen nicht die Rede. Zur Begründung verwies die Bahn darauf, dass weniger Alkohol weniger Gewalt und weniger Müll bedeute; im Vordergrund stehe die Sicherheit von Fahrgästen und Personal. Konkrete Zahlen zu *Vorfällen* wurden allerdings nicht genannt.",
+        "Für die Züge selbst gilt das Verbot nicht. Im Fernverkehr bleibt der Verkauf in den Bordbistros unverändert, ein generelles Verbot besteht dort nicht. Im Regionalverkehr ist die Lage *uneinheitlich*, weil die Regeln vom jeweiligen Anbieter abhängen; manche hatten den Alkoholkonsum bereits zuvor untersagt. Für Pendler lässt sich die Neuerung auf eine einfache Formel bringen: Das Feierabendbier am Gleis gehört der Vergangenheit an, die verschlossene Flasche in der Tasche bleibt zulässig."
+      ],
+      "woerter": [
+        {
+          "de": "der Konsum",
+          "en": "consumption",
+          "tr": "tüketim",
+          "sq": "konsumi",
+          "uk": "споживання",
+          "ar": "الاستهلاك، التعاطي",
+          "fa": "مصرف"
+        },
+        {
+          "de": "ausschenken",
+          "en": "to serve (drinks)",
+          "tr": "(içki) servis etmek",
+          "sq": "shërbej (pije)",
+          "uk": "наливати, продавати на розлив",
+          "ar": "يقدّم (المشروبات)",
+          "fa": "سرو کردن (نوشیدنی)"
+        },
+        {
+          "de": "die Sanktion",
+          "en": "sanction, penalty",
+          "tr": "yaptırım",
+          "sq": "sanksioni",
+          "uk": "санкція",
+          "ar": "العقوبة",
+          "fa": "مجازات، ضمانت اجرا"
+        },
+        {
+          "de": "der Vorfall",
+          "en": "incident",
+          "tr": "olay, vaka",
+          "sq": "incidenti",
+          "uk": "інцидент",
+          "ar": "الحادثة",
+          "fa": "حادثه، رویداد"
+        },
+        {
+          "de": "uneinheitlich",
+          "en": "inconsistent, not uniform",
+          "tr": "tutarsız, yeknesak olmayan",
+          "sq": "jo i njëtrajtshëm",
+          "uk": "неоднорідний",
+          "ar": "غير موحَّد",
+          "fa": "ناهمگون، غیریکسان"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist an den Bahnhöfen untersagt?",
+          "o": [
+            "Das Mitführen verschlossener Flaschen",
+            "Der Konsum von Alkohol in öffentlich zugänglichen Bereichen",
+            "Der Ausschank in Restaurants und Bars"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welche Sanktion kommt zunächst in Betracht?",
+          "o": [
+            "Ein Platzverweis",
+            "Eine Geldbuße",
+            "Ein Hausverbot für alle Bahnhöfe"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum ist die Lage im Regionalverkehr uneinheitlich?",
+          "o": [
+            "Weil dort die Bordbistros fehlen",
+            "Weil das Verbot dort erst später beginnt",
+            "Weil die Regeln vom jeweiligen Anbieter abhängen"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Trocken bis zur Zugtür",
+      "absaetze": [
+        "Wer nach Feierabend am Gleis auf seinen Zug wartet und dabei eine Bierflasche öffnet, tut seit dem 15. Oktober 2026 etwas, das ihm die Deutsche Bahn ausdrücklich untersagt. An rund 5.700 Bahnhöfen gilt seither ein Alkoholverbot, das Bahnsteige, Zugänge und sämtliche übrigen öffentlich zugänglichen Flächen *erfasst*. Bemerkenswert ist dabei die *Trennlinie*, die die Regelung zieht: Verboten ist nicht der Besitz, sondern allein der Konsum. Verschlossene Flaschen dürfen nach wie vor im Gepäck mitgeführt werden, und auch die Gastronomie im Bahnhof schenkt weiter aus – mit der Folge, dass ein und dasselbe Glas im Lokal erlaubt und wenige Schritte weiter auf dem Bahnsteig verboten ist.",
+        "Rechtlich stützt sich das Unternehmen auf sein Hausrecht. Von Geldbußen war in den Berichten denn auch keine Rede: Wer gegen die Hausordnung verstößt, wird von den Sicherheitskräften, die auf Streife unterwegs sind, zunächst angesprochen und kann des Platzes verwiesen werden; bei wiederholten Verstößen drohe ein Hausverbot. Die Bahn begründete den Schritt damit, dass ein alkoholfreier Bahnhof weniger Gewalt und weniger Müll bedeute; es gehe in erster Linie um die Sicherheit von Reisenden und Beschäftigten. Zahlen, mit denen sich diese Erwartung hätte *untermauern* lassen, enthielten die Berichte freilich nicht.",
+        "An der Zugtür endet der Geltungsbereich. Im Fernverkehr besteht kein generelles Verbot, und die Bordbistros verkaufen unverändert Bier und Wein. Im Regionalverkehr wiederum hängt es vom jeweiligen Anbieter ab, was gestattet ist; einige hatten den Alkohol schon zuvor aus ihren Zügen *verbannt*. Für Pendler lässt sich die Lage immerhin knapp zusammenfassen: Das Feierabendbier am Gleis ist passé, die ungeöffnete Flasche in der Tasche bleibt *unbeanstandet*. Ob die Regel im Alltag die erhoffte Wirkung entfalte, müssten, so hieß es im Oktober 2026, erst die folgenden Wochen zeigen."
+      ],
+      "woerter": [
+        {
+          "de": "erfassen",
+          "en": "to cover, to include",
+          "tr": "kapsamak",
+          "sq": "përfshij",
+          "uk": "охоплювати",
+          "ar": "يشمل",
+          "fa": "شامل شدن، در بر گرفتن"
+        },
+        {
+          "de": "die Trennlinie",
+          "en": "dividing line",
+          "tr": "ayrım çizgisi",
+          "sq": "vija ndarëse",
+          "uk": "розмежувальна лінія",
+          "ar": "الخط الفاصل",
+          "fa": "خط جداکننده، مرز"
+        },
+        {
+          "de": "untermauern",
+          "en": "to back up, to substantiate",
+          "tr": "(kanıtla) desteklemek",
+          "sq": "mbështes me fakte",
+          "uk": "підкріплювати (доказами)",
+          "ar": "يدعم (بالأدلة)",
+          "fa": "با شواهد پشتیبانی کردن"
+        },
+        {
+          "de": "verbannen",
+          "en": "to ban, to banish",
+          "tr": "yasaklayıp uzaklaştırmak",
+          "sq": "dëboj, ndaloj",
+          "uk": "вигнати, заборонити",
+          "ar": "يُبعد، يحظر",
+          "fa": "بیرون راندن، ممنوع کردن"
+        },
+        {
+          "de": "unbeanstandet",
+          "en": "unchallenged, without objection",
+          "tr": "itiraz görmeyen, sorun edilmeyen",
+          "sq": "pa kundërshtim, i paqortuar",
+          "uk": "без зауважень",
+          "ar": "دون اعتراض",
+          "fa": "بدون ایراد، بی‌اعتراض"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welche Trennlinie zieht die Regelung?",
+          "o": [
+            "Zwischen Fahrgästen und Beschäftigten",
+            "Zwischen Bier und Schnaps",
+            "Zwischen Besitz und Konsum"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was enthielten die Berichte laut Text nicht?",
+          "o": [
+            "Angaben zum Hausrecht",
+            "Zahlen, die die Erwartung der Bahn untermauern",
+            "Aussagen zur Sicherheit"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wo endet der Geltungsbereich des Verbots?",
+          "o": [
+            "An der Zugtür",
+            "Am Eingang des Bahnhofslokals",
+            "An der Grenze des Bundeslandes"
+          ],
+          "c": 0
+        }
+      ]
+    }
+  }
+}

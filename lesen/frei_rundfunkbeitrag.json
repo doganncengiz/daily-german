@@ -1,0 +1,432 @@
+{
+  "id": "rundfunkbeitrag",
+  "kurz": "Rundfunkbeitrag",
+  "untertitel": "Ein Brief für Sara in der Wohngemeinschaft",
+  "bereich": "Ämter und Papiere",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Sara bekommt einen Brief",
+      "absaetze": [
+        "Sara wohnt mit Ben in einer Wohnung. Sie bekommt einen *Brief* vom Beitragsservice. Es geht um den Rundfunkbeitrag. Das Geld ist für Radio, Fernsehen und Angebote im Internet. Sara hat keinen *Fernseher*. Sie fragt Ben: „Muss ich auch zahlen?“",
+        "Ben zahlt schon für ihre Wohnung. Für diese Wohnung reicht ein Beitrag. Sara muss nicht noch einmal zahlen. Aber sie muss auf den Brief *antworten*. Ben zeigt ihr seine *Beitragsnummer*. Sie braucht diese Nummer für die Antwort.",
+        "Sara öffnet das Formular auf der Internetseite des Beitragsservice. Ben sitzt neben ihr. Sie lesen alles zusammen. Sara schreibt die Nummer und ihre *Angaben* in das Formular. Dann schickt sie die Antwort."
+      ],
+      "woerter": [
+        {
+          "de": "der Brief",
+          "en": "letter",
+          "tr": "mektup",
+          "sq": "letra",
+          "uk": "лист",
+          "ar": "الرسالة",
+          "fa": "نامه"
+        },
+        {
+          "de": "der Fernseher",
+          "en": "television set",
+          "tr": "televizyon",
+          "sq": "televizori",
+          "uk": "телевізор",
+          "ar": "جهاز التلفاز",
+          "fa": "دستگاه تلویزیون"
+        },
+        {
+          "de": "antworten",
+          "en": "to reply",
+          "tr": "cevap vermek",
+          "sq": "përgjigjem",
+          "uk": "відповідати",
+          "ar": "يجيب",
+          "fa": "پاسخ دادن"
+        },
+        {
+          "de": "die Beitragsnummer",
+          "en": "contribution account number",
+          "tr": "katkı payı hesap numarası",
+          "sq": "numri i llogarisë së kontributit",
+          "uk": "номер рахунку платника внеску",
+          "ar": "رقم حساب الاشتراك",
+          "fa": "شماره حساب حق اشتراک"
+        },
+        {
+          "de": "die Angaben",
+          "en": "details, information",
+          "tr": "bilgiler",
+          "sq": "të dhënat",
+          "uk": "дані",
+          "ar": "البيانات",
+          "fa": "اطلاعات"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wer zahlt schon für die Wohnung?",
+          "o": [
+            "Sara",
+            "Bens Schwester",
+            "Ben"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was braucht Sara von Ben?",
+          "o": [
+            "Seine Beitragsnummer",
+            "Seinen Fernseher",
+            "Sein Handy"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wo füllt Sara das Formular aus?",
+          "o": [
+            "Im Bürgeramt",
+            "Auf der Internetseite des Beitragsservice",
+            "In der Bank"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Ein Beitrag für die gemeinsame Wohnung",
+      "absaetze": [
+        "Sara ist in eine *Wohngemeinschaft* gezogen. Sie teilt die Wohnung mit Ben. Kurz nach dem Umzug bekommt sie Post vom Beitragsservice. Früher wohnte sie bei ihren Eltern. Deshalb war dieser Brief neu für sie. Sie versteht nicht alles und fragt Ben um Hilfe.",
+        "Im Brief steht eine Frage zu ihrer Wohnung. Sara denkt zuerst, dass sie nichts zahlen muss, weil sie keinen Fernseher hat. Ben erklärt: „Der Beitrag hängt nicht von deinem Gerät ab. Ich zahle aber schon für unsere Wohnung.“ Sara muss deshalb keinen zweiten Beitrag zahlen.",
+        "Sie soll trotzdem auf das Schreiben antworten. Ben sucht seine Beitragsnummer. Sara öffnet das passende *Formular* im Internet. Sie liest auch die *Frist* im Brief. Dann trägt sie ihre Daten und Bens Nummer ein. Vor dem Senden *prüft* sie alles. Die Bestätigung speichert sie. Den Brief legt sie in eine *Mappe*."
+      ],
+      "woerter": [
+        {
+          "de": "die Wohngemeinschaft",
+          "en": "shared apartment, flatshare",
+          "tr": "paylaşılan ev",
+          "sq": "banesa e përbashkët",
+          "uk": "спільна квартира",
+          "ar": "السكن المشترك",
+          "fa": "خانه اشتراکی"
+        },
+        {
+          "de": "das Formular",
+          "en": "form",
+          "tr": "form",
+          "sq": "formulari",
+          "uk": "формуляр",
+          "ar": "الاستمارة",
+          "fa": "فرم"
+        },
+        {
+          "de": "die Frist",
+          "en": "deadline",
+          "tr": "son tarih",
+          "sq": "afati",
+          "uk": "кінцевий термін",
+          "ar": "المهلة",
+          "fa": "مهلت"
+        },
+        {
+          "de": "prüfen",
+          "en": "to check",
+          "tr": "kontrol etmek",
+          "sq": "kontrolloj",
+          "uk": "перевіряти",
+          "ar": "يتحقق من",
+          "fa": "بررسی کردن"
+        },
+        {
+          "de": "die Mappe",
+          "en": "folder",
+          "tr": "dosya",
+          "sq": "dosja",
+          "uk": "тека",
+          "ar": "حافظة الأوراق",
+          "fa": "پوشه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum fragt Sara Ben um Hilfe?",
+          "o": [
+            "Sie sucht eine neue Wohnung.",
+            "Sie versteht den Brief nicht ganz.",
+            "Sie braucht einen Fernseher."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum muss sie keinen zweiten Beitrag zahlen?",
+          "o": [
+            "Sie hat kein Radio.",
+            "Sie wohnt erst kurz dort.",
+            "Ben zahlt bereits für die gemeinsame Wohnung."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was macht sie vor dem Senden?",
+          "o": [
+            "Sie prüft die Angaben.",
+            "Sie ruft ihre Eltern an.",
+            "Sie kauft eine Mappe."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Warum Sara trotzdem antwortet",
+      "absaetze": [
+        "Als Sara in die gemeinsame Wohnung mit Ben zog, musste sie sich um viele Briefe kümmern. Ein Schreiben vom Beitragsservice *verunsicherte* sie besonders. Darin wurde gefragt, ob für ihre Wohnung bereits der Rundfunkbeitrag gezahlt werde. Sara hatte vorher bei ihren Eltern gewohnt und kannte das Verfahren noch nicht.",
+        "Sie sprach mit Ben, der schon länger in der Wohnung lebte. Zunächst dachte Sara, ihr fehlender Fernseher sei entscheidend. Ben erklärte jedoch, dass der Beitrag grundsätzlich für eine Wohnung erhoben wird, unabhängig von den vorhandenen *Geräten*. Mit dem Geld werden öffentlich-rechtliche Radio-, Fernseh- und Internetangebote finanziert. Für ihre gemeinsame Wohnung zahlte Ben bereits.",
+        "Damit war die Sache für Sara noch nicht ganz *erledigt*: Sie musste dem Beitragsservice mitteilen, dass es für die Wohnung schon ein Beitragskonto gab. Ben gab ihr die zugehörige Nummer. Sara suchte das Antwortformular auf der offiziellen Internetseite und las die Hinweise im Brief. Besonders achtete sie auf die dort genannte Frist.",
+        "Zusammen kontrollierten sie die Adresse und die Nummer. Danach *übermittelte* Sara ihre Antwort. Die Bestätigung speicherte sie in einem digitalen Ordner. Den Brief behielt sie ebenfalls. Falls später eine *Nachfrage* käme, wollte sie ihre Antwort und die zugehörigen Unterlagen schnell finden können."
+      ],
+      "woerter": [
+        {
+          "de": "verunsichern",
+          "en": "to make someone feel uncertain",
+          "tr": "kafasını karıştırmak",
+          "sq": "bëj të ndihet i pasigurt",
+          "uk": "викликати невпевненість",
+          "ar": "يجعل غير واثق",
+          "fa": "مردد و نگران کردن"
+        },
+        {
+          "de": "das Gerät",
+          "en": "device",
+          "tr": "cihaz",
+          "sq": "pajisja",
+          "uk": "пристрій",
+          "ar": "الجهاز",
+          "fa": "دستگاه"
+        },
+        {
+          "de": "erledigt",
+          "en": "dealt with",
+          "tr": "halledilmiş",
+          "sq": "i përfunduar",
+          "uk": "вирішений",
+          "ar": "منتهٍ",
+          "fa": "انجام‌شده"
+        },
+        {
+          "de": "übermitteln",
+          "en": "to transmit, to submit",
+          "tr": "iletmek",
+          "sq": "përcjell",
+          "uk": "передавати",
+          "ar": "يرسل",
+          "fa": "ارسال کردن"
+        },
+        {
+          "de": "die Nachfrage",
+          "en": "follow-up inquiry",
+          "tr": "ek soru",
+          "sq": "pyetja shtesë",
+          "uk": "додатковий запит",
+          "ar": "الاستفسار الإضافي",
+          "fa": "پرسش تکمیلی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was dachte Sara zunächst?",
+          "o": [
+            "Die Größe ihres Zimmers sei entscheidend.",
+            "Die Dauer ihres Mietvertrags sei entscheidend.",
+            "Ihr fehlender Fernseher sei entscheidend."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was teilt sie dem Beitragsservice mit?",
+          "o": [
+            "Für die Wohnung gibt es schon ein Beitragskonto.",
+            "Sie möchte einen Fernseher anmelden.",
+            "Ben ist aus der Wohnung ausgezogen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum behält sie die Unterlagen?",
+          "o": [
+            "Für einen neuen Mietvertrag",
+            "Für mögliche spätere Nachfragen",
+            "Für eine Bestellung im Internet"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Ein Schreiben ist noch keine zweite Zahlung",
+      "absaetze": [
+        "Nach ihrem Einzug in Bens Wohngemeinschaft erhielt Sara ein Schreiben des Beitragsservice. Sie wurde gebeten, Angaben zur Wohnung zu machen. Da sie bislang bei ihren Eltern gewohnt hatte, war ihr die *Zuordnung* einer Wohnung zu einem Beitragskonto nicht vertraut. Zunächst hielt sie den Brief für die Aufforderung, zusätzlich zu Ben einen eigenen Beitrag zu zahlen.",
+        "Beim gemeinsamen Lesen wurde das *Missverständnis* deutlich. Für die Wohnung wurde bereits gezahlt; ein weiterer Beitrag allein wegen Saras Einzug war deshalb nicht nötig. Dass sie keinen Fernseher besaß, war für diese Erklärung nicht entscheidend. Der Rundfunkbeitrag ist grundsätzlich wohnungsbezogen und nicht von der tatsächlichen *Nutzung* der öffentlich-rechtlichen Angebote abhängig. Ben zeigte ihr das Schreiben, auf dem seine Beitragsnummer stand, und legte es neben ihre Anfrage.",
+        "Sara musste nun die bereits bestehende Zahlung für die gemeinsame Wohnung angeben. Sie öffnete das entsprechende Antwortformular auf der offiziellen Internetseite. Dabei achtete sie darauf, das Aktenzeichen aus ihrem eigenen Brief nicht mit Bens Beitragsnummer zu *verwechseln*. Die beiden Nummern hatten unterschiedliche Aufgaben: Mit der einen ließ sich ihre Anfrage zuordnen, mit der anderen das bestehende Beitragskonto. Vor dem Absenden verglich sie jedes Feld mit den Unterlagen.",
+        "Auch die im Schreiben genannte Antwortfrist behielt Sara im Blick. Nachdem ihre Angaben übermittelt worden waren, speicherte sie die Bestätigung und legte den Brief in ihrer Wohnungsmappe ab. Auf einem zusätzlichen Blatt hielt sie fest, wann sie geantwortet hatte. So blieb der Vorgang für sie *nachvollziehbar*, falls später noch eine Rückfrage zur gemeinsamen Wohnung eintreffen sollte."
+      ],
+      "woerter": [
+        {
+          "de": "die Zuordnung",
+          "en": "assignment, matching",
+          "tr": "eşleştirme",
+          "sq": "lidhja përkatëse",
+          "uk": "співвіднесення",
+          "ar": "الربط",
+          "fa": "تطبیق"
+        },
+        {
+          "de": "das Missverständnis",
+          "en": "misunderstanding",
+          "tr": "yanlış anlama",
+          "sq": "keqkuptimi",
+          "uk": "непорозуміння",
+          "ar": "سوء الفهم",
+          "fa": "سوءتفاهم"
+        },
+        {
+          "de": "die Nutzung",
+          "en": "use",
+          "tr": "kullanım",
+          "sq": "përdorimi",
+          "uk": "користування",
+          "ar": "الاستخدام",
+          "fa": "استفاده"
+        },
+        {
+          "de": "verwechseln",
+          "en": "to mix up",
+          "tr": "karıştırmak",
+          "sq": "ngatërroj",
+          "uk": "плутати",
+          "ar": "يخلط بين",
+          "fa": "اشتباه گرفتن"
+        },
+        {
+          "de": "nachvollziehbar",
+          "en": "traceable, understandable",
+          "tr": "takip edilebilir, anlaşılır",
+          "sq": "i kuptueshëm, që mund të ndiqet",
+          "uk": "зрозумілий, простежуваний",
+          "ar": "قابل للتتبّع والفهم",
+          "fa": "قابل پیگیری و فهم"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was hält Sara zunächst für nötig?",
+          "o": [
+            "Einen zusätzlichen eigenen Beitrag",
+            "Einen neuen Mietvertrag",
+            "Ein gemeinsames Bankkonto"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wozu dient Bens Beitragsnummer?",
+          "o": [
+            "Zur Buchung eines Termins",
+            "Zur Zuordnung des bestehenden Beitragskontos",
+            "Zur Änderung von Saras Namen"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was notiert Sara auf einem Blatt?",
+          "o": [
+            "Die Zahl ihrer Geräte",
+            "Bens Arbeitszeiten",
+            "Das Datum ihrer Antwort"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Die Anfrage richtig zuordnen",
+      "absaetze": [
+        "Kaum hatte Sara ihre Umzugskartons ausgepackt, lag ein Schreiben des Beitragsservice im Briefkasten. Darin wurde um Auskunft zu ihrer Wohnsituation gebeten. Weil sie bisher bei ihren Eltern gewohnt hatte und nun erstmals mit Ben eine Wohnung teilte, fehlte ihr die Erfahrung mit solchen Anfragen. Sie nahm zunächst an, der Brief *begründe* eine zusätzliche Zahlungspflicht. Ben schlug vor, das Schreiben gemeinsam durchzugehen, bevor sie daraus weitere Schlüsse zögen.",
+        "Er zahle bereits für die gemeinsame Wohnung, erklärte er, weshalb nicht noch ein zweiter Beitrag anfalle. Saras Hinweis, sie besitze ohnehin keinen Fernseher, ging am entscheidenden Punkt vorbei: Der Beitrag knüpft grundsätzlich an die Wohnung an, nicht an einzelne Geräte oder die tatsächliche Nutzung öffentlich-rechtlicher Angebote. Für ihre Antwort war daher *maßgeblich*, dass die Wohnung bereits einem Beitragskonto zugeordnet war. Ben suchte seine Unterlagen heraus, während Sara den Wortlaut der Anfrage noch einmal aufmerksam las.",
+        "Beim Ausfüllen des Onlineformulars musste sie zwei Nummern *auseinanderhalten*. Das Aktenzeichen stammte aus dem an sie gerichteten Schreiben; die Beitragsnummer gehörte zum bestehenden Konto. Würde sie beide Nummern vertauschen, ließe sich ihre Antwort möglicherweise nicht richtig zuordnen. Sara las deshalb die Beschriftung jedes Feldes und verglich die eingetragenen Zeichen mit den Originalen. Anschließend überprüfte sie die Anschrift, damit kein Zweifel daran blieb, dass ihre Angaben dieselbe Wohnung betrafen. Ben saß daneben und las die Nummer aus seinen Unterlagen noch einmal langsam vor.",
+        "Die Antwort übermittelte Sara innerhalb der im Schreiben genannten Frist. Die Bestätigung speicherte sie zusammen mit einer Kopie ihrer Angaben, um den Vorgang bei Bedarf *belegen* zu können. Den Brief legte sie in ihre Mappe; auf einem gesonderten Blatt notierte sie das Datum der Übermittlung. Für eine eventuelle spätere *Klärung* hatte sie damit sowohl die ursprüngliche Anfrage als auch ihre eigene Antwort zur Hand. Danach stellte Ben seinen Ordner zurück ins Regal."
+      ],
+      "woerter": [
+        {
+          "de": "begründen",
+          "en": "to establish, to give rise to",
+          "tr": "doğurmak, oluşturmak",
+          "sq": "krijoj një detyrim",
+          "uk": "створювати підставу для",
+          "ar": "ينشئ أساسًا لـ",
+          "fa": "مبنای چیزی شدن"
+        },
+        {
+          "de": "maßgeblich",
+          "en": "decisive, relevant",
+          "tr": "belirleyici",
+          "sq": "vendimtar",
+          "uk": "визначальний",
+          "ar": "حاسم",
+          "fa": "تعیین‌کننده"
+        },
+        {
+          "de": "auseinanderhalten",
+          "en": "to distinguish between",
+          "tr": "birbirinden ayırt etmek",
+          "sq": "dalloj nga njëri-tjetri",
+          "uk": "розрізняти",
+          "ar": "يميّز بين",
+          "fa": "از هم تشخیص دادن"
+        },
+        {
+          "de": "belegen",
+          "en": "to document, to substantiate",
+          "tr": "belgelemek",
+          "sq": "vërtetoj me dokumente",
+          "uk": "підтверджувати документально",
+          "ar": "يثبت بالمستندات",
+          "fa": "با مدرک اثبات کردن"
+        },
+        {
+          "de": "die Klärung",
+          "en": "clarification",
+          "tr": "açıklığa kavuşturma",
+          "sq": "sqarimi",
+          "uk": "з'ясування",
+          "ar": "التوضيح",
+          "fa": "روشن‌سازی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist für Saras Antwort maßgeblich?",
+          "o": [
+            "Wie oft sie Radio hört",
+            "Dass für die Wohnung bereits ein Beitragskonto besteht",
+            "Wie viele Kartons sie ausgepackt hat"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum vergleicht sie die Nummern mit den Originalen?",
+          "o": [
+            "Sie will eine neue Nummer beantragen.",
+            "Ben hat seine Nummer vergessen.",
+            "Sie will eine falsche Zuordnung vermeiden."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was bewahrt sie für eine spätere Klärung auf?",
+          "o": [
+            "Anfrage und Antwort",
+            "Nur die Nummer ihrer Eltern",
+            "Nur ihren Mietvertrag"
+          ],
+          "c": 0
+        }
+      ]
+    }
+  }
+}

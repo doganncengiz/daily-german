@@ -1,0 +1,434 @@
+{
+  "id": "weihnachtsbaum",
+  "kurz": "Weihnachtsbaum",
+  "untertitel": "Warum die Tanne etwas mehr kostet",
+  "datum": "2026-11-28",
+  "artikel": "Freizeit",
+  "bereich": "Arbeit und Geld",
+  "texte": {
+    "A1": {
+      "titel": "Der Weihnachtsbaum",
+      "absaetze": [
+        "Im Dezember ist Advent. Viele Familien in Deutschland kaufen dann einen Weihnachtsbaum. Der Baum steht im Wohnzimmer. Die Familie *schmückt* ihn mit Kugeln und *Kerzen*. Das ist sehr schön.",
+        "Die meisten Leute kaufen eine Nordmanntanne. Dieser Baum ist grün und hat weiche *Nadeln*. Er *wächst* sehr langsam. Erst nach neun oder zehn Jahren ist er zwei Meter groß.",
+        "Im Jahr 2026 gibt es genug Bäume. Aber sie kosten ein bisschen mehr als im letzten Jahr. Eine Nordmanntanne mit zwei Metern kostet 50 bis 66 Euro. Das ist viel Geld. Andere Bäume sind *billiger*. Zu Hause steht der Baum gern kühl. Er steht nicht neben der Heizung."
+      ],
+      "woerter": [
+        {
+          "de": "schmücken",
+          "en": "to decorate",
+          "tr": "süslemek",
+          "sq": "zbukuroj",
+          "uk": "прикрашати",
+          "ar": "يزيّن",
+          "fa": "تزیین کردن"
+        },
+        {
+          "de": "die Kerze",
+          "en": "candle",
+          "tr": "mum",
+          "sq": "qiriri",
+          "uk": "свічка",
+          "ar": "الشمعة",
+          "fa": "شمع"
+        },
+        {
+          "de": "die Nadel",
+          "en": "needle (of a tree)",
+          "tr": "iğne yaprak",
+          "sq": "gjilpëra (e pemës)",
+          "uk": "голка, хвоїнка",
+          "ar": "إبرة (الشجرة)",
+          "fa": "سوزن (برگ درخت)"
+        },
+        {
+          "de": "wachsen",
+          "en": "to grow",
+          "tr": "büyümek",
+          "sq": "rritem",
+          "uk": "рости",
+          "ar": "ينمو",
+          "fa": "رشد کردن"
+        },
+        {
+          "de": "billig",
+          "en": "cheap",
+          "tr": "ucuz",
+          "sq": "i lirë",
+          "uk": "дешевий",
+          "ar": "رخيص",
+          "fa": "ارزان"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo steht der Weihnachtsbaum?",
+          "o": [
+            "Im Wohnzimmer",
+            "In der Küche",
+            "In der Schule"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie wächst die Nordmanntanne?",
+          "o": [
+            "Sehr schnell",
+            "Gar nicht",
+            "Sehr langsam"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was kostet eine Nordmanntanne mit zwei Metern im Jahr 2026?",
+          "o": [
+            "5 bis 6 Euro",
+            "50 bis 66 Euro",
+            "500 Euro"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Der Baum wird etwas teurer",
+      "absaetze": [
+        "Ende November 2026 begann der Advent, und viele Familien dachten schon an den Weihnachtsbaum. Es gab eine gute und eine schlechte Nachricht. Die gute: Es gab genug Bäume für alle. Die schlechte: Sie kosteten etwas mehr als im Jahr davor.",
+        "Am *beliebtesten* ist die Nordmanntanne. Fast 80 Prozent der verkauften Bäume sind Nordmanntannen. Ihre Nadeln sind weich. Ein Meter kostete 25 bis 33 Euro. Für einen Baum mit zwei Metern bezahlte man also ungefähr 50 bis 66 Euro. Die Blaufichte und die Rotfichte waren *günstiger*.",
+        "Warum *stiegen* die Preise? Die Arbeiter bekamen mehr *Lohn*, und auch der Transport wurde teurer. Außerdem macht ein Weihnachtsbaum viel Arbeit. Er wächst neun bis zehn Jahre, bis er zwei Meter groß ist.",
+        "Wer sparen will, sollte die Preise *vergleichen*. Zu Hause ist es wichtig, dass der Baum kühl steht und nicht neben der Heizung."
+      ],
+      "woerter": [
+        {
+          "de": "beliebt",
+          "en": "popular",
+          "tr": "sevilen, popüler",
+          "sq": "i pëlqyer, popullor",
+          "uk": "популярний, улюблений",
+          "ar": "محبوب، مفضّل",
+          "fa": "محبوب"
+        },
+        {
+          "de": "günstig",
+          "en": "inexpensive, good value",
+          "tr": "uygun fiyatlı",
+          "sq": "i volitshëm, me çmim të mirë",
+          "uk": "недорогий, вигідний",
+          "ar": "مناسب السعر",
+          "fa": "مناسب، ارزان"
+        },
+        {
+          "de": "steigen",
+          "en": "to rise, to go up",
+          "tr": "artmak, yükselmek",
+          "sq": "rritet, ngrihet",
+          "uk": "зростати",
+          "ar": "يرتفع",
+          "fa": "بالا رفتن، افزایش یافتن"
+        },
+        {
+          "de": "der Lohn",
+          "en": "wage, pay",
+          "tr": "ücret",
+          "sq": "paga",
+          "uk": "заробітна плата",
+          "ar": "الأجر",
+          "fa": "دستمزد"
+        },
+        {
+          "de": "vergleichen",
+          "en": "to compare",
+          "tr": "karşılaştırmak",
+          "sq": "krahasoj",
+          "uk": "порівнювати",
+          "ar": "يقارن",
+          "fa": "مقایسه کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was war die gute Nachricht?",
+          "o": [
+            "Die Bäume waren billiger als im Jahr davor.",
+            "Es gab genug Bäume für alle.",
+            "Die Bäume waren größer."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welche Eigenschaft der Nordmanntanne nennt der Text?",
+          "o": [
+            "Sie hat weiche Nadeln.",
+            "Sie ist der billigste Baum.",
+            "Sie wächst sehr schnell."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum stiegen die Preise?",
+          "o": [
+            "Weil es zu wenige Bäume gab",
+            "Weil die Bäume aus dem Ausland kamen",
+            "Weil Lohn und Transport teurer wurden"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Erster Advent: Was kostet der Baum?",
+      "absaetze": [
+        "Am ersten Advent brennt in vielen Wohnungen die erste Kerze am *Adventskranz*, und viele Familien denken schon an den Weihnachtsbaum. Im Jahr 2026 gab es genug Bäume, aber sie kosteten etwas mehr als im Jahr zuvor.",
+        "Nach Angaben des Verbands der *Erzeuger* kostete eine Nordmanntanne 25 bis 33 Euro pro Meter. Ein zwei Meter großer Baum kostete also 50 bis 66 Euro. Günstiger waren die Blaufichte mit 17 bis 22 Euro und die Rotfichte mit 14 bis 19 Euro pro Meter. Trotzdem blieb die Nordmanntanne der Liebling der Deutschen, denn ihr *Marktanteil* lag bei knapp 80 Prozent.",
+        "Als Gründe für die höheren Preise nannte der Verband gestiegene Lohnkosten und den teureren Transport. Ein Weihnachtsbaum bedeutet viel Handarbeit, weil es neun bis zehn Jahre dauert, bis eine Nordmanntanne zwei Meter hoch ist. Außerdem gibt es seit Jahren weniger Betriebe. In Süddeutschland hat der trockene Sommer 2026 junge Bäume *geschädigt*, was man erst in acht bis neun Jahren merken wird.",
+        "Ein Verband aus Baden-Württemberg beruhigte aber: Der echte Baum bleibe *erschwinglich*. Wer sparen möchte, sollte Preise vergleichen und prüfen, ob pro Meter oder pro Baum gerechnet wird. Zu Hause sollte man den Baum kühl lagern und nicht neben die Heizung stellen."
+      ],
+      "woerter": [
+        {
+          "de": "der Adventskranz",
+          "en": "Advent wreath",
+          "tr": "Advent çelengi",
+          "sq": "kurora e Adventit",
+          "uk": "адвентський вінок",
+          "ar": "إكليل زمن المجيء",
+          "fa": "حلقهٔ گل ادونت"
+        },
+        {
+          "de": "der Erzeuger",
+          "en": "producer, grower",
+          "tr": "üretici",
+          "sq": "prodhuesi",
+          "uk": "виробник",
+          "ar": "المنتِج",
+          "fa": "تولیدکننده"
+        },
+        {
+          "de": "der Marktanteil",
+          "en": "market share",
+          "tr": "pazar payı",
+          "sq": "pjesa e tregut",
+          "uk": "частка ринку",
+          "ar": "الحصة السوقية",
+          "fa": "سهم بازار"
+        },
+        {
+          "de": "schädigen",
+          "en": "to damage, to harm",
+          "tr": "zarar vermek",
+          "sq": "dëmtoj",
+          "uk": "пошкоджувати, завдавати шкоди",
+          "ar": "يُلحق الضرر بـ",
+          "fa": "آسیب زدن"
+        },
+        {
+          "de": "erschwinglich",
+          "en": "affordable",
+          "tr": "karşılanabilir, alınabilir fiyatlı",
+          "sq": "i përballueshëm",
+          "uk": "доступний за ціною",
+          "ar": "في المتناول، ميسور التكلفة",
+          "fa": "مقرون‌به‌صرفه، قابل خرید"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welcher Baum war am teuersten?",
+          "o": [
+            "Die Rotfichte",
+            "Die Blaufichte",
+            "Die Nordmanntanne"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wann wird man die Folgen des trockenen Sommers 2026 merken?",
+          "o": [
+            "Erst in acht bis neun Jahren",
+            "Schon im Dezember 2026",
+            "Nie"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was sollte man prüfen, wenn man sparen möchte?",
+          "o": [
+            "Ob der Baum aus Süddeutschland kommt",
+            "Ob pro Meter oder pro Baum gerechnet wird",
+            "Ob der Baum neben der Heizung stand"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Zehn Jahre Arbeit für ein paar Wochen Glanz",
+      "absaetze": [
+        "Wenn am ersten Advent die erste Kerze angezündet wird, rückt in vielen Haushalten auch die Frage nach dem Weihnachtsbaum näher. Im Jahr 2026 fiel die Antwort *zwiespältig* aus: An Bäumen herrschte kein Mangel, doch mussten die Käufer etwas tiefer in die Tasche greifen als im Vorjahr.",
+        "Vom Bundesverband der Weihnachtsbaumerzeuger wurden für die Nordmanntanne 25 bis 33 Euro pro laufendem Meter genannt, sodass ein zwei Meter hoher Baum mit 50 bis 66 Euro zu Buche schlug. Deutlich preiswerter waren Blaufichte (17 bis 22 Euro) und Rotfichte (14 bis 19 Euro). An der *Vorliebe* der Deutschen änderte das wenig: Mit einem Marktanteil von knapp 80 Prozent blieb die Nordmanntanne mit ihren weichen Nadeln unangefochten an der Spitze.",
+        "Begründet wurde der Preisanstieg in erster Linie mit höheren Lohnkosten und teurerer Logistik. Tatsächlich ist der *Anbau* arbeitsintensiv: Neun bis zehn Jahre vergehen, bis eine Nordmanntanne zwei Meter erreicht, und in dieser Zeit ist viel Handarbeit nötig. Hinzu kommt, dass die Zahl der Betriebe seit Jahren *rückläufig* ist. In Süddeutschland wurden durch den trockenen Sommer 2026 zudem Jungpflanzen geschädigt – ein Verlust, der sich erst in acht bis neun Jahren im Angebot bemerkbar machen wird.",
+        "Der Christbaumverband Baden-Württemberg gab dennoch *Entwarnung*: Der echte Baum bleibe erschwinglich. Empfohlen wird, Preise zu vergleichen und darauf zu achten, ob pro Meter oder pro Stück abgerechnet wird. Damit der Baum bis zum Fest frisch bleibt, sollte er kühl gelagert und später nicht direkt neben der Heizung aufgestellt werden."
+      ],
+      "woerter": [
+        {
+          "de": "zwiespältig",
+          "en": "mixed, ambivalent",
+          "tr": "ikircikli, çelişkili",
+          "sq": "i dyzuar, kontradiktor",
+          "uk": "неоднозначний, суперечливий",
+          "ar": "متباين، متضارب",
+          "fa": "دوگانه، دوپهلو"
+        },
+        {
+          "de": "die Vorliebe",
+          "en": "preference, fondness",
+          "tr": "tercih, özel sevgi",
+          "sq": "parapëlqimi",
+          "uk": "уподобання",
+          "ar": "التفضيل، الميل",
+          "fa": "علاقهٔ خاص، ترجیح"
+        },
+        {
+          "de": "der Anbau",
+          "en": "cultivation, growing",
+          "tr": "yetiştirme, ekim",
+          "sq": "kultivimi",
+          "uk": "вирощування",
+          "ar": "الزراعة",
+          "fa": "کشت، پرورش"
+        },
+        {
+          "de": "rückläufig",
+          "en": "declining, falling",
+          "tr": "azalan, gerileyen",
+          "sq": "në rënie",
+          "uk": "що знижується, спадний",
+          "ar": "متراجع، في انخفاض",
+          "fa": "رو به کاهش"
+        },
+        {
+          "de": "die Entwarnung",
+          "en": "all-clear",
+          "tr": "tehlikenin geçtiği bildirimi, rahatlatıcı açıklama",
+          "sq": "njoftimi se rreziku kaloi, qetësimi",
+          "uk": "відбій тривоги, заспокійливий сигнал",
+          "ar": "إعلان زوال الخطر، طمأنة",
+          "fa": "اعلام رفع نگرانی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum fiel die Antwort 2026 zwiespältig aus?",
+          "o": [
+            "Es gab zu wenige Bäume, aber sie waren billig.",
+            "Es gab genug Bäume, aber sie waren etwas teurer.",
+            "Es gab keine Nordmanntannen mehr."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Womit wurde der Preisanstieg vor allem begründet?",
+          "o": [
+            "Mit dem trockenen Sommer 2026",
+            "Mit der geringen Nachfrage",
+            "Mit höheren Lohnkosten und teurerer Logistik"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wann wirken sich die geschädigten Jungpflanzen auf das Angebot aus?",
+          "o": [
+            "Erst in acht bis neun Jahren",
+            "Sofort",
+            "Im folgenden Winter"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Der Preis der Tanne",
+      "absaetze": [
+        "Alle Jahre wieder gehört die Meldung über den Preis des Weihnachtsbaums so verlässlich zur Adventszeit wie der Kranz mit seinen vier Kerzen. Im Jahr 2026 lautete sie, es gebe genügend Bäume, allerdings zu leicht gestiegenen Preisen. Was wie eine Randnotiz klingt, gewährt bei näherem Hinsehen Einblick in ein Gewerbe, das wie kaum ein anderes in langen Zeiträumen denken muss.",
+        "Der Bundesverband der Weihnachtsbaumerzeuger bezifferte den Preis der Nordmanntanne auf 25 bis 33 Euro je laufendem Meter; ein stattliches Exemplar von zwei Metern kam somit auf 50 bis 66 Euro. Dass Blaufichte und Rotfichte mit 17 bis 22 beziehungsweise 14 bis 19 Euro je Meter günstiger zu haben waren, tat der Dominanz der Nordmanntanne keinen Abbruch – knapp 80 Prozent des Marktes *entfielen* auf sie. Die große Mehrheit der Käufer war also bereit, den Aufpreis für die aus dem Kaukasus stammende Art mit ihren weichen, kaum stechenden Nadeln *hinzunehmen*.",
+        "Zur Begründung konnten die Erzeuger gestiegene Löhne und Transportkosten *ins Feld führen*. Eine Nordmanntanne benötigt neun bis zehn Jahre, bis sie zwei Meter hoch ist, und verlangt in dieser Zeit viel Handarbeit. Hinzu kommt eine weitere Entwicklung: Die Zahl der Betriebe schrumpft seit Jahren, und der trockene Sommer 2026 setzte in Süddeutschland gerade den Jungpflanzen zu. Wie sich das auswirkt, wird sich erst in acht bis neun Jahren zeigen, wenn jene Bäume eigentlich *erntereif* gewesen wären. Über das Angebot von morgen wird also heute entschieden, ohne dass der Käufer etwas davon bemerken würde.",
+        "Vorerst aber beschwichtigte der Christbaumverband Baden-Württemberg, der echte Baum bleibe erschwinglich. Wer dennoch sparen wolle, tue gut daran, Preise zu vergleichen und zu klären, ob nach Metern oder pauschal pro Baum abgerechnet werde. Und wer möchte, dass die Tanne bis zum Fest nicht *nadelt*, sollte sie kühl lagern und ihr den Platz neben der Heizung ersparen."
+      ],
+      "woerter": [
+        {
+          "de": "entfallen (auf)",
+          "en": "to be accounted for by, to go to",
+          "tr": "(payına) düşmek",
+          "sq": "i takon, bie mbi",
+          "uk": "припадати на",
+          "ar": "يكون من نصيب",
+          "fa": "سهمِ … شدن، تعلق گرفتن به"
+        },
+        {
+          "de": "hinnehmen",
+          "en": "to accept, to put up with",
+          "tr": "kabullenmek, katlanmak",
+          "sq": "pranoj, duroj",
+          "uk": "миритися з, приймати",
+          "ar": "يتقبّل، يرضى بـ",
+          "fa": "پذیرفتن، تن دادن به"
+        },
+        {
+          "de": "ins Feld führen",
+          "en": "to put forward (as an argument)",
+          "tr": "gerekçe olarak öne sürmek",
+          "sq": "parashtroj si argument",
+          "uk": "наводити як аргумент",
+          "ar": "يسوق كحجّة",
+          "fa": "به‌عنوان دلیل مطرح کردن"
+        },
+        {
+          "de": "erntereif",
+          "en": "ready for harvest",
+          "tr": "hasada hazır",
+          "sq": "gati për t'u vjelë",
+          "uk": "готовий до збирання, стиглий",
+          "ar": "جاهز للحصاد",
+          "fa": "آمادهٔ برداشت"
+        },
+        {
+          "de": "nadeln",
+          "en": "to shed needles",
+          "tr": "iğne yapraklarını dökmek",
+          "sq": "i bien gjilpërat",
+          "uk": "обсипатися (про хвою)",
+          "ar": "تتساقط إبره",
+          "fa": "ریختن سوزن‌برگ‌ها"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was macht das Gewerbe der Weihnachtsbaumerzeuger laut Text besonders?",
+          "o": [
+            "Es arbeitet nur im Dezember.",
+            "Es verkauft fast nur ins Ausland.",
+            "Es muss in sehr langen Zeiträumen denken."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was zeigt der Marktanteil der Nordmanntanne?",
+          "o": [
+            "Dass die meisten Käufer den Aufpreis hinnehmen",
+            "Dass Fichten teurer sind als Tannen",
+            "Dass nur 20 Prozent der Haushalte einen Baum kaufen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche weitere Entwicklung nennt der Text neben den höheren Preisen?",
+          "o": [
+            "Die Konkurrenz durch künstliche Bäume",
+            "Weniger Betriebe und geschädigte Jungpflanzen",
+            "Die kurze Adventszeit"
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

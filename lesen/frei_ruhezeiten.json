@@ -1,0 +1,432 @@
+{
+  "id": "ruhezeiten",
+  "kurz": "Ruhezeiten",
+  "untertitel": "Arben bohrt am Sonntag und lernt die Hausordnung kennen",
+  "bereich": "Wohnen",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Arben bohrt am Sonntag",
+      "absaetze": [
+        "Arben wohnt neu in Mannheim. Seine Wohnung ist im zweiten Stock. Heute ist Sonntag. Arben hat ein neues *Regal*. Er möchte es an die Wand hängen. Dafür muss er *bohren*.",
+        "Arben bohrt ein Loch. Das ist sehr *laut*. Da klingelt es. Vor der Tür steht Frau Brandt. Sie ist seine *Nachbarin*. Sie ist freundlich. Sie sagt: Heute ist Sonntag. Am Sonntag ist Ruhe im Haus. Bohren ist heute nicht *erlaubt*.",
+        "Im Flur hängt ein Zettel. Das ist die Hausordnung. Dort steht: Von 22 Uhr bis 6 Uhr ist Nachtruhe. Arben sagt: Entschuldigung! Er legt die Bohrmaschine weg. Am Montag bohrt er um 17 Uhr. Dann hängt das Regal an der Wand."
+      ],
+      "woerter": [
+        {
+          "de": "das Regal",
+          "en": "shelf",
+          "tr": "raf",
+          "sq": "rafti",
+          "uk": "полиця",
+          "ar": "الرفّ",
+          "fa": "قفسه"
+        },
+        {
+          "de": "bohren",
+          "en": "to drill",
+          "tr": "matkapla delmek",
+          "sq": "shpoj me trapan",
+          "uk": "свердлити",
+          "ar": "يثقب بالمثقاب",
+          "fa": "با دریل سوراخ کردن"
+        },
+        {
+          "de": "laut",
+          "en": "loud",
+          "tr": "gürültülü",
+          "sq": "i zhurmshëm",
+          "uk": "гучний",
+          "ar": "عالي الصوت",
+          "fa": "پرسروصدا"
+        },
+        {
+          "de": "die Nachbarin",
+          "en": "(female) neighbour",
+          "tr": "kadın komşu",
+          "sq": "fqinja",
+          "uk": "сусідка",
+          "ar": "الجارة",
+          "fa": "خانم همسایه"
+        },
+        {
+          "de": "erlaubt",
+          "en": "allowed",
+          "tr": "serbest, izinli",
+          "sq": "i lejuar",
+          "uk": "дозволений",
+          "ar": "مسموح",
+          "fa": "مجاز"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was möchte Arben an die Wand hängen?",
+          "o": [
+            "Ein Regal",
+            "Ein Bild",
+            "Eine Lampe"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wer steht vor der Tür?",
+          "o": [
+            "Der Vermieter",
+            "Ein Freund",
+            "Frau Brandt"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wann bohrt Arben wieder?",
+          "o": [
+            "Am Sonntag um 22 Uhr",
+            "Am Montag um 17 Uhr",
+            "Am Montag um 6 Uhr"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Die Hausordnung im Treppenhaus",
+      "absaetze": [
+        "Arben ist im Herbst nach Mannheim gezogen. Am ersten Sonntag wollte er ein Regal an die Wand hängen. Er holte die Bohrmaschine und bohrte das erste Loch. Kurz danach klingelte es an der Tür.",
+        "Draußen stand seine Nachbarin Frau Brandt. Sie war nicht böse, aber sie erklärte ihm, dass man am Sonntag nicht bohren darf. Am Sonntag und an *Feiertagen* soll es im Haus ruhig sein. Dann zeigte sie ihm die *Hausordnung* im *Treppenhaus*. Dort stand, dass von 22 Uhr bis 6 Uhr Nachtruhe ist. In diesem Haus gibt es auch eine Mittagsruhe von 13 bis 15 Uhr.",
+        "Frau Brandt sagte, dass die Zeiten nicht in jedem Haus gleich sind. Arben *entschuldigte* sich und räumte die Bohrmaschine weg. In der Ruhezeit kann er Musik hören, wenn sie *leise* ist. Am Montag kam er um 17 Uhr von der Arbeit und bohrte die anderen Löcher."
+      ],
+      "woerter": [
+        {
+          "de": "der Feiertag",
+          "en": "public holiday",
+          "tr": "resmî tatil günü",
+          "sq": "dita e festës zyrtare",
+          "uk": "святковий день",
+          "ar": "العطلة الرسمية",
+          "fa": "تعطیل رسمی"
+        },
+        {
+          "de": "die Hausordnung",
+          "en": "house rules",
+          "tr": "apartman kuralları",
+          "sq": "rregullorja e shtëpisë",
+          "uk": "правила будинку",
+          "ar": "قواعد المبنى",
+          "fa": "مقررات ساختمان"
+        },
+        {
+          "de": "das Treppenhaus",
+          "en": "stairwell",
+          "tr": "apartman merdiveni",
+          "sq": "shkallët e pallatit",
+          "uk": "сходова клітка",
+          "ar": "بيت الدرج",
+          "fa": "راه‌پله"
+        },
+        {
+          "de": "sich entschuldigen",
+          "en": "to apologise",
+          "tr": "özür dilemek",
+          "sq": "kërkoj falje",
+          "uk": "вибачатися",
+          "ar": "يعتذر",
+          "fa": "عذرخواهی کردن"
+        },
+        {
+          "de": "leise",
+          "en": "quiet, low in volume",
+          "tr": "kısık sesli, sessiz",
+          "sq": "me zë të ulët",
+          "uk": "тихий",
+          "ar": "منخفض الصوت",
+          "fa": "کم‌صدا، آهسته"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann ist in Arbens Haus Nachtruhe?",
+          "o": [
+            "Von 20 Uhr bis 7 Uhr",
+            "Von 22 Uhr bis 6 Uhr",
+            "Von 13 Uhr bis 15 Uhr"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was sagte Frau Brandt über die Zeiten?",
+          "o": [
+            "Sie sind nicht in jedem Haus gleich.",
+            "Sie gelten nur für neue Mieter.",
+            "Sie gelten nur im Winter."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was darf Arben in der Ruhezeit tun?",
+          "o": [
+            "Die anderen Löcher bohren",
+            "Laut mit Freunden feiern",
+            "Leise Musik hören"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Was in der Ruhezeit erlaubt ist",
+      "absaetze": [
+        "Als Arben im Herbst nach Mannheim zog, dachte er an Möbel und Verträge, aber nicht an Ruhezeiten. An seinem ersten Sonntag begann er, Löcher für ein Regal zu bohren. Bald klingelte seine Nachbarin Frau Brandt, die unter ihm wohnt.",
+        "Sie erklärte ihm freundlich, dass laute Arbeiten an Sonn- und Feiertagen nicht erlaubt sind. Außerdem zeigte sie ihm die Hausordnung, die zu seinem *Mietvertrag* gehörte. Darin stand, dass von 22 bis 6 Uhr Nachtruhe gilt. Zusätzlich legte dieses Haus eine Mittagsruhe von 13 bis 15 Uhr fest, die es nicht überall gibt.",
+        "Arben fragte, ob er in diesen Zeiten gar nichts tun dürfe. Frau Brandt antwortete, dass normales Leben natürlich möglich bleibt. Musik und Fernseher sollen dann aber nur so laut sein, dass man sie außerhalb der Wohnung kaum hört. Das nennt man *Zimmerlautstärke*. Die Waschmaschine sollte er nachts lieber nicht laufen lassen, weil das *Schleudern* im ganzen Haus zu hören ist.",
+        "Arben bedankte sich für den Hinweis und verschob die Arbeit auf Montag. Danach hängte er einen Zettel in den Flur, auf dem er sich für den *Lärm* am Sonntag entschuldigte. Für seine Einweihungsparty nahm er sich vor, den Nachbarn *rechtzeitig* Bescheid zu sagen."
+      ],
+      "woerter": [
+        {
+          "de": "der Mietvertrag",
+          "en": "rental contract",
+          "tr": "kira sözleşmesi",
+          "sq": "kontrata e qirasë",
+          "uk": "договір оренди",
+          "ar": "عقد الإيجار",
+          "fa": "اجاره‌نامه"
+        },
+        {
+          "de": "die Zimmerlautstärke",
+          "en": "room volume (hardly audible outside the flat)",
+          "tr": "oda ses seviyesi (daire dışından pek duyulmayan)",
+          "sq": "volumi i dhomës (që mezi dëgjohet jashtë banesës)",
+          "uk": "кімнатна гучність (майже не чутно поза квартирою)",
+          "ar": "مستوى صوت الغرفة (لا يكاد يُسمع خارج الشقة)",
+          "fa": "صدای در حد اتاق (که بیرون از آپارتمان تقریباً شنیده نشود)"
+        },
+        {
+          "de": "das Schleudern",
+          "en": "spin cycle",
+          "tr": "çamaşır makinesinin sıkma devri",
+          "sq": "centrifugimi i lavatriçes",
+          "uk": "віджим у пральній машині",
+          "ar": "دورة العصر في الغسالة",
+          "fa": "دور تند خشک‌کن ماشین لباسشویی"
+        },
+        {
+          "de": "der Lärm",
+          "en": "noise",
+          "tr": "gürültü",
+          "sq": "zhurma",
+          "uk": "шум",
+          "ar": "الضجيج",
+          "fa": "سروصدا"
+        },
+        {
+          "de": "rechtzeitig",
+          "en": "in good time",
+          "tr": "zamanında",
+          "sq": "me kohë",
+          "uk": "вчасно",
+          "ar": "في الوقت المناسب",
+          "fa": "به‌موقع"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo wohnt Frau Brandt?",
+          "o": [
+            "Im Haus gegenüber",
+            "Über Arben",
+            "Unter Arben"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was bedeutet Zimmerlautstärke im Text?",
+          "o": [
+            "Man hört Musik und Fernseher außerhalb der Wohnung kaum.",
+            "Man darf nur in einem Zimmer Musik hören.",
+            "Man muss alle Geräte ausschalten."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was nahm sich Arben für seine Einweihungsparty vor?",
+          "o": [
+            "Sie am Sonntagmittag zu feiern",
+            "Den Nachbarn rechtzeitig Bescheid zu sagen",
+            "Sie in einer anderen Wohnung zu feiern"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Was für das ganze Haus gilt",
+      "absaetze": [
+        "An seinem ersten Sonntag in Mannheim wollte Arben endlich das Regal anbringen, das seit dem Umzug im Flur lehnte. Kaum hatte er das zweite Loch gebohrt, klingelte es. Vor der Tür stand Frau Brandt aus der Wohnung unter ihm, die ihn höflich, aber bestimmt darauf *aufmerksam* machte, dass an Sonn- und Feiertagen keine lärmenden Arbeiten ausgeführt werden dürfen.",
+        "Im Treppenhaus zeigte sie ihm die Hausordnung, die als Bestandteil des Mietvertrags für alle Bewohner verbindlich ist. In Mannheim gelte Nachtruhe von 22 bis 6 Uhr; andernorts seien die örtlichen Vorschriften zu prüfen. Die Mittagsruhe zwischen 13 und 15 Uhr hingegen sei eine Regelung dieses Hauses; andernorts gebe es sie gar nicht oder zu anderen Zeiten. Wer neu einziehe, solle deshalb die eigene Hausordnung lesen, statt sich auf Erfahrungen aus früheren Wohnungen zu verlassen.",
+        "Auf Arbens Nachfrage, was in den Ruhezeiten überhaupt gestattet sei, nannte sie den Begriff der Zimmerlautstärke: Geräusche sollten in den Nachbarwohnungen nicht oder kaum *wahrnehmbar* sein. Alltägliches wie Duschen, Kochen oder leise Musik bleibe selbstverständlich möglich, während störendes Bohren, Hämmern und lautes nächtliches Schleudern zu *unterlassen* seien. Auch eine angekündigte Feier *entbinde* niemanden von der Nachtruhe, werde von den Nachbarn aber meist eher hingenommen.",
+        "Arben nahm die Hinweise ohne Widerspruch an. Die restlichen Löcher wurden am Montag nach Feierabend gebohrt, und am Abend brachte er Frau Brandt als kleine *Wiedergutmachung* ein Stück Kuchen vorbei. Seine Einweihungsfeier kündigte er zwei Wochen später mit einem Aushang im Treppenhaus an."
+      ],
+      "woerter": [
+        {
+          "de": "jemanden aufmerksam machen (auf)",
+          "en": "to point something out to someone",
+          "tr": "birinin dikkatini bir şeye çekmek",
+          "sq": "i tërheq vëmendjen dikujt për diçka",
+          "uk": "звертати чиюсь увагу на",
+          "ar": "يلفت انتباه شخص إلى",
+          "fa": "توجه کسی را به چیزی جلب کردن"
+        },
+        {
+          "de": "wahrnehmbar",
+          "en": "perceptible, audible",
+          "tr": "duyulabilir, algılanabilir",
+          "sq": "i perceptueshëm, që dëgjohet",
+          "uk": "чутний, відчутний",
+          "ar": "مسموع، محسوس",
+          "fa": "قابل‌شنیدن، محسوس"
+        },
+        {
+          "de": "unterlassen",
+          "en": "to refrain from",
+          "tr": "yapmaktan kaçınmak",
+          "sq": "nuk bëj, heq dorë nga",
+          "uk": "утримуватися від",
+          "ar": "يمتنع عن",
+          "fa": "خودداری کردن از"
+        },
+        {
+          "de": "entbinden (von)",
+          "en": "to release from (an obligation)",
+          "tr": "yükümlülükten muaf tutmak",
+          "sq": "çliroj nga (një detyrim)",
+          "uk": "звільняти від (обов'язку)",
+          "ar": "يُعفي من",
+          "fa": "معاف کردن از"
+        },
+        {
+          "de": "die Wiedergutmachung",
+          "en": "making amends",
+          "tr": "telafi, gönül alma",
+          "sq": "ndreqja e gabimit, zhdëmtimi",
+          "uk": "спосіб загладити провину",
+          "ar": "ترضية، تعويض",
+          "fa": "جبران، دلجویی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was sagte Frau Brandt über die Mittagsruhe?",
+          "o": [
+            "Sie gilt in ganz Deutschland zur selben Zeit.",
+            "Sie ist eine Regelung dieses Hauses.",
+            "Sie gilt nur an Sonntagen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was bleibt in den Ruhezeiten möglich?",
+          "o": [
+            "Hämmern am frühen Abend",
+            "Das nächtliche Schleudern der Waschmaschine",
+            "Duschen, Kochen und leise Musik"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was brachte Arben Frau Brandt am Montagabend?",
+          "o": [
+            "Ein Stück Kuchen",
+            "Eine Kopie der Hausordnung",
+            "Seine Bohrmaschine"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Freundlich im Ton, klar in der Sache",
+      "absaetze": [
+        "Hätte Arben geahnt, welche Bedeutung der Sonntagsruhe in deutschen Mietshäusern *beigemessen* wird, er hätte die Bohrmaschine an jenem ersten Sonntag in Mannheim im Koffer gelassen. So aber hatte er kaum das zweite Loch für sein Regal gesetzt, als es klingelte und Frau Brandt aus dem ersten Stock vor ihm stand: freundlich im Ton, in der Sache jedoch unmissverständlich.",
+        "An Sonn- und Feiertagen, sagte sie, seien lärmende Arbeiten grundsätzlich untersagt, und zwar ganztägig. Hinzu komme die Nachtruhe, die in Mannheim von 22 bis 6 Uhr dauere. Was darüber hinausgehe, etwa die Mittagsruhe von 13 bis 15 Uhr, sei Sache der jeweiligen Hausordnung und könne von Haus zu Haus anders ausfallen oder ganz fehlen. Da die Hausordnung Teil des Mietvertrags sei, habe er sich mit seiner Unterschrift bereits zu ihrer Einhaltung verpflichtet, ob er sie nun gelesen habe oder nicht.",
+        "Arben, sichtlich *zerknirscht*, erkundigte sich, ob er dann abends nicht einmal Musik hören dürfe. Davon könne keine Rede sein, erwiderte Frau Brandt. Maßstab sei die Zimmerlautstärke: Was in der Nachbarwohnung nicht oder nur schwach zu hören sei, störe niemanden. Duschen, Kochen und Gespräche gehörten zum gewöhnlichen Wohnen und seien auch nachts *hinzunehmen*. Ein Irrtum sei allerdings die verbreitete Annahme, einmal im Monat dürfe man nach Belieben feiern. Wer Gäste erwarte, tue gut daran, die Nachbarn vorab zu informieren; ein *Freibrief* für Lärm nach 22 Uhr sei eine solche Ankündigung indes nicht.",
+        "Arben räumte das Werkzeug weg und setzte die Arbeit am Montag nach Feierabend fort. Einige Wochen darauf hing im Treppenhaus ein Aushang, auf dem er zur Einweihung einlud und um *Nachsicht* bat, sollte es etwas lebhafter werden. Als Erste sagte Frau Brandt zu. Kurz vor zehn drehte Arben die Musik leiser, und die letzten Gäste verabschiedeten sich im Flüsterton durchs Treppenhaus."
+      ],
+      "woerter": [
+        {
+          "de": "beimessen",
+          "en": "to attach (importance) to",
+          "tr": "(önem) atfetmek",
+          "sq": "i jap (rëndësi)",
+          "uk": "надавати (значення)",
+          "ar": "يولي (أهمية)",
+          "fa": "(اهمیت) قائل شدن"
+        },
+        {
+          "de": "zerknirscht",
+          "en": "contrite, remorseful",
+          "tr": "mahcup, pişman",
+          "sq": "i penduar, i turpëruar",
+          "uk": "присоромлений, сповнений каяття",
+          "ar": "نادم",
+          "fa": "شرمنده، پشیمان"
+        },
+        {
+          "de": "hinnehmen",
+          "en": "to put up with, to accept",
+          "tr": "katlanmak, kabullenmek",
+          "sq": "duroj, pranoj",
+          "uk": "миритися з, терпіти",
+          "ar": "يتقبّل، يتحمّل",
+          "fa": "تحمل کردن، پذیرفتن"
+        },
+        {
+          "de": "der Freibrief",
+          "en": "carte blanche",
+          "tr": "açık çek, sınırsız izin",
+          "sq": "leje e pakufizuar, dorë e lirë",
+          "uk": "карт-бланш, повна свобода дій",
+          "ar": "تفويض مطلق",
+          "fa": "مجوز بی‌قیدوشرط"
+        },
+        {
+          "de": "die Nachsicht",
+          "en": "forbearance, leniency",
+          "tr": "hoşgörü, anlayış",
+          "sq": "mirëkuptimi, tolerimi",
+          "uk": "поблажливість",
+          "ar": "التسامح، التفهّم",
+          "fa": "گذشت، چشم‌پوشی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wozu hatte sich Arben mit seiner Unterschrift verpflichtet?",
+          "o": [
+            "Zur Einhaltung der Hausordnung",
+            "Zur Reparatur der Wand",
+            "Zu einer Feier für die Nachbarn"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche Annahme nannte Frau Brandt einen Irrtum?",
+          "o": [
+            "Dass Duschen nachts hinzunehmen sei",
+            "Dass die Mittagsruhe von Haus zu Haus anders ausfalle",
+            "Dass man einmal im Monat nach Belieben feiern dürfe"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was tat Arben bei seiner Einweihung kurz vor zehn?",
+          "o": [
+            "Er bat die Gäste in den Hof.",
+            "Er drehte die Musik leiser.",
+            "Er hängte einen Aushang ins Treppenhaus."
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

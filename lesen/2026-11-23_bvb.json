@@ -1,0 +1,431 @@
+{
+  "id": "bvb",
+  "kurz": "BVB",
+  "untertitel": "Tabellenführer, aber mit Minus in der Kasse",
+  "datum": "2026-11-23",
+  "bereich": "Freizeit und Sport",
+  "texte": {
+    "A1": {
+      "titel": "Ein Fußballklub und sein Geld",
+      "absaetze": [
+        "Borussia Dortmund ist ein großer Fußballklub in Deutschland. Die Leute sagen auch BVB. Im November 2026 spielt die *Mannschaft* sehr gut. Sie steht auf Platz eins in der Bundesliga.",
+        "Aber ein Klub braucht auch Geld. Der BVB bekommt viel Geld: rund 460 Millionen Euro im Geschäftsjahr 2025/26. Das Geld kommt von den Tickets, vom Fernsehen und von der *Werbung*. Aber der Klub *gibt* mehr Geld aus. Das Ergebnis ist ein Verlust. Am Ende *fehlen* mehr als 21 Millionen Euro.",
+        "Warum ist das so? Der BVB spielt auch in der Champions League. Dort spielen die besten Klubs aus Europa. Wer dort *gewinnt*, bekommt viel Geld. Die Bilanz zeigt dort aber schwache Leistungen. Deshalb fehlen Einnahmen."
+      ],
+      "woerter": [
+        {
+          "de": "die Mannschaft",
+          "en": "team",
+          "tr": "takım",
+          "sq": "skuadra",
+          "uk": "команда",
+          "ar": "الفريق",
+          "fa": "تیم"
+        },
+        {
+          "de": "die Werbung",
+          "en": "advertising",
+          "tr": "reklam",
+          "sq": "reklama",
+          "uk": "реклама",
+          "ar": "الإعلان",
+          "fa": "تبلیغات"
+        },
+        {
+          "de": "ausgeben (gibt … aus)",
+          "en": "to spend",
+          "tr": "harcamak",
+          "sq": "shpenzoj",
+          "uk": "витрачати",
+          "ar": "يُنفق",
+          "fa": "خرج کردن"
+        },
+        {
+          "de": "fehlen",
+          "en": "to be missing",
+          "tr": "eksik olmak",
+          "sq": "mungon",
+          "uk": "бракувати",
+          "ar": "ينقص",
+          "fa": "کم بودن"
+        },
+        {
+          "de": "gewinnen",
+          "en": "to win",
+          "tr": "kazanmak",
+          "sq": "fitoj",
+          "uk": "вигравати",
+          "ar": "يفوز",
+          "fa": "بردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Auf welchem Platz steht der BVB in der Bundesliga?",
+          "o": [
+            "Auf Platz eins",
+            "Auf Platz zehn",
+            "Auf dem letzten Platz"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie viel Geld fehlt am Ende?",
+          "o": [
+            "460 Millionen Euro",
+            "Nichts",
+            "Mehr als 21 Millionen Euro"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum fehlen dem BVB Einnahmen aus der Champions League?",
+          "o": [
+            "Weil die Tickets billig sind",
+            "Wegen schwacher Leistungen",
+            "Weil er dort nicht spielen darf"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Gute Spiele, schlechte Zahlen",
+      "absaetze": [
+        "Im November 2026 stand Borussia Dortmund an der *Spitze* der Bundesliga. Die Fans freuten sich. Aber am 23. November ging es nicht um Tore, sondern um Geld. Der Klub zeigte seinen *Aktionären* die Zahlen für das letzte Jahr. Der BVB ist nämlich der einzige Klub in der Bundesliga, der Aktien an der Börse hat. Jeder kann also ein kleines Stück vom Klub kaufen.",
+        "Die Zahlen waren nicht gut. Der Klub hatte *Einnahmen* von 460,5 Millionen Euro. Trotzdem machte er ein Minus von mehr als 21 Millionen Euro, weil er mehr Geld ausgab, als er bekam. Der wichtigste *Grund* war die Champions League. Dort bekommt ein Klub viel Geld, wenn er gewinnt. Der BVB spielte dort aber schwach.",
+        "Es gab noch ein Thema. Viele Fans waren mit einem Sponsor nicht zufrieden und *kritisierten* den Vertrag. Jetzt ist klar, dass dieser Vertrag 2027 endet. Dann muss der Klub einen neuen Sponsor finden."
+      ],
+      "woerter": [
+        {
+          "de": "die Spitze",
+          "en": "top (of the table)",
+          "tr": "zirve, (puan tablosunun) başı",
+          "sq": "kreu (i tabelës)",
+          "uk": "вершина, перше місце",
+          "ar": "الصدارة، القمة",
+          "fa": "صدر (جدول)"
+        },
+        {
+          "de": "der Aktionär",
+          "en": "shareholder",
+          "tr": "hissedar",
+          "sq": "aksioneri",
+          "uk": "акціонер",
+          "ar": "المساهم",
+          "fa": "سهام‌دار"
+        },
+        {
+          "de": "die Einnahmen",
+          "en": "income, revenue",
+          "tr": "gelirler",
+          "sq": "të ardhurat",
+          "uk": "доходи",
+          "ar": "الإيرادات",
+          "fa": "درآمدها"
+        },
+        {
+          "de": "der Grund",
+          "en": "reason",
+          "tr": "neden, sebep",
+          "sq": "arsyeja",
+          "uk": "причина",
+          "ar": "السبب",
+          "fa": "دلیل"
+        },
+        {
+          "de": "kritisieren",
+          "en": "to criticise",
+          "tr": "eleştirmek",
+          "sq": "kritikoj",
+          "uk": "критикувати",
+          "ar": "ينتقد",
+          "fa": "انتقاد کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist am BVB besonders?",
+          "o": [
+            "Er spielt nie in der Champions League.",
+            "Er ist der einzige Klub der Bundesliga mit Aktien an der Börse.",
+            "Er hat keine Sponsoren."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum machte der Klub ein Minus?",
+          "o": [
+            "Weil er mehr Geld ausgab, als er bekam",
+            "Weil keine Fans ins Stadion kamen",
+            "Weil er in der Bundesliga schlecht spielte"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was passiert 2027?",
+          "o": [
+            "Der BVB verkauft alle Aktien.",
+            "Die Champions League beginnt.",
+            "Der Vertrag mit einem Sponsor endet."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Tabellenführer mit Minus",
+      "absaetze": [
+        "Sportlich lief es für Borussia Dortmund im November 2026 gut: Der Klub stand an der Spitze der Bundesliga. Am 23. November ging es in den Dortmunder Westfalenhallen jedoch nicht um Tore, sondern um Zahlen. Dort fand die *Hauptversammlung* statt, also das jährliche Treffen der Aktionäre. Der BVB ist der einzige Bundesligaklub, dessen Aktie an der Börse *gehandelt* wird.",
+        "Die Geschäftsführung legte die Zahlen für das Geschäftsjahr 2025/26 vor. Der *Umsatz* lag bei 460,5 Millionen Euro, eine große Summe. Trotzdem stand am Ende ein Verlust von mehr als 21 Millionen Euro. Der wichtigste Grund war die schwache Saison in der Champions League. In diesem *Wettbewerb* gibt es für Siege und für jede weitere Runde viel Geld. Wer schwach spielt, bekommt entsprechend weniger.",
+        "Ein weiteres Thema war ein Sponsor, der seit 2024 beim BVB wirbt. Schon damals gab es heftige Kritik von Vereinsmitgliedern und Fans. Inzwischen steht fest, dass der Vertrag nicht verlängert wird und 2027 *ausläuft*. Für die Aktionäre bleibt die Frage, wie der Klub das Minus ausgleichen will und wer später die Lücke beim Sponsoring füllt. Der Fall zeigt, dass bei einem Fußballverein nicht nur Zahlen entscheiden: Die Fans wollen mitreden, wer mit dem Namen ihres Klubs Werbung macht."
+      ],
+      "woerter": [
+        {
+          "de": "die Hauptversammlung",
+          "en": "annual general meeting",
+          "tr": "genel kurul",
+          "sq": "asambleja e përgjithshme",
+          "uk": "загальні збори акціонерів",
+          "ar": "الجمعية العامة",
+          "fa": "مجمع عمومی"
+        },
+        {
+          "de": "handeln",
+          "en": "to trade",
+          "tr": "alım satım yapmak, işlem görmek",
+          "sq": "tregtoj",
+          "uk": "торгувати",
+          "ar": "يتداول",
+          "fa": "معامله کردن"
+        },
+        {
+          "de": "der Umsatz",
+          "en": "turnover, revenue",
+          "tr": "ciro",
+          "sq": "xhiroja",
+          "uk": "оборот, виторг",
+          "ar": "حجم المبيعات، الإيرادات",
+          "fa": "گردش مالی، فروش"
+        },
+        {
+          "de": "der Wettbewerb",
+          "en": "competition",
+          "tr": "müsabaka, turnuva",
+          "sq": "gara, kompeticioni",
+          "uk": "змагання, турнір",
+          "ar": "المسابقة",
+          "fa": "رقابت، مسابقات"
+        },
+        {
+          "de": "auslaufen",
+          "en": "to expire, to run out",
+          "tr": "sona ermek, süresi dolmak",
+          "sq": "skadon, mbaron",
+          "uk": "закінчуватися (про договір)",
+          "ar": "ينتهي (العقد)",
+          "fa": "به پایان رسیدن، منقضی شدن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist eine Hauptversammlung?",
+          "o": [
+            "Ein Spiel in der Champions League",
+            "Ein Treffen der Fans vor dem Stadion",
+            "Das jährliche Treffen der Aktionäre"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was war der wichtigste Grund für den Verlust?",
+          "o": [
+            "Die schwache Saison in der Champions League",
+            "Der niedrige Umsatz von 21 Millionen Euro",
+            "Die Kritik der Fans"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was steht über den Vertrag mit dem Sponsor fest?",
+          "o": [
+            "Er wurde bis 2030 verlängert.",
+            "Er wird nicht verlängert und läuft 2027 aus.",
+            "Er wurde schon 2024 beendet."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Wenn der Erfolg auf dem Platz nicht reicht",
+      "absaetze": [
+        "Dass sportlicher und wirtschaftlicher Erfolg nicht immer Hand in Hand gehen, wurde im November 2026 in Dortmund deutlich. Während die Mannschaft die Tabelle der Bundesliga anführte, musste die Geschäftsführung auf der Hauptversammlung in den Westfalenhallen einen *Fehlbetrag* von mehr als 21 Millionen Euro erklären. Borussia Dortmund, im Jahr 2000 an die Börse gegangen, ist als einziger Bundesligist *börsennotiert* und legte seinen Aktionären die Zahlen für das vergangene Geschäftsjahr vor.",
+        "Dabei war der Umsatz des Geschäftsjahres 2025/26 mit 460,5 Millionen Euro durchaus beachtlich. Zum Verhängnis wurde dem Klub nach Angaben einer Nachrichtenagentur vor allem das schwache Abschneiden in der Champions League. Die Prämien dieses Wettbewerbs werden nach Leistung *ausgeschüttet*: Jeder Sieg und jedes Weiterkommen wird gesondert vergütet. Bleiben diese Erfolge aus, fehlen Einnahmen in Millionenhöhe, während die Gehälter der Spieler weiterbezahlt werden müssen.",
+        "Für Gesprächsstoff sorgte außerdem ein Thema, das gar nicht auf der Tagesordnung stand: eine seit 2024 bestehende Partnerschaft mit einem Sponsor, die von Beginn an auf massive Kritik von Vereinsmitgliedern und Fanvertretern gestoßen war. Medienberichten zufolge wurde *einvernehmlich* vereinbart, den Vertrag nicht zu verlängern; er läuft 2027 aus.",
+        "Damit stellen sich den Aktionären zwei Fragen: Wie soll das Minus ausgeglichen werden, und wer schließt künftig die Lücke im Sponsoring? Der Fall verweist zugleich auf etwas Grundsätzliches. Ein Fußballverein ist kein gewöhnliches Unternehmen. Seine Anhänger beanspruchen ein *Mitspracherecht* darüber, wer mit dem Namen ihres Klubs wirbt."
+      ],
+      "woerter": [
+        {
+          "de": "der Fehlbetrag",
+          "en": "deficit, shortfall",
+          "tr": "açık, eksik tutar",
+          "sq": "deficiti, mungesa",
+          "uk": "дефіцит, нестача",
+          "ar": "العجز",
+          "fa": "کسری"
+        },
+        {
+          "de": "börsennotiert",
+          "en": "listed on the stock exchange",
+          "tr": "borsada işlem gören",
+          "sq": "i listuar në bursë",
+          "uk": "зареєстрований на біржі",
+          "ar": "مُدرَج في البورصة",
+          "fa": "پذیرفته‌شده در بورس"
+        },
+        {
+          "de": "ausschütten",
+          "en": "to pay out, to distribute",
+          "tr": "dağıtmak, ödemek",
+          "sq": "shpërndaj, paguaj",
+          "uk": "виплачувати, розподіляти",
+          "ar": "يوزّع، يصرف",
+          "fa": "پرداخت کردن، توزیع کردن"
+        },
+        {
+          "de": "einvernehmlich",
+          "en": "by mutual agreement",
+          "tr": "karşılıklı anlaşarak",
+          "sq": "me marrëveshje të ndërsjellë",
+          "uk": "за взаємною згодою",
+          "ar": "بالتراضي",
+          "fa": "با توافق دوطرفه"
+        },
+        {
+          "de": "das Mitspracherecht",
+          "en": "right to have a say",
+          "tr": "söz hakkı",
+          "sq": "e drejta për të thënë fjalën",
+          "uk": "право голосу, право на участь у рішенні",
+          "ar": "حق المشاركة في القرار",
+          "fa": "حق اظهارنظر"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was legte der BVB seinen Aktionären vor?",
+          "o": [
+            "Eine neue Spielordnung",
+            "Die Zahlen für das vergangene Geschäftsjahr",
+            "Eine Liste aller Fans"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie werden die Prämien der Champions League verteilt?",
+          "o": [
+            "Alle Klubs bekommen gleich viel.",
+            "Nach der Zahl der Fans",
+            "Nach Leistung: Siege und Weiterkommen werden gesondert vergütet."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was geschieht mit dem kritisierten Sponsorenvertrag?",
+          "o": [
+            "Er wird nicht verlängert und läuft 2027 aus.",
+            "Er wurde sofort gekündigt.",
+            "Er wurde um fünf Jahre verlängert."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Bilanz eines Tabellenführers",
+      "absaetze": [
+        "Im November 2026 stand Borussia Dortmund nach einem 1:0 in Mönchengladbach an der Spitze der Bundesliga. Ausgerechnet in diesem Augenblick musste die Geschäftsführung den Aktionären einen Verlust *einräumen*: Für das Geschäftsjahr 2025/26 wurde bei einem Umsatz von 460,5 Millionen Euro ein Fehlbetrag von mehr als 21 Millionen Euro ausgewiesen. Die Hauptversammlung war für den 23. November um 11 Uhr in den Dortmunder Westfalenhallen angesetzt. Der BVB, im Jahr 2000 an die Börse gegangen, war der einzige Bundesligaklub, dessen Aktie dort gehandelt wurde.",
+        "Der scheinbare Widerspruch löst sich auf, sobald man die Zeiträume betrachtet: Die Tabelle zeigte die Lage im November, die Bilanz hingegen das bereits abgeschlossene Geschäftsjahr. Und in jenem hatte der Klub nach Angaben der Nachrichtenagentur dpa vor allem in der Champions League schwach abgeschnitten. Dieser Wettbewerb belohnt Erfolg unmittelbar: Für jeden Sieg und für jede weitere erreichte Runde fließt Geld, sodass eine schwache Saison rasch Millionen kostet. Wie der Verein das Minus *wettmachen* wolle, war eine der Fragen, die sich den Aktionären stellten.",
+        "Für Gesprächsstoff sorgte daneben eine seit 2024 bestehende Partnerschaft mit einem Sponsor, obwohl sie gar nicht auf der Tagesordnung stand. Dessen *Engagement* war von Vereinsmitgliedern und Fanvertretern von Beginn an scharf *missbilligt* worden. Medienberichten zufolge hätten sich beide Seiten inzwischen einvernehmlich darauf verständigt, den Vertrag nicht zu verlängern; er laufe 2027 aus.",
+        "Damit kam zur ersten Frage eine zweite: Wer würde die Lücke schließen, die der scheidende Sponsor hinterlässt? Der Vorgang verweist zugleich auf etwas Grundsätzliches. Ein börsennotierter Fußballklub ist seinen Aktionären verpflichtet, doch über ihn entscheiden nicht allein die Zahlen. Die Anhänger verlangen *Mitsprache* darüber, wer mit dem Namen ihres Vereins wirbt. Fürs Erste blieb ihnen immerhin die Freude am Blick auf die Tabelle."
+      ],
+      "woerter": [
+        {
+          "de": "einräumen",
+          "en": "to admit, to concede",
+          "tr": "kabul etmek, itiraf etmek",
+          "sq": "pranoj, pohoj",
+          "uk": "визнавати",
+          "ar": "يُقرّ بـ",
+          "fa": "اذعان کردن، پذیرفتن"
+        },
+        {
+          "de": "wettmachen",
+          "en": "to make up for, to offset",
+          "tr": "telafi etmek",
+          "sq": "kompensoj",
+          "uk": "надолужити, компенсувати",
+          "ar": "يعوّض",
+          "fa": "جبران کردن"
+        },
+        {
+          "de": "das Engagement",
+          "en": "involvement, commitment",
+          "tr": "katılım, destek",
+          "sq": "angazhimi",
+          "uk": "участь, залученість",
+          "ar": "المشاركة، الالتزام",
+          "fa": "مشارکت، تعهد"
+        },
+        {
+          "de": "missbilligen",
+          "en": "to disapprove of",
+          "tr": "onaylamamak, kınamak",
+          "sq": "nuk miratoj, qortoj",
+          "uk": "не схвалювати, засуджувати",
+          "ar": "يستنكر، لا يوافق على",
+          "fa": "ناپسند شمردن، تقبیح کردن"
+        },
+        {
+          "de": "die Mitsprache",
+          "en": "having a say",
+          "tr": "söz sahibi olma",
+          "sq": "pjesëmarrja në vendimmarrje",
+          "uk": "участь в обговоренні рішень",
+          "ar": "المشاركة في إبداء الرأي",
+          "fa": "حق اظهارنظر"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welche Zeiträume unterscheidet der Text?",
+          "o": [
+            "Den Tabellenstand im November und das abgeschlossene Geschäftsjahr",
+            "Zwei Halbzeiten eines Spiels",
+            "Die Jahre 2027 und 2030"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Worauf führte dpa den Fehlbetrag vor allem zurück?",
+          "o": [
+            "Auf ausgefallene Bundesligaspiele",
+            "Auf das schwache Abschneiden in der Champions League",
+            "Auf einen fehlenden Börsenkurs"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was war zum Sponsorenvertrag berichtet worden?",
+          "o": [
+            "Er sei sofort beendet worden.",
+            "Er werde verlängert.",
+            "Er solle 2027 auslaufen und nicht verlängert werden."
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

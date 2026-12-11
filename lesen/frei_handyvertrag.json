@@ -1,0 +1,432 @@
+{
+  "id": "handyvertrag",
+  "kurz": "Handyvertrag",
+  "untertitel": "Nuri prüft seinen Tarif vor dem Wechsel",
+  "bereich": "Gesundheit und Alltag",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Nuri bezahlt zu viel",
+      "absaetze": [
+        "Nuri lebt in Köln. Er schaut auf seine *Handyrechnung*. Er bezahlt jeden Monat viel Geld. Aber er telefoniert wenig. Zu Hause benutzt er das Internet über WLAN. Nuri möchte einen anderen *Tarif*.",
+        "Er sucht seinen alten *Vertrag*. Die erste Laufzeit ist schon vorbei. Nuri ruft beim Anbieter an und fragt nach dem Ende. Dann schickt er eine *Kündigung*. Er bekommt eine Nachricht mit dem letzten Vertragstag.",
+        "Nuri interessiert sich für Prepaid. Dabei bezahlt er vorher. Er liest das Angebot genau. Es passt zu ihm. Er bestellt eine neue SIM-Karte. Den alten Vertrag und die *Bestätigung* legt er zusammen in einen Ordner. Das Datum schreibt er in seinen Kalender."
+      ],
+      "woerter": [
+        {
+          "de": "die Handyrechnung",
+          "en": "mobile phone bill",
+          "tr": "cep telefonu faturası",
+          "sq": "fatura e telefonit",
+          "uk": "рахунок за мобільний зв'язок",
+          "ar": "فاتورة الهاتف المحمول",
+          "fa": "قبض تلفن همراه"
+        },
+        {
+          "de": "der Tarif",
+          "en": "price plan",
+          "tr": "tarife",
+          "sq": "tarifa",
+          "uk": "тариф",
+          "ar": "التعرفة",
+          "fa": "طرح تعرفه"
+        },
+        {
+          "de": "der Vertrag",
+          "en": "contract",
+          "tr": "sözleşme",
+          "sq": "kontrata",
+          "uk": "договір",
+          "ar": "العقد",
+          "fa": "قرارداد"
+        },
+        {
+          "de": "die Kündigung",
+          "en": "notice of cancellation",
+          "tr": "fesih bildirimi",
+          "sq": "njoftimi i ndërprerjes",
+          "uk": "заява про розірвання",
+          "ar": "إشعار الإلغاء",
+          "fa": "اعلام لغو قرارداد"
+        },
+        {
+          "de": "die Bestätigung",
+          "en": "confirmation",
+          "tr": "onay",
+          "sq": "konfirmimi",
+          "uk": "підтвердження",
+          "ar": "التأكيد",
+          "fa": "تأییدیه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum sucht Nuri einen anderen Tarif?",
+          "o": [
+            "Sein Handy ist kaputt.",
+            "Er zieht ins Ausland.",
+            "Er bezahlt viel und nutzt wenig."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was bekommt er nach der Kündigung?",
+          "o": [
+            "Ein neues Handy geschenkt",
+            "Eine Nachricht mit dem Vertragsende",
+            "Einen Brief vom Vermieter"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wann bezahlt man bei Prepaid?",
+          "o": [
+            "Vor der Nutzung",
+            "Erst nach einem Jahr",
+            "Immer nach einem Telefonat per Rechnung"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Ein Blick in die Unterlagen",
+      "absaetze": [
+        "Nuri aus Köln wollte seine Handykosten senken. Er telefonierte selten und nutzte zu Hause WLAN. Trotzdem war seine monatliche Rechnung hoch. Er suchte die Unterlagen und las nach, wie lange sein Vertrag noch lief. Die vereinbarte *Mindestlaufzeit* war bereits vorbei. Der Vertrag hatte sich danach automatisch verlängert.",
+        "Nuri fragte den Anbieter nach der *Frist*. In dieser Situation konnte er mit einer Frist von einem Monat kündigen. Er schickte seine Kündigung und wartete auf die Bestätigung. Darin stand der genaue letzte Vertragstag.",
+        "Dann verglich er Angebote. Bei einem Prepaid-Tarif muss man zuerst *Guthaben* bezahlen. Nuri prüfte, wie viel Internet er dafür bekam und ob sich das gewählte Paket automatisch *verlängerte*. Er wollte nicht nur auf den großen Preis in der Werbung achten. Schließlich fand er ein passendes Angebot. Die alte Bestätigung speicherte er. Den neuen Tarif wollte er rechtzeitig zum Ende des alten Vertrags *aktivieren*."
+      ],
+      "woerter": [
+        {
+          "de": "die Mindestlaufzeit",
+          "en": "minimum contract term",
+          "tr": "asgari sözleşme süresi",
+          "sq": "kohëzgjatja minimale e kontratës",
+          "uk": "мінімальний строк договору",
+          "ar": "المدة الدنيا للعقد",
+          "fa": "حداقل مدت قرارداد"
+        },
+        {
+          "de": "die Frist",
+          "en": "notice period",
+          "tr": "bildirim süresi",
+          "sq": "afati",
+          "uk": "строк",
+          "ar": "المهلة",
+          "fa": "مهلت"
+        },
+        {
+          "de": "das Guthaben",
+          "en": "prepaid credit",
+          "tr": "bakiye",
+          "sq": "krediti i parapaguar",
+          "uk": "передплачений баланс",
+          "ar": "الرصيد المسبق",
+          "fa": "اعتبار پیش‌پرداخت"
+        },
+        {
+          "de": "verlängern",
+          "en": "to renew",
+          "tr": "uzatmak",
+          "sq": "zgjat",
+          "uk": "продовжувати",
+          "ar": "يمدّد",
+          "fa": "تمدید کردن"
+        },
+        {
+          "de": "aktivieren",
+          "en": "to activate",
+          "tr": "etkinleştirmek",
+          "sq": "aktivizoj",
+          "uk": "активувати",
+          "ar": "يفعّل",
+          "fa": "فعال کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was war bereits vorbei?",
+          "o": [
+            "Nuris Urlaub",
+            "Die Mindestlaufzeit",
+            "Die Gültigkeit seines Ausweises"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welche Kündigungsfrist galt in der beschriebenen Situation?",
+          "o": [
+            "Ein Monat",
+            "Ein Jahr",
+            "Ein Tag"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was prüfte Nuri beim Prepaid-Angebot?",
+          "o": [
+            "Ob er damit Strom bezahlen konnte",
+            "Ob sein Arbeitgeber den Tarif bestellt hatte",
+            "Ob sich das Paket automatisch verlängerte"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Der Vertrag läuft weiter",
+      "absaetze": [
+        "Nuri hatte seinen Mobilfunktarif in Köln lange nicht überprüft. Auf dem Weg zur Arbeit hörte er gespeicherte Musik, zu Hause war sein Handy mit dem WLAN verbunden. Das große *Datenvolumen*, für das er jeden Monat bezahlte, brauchte er kaum. Als die nächste Rechnung kam, öffnete er deshalb seinen Vertragsordner.",
+        "Die erste Laufzeit war abgelaufen, der Vertrag danach stillschweigend verlängert worden. Nuri hatte gedacht, er sei erneut lange *gebunden*. Auf der Internetseite der zuständigen Regulierungsbehörde las er, dass er einen so verlängerten Vertrag mit einer Frist von einem Monat kündigen konnte. Er fragte beim Anbieter nach und reichte die Kündigung ein. Die Bestätigung mit dem *Enddatum* speicherte er an einem festen Ort.",
+        "Anschließend verglich er kleinere Tarife und Prepaid-Angebote. Bei Prepaid wird die Nutzung aus einem vorher bezahlten Guthaben finanziert. Doch auch hier musste Nuri die Bedingungen lesen: Sein gewünschtes Paket würde sich bei ausreichendem Guthaben automatisch erneuern. Er prüfte außerdem, was außerhalb des Pakets *berechnet* würde.",
+        "Die Entscheidung traf er erst, nachdem er seinen bisherigen Verbrauch angesehen hatte. Ein kleineres Paket reichte für seine Wege durch die Stadt. Nuri bestellte die SIM-Karte und plante den Beginn so, dass die beiden Angebote möglichst wenig *überlappten*."
+      ],
+      "woerter": [
+        {
+          "de": "das Datenvolumen",
+          "en": "mobile data allowance",
+          "tr": "internet kotası",
+          "sq": "sasia e internetit",
+          "uk": "обсяг мобільних даних",
+          "ar": "حجم بيانات الإنترنت",
+          "fa": "حجم اینترنت"
+        },
+        {
+          "de": "gebunden",
+          "en": "tied to a contract",
+          "tr": "sözleşmeye bağlı",
+          "sq": "i lidhur me kontratë",
+          "uk": "зв'язаний договором",
+          "ar": "ملتزم بعقد",
+          "fa": "متعهد به قرارداد"
+        },
+        {
+          "de": "das Enddatum",
+          "en": "end date",
+          "tr": "bitiş tarihi",
+          "sq": "data e përfundimit",
+          "uk": "дата завершення",
+          "ar": "تاريخ الانتهاء",
+          "fa": "تاریخ پایان"
+        },
+        {
+          "de": "berechnen",
+          "en": "to charge",
+          "tr": "ücretlendirmek",
+          "sq": "llogaris një tarifë",
+          "uk": "нараховувати плату",
+          "ar": "يحتسب رسومًا",
+          "fa": "هزینه محاسبه کردن"
+        },
+        {
+          "de": "überlappen",
+          "en": "to overlap",
+          "tr": "çakışmak",
+          "sq": "mbivendosen",
+          "uk": "перекриватися в часі",
+          "ar": "يتداخل زمنيًا",
+          "fa": "هم‌پوشانی داشتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wofür brauchte Nuri das große Datenvolumen kaum?",
+          "o": [
+            "Für seinen tatsächlichen Alltag",
+            "Für seine Arbeit als Fahrer",
+            "Für den Internetzugang seiner ganzen Familie"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was hatte er über den verlängerten Vertrag angenommen?",
+          "o": [
+            "Er sei bereits automatisch beendet.",
+            "Er sei erneut lange daran gebunden.",
+            "Er sei kostenlos geworden."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Worauf beruhte seine Tarifwahl schließlich?",
+          "o": [
+            "Nur auf der größten Werbeschrift",
+            "Auf dem Tarif seiner Nachbarin",
+            "Auf seinem bisherigen Verbrauch"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Nicht nur der beworbene Preis zählt",
+      "absaetze": [
+        "Nuris Handyrechnung passte schon länger nicht mehr zu seinem Alltag in Köln. Der Tarif enthielt viel mobiles Internet, während er überwiegend WLAN nutzte. Er beschloss, die Kosten zu senken, und suchte zunächst die Vertragsunterlagen heraus. Ohne das tatsächliche Vertragsende zu kennen, wollte er kein zweites laufendes Angebot bestellen.",
+        "Die Mindestlaufzeit war bereits abgelaufen. Danach hatte sich der Vertrag *stillschweigend* verlängert. Nuri nahm zunächst an, er müsse bis zu einem weit entfernten Termin warten. Für solche verlängerten Telekommunikationsverträge gilt jedoch eine Kündigungsfrist von einem Monat. Nach einer Rückfrage beim Anbieter reichte er die Kündigung ein und speicherte deren Bestätigung. Er verglich das darin genannte Datum mit seiner eigenen Planung.",
+        "Erst dann beschäftigte er sich mit den *Konditionen* anderer Tarife. Ein Prepaid-Angebot erschien ihm passend, weil die Nutzung aus vorher eingezahltem Guthaben bezahlt wird. Nuri prüfte allerdings auch, ob eine automatische *Aufladung* eingerichtet würde und unter welchen Bedingungen sich das Datenpaket erneuerte. Der Werbepreis allein sagte noch nicht, welche Kosten bei zusätzlicher Nutzung entstehen konnten.",
+        "In der Verbrauchsübersicht seines bisherigen Anbieters sah Nuri nach, wie viel Datenvolumen er tatsächlich benötigte. Er wählte ein kleineres Paket, das seine üblichen Wege abdeckte, und bestellte die neue SIM-Karte. Die *Umstellung* plante er nahe am bestätigten Ende des bisherigen Vertrags. Beide Unterlagen legte er zusammen ab. Als später eine Nachricht zum neuen Angebot kam, konnte er Beginn und Bedingungen direkt *abgleichen*. Die alte Kündigungsbestätigung behielt er, bis auch die letzte Rechnung geprüft war."
+      ],
+      "woerter": [
+        {
+          "de": "stillschweigend",
+          "en": "tacitly, automatically without explicit agreement",
+          "tr": "zımnen",
+          "sq": "në heshtje",
+          "uk": "мовчазно",
+          "ar": "ضمنيًا",
+          "fa": "به‌طور ضمنی"
+        },
+        {
+          "de": "die Konditionen",
+          "en": "terms and conditions",
+          "tr": "koşullar",
+          "sq": "kushtet",
+          "uk": "умови",
+          "ar": "الشروط",
+          "fa": "شرایط"
+        },
+        {
+          "de": "die Aufladung",
+          "en": "topping up credit",
+          "tr": "bakiye yükleme",
+          "sq": "rimbushja e kreditit",
+          "uk": "поповнення балансу",
+          "ar": "شحن الرصيد",
+          "fa": "شارژ اعتبار"
+        },
+        {
+          "de": "die Umstellung",
+          "en": "changeover",
+          "tr": "geçiş",
+          "sq": "kalimi",
+          "uk": "перехід",
+          "ar": "التحويل",
+          "fa": "تغییر سرویس"
+        },
+        {
+          "de": "abgleichen",
+          "en": "to cross-check",
+          "tr": "karşılaştırıp kontrol etmek",
+          "sq": "krahasoj për kontroll",
+          "uk": "звіряти",
+          "ar": "يطابق",
+          "fa": "تطبیق دادن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was wollte Nuri vor einer neuen Bestellung wissen?",
+          "o": [
+            "Wie viele Kunden der Anbieter hat",
+            "Wann der bisherige Vertrag endet",
+            "Wer seine SIM-Karte hergestellt hat"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was prüfte er außer der Paketverlängerung?",
+          "o": [
+            "Die Öffnungszeiten seiner Bank",
+            "Die Farbe eines neuen Handys",
+            "Eine mögliche automatische Guthabenaufladung"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie lange behielt er die Kündigungsbestätigung mindestens?",
+          "o": [
+            "Bis zur Prüfung der letzten Rechnung",
+            "Nur bis zum nächsten Morgen",
+            "Bis zum nächsten Einkauf"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Eine Verlängerung ist kein Neubeginn",
+      "absaetze": [
+        "Die Rechnung war nicht höher als im Vormonat, und gerade das störte Nuri. Sein Alltag in Köln hatte sich verändert: Musik lud er vor der Fahrt herunter, längere Gespräche führte er zu Hause, und dort stand WLAN zur Verfügung. Dennoch bezahlte er weiterhin für ein großzügiges Datenpaket. Bevor er sich von einem neuen Angebot *verlocken* ließ, wollte er herausfinden, wie er den alten Vertrag beenden konnte.",
+        "Im Ordner fand er die vereinbarte Mindestlaufzeit. Sie war längst abgelaufen; der Vertrag hatte sich anschließend automatisch verlängert. Nuri war davon ausgegangen, mit jeder Verlängerung beginne dieselbe lange Bindung erneut. Ein Blick in die Verbraucherinformationen der Regulierungsbehörde korrigierte diese *Annahme*: Nach der stillschweigenden Verlängerung könne er mit einer Frist von einem Monat kündigen. Er ließ sich den Ablauf vom Anbieter erläutern, übermittelte seine Erklärung und speicherte die Bestätigung. Das darin genannte Enddatum bildete nun den Ausgangspunkt seiner Planung.",
+        "Bei den neuen Angeboten wollte Nuri genauer hinsehen. Prepaid bedeute zwar, dass die Nutzung aus einem zuvor bezahlten Guthaben finanziert werde. Daraus folge aber nicht, dass jedes Paket ohne weitere Bedingungen funktioniere. Er prüfte, ob automatische Aufladungen vorgesehen waren, wann sich das ausgewählte Paket erneuerte und welche Leistungen *gesondert* berechnet würden. Hätte er nur die hervorgehobene Preiszeile gelesen, wären ihm gerade diese Angaben entgangen.",
+        "Die Entscheidung fiel nach einem Blick auf seinen tatsächlichen Verbrauch. Ein kleineres Datenpaket genügte; ein neues Telefon benötigte er nicht. Nuri bestellte die SIM-Karte und plante die Aktivierung so, dass er möglichst wenig doppelt zahlte. Als die Unterlagen eintrafen, überprüfte er sie auf *Abweichungen* von dem gewählten Angebot. Die alte Kündigungsbestätigung blieb daneben liegen. Erst nachdem die abschließende Rechnung eingegangen und geprüft war, betrachtete er den Wechsel als *abgeschlossen* und verschob die Dokumente in seinen Vertragsordner."
+      ],
+      "woerter": [
+        {
+          "de": "verlocken",
+          "en": "to tempt",
+          "tr": "cezbetmek",
+          "sq": "josh",
+          "uk": "спокушати",
+          "ar": "يغري",
+          "fa": "وسوسه کردن"
+        },
+        {
+          "de": "die Annahme",
+          "en": "assumption",
+          "tr": "varsayım",
+          "sq": "supozimi",
+          "uk": "припущення",
+          "ar": "الافتراض",
+          "fa": "فرض"
+        },
+        {
+          "de": "gesondert",
+          "en": "separately",
+          "tr": "ayrıca",
+          "sq": "veçmas",
+          "uk": "окремо",
+          "ar": "على حدة",
+          "fa": "جداگانه"
+        },
+        {
+          "de": "die Abweichung",
+          "en": "discrepancy",
+          "tr": "farklılık",
+          "sq": "mospërputhja",
+          "uk": "розбіжність",
+          "ar": "الاختلاف",
+          "fa": "مغایرت"
+        },
+        {
+          "de": "abgeschlossen",
+          "en": "completed",
+          "tr": "tamamlanmış",
+          "sq": "i përfunduar",
+          "uk": "завершений",
+          "ar": "مكتمل",
+          "fa": "پایان‌یافته"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was korrigierte Nuri an seiner bisherigen Vorstellung?",
+          "o": [
+            "Dass Prepaid vorab bezahlt werde",
+            "Dass er zu Hause WLAN nutze",
+            "Dass jede automatische Verlängerung dieselbe lange Bindung auslöse"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was hätte er beim Lesen nur der Preiszeile übersehen?",
+          "o": [
+            "Bedingungen zu Aufladung, Erneuerung und Zusatzkosten",
+            "Die Farbe seines Telefons",
+            "Die Anschrift seines Arbeitgebers"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wann hielt Nuri den Wechsel für abgeschlossen?",
+          "o": [
+            "Schon beim ersten Werbeangebot",
+            "Nach Prüfung der abschließenden Rechnung",
+            "Sobald er den Ordner geöffnet hatte"
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

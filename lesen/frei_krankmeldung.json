@@ -1,0 +1,432 @@
+{
+  "id": "krankmeldung",
+  "kurz": "Krankmeldung",
+  "untertitel": "Amir kann nicht zur Arbeit kommen",
+  "bereich": "Arbeit und Geld",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Amir ist krank",
+      "absaetze": [
+        "Amir arbeitet in einer Bäckerei. Am Montag ist er krank. Er hat *Fieber* und kann nicht arbeiten. Er ruft sofort seine *Chefin* an. „Ich bin krank. Ich komme nicht zur Arbeit“, sagt er. Er weiß noch nicht: Wie lange bleibt er zu Hause?",
+        "Dann ruft Amir in der *Praxis* an. Er bekommt einen Termin. Die Ärztin untersucht ihn. Amir braucht *Ruhe*. Die Ärztin schreibt ihn bis Mittwoch krank.",
+        "Nach dem Termin ruft Amir wieder seine Chefin an. Jetzt kann er ihr die Zeit sagen. Sie plant die Arbeit ohne ihn. Amir bleibt zu Hause. Er liegt im Bett und *schläft*. Sein Handy liegt neben dem Bett."
+      ],
+      "woerter": [
+        {
+          "de": "das Fieber",
+          "en": "fever",
+          "tr": "ateş",
+          "sq": "ethet",
+          "uk": "гарячка",
+          "ar": "الحمّى",
+          "fa": "تب"
+        },
+        {
+          "de": "die Chefin",
+          "en": "boss (female)",
+          "tr": "patron, yönetici (kadın)",
+          "sq": "shefja",
+          "uk": "керівниця",
+          "ar": "المديرة",
+          "fa": "رئیس زن"
+        },
+        {
+          "de": "die Praxis",
+          "en": "doctor's practice",
+          "tr": "muayenehane",
+          "sq": "ordinanca mjekësore",
+          "uk": "лікарська практика, кабінет",
+          "ar": "عيادة الطبيب",
+          "fa": "مطب پزشک"
+        },
+        {
+          "de": "die Ruhe",
+          "en": "rest",
+          "tr": "dinlenme",
+          "sq": "pushimi",
+          "uk": "спокій, відпочинок",
+          "ar": "الراحة",
+          "fa": "استراحت"
+        },
+        {
+          "de": "schlafen",
+          "en": "to sleep",
+          "tr": "uyumak",
+          "sq": "fle",
+          "uk": "спати",
+          "ar": "ينام",
+          "fa": "خوابیدن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo arbeitet Amir?",
+          "o": [
+            "In einer Bäckerei",
+            "In einer Arztpraxis",
+            "In einem Büro"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wen ruft er zuerst an?",
+          "o": [
+            "Seine Schwester",
+            "Seine Ärztin",
+            "Seine Chefin"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Bis wann schreibt ihn die Ärztin krank?",
+          "o": [
+            "Bis Montag",
+            "Bis Mittwoch",
+            "Bis Freitag"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Zwei Anrufe bei der Chefin",
+      "absaetze": [
+        "Amir arbeitet in einer Bäckerei. Am Montag wacht er mit Fieber auf. Am Abend davor war er noch gesund. Jetzt fühlt er sich sehr schlecht und kann nicht zur Arbeit gehen. Er ruft sofort seine Chefin an, weil seine *Schicht* bald beginnt.",
+        "Amir sagt, dass er krank ist. Wie lange er *fehlt*, weiß er noch nicht. In seinem Betrieb braucht er schon am ersten Krankheitstag eine ärztliche Bestätigung. Solche Regeln können je nach Arbeitgeber unterschiedlich sein. Deshalb ruft Amir auch in seiner Arztpraxis an.",
+        "Dort bekommt er einen Termin. Die Ärztin *untersucht* ihn und schreibt ihn bis Mittwoch krank. Danach informiert Amir seine Chefin noch einmal. Nun kennt sie die *Dauer* und kann die Arbeit planen. Amir geht nach Hause. Wenn er länger krank bleibt, muss er wieder Bescheid sagen. Zuerst braucht er aber *Erholung* und legt sich ins Bett."
+      ],
+      "woerter": [
+        {
+          "de": "die Schicht",
+          "en": "work shift",
+          "tr": "vardiya",
+          "sq": "turni",
+          "uk": "робоча зміна",
+          "ar": "نوبة العمل",
+          "fa": "شیفت کاری"
+        },
+        {
+          "de": "fehlen",
+          "en": "to be absent",
+          "tr": "işe gelememek",
+          "sq": "mungoj",
+          "uk": "бути відсутнім",
+          "ar": "يتغيّب",
+          "fa": "غایب بودن"
+        },
+        {
+          "de": "untersuchen",
+          "en": "to examine medically",
+          "tr": "muayene etmek",
+          "sq": "ekzaminoj",
+          "uk": "оглядати",
+          "ar": "يفحص طبيًا",
+          "fa": "معاینه کردن"
+        },
+        {
+          "de": "die Dauer",
+          "en": "duration",
+          "tr": "süre",
+          "sq": "kohëzgjatja",
+          "uk": "тривалість",
+          "ar": "المدة",
+          "fa": "مدت"
+        },
+        {
+          "de": "die Erholung",
+          "en": "recovery, rest",
+          "tr": "dinlenme, toparlanma",
+          "sq": "çlodhja, rikuperimi",
+          "uk": "відновлення сил",
+          "ar": "التعافي والراحة",
+          "fa": "استراحت و بازیابی نیرو"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum ruft Amir sofort seine Chefin an?",
+          "o": [
+            "Er will Urlaub buchen.",
+            "Seine Schicht beginnt bald, und er ist krank.",
+            "Er sucht die Telefonnummer der Praxis."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welche Regel gilt in seinem Betrieb?",
+          "o": [
+            "Eine Bestätigung ist erst nach einer Woche nötig.",
+            "Eine Nachricht an einen Kunden reicht.",
+            "Eine ärztliche Bestätigung ist schon am ersten Krankheitstag nötig."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was muss Amir tun, wenn er länger krank bleibt?",
+          "o": [
+            "Wieder Bescheid sagen",
+            "Eine neue Stelle suchen",
+            "Nur den Kollegen schreiben"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Krankmelden bleibt Amirs Aufgabe",
+      "absaetze": [
+        "Am Montag wachte Amir mit Fieber auf. Seine Schicht in der Bäckerei sollte bald beginnen, doch er konnte nicht arbeiten. Deshalb informierte er sofort seine Chefin. Er erklärte, dass er zunächst nicht sagen konnte, wie lange er *ausfallen* würde. Nach dem Arztbesuch wollte er sich erneut melden.",
+        "In seinem Betrieb wurde eine ärztliche Bestätigung bereits ab dem ersten Krankheitstag verlangt. Amir kannte diese Regel und vereinbarte einen Termin. Die Ärztin, die ihn untersuchte, stellte fest, dass er bis Mittwoch *arbeitsunfähig* war. Amir ist gesetzlich versichert; seine Praxis nimmt am elektronischen Verfahren teil. Deshalb schickte sie die entsprechenden Daten an seine *Krankenkasse*. Der Arbeitgeber kann die Daten dort elektronisch abrufen.",
+        "Das bedeutete aber nicht, dass Amir nichts mehr tun musste. Er rief seine Chefin nach dem Termin wieder an und nannte die *voraussichtliche* Dauer seiner Abwesenheit. Sie konnte nun eine Kollegin für die Schicht einplanen. Den Anruf musste Amir selbst übernehmen; die elektronische Bescheinigung ersetzte seine Nachricht nicht.",
+        "Zu Hause legte er sich ins Bett. Falls er nach Mittwoch weiterhin nicht arbeiten könnte, müsste er den Arbeitgeber erneut informieren und die weitere Arbeitsunfähigkeit ärztlich feststellen lassen. Zunächst wollte Amir sich jedoch *ausruhen*. Das Telefon legte er neben sein Bett."
+      ],
+      "woerter": [
+        {
+          "de": "ausfallen",
+          "en": "to be off work",
+          "tr": "işe gelememek",
+          "sq": "mungoj në punë",
+          "uk": "вибути з роботи",
+          "ar": "يتغيّب عن العمل",
+          "fa": "نتوانستن سر کار رفت"
+        },
+        {
+          "de": "arbeitsunfähig",
+          "en": "unable to work due to illness",
+          "tr": "iş göremez",
+          "sq": "i paaftë për punë për shkak të sëmundjes",
+          "uk": "непрацездатний",
+          "ar": "غير قادر على العمل بسبب المرض",
+          "fa": "ناتوان از کار به علت بیماری"
+        },
+        {
+          "de": "die Krankenkasse",
+          "en": "health insurance fund",
+          "tr": "sağlık sigortası kurumu",
+          "sq": "fondi i sigurimit shëndetësor",
+          "uk": "каса медичного страхування",
+          "ar": "صندوق التأمين الصحي",
+          "fa": "صندوق بیمه درمانی"
+        },
+        {
+          "de": "voraussichtlich",
+          "en": "expected, likely",
+          "tr": "tahmini, muhtemelen",
+          "sq": "i parashikuar",
+          "uk": "очікуваний",
+          "ar": "متوقّع",
+          "fa": "احتمالی، پیش‌بینی‌شده"
+        },
+        {
+          "de": "sich ausruhen",
+          "en": "to rest",
+          "tr": "dinlenmek",
+          "sq": "pushoj",
+          "uk": "відпочивати",
+          "ar": "يستريح",
+          "fa": "استراحت کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wohin schickt die Praxis die Daten?",
+          "o": [
+            "Direkt an die Kollegin",
+            "An Amirs Krankenkasse",
+            "An die Kunden der Bäckerei"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was ersetzt die elektronische Bescheinigung nicht?",
+          "o": [
+            "Amirs Nachricht an seine Chefin",
+            "Den Terminplan der Praxis",
+            "Die Versicherungskarte"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was plant die Chefin nach dem zweiten Anruf?",
+          "o": [
+            "Amirs Urlaub",
+            "Einen Arzttermin für sich",
+            "Eine Kollegin für die Schicht"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Meldung und Nachweis sind zwei Schritte",
+      "absaetze": [
+        "Als Amir am Montag mit Fieber aufwachte, war ihm klar, dass er seine Schicht in der Bäckerei nicht übernehmen konnte. Er informierte seine Chefin *unverzüglich* und erklärte, dass die Dauer seiner Abwesenheit noch nicht abzusehen sei. In seinem Betrieb war vereinbart, Krankmeldungen telefonisch an die Chefin zu richten. Amir rief deshalb an, noch bevor der Laden geöffnet wurde, damit der Dienstplan rechtzeitig geändert werden konnte.",
+        "Auch die betriebliche Regel zum ärztlichen Nachweis kannte Amir: Bereits am ersten Krankheitstag sollte die Arbeitsunfähigkeit festgestellt werden. Er vereinbarte deshalb einen Termin in seiner Praxis. Nach der Untersuchung wurde er bis Mittwoch krankgeschrieben. Da er gesetzlich versichert war und seine Praxis das elektronische Verfahren nutzte, wurden die Daten an seine Krankenkasse *übertragen*. Seine Chefin konnte den entsprechenden *Abruf* durch den Arbeitgeber veranlassen.",
+        "Amir hatte zunächst angenommen, mit dieser Übermittlung sei auch seine persönliche Meldung vollständig erledigt. Die Mitarbeiterin der Praxis erklärte ihm jedoch den Unterschied zwischen der Information des Arbeitgebers und der ärztlichen *Bescheinigung*. Deshalb rief er nach dem Termin erneut in der Bäckerei an und teilte die voraussichtliche Dauer mit. Seine Chefin bedankte sich für die Rückmeldung und plante eine Kollegin als *Vertretung* ein.",
+        "Zu Hause notierte Amir den bescheinigten Zeitraum in seinem Kalender. Sollte er länger arbeitsunfähig bleiben, müsste er erneut Bescheid geben und eine weitere ärztliche Feststellung veranlassen. Für den Moment war alles Nötige geklärt. Er stellte sein Telefon leise, legte die Unterlagen der Praxis auf den Tisch und ruhte sich im Schlafzimmer aus."
+      ],
+      "woerter": [
+        {
+          "de": "unverzüglich",
+          "en": "without delay",
+          "tr": "gecikmeden",
+          "sq": "pa vonesë",
+          "uk": "без зволікання",
+          "ar": "دون تأخير",
+          "fa": "بدون تأخیر"
+        },
+        {
+          "de": "übertragen",
+          "en": "to transmit data",
+          "tr": "veri aktarmak",
+          "sq": "transmetoj të dhëna",
+          "uk": "передавати дані",
+          "ar": "ينقل البيانات",
+          "fa": "انتقال دادن داده‌ها"
+        },
+        {
+          "de": "der Abruf",
+          "en": "retrieval of data",
+          "tr": "veri sorgulama",
+          "sq": "marrja e të dhënave",
+          "uk": "отримання даних за запитом",
+          "ar": "استرجاع البيانات",
+          "fa": "بازیابی داده‌ها"
+        },
+        {
+          "de": "die Bescheinigung",
+          "en": "certificate",
+          "tr": "belge",
+          "sq": "vërtetimi",
+          "uk": "довідка",
+          "ar": "الشهادة",
+          "fa": "گواهی"
+        },
+        {
+          "de": "die Vertretung",
+          "en": "replacement, cover",
+          "tr": "yerine bakan kişi",
+          "sq": "zëvendësuesi",
+          "uk": "заміна",
+          "ar": "الشخص البديل",
+          "fa": "نیروی جایگزین"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welcher Kontaktweg gilt in Amirs Betrieb?",
+          "o": [
+            "Ein Anruf bei der Chefin",
+            "Eine Nachricht an einen Kunden",
+            "Ein Brief an die Kollegin"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was hatte Amir zunächst angenommen?",
+          "o": [
+            "Er müsse seine Versicherung wechseln.",
+            "Die Datenübermittlung erledige auch seine persönliche Meldung vollständig.",
+            "Die Praxis sei montags geschlossen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was notiert er zu Hause?",
+          "o": [
+            "Die Arbeitszeiten seiner Chefin",
+            "Die Namen aller Kollegen",
+            "Den bescheinigten Zeitraum"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Was die elektronische Bescheinigung nicht übernimmt",
+      "absaetze": [
+        "Mit Fieber und Kopfschmerzen wachte Amir am Montag auf. Da seine Schicht in der Bäckerei kurz darauf beginnen sollte, verständigte er sofort seine Chefin. Er könne nicht arbeiten, erklärte er; wie lange er fehlen werde, müsse zunächst ärztlich geklärt werden. Damit hielt er sich an den im Betrieb vorgesehenen *Meldeweg*. Dem Kollegen, mit dem er sonst die Frühschicht teilte, schrieb er erst danach – aus Höflichkeit, nicht als Ersatz für den Anruf.",
+        "Den Arzttermin vereinbarte Amir noch am selben Vormittag. Sein Arbeitgeber verlangte die ärztliche Feststellung bereits ab dem ersten Krankheitstag, was Amir aus den betrieblichen Hinweisen bekannt war. Nach der Untersuchung wurde seine Arbeitsunfähigkeit bis Mittwoch *attestiert*. Als gesetzlich Versicherter wurde er in diesem Fall über das elektronische Verfahren erfasst: Die Praxis übermittelte die Daten an seine Krankenkasse, bei der sie vom Arbeitgeber abgerufen werden konnten. Amir erhielt außerdem Unterlagen für seine eigenen Aufzeichnungen und steckte sie in die Tasche.",
+        "Er war davon ausgegangen, dass damit auch seine persönliche *Mitteilungspflicht* vollständig erfüllt sei. Eine Mitarbeiterin der Praxis stellte jedoch klar, die elektronische Übermittlung diene dem Nachweis; den Arbeitgeber über die Abwesenheit und deren voraussichtliche Dauer zu informieren, bleibe Amirs Aufgabe. Die beiden Schritte seien also *voneinander abzugrenzen*. Daraufhin rief er erneut seine Chefin an. Sie fragte nach dem Zeitraum und erklärte, sie werde eine Kollegin für die betroffenen Schichten einplanen. Amir notierte sich anschließend, wann das Gespräch stattgefunden hatte.",
+        "Zu Hause trug er Mittwoch als Ende des bescheinigten Zeitraums in seinen Kalender ein. Sollte seine Arbeitsunfähigkeit darüber hinaus *fortbestehen*, müsste er die Chefin erneut informieren und sie ärztlich weiter feststellen lassen. Den Zettel aus der Praxis legte er zu seinen übrigen Unterlagen, damit er das Datum bei einer Rückfrage nachsehen könnte. Nachdem er das Telefon leise gestellt hatte, zog er die Vorhänge zu und legte sich ins Bett."
+      ],
+      "woerter": [
+        {
+          "de": "der Meldeweg",
+          "en": "reporting channel",
+          "tr": "bildirim yolu",
+          "sq": "mënyra e njoftimit",
+          "uk": "канал повідомлення",
+          "ar": "قناة الإبلاغ",
+          "fa": "مسیر اطلاع‌رسانی"
+        },
+        {
+          "de": "attestieren",
+          "en": "to certify",
+          "tr": "belgelemek",
+          "sq": "vërtetoj zyrtarisht",
+          "uk": "засвідчувати",
+          "ar": "يشهد رسميًا",
+          "fa": "گواهی کردن"
+        },
+        {
+          "de": "die Mitteilungspflicht",
+          "en": "obligation to notify",
+          "tr": "bildirim yükümlülüğü",
+          "sq": "detyrimi për të njoftuar",
+          "uk": "обов'язок повідомляти",
+          "ar": "واجب الإبلاغ",
+          "fa": "وظیفه اطلاع‌رسانی"
+        },
+        {
+          "de": "voneinander abgrenzen",
+          "en": "to distinguish from one another",
+          "tr": "birbirinden ayırmak",
+          "sq": "dalloj nga njëri-tjetri",
+          "uk": "відмежовувати одне від одного",
+          "ar": "يميّز أحدهما عن الآخر",
+          "fa": "از یکدیگر تفکیک کردن"
+        },
+        {
+          "de": "fortbestehen",
+          "en": "to persist, to continue",
+          "tr": "devam etmek",
+          "sq": "vazhdoj të ekzistoj",
+          "uk": "тривати",
+          "ar": "يستمرّ",
+          "fa": "ادامه داشتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist der vereinbarte Meldeweg?",
+          "o": [
+            "Eine Nachricht nur an einen Kollegen",
+            "Ein Anruf bei der Chefin",
+            "Ein Brief der Arztpraxis an die Bäckerei"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was erklärt die Mitarbeiterin der Praxis?",
+          "o": [
+            "Die Krankenkasse plant die Vertretung.",
+            "Amir braucht seine Chefin nie wieder anzurufen.",
+            "Nachweis und persönliche Information sind unterschiedliche Schritte."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was wäre bei fortbestehender Arbeitsunfähigkeit nötig?",
+          "o": [
+            "Erneute Information und weitere ärztliche Feststellung",
+            "Nur eine Notiz im privaten Kalender",
+            "Eine neue Versicherung beantragen"
+          ],
+          "c": 0
+        }
+      ]
+    }
+  }
+}

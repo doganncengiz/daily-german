@@ -1,0 +1,430 @@
+{
+  "id": "integrationskurs",
+  "kurz": "Integrationskurs",
+  "untertitel": "Ardit lernt Deutsch und macht zwei Prüfungen",
+  "bereich": "Familie und Lernen",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Ardit lernt Deutsch",
+      "absaetze": [
+        "Ardit kommt aus Albanien. Jetzt wohnt er in Stuttgart. Er spricht nur wenig Deutsch. Er möchte die *Sprache* lernen. Vom Amt bekommt er ein Papier. Mit dem Papier kann er einen Integrationskurs machen.",
+        "Ardit geht zu einer Sprachschule. Dort macht er zuerst einen kleinen *Test*. Dann beginnt der Kurs. Ardit hat jeden Morgen *Unterricht*. In seiner Gruppe sind Menschen aus vielen Ländern. Sie sprechen, lesen und schreiben zusammen.",
+        "Der Kurs hat zwei Teile. Im ersten Teil lernt Ardit Deutsch. Im zweiten Teil lernt er viel über Deutschland. Am Ende macht er die beiden *Prüfungen*. Ardit lernt jeden Abend. Seine Frau hilft ihm. Er ist nervös, aber er *besteht* beide Prüfungen. Er freut sich."
+      ],
+      "woerter": [
+        {
+          "de": "die Sprache",
+          "en": "language",
+          "tr": "dil",
+          "sq": "gjuha",
+          "uk": "мова",
+          "ar": "اللغة",
+          "fa": "زبان"
+        },
+        {
+          "de": "der Test",
+          "en": "test",
+          "tr": "test",
+          "sq": "testi",
+          "uk": "тест",
+          "ar": "الاختبار",
+          "fa": "آزمون"
+        },
+        {
+          "de": "der Unterricht",
+          "en": "lessons, class",
+          "tr": "ders",
+          "sq": "mësimi",
+          "uk": "заняття",
+          "ar": "الدرس",
+          "fa": "کلاس درس"
+        },
+        {
+          "de": "die Prüfung",
+          "en": "exam",
+          "tr": "sınav",
+          "sq": "provimi",
+          "uk": "іспит",
+          "ar": "الامتحان",
+          "fa": "امتحان"
+        },
+        {
+          "de": "bestehen",
+          "en": "to pass (an exam)",
+          "tr": "(sınavı) geçmek",
+          "sq": "kaloj (provimin)",
+          "uk": "скласти (іспит)",
+          "ar": "ينجح في",
+          "fa": "قبول شدن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo wohnt Ardit jetzt?",
+          "o": [
+            "In Stuttgart",
+            "In Hamburg",
+            "In Albanien"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wann hat Ardit Unterricht?",
+          "o": [
+            "Jeden Abend",
+            "Am Wochenende",
+            "Jeden Morgen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie viele Teile hat der Kurs?",
+          "o": [
+            "Einen",
+            "Zwei",
+            "Vier"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Zwei Teile, zwei Tests",
+      "absaetze": [
+        "Ardit ist vor einem halben Jahr aus Albanien nach Stuttgart gekommen. Bei der Ausländerbehörde bekam er einen *Berechtigungsschein* für den Integrationskurs. Damit ging er zu einer *Volkshochschule*, weil sie solche Kurse anbietet. Zuerst machte er dort einen Einstufungstest. Der Test zeigte, dass er schon ein bisschen Deutsch konnte. Deshalb musste er nicht ganz am Anfang beginnen.",
+        "Der Integrationskurs besteht aus zwei Teilen. Der Sprachkurs ist der lange Teil. Ardit lernte dort, wie man einen Arzttermin macht oder einen Brief an den Vermieter schreibt. Danach kam der Orientierungskurs. Dort ging es um *Geschichte*, Gesetze und das Leben in Deutschland.",
+        "Am Ende gab es die beiden Prüfungen: einen Deutschtest und den Test „Leben in Deutschland“. Ardit hatte Angst vor dem Sprechen, aber seine Lehrerin übte mit ihm. Nach einigen Wochen kam Post. Ardit hat beide Tests bestanden und bekam ein *Zertifikat*. Am Abend *feierte* er mit seiner Frau."
+      ],
+      "woerter": [
+        {
+          "de": "der Berechtigungsschein",
+          "en": "certificate of eligibility",
+          "tr": "katılım hakkı belgesi",
+          "sq": "vërtetimi i së drejtës për pjesëmarrje",
+          "uk": "посвідчення про право на участь",
+          "ar": "وثيقة الأحقّية بالمشاركة",
+          "fa": "برگه مجوز شرکت"
+        },
+        {
+          "de": "die Volkshochschule",
+          "en": "adult education centre",
+          "tr": "halk eğitim merkezi",
+          "sq": "qendra e arsimit për të rritur",
+          "uk": "центр освіти дорослих",
+          "ar": "مركز تعليم الكبار",
+          "fa": "مرکز آموزش بزرگسالان"
+        },
+        {
+          "de": "die Geschichte",
+          "en": "history",
+          "tr": "tarih",
+          "sq": "historia",
+          "uk": "історія",
+          "ar": "التاريخ",
+          "fa": "تاریخ"
+        },
+        {
+          "de": "das Zertifikat",
+          "en": "certificate",
+          "tr": "sertifika",
+          "sq": "certifikata",
+          "uk": "сертифікат",
+          "ar": "الشهادة",
+          "fa": "گواهی‌نامه"
+        },
+        {
+          "de": "feiern",
+          "en": "to celebrate",
+          "tr": "kutlamak",
+          "sq": "festoj",
+          "uk": "святкувати",
+          "ar": "يحتفل",
+          "fa": "جشن گرفتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo bekam Ardit den Berechtigungsschein?",
+          "o": [
+            "Bei der Volkshochschule",
+            "Bei der Ausländerbehörde",
+            "Bei seinem Vermieter"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Worum ging es im Orientierungskurs?",
+          "o": [
+            "Um Arzttermine",
+            "Um Briefe an den Vermieter",
+            "Um Geschichte, Gesetze und das Leben in Deutschland"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wovor hatte Ardit Angst?",
+          "o": [
+            "Vor dem Sprechen",
+            "Vor dem Lesen",
+            "Vor dem Einstufungstest"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Vom Einstufungstest zum Zertifikat",
+      "absaetze": [
+        "Als Ardit aus Albanien nach Stuttgart zog, konnte er auf Deutsch nur wenige Sätze sagen. Bei der Ausländerbehörde erhielt er einen Berechtigungsschein, mit dem er sich bei einem *Kursträger* für einen Integrationskurs anmelden konnte. Solche Kurse werden von Volkshochschulen und privaten Sprachschulen angeboten. Ardit entschied sich für eine Schule, die er mit der S-Bahn gut erreichen konnte. Ein Einstufungstest zeigte, in welchem *Kursabschnitt* er anfangen sollte.",
+        "Der Integrationskurs besteht aus einem Sprachkurs und einem Orientierungskurs. Im Sprachkurs, der den größten Teil ausmacht, übte Ardit Situationen aus dem Alltag: ein Gespräch beim Arzt, eine E-Mail an den Vermieter, ein Telefonat mit einem Amt. Im Orientierungskurs lernte er, wie der Staat aufgebaut ist, welche Rechte und *Pflichten* die Menschen haben und was in der deutschen Geschichte wichtig war.",
+        "Am Ende standen zwei Prüfungen. Der „Deutsch-Test für Zuwanderer“ prüft Hören, Lesen, Schreiben und Sprechen; das Ziel ist das Niveau B1. Beim Test „Leben in Deutschland“ *kreuzt* man Antworten an. Ardit, der vor dem mündlichen Teil besonders nervös war, übte jeden Abend mit seiner Frau. Einige Wochen später kam das *Ergebnis* mit der Post: Er hatte beide Prüfungen bestanden und erhielt das „Zertifikat Integrationskurs“. Er legte es in seinen Ordner."
+      ],
+      "woerter": [
+        {
+          "de": "der Kursträger",
+          "en": "course provider",
+          "tr": "kursu veren kurum",
+          "sq": "ofruesi i kursit",
+          "uk": "організатор курсу",
+          "ar": "الجهة المقدِّمة للدورة",
+          "fa": "برگزارکننده دوره"
+        },
+        {
+          "de": "der Kursabschnitt",
+          "en": "course section, module",
+          "tr": "kurs bölümü",
+          "sq": "pjesa e kursit",
+          "uk": "частина курсу, модуль",
+          "ar": "قسم من الدورة",
+          "fa": "بخش دوره"
+        },
+        {
+          "de": "die Pflicht",
+          "en": "duty",
+          "tr": "yükümlülük",
+          "sq": "detyrimi",
+          "uk": "обов'язок",
+          "ar": "الواجب",
+          "fa": "وظیفه، تکلیف"
+        },
+        {
+          "de": "ankreuzen (kreuzt … an)",
+          "en": "to tick, to mark with a cross",
+          "tr": "çarpı koyarak işaretlemek",
+          "sq": "shënoj me kryq",
+          "uk": "позначати хрестиком",
+          "ar": "يضع علامة على",
+          "fa": "علامت زدن"
+        },
+        {
+          "de": "das Ergebnis",
+          "en": "result",
+          "tr": "sonuç",
+          "sq": "rezultati",
+          "uk": "результат",
+          "ar": "النتيجة",
+          "fa": "نتیجه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum entschied sich Ardit für diese Schule?",
+          "o": [
+            "Sie war die billigste.",
+            "Seine Frau lernte dort.",
+            "Er konnte sie mit der S-Bahn gut erreichen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Welcher Teil des Integrationskurses ist der größte?",
+          "o": [
+            "Der Sprachkurs",
+            "Der Orientierungskurs",
+            "Der Einstufungstest"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie kam das Ergebnis zu Ardit?",
+          "o": [
+            "Per Telefon",
+            "Mit der Post",
+            "Durch seine Lehrerin"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Sprachkurs, Orientierungskurs, Abschluss",
+      "absaetze": [
+        "Als Ardit aus Albanien nach Stuttgart kam, reichten seine Deutschkenntnisse kaum für ein Gespräch im Supermarkt. Von der Ausländerbehörde wurde ihm ein Berechtigungsschein für den Integrationskurs ausgestellt. Manche Zugewanderte werden zur *Teilnahme* verpflichtet. Ohne gesetzlichen Anspruch ist eine Zulassung durch das Bundesamt für Migration und Flüchtlinge nötig; sie hängt auch von verfügbaren Kursplätzen ab. Durchgeführt werden die Kurse von zugelassenen Trägern, etwa Volkshochschulen und Sprachschulen. Bei einem solchen Träger wurde Ardit zunächst *eingestuft*, damit er in ein passendes Modul einsteigen konnte.",
+        "Der Kurs gliedert sich in zwei Teile. Im Sprachkurs, der den weitaus größeren Umfang hat, wird die Sprache anhand alltäglicher Themen wie Wohnen, Arbeit und Gesundheit vermittelt. Der anschließende Orientierungskurs behandelt die Rechtsordnung, die Geschichte und das gesellschaftliche Zusammenleben in Deutschland. Ob Teilnehmende einen *Kostenbeitrag* zahlen oder davon befreit werden, hängt von ihrer persönlichen Situation ab; Ardit erkundigte sich deshalb direkt bei seinem Träger.",
+        "Abgeschlossen wird der Kurs mit zwei Prüfungen. Im „Deutsch-Test für Zuwanderer“ werden Hören, Lesen, Schreiben und Sprechen geprüft; das Ergebnis weist A2 oder B1 aus oder bleibt darunter. Der Test „Leben in Deutschland“ besteht aus Fragen mit vorgegebenen Antworten. Ardit *bereitete* sich mit einem Fragenkatalog vor, den er im Internet gefunden hatte, und übte das Sprechen mit seiner Frau. Wer im Sprachtest B1 erreicht und den zweiten Test besteht, erhält das „Zertifikat Integrationskurs“. Bei Ardit traf es einige Wochen nach der Prüfung ein. Er fotografierte die *Urkunde* und schickte das Bild seinen Eltern."
+      ],
+      "woerter": [
+        {
+          "de": "die Teilnahme",
+          "en": "participation",
+          "tr": "katılım",
+          "sq": "pjesëmarrja",
+          "uk": "участь",
+          "ar": "المشاركة",
+          "fa": "شرکت"
+        },
+        {
+          "de": "einstufen",
+          "en": "to place at a level",
+          "tr": "seviyesini belirlemek",
+          "sq": "klasifikoj sipas nivelit",
+          "uk": "визначати рівень",
+          "ar": "يحدّد المستوى",
+          "fa": "تعیین سطح کردن"
+        },
+        {
+          "de": "der Kostenbeitrag",
+          "en": "contribution towards the costs",
+          "tr": "masraf katkı payı",
+          "sq": "kontributi për shpenzimet",
+          "uk": "внесок на покриття витрат",
+          "ar": "المساهمة في التكاليف",
+          "fa": "سهم پرداختی از هزینه"
+        },
+        {
+          "de": "sich vorbereiten (bereitete sich … vor)",
+          "en": "to prepare",
+          "tr": "hazırlanmak",
+          "sq": "përgatitem",
+          "uk": "готуватися",
+          "ar": "يستعدّ",
+          "fa": "خود را آماده کردن"
+        },
+        {
+          "de": "die Urkunde",
+          "en": "certificate, official document",
+          "tr": "resmî belge",
+          "sq": "dëshmia zyrtare",
+          "uk": "офіційне свідоцтво",
+          "ar": "الوثيقة الرسمية",
+          "fa": "گواهی رسمی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wozu wurde Ardit beim Träger eingestuft?",
+          "o": [
+            "Damit er einen Berechtigungsschein bekam",
+            "Damit er in ein passendes Modul einsteigen konnte",
+            "Damit er den Kurs nicht bezahlen musste"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wovon hängt es ab, ob jemand einen Kostenbeitrag zahlt?",
+          "o": [
+            "Vom Ergebnis des Sprachtests",
+            "Vom Herkunftsland",
+            "Von der persönlichen Situation"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Womit bereitete sich Ardit auf den Test „Leben in Deutschland“ vor?",
+          "o": [
+            "Mit einem Fragenkatalog aus dem Internet",
+            "Mit alten Schulbüchern seiner Frau",
+            "Mit einem zweiten Sprachkurs"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Die Überwindung, vor anderen zu sprechen",
+      "absaetze": [
+        "Als Ardit nach Stuttgart übersiedelte, hätte er nicht gedacht, dass ihn ein Kurs so lange begleiten würde. Mit der Aufenthaltserlaubnis hatte ihm die Ausländerbehörde einen Berechtigungsschein ausgehändigt; die Sachbearbeiterin hatte hinzugefügt, je nach Lage des Einzelfalls könne die Teilnahme auch *verpflichtend* sein. Für die Integrationskurse sei das Bundesamt für Migration und Flüchtlinge zuständig, durchgeführt würden sie von zugelassenen Trägern. Ardit meldete sich bei einer Volkshochschule an, wo ein Einstufungstest ergab, dass er die ersten Module überspringen könne.",
+        "Der Sprachkurs, der den *Löwenanteil* des Unterrichts ausmacht, verlangte ihm mehr ab als erwartet. Nicht die Grammatik bereitete ihm Mühe, sondern die *Überwindung*, vor anderen zu sprechen. Die Kursleiterin meinte, Fehler seien kein Makel, sondern ein Zeichen dafür, dass man sich etwas zutraue. Im anschließenden Orientierungskurs, der Rechtsordnung, Geschichte und Zusammenleben behandelt, fiel ihm das Reden bereits leichter. Was die Kosten betraf, so hatte er erfahren, dass Teilnehmende einen Beitrag leisten, unter bestimmten Voraussetzungen jedoch davon befreit werden können; die Einzelheiten ließ er sich vom Träger erläutern.",
+        "Den Abschluss bilden zwei Prüfungen. Der „Deutsch-Test für Zuwanderer“ umfasst einen schriftlichen und einen mündlichen Teil und bescheinigt A2 oder B1, sofern das Ergebnis nicht darunter bleibt. Im Test „Leben in Deutschland“ sind zu jeder Frage mehrere Antworten vorgegeben, von denen eine zutrifft. Nur wer das Niveau B1 erreicht und auch den zweiten Test besteht, erhält das „Zertifikat Integrationskurs“. Ardit hatte den mündlichen Teil gefürchtet. Wäre er dort gescheitert, hätte er sich, so sein Plan, gleich zum nächsten Termin angemeldet.",
+        "Dazu kam es nicht. Im Prüfungsgespräch sollte er sich vorstellen und von seinem Wohnort erzählen, und zu Stuttgart fiel ihm *reichlich* ein. Wochen später lag das Zertifikat im Briefkasten. Ardit heftete es ab und ließ das Kursbuch dennoch auf dem Schreibtisch liegen: Die *Redewendungen* im letzten Kapitel wollte er noch lernen."
+      ],
+      "woerter": [
+        {
+          "de": "verpflichtend",
+          "en": "compulsory",
+          "tr": "zorunlu",
+          "sq": "i detyrueshëm",
+          "uk": "обов'язковий",
+          "ar": "إلزامي",
+          "fa": "الزامی"
+        },
+        {
+          "de": "der Löwenanteil",
+          "en": "lion's share",
+          "tr": "aslan payı",
+          "sq": "pjesa e luanit",
+          "uk": "левова частка",
+          "ar": "نصيب الأسد",
+          "fa": "بخش عمده (سهم شیر)"
+        },
+        {
+          "de": "die Überwindung",
+          "en": "the effort of overcoming one's reluctance",
+          "tr": "çekingenliği yenme çabası",
+          "sq": "kapërcimi i ngurrimit",
+          "uk": "подолання себе",
+          "ar": "التغلّب على التردّد",
+          "fa": "غلبه بر تردید خود"
+        },
+        {
+          "de": "reichlich",
+          "en": "plenty",
+          "tr": "bolca",
+          "sq": "me bollëk",
+          "uk": "вдосталь",
+          "ar": "بوفرة",
+          "fa": "فراوان"
+        },
+        {
+          "de": "die Redewendung",
+          "en": "idiom",
+          "tr": "deyim",
+          "sq": "shprehja frazeologjike",
+          "uk": "сталий вираз",
+          "ar": "التعبير الاصطلاحي",
+          "fa": "اصطلاح"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ergab der Einstufungstest?",
+          "o": [
+            "Ardit müsse ganz von vorn beginnen.",
+            "Ardit brauche keinen Kurs.",
+            "Ardit könne die ersten Module überspringen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was bereitete Ardit im Sprachkurs Mühe?",
+          "o": [
+            "Vor anderen zu sprechen",
+            "Die Grammatik",
+            "Der Weg zur Volkshochschule"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was hätte Ardit getan, wenn er im mündlichen Teil gescheitert wäre?",
+          "o": [
+            "Er hätte den Kurs abgebrochen.",
+            "Er hätte sich gleich zum nächsten Termin angemeldet.",
+            "Er hätte die Schule gewechselt."
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

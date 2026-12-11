@@ -1,0 +1,433 @@
+{
+  "id": "aufenthaltstitel",
+  "kurz": "Aufenthaltstitel",
+  "untertitel": "Nilufar verlängert ihre Karte bei der Ausländerbehörde",
+  "bereich": "Ämter und Papiere",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Die Karte ist bald nicht mehr gültig",
+      "absaetze": [
+        "Nilufar wohnt in Hannover. Sie arbeitet in einem Krankenhaus. Sie hat eine Karte von der Ausländerbehörde. Das ist ihr Aufenthaltstitel. Auf der Karte steht ein *Datum*. Im März ist die Karte nicht mehr *gültig*.",
+        "Nilufar braucht eine neue Karte. Sie sucht im Januar einen Termin im Internet. Der Termin ist im Februar.",
+        "Sie liest eine Liste und *sammelt* ihre Papiere. Sie braucht ihren Pass und ein digitales Foto. Sie braucht auch ihren *Arbeitsvertrag* und ihren Mietvertrag. Alles kommt in eine Mappe.",
+        "Im Februar geht Nilufar zur Behörde. Ein Mann prüft die Papiere. Die neue Karte ist noch nicht fertig. Nilufar muss einige Wochen warten. Dann *holt* sie die Karte ab."
+      ],
+      "woerter": [
+        {
+          "de": "das Datum",
+          "en": "date",
+          "tr": "tarih",
+          "sq": "data",
+          "uk": "дата",
+          "ar": "التاريخ",
+          "fa": "تاریخ"
+        },
+        {
+          "de": "gültig",
+          "en": "valid",
+          "tr": "geçerli",
+          "sq": "i vlefshëm",
+          "uk": "дійсний",
+          "ar": "صالح، ساري المفعول",
+          "fa": "معتبر"
+        },
+        {
+          "de": "sammeln",
+          "en": "to collect, to gather",
+          "tr": "toplamak",
+          "sq": "mbledh",
+          "uk": "збирати",
+          "ar": "يجمع",
+          "fa": "جمع کردن"
+        },
+        {
+          "de": "der Arbeitsvertrag",
+          "en": "employment contract",
+          "tr": "iş sözleşmesi",
+          "sq": "kontrata e punës",
+          "uk": "трудовий договір",
+          "ar": "عقد العمل",
+          "fa": "قرارداد کار"
+        },
+        {
+          "de": "abholen (holt … ab)",
+          "en": "to pick up, to collect",
+          "tr": "gidip almak",
+          "sq": "shkoj e marr",
+          "uk": "забирати",
+          "ar": "يستلم",
+          "fa": "رفتن و تحویل گرفتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo arbeitet Nilufar?",
+          "o": [
+            "In einer Behörde",
+            "In einem Krankenhaus",
+            "In einem Hotel"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wann ist der Termin?",
+          "o": [
+            "Im Februar",
+            "Im Januar",
+            "Im März"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was braucht Nilufar für den Termin?",
+          "o": [
+            "Ihre alte Mappe",
+            "Einen Brief vom Arzt",
+            "Ihren Pass und ein neues Foto"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Früh einen Termin suchen",
+      "absaetze": [
+        "Nilufar lebt in Hannover und arbeitet als Pflegerin in einem Krankenhaus. Im Januar sah sie auf ihren Aufenthaltstitel. Die Karte war nur noch bis März gültig. Eine Kollegin sagte ihr, dass sie die *Verlängerung* früh beantragen soll, weil die Ausländerbehörde oft wenige freie Termine hat.",
+        "Nilufar suchte am selben Abend auf der Internetseite der Stadt. Sie fand einen Termin im Februar. Auf der Seite stand auch eine Liste mit Unterlagen. Sie brauchte ihren Pass, ein digitales *biometrisches* Foto, den Arbeitsvertrag, den Mietvertrag und einen Brief von ihrer Krankenkasse. Außerdem druckte sie ihre letzten *Lohnabrechnungen* aus.",
+        "Beim Termin prüfte ein Mitarbeiter alle Papiere. Dann musste Nilufar ihre Finger auf ein kleines Gerät legen, weil die Behörde ihre *Fingerabdrücke* braucht. Sie bezahlte eine *Gebühr*. Der Mitarbeiter sagte, dass die neue Karte in einigen Wochen fertig ist. Nilufar bekam einen Brief, als sie die Karte abholen konnte."
+      ],
+      "woerter": [
+        {
+          "de": "die Verlängerung",
+          "en": "extension, renewal",
+          "tr": "uzatma",
+          "sq": "zgjatja",
+          "uk": "продовження",
+          "ar": "التمديد",
+          "fa": "تمدید"
+        },
+        {
+          "de": "biometrisch",
+          "en": "biometric",
+          "tr": "biyometrik",
+          "sq": "biometrik",
+          "uk": "біометричний",
+          "ar": "بيومتري",
+          "fa": "بیومتریک"
+        },
+        {
+          "de": "die Lohnabrechnung",
+          "en": "payslip",
+          "tr": "maaş bordrosu",
+          "sq": "fletëpagesa",
+          "uk": "розрахунковий лист із зарплати",
+          "ar": "كشف الراتب",
+          "fa": "فیش حقوقی"
+        },
+        {
+          "de": "der Fingerabdruck",
+          "en": "fingerprint",
+          "tr": "parmak izi",
+          "sq": "gjurma e gishtit",
+          "uk": "відбиток пальця",
+          "ar": "بصمة الإصبع",
+          "fa": "اثر انگشت"
+        },
+        {
+          "de": "die Gebühr",
+          "en": "fee",
+          "tr": "harç",
+          "sq": "tarifa",
+          "uk": "збір, мито",
+          "ar": "الرسم",
+          "fa": "هزینه، کارمزد"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum soll Nilufar die Verlängerung früh beantragen?",
+          "o": [
+            "Weil der Pass bald abläuft",
+            "Weil das Krankenhaus es verlangt",
+            "Weil die Behörde oft wenige freie Termine hat"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wo fand Nilufar die Liste mit den Unterlagen?",
+          "o": [
+            "Auf der Internetseite der Stadt",
+            "In einem Brief der Krankenkasse",
+            "Bei ihrer Kollegin"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie erfuhr Nilufar, dass die Karte fertig war?",
+          "o": [
+            "Sie rief jeden Tag an.",
+            "Sie bekam einen Brief.",
+            "Die Kollegin sagte es ihr."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Rechtzeitig beantragt",
+      "absaetze": [
+        "Nilufar, die als Pflegerin in einem Krankenhaus in Hannover arbeitet, bemerkte im Januar, dass ihr Aufenthaltstitel im März *ablaufen* würde. Eine Kollegin riet ihr, sich sofort um einen Termin zu kümmern, denn der Antrag auf Verlängerung muss gestellt werden, solange die Karte noch gültig ist.",
+        "Zuständig ist die Ausländerbehörde der Stadt, in der man wohnt. Wie man dort einen Termin bekommt, ist von Ort zu Ort verschieden. Nilufar konnte ihn auf der Internetseite ihrer Behörde buchen; anderswo schreibt man eine E-Mail oder benutzt ein *Kontaktformular*. Sie bekam einen Termin im Februar.",
+        "Auf der Internetseite fand sie eine Liste der Unterlagen. Welche Papiere genau verlangt werden, hängt vom *Zweck* des Aufenthalts ab. Weil Nilufar zum Arbeiten in Deutschland ist, brauchte sie neben Pass und digital übermitteltem Foto vor allem ihren Arbeitsvertrag und aktuelle Lohnabrechnungen. Dazu kamen der Mietvertrag und ein *Nachweis* über ihre Krankenversicherung.",
+        "Beim Termin wurden die Unterlagen geprüft und ihre Fingerabdrücke aufgenommen. Die Karte wird nicht in der Behörde hergestellt, deshalb dauerte es einige Wochen, bis Nilufar sie abholen konnte. Der Mitarbeiter *beruhigte* sie: Da sie den Antrag rechtzeitig gestellt hatte, durfte sie in der Wartezeit wie bisher weiterarbeiten. Ende März hielt sie die neue Karte in der Hand."
+      ],
+      "woerter": [
+        {
+          "de": "ablaufen",
+          "en": "to expire",
+          "tr": "süresi dolmak",
+          "sq": "skadon",
+          "uk": "закінчуватися (про термін дії)",
+          "ar": "تنتهي صلاحيته",
+          "fa": "منقضی شدن"
+        },
+        {
+          "de": "das Kontaktformular",
+          "en": "contact form",
+          "tr": "iletişim formu",
+          "sq": "formulari i kontaktit",
+          "uk": "контактна форма",
+          "ar": "نموذج الاتصال",
+          "fa": "فرم تماس"
+        },
+        {
+          "de": "der Zweck",
+          "en": "purpose",
+          "tr": "amaç",
+          "sq": "qëllimi",
+          "uk": "мета",
+          "ar": "الغرض",
+          "fa": "هدف، منظور"
+        },
+        {
+          "de": "der Nachweis",
+          "en": "proof",
+          "tr": "kanıt, belge",
+          "sq": "dëshmia",
+          "uk": "підтвердження, доказ",
+          "ar": "الإثبات",
+          "fa": "مدرک اثبات"
+        },
+        {
+          "de": "beruhigen",
+          "en": "to reassure",
+          "tr": "içini rahatlatmak",
+          "sq": "qetësoj",
+          "uk": "заспокоювати",
+          "ar": "يطمئن",
+          "fa": "خیال کسی را راحت کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann muss der Antrag auf Verlängerung gestellt werden?",
+          "o": [
+            "Solange die Karte noch gültig ist",
+            "Erst nach dem Ablauf der Karte",
+            "Immer im Januar"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wovon hängt ab, welche Papiere verlangt werden?",
+          "o": [
+            "Vom Alter der Person",
+            "Vom Zweck des Aufenthalts",
+            "Von der Größe der Wohnung"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum durfte Nilufar in der Wartezeit weiterarbeiten?",
+          "o": [
+            "Weil das Krankenhaus dafür bezahlt hatte",
+            "Weil die Karte schon fertig war",
+            "Weil sie den Antrag rechtzeitig gestellt hatte"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Die Wochen zwischen zwei Karten",
+      "absaetze": [
+        "Dass ihr Aufenthaltstitel im März seine Gültigkeit verlieren würde, fiel Nilufar im Januar eher zufällig auf, als sie in ihrem Krankenhaus in Hannover eine Kopie für die Personalakte abgeben sollte. Die Verlängerung muss vor Ablauf des Titels bei der *zuständigen* Ausländerbehörde beantragt werden; wie weit im Voraus man sich melden sollte, richtet sich nach den Wartezeiten vor Ort, die sehr unterschiedlich ausfallen.",
+        "Nilufar buchte über das Online-Portal ihrer Behörde einen Termin im Februar und stellte anhand der dortigen Checkliste ihre Unterlagen zusammen. Verlangt wurden ein gültiger Pass, ein digital übermitteltes biometrisches Foto, der bisherige Titel sowie Belege dafür, dass ihr *Lebensunterhalt* gesichert ist: Arbeitsvertrag und Gehaltsabrechnungen. Hinzu kamen der Mietvertrag und eine Bescheinigung der Krankenkasse. Da je nach Aufenthaltszweck weitere Dokumente gefordert werden können, ließ sie sich von ihrem Arbeitgeber *vorsorglich* bestätigen, dass ihr Arbeitsverhältnis weiterhin besteht.",
+        "Beim Termin wurden die Papiere durchgesehen, Fingerabdrücke abgenommen und die Gebühr erhoben, deren Höhe von der Art des Titels abhängt. Weil die Karte zentral hergestellt wird, war mit mehreren Wochen Wartezeit zu rechnen. Nilufar erhielt eine *Fiktionsbescheinigung*. Sie belegt in ihrem Fall, dass der bisherige Titel bis zur Entscheidung der Behörde als fortbestehend gilt, sofern der Antrag rechtzeitig gestellt wurde.",
+        "Das Papier legte Nilufar am nächsten Tag in der Personalabteilung vor, damit dort keine Lücke in den Unterlagen entstand. Ende März wurde sie *benachrichtigt*, dass die neue Karte zur Abholung bereitliege. Sie brachte die alte Karte mit, erhielt die neue und notierte das nächste Ablaufdatum im Kalender."
+      ],
+      "woerter": [
+        {
+          "de": "zuständig",
+          "en": "responsible, competent (authority)",
+          "tr": "yetkili",
+          "sq": "kompetent, përgjegjës",
+          "uk": "компетентний, відповідальний",
+          "ar": "المختص",
+          "fa": "مسئول، ذی‌صلاح"
+        },
+        {
+          "de": "der Lebensunterhalt",
+          "en": "livelihood, means of subsistence",
+          "tr": "geçim",
+          "sq": "jetesa, mjetet e jetesës",
+          "uk": "засоби до існування",
+          "ar": "نفقات المعيشة",
+          "fa": "هزینه زندگی، معاش"
+        },
+        {
+          "de": "vorsorglich",
+          "en": "as a precaution",
+          "tr": "önlem olarak",
+          "sq": "si masë paraprake",
+          "uk": "про всяк випадок, завбачливо",
+          "ar": "احتياطًا",
+          "fa": "محض احتیاط"
+        },
+        {
+          "de": "die Fiktionsbescheinigung",
+          "en": "provisional certificate that the residence title continues to apply",
+          "tr": "oturma izninin geçerliliğinin sürdüğünü gösteren geçici belge",
+          "sq": "vërtetimi i përkohshëm se leja e qëndrimit vazhdon të vlejë",
+          "uk": "тимчасова довідка про продовження дії дозволу на перебування",
+          "ar": "شهادة مؤقتة تثبت استمرار سريان تصريح الإقامة",
+          "fa": "گواهی موقت ادامه اعتبار اجازه اقامت"
+        },
+        {
+          "de": "benachrichtigen",
+          "en": "to notify",
+          "tr": "haber vermek, bilgilendirmek",
+          "sq": "njoftoj",
+          "uk": "сповіщати",
+          "ar": "يُخطر",
+          "fa": "خبر دادن، مطلع کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie fiel Nilufar das Ablaufdatum auf?",
+          "o": [
+            "Die Behörde schrieb ihr einen Brief.",
+            "Sie sollte eine Kopie für die Personalakte abgeben.",
+            "Sie wollte ins Ausland reisen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was ließ sie sich vorsorglich vom Arbeitgeber bestätigen?",
+          "o": [
+            "Dass ihr Arbeitsverhältnis weiterhin besteht",
+            "Dass ihr Mietvertrag gültig ist",
+            "Dass sie krankenversichert ist"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was belegt die Fiktionsbescheinigung?",
+          "o": [
+            "Dass die neue Karte bezahlt ist",
+            "Dass der Termin stattgefunden hat",
+            "Dass der bisherige Titel bis zur Entscheidung als fortbestehend gilt"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein Stichtag im Kalender",
+      "absaetze": [
+        "Hätte die Personalabteilung ihres Krankenhauses in Hannover nicht um eine aktuelle Kopie gebeten, wäre Nilufar das Ablaufdatum ihres Aufenthaltstitels womöglich erst deutlich später aufgefallen. So blieben ihr im Januar noch gut zwei Monate. Eine Kollegin, die das Verfahren bereits hinter sich hatte, legte ihr nahe, keinesfalls bis zur letzten Woche zu warten: *Ausschlaggebend* sei, dass der Antrag vor dem Ablauf gestellt werde; wie lange man auf einen Termin warte, hänge stark von der jeweiligen Behörde ab.",
+        "Nilufar stellte den Antrag, buchte einen Termin und arbeitete die Checkliste der Ausländerbehörde ab. Neben Pass, digital übermitteltem Lichtbild und bisherigem Titel wurden Nachweise über Einkommen, Wohnraum und Krankenversicherung verlangt. Die Liste, so stand es dort ausdrücklich, sei nicht *abschließend*; je nach Aufenthaltszweck könnten weitere Unterlagen angefordert werden. Um nicht ein zweites Mal erscheinen zu müssen, bat Nilufar ihren Arbeitgeber um eine aktuelle Bestätigung ihres Arbeitsverhältnisses und legte sämtliche Dokumente im Original und in Kopie bereit.",
+        "Der Termin selbst dauerte kaum zwanzig Minuten. Der Sachbearbeiter erklärte, die Karte werde zentral gefertigt, weshalb sie erst in einigen Wochen vorliege. Auf Nilufars Frage, ob sie in der Zwischenzeit weiterarbeiten dürfe, antwortete er, bei rechtzeitig gestelltem Antrag gelte der bisherige Titel bis zur Entscheidung als fortbestehend. Zum Beleg *händigte* er ihr eine Fiktionsbescheinigung aus. Vor einer Auslandsreise solle sie sich allerdings erkundigen, da nicht jede Art dieser Bescheinigung die *Wiedereinreise* erlaube.",
+        "Am folgenden Tag reichte Nilufar eine Kopie in der Personalabteilung ein. Ende März kam die Benachrichtigung, die Karte liege zur Abholung bereit. Am Schalter fragte sie, ob die alte Karte *eingezogen* oder entwertet zurückgegeben werde, und erhielt die neue. Noch im Flur trug Nilufar das neue Ablaufdatum in ihr Handy ein und stellte sich eine Erinnerung, die sie rechtzeitig vor diesem Tag warnen sollte."
+      ],
+      "woerter": [
+        {
+          "de": "ausschlaggebend",
+          "en": "decisive",
+          "tr": "belirleyici",
+          "sq": "vendimtar",
+          "uk": "вирішальний",
+          "ar": "حاسم",
+          "fa": "تعیین‌کننده"
+        },
+        {
+          "de": "abschließend",
+          "en": "exhaustive, final",
+          "tr": "eksiksiz, nihai",
+          "sq": "shterues, përfundimtar",
+          "uk": "вичерпний",
+          "ar": "شامل، مستوفٍ لجميع الحالات",
+          "fa": "جامع، دربرگیرندهٔ همهٔ موارد"
+        },
+        {
+          "de": "aushändigen (händigte … aus)",
+          "en": "to hand over",
+          "tr": "elden teslim etmek",
+          "sq": "dorëzoj në dorë",
+          "uk": "вручати",
+          "ar": "يسلّم باليد",
+          "fa": "به دست کسی تحویل دادن"
+        },
+        {
+          "de": "die Wiedereinreise",
+          "en": "re-entry (into the country)",
+          "tr": "ülkeye yeniden giriş",
+          "sq": "rihyrja në vend",
+          "uk": "повторний в’їзд",
+          "ar": "العودة إلى دخول البلاد",
+          "fa": "ورود مجدد به کشور"
+        },
+        {
+          "de": "einziehen",
+          "en": "to withdraw, to take back (a document)",
+          "tr": "(belgeyi) geri almak",
+          "sq": "tërheq (një dokument)",
+          "uk": "вилучати (документ)",
+          "ar": "يسحب (وثيقة)",
+          "fa": "(مدرک را) پس گرفتن و باطل کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist laut der Kollegin ausschlaggebend?",
+          "o": [
+            "Dass man einen Termin in der letzten Woche bekommt",
+            "Dass der Antrag vor dem Ablauf gestellt wird",
+            "Dass der Arbeitgeber den Antrag stellt"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was stand ausdrücklich über die Checkliste auf der Seite?",
+          "o": [
+            "Sie gelte nur für Studierende.",
+            "Sie müsse im Original abgegeben werden.",
+            "Sie sei nicht abschließend."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wozu riet der Sachbearbeiter vor einer Auslandsreise?",
+          "o": [
+            "Sich vorher zu erkundigen",
+            "Die alte Karte mitzunehmen",
+            "Einen neuen Pass zu beantragen"
+          ],
+          "c": 0
+        }
+      ]
+    }
+  }
+}

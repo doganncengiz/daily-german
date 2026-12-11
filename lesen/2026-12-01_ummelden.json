@@ -1,0 +1,433 @@
+{
+  "id": "ummelden",
+  "kurz": "Ummelden",
+  "untertitel": "Die neue Adresse online anmelden",
+  "datum": "2026-12-01",
+  "bereich": "Ämter und Papiere",
+  "texte": {
+    "A1": {
+      "titel": "Eine neue Adresse",
+      "absaetze": [
+        "Ein Beispiel aus dem Dezember 2026: Lena zieht nach Köln. Jetzt hat sie auch eine Adresse. In Deutschland muss man der Stadt die neue Adresse sagen. Das heißt „ummelden“. Dafür hat man zwei Wochen Zeit.",
+        "Viele Menschen gehen dafür zum *Amt*. Aber dort bekommt man oft lange keinen *Termin*. Man muss viele Wochen warten. Das ist ein Problem.",
+        "In ihrer Stadt geht es auch online. Lena braucht ihren *Ausweis* und ihr Handy. Sie braucht auch ein Papier von ihrem *Vermieter*. Sie macht ein Foto von dem Papier. Dann schickt sie alles online an das Amt. Später bekommt sie eine E-Mail. Das ist *kostenlos*. Sie spart den Weg zum Amt. Die Antwort muss sie trotzdem abwarten."
+      ],
+      "woerter": [
+        {
+          "de": "das Amt",
+          "en": "(government) office",
+          "tr": "resmî daire",
+          "sq": "zyra (shtetërore)",
+          "uk": "установа, відомство",
+          "ar": "الدائرة الحكومية",
+          "fa": "اداره (دولتی)"
+        },
+        {
+          "de": "der Termin",
+          "en": "appointment",
+          "tr": "randevu",
+          "sq": "takimi (i caktuar)",
+          "uk": "запис на прийом, термін",
+          "ar": "الموعد",
+          "fa": "وقت ملاقات، نوبت"
+        },
+        {
+          "de": "der Ausweis",
+          "en": "ID card",
+          "tr": "kimlik",
+          "sq": "letërnjoftimi",
+          "uk": "посвідчення особи",
+          "ar": "بطاقة الهوية",
+          "fa": "کارت شناسایی"
+        },
+        {
+          "de": "der Vermieter",
+          "en": "landlord",
+          "tr": "ev sahibi",
+          "sq": "qiradhënësi",
+          "uk": "орендодавець",
+          "ar": "المؤجِّر",
+          "fa": "صاحب‌خانه"
+        },
+        {
+          "de": "kostenlos",
+          "en": "free of charge",
+          "tr": "ücretsiz",
+          "sq": "falas",
+          "uk": "безкоштовний",
+          "ar": "مجاني",
+          "fa": "رایگان"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie viel Zeit hat man für das Ummelden?",
+          "o": [
+            "Zwei Tage",
+            "Zwei Wochen",
+            "Zwei Monate"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was ist das Problem beim Amt?",
+          "o": [
+            "Man bekommt oft lange keinen Termin.",
+            "Das Amt ist sehr teuer.",
+            "Das Amt ist in einer anderen Stadt."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was braucht Lena von ihrem Vermieter?",
+          "o": [
+            "Ein Handy",
+            "Einen Schlüssel",
+            "Ein Papier"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Ummelden ohne Warten",
+      "absaetze": [
+        "Wer in Deutschland umzieht, muss der Stadt seine neue Adresse *mitteilen*. Dafür hat man nur zwei Wochen Zeit. Früher war das oft schwierig, weil man im Bürgeramt lange auf einen Termin warten musste. In vielen Städten dauerte das mehrere Wochen.",
+        "Im Dezember 2026 war die Online-Anmeldung als Angebot für ganz Deutschland geplant. Vorher ging das nur in manchen Städten. Der Dienst kostet nichts. Man braucht einen Personalausweis mit Online-Funktion, die *Geheimzahl* dazu, ein Smartphone und eine App. Außerdem braucht man eine *Bestätigung* vom Vermieter. Davon macht man ein Foto und *lädt* es hoch.",
+        "Das Amt prüft dann alles und schickt eine E-Mail. Für den Ausweis kommt später ein kleiner *Aufkleber* mit der neuen Adresse per Post.",
+        "Aber nicht alle können den Dienst nutzen. Wenn man aus dem Ausland nach Deutschland zieht, muss man weiter zum Amt gehen. Und am Anfang machten noch nicht alle Gemeinden mit."
+      ],
+      "woerter": [
+        {
+          "de": "mitteilen",
+          "en": "to inform, to tell (officially)",
+          "tr": "bildirmek",
+          "sq": "njoftoj",
+          "uk": "повідомляти",
+          "ar": "يُبلِّغ",
+          "fa": "اطلاع دادن"
+        },
+        {
+          "de": "die Geheimzahl",
+          "en": "PIN, secret number",
+          "tr": "şifre, PIN kodu",
+          "sq": "kodi sekret, PIN-i",
+          "uk": "ПІН-код, таємний код",
+          "ar": "الرقم السري",
+          "fa": "رمز، شماره محرمانه"
+        },
+        {
+          "de": "die Bestätigung",
+          "en": "confirmation",
+          "tr": "onay belgesi, teyit",
+          "sq": "vërtetimi",
+          "uk": "підтвердження",
+          "ar": "التأكيد، الإثبات",
+          "fa": "تأییدیه"
+        },
+        {
+          "de": "hochladen (lädt … hoch)",
+          "en": "to upload",
+          "tr": "yüklemek (internete)",
+          "sq": "ngarkoj (në internet)",
+          "uk": "завантажувати (на сайт)",
+          "ar": "يرفع (ملفًّا)",
+          "fa": "بارگذاری کردن، آپلود کردن"
+        },
+        {
+          "de": "der Aufkleber",
+          "en": "sticker",
+          "tr": "çıkartma, etiket",
+          "sq": "ngjitësja",
+          "uk": "наліпка",
+          "ar": "الملصق",
+          "fa": "برچسب"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum war das Ummelden früher oft schwierig?",
+          "o": [
+            "Weil es viel Geld kostete",
+            "Weil man keinen Ausweis hatte",
+            "Weil man lange auf einen Termin warten musste"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was macht man mit der Bestätigung vom Vermieter?",
+          "o": [
+            "Man macht ein Foto und lädt es hoch.",
+            "Man schickt sie per Post.",
+            "Man bringt sie zum Vermieter zurück."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wer muss weiter zum Amt gehen?",
+          "o": [
+            "Alle Menschen ohne Smartphone-Vertrag",
+            "Menschen, die aus dem Ausland nach Deutschland ziehen",
+            "Menschen, die in Hamburg wohnen"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Der Behördengang vom Sofa aus",
+      "absaetze": [
+        "Wer umzieht, kennt das Problem: Innerhalb von zwei Wochen muss man sich bei der Stadt ummelden, aber einen Termin im Bürgeramt bekommt man oft erst nach Wochen. Seit Dezember 2026 soll dieser *Behördengang* einfacher werden, denn die elektronische Wohnsitzanmeldung soll in ganz Deutschland zum Standard werden.",
+        "Bisher war die Lage *uneinheitlich*: In manchen Städten konnte man sich online anmelden, in anderen nicht. Jetzt sollen alle Meldeämter denselben Dienst nutzen, der in Hamburg entwickelt wurde. Schon zum Start waren mehr als 3.800 Ämter *angeschlossen*, sodass rund 74 Millionen Menschen Zugang hatten. Allerdings machte noch nicht jede Gemeinde mit.",
+        "Für die Online-Anmeldung braucht man einen Personalausweis mit Online-Funktion und PIN, ein Smartphone mit der AusweisApp und ein Konto bei der BundID. Außerdem muss man die Bestätigung des Vermieters als Foto oder Scan hochladen. Das Amt prüft den *Antrag* und meldet sich per E-Mail. Die neue Adresse wird auf dem Chip im Ausweis gespeichert, den Aufkleber bekommt man per Post.",
+        "Der Dienst ist kostenlos und *freiwillig*: Wer möchte, kann weiterhin persönlich zum Amt gehen. Eine Zweitwohnung lässt sich online allerdings nicht anmelden, und wer aus dem Ausland zuzieht, braucht nach wie vor einen Termin. Die Frist von zwei Wochen gilt in jedem Fall."
+      ],
+      "woerter": [
+        {
+          "de": "der Behördengang",
+          "en": "trip to a government office",
+          "tr": "resmî daireye gitme, daire işi",
+          "sq": "vajtja në zyrat shtetërore",
+          "uk": "візит до державної установи",
+          "ar": "مراجعة الدوائر الرسمية",
+          "fa": "مراجعه به اداره"
+        },
+        {
+          "de": "uneinheitlich",
+          "en": "inconsistent, not uniform",
+          "tr": "tek tip olmayan, farklı farklı",
+          "sq": "jo i njëtrajtshëm",
+          "uk": "неоднаковий, різний",
+          "ar": "غير موحَّد",
+          "fa": "ناهمگون، غیریکسان"
+        },
+        {
+          "de": "anschließen (angeschlossen)",
+          "en": "to connect (to a system)",
+          "tr": "bağlamak (sisteme)",
+          "sq": "lidh (me sistemin)",
+          "uk": "підключати",
+          "ar": "يربط (بنظام)",
+          "fa": "وصل کردن (به سامانه)"
+        },
+        {
+          "de": "der Antrag",
+          "en": "application, request",
+          "tr": "başvuru, dilekçe",
+          "sq": "kërkesa, aplikimi",
+          "uk": "заява",
+          "ar": "الطلب",
+          "fa": "درخواست"
+        },
+        {
+          "de": "freiwillig",
+          "en": "voluntary",
+          "tr": "gönüllü, isteğe bağlı",
+          "sq": "vullnetar",
+          "uk": "добровільний",
+          "ar": "اختياري، طوعي",
+          "fa": "اختیاری، داوطلبانه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie war die Lage vor Dezember 2026?",
+          "o": [
+            "Online-Anmeldung war überall verboten.",
+            "Man konnte sich nur in manchen Städten online anmelden.",
+            "Alle Städte nutzten schon denselben Dienst."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wo wird die neue Adresse gespeichert?",
+          "o": [
+            "Auf dem Chip im Ausweis",
+            "Nur in der AusweisApp",
+            "Im Konto des Vermieters"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was kann man online nicht anmelden?",
+          "o": [
+            "Eine Wohnung in Hamburg",
+            "Eine Wohnung mit Vermieter",
+            "Eine Zweitwohnung"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Schluss mit dem Flickenteppich",
+      "absaetze": [
+        "Kaum ein Behördengang ist so alltäglich wie die Ummeldung nach einem Umzug – und kaum einer war lange so mühsam. Zwar schreibt das Gesetz vor, dass der neue Wohnsitz innerhalb von zwei Wochen gemeldet wird, doch in vielen Städten waren Termine im Bürgeramt auf Wochen hinaus *ausgebucht*. Seit Dezember 2026 soll die elektronische Wohnsitzanmeldung bundesweit *verbindlich* angeboten werden.",
+        "Damit soll ein *Flickenteppich* beseitigt werden: Ob man sich online anmelden konnte, hing bislang allein vom Wohnort ab. Künftig sollen alle Meldebehörden auf denselben, in Hamburg entwickelten Dienst zurückgreifen, der über ein zentrales Portal erreichbar ist. Zum Start waren bereits mehr als 3.800 Behörden angebunden, was rund 74 Millionen Menschen den Zugang ermöglichte. Eine feste Frist für die übrigen Gemeinden wurde allerdings nicht gesetzt.",
+        "Vorausgesetzt werden ein Personalausweis mit Online-Funktion samt sechsstelliger PIN, ein NFC-fähiges Smartphone mit der AusweisApp sowie ein BundID-Konto. Hinzu kommt die Wohnungsgeberbestätigung, die als Foto oder Scan eingereicht wird. Nach der Prüfung des Antrags wird die neue Anschrift auf dem Chip des Ausweises *hinterlegt*; der passende Aufkleber wird per Post zugestellt. Gebühren fallen nicht an.",
+        "Grenzen hat das Verfahren dennoch. Ein Nebenwohnsitz kann online nicht angemeldet werden, und wer aus dem Ausland zuzieht oder lediglich einen elektronischen Aufenthaltstitel besitzt, muss weiterhin persönlich erscheinen. Eine englische Fassung ist geplant, ein Datum steht jedoch aus. Nach offizieller Schätzung ließen sich jährlich rund 344.000 Stunden *einsparen* – vorausgesetzt, sämtliche Behörden beteiligen sich."
+      ],
+      "woerter": [
+        {
+          "de": "ausgebucht",
+          "en": "fully booked",
+          "tr": "tamamen dolu (randevu kalmamış)",
+          "sq": "i zënë plotësisht",
+          "uk": "повністю зайнятий, без вільних місць",
+          "ar": "محجوز بالكامل",
+          "fa": "کاملاً پر، بدون وقت خالی"
+        },
+        {
+          "de": "verbindlich",
+          "en": "binding, mandatory",
+          "tr": "bağlayıcı, zorunlu",
+          "sq": "i detyrueshëm",
+          "uk": "обов'язковий",
+          "ar": "مُلزِم",
+          "fa": "الزام‌آور"
+        },
+        {
+          "de": "der Flickenteppich",
+          "en": "patchwork (of different rules)",
+          "tr": "yamalı bohça (dağınık kurallar)",
+          "sq": "lara-lara rregullash, mozaik rregullash",
+          "uk": "клаптикова ковдра (строкатість правил)",
+          "ar": "خليط غير متجانس (من القواعد)",
+          "fa": "چهل‌تکه (قوانین پراکنده)"
+        },
+        {
+          "de": "hinterlegen",
+          "en": "to store, to deposit",
+          "tr": "kaydetmek, saklamak",
+          "sq": "ruaj, depozitoj",
+          "uk": "зберігати, записувати",
+          "ar": "يحفظ، يودع",
+          "fa": "ثبت کردن، ذخیره کردن"
+        },
+        {
+          "de": "einsparen",
+          "en": "to save (time, money)",
+          "tr": "tasarruf etmek",
+          "sq": "kursej",
+          "uk": "заощаджувати",
+          "ar": "يوفِّر",
+          "fa": "صرفه‌جویی کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wovon hing es bislang ab, ob man sich online anmelden konnte?",
+          "o": [
+            "Vom Wohnort",
+            "Vom Alter",
+            "Vom Vermieter"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was geschieht nach der Prüfung des Antrags?",
+          "o": [
+            "Man muss eine Gebühr überweisen.",
+            "Man bekommt einen neuen Ausweis.",
+            "Die neue Anschrift wird auf dem Chip des Ausweises hinterlegt."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Unter welcher Bedingung ließen sich rund 344.000 Stunden pro Jahr einsparen?",
+          "o": [
+            "Wenn es eine englische Fassung gibt",
+            "Wenn sich sämtliche Behörden beteiligen",
+            "Wenn die Frist von zwei Wochen entfällt"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Digitalisierung, die im Alltag ankommt",
+      "absaetze": [
+        "Wer innerhalb Deutschlands umzieht, muss der Meldebehörde binnen zwei Wochen seine neue Adresse mitteilen. In vielen Städten war ein Termin im Bürgeramt jedoch erst nach Wochen zu bekommen. Diesem Ärgernis sollte man sich künftig *entziehen* können: Für Dezember 2026 war vorgesehen, die elektronische Wohnsitzanmeldung bundesweit als einheitlichen Dienst anzubieten. Die Rede war von einem „verbindlichen Standard in ganz Deutschland“ – verbindlich freilich nur für die Behörden; für die Bürger blieb der digitale Weg freiwillig.",
+        "Zuvor hatte eine *Zersplitterung* des Angebots bestanden: In manchen Städten ließ sich der Umzug digital melden, in anderen nicht. Nun sollten sämtliche Meldebehörden auf eine in Hamburg entwickelte Lösung zurückgreifen, die über ein zentrales Portal erreichbar ist. Mehr als 3.800 Behörden seien bereits angeschlossen, hieß es zum Start; damit hätten rund 74,2 Millionen Menschen Zugang. Lückenlos war das Netz allerdings noch nicht: Nicht jede Gemeinde war *angebunden*, und eine Frist für die übrigen wurde nicht genannt.",
+        "Wer den Dienst nutzen will, benötigt einen Personalausweis mit Online-Funktion und sechsstelliger PIN, ein NFC-fähiges Smartphone mit der AusweisApp sowie ein BundID-Konto. Hochzuladen ist außerdem die Wohnungsgeberbestätigung, als Foto oder Scan. Hat die Behörde den Antrag geprüft, meldet sie sich per E-Mail. Die neue Anschrift wird auf den Chip des Ausweises geschrieben, den Aufkleber verschickt die Bundesdruckerei per Post. Gebühren fallen nicht an. Wer *ohnehin* lieber persönlich vorspricht, kann weiterhin einen Termin vereinbaren.",
+        "An Grenzen stößt das Verfahren dennoch. Ein Nebenwohnsitz lässt sich online nicht anmelden, und wer aus dem Ausland zuzieht oder lediglich einen elektronischen Aufenthaltstitel besitzt, kommt um den Gang zum Amt nicht herum. Eine englische Fassung ist geplant, ein Datum steht aber noch aus. Die Zweiwochenfrist bleibt bestehen. Nach offizieller Schätzung ließen sich jährlich rund 344.000 Stunden sparen. Ob diese Rechnung *aufgeht*, hängt an einer Bedingung: Sämtliche Behörden müssten sich beteiligen."
+      ],
+      "woerter": [
+        {
+          "de": "sich entziehen (+ Dat.)",
+          "en": "to evade, to escape (a duty)",
+          "tr": "kaçınmak, sıyrılmak",
+          "sq": "i shmangem",
+          "uk": "ухилятися від",
+          "ar": "يتهرّب من",
+          "fa": "شانه خالی کردن از، طفره رفتن از"
+        },
+        {
+          "de": "die Zersplitterung",
+          "en": "fragmentation",
+          "tr": "parçalanmışlık, dağınıklık",
+          "sq": "copëzimi, fragmentimi",
+          "uk": "роздробленість",
+          "ar": "التشتّت، التجزّؤ",
+          "fa": "پراکندگی، چندپارگی"
+        },
+        {
+          "de": "anbinden",
+          "en": "to connect to a system",
+          "tr": "sisteme bağlamak",
+          "sq": "lidh me sistemin",
+          "uk": "підключати до системи",
+          "ar": "يربط بالنظام",
+          "fa": "به سامانه متصل کردن"
+        },
+        {
+          "de": "ohnehin",
+          "en": "anyway, in any case",
+          "tr": "zaten",
+          "sq": "gjithsesi, sidoqoftë",
+          "uk": "і так, у будь-якому разі",
+          "ar": "على أي حال، أصلًا",
+          "fa": "به هر حال، در هر صورت"
+        },
+        {
+          "de": "aufgehen (die Rechnung geht auf)",
+          "en": "to work out (the plan pays off)",
+          "tr": "tutmak (hesap tutar)",
+          "sq": "del (llogaria del)",
+          "uk": "справджуватися (розрахунок виправдовується)",
+          "ar": "ينجح (تصحّ الحسابات)",
+          "fa": "درست از آب درآمدن (حساب جور درمی‌آید)"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welches Problem beschreibt der Text?",
+          "o": [
+            "Die hohen Gebühren des Online-Angebots",
+            "Lange Wartezeiten auf Termine trotz einer Zweiwochenfrist",
+            "Eine Pflicht, ausschließlich online vorzugehen"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was war noch nicht lückenlos?",
+          "o": [
+            "Die Länge der PIN",
+            "Die Ausgabe von Personalausweisen",
+            "Die Teilnahme aller Gemeinden am Online-Angebot"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Unter welcher Bedingung wurde die Zeitersparnis geschätzt?",
+          "o": [
+            "Sämtliche Behörden müssten teilnehmen.",
+            "Die Anmeldung müsste kostenpflichtig werden.",
+            "Die Frist müsste entfallen."
+          ],
+          "c": 0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,432 @@
+{
+  "id": "gehaltsabrechnung",
+  "kurz": "Gehaltsabrechnung",
+  "untertitel": "Kofi versteht sein erstes Gehalt nicht",
+  "bereich": "Arbeit und Geld",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Kofis erstes Gehalt",
+      "absaetze": [
+        "Kofi arbeitet seit einem Monat in einem Lager in Kassel. Jetzt bekommt er sein erstes *Gehalt*. In seinem Vertrag stehen 2.600 Euro. Aber auf dem Konto ist weniger Geld. Kofi versteht das nicht. Ist das ein Fehler?",
+        "Er hat einen Brief von der Firma. Das ist die Gehaltsabrechnung. Oben steht eine große Zahl: 2.600 Euro. Das ist das Gehalt *brutto*. Dann kommen viele kleine Zahlen. Das sind die *Abzüge*: die *Steuer* und die Versicherungen.",
+        "Kofi fragt Marta im Büro. Sie zeigt auf die letzte Zahl. „Das ist netto“, sagt sie. „Dieses Geld bekommst du.“ Die Firma *überweist* es auf sein Konto. Alles ist richtig. Zu Hause legt er den Brief in einen Ordner."
+      ],
+      "woerter": [
+        {
+          "de": "das Gehalt",
+          "en": "salary",
+          "tr": "maaş",
+          "sq": "paga",
+          "uk": "зарплата",
+          "ar": "الراتب",
+          "fa": "حقوق"
+        },
+        {
+          "de": "brutto",
+          "en": "gross (before deductions)",
+          "tr": "brüt",
+          "sq": "bruto",
+          "uk": "брутто (до відрахувань)",
+          "ar": "إجمالي (قبل الخصم)",
+          "fa": "ناخالص"
+        },
+        {
+          "de": "der Abzug",
+          "en": "deduction",
+          "tr": "kesinti",
+          "sq": "zbritja",
+          "uk": "відрахування",
+          "ar": "الخصم",
+          "fa": "کسر، کسورات"
+        },
+        {
+          "de": "die Steuer",
+          "en": "tax",
+          "tr": "vergi",
+          "sq": "tatimi",
+          "uk": "податок",
+          "ar": "الضريبة",
+          "fa": "مالیات"
+        },
+        {
+          "de": "überweisen",
+          "en": "to transfer (money)",
+          "tr": "havale etmek",
+          "sq": "transferoj (para)",
+          "uk": "переказувати (гроші)",
+          "ar": "يحوّل (مالًا)",
+          "fa": "واریز کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo arbeitet Kofi?",
+          "o": [
+            "In einer Bank",
+            "In einem Lager",
+            "In einem Büro"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was sind die Abzüge?",
+          "o": [
+            "Die Steuer und die Versicherungen",
+            "Die Miete und das Essen",
+            "Der Urlaub und die Pausen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welches Geld bekommt Kofi auf sein Konto?",
+          "o": [
+            "Das Gehalt brutto",
+            "Gar kein Geld",
+            "Das Gehalt netto"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Weniger Geld als im Vertrag",
+      "absaetze": [
+        "Kofi arbeitet seit einem Monat als Lagerarbeiter in Kassel. Ende des Monats kam sein erstes Gehalt. Im Arbeitsvertrag stehen 2.600 Euro, aber auf seinem Konto war weniger. Zuerst dachte Kofi, dass die Firma einen Fehler gemacht hat.",
+        "Dann ging er ins *Personalbüro* und zeigte Marta seine Gehaltsabrechnung. Sie erklärte ihm das Papier. Oben steht das Gehalt aus dem Vertrag. Davon geht zuerst die Lohnsteuer weg. Die Firma zahlt sie direkt an das *Finanzamt*. Dann kommen die *Beiträge* für vier Versicherungen: für Krankheit, Pflege, Rente und Arbeitslosigkeit. Auch die Firma zahlt einen Teil davon.",
+        "Unten steht der Nettolohn. Bei Kofi kommt genau dieses Geld auf das Konto. Kofi war froh, weil alles stimmte. Marta sagte noch, dass er die Abrechnung jeden Monat *prüfen* soll: Name, Adresse und Arbeitsstunden. Wenn etwas falsch ist, kann er zu ihr kommen. Kofi legte das Blatt zu Hause in einen Ordner. Er will alle Abrechnungen *aufbewahren*."
+      ],
+      "woerter": [
+        {
+          "de": "das Personalbüro",
+          "en": "HR office",
+          "tr": "personel bürosu",
+          "sq": "zyra e personelit",
+          "uk": "відділ кадрів",
+          "ar": "مكتب شؤون الموظفين",
+          "fa": "دفتر کارگزینی"
+        },
+        {
+          "de": "das Finanzamt",
+          "en": "tax office",
+          "tr": "vergi dairesi",
+          "sq": "zyra e tatimeve",
+          "uk": "податкова служба",
+          "ar": "مصلحة الضرائب",
+          "fa": "اداره مالیات"
+        },
+        {
+          "de": "der Beitrag",
+          "en": "contribution",
+          "tr": "prim, katkı payı",
+          "sq": "kontributi",
+          "uk": "внесок",
+          "ar": "الاشتراك",
+          "fa": "حق بیمه"
+        },
+        {
+          "de": "prüfen",
+          "en": "to check",
+          "tr": "kontrol etmek",
+          "sq": "kontrolloj",
+          "uk": "перевіряти",
+          "ar": "يراجع، يتحقّق من",
+          "fa": "بررسی کردن"
+        },
+        {
+          "de": "aufbewahren",
+          "en": "to keep, to store",
+          "tr": "saklamak",
+          "sq": "ruaj",
+          "uk": "зберігати",
+          "ar": "يحتفظ بـ",
+          "fa": "نگه داشتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was dachte Kofi zuerst?",
+          "o": [
+            "Dass die Firma einen Fehler gemacht hat",
+            "Dass er zu viel Geld bekommen hat",
+            "Dass sein Konto geschlossen ist"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wer zahlt die Lohnsteuer an das Finanzamt?",
+          "o": [
+            "Kofi selbst, jeden Monat bar",
+            "Die Krankenkasse",
+            "Die Firma, direkt"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was soll Kofi jeden Monat tun?",
+          "o": [
+            "Einen neuen Vertrag unterschreiben",
+            "Die Abrechnung prüfen",
+            "Zum Finanzamt gehen"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Vom Brutto zum Netto",
+      "absaetze": [
+        "Als Kofi nach seinem ersten Monat im Lager auf sein Konto schaute, erschrak er. In seinem Arbeitsvertrag war ein Gehalt von 2.600 Euro vereinbart, doch überwiesen hatte die Firma in Kassel deutlich weniger. Weil er einen Fehler vermutete, nahm er die Gehaltsabrechnung mit ins Personalbüro.",
+        "Marta, die dort für die Abrechnungen zuständig ist, ging das Blatt mit ihm durch. Im oberen Teil stehen Kofis persönliche Daten: seine Adresse, seine Krankenkasse, seine Steuer-Identifikationsnummer und die Steuerklasse. Kofi ist *ledig*, kinderlos und hat nur diese Stelle: Für ihn gilt Steuerklasse I. Darunter steht das Bruttogehalt, von dem die Abzüge berechnet werden.",
+        "Der erste Abzug ist die Lohnsteuer, die der Arbeitgeber *einbehält* und an das Finanzamt weiterleitet. Danach folgen die Beiträge zur Sozialversicherung, also zur Kranken-, Pflege-, Renten- und Arbeitslosenversicherung. Marta erklärte, dass der Arbeitgeber *zusätzlich* einen eigenen Anteil bezahlt. Kirchensteuer zahlen nur Mitglieder bestimmter Kirchen; bei Kofi stand in dieser Zeile nichts.",
+        "Ganz unten fand er den *Auszahlungsbetrag*, der genau zu seinem Kontoauszug passte. Die Abrechnung war also richtig. Marta riet ihm, alle Abrechnungen zu sammeln, weil zum Beispiel Vermieter oft danach fragen. Kofi bedankte sich und *heftete* das Blatt am Abend in einem Ordner ab."
+      ],
+      "woerter": [
+        {
+          "de": "ledig",
+          "en": "single, unmarried",
+          "tr": "bekâr",
+          "sq": "beqar",
+          "uk": "неодружений",
+          "ar": "أعزب",
+          "fa": "مجرد"
+        },
+        {
+          "de": "einbehalten",
+          "en": "to withhold",
+          "tr": "kesmek, alıkoymak",
+          "sq": "mbaj (nga paga)",
+          "uk": "утримувати (із зарплати)",
+          "ar": "يقتطع",
+          "fa": "کسر کردن (از حقوق)"
+        },
+        {
+          "de": "zusätzlich",
+          "en": "in addition",
+          "tr": "ek olarak",
+          "sq": "shtesë, përveç kësaj",
+          "uk": "додатково",
+          "ar": "إضافةً إلى ذلك",
+          "fa": "علاوه بر این"
+        },
+        {
+          "de": "der Auszahlungsbetrag",
+          "en": "amount paid out",
+          "tr": "ödenen tutar",
+          "sq": "shuma e paguar",
+          "uk": "сума до виплати",
+          "ar": "المبلغ المدفوع",
+          "fa": "مبلغ پرداختی"
+        },
+        {
+          "de": "abheften (heftete … ab)",
+          "en": "to file",
+          "tr": "dosyalamak",
+          "sq": "arkivoj në dosje",
+          "uk": "підшивати (до папки)",
+          "ar": "يحفظ في ملف",
+          "fa": "در پوشه بایگانی کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welche Steuerklasse hat Kofi und warum?",
+          "o": [
+            "Steuerklasse eins, weil er neu in der Firma ist",
+            "Steuerklasse I: ledig, kinderlos und nur diese Stelle",
+            "Keine, weil er im Lager arbeitet"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was stand bei Kofi in der Zeile für die Kirchensteuer?",
+          "o": [
+            "Derselbe Betrag wie bei der Lohnsteuer",
+            "Der Name seiner Krankenkasse",
+            "Nichts"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum soll Kofi die Abrechnungen sammeln?",
+          "o": [
+            "Weil zum Beispiel Vermieter oft danach fragen",
+            "Weil Marta sie jeden Monat zurückhaben möchte",
+            "Weil er sie zur Krankenkasse bringen muss"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Zeile für Zeile durch die Abrechnung",
+      "absaetze": [
+        "Der Blick auf den Kontostand nach dem ersten Arbeitsmonat *ernüchterte* Kofi. Vereinbart war mit dem Kasseler Logistikunternehmen ein Monatsgehalt von 2.600 Euro, überwiesen worden war jedoch ein deutlich geringerer Betrag. In der Annahme, es liege ein Fehler vor, wandte sich der Lagerarbeiter mit seiner Gehaltsabrechnung an das Personalbüro.",
+        "Dort wurde ihm das Dokument von Marta, der zuständigen Sachbearbeiterin, Zeile für Zeile erläutert. Im Kopf der Abrechnung sind die Angaben aufgeführt, nach denen gerechnet wird: Steuerklasse, Steuer-Identifikationsnummer, Krankenkasse und Eintrittsdatum. Als kinderloser Lediger mit nur dieser Stelle ist Kofi Steuerklasse I *zugeordnet*. Ausgangspunkt jeder Berechnung ist das Bruttogehalt; hinzu kämen in anderen Monaten gegebenenfalls Zuschläge, etwa für Nachtschichten.",
+        "Vom Brutto wird zunächst die Lohnsteuer abgezogen, deren Höhe sich nach Einkommen und Steuerklasse richtet und die der Arbeitgeber unmittelbar an das Finanzamt *abführt*. Es folgen die Arbeitnehmeranteile zur Kranken-, Pflege-, Renten- und Arbeitslosenversicherung. Marta wies darauf hin, dass der Beitrag zur Krankenversicherung je nach Kasse etwas unterschiedlich ausfällt und dass der Betrieb zu allen vier Versicherungen einen eigenen Anteil leistet, der in Kofis Abrechnung *gesondert* ausgewiesen wird. Die Zeile für die Kirchensteuer blieb leer, da diese nur bei Mitgliedern bestimmter Religionsgemeinschaften erhoben wird.",
+        "Am Ende der Aufstellung stand der Auszahlungsbetrag, und er stimmte auf den Cent mit der Überweisung überein. Ein Fehler lag also nicht vor. Marta empfahl ihm, die Abrechnungen dennoch monatlich zu kontrollieren und aufzuheben, da sie häufig als *Einkommensnachweis* verlangt werden, beispielsweise bei der Wohnungssuche. Kofi legte noch am selben Abend einen Ordner dafür an."
+      ],
+      "woerter": [
+        {
+          "de": "ernüchtern",
+          "en": "to disillusion, to bring down to earth",
+          "tr": "hayal kırıklığına uğratmak",
+          "sq": "zhgënjej, kthjelloj",
+          "uk": "розчарувати, протверезити",
+          "ar": "يخيّب الأمل",
+          "fa": "سرخورده کردن"
+        },
+        {
+          "de": "zuordnen",
+          "en": "to assign",
+          "tr": "dahil etmek, atamak",
+          "sq": "caktoj, klasifikoj",
+          "uk": "відносити (до)",
+          "ar": "يصنّف ضمن",
+          "fa": "در دسته‌ای قرار دادن"
+        },
+        {
+          "de": "abführen",
+          "en": "to pay over (tax to the authorities)",
+          "tr": "(vergiyi) aktarmak, ödemek",
+          "sq": "derdh (tatimin)",
+          "uk": "перераховувати (податок)",
+          "ar": "يورّد (الضريبة)",
+          "fa": "واریز کردن (مالیات به دولت)"
+        },
+        {
+          "de": "gesondert",
+          "en": "separately",
+          "tr": "ayrı olarak",
+          "sq": "veçmas",
+          "uk": "окремо",
+          "ar": "على حدة",
+          "fa": "جداگانه"
+        },
+        {
+          "de": "der Einkommensnachweis",
+          "en": "proof of income",
+          "tr": "gelir belgesi",
+          "sq": "vërtetimi i të ardhurave",
+          "uk": "довідка про доходи",
+          "ar": "إثبات الدخل",
+          "fa": "گواهی درآمد"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welche Angaben stehen im Kopf der Abrechnung?",
+          "o": [
+            "Die Namen aller Kollegen im Lager",
+            "Die Öffnungszeiten des Personalbüros",
+            "Steuerklasse, Steuer-Identifikationsnummer, Krankenkasse und Eintrittsdatum"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wonach richtet sich die Höhe der Lohnsteuer?",
+          "o": [
+            "Nach Einkommen und Steuerklasse",
+            "Nach der Größe des Betriebs",
+            "Nach der gewählten Krankenkasse"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wozu werden Abrechnungen häufig verlangt?",
+          "o": [
+            "Als Fahrkarte für den Weg zur Arbeit",
+            "Als Einkommensnachweis, etwa bei der Wohnungssuche",
+            "Als Ersatz für den Arbeitsvertrag"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Was zwischen Vertrag und Konto liegt",
+      "absaetze": [
+        "Hätte man Kofi vor seinem ersten Zahltag gefragt, was er verdiene, so hätte er ohne Zögern 2.600 Euro genannt, den Betrag, der in seinem Arbeitsvertrag mit einem Kasseler Logistikunternehmen steht. Umso größer war seine *Verblüffung*, als auf dem Konto eine erheblich kleinere Summe einging. Er nahm an, im Büro sei etwas durcheinandergeraten, und erschien am nächsten Morgen mit der Abrechnung in der Hand bei Marta im Personalbüro.",
+        "Sie versicherte ihm, ein Irrtum sei unwahrscheinlich, man könne das Blatt aber gern gemeinsam durchgehen. Zunächst lenkte sie seinen Blick auf den Kopf des Dokuments, wo die Merkmale stehen, die der Berechnung *zugrunde liegen*: Steuerklasse, Steuer-Identifikationsnummer, Krankenkasse. Stimme hier etwas nicht, so könne das die berechneten Abzüge verändern, weshalb er gerade diese Angaben prüfen solle. Kofi, ledig, kinderlos und nur hier beschäftigt, fand sich zutreffend in Steuerklasse I wieder.",
+        "Dann folgte der Weg vom Brutto zum Netto. Die Lohnsteuer, erläuterte Marta, werde vom Arbeitgeber einbehalten und an das Finanzamt weitergeleitet; ob er im Jahr zu viel gezahlt habe, lasse sich später über eine Steuererklärung klären. Hinzu kämen die Arbeitnehmeranteile zur Kranken-, Pflege-, Renten- und Arbeitslosenversicherung, deren genaue Höhe unter anderem von der gewählten Krankenkasse abhänge. Dass der Betrieb seinerseits Beiträge *entrichtet*, die Kofi nie auf dem Konto sähe, war ihm neu. Die leere Zeile für die Kirchensteuer erklärte sich dadurch, dass er keiner Religionsgemeinschaft *angehört*, für die sie erhoben wird.",
+        "Blieb der Auszahlungsbetrag, der sich mit der Überweisung *deckte*. Marta fügte hinzu, er möge die Abrechnungen sorgfältig aufbewahren, denn Vermieter und Banken ließen sich gern die letzten Monate vorlegen, und nach Jahresende komme eine Lohnsteuerbescheinigung hinzu. Kofi bedankte sich, kaufte in der Mittagspause einen Ordner und legte die erste Abrechnung hinein."
+      ],
+      "woerter": [
+        {
+          "de": "die Verblüffung",
+          "en": "astonishment",
+          "tr": "şaşkınlık",
+          "sq": "habia",
+          "uk": "подив, спантеличення",
+          "ar": "الذهول",
+          "fa": "بهت، شگفتی"
+        },
+        {
+          "de": "zugrunde liegen",
+          "en": "to form the basis of",
+          "tr": "temelini oluşturmak",
+          "sq": "qëndroj në themel të",
+          "uk": "лежати в основі",
+          "ar": "يكون أساسًا لـ",
+          "fa": "مبنای چیزی بودن"
+        },
+        {
+          "de": "entrichten",
+          "en": "to pay (formal)",
+          "tr": "ödemek (resmî dil)",
+          "sq": "paguaj (zyrtarisht)",
+          "uk": "сплачувати",
+          "ar": "يسدّد",
+          "fa": "پرداخت کردن (رسمی)"
+        },
+        {
+          "de": "angehören (+ Dativ)",
+          "en": "to belong to, to be a member of",
+          "tr": "mensup olmak, üyesi olmak",
+          "sq": "i përkas",
+          "uk": "належати до",
+          "ar": "ينتمي إلى",
+          "fa": "عضو بودن، تعلق داشتن به"
+        },
+        {
+          "de": "sich decken (mit)",
+          "en": "to match, to coincide with",
+          "tr": "örtüşmek, birebir uymak",
+          "sq": "përputhem me",
+          "uk": "збігатися з",
+          "ar": "يتطابق مع",
+          "fa": "مطابقت داشتن با"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum soll Kofi gerade die Angaben im Kopf prüfen?",
+          "o": [
+            "Weil sie jeden Monat neu vergeben werden",
+            "Weil ein Fehler dort die berechneten Abzüge verändern könnte",
+            "Weil sie nur dort handschriftlich eingetragen sind"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was war Kofi neu?",
+          "o": [
+            "Dass er ledig ist",
+            "Dass er ein Konto braucht",
+            "Dass der Betrieb seinerseits Beiträge entrichtet"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was kommt laut Marta nach Jahresende hinzu?",
+          "o": [
+            "Eine Lohnsteuerbescheinigung",
+            "Ein neuer Arbeitsvertrag",
+            "Eine zweite Krankenkasse"
+          ],
+          "c": 0
+        }
+      ]
+    }
+  }
+}

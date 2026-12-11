@@ -26,17 +26,16 @@ English source meanings and simple German learner definitions.
 ## Generating lesson audio
 
 ```sh
-python3 -m venv .venv-audio  # once
-./.venv-audio/bin/pip install piper-tts lameenc  # once
-./.venv-audio/bin/python3 generate_audio.py
+python3 generate_audio.py            # lesson Lesetext cards (Azure)
+python3 generate_sprechen_audio.py   # Sprechen model dialogues (Azure)
 ```
 
 Run this before `build_site.py` whenever a lesson is added or its reading text
 changes. It is incremental: `audio/manifest.json` records a fingerprint of the
 text, voice, and synthesis settings, so unchanged MP3s are skipped and stale
-ones are regenerated automatically. Generation is free and runs fully offline
-after the voice model has been downloaded. See AGENTS.md's "Read-aloud"
-section for details.
+ones are regenerated automatically. It needs the Azure key in `.env` and
+counts against the free tier's 500,000 characters a month
+(`azure_usage.json`). See AGENTS.md's "Read-aloud" section for details.
 
 ## Publishing
 

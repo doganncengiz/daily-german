@@ -1,0 +1,432 @@
+{
+  "id": "notruf",
+  "kurz": "Notruf",
+  "untertitel": "Yusuf ruft für seine Nachbarin die 112",
+  "bereich": "Gesundheit und Alltag",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Yusuf ruft die 112 an",
+      "absaetze": [
+        "Yusuf wohnt in Freiburg. Am Abend hört er ein lautes Geräusch im Haus. Er öffnet die Tür. Seine *Nachbarin* Frau Brandt liegt auf der *Treppe*. Sie kann nicht aufstehen. Ihr Bein tut sehr weh.",
+        "Yusuf nimmt sein Handy und wählt die 112. Das ist die Nummer für den *Rettungsdienst* und die Feuerwehr. Die Nummer der Polizei ist die 110. Ein Mann am Telefon fragt: „Wo sind Sie? Was ist passiert?“ Yusuf spricht langsam. Er sagt die Straße und die Hausnummer. Er sagt: „Eine Frau ist *gefallen*.“",
+        "Der Mann sagt: „Der Rettungswagen kommt. Bleiben Sie bei der Frau.“ Yusuf wartet bei Frau Brandt. Nach kurzer Zeit kommt *Hilfe*."
+      ],
+      "woerter": [
+        {
+          "de": "die Nachbarin",
+          "en": "neighbour (female)",
+          "tr": "komşu (kadın)",
+          "sq": "fqinja",
+          "uk": "сусідка",
+          "ar": "الجارة",
+          "fa": "همسایه (زن)"
+        },
+        {
+          "de": "die Treppe",
+          "en": "stairs",
+          "tr": "merdiven",
+          "sq": "shkallët",
+          "uk": "сходи",
+          "ar": "الدَّرَج",
+          "fa": "پله‌ها"
+        },
+        {
+          "de": "der Rettungsdienst",
+          "en": "ambulance service",
+          "tr": "ambulans servisi, acil sağlık hizmeti",
+          "sq": "shërbimi i urgjencës",
+          "uk": "швидка допомога",
+          "ar": "خدمة الإسعاف",
+          "fa": "خدمات اورژانس"
+        },
+        {
+          "de": "fallen",
+          "en": "to fall",
+          "tr": "düşmek",
+          "sq": "bie, rrëzohem",
+          "uk": "падати",
+          "ar": "يسقط",
+          "fa": "افتادن"
+        },
+        {
+          "de": "die Hilfe",
+          "en": "help",
+          "tr": "yardım",
+          "sq": "ndihma",
+          "uk": "допомога",
+          "ar": "المساعدة",
+          "fa": "کمک"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo liegt Frau Brandt?",
+          "o": [
+            "Auf der Treppe",
+            "Im Bett",
+            "Auf der Straße"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche Nummer hat die Polizei?",
+          "o": [
+            "112",
+            "116",
+            "110"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was sagt Yusuf am Telefon?",
+          "o": [
+            "Seinen Beruf",
+            "Die Straße und die Hausnummer",
+            "Die Nummer der Polizei"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Ein Notfall im Treppenhaus",
+      "absaetze": [
+        "Yusuf wohnt seit einem Jahr in Freiburg. An einem Abend hörte er im Treppenhaus einen lauten *Schrei*. Er lief hinaus und sah seine Nachbarin Frau Brandt. Sie lag auf der Treppe und konnte nicht aufstehen, weil ihr Bein sehr wehtat.",
+        "Yusuf wusste aus dem Deutschkurs: Bei einem *Notfall* ruft man die 112 an. Dann kommen Rettungsdienst oder Feuerwehr. Die Polizei hat die Nummer 110. Beide Nummern sind *kostenlos*. Er wählte die 112. Ein Mann meldete sich und stellte Fragen: Wo ist es passiert? Was ist passiert? Wie viele Personen sind *verletzt*?",
+        "Yusuf war nervös, aber er sprach langsam und deutlich. Er nannte die Adresse und das Stockwerk. Er sagte, dass eine ältere Frau gefallen ist. Der Mann sagte, dass Yusuf nicht *auflegen* soll, weil er noch Fragen hat. Dann schickte er einen Rettungswagen. Yusuf blieb bei Frau Brandt und gab ihr eine Decke. Wenig später kamen die Sanitäter."
+      ],
+      "woerter": [
+        {
+          "de": "der Schrei",
+          "en": "scream",
+          "tr": "çığlık",
+          "sq": "britma",
+          "uk": "крик",
+          "ar": "الصرخة",
+          "fa": "فریاد"
+        },
+        {
+          "de": "der Notfall",
+          "en": "emergency",
+          "tr": "acil durum",
+          "sq": "rasti urgjent",
+          "uk": "невідкладний випадок",
+          "ar": "حالة الطوارئ",
+          "fa": "وضعیت اضطراری"
+        },
+        {
+          "de": "kostenlos",
+          "en": "free of charge",
+          "tr": "ücretsiz",
+          "sq": "falas",
+          "uk": "безкоштовний",
+          "ar": "مجاني",
+          "fa": "رایگان"
+        },
+        {
+          "de": "verletzt",
+          "en": "injured",
+          "tr": "yaralı",
+          "sq": "i lënduar",
+          "uk": "травмований, поранений",
+          "ar": "مصاب",
+          "fa": "آسیب‌دیده، مجروح"
+        },
+        {
+          "de": "auflegen",
+          "en": "to hang up",
+          "tr": "telefonu kapatmak",
+          "sq": "mbyll telefonin",
+          "uk": "покласти слухавку",
+          "ar": "يُنهي المكالمة",
+          "fa": "تلفن را قطع کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Woher kannte Yusuf die Nummer 112?",
+          "o": [
+            "Von Frau Brandt",
+            "Aus dem Deutschkurs",
+            "Von der Polizei"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum sollte Yusuf nicht auflegen?",
+          "o": [
+            "Der Mann hatte noch Fragen.",
+            "Das Gespräch kostet sonst Geld.",
+            "Frau Brandt wollte telefonieren."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was gab Yusuf Frau Brandt?",
+          "o": [
+            "Ein Glas Wasser",
+            "Sein Handy",
+            "Eine Decke"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Die Fragen der Leitstelle",
+      "absaetze": [
+        "An einem Winterabend hörte Yusuf, der seit einem Jahr in Freiburg lebt, im Treppenhaus einen Schrei. Als er die Wohnungstür öffnete, sah er seine Nachbarin Frau Brandt, die auf den Stufen *gestürzt* war. Sie war wach und konnte sprechen, hatte aber starke Schmerzen im Bein und kam nicht mehr hoch.",
+        "Yusuf überlegte kurz, welche Nummer die richtige war. Unter der 112 erreicht man Rettungsdienst und Feuerwehr, unter der 110 die Polizei, zum Beispiel bei einem Einbruch oder einer *Schlägerei*. Hier ging es um eine Verletzung, also wählte er die 112.",
+        "Der Mitarbeiter der *Leitstelle* führte ihn mit Fragen durch das Gespräch. Yusuf nannte zuerst den Ort: Straße, Hausnummer und Stockwerk. Dann beschrieb er, was passiert war und dass eine Person verletzt war. Der Mitarbeiter wollte außerdem wissen, ob Frau Brandt *bei Bewusstsein* war und wie alt sie ungefähr ist. Yusuf legte nicht auf, sondern wartete, bis alle *Rückfragen* beantwortet waren.",
+        "Am Ende sagte der Mitarbeiter, dass ein Rettungswagen unterwegs war. Yusuf sollte die Nachbarin nicht allein lassen und sie warm halten. Er holte eine Decke und bat einen anderen Nachbarn, unten die Haustür zu öffnen und den Sanitätern den Weg zu zeigen. Kurz darauf trugen sie Frau Brandt zum Wagen."
+      ],
+      "woerter": [
+        {
+          "de": "stürzen",
+          "en": "to fall (heavily)",
+          "tr": "düşmek",
+          "sq": "rrëzohem",
+          "uk": "впасти",
+          "ar": "يقع، يسقط",
+          "fa": "زمین خوردن"
+        },
+        {
+          "de": "die Schlägerei",
+          "en": "brawl, fight",
+          "tr": "kavga, dövüş",
+          "sq": "rrahja, përleshja",
+          "uk": "бійка",
+          "ar": "العراك، المشاجرة",
+          "fa": "کتک‌کاری، زدوخورد"
+        },
+        {
+          "de": "die Leitstelle",
+          "en": "emergency dispatch centre",
+          "tr": "acil çağrı merkezi",
+          "sq": "qendra e thirrjeve të urgjencës",
+          "uk": "диспетчерський центр екстрених служб",
+          "ar": "مركز توجيه الطوارئ",
+          "fa": "مرکز پیام اورژانس"
+        },
+        {
+          "de": "bei Bewusstsein",
+          "en": "conscious",
+          "tr": "bilinci açık",
+          "sq": "me vetëdije",
+          "uk": "при свідомості",
+          "ar": "في كامل وعيه",
+          "fa": "هوشیار"
+        },
+        {
+          "de": "die Rückfrage",
+          "en": "follow-up question",
+          "tr": "ek soru",
+          "sq": "pyetja shtesë",
+          "uk": "уточнювальне запитання",
+          "ar": "سؤال استيضاحي",
+          "fa": "پرسش تکمیلی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann wählt man die 110?",
+          "o": [
+            "Bei einer Verletzung im Treppenhaus",
+            "Bei einem Feuer",
+            "Zum Beispiel bei einem Einbruch oder einer Schlägerei"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was nannte Yusuf am Telefon zuerst?",
+          "o": [
+            "Den Ort",
+            "Sein Alter",
+            "Den Namen der Nachbarin"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Worum bat Yusuf einen anderen Nachbarn?",
+          "o": [
+            "Die Polizei zu rufen",
+            "Die Haustür zu öffnen und den Sanitätern den Weg zu zeigen",
+            "Frau Brandt nach oben zu tragen"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Welche Nummer in welchem Fall",
+      "absaetze": [
+        "Yusuf, seit einem Jahr in Freiburg zu Hause, saß an einem Winterabend über seinen Unterlagen, als aus dem Treppenhaus ein *dumpfer* Schlag und gleich darauf ein Schrei zu hören waren. Auf dem Treppenabsatz fand er seine Nachbarin Frau Brandt. Sie war ansprechbar, klagte jedoch über heftige Schmerzen im Bein und konnte sich nicht aufrichten.",
+        "Im Integrationskurs war besprochen worden, welche Nummer in welchem Fall gewählt wird: die 112 für Rettungsdienst und Feuerwehr, die 110 für die Polizei, etwa bei einem Einbruch oder einer Bedrohung. Beide sind rund um die Uhr und kostenlos erreichbar; die 112 gilt zudem in der gesamten Europäischen Union. Für nicht lebensbedrohliche Beschwerden, die außerhalb der Sprechzeiten nicht warten können, gibt es den ärztlichen *Bereitschaftsdienst* unter der 116 117. Da Frau Brandt *offensichtlich* schnelle Hilfe brauchte, wählte Yusuf die 112.",
+        "Die Leitstelle meldete sich sofort. Der Disponent fragte zunächst nach dem genauen Ort, dann nach dem *Hergang* und nach der Zahl der Verletzten. Yusuf nannte Straße, Hausnummer und Stockwerk und schilderte den Sturz in kurzen Sätzen. Es folgten Rückfragen zum Zustand der Nachbarin: ob sie atme, ob sie blute, ob sie klar antworte. Das Gespräch wurde erst beendet, als der Disponent keine weiteren Fragen hatte.",
+        "Bis zum Eintreffen des Rettungswagens sollte Frau Brandt möglichst nicht bewegt und warm gehalten werden. Yusuf legte ihr eine Decke um, während ein Nachbar die Haustür öffnete und die Sanitäter nach oben *lotste*. Wenige Minuten später wurde Frau Brandt versorgt und ins Krankenhaus gebracht."
+      ],
+      "woerter": [
+        {
+          "de": "dumpf",
+          "en": "dull, muffled",
+          "tr": "boğuk",
+          "sq": "i mbytur",
+          "uk": "глухий",
+          "ar": "مكتوم",
+          "fa": "خفه، بم"
+        },
+        {
+          "de": "der Bereitschaftsdienst",
+          "en": "on-call (out-of-hours) medical service",
+          "tr": "nöbetçi hekim hizmeti",
+          "sq": "shërbimi mjekësor i kujdestarisë",
+          "uk": "чергова медична служба",
+          "ar": "الخدمة الطبية المناوبة",
+          "fa": "خدمات پزشکی کشیک"
+        },
+        {
+          "de": "offensichtlich",
+          "en": "obviously",
+          "tr": "belli ki, açıkça",
+          "sq": "qartazi, dukshëm",
+          "uk": "очевидно",
+          "ar": "من الواضح",
+          "fa": "آشکارا"
+        },
+        {
+          "de": "der Hergang",
+          "en": "course of events",
+          "tr": "olayın oluş şekli",
+          "sq": "rrjedha e ngjarjes",
+          "uk": "перебіг подій",
+          "ar": "مجرى الحادثة",
+          "fa": "چگونگی وقوع حادثه"
+        },
+        {
+          "de": "lotsen",
+          "en": "to guide, to direct",
+          "tr": "yol göstermek, yönlendirmek",
+          "sq": "drejtoj, udhëzoj",
+          "uk": "провести, спрямувати",
+          "ar": "يرشد، يوجّه",
+          "fa": "راهنمایی کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wofür gibt es die 116 117?",
+          "o": [
+            "Für die Feuerwehr",
+            "Für dringende, nicht lebensbedrohliche Beschwerden außerhalb der Sprechzeiten",
+            "Für die Polizei"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wonach fragte der Disponent zunächst?",
+          "o": [
+            "Nach Yusufs Beruf",
+            "Nach der Krankenkasse der Nachbarin",
+            "Nach dem genauen Ort"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wann wurde das Gespräch beendet?",
+          "o": [
+            "Als der Disponent keine weiteren Fragen hatte",
+            "Sobald Yusuf die Adresse genannt hatte",
+            "Als der Rettungswagen eintraf"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Die richtigen Worte am Telefon",
+      "absaetze": [
+        "Später sagte Yusuf, er habe in jenem Augenblick weniger Angst vor dem Unfall selbst gehabt als davor, am Telefon nicht die richtigen Worte zu finden. An einem Winterabend hatte er im Treppenhaus seines Freiburger Wohnhauses einen Schlag und einen Schrei gehört und seine Nachbarin Frau Brandt auf dem Treppenabsatz gefunden: bei Bewusstsein, aber außerstande, das Bein zu *belasten*.",
+        "Welche Nummer zu wählen sei, wusste er: die 112, unter der Rettungsdienst und Feuerwehr erreichbar sind, nicht die 110, die zur Polizei führt und etwa bei einem Einbruch die richtige Wahl wäre. Bei nicht lebensbedrohlichen Beschwerden, die nicht bis zur nächsten Sprechzeit warten können, hilft die 116 117. Eine *harmlose* Erkältung kann dagegen oft warten. Hier jedoch duldete die Sache keinen *Aufschub*.",
+        "Seine Sorge erwies sich als unbegründet, denn der Disponent der Leitstelle nahm ihm die Gesprächsführung ab. Wo genau er sich befinde, wollte dieser als Erstes wissen, dann, was geschehen sei und wie viele Menschen verletzt seien. Yusuf nannte Straße, Hausnummer und Stockwerk, beschrieb den Sturz und beantwortete die Rückfragen, ob die Verletzte ansprechbar sei, normal atme und blute. Er solle keinesfalls von sich aus auflegen, hatte der Disponent gleich zu Beginn gesagt; das Gespräch beende die Leitstelle.",
+        "Der Rettungswagen sei bereits unterwegs, hieß es schließlich. Bis dahin möge er die Nachbarin nicht bewegen, sie zudecken und mit ihr sprechen. Yusuf holte eine Decke und bat den Mieter aus dem Erdgeschoss, die Haustür offen zu halten und die Sanitäter heraufzuschicken. Als diese eintrafen, *schilderte* er ihnen in wenigen Sätzen, was er beobachtet hatte. Frau Brandt wurde *geschient*, auf eine Trage gelegt und ins Krankenhaus gefahren. Yusuf schloss ihre Wohnungstür ab und verwahrte den Schlüssel, wie sie ihn gebeten hatte."
+      ],
+      "woerter": [
+        {
+          "de": "belasten",
+          "en": "to put weight on",
+          "tr": "(bacağa) yük vermek",
+          "sq": "ngarkoj, mbështetem mbi (këmbën)",
+          "uk": "навантажувати, спиратися на",
+          "ar": "يحمّل وزنًا على",
+          "fa": "وزن انداختن روی"
+        },
+        {
+          "de": "harmlos",
+          "en": "harmless, minor",
+          "tr": "zararsız, hafif",
+          "sq": "i padëmshëm, i lehtë",
+          "uk": "незначний, безпечний",
+          "ar": "بسيط، غير خطير",
+          "fa": "بی‌خطر، جزئی"
+        },
+        {
+          "de": "der Aufschub",
+          "en": "delay, postponement",
+          "tr": "erteleme, gecikme",
+          "sq": "shtyrja",
+          "uk": "зволікання, відстрочка",
+          "ar": "التأجيل",
+          "fa": "تأخیر، تعویق"
+        },
+        {
+          "de": "schildern",
+          "en": "to describe, to recount",
+          "tr": "anlatmak, tasvir etmek",
+          "sq": "përshkruaj",
+          "uk": "описувати, розповідати",
+          "ar": "يصف، يروي",
+          "fa": "شرح دادن"
+        },
+        {
+          "de": "schienen",
+          "en": "to put in a splint",
+          "tr": "atele almak",
+          "sq": "imobilizoj me shinë",
+          "uk": "накладати шину",
+          "ar": "يضع جبيرة",
+          "fa": "آتل بستن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wovor hatte Yusuf nach eigener Aussage am meisten Angst?",
+          "o": [
+            "Vor der Polizei",
+            "Vor dem Unfall selbst",
+            "Davor, am Telefon nicht die richtigen Worte zu finden"
+          ],
+          "c": 2
+        },
+        {
+          "q": "In welchem Fall wäre die 116 117 zuständig gewesen?",
+          "o": [
+            "Bei dringenden, nicht lebensbedrohlichen Beschwerden außerhalb der Sprechzeiten",
+            "Bei einem Einbruch",
+            "Bei einem Feuer im Haus"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wer beendet laut Disponent das Gespräch?",
+          "o": [
+            "Der Anrufer",
+            "Die Leitstelle",
+            "Die Sanitäter"
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

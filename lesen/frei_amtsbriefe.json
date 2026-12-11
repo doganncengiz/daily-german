@@ -1,0 +1,433 @@
+{
+  "id": "amtsbriefe",
+  "kurz": "Briefe vom Amt",
+  "untertitel": "Daria findet einen Fehler in ihrem Bescheid",
+  "bereich": "Ämter und Papiere",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Daria bekommt einen Brief",
+      "absaetze": [
+        "Daria wohnt in Leipzig. Heute ist ein Brief im *Briefkasten*. Der Brief kommt vom Amt. Daria öffnet ihn sofort. Der Text ist lang und schwer. Sie versteht nicht alles.",
+        "Daria liest langsam. Oben rechts steht eine lange *Nummer*. Das ist das Aktenzeichen. Mit dieser Nummer findet das Amt ihre Papiere. Unten steht ein *Datum*. Bis zu diesem Tag kann Daria antworten. Das ist die Frist.",
+        "Daria schreibt das Datum in ihren *Kalender*. Dann liest sie weiter. Im Brief ist ein *Fehler*: Ihre Miete ist falsch. Daria schreibt dem Amt eine Antwort. Oben auf das Blatt schreibt sie die Nummer. Sie macht eine Kopie und bringt den Brief zur Post."
+      ],
+      "woerter": [
+        {
+          "de": "der Briefkasten",
+          "en": "mailbox",
+          "tr": "posta kutusu",
+          "sq": "kutia postare",
+          "uk": "поштова скринька",
+          "ar": "صندوق البريد",
+          "fa": "صندوق پست"
+        },
+        {
+          "de": "die Nummer",
+          "en": "number",
+          "tr": "numara",
+          "sq": "numri",
+          "uk": "номер",
+          "ar": "الرقم",
+          "fa": "شماره"
+        },
+        {
+          "de": "das Datum",
+          "en": "date",
+          "tr": "tarih",
+          "sq": "data",
+          "uk": "дата",
+          "ar": "التاريخ",
+          "fa": "تاریخ"
+        },
+        {
+          "de": "der Kalender",
+          "en": "calendar",
+          "tr": "takvim",
+          "sq": "kalendari",
+          "uk": "календар",
+          "ar": "التقويم",
+          "fa": "تقویم"
+        },
+        {
+          "de": "der Fehler",
+          "en": "mistake",
+          "tr": "hata",
+          "sq": "gabimi",
+          "uk": "помилка",
+          "ar": "الخطأ",
+          "fa": "اشتباه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Von wem kommt der Brief?",
+          "o": [
+            "Vom Amt",
+            "Von der Nachbarin",
+            "Vom Vermieter"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was ist das Aktenzeichen?",
+          "o": [
+            "Ein Datum",
+            "Eine Adresse",
+            "Eine lange Nummer"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was ist im Brief falsch?",
+          "o": [
+            "Darias Name",
+            "Darias Miete",
+            "Darias Adresse"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Ein Bescheid mit einem Fehler",
+      "absaetze": [
+        "Daria lebt in Leipzig und hat beim Amt Wohngeld beantragt. Nach einigen Wochen bekam sie einen Brief. Es war ein *Bescheid*. So heißt ein Brief, in dem ein Amt eine Entscheidung mitteilt.",
+        "Daria las den Brief zweimal, weil die Sprache schwer war. Oben fand sie das *Aktenzeichen*. Das ist die Nummer von ihrem Fall. Wenn sie dem Amt schreibt oder dort anruft, braucht sie diese Nummer. Dann sah sie einen Fehler: Im Bescheid stand eine falsche Miete.",
+        "Am Ende von dem Brief stand ein wichtiger Text. Dort las Daria, dass sie *Widerspruch* einlegen kann, wenn sie nicht *einverstanden* ist. Sie entscheidet sich für einen Brief. Dafür hatte sie eine *Frist* von einem Monat.",
+        "Daria schrieb das Datum in ihren Kalender. Dann schrieb sie einen kurzen Brief mit dem Aktenzeichen und erklärte den Fehler. Sie legte eine Kopie von ihrem Mietvertrag dazu und brachte alles zur Post."
+      ],
+      "woerter": [
+        {
+          "de": "der Bescheid",
+          "en": "official decision letter",
+          "tr": "resmî karar yazısı",
+          "sq": "vendimi zyrtar me shkrim",
+          "uk": "офіційне письмове рішення",
+          "ar": "القرار الرسمي المكتوب",
+          "fa": "ابلاغیهٔ رسمی، تصمیم‌نامه"
+        },
+        {
+          "de": "das Aktenzeichen",
+          "en": "file reference number",
+          "tr": "dosya numarası",
+          "sq": "numri i dosjes",
+          "uk": "номер справи",
+          "ar": "رقم الملف",
+          "fa": "شمارهٔ پرونده"
+        },
+        {
+          "de": "der Widerspruch",
+          "en": "formal objection",
+          "tr": "itiraz",
+          "sq": "kundërshtimi",
+          "uk": "заперечення, оскарження",
+          "ar": "الاعتراض",
+          "fa": "اعتراض"
+        },
+        {
+          "de": "einverstanden",
+          "en": "in agreement",
+          "tr": "razı, hemfikir",
+          "sq": "dakord",
+          "uk": "згодний",
+          "ar": "موافق",
+          "fa": "موافق"
+        },
+        {
+          "de": "die Frist",
+          "en": "deadline",
+          "tr": "süre, son tarih",
+          "sq": "afati",
+          "uk": "строк, термін",
+          "ar": "المهلة",
+          "fa": "مهلت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist ein Bescheid?",
+          "o": [
+            "Eine Rechnung vom Vermieter",
+            "Ein Brief, in dem ein Amt eine Entscheidung mitteilt",
+            "Ein Formular für einen Antrag"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wofür braucht Daria das Aktenzeichen?",
+          "o": [
+            "Wenn sie dem Amt schreibt oder dort anruft",
+            "Wenn sie ihre Miete bezahlt",
+            "Wenn sie einen Brief zur Post bringt"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was legte Daria zu ihrem Brief?",
+          "o": [
+            "Ihren Pass",
+            "Den Kalender",
+            "Eine Kopie von ihrem Mietvertrag"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Was am Ende des Bescheids steht",
+      "absaetze": [
+        "Als Daria den Brief aus dem Briefkasten holte, sah sie, dass er von einer *Behörde* kam. Sie hatte in Leipzig Wohngeld beantragt, und nun war der Bescheid da. Den Umschlag warf sie nicht weg, sondern notierte darauf, an welchem Tag der Brief angekommen war.",
+        "Der Bescheid hatte mehrere Seiten. Daria suchte zuerst die Stellen, die in Amtsbriefen wichtig sind. Oben stand das Aktenzeichen, mit dem die Behörde ihren Fall findet. Im *Betreff* stand, worum es ging. Danach folgten die Entscheidung und die Gründe. Dort entdeckte Daria einen Fehler: Das Amt hatte mit einer Miete gerechnet, die niedriger war als ihre *tatsächliche* Miete.",
+        "Ganz am Ende stand ein Abschnitt, der erklärte, was man gegen den Bescheid tun kann. In Darias Brief hieß es, dass sie innerhalb eines Monats schriftlich Widerspruch einlegen konnte. Solche Hinweise sind nicht in jedem Bescheid gleich; deshalb las Daria sie besonders genau.",
+        "Daria rief die Nummer an, die im Brief stand, und nannte ihr Aktenzeichen. Die Mitarbeiterin sagte, dass ein Anruf den Widerspruch nicht ersetzt. Also schrieb Daria einen Brief, in dem sie ihren Widerspruch *begründete*, und *legte* eine Kopie des Mietvertrags bei. Das Original des Bescheids heftete sie in ihren Ordner."
+      ],
+      "woerter": [
+        {
+          "de": "die Behörde",
+          "en": "public authority",
+          "tr": "resmî daire, makam",
+          "sq": "autoriteti, zyra shtetërore",
+          "uk": "установа, орган влади",
+          "ar": "الدائرة الحكومية",
+          "fa": "اداره، نهاد دولتی"
+        },
+        {
+          "de": "der Betreff",
+          "en": "subject line",
+          "tr": "konu satırı",
+          "sq": "lënda (e shkresës)",
+          "uk": "тема листа",
+          "ar": "موضوع الرسالة",
+          "fa": "موضوع (نامه)"
+        },
+        {
+          "de": "tatsächlich",
+          "en": "actual",
+          "tr": "gerçek, fiilî",
+          "sq": "i vërtetë, faktik",
+          "uk": "фактичний, справжній",
+          "ar": "الفعلي",
+          "fa": "واقعی"
+        },
+        {
+          "de": "begründen",
+          "en": "to give reasons for",
+          "tr": "gerekçelendirmek",
+          "sq": "arsyetoj",
+          "uk": "обґрунтовувати",
+          "ar": "يعلّل",
+          "fa": "مستدل کردن، دلیل آوردن"
+        },
+        {
+          "de": "beilegen (legte … bei)",
+          "en": "to enclose",
+          "tr": "eklemek, iliştirmek",
+          "sq": "bashkëngjit",
+          "uk": "додавати (до листа)",
+          "ar": "يرفق",
+          "fa": "پیوست کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was notierte Daria auf dem Umschlag?",
+          "o": [
+            "Ihr Aktenzeichen",
+            "Die Telefonnummer des Amts",
+            "Den Tag, an dem der Brief angekommen war"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Welchen Fehler entdeckte Daria?",
+          "o": [
+            "Das Amt hatte mit einer zu niedrigen Miete gerechnet.",
+            "Ihr Name war falsch geschrieben.",
+            "Das Aktenzeichen fehlte."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was sagte die Mitarbeiterin am Telefon?",
+          "o": [
+            "Dass der Bescheid schon geändert ist",
+            "Dass ein Anruf den Widerspruch nicht ersetzt",
+            "Dass Daria persönlich kommen muss"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Aktenzeichen, Frist, Widerspruch",
+      "absaetze": [
+        "Der Wohngeldbescheid, den Daria in Leipzig erhielt, umfasste mehrere Seiten in dichter Verwaltungssprache. Statt ihn Satz für Satz zu übersetzen, suchte sie zunächst die Angaben, die in behördlichen Schreiben fast immer an derselben Stelle stehen: im Briefkopf die zuständige Stelle und das Aktenzeichen, darunter den Betreff, dann die eigentliche Entscheidung mit ihrer Begründung.",
+        "In der Begründung stieß sie auf eine *Unstimmigkeit*. Der Berechnung war eine Miete *zugrunde gelegt* worden, die nicht mit ihrem Mietvertrag übereinstimmte. Ob es sich um einen Tippfehler oder um ein fehlendes Dokument handelte, ließ sich dem Schreiben nicht entnehmen.",
+        "Am Schluss des Bescheids befand sich die *Rechtsbehelfsbelehrung*. In diesem Abschnitt wird mitgeteilt, auf welchem Weg, bei welcher Stelle und innerhalb welcher Frist man sich gegen die Entscheidung wenden kann. In Darias Fall war der Widerspruch vorgesehen, der innerhalb eines Monats schriftlich bei der Behörde eingehen musste. Je nach Behörde und Bundesland kann dort auch ein anderer Weg genannt sein, weshalb der Abschnitt für jeden Bescheid einzeln gelesen werden muss.",
+        "Daria erkundigte sich telefonisch und erfuhr, dass ihr Anruf zwar notiert, aber nicht als Widerspruch *gewertet* werde. Sie verfasste daher ein kurzes Schreiben: Aktenzeichen, Datum des Bescheids, der Satz, dass sie Widerspruch einlege, und die Begründung. Den Mietvertrag fügte sie in Kopie bei. Um den rechtzeitigen *Eingang* belegen zu können, gab sie den Brief persönlich bei der Behörde ab und ließ sich dies auf ihrer Kopie bestätigen."
+      ],
+      "woerter": [
+        {
+          "de": "die Unstimmigkeit",
+          "en": "discrepancy",
+          "tr": "tutarsızlık",
+          "sq": "mospërputhja",
+          "uk": "невідповідність, розбіжність",
+          "ar": "عدم التطابق",
+          "fa": "ناهمخوانی"
+        },
+        {
+          "de": "zugrunde legen",
+          "en": "to take as a basis",
+          "tr": "esas almak",
+          "sq": "marr për bazë",
+          "uk": "брати за основу",
+          "ar": "يتّخذ أساسًا",
+          "fa": "مبنا قرار دادن"
+        },
+        {
+          "de": "die Rechtsbehelfsbelehrung",
+          "en": "information on legal remedies",
+          "tr": "yasal başvuru yolları bilgilendirmesi",
+          "sq": "udhëzimi për mjetet juridike",
+          "uk": "роз'яснення щодо порядку оскарження",
+          "ar": "بيان طرق الطعن القانونية",
+          "fa": "راهنمای راه‌های اعتراض قانونی"
+        },
+        {
+          "de": "werten (als)",
+          "en": "to count as, to treat as",
+          "tr": "(… olarak) saymak",
+          "sq": "konsideroj (si)",
+          "uk": "розцінювати, зараховувати (як)",
+          "ar": "يعتبر، يحتسب",
+          "fa": "به حساب آوردن، تلقی کردن"
+        },
+        {
+          "de": "der Eingang",
+          "en": "receipt (arrival of a letter)",
+          "tr": "(yazının) kuruma ulaşması",
+          "sq": "mbërritja, pranimi (i shkresës)",
+          "uk": "надходження (листа)",
+          "ar": "وصول الرسالة واستلامها",
+          "fa": "وصول، دریافت (نامه)"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie las Daria den Bescheid zuerst?",
+          "o": [
+            "Sie übersetzte ihn Satz für Satz.",
+            "Sie suchte die Angaben, die fast immer an derselben Stelle stehen.",
+            "Sie las nur die letzte Seite."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was wird in der Rechtsbehelfsbelehrung mitgeteilt?",
+          "o": [
+            "Wie die Miete berechnet wurde",
+            "Wer den Bescheid geschrieben hat",
+            "Wie, wo und bis wann man sich gegen die Entscheidung wenden kann"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum gab Daria den Brief persönlich ab?",
+          "o": [
+            "Um den rechtzeitigen Eingang belegen zu können",
+            "Weil die Post an diesem Tag geschlossen war",
+            "Weil die Behörde es am Telefon verlangt hatte"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Vom Briefkopf bis zur Belehrung",
+      "absaetze": [
+        "Auf den ersten Blick erschien Daria der Bescheid der Leipziger Wohngeldstelle so *verklausuliert*, dass sie ihn am liebsten beiseitegelegt hätte. Eine Kollegin hatte ihr jedoch geraten, amtliche Schreiben nicht von vorn nach hinten, sondern nach ihrem Aufbau zu lesen: Der Briefkopf nenne die zuständige Stelle und das Aktenzeichen, ohne das eine Rückfrage kaum zuzuordnen sei; der Betreff benenne die Angelegenheit; es folgten Entscheidung und Begründung, und am Ende stehe, wie man sich wehren könne.",
+        "Nach diesem Muster ging Daria vor. In der Begründung fiel ihr auf, dass die Behörde von einer geringeren Miete ausgegangen war, als im Mietvertrag vereinbart ist. Worauf die Abweichung *beruhte*, ging aus dem Text nicht hervor. Die Rechtsbehelfsbelehrung am Schluss besagte, gegen den Bescheid könne innerhalb eines Monats nach Bekanntgabe schriftlich Widerspruch erhoben werden. Daria vermerkte den Tag, an dem sie den Brief erhalten hatte, auf dem Umschlag und trug das Fristende in ihren Kalender ein. Liefe die Frist ungenutzt ab, würde der Bescheid *bestandskräftig* und ließe sich nur noch unter erschwerten Bedingungen ändern.",
+        "Am Telefon bestätigte die Sachbearbeiterin, dass ein Gespräch den Widerspruch nicht ersetze; für einen formellen Widerspruch müsse sie eine zugelassene Form wählen. Eine ausführliche Begründung sei zunächst nicht zwingend, lasse sich aber *nachreichen*. Die Belehrung nenne auch zugelassene elektronische Wege und die Erklärung zur Niederschrift bei der Behörde.",
+        "Daria schrieb noch am selben Abend. Sie nannte Aktenzeichen und Datum des Bescheids, erklärte, dass sie Widerspruch erhebe, und verwies auf die beigefügte Kopie des Mietvertrags. Um die Frist nachweislich zu *wahren*, gab sie den Brief am nächsten Morgen persönlich ab und ließ sich den Eingang auf ihrer Kopie bestätigen. Einige Tage später kam eine Eingangsbestätigung mit demselben Aktenzeichen. Daria heftete sie hinter den Bescheid."
+      ],
+      "woerter": [
+        {
+          "de": "verklausuliert",
+          "en": "convoluted, hedged with clauses",
+          "tr": "dolambaçlı ve anlaşılması güç",
+          "sq": "i ndërlikuar, plot klauzola",
+          "uk": "заплутаний, перевантажений застереженнями",
+          "ar": "معقّد الصياغة",
+          "fa": "پیچیده و پر از قید و شرط"
+        },
+        {
+          "de": "beruhen (auf)",
+          "en": "to be based on, to stem from",
+          "tr": "(-e) dayanmak",
+          "sq": "bazohem (në)",
+          "uk": "ґрунтуватися (на)",
+          "ar": "يستند إلى",
+          "fa": "مبتنی بودن (بر)"
+        },
+        {
+          "de": "bestandskräftig",
+          "en": "final, no longer open to objection",
+          "tr": "kesinleşmiş",
+          "sq": "i formës së prerë",
+          "uk": "остаточний, що не підлягає оскарженню",
+          "ar": "نهائي غير قابل للاعتراض",
+          "fa": "قطعی، غیرقابل اعتراض"
+        },
+        {
+          "de": "nachreichen",
+          "en": "to submit later",
+          "tr": "sonradan sunmak",
+          "sq": "dorëzoj më vonë",
+          "uk": "подати пізніше",
+          "ar": "يقدّم لاحقًا",
+          "fa": "بعداً ارائه دادن"
+        },
+        {
+          "de": "eine Frist wahren",
+          "en": "to meet a deadline",
+          "tr": "süreye uymak",
+          "sq": "respektoj afatin",
+          "uk": "дотриматися строку",
+          "ar": "يلتزم بالمهلة",
+          "fa": "مهلت را رعایت کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was hatte die Kollegin Daria geraten?",
+          "o": [
+            "Amtliche Schreiben nach ihrem Aufbau zu lesen",
+            "Jeden Bescheid sofort zu unterschreiben",
+            "Bei der Behörde nur anzurufen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was würde geschehen, wenn die Frist ungenutzt abliefe?",
+          "o": [
+            "Die Miete würde automatisch korrigiert.",
+            "Der Bescheid würde bestandskräftig.",
+            "Daria bekäme einen neuen Bescheid."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was erhielt Daria einige Tage nach der Abgabe?",
+          "o": [
+            "Einen neuen Mietvertrag",
+            "Einen Anruf der Kollegin",
+            "Eine Eingangsbestätigung mit demselben Aktenzeichen"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

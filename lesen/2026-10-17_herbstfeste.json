@@ -1,0 +1,433 @@
+{
+  "id": "herbstfeste",
+  "kurz": "Herbstfeste",
+  "untertitel": "Ein altes Volksfest und eine Burg bei Nacht",
+  "datum": "2026-10-17",
+  "artikel": "Freizeit",
+  "bereich": "Feste und Bräuche",
+  "texte": {
+    "A1": {
+      "titel": "Ein Fest und eine Burg",
+      "absaetze": [
+        "Es ist Oktober 2026. In Hessen sind *Herbstferien*. Die Kinder haben keine Schule. Viele Familien machen einen *Ausflug*.",
+        "In der Stadt Bad Hersfeld gibt es ein großes *Fest*. Es heißt Lullusfest. Das Fest ist sehr alt. Es dauert ungefähr eine Woche. Am ersten Tag macht man am Mittag ein *Feuer*. Das Fest beginnt am 12. Oktober.",
+        "Auch die Burg Greifenstein ist interessant. Dort gibt es am Abend eine Führung. Es ist schon *dunkel*. Eine Person zeigt die Burg und erzählt Geschichten. Die Geschichten machen ein bisschen Angst. Die Führung beginnt um 18 Uhr. Man schreibt vorher eine E-Mail. Dann kann man mitkommen."
+      ],
+      "woerter": [
+        {
+          "de": "die Herbstferien",
+          "en": "autumn holidays",
+          "tr": "sonbahar tatili",
+          "sq": "pushimet e vjeshtës",
+          "uk": "осінні канікули",
+          "ar": "عطلة الخريف",
+          "fa": "تعطیلات پاییزی"
+        },
+        {
+          "de": "der Ausflug",
+          "en": "trip, outing",
+          "tr": "gezi",
+          "sq": "shëtitja, ekskursioni",
+          "uk": "прогулянка, екскурсія",
+          "ar": "النزهة",
+          "fa": "گردش"
+        },
+        {
+          "de": "das Fest",
+          "en": "festival, celebration",
+          "tr": "şenlik, bayram",
+          "sq": "festa",
+          "uk": "свято",
+          "ar": "الاحتفال",
+          "fa": "جشن"
+        },
+        {
+          "de": "das Feuer",
+          "en": "fire",
+          "tr": "ateş",
+          "sq": "zjarri",
+          "uk": "вогонь",
+          "ar": "النار",
+          "fa": "آتش"
+        },
+        {
+          "de": "dunkel",
+          "en": "dark",
+          "tr": "karanlık",
+          "sq": "errët",
+          "uk": "темно",
+          "ar": "مظلم",
+          "fa": "تاریک"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo ist das Lullusfest?",
+          "o": [
+            "In Bad Hersfeld",
+            "Auf der Burg Greifenstein",
+            "In der Schule"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was macht man am ersten Tag am Mittag?",
+          "o": [
+            "Eine Führung",
+            "Eine E-Mail",
+            "Ein Feuer"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wann beginnt die Führung auf der Burg?",
+          "o": [
+            "Am Mittag",
+            "Um 18 Uhr",
+            "Um 8 Uhr"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Volksfest oder gruselige Burg?",
+      "absaetze": [
+        "Im Oktober 2026 hatten die Schulen in Hessen zwei Wochen Herbstferien. Wer nicht in den Urlaub fuhr, konnte auch in der Nähe etwas *erleben*.",
+        "In Bad Hersfeld fand vom 12. bis zum 19. Oktober das Lullusfest statt. Die Stadt sagt, dass es das älteste *Volksfest* in Deutschland ist. Es soll aus dem Jahr 852 kommen. Am ersten Tag *zündete* man mittags das Lullusfeuer an. Das Fest dauerte bis zum 19. Oktober und war ein mögliches Ausflugsziel.",
+        "Auf der Burg Greifenstein gab es am 16. und 17. Oktober etwas Besonderes: eine Führung am Abend. Sie begann um 18 Uhr, wenn es dunkel wird. Die Besucher hörten *gruselige* Geschichten über die Burg. Manche Geschichten waren für Kinder unter 14 Jahren nicht *geeignet*. Die Eltern mussten das selbst entscheiden. Wichtig war auch: Man konnte nicht einfach kommen, weil man sich vorher per E-Mail anmelden musste."
+      ],
+      "woerter": [
+        {
+          "de": "erleben",
+          "en": "to experience",
+          "tr": "yaşamak, deneyimlemek",
+          "sq": "përjetoj",
+          "uk": "пережити, побачити",
+          "ar": "يعيش تجربة",
+          "fa": "تجربه کردن"
+        },
+        {
+          "de": "das Volksfest",
+          "en": "public fair, folk festival",
+          "tr": "halk şenliği, panayır",
+          "sq": "festa popullore, panairi",
+          "uk": "народне свято, ярмарок",
+          "ar": "المهرجان الشعبي",
+          "fa": "جشن مردمی"
+        },
+        {
+          "de": "anzünden (zündete … an)",
+          "en": "to light (a fire)",
+          "tr": "yakmak, tutuşturmak",
+          "sq": "ndez",
+          "uk": "запалювати",
+          "ar": "يُشعل",
+          "fa": "روشن کردن (آتش)"
+        },
+        {
+          "de": "gruselig",
+          "en": "creepy, spooky",
+          "tr": "ürkütücü",
+          "sq": "i frikshëm, rrëqethës",
+          "uk": "моторошний",
+          "ar": "مخيف",
+          "fa": "ترسناک"
+        },
+        {
+          "de": "geeignet",
+          "en": "suitable",
+          "tr": "uygun",
+          "sq": "i përshtatshëm",
+          "uk": "придатний, підхожий",
+          "ar": "مناسب",
+          "fa": "مناسب"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was sagt die Stadt Bad Hersfeld über das Lullusfest?",
+          "o": [
+            "Es ist das größte Fest in Hessen.",
+            "Es ist das älteste Volksfest in Deutschland.",
+            "Es findet nur alle zehn Jahre statt."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wer entschied, ob Kinder unter 14 Jahren zur Führung mitkommen?",
+          "o": [
+            "Die Eltern",
+            "Die Schule",
+            "Die Stadt"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was musste man vor der Führung machen?",
+          "o": [
+            "Eine Karte am Karussell kaufen",
+            "Das Lullusfeuer anzünden",
+            "Sich per E-Mail anmelden"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Zwei Ausflugsziele am Ende der Ferien",
+      "absaetze": [
+        "Mitte Oktober 2026 gingen in Hessen die Herbstferien zu Ende, die am 5. Oktober begonnen hatten. Familien, die nicht verreist waren, fanden am letzten Ferienwochenende trotzdem genug Ziele für einen Ausflug.",
+        "Eines davon war das Lullusfest in Bad Hersfeld, das vom 12. bis zum 19. Oktober stattfand. Die Stadt *bezeichnet* es als das älteste Volksfest Deutschlands und nennt das Jahr 852 als *Ursprung*. Für Familien, die in den Ferien zu Hause blieben, war dieses Fest eine Möglichkeit für einen gemeinsamen Ausflug. Zur Eröffnung wird traditionell um die Mittagszeit das Lullusfeuer angezündet.",
+        "Ganz anders war das Angebot auf der Burg Greifenstein im Lahn-Dill-Kreis. Dort standen am 16. und 17. Oktober abends Gruselführungen auf dem Programm, die jeweils um 18 Uhr begannen. Die Besucher erlebten die Burg in der *Dunkelheit* und hörten Geschichten über ihre düsteren Seiten. Weil manche Themen für Kinder unter 14 Jahren nicht geeignet sind, entschieden die Eltern selbst, ob ihre Kinder mitkommen durften. Außerdem war eine Anmeldung per E-Mail *erforderlich*, sodass man nicht spontan teilnehmen konnte.",
+        "Vor einem solchen Wochenende hilft eine kurze *Absprache* in der Familie oder unter Freunden: Was möchten wir sehen, wie kommen wir dorthin und was darf der Ausflug kosten?"
+      ],
+      "woerter": [
+        {
+          "de": "bezeichnen (als)",
+          "en": "to describe as, to call",
+          "tr": "(… olarak) adlandırmak",
+          "sq": "e quaj, e cilësoj (si)",
+          "uk": "називати, характеризувати (як)",
+          "ar": "يصف بأنه، يسمّي",
+          "fa": "نامیدن، توصیف کردن"
+        },
+        {
+          "de": "der Ursprung",
+          "en": "origin",
+          "tr": "köken, başlangıç",
+          "sq": "origjina, zanafilla",
+          "uk": "походження, початок",
+          "ar": "الأصل، المنشأ",
+          "fa": "خاستگاه، آغاز"
+        },
+        {
+          "de": "die Dunkelheit",
+          "en": "darkness",
+          "tr": "karanlık",
+          "sq": "errësira",
+          "uk": "темрява",
+          "ar": "الظلام",
+          "fa": "تاریکی"
+        },
+        {
+          "de": "erforderlich",
+          "en": "required, necessary",
+          "tr": "gerekli, zorunlu",
+          "sq": "i nevojshëm, i domosdoshëm",
+          "uk": "необхідний, обов'язковий",
+          "ar": "مطلوب، ضروري",
+          "fa": "لازم، ضروری"
+        },
+        {
+          "de": "die Absprache",
+          "en": "arrangement, agreeing things beforehand",
+          "tr": "önceden anlaşma, sözleşme",
+          "sq": "marrëveshja paraprake",
+          "uk": "домовленість",
+          "ar": "الاتفاق المسبق",
+          "fa": "هماهنگی، قرار قبلی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welches Jahr nennt die Stadt als Ursprung des Lullusfests?",
+          "o": [
+            "2026",
+            "1980",
+            "852"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum konnte man an der Gruselführung nicht spontan teilnehmen?",
+          "o": [
+            "Weil eine Anmeldung per E-Mail erforderlich war",
+            "Weil die Burg in den Ferien geschlossen war",
+            "Weil nur Kinder mitgehen durften"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was passiert traditionell zur Eröffnung des Lullusfests?",
+          "o": [
+            "Die Besucher gehen im Dunkeln durch die Stadt.",
+            "Das Lullusfeuer wird um die Mittagszeit angezündet.",
+            "Die Eltern erzählen düstere Geschichten."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Lullusfeuer und Gruselführung",
+      "absaetze": [
+        "Als Mitte Oktober 2026 in Hessen die Herbstferien endeten, bot das letzte Ferienwochenende noch einmal Gelegenheit zu Ausflügen, die unterschiedlicher kaum hätten sein können.",
+        "In Bad Hersfeld lief bis zum 19. Oktober das Lullusfest. Die Stadt *beruft* sich auf das Jahr 852 und bezeichnet die Veranstaltung als ältestes Volksfest Deutschlands. Benannt ist sie nach Lullus, einem Erzbischof von Mainz, der im 8. Jahrhundert das Kloster Hersfeld gründete und dort im Jahr 786 starb. Eröffnet wurde das Fest am Montag, dem 12. Oktober, und wie in jedem Jahr wurde dabei um die Mittagszeit das Lullusfeuer *entfacht*, das traditionell die ganze Festwoche über brennt.",
+        "Eine völlig andere Stimmung erwartete die Gäste der Burg Greifenstein im Lahn-Dill-Kreis. Am 16. und 17. Oktober wurden dort Gruselführungen angeboten, deren Beginn jeweils auf 18 Uhr festgelegt war. Die abendliche Burg diente als *Kulisse* für Erzählungen über die düsteren Kapitel ihrer Geschichte. Da einzelne Themen für Kinder unter 14 Jahren als ungeeignet gelten, wurde die Entscheidung über deren Teilnahme in das *Ermessen* der Eltern gestellt. Vorausgesetzt wurde außerdem eine Anmeldung per E-Mail, was spontane Besuche ausschloss.",
+        "Gerade bei so gegensätzlichen Angeboten empfiehlt sich vor einem gemeinsamen Ausflug eine Abstimmung über Ziel, Anfahrt, Rückfahrt und Kosten. Wer sich vor Schauergeschichten fürchtet, darf das ruhig sagen und einen *Gegenvorschlag* machen, etwa einen Spaziergang. Auf diese Weise findet eine Gruppe am ehesten eine Unternehmung, mit der alle einverstanden sind."
+      ],
+      "woerter": [
+        {
+          "de": "sich berufen auf (beruft sich)",
+          "en": "to refer to, to cite as evidence",
+          "tr": "-e dayanmak, -i kaynak göstermek",
+          "sq": "mbështetem në, i referohem",
+          "uk": "посилатися на",
+          "ar": "يستند إلى",
+          "fa": "استناد کردن به"
+        },
+        {
+          "de": "entfachen",
+          "en": "to kindle, to light",
+          "tr": "tutuşturmak, alevlendirmek",
+          "sq": "ndez, ndiz",
+          "uk": "розпалювати",
+          "ar": "يُضرم، يُوقد",
+          "fa": "برافروختن"
+        },
+        {
+          "de": "die Kulisse",
+          "en": "backdrop, setting",
+          "tr": "dekor, arka plan",
+          "sq": "sfondi, skena",
+          "uk": "декорація, тло",
+          "ar": "الخلفية، الديكور",
+          "fa": "پس‌زمینه، صحنه"
+        },
+        {
+          "de": "das Ermessen",
+          "en": "discretion, judgement",
+          "tr": "takdir, karar yetkisi",
+          "sq": "gjykimi, çmuarja",
+          "uk": "розсуд",
+          "ar": "التقدير",
+          "fa": "صلاحدید"
+        },
+        {
+          "de": "der Gegenvorschlag",
+          "en": "counter-proposal, alternative suggestion",
+          "tr": "karşı öneri",
+          "sq": "kundërpropozimi",
+          "uk": "зустрічна пропозиція",
+          "ar": "الاقتراح المضاد",
+          "fa": "پیشنهاد متقابل"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Auf welches Jahr beruft sich die Stadt beim Ursprung des Lullusfests?",
+          "o": [
+            "Auf das Jahr 2026",
+            "Auf das Jahr 852",
+            "Auf das Jahr 1980"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wem wurde die Entscheidung über die Teilnahme von Kindern unter 14 Jahren überlassen?",
+          "o": [
+            "Den Eltern",
+            "Der Burgverwaltung",
+            "Den Kindern selbst"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was empfiehlt der Text jemandem, der sich vor Schauergeschichten fürchtet?",
+          "o": [
+            "Trotzdem mitzugehen, um die Gruppe nicht zu stören",
+            "Sich nicht per E-Mail anzumelden",
+            "Das zu sagen und einen Gegenvorschlag zu machen"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Vom Rummel bis zum Schauder",
+      "absaetze": [
+        "Wer im Oktober 2026 das letzte Wochenende der hessischen Herbstferien, die am 5. Oktober begonnen hatten, nicht auf Reisen verbrachte, hätte sich über einen Mangel an Zielen kaum beklagen können. Zwei davon zeigen, wie Verschiedenes sich hinter dem Wort „Herbstfest“ verbergen kann.",
+        "Da ist zum einen das Lullusfest in Bad Hersfeld, das vom 12. bis zum 19. Oktober gefeiert wurde. Nach Darstellung der Stadt handle es sich um das älteste Volksfest Deutschlands; sein Ursprung liege im Jahr 852. *Lückenlos* nachzeichnen lässt sich eine so lange Geschichte freilich kaum. Seinen Namen verdankt das Fest dem Mainzer Erzbischof Lullus, der im 8. Jahrhundert das Kloster Hersfeld gründete und dort 786 starb. Zum *Auftakt* wird um die Mittagszeit auf dem Marktplatz das Lullusfeuer entzündet, das der Tradition gemäß die gesamte Festwoche hindurch brennt und erst zum Abschluss wieder gelöscht wird.",
+        "Zum anderen lud die Burg Greifenstein im Lahn-Dill-Kreis am 16. und 17. Oktober zu Gruselführungen ein. Um 18 Uhr, wenn im Oktober die Dämmerung einsetzt, wurden die Besucher durch das *Gemäuer* geführt und erfuhren von den düsteren Seiten seiner Vergangenheit. Es hieß, manches sei für Kinder unter 14 Jahren nicht geeignet; das Urteil darüber blieb jedoch ausdrücklich den Eltern überlassen. Wer teilnehmen wollte, musste sich zuvor per E-Mail anmelden; auf gut Glück zu erscheinen, wäre also *vergeblich* gewesen.",
+        "So gegensätzliche Angebote verlangen schon deshalb eine Verständigung im Vorfeld, weil nicht jeder an Schauergeschichten Gefallen findet. Ratsam ist es, vorab Treffpunkt, Uhrzeit, Kosten und Rückfahrt zu klären und *Vorbehalte* offen auszusprechen: Man könne durchaus freundlich sagen, das sei nichts für einen, man ginge lieber spazieren. So finde eine Gruppe leichter eine Aktivität, die allen gefällt."
+      ],
+      "woerter": [
+        {
+          "de": "lückenlos",
+          "en": "without gaps, completely",
+          "tr": "eksiksiz, kesintisiz",
+          "sq": "pa boshllëqe, i plotë",
+          "uk": "без прогалин, повністю",
+          "ar": "دون ثغرات، بشكل كامل",
+          "fa": "بی‌کم‌وکاست، کامل"
+        },
+        {
+          "de": "der Auftakt",
+          "en": "opening, start",
+          "tr": "açılış, başlangıç",
+          "sq": "hapja, fillimi",
+          "uk": "початок, відкриття",
+          "ar": "الافتتاح، البداية",
+          "fa": "آغاز، افتتاح"
+        },
+        {
+          "de": "das Gemäuer",
+          "en": "old walls, masonry",
+          "tr": "eski duvarlar, yapı",
+          "sq": "muret e vjetra",
+          "uk": "старі мури",
+          "ar": "الجدران القديمة",
+          "fa": "دیوارهای کهن"
+        },
+        {
+          "de": "vergeblich",
+          "en": "in vain, futile",
+          "tr": "boşuna, nafile",
+          "sq": "i kotë, më kot",
+          "uk": "марний, даремно",
+          "ar": "بلا جدوى، عبثًا",
+          "fa": "بیهوده"
+        },
+        {
+          "de": "der Vorbehalt",
+          "en": "reservation, misgiving",
+          "tr": "çekince",
+          "sq": "rezerva, ngurrimi",
+          "uk": "застереження, сумнів",
+          "ar": "التحفّظ",
+          "fa": "ملاحظه، تردید"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie geht der Text mit der Behauptung um, das Lullusfest sei das älteste Volksfest Deutschlands?",
+          "o": [
+            "Er gibt sie als Darstellung der Stadt wieder und merkt an, dass sich die Geschichte kaum lückenlos nachzeichnen lässt.",
+            "Er bestätigt sie als bewiesene Tatsache.",
+            "Er weist sie als falsch zurück."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum wäre es vergeblich gewesen, auf gut Glück zur Burg zu kommen?",
+          "o": [
+            "Weil die Führungen nur für Kinder waren",
+            "Weil die Burg um 18 Uhr schloss",
+            "Weil man sich zuvor per E-Mail anmelden musste"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Weshalb verlangen die beiden Angebote laut Text eine Verständigung im Vorfeld?",
+          "o": [
+            "Weil beide am selben Ort stattfinden",
+            "Weil nicht jeder an Schauergeschichten Gefallen findet",
+            "Weil die Stadt das vorschreibt"
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

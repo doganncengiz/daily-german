@@ -1,0 +1,431 @@
+{
+  "id": "nachtarbeit",
+  "kurz": "Nachtarbeit",
+  "untertitel": "Wer arbeitet, wenn die anderen schlafen?",
+  "datum": "2026-10-30",
+  "bereich": "Arbeit und Geld",
+  "texte": {
+    "A1": {
+      "titel": "Arbeit in der Nacht",
+      "absaetze": [
+        "In der Nacht schlafen die meisten Menschen. Aber manche Menschen arbeiten. Eine Statistik für 2024 zeigt: In Deutschland sind das fast vier Millionen. Sie arbeiten zwischen 23 Uhr und 6 Uhr.",
+        "Wo arbeiten sie? Viele arbeiten am *Flughafen*. Viele arbeiten auch im *Krankenhaus*. Kranke Menschen brauchen auch in der Nacht Hilfe. Andere *passen* auf Häuser und Firmen auf. Auch im Restaurant arbeiten Menschen bis spät in die Nacht. In der Schule arbeiten nachts nur sehr wenige Menschen.",
+        "Mehr Männer als Frauen arbeiten in der Nacht. Nachts sind viele Menschen *müde*. Aber es gibt oft mehr Geld dafür. Manchmal ist ein *Kollege* krank. Dann kommt ein anderer Kollege und macht seine Arbeit."
+      ],
+      "woerter": [
+        {
+          "de": "der Flughafen",
+          "en": "airport",
+          "tr": "havalimanı",
+          "sq": "aeroporti",
+          "uk": "аеропорт",
+          "ar": "المطار",
+          "fa": "فرودگاه"
+        },
+        {
+          "de": "das Krankenhaus",
+          "en": "hospital",
+          "tr": "hastane",
+          "sq": "spitali",
+          "uk": "лікарня",
+          "ar": "المستشفى",
+          "fa": "بیمارستان"
+        },
+        {
+          "de": "aufpassen (passt … auf)",
+          "en": "to watch over, to guard",
+          "tr": "göz kulak olmak, korumak",
+          "sq": "ruaj, kujdesem për",
+          "uk": "наглядати, охороняти",
+          "ar": "يحرس، يراقب",
+          "fa": "مراقبت کردن، نگهبانی دادن"
+        },
+        {
+          "de": "müde",
+          "en": "tired",
+          "tr": "yorgun",
+          "sq": "i lodhur",
+          "uk": "втомлений",
+          "ar": "متعب",
+          "fa": "خسته"
+        },
+        {
+          "de": "der Kollege",
+          "en": "colleague",
+          "tr": "iş arkadaşı",
+          "sq": "kolegu",
+          "uk": "колега",
+          "ar": "الزميل",
+          "fa": "همکار"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie viele Menschen arbeiten in Deutschland in der Nacht?",
+          "o": [
+            "Fast vier Millionen",
+            "Fast vierzig Millionen",
+            "Viertausend"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wo arbeiten nachts nur sehr wenige Menschen?",
+          "o": [
+            "Im Krankenhaus",
+            "Am Flughafen",
+            "In der Schule"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was passiert, wenn ein Kollege krank ist?",
+          "o": [
+            "Die Firma macht zu.",
+            "Ein anderer Kollege macht seine Arbeit.",
+            "Alle gehen nach Hause."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Vier Millionen arbeiten nachts",
+      "absaetze": [
+        "Wenn die meisten Menschen schlafen, arbeiten andere. Im Jahr 2024 arbeiteten in Deutschland fast vier Millionen Menschen manchmal oder oft in der Nacht, also zwischen 23 und 6 Uhr. Männer arbeiteten fast doppelt so oft nachts wie Frauen. Auch junge Leute arbeiteten öfter in der Nacht als ältere.",
+        "Besonders viele Nachtarbeiter gab es in der *Luftfahrt*, also bei Flugzeugen und Flughäfen, und bei *Sicherheitsdiensten*. Auch in Krankenhäusern und Restaurants arbeiteten viele nachts. In Schulen und in IT-Firmen war das sehr selten.",
+        "Viele von diesen Menschen arbeiten in *Schichten*: Mal haben sie früh Dienst, mal spät und mal in der Nacht. Das ist nötig, weil ein Krankenhaus oder ein Flughafen immer offen sein muss. Wenn ein Kollege krank wird, muss oft ein anderer schnell für ihn *einspringen*. Für die Arbeit in der Nacht bekommen die Mitarbeiter oft einen *Zuschlag*. Das ist extra Geld."
+      ],
+      "woerter": [
+        {
+          "de": "die Luftfahrt",
+          "en": "aviation",
+          "tr": "havacılık",
+          "sq": "aviacioni",
+          "uk": "авіація",
+          "ar": "الطيران",
+          "fa": "هوانوردی"
+        },
+        {
+          "de": "der Sicherheitsdienst",
+          "en": "security service",
+          "tr": "güvenlik hizmeti",
+          "sq": "shërbimi i sigurisë",
+          "uk": "служба охорони",
+          "ar": "خدمة الأمن والحراسة",
+          "fa": "خدمات حفاظتی، نگهبانی"
+        },
+        {
+          "de": "die Schicht",
+          "en": "shift",
+          "tr": "vardiya",
+          "sq": "turni",
+          "uk": "зміна",
+          "ar": "نوبة العمل",
+          "fa": "شیفت، نوبت کاری"
+        },
+        {
+          "de": "einspringen",
+          "en": "to step in, to cover for someone",
+          "tr": "birinin yerine işe girmek",
+          "sq": "zëvendësoj dikë në çast",
+          "uk": "підмінити когось",
+          "ar": "ينوب عن زميل بشكل طارئ",
+          "fa": "جای کسی کار کردن"
+        },
+        {
+          "de": "der Zuschlag",
+          "en": "extra pay",
+          "tr": "ek ödeme",
+          "sq": "shtesa në pagë",
+          "uk": "надбавка, доплата",
+          "ar": "العلاوة، الأجر الإضافي",
+          "fa": "اضافه‌پرداخت، فوق‌العاده"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wer arbeitete öfter in der Nacht?",
+          "o": [
+            "Frauen",
+            "Männer",
+            "Ältere Leute"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wo war Nachtarbeit sehr selten?",
+          "o": [
+            "In Schulen und IT-Firmen",
+            "In der Luftfahrt",
+            "Bei Sicherheitsdiensten"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was ist ein Zuschlag?",
+          "o": [
+            "Eine Pause in der Nacht",
+            "Ein freier Tag",
+            "Extra Geld"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Wenn andere schlafen",
+      "absaetze": [
+        "Wenn die meisten Menschen schlafen, sind andere bei der Arbeit. Nach Zahlen des Statistischen Bundesamts leisteten 2024 knapp vier Millionen *Erwerbstätige* in Deutschland Nachtarbeit. Damit ist in dieser Statistik Arbeit zwischen 23 und 6 Uhr gemeint. Das waren 9,3 Prozent aller Erwerbstätigen, die mindestens *gelegentlich* nachts arbeiteten. Männer taten das fast doppelt so oft wie Frauen: 11,7 Prozent der Männer, aber nur 6,5 Prozent der Frauen. Außerdem arbeiteten Jüngere häufiger nachts als Ältere.",
+        "Wie oft nachts gearbeitet wird, hängt stark von der *Branche* ab. Am höchsten war der Anteil in der Luftfahrt mit 42,6 Prozent. Danach folgten die Sicherheitsdienste mit 40,2 Prozent und die Metallindustrie mit 31,1 Prozent. Im Gesundheitswesen waren es 17,6 Prozent, in der *Gastronomie* 13,9 Prozent. Sehr selten war Nachtarbeit dagegen bei IT-Dienstleistungen und in der Bildung, wo weniger als vier Prozent nachts arbeiteten.",
+        "Viele dieser Jobs laufen im Schichtdienst, bei dem sich Früh-, Spät- und Nachtdienst abwechseln. Krankenhäuser, Flughäfen und Sicherheitsdienste müssen nämlich rund um die Uhr besetzt sein. Wenn jemand ausfällt, muss oft ein Kollege kurzfristig einspringen und die *Vertretung* übernehmen. Dafür gibt es häufig Zuschläge, von denen die Beschäftigten profitieren."
+      ],
+      "woerter": [
+        {
+          "de": "der/die Erwerbstätige",
+          "en": "person in work, employed person",
+          "tr": "çalışan kişi",
+          "sq": "i punësuari, personi që punon",
+          "uk": "працююча особа, зайнятий",
+          "ar": "الشخص العامل",
+          "fa": "فرد شاغل"
+        },
+        {
+          "de": "gelegentlich",
+          "en": "occasionally",
+          "tr": "ara sıra",
+          "sq": "herë pas here",
+          "uk": "час від часу, зрідка",
+          "ar": "أحيانًا، من حين لآخر",
+          "fa": "گاه‌گاهی"
+        },
+        {
+          "de": "die Branche",
+          "en": "sector, industry",
+          "tr": "sektör",
+          "sq": "dega, sektori",
+          "uk": "галузь",
+          "ar": "القطاع",
+          "fa": "صنف، بخش اقتصادی"
+        },
+        {
+          "de": "die Gastronomie",
+          "en": "restaurant trade, catering",
+          "tr": "yeme-içme sektörü",
+          "sq": "gastronomia, sektori i restoranteve",
+          "uk": "ресторанна справа, громадське харчування",
+          "ar": "قطاع المطاعم",
+          "fa": "رستوران‌داری، صنعت غذا"
+        },
+        {
+          "de": "die Vertretung",
+          "en": "cover, standing in for a colleague",
+          "tr": "vekâlet, yerine bakma",
+          "sq": "zëvendësimi",
+          "uk": "заміна, заступництво",
+          "ar": "النيابة عن زميل",
+          "fa": "جانشینی موقت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was bedeutet Nachtarbeit in dieser Statistik?",
+          "o": [
+            "Arbeit nach 18 Uhr",
+            "Arbeit am Wochenende",
+            "Arbeit zwischen 23 und 6 Uhr"
+          ],
+          "c": 2
+        },
+        {
+          "q": "In welcher Branche war der Anteil der Nachtarbeit am höchsten?",
+          "o": [
+            "In der Luftfahrt",
+            "Im Gesundheitswesen",
+            "In der Gastronomie"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was muss oft geschehen, wenn jemand ausfällt?",
+          "o": [
+            "Die Schicht fällt aus.",
+            "Ein Kollege springt kurzfristig ein.",
+            "Der Betrieb schließt früher."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Nachtarbeit: eine Frage der Branche",
+      "absaetze": [
+        "Während der Großteil der Bevölkerung schläft, wird in vielen Betrieben gearbeitet. Nach Angaben des Statistischen Bundesamts haben 2024 knapp vier Millionen Erwerbstätige in Deutschland zumindest gelegentlich Nachtarbeit geleistet, worunter die Statistik eine Tätigkeit zwischen 23 und 6 Uhr versteht. Bezogen auf rund 42,6 Millionen Erwerbstätige entspricht das einem *Anteil* von 9,3 Prozent.",
+        "Auffällig sind die Unterschiede zwischen den Geschlechtern und Altersgruppen. Männer waren mit 11,7 Prozent fast doppelt so häufig *betroffen* wie Frauen mit 6,5 Prozent. Mit zunehmendem Alter nimmt die Nachtarbeit ab: Von den Erwerbstätigen bis 34 Jahre arbeiteten 10,6 Prozent nachts, von den 35- bis 54-Jährigen 9,6 Prozent und von den Älteren ab 55 Jahren nur noch 7,4 Prozent.",
+        "Noch deutlicher fällt der Vergleich der Branchen aus. An der Spitze stand die Luftfahrt mit 42,6 Prozent, gefolgt von Sicherheitsdiensten und Detekteien mit 40,2 Prozent sowie der Metallerzeugung und -bearbeitung mit 31,1 Prozent. In der Lagerei und bei Transportdienstleistungen lag der Wert bei 18,6 Prozent, im Gesundheitswesen bei 17,6 und in der Gastronomie bei 13,9 Prozent. Kaum verbreitet war Nachtarbeit hingegen bei IT-Dienstleistungen (3,6 Prozent) und im Bildungswesen (3,8 Prozent).",
+        "Ein Großteil dieser Tätigkeiten wird im Schichtdienst *erbracht*, bei dem Früh-, Spät- und Nachtdienst einander abwechseln, denn Krankenhäuser, Flughäfen und Sicherheitsdienste müssen rund um die Uhr besetzt sein. Fällt jemand aus, muss häufig kurzfristig eine Vertretung gefunden werden. Als *Ausgleich* werden vielfach Zuschläge gezahlt, deren Einzelheiten beispielsweise im *Tarifvertrag* geregelt sind."
+      ],
+      "woerter": [
+        {
+          "de": "der Anteil",
+          "en": "share, proportion",
+          "tr": "oran, pay",
+          "sq": "përqindja, pjesa",
+          "uk": "частка",
+          "ar": "النسبة",
+          "fa": "سهم، نسبت"
+        },
+        {
+          "de": "betroffen",
+          "en": "affected",
+          "tr": "etkilenen",
+          "sq": "i prekur",
+          "uk": "той, кого це стосується",
+          "ar": "مَعنيّ، متأثر",
+          "fa": "درگیر، متأثر"
+        },
+        {
+          "de": "erbringen",
+          "en": "to perform, to carry out (work)",
+          "tr": "(iş, hizmet) yerine getirmek",
+          "sq": "kryej (një punë, shërbim)",
+          "uk": "виконувати (роботу)",
+          "ar": "يؤدّي (عملًا)",
+          "fa": "انجام دادن (کار، خدمت)"
+        },
+        {
+          "de": "der Ausgleich",
+          "en": "compensation",
+          "tr": "telafi, karşılık",
+          "sq": "kompensimi",
+          "uk": "компенсація",
+          "ar": "التعويض",
+          "fa": "جبران"
+        },
+        {
+          "de": "der Tarifvertrag",
+          "en": "collective wage agreement",
+          "tr": "toplu iş sözleşmesi",
+          "sq": "kontrata kolektive e punës",
+          "uk": "колективний (тарифний) договір",
+          "ar": "اتفاقية الأجور الجماعية",
+          "fa": "قرارداد جمعی کار"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welchem Anteil an allen Erwerbstätigen entsprachen die knapp vier Millionen?",
+          "o": [
+            "42,6 Prozent",
+            "9,3 Prozent",
+            "11,7 Prozent"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie verändert sich die Nachtarbeit mit zunehmendem Alter?",
+          "o": [
+            "Sie nimmt zu.",
+            "Sie bleibt gleich.",
+            "Sie nimmt ab."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wo sind die Einzelheiten der Zuschläge beispielsweise geregelt?",
+          "o": [
+            "Im Tarifvertrag",
+            "In der Statistik",
+            "Im Schichtplan"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Die Nacht als Arbeitszeit",
+      "absaetze": [
+        "Dass eine moderne Volkswirtschaft nachts nicht stillsteht, ist eine *Binsenweisheit*; wie viele Menschen dafür tatsächlich wach bleiben, lässt sich indes beziffern. Dem Statistischen Bundesamt zufolge hätten 2024 knapp vier Millionen Erwerbstätige in Deutschland Nachtarbeit geleistet, wobei die Statistik darunter Arbeit zwischen 23 und 6 Uhr verstehe. Das entspreche 9,3 Prozent der rund 42,6 Millionen Erwerbstätigen – eingerechnet all jene, die nur gelegentlich nachts im Einsatz seien.",
+        "Hinter dem Durchschnittswert verbergen sich *beträchtliche* Unterschiede. So arbeiteten Männer mit 11,7 Prozent beinahe doppelt so häufig nachts wie Frauen, von denen lediglich 6,5 Prozent betroffen seien. Auch das Lebensalter schlägt sich nieder: Während unter den bis 34-Jährigen 10,6 Prozent nachts tätig seien, sinke der Anteil bei den 35- bis 54-Jährigen auf 9,6 und bei den Älteren auf 7,4 Prozent.",
+        "Am stärksten aber *klaffen* die Werte zwischen den Branchen auseinander. In der Luftfahrt arbeiteten 42,6 Prozent der Erwerbstätigen nachts, bei Sicherheitsdiensten und Detekteien 40,2 Prozent, in der Metallerzeugung und -bearbeitung 31,1 Prozent. Mit deutlichem Abstand folgten Lagerei und Transportdienstleistungen (18,6 Prozent), das Gesundheitswesen (17,6 Prozent) und die Gastronomie (13,9 Prozent). Wer hingegen in der IT oder im Bildungswesen beschäftigt ist, dürfte Nachtarbeit nur selten aus eigener Erfahrung kennen: Dort liege der Anteil bei 3,6 beziehungsweise 3,8 Prozent.",
+        "Organisiert wird die Arbeit zu später Stunde vielfach im Schichtdienst, in dem Früh-, Spät- und Nachtdienst einander ablösen. Anders wäre es kaum zu *bewerkstelligen*, dass Krankenhäuser, Flughäfen und Sicherheitsdienste rund um die Uhr besetzt sind. Fällt jemand aus, muss nicht selten ein Kollege kurzfristig einspringen und die Vertretung übernehmen. Im Gegenzug werden häufig Zuschläge gewährt, von denen die Beschäftigten profitieren; die Einzelheiten seien etwa dem jeweiligen Tarifvertrag zu *entnehmen*."
+      ],
+      "woerter": [
+        {
+          "de": "die Binsenweisheit",
+          "en": "truism, platitude",
+          "tr": "herkesin bildiği gerçek, malumun ilamı",
+          "sq": "e vërtetë që e dinë të gjithë, banalitet",
+          "uk": "банальна істина, прописна істина",
+          "ar": "حقيقة بديهية",
+          "fa": "حرف بدیهی، امر بدیهی"
+        },
+        {
+          "de": "beträchtlich",
+          "en": "considerable",
+          "tr": "hatırı sayılır, önemli",
+          "sq": "i konsiderueshëm",
+          "uk": "значний, чималий",
+          "ar": "كبير، معتبَر",
+          "fa": "چشمگیر، قابل‌توجه"
+        },
+        {
+          "de": "auseinanderklaffen (klaffen … auseinander)",
+          "en": "to diverge widely",
+          "tr": "birbirinden çok farklı olmak, aralarında uçurum olmak",
+          "sq": "ndryshoj shumë, kam hendek të madh mes tyre",
+          "uk": "різко розходитися",
+          "ar": "يتباين بشدة",
+          "fa": "فاصله زیاد داشتن، بسیار متفاوت بودن"
+        },
+        {
+          "de": "bewerkstelligen",
+          "en": "to manage, to accomplish",
+          "tr": "başarmak, üstesinden gelmek",
+          "sq": "realizoj, ia dal mbanë",
+          "uk": "здійснити, впоратися",
+          "ar": "ينجز، يتدبّر",
+          "fa": "از عهده برآمدن، عملی کردن"
+        },
+        {
+          "de": "entnehmen",
+          "en": "to gather from, to find in (a document)",
+          "tr": "(bir belgeden) öğrenmek, çıkarmak",
+          "sq": "nxjerr nga, mësoj nga (një dokument)",
+          "uk": "дізнатися з, почерпнути з",
+          "ar": "يستخلص من، يجد في",
+          "fa": "دریافتن از، برداشت کردن از"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wen schließt der Wert von 9,3 Prozent ein?",
+          "o": [
+            "Nur Erwerbstätige, die jede Nacht arbeiten",
+            "Auch jene, die nur gelegentlich nachts arbeiten",
+            "Nur Beschäftigte im Schichtdienst"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Zwischen welchen Gruppen klaffen die Werte am stärksten auseinander?",
+          "o": [
+            "Zwischen den Branchen",
+            "Zwischen Männern und Frauen",
+            "Zwischen den Altersgruppen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welchem Dokument sind die Einzelheiten der Zuschläge laut Text zu entnehmen?",
+          "o": [
+            "Der Statistik des Bundesamts",
+            "Dem Schichtplan des Betriebs",
+            "Etwa dem jeweiligen Tarifvertrag"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

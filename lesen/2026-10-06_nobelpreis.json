@@ -1,0 +1,429 @@
+{
+  "id": "nobelpreis",
+  "kurz": "Nobelpreis",
+  "untertitel": "Ein Lichtschalter fürs Gehirn",
+  "datum": "2026-10-06",
+  "bereich": "Natur und Wissen",
+  "texte": {
+    "A1": {
+      "titel": "Ein Preis für drei Forscher",
+      "absaetze": [
+        "Jedes Jahr gibt es in Schweden den Nobelpreis. Das ist ein sehr wichtiger *Preis*. Im Oktober 2026 nennt man die Gewinner für Medizin. Zwei Männer kommen aus Deutschland. Sie heißen Peter Hegemann und Georg Nagel. Der dritte Mann kommt aus den USA. Er heißt Karl Deisseroth.",
+        "Die drei Männer sind *Forscher*. Sie arbeiten an Universitäten. Ihre Idee ist: Mit Licht kann man *Zellen* im *Gehirn* einschalten und ausschalten. Das ist wie bei einer Lampe.",
+        "Jetzt können Forscher das Gehirn besser verstehen. Vielleicht hilft das später auch kranken Menschen. Die drei Männer bekommen zusammen viel Geld. Es ist etwa eine Million Euro. Sie *teilen* das Geld."
+      ],
+      "woerter": [
+        {
+          "de": "der Preis",
+          "en": "prize, award",
+          "tr": "ödül",
+          "sq": "çmimi",
+          "uk": "премія, нагорода",
+          "ar": "الجائزة",
+          "fa": "جایزه"
+        },
+        {
+          "de": "der Forscher",
+          "en": "researcher, scientist",
+          "tr": "araştırmacı",
+          "sq": "studiuesi, kërkuesi",
+          "uk": "дослідник",
+          "ar": "الباحث",
+          "fa": "پژوهشگر"
+        },
+        {
+          "de": "die Zelle",
+          "en": "cell",
+          "tr": "hücre",
+          "sq": "qeliza",
+          "uk": "клітина",
+          "ar": "الخلية",
+          "fa": "سلول"
+        },
+        {
+          "de": "das Gehirn",
+          "en": "brain",
+          "tr": "beyin",
+          "sq": "truri",
+          "uk": "мозок",
+          "ar": "الدماغ",
+          "fa": "مغز"
+        },
+        {
+          "de": "teilen",
+          "en": "to share, to split",
+          "tr": "paylaşmak",
+          "sq": "ndaj",
+          "uk": "ділити",
+          "ar": "يتقاسم",
+          "fa": "تقسیم کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie viele Männer bekommen den Preis?",
+          "o": [
+            "Zwei",
+            "Drei",
+            "Vier"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Woher kommen zwei von den Forschern?",
+          "o": [
+            "Aus Schweden",
+            "Aus den USA",
+            "Aus Deutschland"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Womit kann man Zellen im Gehirn einschalten?",
+          "o": [
+            "Mit Licht",
+            "Mit Wasser",
+            "Mit Musik"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Licht schaltet Zellen ein",
+      "absaetze": [
+        "Im Oktober 2026 hat das Karolinska-Institut in Stockholm die *Gewinner* des Nobelpreises für Medizin genannt. Der Preis ging an drei Forscher: an die Deutschen Peter Hegemann und Georg Nagel und an den Amerikaner Karl Deisseroth. Zum Preis gehören zusammen ungefähr eine Million Euro.",
+        "Hegemann arbeitet in Berlin, Nagel in Würzburg. Die beiden haben in einer kleinen *Alge* einen besonderen *Stoff* gefunden. Wenn blaues Licht auf diesen Stoff fällt, fließt Strom. Karl Deisseroth hatte dann eine Idee: Er brachte den Stoff in *Nervenzellen*. Jetzt konnte er diese Zellen mit Licht an- und ausschalten, fast wie eine Lampe. Im Jahr 2007 hat er das im Gehirn von Mäusen gemacht.",
+        "Die Methode ist heute sehr wichtig, weil Forscher damit das Gehirn besser verstehen. Sie wollen wissen, wie Gefühle und *Erinnerungen* entstehen. Sie testen auch, ob man damit Menschen helfen kann, die schlecht sehen. Im Oktober 2026 war noch viel Forschung nötig."
+      ],
+      "woerter": [
+        {
+          "de": "der Gewinner",
+          "en": "winner",
+          "tr": "kazanan",
+          "sq": "fituesi",
+          "uk": "переможець",
+          "ar": "الفائز",
+          "fa": "برنده"
+        },
+        {
+          "de": "die Alge",
+          "en": "alga",
+          "tr": "alg, su yosunu",
+          "sq": "alga",
+          "uk": "водорість",
+          "ar": "الطحلب",
+          "fa": "جلبک"
+        },
+        {
+          "de": "der Stoff",
+          "en": "substance",
+          "tr": "madde",
+          "sq": "lënda, substanca",
+          "uk": "речовина",
+          "ar": "المادة",
+          "fa": "ماده"
+        },
+        {
+          "de": "die Nervenzelle",
+          "en": "nerve cell, neuron",
+          "tr": "sinir hücresi",
+          "sq": "qeliza nervore",
+          "uk": "нервова клітина",
+          "ar": "الخلية العصبية",
+          "fa": "سلول عصبی"
+        },
+        {
+          "de": "die Erinnerung",
+          "en": "memory",
+          "tr": "anı, hatıra",
+          "sq": "kujtimi",
+          "uk": "спогад",
+          "ar": "الذكرى",
+          "fa": "خاطره"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo haben Hegemann und Nagel den besonderen Stoff gefunden?",
+          "o": [
+            "In einer kleinen Alge",
+            "Im Gehirn von Mäusen",
+            "In einer Lampe"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was passiert, wenn blaues Licht auf den Stoff fällt?",
+          "o": [
+            "Der Stoff wird kalt.",
+            "Die Alge wächst.",
+            "Es fließt Strom."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum ist die Methode heute wichtig?",
+          "o": [
+            "Weil sie viel Geld bringt",
+            "Weil Forscher damit das Gehirn besser verstehen",
+            "Weil sie Lampen billiger macht"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Ein Lichtschalter für Nervenzellen",
+      "absaetze": [
+        "Anfang Oktober 2026 *verkündete* das Karolinska-Institut in Stockholm, wer den Nobelpreis für Medizin bekommt. Ausgezeichnet wurden zwei deutsche Forscher, Peter Hegemann und Georg Nagel, sowie der US-Amerikaner Karl Deisseroth. Das *Preisgeld* betrug 12 Millionen schwedische Kronen, also rund eine Million Euro.",
+        "Hegemann, der an der Humboldt-Universität in Berlin forscht, und Nagel von der Universität Würzburg machten eine wichtige *Entdeckung*. In einer Alge, die nur aus einer einzigen Zelle besteht, fanden sie ein Protein mit dem Namen Kanalrhodopsin. Wenn blaues Licht auf dieses Protein fällt, öffnet sich ein Kanal und es fließt elektrischer Strom. Deisseroth, der an der Stanford University arbeitet, machte daraus ein *Werkzeug* für die Forschung. Wenn man das Protein in Nervenzellen einbaut, kann man sie mit Licht ein- und ausschalten. 2007 benutzte er die Methode im Gehirn lebender Mäuse.",
+        "Die Methode heißt Optogenetik und gilt heute als wichtiges Hilfsmittel der Hirnforschung. Wissenschaftler untersuchen damit, wie Erinnerungen, Gefühle und Verhalten entstehen. Außerdem werden Therapien getestet, zum Beispiel gegen *Sehbehinderungen*. Bis Patienten wirklich davon profitieren, ist es aber noch ein weiter Weg. Die Nobelpreise werden jedes Jahr am 10. Dezember verliehen."
+      ],
+      "woerter": [
+        {
+          "de": "verkünden",
+          "en": "to announce",
+          "tr": "duyurmak, ilan etmek",
+          "sq": "shpall",
+          "uk": "оголошувати",
+          "ar": "يُعلن",
+          "fa": "اعلام کردن"
+        },
+        {
+          "de": "das Preisgeld",
+          "en": "prize money",
+          "tr": "para ödülü",
+          "sq": "shpërblimi në të holla",
+          "uk": "грошова премія",
+          "ar": "قيمة الجائزة المالية",
+          "fa": "مبلغ جایزه"
+        },
+        {
+          "de": "die Entdeckung",
+          "en": "discovery",
+          "tr": "keşif",
+          "sq": "zbulimi",
+          "uk": "відкриття",
+          "ar": "الاكتشاف",
+          "fa": "کشف"
+        },
+        {
+          "de": "das Werkzeug",
+          "en": "tool",
+          "tr": "araç, alet",
+          "sq": "mjeti, vegla",
+          "uk": "інструмент",
+          "ar": "الأداة",
+          "fa": "ابزار"
+        },
+        {
+          "de": "die Sehbehinderung",
+          "en": "visual impairment",
+          "tr": "görme bozukluğu, görme engeli",
+          "sq": "dëmtimi i shikimit",
+          "uk": "порушення зору",
+          "ar": "ضعف البصر، الإعاقة البصرية",
+          "fa": "اختلال بینایی، کم‌بینایی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist Kanalrhodopsin?",
+          "o": [
+            "Eine Universität in Schweden",
+            "Ein Protein aus einer einzelligen Alge",
+            "Eine Therapie für Mäuse"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was kann man mit dem Protein in Nervenzellen machen?",
+          "o": [
+            "Man kann die Zellen mit Licht ein- und ausschalten.",
+            "Man kann die Zellen größer machen.",
+            "Man kann die Zellen blau färben."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie weit ist die Optogenetik bei der Behandlung von Patienten?",
+          "o": [
+            "Sie wird schon in jeder Klinik benutzt.",
+            "Sie wurde verboten.",
+            "Es ist noch ein weiter Weg."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Nobelpreis für die Optogenetik",
+      "absaetze": [
+        "Der Nobelpreis für Medizin des Jahres 2026 wurde drei Forschern *zuerkannt*, deren Arbeit sich auf eine einfache Formel bringen lässt: ein Lichtschalter fürs Gehirn. Wie das Karolinska-Institut in Stockholm Anfang Oktober bekannt gab, werden die Deutschen Peter Hegemann und Georg Nagel sowie der US-Amerikaner Karl Deisseroth für ihre Entdeckungen zu lichtgesteuerten Ionenkanälen und zur Optogenetik geehrt. Verbunden ist die Auszeichnung mit 12 Millionen schwedischen Kronen, umgerechnet rund einer Million Euro.",
+        "Am Anfang stand ein *unscheinbarer* Organismus, der mit dem menschlichen Gehirn auf den ersten Blick nichts zu tun hat. In einer einzelligen Alge stießen Hegemann, der an der Berliner Humboldt-Universität forscht, und Nagel von der Universität Würzburg auf das Protein Kanalrhodopsin. Trifft blaues Licht darauf, öffnet sich ein Kanal, durch den elektrischer Strom fließt. Deisseroth, tätig an der Stanford University in Kalifornien, entwickelte daraus ein Verfahren: Wird das Protein per Gentechnik in bestimmte Nervenzellen *eingeschleust*, reagieren ausschließlich diese Zellen auf Licht und lassen sich gezielt ein- und ausschalten. Daher auch der Name, der Optik und Genetik verbindet. 2007 wurde das Verfahren von ihm im Gehirn lebender Mäuse eingesetzt.",
+        "Inzwischen gilt die Optogenetik als wichtiges Instrument der Hirnforschung. Mit ihr wird untersucht, wie Erinnerungen, Gefühle und Verhalten entstehen. Darüber hinaus werden Therapien *erprobt*, etwa gegen Sehbehinderungen. Von einer *Anwendung* am Patienten ist die Medizin allerdings noch weit entfernt. Überreicht werden die Nobelpreise traditionell am 10. Dezember, dem Todestag des Stifters Alfred Nobel."
+      ],
+      "woerter": [
+        {
+          "de": "zuerkennen",
+          "en": "to award, to confer",
+          "tr": "(ödül) vermek, layık görmek",
+          "sq": "i jap, i akordoj (një çmim)",
+          "uk": "присуджувати",
+          "ar": "يمنح (جائزة)",
+          "fa": "اعطا کردن، تعلق دادن"
+        },
+        {
+          "de": "unscheinbar",
+          "en": "inconspicuous, unremarkable",
+          "tr": "göze çarpmayan, gösterişsiz",
+          "sq": "që nuk bie në sy",
+          "uk": "непримітний",
+          "ar": "غير لافت للنظر",
+          "fa": "بی‌جلوه، ناچیزنما"
+        },
+        {
+          "de": "einschleusen",
+          "en": "to introduce, to smuggle in",
+          "tr": "(içine) sokmak, yerleştirmek",
+          "sq": "fus brenda",
+          "uk": "вводити, впроваджувати (в клітину)",
+          "ar": "يُدخل (في الخلية)",
+          "fa": "وارد کردن، جا دادن"
+        },
+        {
+          "de": "erproben",
+          "en": "to test, to trial",
+          "tr": "denemek, sınamak",
+          "sq": "provoj, testoj",
+          "uk": "випробовувати",
+          "ar": "يختبر، يجرّب",
+          "fa": "آزمودن"
+        },
+        {
+          "de": "die Anwendung",
+          "en": "application, use",
+          "tr": "uygulama, kullanım",
+          "sq": "zbatimi, përdorimi",
+          "uk": "застосування",
+          "ar": "التطبيق، الاستخدام",
+          "fa": "کاربرد، به‌کارگیری"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wofür werden die drei Forscher geehrt?",
+          "o": [
+            "Für ein neues Medikament gegen Sehbehinderungen",
+            "Für eine Operation am Gehirn von Mäusen",
+            "Für Entdeckungen zu lichtgesteuerten Ionenkanälen und zur Optogenetik"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum reagieren nur bestimmte Nervenzellen auf Licht?",
+          "o": [
+            "Weil das Protein per Gentechnik nur in diese Zellen eingeschleust wird",
+            "Weil nur sie nahe an der Oberfläche liegen",
+            "Weil nur sie blaues Licht herstellen können"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie weit ist die Anwendung am Patienten?",
+          "o": [
+            "Sie ist seit 2007 üblich.",
+            "Die Medizin ist davon noch weit entfernt.",
+            "Sie beginnt am 10. Dezember."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Von der Alge zum Schalter im Gehirn",
+      "absaetze": [
+        "Selten lässt sich eine wissenschaftliche Leistung so anschaulich *umreißen* wie jene, für die im Oktober 2026 der Nobelpreis für Medizin vergeben wurde: Man habe, so die gängige Kurzformel, einen Lichtschalter fürs Gehirn gefunden. Nach Mitteilung des Stockholmer Karolinska-Instituts geht die mit 12 Millionen schwedischen Kronen – rund einer Million Euro – dotierte Auszeichnung an die deutschen Forscher Peter Hegemann und Georg Nagel sowie an den US-Amerikaner Karl Deisseroth. Gewürdigt würden ihre Entdeckungen zu lichtgesteuerten Ionenkanälen und zur Optogenetik.",
+        "Der Weg dorthin führte über eine einzellige Grünalge, die in Tümpeln und feuchten Böden lebt und sich mithilfe eines lichtempfindlichen Augenflecks zum Licht hin bewegt. Hegemann, der an der Humboldt-Universität zu Berlin forscht, und Nagel von der Universität Würzburg entdeckten in ihr das Protein Kanalrhodopsin, das auf blaues Licht hin einen Kanal öffnet und so einen elektrischen Strom fließen lässt. Erst Deisseroth von der Stanford University in Kalifornien jedoch *münzte* den Befund in ein Werkzeug um: Schleust man das Protein gentechnisch in ausgewählte Nervenzellen ein, so reagieren allein diese auf Licht und lassen sich gezielt ein- und ausschalten. Der Begriff Optogenetik, in dem Optik und Genetik zusammenfließen, benennt genau diese *Verschränkung* zweier Disziplinen. 2007 brachte Deisseroth die Methode im Gehirn lebender Mäuse zum Einsatz.",
+        "Seither hat sich das Verfahren zu einem wichtigen Werkzeug der Hirnforschung entwickelt. Wer *ergründen* will, wie Erinnerungen, Gefühle und Verhalten zustande kommen, greift heute vielfach darauf zurück. Auch Therapien werden mit seiner Hilfe getestet, unter anderem gegen Sehbehinderungen. Allzu hohe Erwartungen wären indes *verfrüht*: Bis zur Anwendung am Patienten sei es, wie es heißt, noch ein weiter Weg. Verliehen werden die Nobelpreise traditionsgemäß am 10. Dezember, dem Todestag Alfred Nobels, der 1896 starb und die Preise in seinem Testament gestiftet hatte."
+      ],
+      "woerter": [
+        {
+          "de": "umreißen",
+          "en": "to outline, to sum up",
+          "tr": "ana hatlarıyla özetlemek",
+          "sq": "përvijoj, përshkruaj shkurt",
+          "uk": "окреслювати",
+          "ar": "يُجمل، يرسم الخطوط العريضة",
+          "fa": "در چند کلمه ترسیم کردن، خلاصه کردن"
+        },
+        {
+          "de": "ummünzen (münzte … um)",
+          "en": "to turn into, to convert into",
+          "tr": "(bir şeye) dönüştürmek",
+          "sq": "shndërroj në",
+          "uk": "перетворити на",
+          "ar": "يحوّل إلى",
+          "fa": "تبدیل کردن به"
+        },
+        {
+          "de": "die Verschränkung",
+          "en": "interlinking, intertwining",
+          "tr": "iç içe geçme, kenetlenme",
+          "sq": "ndërthurja",
+          "uk": "переплетення, поєднання",
+          "ar": "التداخل، التشابك",
+          "fa": "درهم‌تنیدگی، پیوند"
+        },
+        {
+          "de": "ergründen",
+          "en": "to fathom, to get to the bottom of",
+          "tr": "derinlemesine araştırmak, kavramak",
+          "sq": "hulumtoj në thellësi, zbërthej",
+          "uk": "з'ясовувати, збагнути",
+          "ar": "يسبر أغوار",
+          "fa": "ژرف‌کاوی کردن، به کنه چیزی پی بردن"
+        },
+        {
+          "de": "verfrüht",
+          "en": "premature",
+          "tr": "erken, vakitsiz",
+          "sq": "i parakohshëm",
+          "uk": "передчасний",
+          "ar": "سابق لأوانه",
+          "fa": "زودهنگام، نابهنگام"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Worin bestand Deisseroths Beitrag?",
+          "o": [
+            "Er entdeckte das Protein in einer Alge.",
+            "Er machte aus dem Befund ein Werkzeug für Nervenzellen.",
+            "Er gründete das Karolinska-Institut."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was bezeichnet der Begriff Optogenetik laut Text?",
+          "o": [
+            "Die Verbindung von Optik und Genetik",
+            "Eine Krankheit der Augen",
+            "Ein Preisgeld für Hirnforscher"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie wird der Stand der Therapien beschrieben?",
+          "o": [
+            "Die Therapien seien gescheitert.",
+            "Patienten würden bereits regelmäßig behandelt.",
+            "Bis zur Anwendung am Patienten sei es noch ein weiter Weg."
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

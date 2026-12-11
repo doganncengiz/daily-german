@@ -1,0 +1,433 @@
+{
+  "id": "firmenpleiten",
+  "kurz": "Firmenpleiten",
+  "untertitel": "Warum es 2026 mehr Insolvenzen gab – und wo Betroffene Hilfe finden",
+  "datum": "2026-12-11",
+  "bereich": "Arbeit und Geld",
+  "texte": {
+    "A1": {
+      "titel": "Die Firma ist pleite",
+      "absaetze": [
+        "Jonas ist 41 Jahre alt. Er wohnt in Duisburg und arbeitet in einem *Lager*. Dort packt er Pakete für Lastwagen. Er mag seine Arbeit.",
+        "Im Herbst 2026 sagt der Chef: Die Firma ist *pleite*. Sie hat kein Geld mehr. Jonas hat *Angst*. Er hat eine Frau und zwei Kinder. Er muss jeden Monat die Miete bezahlen. Auch das Auto kostet Geld.",
+        "Viele Firmen in Deutschland haben 2026 Probleme. Jonas liest: Firmen mit Lastwagen und Lagern haben besonders viele Probleme. Bald kommt eine *Rechnung*, und Jonas kann sie nicht bezahlen. Seine Schwester sagt: Geh zur *Beratung*! Die Beratung kostet nichts."
+      ],
+      "woerter": [
+        {
+          "de": "das Lager",
+          "en": "warehouse",
+          "tr": "depo",
+          "sq": "magazina",
+          "uk": "склад",
+          "ar": "المستودع",
+          "fa": "انبار"
+        },
+        {
+          "de": "pleite",
+          "en": "broke, bankrupt",
+          "tr": "iflas etmiş, beş parasız",
+          "sq": "i falimentuar",
+          "uk": "банкрут, без грошей",
+          "ar": "مُفلس",
+          "fa": "ورشکسته"
+        },
+        {
+          "de": "die Angst",
+          "en": "fear",
+          "tr": "korku",
+          "sq": "frika",
+          "uk": "страх",
+          "ar": "الخوف",
+          "fa": "ترس"
+        },
+        {
+          "de": "die Rechnung",
+          "en": "bill, invoice",
+          "tr": "fatura",
+          "sq": "fatura",
+          "uk": "рахунок",
+          "ar": "الفاتورة",
+          "fa": "صورت‌حساب"
+        },
+        {
+          "de": "die Beratung",
+          "en": "advice centre, counselling",
+          "tr": "danışmanlık",
+          "sq": "këshillimi",
+          "uk": "консультація",
+          "ar": "الاستشارة",
+          "fa": "مشاوره"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo arbeitet Jonas?",
+          "o": [
+            "In einem Lager",
+            "In einem Restaurant",
+            "In einer Bank"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was ist das Problem der Firma?",
+          "o": [
+            "Sie hat zu viele Pakete.",
+            "Sie hat kein Geld mehr.",
+            "Sie hat keine Lastwagen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was sagt die Schwester?",
+          "o": [
+            "Jonas soll ein neues Auto kaufen.",
+            "Jonas soll die Miete nicht bezahlen.",
+            "Jonas soll zur Beratung gehen."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Jonas und die Insolvenz",
+      "absaetze": [
+        "Jonas arbeitete zwölf Jahre in einem Lager in Duisburg. Im Herbst 2026 erfuhr er, dass sein *Arbeitgeber* Insolvenz beantragt hatte. Die Firma konnte ihre Rechnungen nicht mehr bezahlen. Viele Kollegen waren schockiert, und niemand wusste, wie es weitergeht.",
+        "Jonas war nicht allein. Im September 2026 gab es in Deutschland 2.200 neue Firmeninsolvenzen, 13,4 Prozent mehr als ein Jahr vorher. Besonders oft traf es Firmen aus Verkehr und Lagerei, aus Hotels und Restaurants und vom Bau.",
+        "Jonas machte sich große *Sorgen*, weil er noch einen Kredit für sein Auto hatte. Er wollte keine *Schulden* machen. Auch viele Privatleute hatten Probleme: Im September meldeten 6.585 Menschen Insolvenz an.",
+        "Seine Schwester gab ihm einen Tipp. Bei der Caritas und der Diakonie gibt es eine *kostenlose* Schuldnerberatung. Jonas ging sofort hin, weil man dort mehr Möglichkeiten hat, wenn man *früh* kommt."
+      ],
+      "woerter": [
+        {
+          "de": "der Arbeitgeber",
+          "en": "employer",
+          "tr": "işveren",
+          "sq": "punëdhënësi",
+          "uk": "роботодавець",
+          "ar": "صاحب العمل",
+          "fa": "کارفرما"
+        },
+        {
+          "de": "die Sorge (sich Sorgen machen)",
+          "en": "worry (to worry)",
+          "tr": "endişe (endişelenmek)",
+          "sq": "shqetësimi (shqetësohem)",
+          "uk": "турбота (хвилюватися)",
+          "ar": "القلق (يقلق)",
+          "fa": "نگرانی (نگران بودن)"
+        },
+        {
+          "de": "die Schulden (Pl.)",
+          "en": "debts",
+          "tr": "borçlar",
+          "sq": "borxhet",
+          "uk": "борги",
+          "ar": "الديون",
+          "fa": "بدهی‌ها"
+        },
+        {
+          "de": "kostenlos",
+          "en": "free of charge",
+          "tr": "ücretsiz",
+          "sq": "falas",
+          "uk": "безкоштовний",
+          "ar": "مجاني",
+          "fa": "رایگان"
+        },
+        {
+          "de": "früh",
+          "en": "early",
+          "tr": "erken",
+          "sq": "herët",
+          "uk": "рано",
+          "ar": "مبكرًا",
+          "fa": "زود"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie lange arbeitete Jonas im Lager?",
+          "o": [
+            "Zwei Jahre",
+            "Zwölf Jahre",
+            "Zwanzig Jahre"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum machte sich Jonas Sorgen?",
+          "o": [
+            "Weil er noch einen Kredit für sein Auto hatte.",
+            "Weil seine Schwester krank war.",
+            "Weil er umziehen musste."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was kostet die Schuldnerberatung bei der Caritas?",
+          "o": [
+            "Ein Monatsgehalt",
+            "Einen kleinen Betrag",
+            "Nichts"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Wenn der Arbeitgeber pleite ist",
+      "absaetze": [
+        "Jonas, der seit zwölf Jahren in einem Duisburger Logistiklager arbeitet, bekam im Herbst 2026 eine Nachricht, die ihm den Schlaf raubte: Sein Arbeitgeber hatte beim *Amtsgericht* Insolvenz *beantragt*. Wie es mit der Firma und seinem Arbeitsplatz weitergehen würde, wusste niemand genau.",
+        "Die Zahlen aus dem Herbst 2026 zeigten, dass es vielen Unternehmen ähnlich ging. Im September wurden 2.200 Firmeninsolvenzen registriert, 13,4 Prozent mehr als im Vorjahresmonat. Von Januar bis September waren es 19.452. Am stärksten betroffen war die *Branche*, in der Jonas arbeitete: Verkehr und Lagerei. Dort kamen auf 10.000 Unternehmen fast 109 Insolvenzen, beinahe doppelt so viele wie im Durchschnitt.",
+        "Für Jonas war vor allem eine Frage wichtig: Bekommt er seinen Lohn? Wenn ein Arbeitgeber zahlungsunfähig ist, zahlt die Agentur für Arbeit für bis zu drei Monate das sogenannte Insolvenzgeld. Trotzdem hatte Jonas Angst vor neuen Schulden, denn auch seine *Gläubiger*, zum Beispiel die Bank, wollten weiter ihr Geld. Den Antrag auf Insolvenzgeld muss man innerhalb von zwei Monaten stellen, deshalb kümmerte sich Jonas sofort darum.",
+        "Deshalb *wandte* er sich früh an eine kostenlose Schuldnerberatung. Dort bekam er einen Plan, den er wirklich einhalten konnte."
+      ],
+      "woerter": [
+        {
+          "de": "das Amtsgericht",
+          "en": "local court",
+          "tr": "sulh mahkemesi, asliye mahkemesi",
+          "sq": "gjykata e shkallës së parë",
+          "uk": "місцевий суд",
+          "ar": "المحكمة المحلية",
+          "fa": "دادگاه بخش"
+        },
+        {
+          "de": "beantragen",
+          "en": "to apply for, to file",
+          "tr": "başvurmak, talep etmek",
+          "sq": "aplikoj, kërkoj zyrtarisht",
+          "uk": "подавати заяву",
+          "ar": "يقدّم طلبًا",
+          "fa": "درخواست دادن"
+        },
+        {
+          "de": "die Branche",
+          "en": "sector, industry",
+          "tr": "sektör",
+          "sq": "dega, sektori",
+          "uk": "галузь",
+          "ar": "القطاع",
+          "fa": "رشته، صنف"
+        },
+        {
+          "de": "der Gläubiger",
+          "en": "creditor",
+          "tr": "alacaklı",
+          "sq": "kreditori",
+          "uk": "кредитор",
+          "ar": "الدائن",
+          "fa": "طلبکار"
+        },
+        {
+          "de": "sich wenden (an) (wandte sich an)",
+          "en": "to turn to, to contact",
+          "tr": "başvurmak",
+          "sq": "i drejtohem",
+          "uk": "звертатися (до)",
+          "ar": "يلجأ إلى",
+          "fa": "مراجعه کردن (به)"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welche Branche war 2026 am stärksten betroffen?",
+          "o": [
+            "Das Gastgewerbe",
+            "Verkehr und Lagerei",
+            "Der Bau"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was zahlt die Agentur für Arbeit, wenn der Arbeitgeber zahlungsunfähig ist?",
+          "o": [
+            "Einen neuen Kredit",
+            "Die Miete für ein Jahr",
+            "Insolvenzgeld für bis zu drei Monate"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was bekam Jonas bei der Schuldnerberatung?",
+          "o": [
+            "Einen Plan, den er einhalten konnte",
+            "Einen neuen Arbeitsplatz",
+            "Ein neues Auto"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Mehr Firmenpleiten im Jahr 2026",
+      "absaetze": [
+        "Als der Logistikbetrieb, in dem Jonas seit zwölf Jahren arbeitete, im Herbst 2026 Insolvenz anmeldete, war er Teil einer Entwicklung, die sich in ganz Deutschland zeigte. Im September wurden von den Amtsgerichten 2.200 beantragte Unternehmensinsolvenzen registriert, 13,4 Prozent mehr als im Vorjahresmonat. Für die ersten neun Monate ergab sich ein Plus von 7,3 Prozent auf 19.452 Fälle.",
+        "Bemerkenswert war allerdings, dass die *Forderungen* der Gläubiger gleichzeitig deutlich zurückgingen, von rund 40,1 auf rund 29,8 Milliarden Euro. Der Grund: Im Jahr zuvor hatten mehr große, wirtschaftlich bedeutende Unternehmen Insolvenz beantragt. Am stärksten betroffen waren Verkehr und Lagerei mit 108,9 Insolvenzen je 10.000 Unternehmen, gefolgt vom *Gastgewerbe* und vom Baugewerbe. Der Durchschnitt aller Branchen lag bei 54,9.",
+        "Hinzu kommt, dass die Statistik die Lage nur *verzögert* abbildet. Ein *Antrag* wird erst gezählt, wenn das Gericht zum ersten Mal darüber entschieden hat, und gestellt wurde er oft schon fast drei Monate vorher. Auch bei Privatpersonen stiegen die Zahlen: Im September gab es 6.585 Verbraucherinsolvenzen, 7,5 Prozent mehr als ein Jahr zuvor.",
+        "*Entwarnung* konnte also niemand geben. Jonas, dessen Lohn für die letzten Monate über das Insolvenzgeld der Agentur für Arbeit abgesichert war, ließ sich trotzdem früh bei einer kostenlosen Schuldnerberatung helfen. Dort ging eine Beraterin mit ihm in Ruhe alle Ausgaben durch, sortierte seine Verträge und schrieb gemeinsam mit ihm an die Bank, um niedrigere Raten zu vereinbaren."
+      ],
+      "woerter": [
+        {
+          "de": "die Forderung",
+          "en": "claim (money owed)",
+          "tr": "alacak",
+          "sq": "kërkesa (për pagesë)",
+          "uk": "вимога (борг до сплати)",
+          "ar": "المطالبة المالية",
+          "fa": "مطالبه"
+        },
+        {
+          "de": "das Gastgewerbe",
+          "en": "hospitality industry",
+          "tr": "konaklama ve yeme-içme sektörü",
+          "sq": "sektori i hotelerisë",
+          "uk": "готельно-ресторанний бізнес",
+          "ar": "قطاع الضيافة",
+          "fa": "صنعت هتل‌داری و رستوران"
+        },
+        {
+          "de": "verzögert",
+          "en": "with a delay",
+          "tr": "gecikmeli",
+          "sq": "me vonesë",
+          "uk": "із запізненням",
+          "ar": "بشكل متأخر",
+          "fa": "با تأخیر"
+        },
+        {
+          "de": "der Antrag",
+          "en": "application, petition",
+          "tr": "başvuru",
+          "sq": "kërkesa, aplikimi",
+          "uk": "заява",
+          "ar": "الطلب",
+          "fa": "درخواست"
+        },
+        {
+          "de": "die Entwarnung",
+          "en": "all-clear",
+          "tr": "tehlikenin geçtiği duyurusu",
+          "sq": "sinjali se rreziku kaloi",
+          "uk": "відбій тривоги",
+          "ar": "إعلان زوال الخطر",
+          "fa": "اعلام رفع خطر"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum sanken die Forderungen der Gläubiger?",
+          "o": [
+            "Weil weniger große Unternehmen Insolvenz beantragten als im Vorjahr.",
+            "Weil die Banken weniger Kredite gaben.",
+            "Weil weniger Privatleute Schulden hatten."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum bildet die Statistik die Lage nur verzögert ab?",
+          "o": [
+            "Weil die Gerichte nur einmal im Jahr zählen.",
+            "Weil ein Antrag erst nach der ersten Entscheidung des Gerichts gezählt wird.",
+            "Weil Firmen ihre Insolvenz geheim halten."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie war Jonas' Lohn für die letzten Monate abgesichert?",
+          "o": [
+            "Durch einen Kredit seiner Bank",
+            "Durch seine Schwester",
+            "Durch das Insolvenzgeld der Agentur für Arbeit"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Hinter den Zahlen: ein Jahr der Insolvenzen",
+      "absaetze": [
+        "Für Jonas, der zwölf Jahre lang in einem Duisburger Logistiklager Pakete verladen hatte, war die Insolvenz seines Arbeitgebers im Herbst 2026 keine abstrakte Meldung, sondern ein Einschnitt, der sein ganzes Familienbudget infrage stellte. Dass er damit kein Einzelfall war, belegten die Zahlen: Im September registrierten die Amtsgerichte 2.200 beantragte Unternehmensinsolvenzen, 13,4 Prozent mehr als im Vorjahresmonat; von Januar bis September summierten sie sich auf 19.452, ein Plus von 7,3 Prozent.",
+        "Auf den ersten Blick widersprüchlich wirkte, dass die Forderungen der Gläubiger zugleich von rund 40,1 auf rund 29,8 Milliarden Euro *schrumpften*. Die Erklärung liegt in der Zusammensetzung: Im Jahr zuvor waren mehr große, gesamtwirtschaftlich bedeutsame Unternehmen *zahlungsunfähig* geworden, deren Schulden entsprechend schwerer wogen. Branchenweise zeigte sich ein deutliches Gefälle. Während im Durchschnitt 54,9 Insolvenzen auf 10.000 Unternehmen kamen, waren es in Verkehr und Lagerei 108,9, im Gastgewerbe 89,3 und im Baugewerbe 80,9.",
+        "Hinzu kommt, dass die Statistik der Wirklichkeit *hinterherhinkt*: Gezählt wird ein Antrag erst, wenn das Gericht erstmals darüber entschieden hat, obwohl er häufig schon fast drei Monate zuvor gestellt wurde. Die tatsächliche Lage dürfte also ernster sein, als die jüngsten Werte vermuten lassen. Auch Privathaushalte gerieten zunehmend unter Druck, wie 6.585 Verbraucherinsolvenzen im September zeigten.",
+        "Jonas' Lohn für die letzten Monate war zwar durch das *Insolvenzgeld* abgesichert. Er suchte dennoch früh eine kostenlose Schuldnerberatung auf, wohl wissend, dass sich ein *Schuldenberg* umso schwerer abtragen lässt, je länger man wartet. Gemeinsam mit einer Beraterin verschaffte er sich einen Überblick über sämtliche Verpflichtungen, verhandelte mit der Bank über niedrigere Raten und legte ein Budget fest, das auch unvorhergesehene Ausgaben berücksichtigte. Ob er im alten Betrieb bleiben könnte, falls sich ein Käufer fände, war im Dezember 2026 noch offen."
+      ],
+      "woerter": [
+        {
+          "de": "schrumpfen",
+          "en": "to shrink",
+          "tr": "küçülmek, azalmak",
+          "sq": "tkurrem",
+          "uk": "скорочуватися",
+          "ar": "يتقلّص",
+          "fa": "کوچک شدن، کاهش یافتن"
+        },
+        {
+          "de": "zahlungsunfähig",
+          "en": "insolvent, unable to pay",
+          "tr": "ödeme gücünü kaybetmiş",
+          "sq": "i paaftë për të paguar",
+          "uk": "неплатоспроможний",
+          "ar": "عاجز عن السداد",
+          "fa": "ناتوان از پرداخت"
+        },
+        {
+          "de": "hinterherhinken",
+          "en": "to lag behind",
+          "tr": "geride kalmak",
+          "sq": "mbetem prapa",
+          "uk": "відставати",
+          "ar": "يتخلّف عن",
+          "fa": "عقب ماندن"
+        },
+        {
+          "de": "das Insolvenzgeld",
+          "en": "insolvency pay (wages paid by the employment agency)",
+          "tr": "iflas ödeneği",
+          "sq": "pagesa e falimentimit (paga nga agjencia e punës)",
+          "uk": "виплата у разі банкрутства роботодавця",
+          "ar": "تعويض الإعسار (أجر تدفعه وكالة العمل)",
+          "fa": "حقوق ایام ورشکستگی (پرداخت اداره کار)"
+        },
+        {
+          "de": "der Schuldenberg",
+          "en": "mountain of debt",
+          "tr": "borç yığını",
+          "sq": "mal borxhesh",
+          "uk": "гора боргів",
+          "ar": "جبل من الديون",
+          "fa": "کوهی از بدهی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie erklärt sich der Rückgang der Forderungen?",
+          "o": [
+            "Im Vorjahr waren mehr große Unternehmen zahlungsunfähig geworden.",
+            "Die Gerichte hatten weniger Anträge bearbeitet.",
+            "Die Banken hatten Schulden erlassen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was bedeutet es, dass die Statistik hinterherhinkt?",
+          "o": [
+            "Sie zählt nur Großunternehmen.",
+            "Sie wird nur alle drei Jahre veröffentlicht.",
+            "Sie zeigt Anträge erst, wenn ein Gericht entschieden hat, oft Monate später."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum suchte Jonas früh eine Schuldnerberatung auf?",
+          "o": [
+            "Weil er kein Insolvenzgeld bekam.",
+            "Weil sich Schulden umso schwerer abtragen lassen, je länger man wartet.",
+            "Weil sein Arbeitgeber es verlangte."
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

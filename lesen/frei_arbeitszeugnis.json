@@ -1,0 +1,430 @@
+{
+  "id": "arbeitszeugnis",
+  "kurz": "Arbeitszeugnis",
+  "untertitel": "Omar bittet um eine genaue Beschreibung seiner Arbeit",
+  "bereich": "Arbeit und Geld",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Omar liest sein Zeugnis",
+      "absaetze": [
+        "Omar wechselt die Firma. Am Ende seiner Arbeit bekommt er ein *Arbeitszeugnis*. Darin stehen seine Aufgaben. Das qualifizierte Zeugnis beschreibt auch seine Leistung und sein Verhalten. Omar liest jede *Seite* langsam.",
+        "Ein *Datum* ist falsch: Sein erster Arbeitstag liegt vor diesem Datum. Auch eine wichtige Aufgabe fehlt. Omar hilft neuen Kollegen beim Start und zeigt ihnen die Arbeit. Er schreibt der *Personalabteilung* eine freundliche Nachricht. Darin nennt er das richtige Datum und die fehlende Aufgabe. Die Mitarbeiterin prüft seine Angaben. Später bekommt Omar eine korrigierte *Fassung*. Er liest sie noch einmal. Jetzt stimmen die Angaben. Omar speichert eine Kopie für seine nächste Bewerbung."
+      ],
+      "fragen": [
+        {
+          "q": "Was ist in Omars erstem Zeugnis falsch?",
+          "o": [
+            "Das Datum des Arbeitsbeginns.",
+            "Das Datum des Arbeitsendes.",
+            "Die Schreibweise seines Namens."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche Aufgabe fehlt im ersten Zeugnis?",
+          "o": [
+            "Die Bestellannahme im Lager.",
+            "Die Einarbeitung neuer Kollegen.",
+            "Die Planung der Lieferfahrten."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was bekommt Omar nach seiner Rückfrage?",
+          "o": [
+            "Nur eine mündliche Erklärung.",
+            "Ein einfaches Zeugnis ohne Beurteilung.",
+            "Eine korrigierte Fassung."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "das Arbeitszeugnis",
+          "en": "employment reference",
+          "tr": "çalışma belgesi ve referansı",
+          "sq": "dëshmi pune me vlerësim",
+          "uk": "характеристика з місця роботи",
+          "ar": "شهادة عمل وتقييم",
+          "fa": "گواهی کار و ارزیابی عملکرد"
+        },
+        {
+          "de": "die Seite",
+          "en": "page",
+          "tr": "sayfa",
+          "sq": "faqe",
+          "uk": "сторінка",
+          "ar": "صفحة",
+          "fa": "صفحه"
+        },
+        {
+          "de": "das Datum",
+          "en": "date",
+          "tr": "tarih",
+          "sq": "datë",
+          "uk": "дата",
+          "ar": "تاريخ",
+          "fa": "تاریخ"
+        },
+        {
+          "de": "die Personalabteilung",
+          "en": "HR department",
+          "tr": "personel departmanı",
+          "sq": "departamenti i personelit",
+          "uk": "відділ кадрів",
+          "ar": "قسم شؤون الموظفين",
+          "fa": "بخش منابع انسانی"
+        },
+        {
+          "de": "die Fassung",
+          "en": "version",
+          "tr": "versiyon, sürüm",
+          "sq": "version",
+          "uk": "версія, редакція",
+          "ar": "نسخة",
+          "fa": "نسخه"
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Eine Aufgabe fehlt",
+      "absaetze": [
+        "Omar wechselte die Firma. Zum Ende seines Arbeitsverhältnisses bekam er ein qualifiziertes Arbeitszeugnis. Es beschrieb seine Aufgaben und bewertete auch seine *Leistung* und sein Verhalten. Omar nahm sich Zeit zum Lesen, weil er das Dokument später für Bewerbungen nutzen wollte.",
+        "Er entdeckte einen Fehler beim Beginn seiner Arbeit. Das angegebene Datum war zu spät. Außerdem fehlte seine Aufgabe bei der *Einarbeitung* neuer Kollegen. Omar hatte ihnen regelmäßig gezeigt, wie die Arbeit im Lager funktionierte. Er suchte seinen alten Vertrag und schrieb der Personalabteilung eine sachliche Nachricht.",
+        "Darin bat er um eine *Korrektur* und nannte die fehlende Aufgabe. Eine Mitarbeiterin prüfte seine Angaben. Danach erhielt Omar eine neue Fassung. Er verglich sie mit seinem *Entwurf* für die Nachricht und kontrollierte das Datum. Die Angaben passten nun. Omar legte das Zeugnis zu seinen Bewerbungsunterlagen. Eine digitale *Kopie* speicherte er zusätzlich in einem eigenen Ordner."
+      ],
+      "fragen": [
+        {
+          "q": "Warum nimmt Omar sich Zeit zum Lesen des Zeugnisses?",
+          "o": [
+            "Er möchte damit seinen neuen Dienstplan schreiben.",
+            "Er möchte es später für Bewerbungen nutzen.",
+            "Er möchte es an neue Kollegen im Lager verteilen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was sucht Omar, bevor er an die Personalabteilung schreibt?",
+          "o": [
+            "Seinen neuen Urlaubsantrag.",
+            "Seinen letzten Bewerbungsbrief.",
+            "Seinen alten Arbeitsvertrag."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Womit vergleicht Omar die neue Fassung des Zeugnisses?",
+          "o": [
+            "Mit seinem Entwurf für die Nachricht.",
+            "Mit dem Zeugnis einer neuen Kollegin.",
+            "Mit der Stellenanzeige seiner alten Firma."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Leistung",
+          "en": "work performance",
+          "tr": "iş performansı",
+          "sq": "performancë në punë",
+          "uk": "результати роботи",
+          "ar": "الأداء في العمل",
+          "fa": "عملکرد کاری"
+        },
+        {
+          "de": "die Einarbeitung",
+          "en": "induction, onboarding",
+          "tr": "işe alıştırma",
+          "sq": "trajnim fillestar në punë",
+          "uk": "введення в посаду",
+          "ar": "تدريب الموظف الجديد",
+          "fa": "آموزش اولیه کار"
+        },
+        {
+          "de": "die Korrektur",
+          "en": "correction",
+          "tr": "düzeltme",
+          "sq": "korrigjim",
+          "uk": "виправлення",
+          "ar": "تصحيح",
+          "fa": "اصلاح"
+        },
+        {
+          "de": "der Entwurf",
+          "en": "draft",
+          "tr": "taslak",
+          "sq": "draft, skicë",
+          "uk": "чернетка, проєкт",
+          "ar": "مسودة",
+          "fa": "پیش‌نویس"
+        },
+        {
+          "de": "die Kopie",
+          "en": "copy",
+          "tr": "kopya, fotokopi",
+          "sq": "kopje",
+          "uk": "копія",
+          "ar": "نسخة",
+          "fa": "کپی، رونوشت"
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Mehr als ein kurzer Abschiedsbrief",
+      "absaetze": [
+        "Nach dem Wechsel in eine andere Firma erhielt Omar sein qualifiziertes Arbeitszeugnis. Bei Beendigung eines Arbeitsverhältnisses besteht ein Anspruch auf ein Zeugnis. Die einfache Form nennt Art und Dauer der Tätigkeit; die qualifizierte Form beurteilt zusätzlich Leistung und *Verhalten*. Omar hatte ausdrücklich diese ausführlichere Form verlangt.",
+        "Beim Lesen bemerkte er, dass sein *Eintrittsdatum* falsch angegeben war. Außerdem fehlte eine Aufgabe, die er regelmäßig übernommen hatte: die Einarbeitung neuer Kollegen. Er suchte seinen Arbeitsvertrag und notierte Beispiele aus dem Lageralltag. Anschließend schrieb er der Personalabteilung. Seine Nachricht blieb *sachlich*. Statt über versteckte Botschaften zu spekulieren, benannte er die beiden konkreten Punkte, die berichtigt werden sollten.",
+        "Auch die bewertenden Formulierungen las Omar genau. Ein Wort wie „stets“ beschreibt, dass eine Leistung durchgehend erbracht wurde. Für das Verständnis betrachtete er aber den gesamten Zusammenhang und nicht nur einzelne Wörter. Die Mitarbeiterin prüfte seine Angaben und schickte später eine überarbeitete Fassung. Omar kontrollierte Datum, *Tätigkeitsbeschreibung* und Bewertung erneut. Nun war seine Aufgabe bei der Einarbeitung enthalten. Er speicherte das Dokument, ohne die erhaltene Fassung selbst zu verändern. Für die nächste *Bewerbungsmappe* hatte er damit einen passenden Nachweis seiner bisherigen Arbeit zur Hand."
+      ],
+      "fragen": [
+        {
+          "q": "Was enthält die qualifizierte Form zusätzlich zur einfachen Form?",
+          "o": [
+            "Nur die Art und die Dauer der Tätigkeit.",
+            "Nur das Eintrittsdatum und den Firmennamen.",
+            "Eine Beurteilung von Leistung und Verhalten."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie versteht Omar ein Wort wie „stets“ im Zeugnis?",
+          "o": [
+            "Es beschreibt eine durchgehende Leistung; der ganze Zusammenhang bleibt wichtig.",
+            "Es beschreibt eine einzelne Aufgabe; der übrige Zusammenhang ist unwichtig.",
+            "Es beschreibt den Firmenwechsel; die Bewertung der Leistung entfällt dadurch."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie geht Omar mit der überarbeiteten Fassung um?",
+          "o": [
+            "Er ergänzt selbst die fehlenden Aufgaben und speichert die Änderung.",
+            "Er kontrolliert und speichert sie, ohne sie selbst zu verändern.",
+            "Er entfernt selbst die Bewertung und verschickt die gekürzte Fassung."
+          ],
+          "c": 1
+        }
+      ],
+      "woerter": [
+        {
+          "de": "das Verhalten",
+          "en": "behaviour",
+          "tr": "davranış",
+          "sq": "sjellje",
+          "uk": "поведінка",
+          "ar": "سلوك",
+          "fa": "رفتار"
+        },
+        {
+          "de": "das Eintrittsdatum",
+          "en": "start date",
+          "tr": "işe giriş tarihi",
+          "sq": "data e fillimit",
+          "uk": "дата початку роботи",
+          "ar": "تاريخ الالتحاق",
+          "fa": "تاریخ شروع کار"
+        },
+        {
+          "de": "sachlich",
+          "en": "objective, matter-of-fact",
+          "tr": "nesnel",
+          "sq": "objektiv",
+          "uk": "діловий",
+          "ar": "موضوعي",
+          "fa": "منطقی، بی‌طرفانه"
+        },
+        {
+          "de": "die Tätigkeitsbeschreibung",
+          "en": "description of duties",
+          "tr": "görev tanımı",
+          "sq": "përshkrim i detyrave",
+          "uk": "опис обов’язків",
+          "ar": "وصف المهام",
+          "fa": "شرح وظایف"
+        },
+        {
+          "de": "die Bewerbungsmappe",
+          "en": "application folder",
+          "tr": "başvuru dosyası",
+          "sq": "dosje aplikimi",
+          "uk": "пакет документів для заявки",
+          "ar": "ملف الطلب",
+          "fa": "پرونده درخواست"
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Konkrete Rückfragen statt Rätselraten",
+      "absaetze": [
+        "Omar erhielt zum Ende seiner Beschäftigung ein qualifiziertes Arbeitszeugnis. Er wollte es für seine nächsten Bewerbungen verwenden und las es deshalb nicht nur als höflichen Abschiedsbrief. Ein einfaches Zeugnis enthält Angaben zu Art und Dauer der Tätigkeit; auf Verlangen werden im qualifizierten Zeugnis auch Leistung und Verhalten beurteilt. Diese ausführlichere *Beurteilung* hatte Omar angefordert.",
+        "Zunächst prüfte er die überprüfbaren Angaben. Das Datum des Arbeitsbeginns war falsch, und die regelmäßige Betreuung neuer Kollegen fehlte in der Beschreibung. Omar suchte seinen Arbeitsvertrag heraus und stellte die tatsächlichen Aufgaben zusammen. Seine *Berichtigungsbitte* an die Personalabteilung bezog sich genau auf diese Punkte. Er vermied pauschale Vorwürfe und erläuterte stattdessen, wann er begonnen und welche Verantwortung er bei der Einarbeitung übernommen hatte.",
+        "Danach betrachtete er die Sprache der Bewertung. Wörter wie „stets“ können die *Beständigkeit* einer Leistung hervorheben. Omar wollte jedoch keine vollständige Einschätzung aus einem einzelnen Adverb ableiten. Ein Zeugnis muss klar und verständlich formuliert sein; versteckte Aussagen, die vom erkennbaren Wortlaut abweichen sollen, sind nicht zulässig. Unklare *Formulierungen* würde er deshalb konkret ansprechen, statt selbst einen vermeintlichen Geheimcode einzusetzen.",
+        "Die Personalstelle überprüfte seine Hinweise und stellte eine korrigierte Fassung aus. Omar kontrollierte erneut das Eintrittsdatum und die Aufgabenbeschreibung. Seine Rolle bei der Einarbeitung war nun enthalten. Das unterschriebene Dokument legte er zu seinen Unterlagen, eine Kopie speicherte er für Bewerbungen. Bei der nächsten Bewerbung konnte er die im Zeugnis genannte *Verantwortung* anhand seiner tatsächlichen Erfahrungen aus dem Lager erläutern."
+      ],
+      "fragen": [
+        {
+          "q": "Wodurch unterscheidet sich Omars Berichtigungsbitte von einem pauschalen Vorwurf?",
+          "o": [
+            "Er nennt den tatsächlichen Beginn und beschreibt seine konkrete Verantwortung bei der Einarbeitung.",
+            "Er beanstandet die gesamte Beurteilung, ohne die bisher übernommenen Aufgaben näher zu beschreiben.",
+            "Er fordert eine andere Gesamtnote, ohne den tatsächlichen Arbeitsbeginn mit dem Vertrag abzugleichen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie würde Omar auf eine unklare Zeugnisformulierung reagieren?",
+          "o": [
+            "Er würde sie durch einen eigenen Geheimcode ersetzen, um die Bewertung zu verbessern.",
+            "Er würde sie konkret ansprechen, weil das Zeugnis klar und verständlich sein muss.",
+            "Er würde sie als zulässige versteckte Aussage akzeptieren, solange der Wortlaut höflich klingt."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie kann Omar die im korrigierten Zeugnis genannte Verantwortung später belegen?",
+          "o": [
+            "Er kann die alleinige Verwendung des Wortes „stets“ als Nachweis anführen.",
+            "Er kann eine allgemein bessere Bewertung ohne Beispiele verlangen.",
+            "Er kann seine tatsächlichen Erfahrungen aus dem Lager erläutern."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Beurteilung",
+          "en": "assessment",
+          "tr": "değerlendirme",
+          "sq": "vlerësim",
+          "uk": "оцінка",
+          "ar": "تقييم",
+          "fa": "ارزیابی"
+        },
+        {
+          "de": "die Berichtigungsbitte",
+          "en": "request for correction",
+          "tr": "düzeltme talebi",
+          "sq": "kërkesë për korrigjim",
+          "uk": "прохання про виправлення",
+          "ar": "طلب تصحيح",
+          "fa": "درخواست اصلاح"
+        },
+        {
+          "de": "die Beständigkeit",
+          "en": "consistency",
+          "tr": "süreklilik",
+          "sq": "qëndrueshmëri",
+          "uk": "сталість",
+          "ar": "ثبات",
+          "fa": "ثبات"
+        },
+        {
+          "de": "die Formulierung",
+          "en": "wording",
+          "tr": "ifade",
+          "sq": "formulim",
+          "uk": "формулювання",
+          "ar": "صياغة",
+          "fa": "عبارت‌بندی"
+        },
+        {
+          "de": "die Verantwortung",
+          "en": "responsibility",
+          "tr": "sorumluluk",
+          "sq": "përgjegjësi",
+          "uk": "відповідальність",
+          "ar": "مسؤولية",
+          "fa": "مسئولیت"
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein fehlender Aufgabenbereich lässt sich benennen",
+      "absaetze": [
+        "Als Omar nach seinem Firmenwechsel das qualifizierte Arbeitszeugnis erhielt, las er zunächst die Angaben zur Beschäftigung. Er wollte das Dokument später Bewerbungen beifügen und brauchte eine verlässliche Darstellung seiner Tätigkeit. Dabei fielen ihm zwei Punkte auf: Das Eintrittsdatum war falsch, und die regelmäßige Einarbeitung neuer Kollegen fehlte. Noch bevor er die Bewertung im Detail betrachtete, legte er seinen Arbeitsvertrag daneben und notierte die tatsächlich übernommenen Aufgaben.",
+        "Ein einfaches Zeugnis beschränkt sich auf Art und Dauer der Tätigkeit. Die qualifizierte Form, die Omar verlangt hatte, erstreckt sich zusätzlich auf Leistung und Verhalten. Seine *Beanstandung* richtete sich zunächst nicht gegen eine bestimmte Note, sondern gegen unvollständige und unrichtige Angaben. In der Nachricht an die Personalabteilung nannte er das korrekte Datum und beschrieb, wie er neue Beschäftigte mit den Abläufen im Lager vertraut gemacht hatte. Die *Darstellung* sollte seine Arbeit wiedergeben, nicht durch zusätzliche Aufgaben aufgewertet werden, die er nie ausgeübt hatte.",
+        "Bei den bewertenden Passagen achtete Omar auf den Zusammenhang. Ein Wort wie „stets“ könne die durchgängige Qualität einer Leistung hervorheben, hatte er in einer Information zum Zeugnis gelesen. Daraus allein würde er jedoch keine abschließende Bewertung sämtlicher Aussagen ableiten. Gesetzlich verlangt sind Klarheit und Verständlichkeit; Formulierungen mit einer vom erkennbaren Wortlaut abweichenden versteckten Aussage sind unzulässig. Hätte er eine Passage nicht verstanden, hätte er nach deren *Bedeutungsgehalt* gefragt. Auch eine elektronische Erteilung wäre mit seiner Einwilligung möglich gewesen; in seinem Fall erhielt er ein unterschriebenes Papierdokument.",
+        "Die Personalabteilung bestätigte nach Prüfung die beiden sachlichen Fehler und stellte eine neue Fassung aus. Omar verglich die *Überarbeitung* mit seinen Notizen. Eintrittsdatum und Aufgaben waren nun zutreffend. Er bewahrte das Original auf und speicherte eine unveränderte Kopie. Den betreffenden *Aufgabenbereich* ergänzte er anschließend auch in seinem Lebenslauf, damit beide Dokumente seine Tätigkeit einheitlich beschrieben."
+      ],
+      "fragen": [
+        {
+          "q": "Welche Grenze setzt Omar seiner Forderung nach einer vollständigeren Tätigkeitsdarstellung?",
+          "o": [
+            "Sie soll zusätzliche Aufgaben enthalten, sofern dadurch die Gesamtnote günstiger ausfällt.",
+            "Sie soll tatsächlich geleistete Arbeit enthalten, keine erfundenen Zusatzaufgaben.",
+            "Sie soll nur die neue Stelle beschreiben, auch wenn die Aufgaben bisher nicht ausgeübt wurden."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Unter welcher Voraussetzung wäre statt Omars Papierdokument eine elektronische Erteilung möglich gewesen?",
+          "o": [
+            "Mit einem von ihm geänderten Zeugnistext.",
+            "Mit einer von ihm bestätigten besseren Note.",
+            "Mit seiner Einwilligung."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Weshalb ergänzt Omar den betreffenden Aufgabenbereich auch in seinem Lebenslauf?",
+          "o": [
+            "Beide Dokumente sollen seine bisherige Tätigkeit einheitlich wiedergeben.",
+            "Der Lebenslauf soll die Berichtigung durch die Personalabteilung nachträglich ersetzen.",
+            "Der Lebenslauf soll zusätzliche Aufgaben nennen, die im Zeugnis bewusst fehlen."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Beanstandung",
+          "en": "objection, complaint",
+          "tr": "itiraz, şikâyet",
+          "sq": "kundërshtim, ankesë",
+          "uk": "заперечення, скарга",
+          "ar": "اعتراض، شكوى",
+          "fa": "اعتراض، شکایت"
+        },
+        {
+          "de": "die Darstellung",
+          "en": "description, account",
+          "tr": "anlatım, açıklama",
+          "sq": "përshkrim, paraqitje",
+          "uk": "опис",
+          "ar": "وصف",
+          "fa": "شرح"
+        },
+        {
+          "de": "der Bedeutungsgehalt",
+          "en": "meaning conveyed",
+          "tr": "ifadenin taşıdığı anlam",
+          "sq": "kuptimi që përcillet",
+          "uk": "смисловий зміст",
+          "ar": "المعنى المقصود",
+          "fa": "مفهوم عبارت"
+        },
+        {
+          "de": "die Überarbeitung",
+          "en": "revision",
+          "tr": "düzenleme, gözden geçirme",
+          "sq": "rishikim",
+          "uk": "доопрацювання",
+          "ar": "مراجعة وتعديل",
+          "fa": "بازنگری"
+        },
+        {
+          "de": "der Aufgabenbereich",
+          "en": "area of responsibility",
+          "tr": "görev alanı",
+          "sq": "fushë detyrash",
+          "uk": "коло обов’язків",
+          "ar": "مجال المهام",
+          "fa": "حوزه وظایف"
+        }
+      ]
+    }
+  }
+}

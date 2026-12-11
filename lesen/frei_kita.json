@@ -1,0 +1,430 @@
+{
+  "id": "kita",
+  "kurz": "Kita",
+  "untertitel": "Olena sucht einen Kitaplatz für Mila",
+  "bereich": "Familie und Lernen",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Mila geht in die Kita",
+      "absaetze": [
+        "Olena wohnt in Leipzig. Ihre *Tochter* Mila ist zwei Jahre alt. Olena möchte bald arbeiten. Mila braucht einen *Platz* in einer Kita. Dort spielen und essen kleine Kinder am Tag. *Erzieherinnen* passen auf sie auf.",
+        "Olena sucht im Internet. Die Stadt hat eine Seite mit Kita-Angeboten. Olena schreibt drei Kitas auf ihre *Liste*. Dann wartet sie. Nach vielen Wochen kommt eine E-Mail: Eine Kita hat einen Platz für Mila.",
+        "Am ersten Tag bleibt Olena bei Mila. Sie sitzen zusammen im Raum. Mila spielt mit einem Ball. Am vierten Tag geht Olena kurz aus dem Raum. Mila weint ein bisschen. Die Erzieherin *tröstet* sie. Nach zehn Minuten kommt Olena zurück. Mila lacht wieder."
+      ],
+      "woerter": [
+        {
+          "de": "die Tochter",
+          "en": "daughter",
+          "tr": "kız evlat",
+          "sq": "vajza, bija",
+          "uk": "дочка",
+          "ar": "الابنة",
+          "fa": "دختر (فرزند)"
+        },
+        {
+          "de": "der Platz",
+          "en": "place (in a daycare)",
+          "tr": "yer, kontenjan",
+          "sq": "vendi",
+          "uk": "місце",
+          "ar": "المكان",
+          "fa": "جا"
+        },
+        {
+          "de": "die Erzieherin",
+          "en": "nursery teacher (female)",
+          "tr": "kreş öğretmeni (kadın)",
+          "sq": "edukatorja",
+          "uk": "вихователька",
+          "ar": "المربّية",
+          "fa": "مربی مهدکودک (زن)"
+        },
+        {
+          "de": "die Liste",
+          "en": "list",
+          "tr": "liste",
+          "sq": "lista",
+          "uk": "список",
+          "ar": "القائمة",
+          "fa": "فهرست"
+        },
+        {
+          "de": "trösten",
+          "en": "to comfort",
+          "tr": "teselli etmek",
+          "sq": "ngushëlloj",
+          "uk": "втішати",
+          "ar": "يواسي",
+          "fa": "دلداری دادن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie alt ist Mila?",
+          "o": [
+            "Ein Jahr",
+            "Zwei Jahre",
+            "Vier Jahre"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wo sucht Olena eine Kita?",
+          "o": [
+            "Im Internet",
+            "In der Zeitung",
+            "Bei ihrer Arbeit"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was macht die Erzieherin, als Mila weint?",
+          "o": [
+            "Sie ruft Olena an.",
+            "Sie gibt Mila einen Ball.",
+            "Sie tröstet Mila."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Ein Platz für Mila",
+      "absaetze": [
+        "Olena lebt seit einem Jahr in Leipzig. Bald beginnt sie eine neue Arbeit. Deshalb brauchte sie für ihre Tochter Mila einen Platz in einer Kita. Eine Nachbarin sagte: „Such früh! Viele Eltern warten lange.“ Olena hat Mila auf der Internetseite der Stadt *angemeldet* und drei Kitas ausgewählt. In anderen Städten fragt man direkt bei der Kita. Das ist nicht überall gleich.",
+        "Nach einigen Monaten bekam Olena eine *Zusage*. Die Leiterin der Kita lud sie zu einem Gespräch ein. Olena brachte Milas *Impfpass* mit, weil die Kita ihn sehen wollte. Die Leiterin erklärte, dass jedes Kind am Anfang eine Eingewöhnung macht.",
+        "In den ersten Tagen blieb Olena mit Mila nur eine Stunde in der *Gruppe*. Dann ging sie für kurze Zeit weg. Mila weinte, aber die Erzieherin tröstete sie schnell. Jeden Tag blieb Mila ein bisschen länger. Nach drei Wochen hat sie zum ersten Mal in der Kita *Mittagsschlaf* gemacht."
+      ],
+      "woerter": [
+        {
+          "de": "anmelden",
+          "en": "to register, to sign up",
+          "tr": "kaydettirmek",
+          "sq": "regjistroj",
+          "uk": "записувати, реєструвати",
+          "ar": "يسجّل",
+          "fa": "ثبت‌نام کردن"
+        },
+        {
+          "de": "die Zusage",
+          "en": "acceptance, confirmation of a place",
+          "tr": "olumlu yanıt, kabul",
+          "sq": "përgjigjja pozitive",
+          "uk": "позитивна відповідь, згода",
+          "ar": "الموافقة",
+          "fa": "جواب مثبت، پذیرش"
+        },
+        {
+          "de": "der Impfpass",
+          "en": "vaccination record",
+          "tr": "aşı karnesi",
+          "sq": "libreza e vaksinimit",
+          "uk": "карта щеплень",
+          "ar": "دفتر التطعيم",
+          "fa": "کارت واکسن"
+        },
+        {
+          "de": "die Gruppe",
+          "en": "group",
+          "tr": "grup",
+          "sq": "grupi",
+          "uk": "група",
+          "ar": "المجموعة",
+          "fa": "گروه"
+        },
+        {
+          "de": "der Mittagsschlaf",
+          "en": "midday nap",
+          "tr": "öğle uykusu",
+          "sq": "gjumi i drekës",
+          "uk": "денний сон",
+          "ar": "قيلولة الظهر",
+          "fa": "خواب نیمروز"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was sagte die Nachbarin?",
+          "o": [
+            "Olena soll früh suchen.",
+            "Olena soll zu Hause bleiben.",
+            "Olena soll in eine andere Stadt ziehen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was brachte Olena zum Gespräch mit?",
+          "o": [
+            "Ein Spielzeug",
+            "Ihren Arbeitsvertrag",
+            "Milas Impfpass"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was machte Mila nach drei Wochen zum ersten Mal in der Kita?",
+          "o": [
+            "Sie weinte.",
+            "Sie machte Mittagsschlaf.",
+            "Sie blieb eine Stunde."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Vom Portal bis zur Eingewöhnung",
+      "absaetze": [
+        "Als Olena eine Stelle in einem Büro in Leipzig fand, wusste sie, dass sie für ihre zweijährige Tochter Mila eine *Betreuung* brauchte. Eine Nachbarin riet ihr, sich früh zu kümmern, weil Plätze in vielen Städten knapp sind. Olena meldete Mila über das Portal der Stadt an und wählte drei Kitas in der Nähe aus. Wie die Plätze vergeben werden, ist in Deutschland nicht einheitlich: In manchen Orten läuft alles über die Stadt, in anderen wenden sich Eltern direkt an die Kita oder ihren *Träger*.",
+        "Nach einigen Monaten erhielt Olena eine Zusage von einer Kita, die zehn Minuten von ihrer Wohnung entfernt liegt. Beim ersten Gespräch unterschrieb sie den *Betreuungsvertrag* und zeigte Milas Impfpass, denn die Kita braucht einen Nachweis über den Schutz gegen Masern. Die Leiterin erklärte auch, dass die Kosten vom Wohnort abhängen.",
+        "Dann begann die *Eingewöhnung*. In den ersten Tagen blieb Olena im Gruppenraum, während Mila die neue Umgebung entdeckte. Später verabschiedete sie sich für eine halbe Stunde, dann für einen Vormittag. Die Erzieherin, die sich besonders um Mila kümmerte, berichtete ihr jeden Tag, wie es gelaufen war. Nach etwa vier Wochen blieb Mila bis zum Nachmittag und wollte beim *Abholen* noch nicht nach Hause."
+      ],
+      "woerter": [
+        {
+          "de": "die Betreuung",
+          "en": "childcare",
+          "tr": "bakım",
+          "sq": "kujdesi për fëmijën",
+          "uk": "догляд (за дитиною)",
+          "ar": "رعاية الأطفال",
+          "fa": "نگهداری از کودک"
+        },
+        {
+          "de": "der Träger",
+          "en": "provider, operating organisation",
+          "tr": "işleten kurum",
+          "sq": "institucioni që e drejton",
+          "uk": "організація, що утримує заклад",
+          "ar": "الجهة المشغِّلة",
+          "fa": "نهاد اداره‌کننده"
+        },
+        {
+          "de": "der Betreuungsvertrag",
+          "en": "childcare contract",
+          "tr": "bakım sözleşmesi",
+          "sq": "kontrata e kujdesit",
+          "uk": "договір про догляд за дитиною",
+          "ar": "عقد الرعاية",
+          "fa": "قرارداد نگهداری"
+        },
+        {
+          "de": "die Eingewöhnung",
+          "en": "settling-in period",
+          "tr": "alışma süreci",
+          "sq": "periudha e përshtatjes",
+          "uk": "період адаптації",
+          "ar": "فترة التأقلم",
+          "fa": "دوره سازگاری"
+        },
+        {
+          "de": "das Abholen",
+          "en": "picking up",
+          "tr": "(çocuğu) almaya gelme",
+          "sq": "marrja (e fëmijës)",
+          "uk": "забирання (дитини)",
+          "ar": "الاصطحاب عند الانصراف",
+          "fa": "دنبال (بچه) آمدن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie meldete Olena ihre Tochter an?",
+          "o": [
+            "Mit einem Brief an drei Kitas",
+            "Über das Portal der Stadt",
+            "Bei ihrem Arbeitgeber"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wofür braucht die Kita einen Nachweis?",
+          "o": [
+            "Für den Schutz gegen Masern",
+            "Für Olenas neue Stelle",
+            "Für die Größe der Wohnung"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wer berichtete Olena jeden Tag von Mila?",
+          "o": [
+            "Die Nachbarin",
+            "Die Leiterin",
+            "Die Erzieherin"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Anspruch, Zusage, Abschied am Morgen",
+      "absaetze": [
+        "Mit der Zusage für eine Stelle in einem Leipziger Büro stellte sich für Olena die Frage, wer ihre zweijährige Tochter Mila tagsüber betreuen würde. Von einer Nachbarin hatte sie erfahren, dass Kitaplätze vielerorts *knapp* sind und eine frühe Anmeldung empfohlen wird. Ab dem ersten Geburtstag besteht ein *Rechtsanspruch* auf Betreuung, bei Mila in Kita oder Kindertagespflege, nicht auf eine bestimmte Einrichtung. Olena trug Mila deshalb im Portal der Stadt ein und gab drei Wunschkitas an. Das Verfahren ist nicht bundesweit einheitlich geregelt: Andernorts werden die Plätze unmittelbar von den Kitas oder ihren Trägern vergeben, zu denen neben den Kommunen auch Kirchen und Vereine gehören.",
+        "Einige Monate später wurde ihr ein Platz angeboten. Im Aufnahmegespräch wurden der Betreuungsvertrag unterschrieben und der Nachweis über den Masernschutz vorgelegt. Die Leiterin wies darauf hin, dass die *Elternbeiträge* von Ort zu Ort verschieden geregelt sind; in manchen Bundesländern ist der Besuch ganz oder teilweise beitragsfrei. Außerdem erfuhr Olena, welche Erzieherin Milas feste *Bezugsperson* sein würde.",
+        "Für die Eingewöhnung hatte Olena mit ihrem Arbeitgeber einen späteren Arbeitsbeginn vereinbart, denn diese Phase lässt sich nicht genau planen. Zunächst blieb sie mit Mila nur kurz in der Gruppe. Nach einigen Tagen wurde die erste Trennung versucht, auf die Mila mit Tränen reagierte. Die Erzieherin riet zu einem kurzen, klaren Abschied statt eines heimlichen Verschwindens. Schritt für Schritt wurden die Zeiten *ausgedehnt*, bis Mila nach gut vier Wochen in der Kita zu Mittag aß und schlief. An Olenas erstem Arbeitstag winkte sie ihr vom Fenster aus zu."
+      ],
+      "woerter": [
+        {
+          "de": "knapp",
+          "en": "scarce",
+          "tr": "kıt, az bulunan",
+          "sq": "i pakët",
+          "uk": "дефіцитний, обмежений",
+          "ar": "شحيح",
+          "fa": "کمیاب"
+        },
+        {
+          "de": "der Rechtsanspruch",
+          "en": "legal entitlement",
+          "tr": "yasal hak",
+          "sq": "e drejta ligjore",
+          "uk": "законне право",
+          "ar": "الحق القانوني",
+          "fa": "حق قانونی"
+        },
+        {
+          "de": "der Elternbeitrag",
+          "en": "parental fee",
+          "tr": "veli katkı payı",
+          "sq": "kontributi i prindërve",
+          "uk": "батьківська плата",
+          "ar": "مساهمة الأهل المالية",
+          "fa": "سهم پرداختی والدین"
+        },
+        {
+          "de": "die Bezugsperson",
+          "en": "key carer, main attachment figure",
+          "tr": "çocuğun bağlandığı sorumlu kişi",
+          "sq": "personi i afërt që kujdeset për fëmijën",
+          "uk": "головна довірена особа дитини",
+          "ar": "الشخص المرجعي",
+          "fa": "فرد مرجع (مربی اصلی)"
+        },
+        {
+          "de": "ausdehnen",
+          "en": "to extend",
+          "tr": "uzatmak",
+          "sq": "zgjat",
+          "uk": "подовжувати",
+          "ar": "يمدّد",
+          "fa": "طولانی‌تر کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Worauf bezieht sich der Rechtsanspruch nicht?",
+          "o": [
+            "Auf einen Betreuungsplatz",
+            "Auf Kinder ab dem ersten Geburtstag",
+            "Auf eine bestimmte Einrichtung"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was hatte Olena mit ihrem Arbeitgeber vereinbart?",
+          "o": [
+            "Einen späteren Arbeitsbeginn",
+            "Eine kürzere Arbeitswoche",
+            "Einen Platz in der Betriebskita"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wozu riet die Erzieherin bei der Trennung?",
+          "o": [
+            "Zu einem heimlichen Verschwinden",
+            "Zu einem kurzen, klaren Abschied",
+            "Zu einer Pause von einer Woche"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Das Tempo gibt das Kind vor",
+      "absaetze": [
+        "Nach der Vertragsunterzeichnung für ihre neue Stelle in Leipzig fragte sich Olena, wo ihre zweijährige Tochter Mila künftig betreut werden würde. Eine Nachbarin riet ihr, die Suche nicht *aufzuschieben*: Wer zu lange warte, stehe am Ende womöglich ohne Platz da. Ab dem ersten Geburtstag bestehe ein Anspruch auf Betreuung, für Mila in Kita oder Kindertagespflege. Er garantiere keine bestimmte Einrichtung; bei fehlendem Angebot helfe das Jugendamt weiter. Olena registrierte Mila daraufhin im Stadtportal und benannte drei Kitas, die sie kannte. Dass eine Bekannte in einer anderen Stadt ihr Kind unmittelbar bei den Einrichtungen hatte anmelden müssen, zeigte ihr, wie unterschiedlich die *Vergabe* je nach Kommune und Träger organisiert ist.",
+        "Monate später ging eine Zusage ein. Im Aufnahmegespräch erläuterte die Leiterin, der Elternbeitrag richte sich nach den örtlichen Regelungen und sei andernorts teils ganz abgeschafft; maßgeblich seien allein die Vorgaben am Wohnort. Vor der Aufnahme sei der Masernschutz nachzuweisen; bei medizinischen Gegenanzeigen genüge ein ärztliches Zeugnis. Vor allem aber legte sie ihr nahe, für die Eingewöhnung genügend Zeit *einzuplanen*. Wie lange diese dauere, lasse sich nicht vorhersagen, denn das Tempo gebe das Kind vor.",
+        "Der Beginn verlief *behutsam*. Anfangs hielt sich Olena im Hintergrund, während Mila von ihrem Schoß aus das Geschehen beobachtete. Als die Bezugserzieherin nach einigen Tagen vorschlug, eine erste kurze Trennung zu wagen, protestierte Mila lautstark, ließ sich jedoch rasch beruhigen. Hätte sie sich nicht trösten lassen, wäre der Versuch abgebrochen und einige Tage später wiederholt worden. So aber wurden die Abwesenheiten allmählich verlängert; Olena wartete zunächst im Nebenraum, später in einem Café um die Ecke, telefonisch erreichbar.",
+        "Nach gut vier Wochen galt die Eingewöhnung als abgeschlossen: Mila aß mit den anderen, schlief mittags und ließ sich von der Erzieherin *bereitwillig* an die Hand nehmen. An Olenas erstem Arbeitstag lief sie, ohne sich umzudrehen, zum Frühstückstisch."
+      ],
+      "woerter": [
+        {
+          "de": "aufschieben",
+          "en": "to put off",
+          "tr": "ertelemek",
+          "sq": "shtyj për më vonë",
+          "uk": "відкладати",
+          "ar": "يؤجّل",
+          "fa": "به تعویق انداختن"
+        },
+        {
+          "de": "die Vergabe",
+          "en": "allocation",
+          "tr": "dağıtım, tahsis",
+          "sq": "ndarja, caktimi",
+          "uk": "розподіл",
+          "ar": "التوزيع، التخصيص",
+          "fa": "تخصیص"
+        },
+        {
+          "de": "einplanen",
+          "en": "to allow for, to plan in",
+          "tr": "plana dahil etmek",
+          "sq": "parashikoj në plan",
+          "uk": "закладати в план",
+          "ar": "يحسب حسابه في الخطة",
+          "fa": "در برنامه در نظر گرفتن"
+        },
+        {
+          "de": "behutsam",
+          "en": "gentle, careful",
+          "tr": "özenli, yumuşak",
+          "sq": "me kujdes e butësi",
+          "uk": "обережний, дбайливий",
+          "ar": "برفق وحذر",
+          "fa": "با ملایمت"
+        },
+        {
+          "de": "bereitwillig",
+          "en": "willingly",
+          "tr": "seve seve, isteyerek",
+          "sq": "me gatishmëri",
+          "uk": "охоче",
+          "ar": "عن طيب خاطر",
+          "fa": "با رغبت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was garantiert der gesetzliche Anspruch nicht?",
+          "o": [
+            "Einen Platz in einer bestimmten Einrichtung.",
+            "Er gilt nur in Leipzig.",
+            "Er gilt erst ab dem dritten Lebensjahr."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was wäre geschehen, wenn Mila sich nicht hätte trösten lassen?",
+          "o": [
+            "Olena hätte eine andere Kita suchen müssen.",
+            "Der Versuch wäre abgebrochen und später wiederholt worden.",
+            "Die Leiterin hätte den Vertrag gekündigt."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wo wartete Olena bei den späteren Trennungen?",
+          "o": [
+            "Im Büro",
+            "Zu Hause",
+            "In einem Café um die Ecke"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

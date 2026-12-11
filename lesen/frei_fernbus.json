@@ -1,0 +1,430 @@
+{
+  "id": "fernbus",
+  "kurz": "Fernbus",
+  "untertitel": "Daria wartet auf den Bus zu ihrer Schwester",
+  "bereich": "Unterwegs",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Daria wartet auf den Bus",
+      "absaetze": [
+        "Daria besucht ihre Schwester in Hamburg. Sie fährt mit dem *Fernbus*. Das Ticket kauft sie im Internet. Am Abend packt sie einen kleinen *Rucksack* und einen Koffer. Ihr Handy, das Ticket und etwas Wasser kommen in den Rucksack.",
+        "Am nächsten Tag ist Daria früh an der richtigen *Haltestelle*. Auf ihrem Handy steht eine Nachricht: Der Bus hat *Verspätung*. Daria schreibt ihrer Schwester. Sie muss später zum Busbahnhof kommen. Dann wartet Daria auf einer Bank. Endlich kommt der Bus. Der Fahrer prüft ihr Ticket. Daria legt den Koffer in den *Gepäckraum*. Den Rucksack behält sie bei sich. Sie findet ihren Platz und ruft ihre Schwester noch einmal an."
+      ],
+      "fragen": [
+        {
+          "q": "Wen besucht Daria?",
+          "o": [
+            "Ihre Schwester.",
+            "Ihre Kollegin.",
+            "Ihre Mutter."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was behält Daria bei sich?",
+          "o": [
+            "Den großen Koffer.",
+            "Den kleinen Rucksack.",
+            "Alle Gepäckstücke auf dem Nachbarsitz."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum schreibt Daria ihrer Schwester?",
+          "o": [
+            "Die Haltestelle wurde verlegt.",
+            "Sie fährt mit einem früheren Bus.",
+            "Der Bus kommt später."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "der Fernbus",
+          "en": "long-distance coach",
+          "tr": "şehirler arası otobüs",
+          "sq": "autobus për udhëtime të gjata",
+          "uk": "міжміський автобус",
+          "ar": "حافلة للمسافات الطويلة",
+          "fa": "اتوبوس بین‌شهری"
+        },
+        {
+          "de": "der Rucksack",
+          "en": "backpack",
+          "tr": "sırt çantası",
+          "sq": "çantë shpine",
+          "uk": "рюкзак",
+          "ar": "حقيبة ظهر",
+          "fa": "کوله‌پشتی"
+        },
+        {
+          "de": "die Haltestelle",
+          "en": "stop",
+          "tr": "durak",
+          "sq": "stacion",
+          "uk": "зупинка",
+          "ar": "محطة",
+          "fa": "ایستگاه"
+        },
+        {
+          "de": "die Verspätung",
+          "en": "delay",
+          "tr": "gecikme, rötar",
+          "sq": "vonesë",
+          "uk": "запізнення",
+          "ar": "تأخير",
+          "fa": "تأخیر"
+        },
+        {
+          "de": "der Gepäckraum",
+          "en": "luggage compartment",
+          "tr": "bagaj bölmesi",
+          "sq": "hapësirë bagazhi",
+          "uk": "багажний відсік",
+          "ar": "حجرة الأمتعة",
+          "fa": "محفظه بار"
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Das Ticket und die Nachricht",
+      "absaetze": [
+        "Daria wollte ihre Schwester in Hamburg besuchen. Sie buchte eine Fahrt mit dem Fernbus. Dabei las sie die Hinweise zum *Gepäck*. Für ihre Buchung waren ein Koffer und ein kleiner Rucksack vorgesehen. Daria packte Kleidung in den Koffer. Ihr Handy, Wasser und das Ticket blieben im Rucksack.",
+        "Vor der Abfahrt prüfte sie die genaue *Adresse* der Haltestelle. Sie wollte nicht am falschen Bahnhof warten. Dort angekommen, sah sie eine Nachricht des Unternehmens: Der Bus würde später kommen. Daria schickte ihrer Schwester sofort eine *Mitteilung*, weil diese sie abholen wollte.",
+        "Daria wartete auf einer Bank und aß ihr Brot. Als der Bus kam, zeigte sie dem Fahrer die *Buchung* auf dem Handy. Der Koffer kam in den Gepäckraum. Ihren Rucksack nahm sie mit zum *Sitzplatz*. Dann schrieb sie ihrer Schwester, dass sie jetzt im Bus war. Die Fahrt konnte endlich beginnen."
+      ],
+      "fragen": [
+        {
+          "q": "Warum prüft Daria vor der Fahrt die Adresse der Haltestelle?",
+          "o": [
+            "Sie möchte ihre Schwester an ihrer Wohnung abholen.",
+            "Sie möchte nicht am falschen Bahnhof warten.",
+            "Sie möchte ihren Koffer an eine neue Adresse schicken."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was packt Daria nach dem Lesen der Gepäckhinweise in den Koffer?",
+          "o": [
+            "Ihr Ticket für die Fahrt.",
+            "Ihr Handy für die Nachrichten.",
+            "Ihre Kleidung für den Besuch."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was macht Daria, als der Bus ankommt?",
+          "o": [
+            "Sie zeigt dem Fahrer die Buchung auf dem Handy.",
+            "Sie kauft beim Fahrer eine neue Buchung für Hamburg.",
+            "Sie schickt dem Fahrer die Adresse ihrer Schwester."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "das Gepäck",
+          "en": "luggage",
+          "tr": "bagaj",
+          "sq": "bagazh",
+          "uk": "багаж",
+          "ar": "أمتعة",
+          "fa": "بار، چمدان"
+        },
+        {
+          "de": "die Adresse",
+          "en": "address",
+          "tr": "adres",
+          "sq": "adresë",
+          "uk": "адреса",
+          "ar": "عنوان",
+          "fa": "نشانی، آدرس"
+        },
+        {
+          "de": "die Mitteilung",
+          "en": "announcement, notice",
+          "tr": "bildiri, duyuru",
+          "sq": "njoftim",
+          "uk": "повідомлення",
+          "ar": "إعلان، إشعار",
+          "fa": "اطلاعیه"
+        },
+        {
+          "de": "die Buchung",
+          "en": "booking",
+          "tr": "rezervasyon",
+          "sq": "rezervim",
+          "uk": "бронювання",
+          "ar": "حجز",
+          "fa": "رزرو"
+        },
+        {
+          "de": "der Sitzplatz",
+          "en": "seat",
+          "tr": "oturma yeri",
+          "sq": "vend për t’u ulur",
+          "uk": "місце для сидіння",
+          "ar": "مقعد",
+          "fa": "صندلی"
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Ein genauer Blick auf die Buchung",
+      "absaetze": [
+        "Daria plante einen Besuch bei ihrer Schwester in Hamburg. Auf der Internetseite eines Fernbusunternehmens verglich sie mehrere Verbindungen und entschied sich für eine Fahrt ohne Umstieg. Vor dem Bezahlen überprüfte sie den Abfahrtsort. Die Haltestelle lag nicht direkt vor dem Hauptbahnhof, sondern an einem eigenen Busbahnhof. Die *Bestätigung* speicherte sie auf ihrem Handy.",
+        "Für diese Buchung waren ein Reisegepäckstück und ein kleiner Rucksack vorgesehen. Daria kontrollierte die angegebenen *Maße* und packte ihre Kleidung in den Koffer. Ticket, Ausweis und Handy behielt sie im Rucksack. Am Koffer befestigte sie einen Anhänger, damit sie ihn bei der Ankunft schneller erkennen konnte. Ihre Schwester schickte ihr noch eine Nachricht mit einem Treffpunkt.",
+        "Am Reisetag kam Daria früh genug zur Haltestelle. Dort erhielt sie eine Nachricht über eine verspätete *Abfahrt*. Sie informierte ihre Schwester und wartete auf einer Bank. Für den Fall späterer Rückfragen bewahrte sie die Mitteilung auf. Als der Bus eintraf, zeigte sie ihr Ticket. Den Koffer verstaute sie im Gepäckraum, während der Rucksack bei ihr blieb. Vor dem Einsteigen las sie noch einmal das *Fahrtziel*. Dann suchte sie ihren Platz und teilte ihrer Schwester die neue *Ankunftszeit* mit."
+      ],
+      "fragen": [
+        {
+          "q": "Welche Information ist für Darias Weg zum Bus wichtig?",
+          "o": [
+            "Die Abfahrt ist am Hauptbahnhof statt am angegebenen Busbahnhof.",
+            "Die Abfahrt ist an der Wohnung statt am vereinbarten Treffpunkt.",
+            "Die Abfahrt ist am Busbahnhof statt direkt am Hauptbahnhof."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wozu befestigt Daria einen Anhänger am Koffer?",
+          "o": [
+            "Damit sie den Koffer bei der Ankunft schneller erkennt.",
+            "Damit sie den Koffer während der Fahrt am Sitz behalten darf.",
+            "Damit sie den Koffer ohne Prüfung seiner Maße mitnehmen darf."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum bewahrt Daria die Nachricht über die spätere Abfahrt auf?",
+          "o": [
+            "Damit sie bei der Ankunft kein Ticket mehr vorzeigen muss.",
+            "Damit sie bei späteren Rückfragen darauf zurückgreifen kann.",
+            "Damit sie bei der Rückfahrt automatisch einen freien Platz bekommt."
+          ],
+          "c": 1
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Bestätigung",
+          "en": "confirmation",
+          "tr": "onay, teyit",
+          "sq": "konfirmim, vërtetim",
+          "uk": "підтвердження",
+          "ar": "تأكيد",
+          "fa": "تأییدیه"
+        },
+        {
+          "de": "das Maß",
+          "en": "dimension, measurement",
+          "tr": "ölçü",
+          "sq": "përmasë",
+          "uk": "розмір",
+          "ar": "قياس",
+          "fa": "اندازه"
+        },
+        {
+          "de": "die Abfahrt",
+          "en": "departure",
+          "tr": "kalkış",
+          "sq": "nisje",
+          "uk": "відправлення",
+          "ar": "مغادرة",
+          "fa": "حرکت"
+        },
+        {
+          "de": "das Fahrtziel",
+          "en": "destination",
+          "tr": "varış yeri",
+          "sq": "destinacion",
+          "uk": "пункт призначення",
+          "ar": "وجهة الرحلة",
+          "fa": "مقصد سفر"
+        },
+        {
+          "de": "die Ankunftszeit",
+          "en": "arrival time",
+          "tr": "varış saati",
+          "sq": "ora e mbërritjes",
+          "uk": "час прибуття",
+          "ar": "وقت الوصول",
+          "fa": "زمان رسیدن"
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Warten am richtigen Busbahnhof",
+      "absaetze": [
+        "Daria wollte ihre Schwester in Hamburg besuchen und hatte dafür eine direkte Fernbusverbindung gewählt. Beim Buchen kontrollierte sie nicht nur den Preis, sondern auch den genauen Abfahrtsort. Der Bus fuhr von einem separaten Busbahnhof ab. Die Adresse speicherte sie zusammen mit dem Ticket. So musste sie kurz vor der Reise nicht zwischen verschiedenen Nachrichten suchen.",
+        "Auch die *Gepäckbestimmungen* las Daria vor dem Packen. Für ihre konkrete Buchung waren ein Koffer und ein kleiner Rucksack enthalten; die angegebenen Gewichtsgrenzen und Maße überprüfte sie zu Hause. Ihre *Wertsachen* sowie das Ticket kamen in den Rucksack, den sie bei sich behalten wollte. An den Koffer hängte sie eine gut erkennbare Karte. Ihre Schwester schlug einen Treffpunkt am Ziel vor, und Daria bestätigte ihn.",
+        "Am Busbahnhof wurde Daria durch eine Nachricht über die verspätete Abfahrt informiert. Sie leitete die Information an ihre Schwester weiter und bewahrte einen *Screenshot* auf. Die Bank neben dem Haltestellenschild war noch frei. Dort setzte sie sich hin und prüfte gelegentlich, ob weitere Hinweise eingingen. Bevor sie sich einen Kaffee holte, sah sie nach, wie weit der Kiosk vom Abfahrtsplatz entfernt war.",
+        "Als der Bus eintraf, kontrollierte Daria Fahrtziel und *Verbindungsnummer*. Der Fahrer prüfte ihr Ticket; der Koffer wurde im Gepäckraum untergebracht. Den Rucksack nahm sie mit an ihren Platz. Sie schrieb ihrer Schwester, dass sie nun unterwegs sei, und bat sie, vor dem Losfahren noch einmal die aktuelle Ankunft zu prüfen. Die gespeicherten *Reiseunterlagen* ließ sie auf dem Handy griffbereit."
+      ],
+      "fragen": [
+        {
+          "q": "Woran orientiert sich Daria beim Prüfen ihres Gepäcks?",
+          "o": [
+            "An den Gewichtsgrenzen und Maßen ihrer konkreten Buchung.",
+            "An den Gewichtsgrenzen und Maßen des Gepäcks ihrer Schwester.",
+            "An den Gewichtsgrenzen und Maßen ihres früheren Bahntickets."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welchen Zweck hat es, Adresse und Ticket zusammen zu speichern?",
+          "o": [
+            "Daria kann dadurch die Prüfung des Tickets beim Einstieg ersetzen.",
+            "Daria muss vor der Reise nicht mehrere Nachrichten durchsuchen.",
+            "Daria kann dadurch den Abfahrtsort kurzfristig selbst bestimmen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum bittet Daria ihre Schwester, vor dem Losfahren erneut die Ankunft zu prüfen?",
+          "o": [
+            "Die Abholung soll unabhängig von späteren Meldungen zur Buchungszeit stattfinden.",
+            "Die Abholung soll erst nach dem Aussteigen an einen neuen Ort verlegt werden.",
+            "Die Abholung soll sich nach der aktuellen Ankunftsinformation richten."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Gepäckbestimmung",
+          "en": "luggage rule",
+          "tr": "bagaj kuralı",
+          "sq": "rregull për bagazhin",
+          "uk": "правило перевезення багажу",
+          "ar": "قاعدة نقل الأمتعة",
+          "fa": "مقررات بار"
+        },
+        {
+          "de": "die Wertsachen (Pl.)",
+          "en": "valuables",
+          "tr": "değerli eşyalar",
+          "sq": "sende me vlerë",
+          "uk": "цінні речі",
+          "ar": "مقتنيات ثمينة",
+          "fa": "اشیای قیمتی"
+        },
+        {
+          "de": "der Screenshot",
+          "en": "screenshot",
+          "tr": "ekran görüntüsü",
+          "sq": "pamje e ekranit",
+          "uk": "знімок екрана",
+          "ar": "لقطة شاشة",
+          "fa": "تصویر صفحه"
+        },
+        {
+          "de": "die Verbindungsnummer",
+          "en": "service number identifying the journey",
+          "tr": "sefer numarası",
+          "sq": "numër i linjës së udhëtimit",
+          "uk": "номер рейсу",
+          "ar": "رقم الرحلة",
+          "fa": "شماره سفر"
+        },
+        {
+          "de": "die Reiseunterlage",
+          "en": "travel document",
+          "tr": "seyahat belgesi",
+          "sq": "dokument udhëtimi",
+          "uk": "документ для подорожі",
+          "ar": "وثيقة سفر",
+          "fa": "مدرک سفر"
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Eine Verspätung, zwei geänderte Zeitpläne",
+      "absaetze": [
+        "Für den Besuch bei ihrer Schwester in Hamburg hatte Daria eine direkte Fernbusfahrt gebucht. Ausschlaggebend war, dass sie mit ihrem Koffer nicht umsteigen musste. Den Abfahrtsort prüfte sie besonders sorgfältig: Auf dem Ticket stand ein eigener Busbahnhof, nicht der Hauptbahnhof. Sie speicherte dessen Adresse und die Buchungsbestätigung, bevor sie ihrer Schwester die geplante Ankunft mitteilte. Diese wollte sie am Ziel abholen.",
+        "Beim Packen richtete sich Daria nach den Bedingungen ihrer konkreten Buchung. Ein Koffer und ein kleiner Rucksack waren vorgesehen; zusätzliches Gepäck hätte sie vorab prüfen und gegebenenfalls buchen müssen. Sie verglich die angegebenen Grenzen mit ihrem Koffer und versah ihn mit einem *Gepäckanhänger*. Ausweis, Handy und Ticket blieben im Rucksack. Ihre Schwester schickte ihr zur Sicherheit ein Foto des vereinbarten Treffpunkts, das Daria ebenfalls abspeicherte.",
+        "Am Abfahrtsort kam die Nachricht, der Bus werde später eintreffen. Daria informierte ihre Schwester, damit diese nicht unnötig früh losfuhr. Die Mitteilung behielt sie als *Nachweis*. Eine allgemeine Zusage, jede Verspätung führe automatisch zu einer Zahlung, leitete sie daraus nicht ab. In den Informationen zu den *Fahrgastrechten* hatte sie gelesen, dass besondere Ansprüche bei erheblich verspäteter Abfahrt von den Voraussetzungen der jeweiligen Verbindung abhängen. Für ihre aktuelle Planung brauchte sie zunächst eine verlässliche neue Zeitangabe. Sie blieb in Sichtweite des Haltestellenschildes und beobachtete die weiteren Meldungen.",
+        "Als der Bus schließlich eintraf, verglich sie dessen Zielanzeige mit ihrem Ticket. Der Fahrer bestätigte die Verbindung und kontrollierte die Buchung. Daria verstaute den Koffer unten, behielt den Rucksack aber bei sich. An ihrem Sitz schrieb sie ihrer Schwester, sie sei nun unterwegs; die *Abholung* solle nach der aktuellen Ankunftsprognose geplant werden. Anschließend legte sie das Handy in die Seitentasche, öffnete ihre Wasserflasche und lehnte sich zurück. Die *Rücksprache* hatte beiden eine unnötig lange Wartezeit am Ziel erspart."
+      ],
+      "fragen": [
+        {
+          "q": "Was hätte Daria bei zusätzlichem Gepäck vor der Reise tun müssen?",
+          "o": [
+            "Die Mitnahmemöglichkeit erst beim Aussteigen mit ihrer Schwester besprechen.",
+            "Die Mitnahmemöglichkeit prüfen und es gegebenenfalls zusätzlich buchen.",
+            "Die Mitnahmemöglichkeit aus der Direktverbindung ohne weitere Prüfung ableiten."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum betrachtet Daria die Verspätungsnachricht nicht als Zahlungszusage?",
+          "o": [
+            "Ansprüche entstehen erst durch ein Foto des Treffpunkts; die Nachricht enthält dieses Foto nicht.",
+            "Ansprüche hängen vom Koffergewicht ab; die Nachricht bestätigt dieses Gewicht noch nicht.",
+            "Ansprüche hängen von Voraussetzungen der Verbindung ab; die Nachricht ist zunächst ein Nachweis."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Welche Erwägung gab bei Darias Wahl der direkten Verbindung den Ausschlag?",
+          "o": [
+            "Sie wollte unterwegs nicht mit ihrem Koffer umsteigen müssen.",
+            "Sie wollte unterwegs ihr zusätzliches Gepäck ohne Buchung mitnehmen.",
+            "Sie wollte unterwegs unabhängig von Verspätungen eine Zahlung erhalten."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "der Gepäckanhänger",
+          "en": "luggage tag",
+          "tr": "bagaj etiketi",
+          "sq": "etiketë bagazhi",
+          "uk": "багажна бирка",
+          "ar": "بطاقة الأمتعة",
+          "fa": "برچسب چمدان"
+        },
+        {
+          "de": "der Nachweis",
+          "en": "proof",
+          "tr": "kanıt, belge",
+          "sq": "dëshmi, vërtetim",
+          "uk": "підтвердження",
+          "ar": "إثبات",
+          "fa": "مدرک، گواه"
+        },
+        {
+          "de": "das Fahrgastrecht",
+          "en": "passenger right",
+          "tr": "yolcu hakkı",
+          "sq": "e drejtë e pasagjerit",
+          "uk": "право пасажира",
+          "ar": "حق الراكب",
+          "fa": "حق مسافر"
+        },
+        {
+          "de": "die Abholung",
+          "en": "picking someone up",
+          "tr": "birini karşılayıp alma",
+          "sq": "marrje e dikujt në mbërritje",
+          "uk": "зустріч когось після прибуття",
+          "ar": "استقبال شخص عند وصوله",
+          "fa": "دنبال کسی رفتن"
+        },
+        {
+          "de": "die Rücksprache",
+          "en": "consultation, checking with someone",
+          "tr": "danışıp görüşme",
+          "sq": "konsultim",
+          "uk": "узгодження",
+          "ar": "تشاور",
+          "fa": "هماهنگی و مشورت"
+        }
+      ]
+    }
+  }
+}

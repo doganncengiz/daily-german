@@ -1,0 +1,435 @@
+{
+  "id": "ehrenamt",
+  "kurz": "Ehrenamt",
+  "untertitel": "Millionen Menschen helfen freiwillig",
+  "datum": "2026-12-06",
+  "artikel": "Freizeit",
+  "bereich": "Arbeit und Geld",
+  "texte": {
+    "A1": {
+      "titel": "Helfen ohne Geld",
+      "absaetze": [
+        "Viele Menschen in Deutschland helfen in ihrer *Freizeit*. Sie bekommen dafür keinen Lohn. Das heißt Ehrenamt. Nach Angaben von 2026 machen das rund 27 Millionen Menschen.",
+        "Was machen diese Menschen? Sie *trainieren* Kinder im Sportverein. Sie helfen den *Nachbarn*. Sie arbeiten beim Roten Kreuz. Oder sie machen ein Fest für ihren *Verein*.",
+        "Cora ist 24 Jahre alt. Sie hilft in ihrem Sportverein. Das macht sie 15 Stunden in der Woche. Das ist viel Zeit.",
+        "Am 5. Dezember ist der Tag des Ehrenamts. An diesem Tag sagen viele Leute „Danke“ zu den *Helfern*. Möchtest du auch helfen? Es gibt eine App. Sie heißt „Engagier dich“. Dort findest du Ideen."
+      ],
+      "woerter": [
+        {
+          "de": "die Freizeit",
+          "en": "free time",
+          "tr": "boş zaman",
+          "sq": "koha e lirë",
+          "uk": "вільний час",
+          "ar": "وقت الفراغ",
+          "fa": "اوقات فراغت"
+        },
+        {
+          "de": "trainieren",
+          "en": "to coach, to train",
+          "tr": "çalıştırmak, antrenman yaptırmak",
+          "sq": "stërvit",
+          "uk": "тренувати",
+          "ar": "يدرِّب",
+          "fa": "تمرین دادن، مربی‌گری کردن"
+        },
+        {
+          "de": "der Nachbar",
+          "en": "neighbour",
+          "tr": "komşu",
+          "sq": "fqinji",
+          "uk": "сусід",
+          "ar": "الجار",
+          "fa": "همسایه"
+        },
+        {
+          "de": "der Verein",
+          "en": "club, association",
+          "tr": "dernek, kulüp",
+          "sq": "shoqata, klubi",
+          "uk": "клуб, товариство",
+          "ar": "النادي، الجمعية",
+          "fa": "باشگاه، انجمن"
+        },
+        {
+          "de": "der Helfer",
+          "en": "helper",
+          "tr": "yardımcı",
+          "sq": "ndihmësi",
+          "uk": "помічник",
+          "ar": "المساعد",
+          "fa": "کمک‌کننده، یاری‌گر"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Bekommen die Menschen im Ehrenamt laut Text einen Lohn?",
+          "o": [
+            "Nein",
+            "15 Euro pro Stunde",
+            "Sehr viel Geld"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie viele Stunden hilft Cora in der Woche?",
+          "o": [
+            "5 Stunden",
+            "24 Stunden",
+            "15 Stunden"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wann ist der Tag des Ehrenamts?",
+          "o": [
+            "Am 6. Dezember",
+            "Am 5. Dezember",
+            "Am 15. Dezember"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "27 Millionen helfen mit",
+      "absaetze": [
+        "Am 5. Dezember ist jedes Jahr der Internationale Tag des Ehrenamts. Ein Ehrenamt ist eine Arbeit, die man freiwillig und ohne *Lohn* macht. In Deutschland *engagieren* sich rund 27 Millionen Menschen so.",
+        "Sie trainieren Kinder im Sportverein, helfen in der Nachbarschaft oder passen am See auf die Schwimmer auf. Das kostet oft viel Zeit. Die 24-jährige Cora Mattes zum Beispiel arbeitete 2026 ungefähr 15 Stunden pro Woche für ihren Sportverein. Allein beim Deutschen Roten Kreuz gibt es mehr als 470.000 freiwillige Helfer.",
+        "Aber es gibt auch Probleme. Viele Helfer berichteten 2026, dass andere Menschen sie *beschimpft* haben. Und viele Organisationen *klagen*, weil sie immer mehr Formulare ausfüllen müssen.",
+        "Trotzdem gibt es eine gute Nachricht: Viele Menschen ohne Ehrenamt können sich *vorstellen*, auch zu helfen. Wenn man etwas Passendes sucht, kann man in die App „Engagier dich“ schauen."
+      ],
+      "woerter": [
+        {
+          "de": "der Lohn",
+          "en": "pay, wages",
+          "tr": "ücret",
+          "sq": "paga",
+          "uk": "заробітна плата, оплата",
+          "ar": "الأجر",
+          "fa": "دستمزد"
+        },
+        {
+          "de": "sich engagieren",
+          "en": "to get involved, to volunteer",
+          "tr": "gönüllü olarak çalışmak, emek vermek",
+          "sq": "angazhohem",
+          "uk": "займатися (громадською справою), долучатися",
+          "ar": "ينخرط (في عمل تطوعي)",
+          "fa": "فعالیت داوطلبانه کردن"
+        },
+        {
+          "de": "beschimpfen",
+          "en": "to insult, to verbally abuse",
+          "tr": "hakaret etmek, sövmek",
+          "sq": "fyej, shaj",
+          "uk": "ображати, лаяти",
+          "ar": "يشتم، يسبّ",
+          "fa": "ناسزا گفتن، توهین کردن"
+        },
+        {
+          "de": "klagen",
+          "en": "to complain",
+          "tr": "şikâyet etmek, yakınmak",
+          "sq": "ankohem",
+          "uk": "скаржитися",
+          "ar": "يشكو",
+          "fa": "شکایت کردن، گله کردن"
+        },
+        {
+          "de": "sich vorstellen",
+          "en": "to imagine",
+          "tr": "hayal etmek, aklına yatmak",
+          "sq": "përfytyroj, e marr me mend",
+          "uk": "уявляти собі",
+          "ar": "يتصوّر",
+          "fa": "تصور کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist ein Ehrenamt?",
+          "o": [
+            "Eine Arbeit mit sehr gutem Lohn",
+            "Eine freiwillige Arbeit ohne Lohn",
+            "Ein Feiertag im Dezember"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie viele freiwillige Helfer hat das Deutsche Rote Kreuz?",
+          "o": [
+            "Mehr als 470.000",
+            "Rund 27 Millionen",
+            "Ungefähr 15.000"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum klagen viele Organisationen?",
+          "o": [
+            "Weil niemand mehr helfen will",
+            "Weil die App nicht funktioniert",
+            "Weil sie immer mehr Formulare ausfüllen müssen"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Freiwillig, aber nicht immer leicht",
+      "absaetze": [
+        "Am 5. Dezember wird der Internationale Tag des Ehrenamts gefeiert. In Deutschland ist das Ehrenamt für viele Menschen ein fester Teil der Freizeit: Nach Angaben von 2026 engagieren sich rund 27 Millionen *unbezahlt*. Sie trainieren Kinder im Sportverein, helfen in der Nachbarschaft, sind bei der Wasserwacht oder organisieren das Vereinsfest.",
+        "Wie viel Zeit das kosten kann, zeigte 2026 ein Beispiel aus dem Fernsehen: Die 24-jährige Cora Mattes, die sich bei ihrem Sportverein in Gottmadingen engagiert, *verbringt* dort rund 15 Stunden pro Woche. Das Deutsche Rote Kreuz (DRK) hat mehr als 470.000 Ehrenamtliche. Zum Tag des Ehrenamts 2026 erklärte das DRK, diese Menschen verdienten *Anerkennung* – nicht nur an einem Tag, sondern jeden Tag.",
+        "Dank allein reicht der Organisation aber nicht. Sie fordert, dass Helferinnen und Helfer im Bevölkerungsschutz überall die gleichen Rechte bekommen wie die Freiwillige Feuerwehr, zum Beispiel wenn sie für einen *Einsatz* von der Arbeit freigestellt werden müssen. Außerdem berichteten in einer Studie des DRK rund 43 Prozent der Befragten, dass sie Anfeindungen erlebt hatten.",
+        "Trotzdem gibt es Hoffnung. Laut einer *Umfrage* können sich 41 Prozent der Menschen, die noch kein Ehrenamt haben, vorstellen, sich zu engagieren. Passende Angebote findet man zum Beispiel in der App „Engagier dich“."
+      ],
+      "woerter": [
+        {
+          "de": "unbezahlt",
+          "en": "unpaid",
+          "tr": "ücretsiz, karşılıksız",
+          "sq": "i papaguar",
+          "uk": "неоплачуваний",
+          "ar": "غير مدفوع الأجر",
+          "fa": "بدون مزد"
+        },
+        {
+          "de": "verbringen",
+          "en": "to spend (time)",
+          "tr": "(zaman) geçirmek",
+          "sq": "kaloj (kohë)",
+          "uk": "проводити (час)",
+          "ar": "يقضي (وقتًا)",
+          "fa": "گذراندن (وقت)"
+        },
+        {
+          "de": "die Anerkennung",
+          "en": "recognition, appreciation",
+          "tr": "takdir",
+          "sq": "mirënjohja, vlerësimi",
+          "uk": "визнання",
+          "ar": "التقدير",
+          "fa": "قدردانی"
+        },
+        {
+          "de": "der Einsatz",
+          "en": "operation, deployment (of helpers)",
+          "tr": "görev, müdahale",
+          "sq": "ndërhyrja, operacioni",
+          "uk": "виїзд, операція (рятувальників)",
+          "ar": "المهمّة، التدخّل",
+          "fa": "مأموریت، عملیات"
+        },
+        {
+          "de": "die Umfrage",
+          "en": "survey, poll",
+          "tr": "anket",
+          "sq": "sondazhi",
+          "uk": "опитування",
+          "ar": "استطلاع الرأي",
+          "fa": "نظرسنجی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was sagte das DRK über die Ehrenamtlichen?",
+          "o": [
+            "Sie sollten weniger arbeiten.",
+            "Sie brauchten mehr Geld.",
+            "Sie verdienten jeden Tag Anerkennung."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was fordert das DRK für Helfer im Bevölkerungsschutz?",
+          "o": [
+            "Die gleichen Rechte wie bei der Freiwilligen Feuerwehr",
+            "Einen eigenen Feiertag",
+            "Kostenlose Fahrkarten"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie viele Menschen ohne Ehrenamt können sich vorstellen, sich zu engagieren?",
+          "o": [
+            "27 Prozent",
+            "41 Prozent",
+            "43 Prozent"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Anerkennung allein genügt nicht",
+      "absaetze": [
+        "Ohne sie gäbe es vielerorts weder Fußballtraining für Kinder noch Rettungsschwimmer am Badesee: Rund 27 Millionen Menschen in Deutschland engagieren sich ehrenamtlich. Gewürdigt wird ihr Einsatz jedes Jahr am 5. Dezember, dem Internationalen Tag des Ehrenamts. Für viele ist das freiwillige Engagement längst ein fester *Bestandteil* der Freizeit – und zwar einer, der Zeit kostet. Als Beispiel wurde 2026 die 24-jährige Cora Mattes vorgestellt, die sich rund 15 Stunden pro Woche ihrem Sportverein in Gottmadingen widmet.",
+        "Allein im Deutschen Roten Kreuz sind mehr als 470.000 Ehrenamtliche tätig. Die Organisation nutzte den Tag, um ihnen zu danken, verband den Dank jedoch mit der Forderung nach besseren *Rahmenbedingungen*. So sollen Helferinnen und Helfer im Bevölkerungsschutz bundesweit dieselben Rechte erhalten wie Angehörige der Freiwilligen Feuerwehr und des Technischen Hilfswerks, etwa bei der *Freistellung* durch den Arbeitgeber.",
+        "Hinzu kommen Belastungen, die mit der eigentlichen Aufgabe wenig zu tun haben. In einer Studie des DRK gaben rund 43 Prozent der Haupt- und Ehrenamtlichen an, Anfeindungen erlebt zu haben. Auch der Verwaltungsaufwand wächst: Einer weiteren Untersuchung zufolge berichten 57,4 Prozent der Leitungskräfte in *gemeinnützigen* Organisationen von mehr Aufwand durch Bürokratie.",
+        "An Nachwuchs muss es dennoch nicht fehlen. Nach Angaben der Aktion Mensch können sich 41 Prozent derjenigen, die bislang kein Ehrenamt ausüben, ein Engagement vorstellen. Entscheidend ist, dass sie ein Angebot finden, das zu ihrem Alltag passt. Helfen soll dabei unter anderem die App „Engagier dich“, in der sich passende Angebote finden lassen. Das Potenzial ist also vorhanden; es muss nur *erschlossen* werden."
+      ],
+      "woerter": [
+        {
+          "de": "der Bestandteil",
+          "en": "component, integral part",
+          "tr": "parça, öge",
+          "sq": "pjesa përbërëse",
+          "uk": "складова частина",
+          "ar": "جزء، مكوِّن",
+          "fa": "جزء، بخش جدایی‌ناپذیر"
+        },
+        {
+          "de": "die Rahmenbedingungen (Pl.)",
+          "en": "general conditions, framework",
+          "tr": "çerçeve koşullar",
+          "sq": "kushtet kuadër",
+          "uk": "рамкові умови",
+          "ar": "الشروط الإطارية",
+          "fa": "شرایط چارچوبی، شرایط کلی"
+        },
+        {
+          "de": "die Freistellung",
+          "en": "release from work, leave",
+          "tr": "işten izinli sayılma",
+          "sq": "lirimi nga puna",
+          "uk": "звільнення від роботи (на певний час)",
+          "ar": "الإعفاء من العمل (مؤقتًا)",
+          "fa": "معافیت موقت از کار"
+        },
+        {
+          "de": "gemeinnützig",
+          "en": "non-profit, charitable",
+          "tr": "kamu yararına çalışan",
+          "sq": "jofitimprurës, me dobi publike",
+          "uk": "неприбутковий, суспільно корисний",
+          "ar": "غير ربحي، ذو نفع عام",
+          "fa": "عام‌المنفعه، غیرانتفاعی"
+        },
+        {
+          "de": "erschließen (erschlossen)",
+          "en": "to tap, to develop (a potential)",
+          "tr": "değerlendirmek, kullanıma açmak",
+          "sq": "shfrytëzoj, zhvilloj",
+          "uk": "освоювати, розкривати (потенціал)",
+          "ar": "يستثمر، يستغلّ (إمكانات)",
+          "fa": "به کار گرفتن، بهره‌برداری کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Womit verband das Deutsche Rote Kreuz seinen Dank?",
+          "o": [
+            "Mit einer Einladung zum Vereinsfest",
+            "Mit der Forderung nach besseren Rahmenbedingungen",
+            "Mit einer Erhöhung der Mitgliedsbeiträge"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was gaben rund 43 Prozent der Haupt- und Ehrenamtlichen in der DRK-Studie an?",
+          "o": [
+            "Dass sie zu wenig Freizeit haben",
+            "Dass sie aufhören möchten",
+            "Dass sie Anfeindungen erlebt haben"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was ist laut Text entscheidend, damit sich mehr Menschen engagieren?",
+          "o": [
+            "Dass sie ein Angebot finden, das zu ihrem Alltag passt",
+            "Dass das Ehrenamt bezahlt wird",
+            "Dass es mehr Feiertage gibt"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Die stille Stütze der Gesellschaft",
+      "absaetze": [
+        "Vieles von dem, was als selbstverständlich gilt – das Kindertraining im Sportverein, die Wasserwacht am Badesee, die Hilfe in der Nachbarschaft, das Fest im Ort –, käme ohne sie schlicht nicht zustande: Rund 27 Millionen Menschen engagieren sich in Deutschland ehrenamtlich. Der Internationale Tag des Ehrenamts am 5. Dezember, den die Vereinten Nationen 1985 ins Leben riefen, ruft diese *unentgeltliche* Arbeit jedes Jahr in Erinnerung.",
+        "Wie viel sie dem Einzelnen abverlangt, zeigt das Beispiel der 24-jährigen Cora Mattes, über die 2026 berichtet wurde: Rund 15 Stunden pro Woche, also etwa zwei volle Arbeitstage, bringt sie für ihren Sportverein, den TuS Gottmadingen, auf. Allein das Deutsche Rote Kreuz zählt mehr als 470.000 Ehrenamtliche. Sie verdienten Anerkennung, „nicht nur heute, sondern jeden Tag“, hieß es von der Spitze des Verbands.",
+        "Mit warmen Worten sei es allerdings nicht getan, gab die Organisation zugleich zu verstehen. Sie dringt darauf, Helferinnen und Helfer im Bevölkerungsschutz bundesweit jenen der Freiwilligen Feuerwehr und des Technischen Hilfswerks *gleichzustellen*, etwa wenn es um die Freistellung vom Arbeitsplatz geht. Hinzu kommt der Ton, der manchen Helfern entgegenschlägt: In einer Studie des DRK gaben rund 43 Prozent der Haupt- und Ehrenamtlichen an, *Anfeindungen* ausgesetzt gewesen zu sein. Auch die Bürokratie bremst. Einer Untersuchung der Deutschen Stiftung für Engagement und Ehrenamt zufolge berichten 57,4 Prozent der Leitungskräfte gemeinnütziger Organisationen von wachsendem Aufwand.",
+        "An der *Bereitschaft*, sich einzubringen, fehlt es dennoch nicht. Nach Angaben der Aktion Mensch können sich 41 Prozent der Menschen, die bislang kein Ehrenamt ausüben, vorstellen, eine solche Aufgabe zu übernehmen. Bei der *Vermittlung* soll unter anderem die neue App „Engagier dich“ helfen: Wer Kinder trainieren, Nachbarn unterstützen oder ein Vereinsfest organisieren möchte, kann dort nach einem passenden Angebot suchen."
+      ],
+      "woerter": [
+        {
+          "de": "unentgeltlich",
+          "en": "unpaid, free of charge",
+          "tr": "karşılıksız, ücretsiz",
+          "sq": "pa pagesë, pa shpërblim",
+          "uk": "безоплатний",
+          "ar": "بلا مقابل، مجاني",
+          "fa": "بی‌مزد، بلاعوض"
+        },
+        {
+          "de": "gleichstellen",
+          "en": "to put on an equal footing",
+          "tr": "eşit statüye getirmek",
+          "sq": "barazoj (në të drejta)",
+          "uk": "зрівнювати (в правах)",
+          "ar": "يساوي (في الحقوق)",
+          "fa": "هم‌تراز کردن، برابر دانستن"
+        },
+        {
+          "de": "die Anfeindung",
+          "en": "hostility, verbal attack",
+          "tr": "düşmanca tavır, sataşma",
+          "sq": "armiqësia, sulmi verbal",
+          "uk": "ворожий випад, цькування",
+          "ar": "العداء، التهجّم",
+          "fa": "دشمنی، حمله لفظی"
+        },
+        {
+          "de": "die Bereitschaft",
+          "en": "willingness",
+          "tr": "isteklilik",
+          "sq": "gatishmëria",
+          "uk": "готовність",
+          "ar": "الاستعداد",
+          "fa": "تمایل، آمادگی"
+        },
+        {
+          "de": "die Vermittlung",
+          "en": "matching, putting people in touch",
+          "tr": "aracılık, eşleştirme",
+          "sq": "ndërmjetësimi",
+          "uk": "посередництво, налагодження зв’язку",
+          "ar": "الوساطة، الربط",
+          "fa": "واسطه‌گری، مرتبط کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was käme laut Text ohne Ehrenamtliche nicht zustande?",
+          "o": [
+            "Vieles, was als selbstverständlich gilt",
+            "Der Internationale Tag des Ehrenamts",
+            "Die Arbeit der bezahlten Kräfte"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was berichteten rund 43 Prozent der Befragten in der DRK-Studie?",
+          "o": [
+            "Dass Cora Mattes 15 Stunden pro Woche aufbringt",
+            "Dass es eine neue App gibt",
+            "Dass rund 43 Prozent Anfeindungen ausgesetzt waren"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was bedeuten die genannten 41 Prozent?",
+          "o": [
+            "Sie leisten bereits ehrenamtliche Arbeit.",
+            "Sie können sich ein Ehrenamt vorstellen.",
+            "Sie haben die App bereits genutzt."
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

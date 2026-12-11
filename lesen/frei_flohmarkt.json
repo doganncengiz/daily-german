@@ -1,0 +1,432 @@
+{
+  "id": "flohmarkt",
+  "kurz": "Flohmarkt",
+  "untertitel": "Deniz verkauft Bücher und findet eine blaue Tasse",
+  "bereich": "Freizeit und Sport",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Ein Samstag auf dem Flohmarkt",
+      "absaetze": [
+        "Deniz wohnt in Hannover. Sein Regal ist voll. Er möchte einige *Bücher* verkaufen. Am Samstag geht er mit seiner Freundin zum Flohmarkt. Sie bringen einen kleinen *Tisch* mit. Deniz legt die Bücher darauf. Seine Freundin hilft ihm.",
+        "Eine Frau bleibt stehen. Sie fragt nach dem *Preis*. Deniz nennt einen Betrag. Die Frau möchte weniger bezahlen. Sie sprechen kurz und sind sich einig. Deniz bekommt das Geld. Die Frau nimmt die Bücher mit.",
+        "Später schaut Deniz bei einem anderen *Stand*. Dort sieht er eine blaue Tasse. Sie gefällt ihm. Er prüft den Henkel und kauft sie. Am Ende räumen beide ihren Platz *sauber* auf und fahren nach Hause."
+      ],
+      "woerter": [
+        {
+          "de": "das Buch",
+          "en": "book",
+          "tr": "kitap",
+          "sq": "libri",
+          "uk": "книга",
+          "ar": "الكتاب",
+          "fa": "کتاب"
+        },
+        {
+          "de": "der Tisch",
+          "en": "table",
+          "tr": "masa",
+          "sq": "tavolina",
+          "uk": "стіл",
+          "ar": "الطاولة",
+          "fa": "میز"
+        },
+        {
+          "de": "der Preis",
+          "en": "price",
+          "tr": "fiyat",
+          "sq": "çmimi",
+          "uk": "ціна",
+          "ar": "السعر",
+          "fa": "قیمت"
+        },
+        {
+          "de": "der Stand",
+          "en": "market stall",
+          "tr": "tezgâh",
+          "sq": "tezga",
+          "uk": "ятка",
+          "ar": "البسطة",
+          "fa": "غرفه"
+        },
+        {
+          "de": "sauber",
+          "en": "clean",
+          "tr": "temiz",
+          "sq": "i pastër",
+          "uk": "чистий",
+          "ar": "نظيف",
+          "fa": "تمیز"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum verkauft Deniz Bücher?",
+          "o": [
+            "Er schließt eine Bibliothek.",
+            "Sein Regal ist voll.",
+            "Die Bücher gehören der Schule."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was möchte die Frau?",
+          "o": [
+            "Weniger bezahlen",
+            "Den ganzen Tisch kaufen",
+            "Die Bücher nur ausleihen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was kauft Deniz später?",
+          "o": [
+            "Eine neue Jacke",
+            "Ein rotes Fahrrad",
+            "Eine blaue Tasse"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Bücher gegen Platz im Regal",
+      "absaetze": [
+        "Deniz aus Hannover sortierte zu Hause seine Bücher. Einige wollte er nicht mehr behalten. Mit seiner Freundin plante er einen Besuch auf dem *Flohmarkt* am Hohen Ufer. Vorher las er die Informationen für Verkäufer. Einen Tisch mussten sie selbst mitbringen. Für diesen Markt war keine vorherige Anmeldung nötig.",
+        "Am Samstag bauten sie ihren Stand auf. Deniz hatte eine kleine Kasse mit *Wechselgeld* dabei. Eine Frau interessierte sich für mehrere Bücher. Sie wollte über den Preis *handeln*. Deniz machte ihr ein Angebot für das ganze Paket. Beide waren zufrieden.",
+        "Als seine Freundin den Stand betreute, ging Deniz selbst schauen. Er fand eine blaue Tasse. Sie war gebraucht, aber der *Henkel* war ganz. Er kaufte sie und wickelte sie in Papier. Am Ende sammelten beide ihre übrigen Sachen ein. Sie wollten keinen *Abfall* zurücklassen. Zu Hause hatte Deniz mehr Platz im Regal und eine neue Lieblingstasse."
+      ],
+      "woerter": [
+        {
+          "de": "der Flohmarkt",
+          "en": "flea market",
+          "tr": "bitpazarı",
+          "sq": "tregu i sendeve të përdorura",
+          "uk": "блошиний ринок",
+          "ar": "سوق المستعمل",
+          "fa": "بازار دست‌دوم"
+        },
+        {
+          "de": "das Wechselgeld",
+          "en": "change",
+          "tr": "bozuk para",
+          "sq": "paratë për kusur",
+          "uk": "решта, дрібні гроші",
+          "ar": "الفكّة",
+          "fa": "پول خرد"
+        },
+        {
+          "de": "handeln",
+          "en": "to bargain",
+          "tr": "pazarlık etmek",
+          "sq": "bëj pazar",
+          "uk": "торгуватися",
+          "ar": "يساوم",
+          "fa": "چانه زدن"
+        },
+        {
+          "de": "der Henkel",
+          "en": "handle",
+          "tr": "kulp",
+          "sq": "doreza",
+          "uk": "ручка чашки",
+          "ar": "المقبض",
+          "fa": "دسته"
+        },
+        {
+          "de": "der Abfall",
+          "en": "rubbish",
+          "tr": "atık",
+          "sq": "mbeturinat",
+          "uk": "сміття",
+          "ar": "النفايات",
+          "fa": "زباله"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was las Deniz vor dem Marktbesuch?",
+          "o": [
+            "Die Informationen für Verkäufer",
+            "Eine Stellenanzeige",
+            "Die Speisekarte eines Restaurants"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Worauf einigte er sich mit der Frau?",
+          "o": [
+            "Auf einen kostenlosen Tisch",
+            "Auf einen Preis für mehrere Bücher zusammen",
+            "Auf eine Lieferung ins Ausland"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was machten beide am Ende?",
+          "o": [
+            "Sie ließen die Kartons stehen.",
+            "Sie verschenkten ihren Tisch an die Aufsicht.",
+            "Sie nahmen Reste und Abfall mit."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Vom Verkäufer zum Käufer",
+      "absaetze": [
+        "Deniz hatte in seiner Hannoveraner Wohnung kaum noch Platz für neue Bücher. Statt die ungelesenen und bereits gelesenen Bände weiter zu stapeln, wollte er einen Teil auf dem Altstadtflohmarkt verkaufen. Seine Freundin bot an, ihm zu helfen. Gemeinsam lasen sie die *Marktordnung* und die Informationen für Aussteller. Für diesen Markt brauchten sie keine vorherige Anmeldung, mussten ihren Verkaufstisch aber selbst mitbringen.",
+        "An einem Samstag im Herbst kamen sie mit Kartons und einem Klapptisch an. Deniz bezahlte die verlangte *Standgebühr* und legte die Bücher übersichtlich aus. Wechselgeld hatte er vorbereitet. Eine Besucherin suchte mehrere Romane aus und fragte nach einem günstigeren Gesamtpreis. Deniz ließ sich auf die *Verhandlung* ein. Nach einem kurzen Gespräch fanden beide einen passenden Betrag.",
+        "Während seine Freundin auf die restlichen Bücher achtete, ging Deniz über den Markt. An einem anderen Stand entdeckte er eine blaue Tasse. Er prüfte, ob der Rand *beschädigt* war und der Henkel fest saß. Die Tasse war in gutem Zustand, also kaufte er sie.",
+        "Am Ende des Markttages packten beide die unverkauften Bücher wieder ein und hinterließen ihren Platz sauber. Deniz legte die neue Tasse vorsichtig zwischen Papier. Sie war sein einziger zusätzlicher *Fund* für das nun etwas leerere Regal."
+      ],
+      "woerter": [
+        {
+          "de": "die Marktordnung",
+          "en": "market regulations",
+          "tr": "pazar kuralları",
+          "sq": "rregullorja e tregut",
+          "uk": "правила ринку",
+          "ar": "لائحة السوق",
+          "fa": "مقررات بازار"
+        },
+        {
+          "de": "die Standgebühr",
+          "en": "stall fee",
+          "tr": "tezgâh ücreti",
+          "sq": "tarifa e vendit të shitjes",
+          "uk": "плата за торгове місце",
+          "ar": "رسوم البسطة",
+          "fa": "هزینه غرفه"
+        },
+        {
+          "de": "die Verhandlung",
+          "en": "negotiation",
+          "tr": "pazarlık görüşmesi",
+          "sq": "negociata",
+          "uk": "переговори",
+          "ar": "التفاوض",
+          "fa": "مذاکره"
+        },
+        {
+          "de": "beschädigt",
+          "en": "damaged",
+          "tr": "hasarlı",
+          "sq": "i dëmtuar",
+          "uk": "пошкоджений",
+          "ar": "متضرّر",
+          "fa": "آسیب‌دیده"
+        },
+        {
+          "de": "der Fund",
+          "en": "find",
+          "tr": "buluntu",
+          "sq": "sendi i gjetur",
+          "uk": "знахідка",
+          "ar": "اللقية",
+          "fa": "یافته"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was musste Deniz selbst mitbringen?",
+          "o": [
+            "Eine Kasse vom Veranstalter",
+            "Einen Verkaufstisch",
+            "Ein Straßenschild"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was wollte die Besucherin aushandeln?",
+          "o": [
+            "Eine längere Marktöffnung",
+            "Eine kostenlose Fahrt nach Hause",
+            "Einen günstigeren Gesamtpreis"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was prüfte Deniz vor dem Tassenkauf?",
+          "o": [
+            "Rand und Henkel",
+            "Den Namen des früheren Besitzers",
+            "Die Größe des Verkäuferautos"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Ein Stand für einen Tag",
+      "absaetze": [
+        "Deniz hatte beim Aufräumen festgestellt, dass seine Bücher inzwischen in doppelten Reihen standen. Einige davon würde er nicht noch einmal lesen. Zusammen mit einer Freundin beschloss er, auf dem Hannoveraner Altstadtflohmarkt einen Stand aufzubauen. Bevor sie Kartons packten, prüften sie die *Vorgaben* des Veranstalters: zugelassene Waren, Aufbauzeiten, Standgebühr und die Regelung zur sauberen Rückgabe des Platzes.",
+        "Für diesen Markt war keine vorherige Anmeldung erforderlich. Den Tisch mussten die beiden selbst mitbringen. Deniz sortierte seine Bücher nach Themen und legte Wechselgeld bereit. An einem Samstag im Herbst richteten sie ihren Stand ein. Die Marktaufsicht kassierte die vorgesehene Gebühr und die *Kaution* für einen sauber hinterlassenen Platz. Deniz bewahrte den Beleg auf.",
+        "Eine Besucherin interessierte sich für mehrere Romane. Sie fragte nach einem Preis für das gesamte Bündel. Deniz hatte einen *Spielraum* eingeplant und nannte einen Betrag, mit dem sie einverstanden war. Er prüfte das erhaltene Geld und gab den Rest passend zurück. Seine Freundin übernahm anschließend den Stand, damit er selbst eine Runde machen konnte.",
+        "Bei einem Nachbarn entdeckte Deniz eine blaue Tasse. Er betrachtete den Rand und bewegte vorsichtig den Henkel, um ihren *Zustand* zu prüfen. Nach dem Kauf wickelte er sie in Papier. Zum vereinbarten Abbauzeitpunkt packten beide die übrigen Bücher ein und räumten die Fläche vollständig. Nach der Kontrolle erhielten sie die Kaution zurück. Zu Hause stellte Deniz die Tasse ins Regal und zählte die *Einnahmen* des Tages."
+      ],
+      "woerter": [
+        {
+          "de": "die Vorgabe",
+          "en": "requirement",
+          "tr": "kural, şart",
+          "sq": "kërkesa",
+          "uk": "вимога",
+          "ar": "المتطلّب",
+          "fa": "الزام"
+        },
+        {
+          "de": "die Kaution",
+          "en": "refundable deposit",
+          "tr": "depozito",
+          "sq": "depozita e garancisë",
+          "uk": "застава",
+          "ar": "التأمين المسترد",
+          "fa": "ودیعه"
+        },
+        {
+          "de": "der Spielraum",
+          "en": "room for manoeuvre",
+          "tr": "esneklik payı",
+          "sq": "hapësira për negocim",
+          "uk": "простір для маневру",
+          "ar": "هامش المرونة",
+          "fa": "جای مانور"
+        },
+        {
+          "de": "der Zustand",
+          "en": "condition",
+          "tr": "durum",
+          "sq": "gjendja",
+          "uk": "стан",
+          "ar": "الحالة",
+          "fa": "وضعیت"
+        },
+        {
+          "de": "die Einnahmen",
+          "en": "takings",
+          "tr": "gelir",
+          "sq": "të ardhurat",
+          "uk": "виручка",
+          "ar": "الإيرادات",
+          "fa": "درآمدها"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welche zusätzliche Zahlung verlangte die Aufsicht in dieser Geschichte?",
+          "o": [
+            "Eine Gebühr für die Wohnung",
+            "Den Kaufpreis aller Bücher",
+            "Eine Kaution für den sauberen Standplatz"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum konnte Deniz beim Gesamtpreis nachgeben?",
+          "o": [
+            "Er hatte Spielraum eingeplant.",
+            "Alle Bücher gehörten dem Veranstalter.",
+            "Die Frau war seine Arbeitgeberin."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wann bekamen die beiden die Kaution zurück?",
+          "o": [
+            "Vor dem Aufbau",
+            "Nach Kontrolle der geräumten Fläche",
+            "Erst nach einem Jahr"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein leereres Regal und ein neuer Fund",
+      "absaetze": [
+        "Als Deniz in seiner Hannoveraner Wohnung nach einem bestimmten Roman suchte, musste er erst eine zweite Bücherreihe beiseiteräumen. Einige Bände hatte er seit Jahren nicht mehr geöffnet. Der Flohmarkt schien ihm eine gute Gelegenheit, Platz zu schaffen. Eine Freundin wollte helfen. Gemeinsam prüften sie die Informationen für den Altstadtflohmarkt am Hohen Ufer, bevor sie entschieden, welche Bücher sie mitnehmen würden.",
+        "Eine Voranmeldung war dort nicht erforderlich; Aufbau, zugelassene Waren und Gebühren unterlagen jedoch den örtlichen *Teilnahmevorgaben*. Die Regeln eines anderen Marktes ließen sich nicht einfach *übernehmen*. Deniz besorgte einen Klapptisch und bereitete Wechselgeld vor. An einem Samstag im Herbst bauten beide ihren Stand auf. Die Aufsicht kassierte neben der Standgebühr eine Kaution für die saubere Rückgabe der Fläche. Deniz steckte den Beleg in eine eigene Tasche, damit er später nicht zwischen Büchern und Verpackungspapier verschwände.",
+        "Die erste größere Anfrage kam von einer Frau, die mehrere Romane ausgesucht hatte. Ob sich beim Gesamtpreis etwas machen lasse, fragte sie. Deniz hätte auf seinen Einzelpreisen bestehen können, zog aber ein *Entgegenkommen* vor. Er nannte einen Betrag, den beide akzeptierten. Nachdem er das Geld gezählt und die Bücher übergeben hatte, überließ er seiner Freundin vorübergehend den Stand.",
+        "Auf seiner Runde entdeckte er eine blaue Tasse. Der Verkäufer beschrieb sie als gut erhalten. Deniz prüfte selbst den Rand auf kleine *Absplitterungen* und sah nach, ob der Henkel fest saß. Dann kaufte er sie und wickelte sie sorgfältig ein. Zum vorgesehenen Abbauzeitpunkt waren noch Bücher übrig, die beide wieder mitnahmen. Papier und leere Kartons blieben ebenfalls nicht zurück. Nach der Kontrolle wurde die Kaution *erstattet*. Zu Hause stellte Deniz die Tasse in den Schrank und sortierte die restlichen Bücher neu. Die zweite Reihe war verschwunden; den gesuchten Roman konnte er nun direkt herausziehen."
+      ],
+      "woerter": [
+        {
+          "de": "die Teilnahmevorgabe",
+          "en": "participation requirement",
+          "tr": "katılım şartı",
+          "sq": "kushti i pjesëmarrjes",
+          "uk": "умова участі",
+          "ar": "شرط المشاركة",
+          "fa": "شرط شرکت"
+        },
+        {
+          "de": "übernehmen",
+          "en": "to adopt, apply",
+          "tr": "aynen uygulamak",
+          "sq": "marr e zbatoj",
+          "uk": "переймати",
+          "ar": "يتبنّى ويطبّق",
+          "fa": "به کار گرفتن"
+        },
+        {
+          "de": "das Entgegenkommen",
+          "en": "willingness to compromise",
+          "tr": "uzlaşma isteği",
+          "sq": "gatishmëria për kompromis",
+          "uk": "готовність піти назустріч",
+          "ar": "المرونة في التفاوض",
+          "fa": "کوتاه آمدن"
+        },
+        {
+          "de": "die Absplitterung",
+          "en": "chip",
+          "tr": "küçük kırık",
+          "sq": "copa e shkëputur",
+          "uk": "скол",
+          "ar": "الكسر الصغير",
+          "fa": "لب‌پریدگی"
+        },
+        {
+          "de": "erstatten",
+          "en": "to refund",
+          "tr": "iade etmek",
+          "sq": "rimbursoj",
+          "uk": "повертати кошти",
+          "ar": "يردّ المبلغ",
+          "fa": "بازپرداخت کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum behielt Deniz den Beleg getrennt?",
+          "o": [
+            "Damit er nicht zwischen den Waren verschwand",
+            "Weil er ihn verkaufen wollte",
+            "Weil seine Freundin ihn nicht sehen durfte"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie reagierte er auf die Preisfrage?",
+          "o": [
+            "Er verdoppelte alle Einzelpreise.",
+            "Er verschenkte den gesamten Stand.",
+            "Er bot einen akzeptablen Gesamtbetrag an."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was war am Ende in seiner Wohnung anders?",
+          "o": [
+            "Er hatte kein einziges Buch mehr.",
+            "Die Bücher standen nicht mehr in doppelten Reihen.",
+            "Sein Regal war durch einen Tisch ersetzt."
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

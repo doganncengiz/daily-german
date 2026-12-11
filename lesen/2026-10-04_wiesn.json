@@ -1,0 +1,430 @@
+{
+  "id": "wiesn",
+  "kurz": "Wiesn",
+  "untertitel": "7,4 Millionen Gäste auf dem Oktoberfest",
+  "datum": "2026-10-04",
+  "artikel": "Freizeit",
+  "bereich": "Feste und Bräuche",
+  "texte": {
+    "A1": {
+      "titel": "Das Oktoberfest",
+      "absaetze": [
+        "In München gibt es jedes Jahr ein großes *Fest*. Es heißt Oktoberfest. Die Münchner sagen „Wiesn“. Im Jahr 2026 beginnt das Fest am 19. September. Es dauert 16 Tage.",
+        "Sehr viele Menschen kommen. Es sind 7,4 Millionen *Gäste*. Das ist ein Rekord. Die Gäste sitzen in großen *Zelten*. Sie essen, trinken und hören Musik. Viele trinken Bier. Ein Liter Bier heißt „Maß“. Eine Maß kostet etwa 15 Euro. Das ist *teuer*.",
+        "Viele Gäste essen Hähnchen. In Bayern heißt es „Hendl“. Manche Leute *verlieren* auf dem Fest ihre Sachen. Im Fundbüro liegen etwa 4.000 Dinge. Dort liegt auch ein Akkordeon. Anfang Oktober ist das Fest zu Ende."
+      ],
+      "woerter": [
+        {
+          "de": "das Fest",
+          "en": "festival, celebration",
+          "tr": "şenlik, festival",
+          "sq": "festa",
+          "uk": "свято",
+          "ar": "المهرجان، الاحتفال",
+          "fa": "جشن"
+        },
+        {
+          "de": "der Gast",
+          "en": "guest, visitor",
+          "tr": "misafir, konuk",
+          "sq": "mysafiri",
+          "uk": "гість",
+          "ar": "الضيف",
+          "fa": "مهمان"
+        },
+        {
+          "de": "das Zelt",
+          "en": "tent",
+          "tr": "çadır",
+          "sq": "tenda, çadra",
+          "uk": "намет",
+          "ar": "الخيمة",
+          "fa": "چادر"
+        },
+        {
+          "de": "teuer",
+          "en": "expensive",
+          "tr": "pahalı",
+          "sq": "i shtrenjtë",
+          "uk": "дорогий",
+          "ar": "غالٍ",
+          "fa": "گران"
+        },
+        {
+          "de": "verlieren",
+          "en": "to lose",
+          "tr": "kaybetmek",
+          "sq": "humbas",
+          "uk": "губити",
+          "ar": "يفقد، يُضيّع",
+          "fa": "گم کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo ist das Oktoberfest?",
+          "o": [
+            "In Berlin",
+            "In München",
+            "In Köln"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie viele Gäste kommen im Jahr 2026?",
+          "o": [
+            "7,4 Millionen",
+            "4.000",
+            "16 Millionen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was ist eine „Maß“?",
+          "o": [
+            "Ein Hähnchen",
+            "Ein großes Zelt",
+            "Ein Liter Bier"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Ein Rekord auf der Wiesn",
+      "absaetze": [
+        "Das Oktoberfest in München ist das bekannteste *Volksfest* in Deutschland. Die Münchner nennen es „Wiesn“. Im Jahr 2026 begann es am 19. September und dauerte 16 Tage. Anfang Oktober war es zu Ende.",
+        "In diesem Jahr kamen 7,4 Millionen *Besucher*. So viele waren es noch nie. Vor allem von Montag bis Freitag war es voller als im Jahr davor. Die Gäste tranken 6,7 Millionen Maß Bier. Eine Maß ist ein großer *Krug* mit einem Liter Bier. Sie kostete zwischen 14,80 und 15,90 Euro. Viele Gäste bestellten auch Bier ohne Alkohol. An Trinkbrunnen konnten sie sich außerdem Wasser holen.",
+        "Wenn so viele Menschen feiern, gehen viele Dinge verloren. Im *Fundbüro* lagen am Ende etwa 4.000 Sachen. Das waren weniger als im Jahr 2025. Die Mitarbeiter bekamen zum Beispiel ein Akkordeon, ein Buch über Tibet und sogar ein *Gebiss*."
+      ],
+      "woerter": [
+        {
+          "de": "das Volksfest",
+          "en": "public festival, funfair",
+          "tr": "halk şenliği, panayır",
+          "sq": "festa popullore",
+          "uk": "народне свято, ярмарок",
+          "ar": "المهرجان الشعبي",
+          "fa": "جشن مردمی"
+        },
+        {
+          "de": "der Besucher",
+          "en": "visitor",
+          "tr": "ziyaretçi",
+          "sq": "vizitori",
+          "uk": "відвідувач",
+          "ar": "الزائر",
+          "fa": "بازدیدکننده"
+        },
+        {
+          "de": "der Krug",
+          "en": "mug, jug",
+          "tr": "bira bardağı, maşrapa",
+          "sq": "krikëlla, kana",
+          "uk": "кухоль",
+          "ar": "الكوب الكبير، الإبريق",
+          "fa": "لیوان بزرگ، پارچ"
+        },
+        {
+          "de": "das Fundbüro",
+          "en": "lost property office",
+          "tr": "kayıp eşya bürosu",
+          "sq": "zyra e sendeve të humbura",
+          "uk": "бюро знахідок",
+          "ar": "مكتب المفقودات",
+          "fa": "دفتر اشیای گمشده"
+        },
+        {
+          "de": "das Gebiss",
+          "en": "dentures, false teeth",
+          "tr": "takma diş",
+          "sq": "protezë dhëmbësh",
+          "uk": "зубний протез",
+          "ar": "طقم الأسنان",
+          "fa": "دندان مصنوعی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie lange dauerte das Oktoberfest 2026?",
+          "o": [
+            "19 Tage",
+            "Eine Woche",
+            "16 Tage"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wann war es voller als im Jahr davor?",
+          "o": [
+            "Vor allem von Montag bis Freitag",
+            "Nur am Sonntag",
+            "Nur am letzten Tag"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was lag im Fundbüro?",
+          "o": [
+            "Ein Fahrrad",
+            "Ein Akkordeon",
+            "Ein Bierkrug"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "So viele Gäste wie noch nie",
+      "absaetze": [
+        "Anfang Oktober 2026 ging in München das Oktoberfest zu Ende, das am 19. September begonnen hatte. Nach 16 Tagen zog die Festleitung *Bilanz*: 7,4 Millionen Gäste waren gekommen, mehr als jemals zuvor. Besonders unter der Woche, also von Montag bis Freitag, war der *Andrang* größer als im Vorjahr. Die „Oide Wiesn“, der historische Teil des Festes, hatte 447.000 Besucher.",
+        "Auch beim Trinken gab es hohe Zahlen. Die Gäste tranken 6,7 Millionen Maß Festbier, das waren etwa 2,7 Prozent mehr als 2025. Noch stärker stieg der Verkauf von Weißbier und von alkoholfreiem Bier. Eine Maß kostete zwischen 14,80 und 15,90 Euro. Beim Essen wurde das Hendl, also das gebratene Hähnchen, wieder beliebter, nachdem die Verkäufe jahrelang *gesunken* waren. Außerdem probierten viele Gäste vegetarische *Gerichte*.",
+        "Im Fundbüro wurden rund 4.000 Fundstücke abgegeben, ungefähr 12 Prozent weniger als im Jahr davor. Darunter waren ein Akkordeon, ein Bildband über Tibet und ein Gebiss. Für die Sicherheit gab es mehr als 50 Kameras, die mit künstlicher Intelligenz arbeiten und gefährliche *Menschenmengen* früh erkennen sollen. Einen großen Wiesn-Hit gab es 2026 nicht, aber das Lied „Gute Laune“ von GroßstadtEngel war bei vielen Gästen beliebt."
+      ],
+      "woerter": [
+        {
+          "de": "die Bilanz",
+          "en": "final assessment, summing-up",
+          "tr": "bilanço, genel değerlendirme",
+          "sq": "bilanci, përmbledhja",
+          "uk": "підсумок",
+          "ar": "الحصيلة",
+          "fa": "جمع‌بندی، ترازنامه"
+        },
+        {
+          "de": "der Andrang",
+          "en": "crowd, rush",
+          "tr": "izdiham, yoğun ilgi",
+          "sq": "dyndja, fluksi",
+          "uk": "наплив людей",
+          "ar": "الازدحام، الإقبال الشديد",
+          "fa": "ازدحام، هجوم جمعیت"
+        },
+        {
+          "de": "sinken",
+          "en": "to fall, to decline",
+          "tr": "düşmek, azalmak",
+          "sq": "bie, ulet",
+          "uk": "знижуватися, падати",
+          "ar": "ينخفض",
+          "fa": "کاهش یافتن"
+        },
+        {
+          "de": "das Gericht",
+          "en": "dish (food)",
+          "tr": "yemek",
+          "sq": "gjella",
+          "uk": "страва",
+          "ar": "الطبق (طعام)",
+          "fa": "غذا، خوراک"
+        },
+        {
+          "de": "die Menschenmenge",
+          "en": "crowd of people",
+          "tr": "insan kalabalığı",
+          "sq": "turma e njerëzve",
+          "uk": "натовп",
+          "ar": "الحشد",
+          "fa": "جمعیت، انبوه مردم"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann war der Andrang größer als im Vorjahr?",
+          "o": [
+            "Vor allem am ersten Wochenende",
+            "Besonders unter der Woche",
+            "Nur auf der Oidn Wiesn"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was passierte mit dem Hendl?",
+          "o": [
+            "Es wurde nicht mehr verkauft.",
+            "Es wurde viel teurer.",
+            "Es wurde wieder beliebter."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wozu dienen die mehr als 50 Kameras?",
+          "o": [
+            "Sie sollen gefährliche Menschenmengen früh erkennen.",
+            "Sie sollen verlorene Sachen finden.",
+            "Sie filmen die Musik in den Zelten."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Rekordbilanz für das Oktoberfest",
+      "absaetze": [
+        "Mit einem Besucherrekord ist Anfang Oktober 2026 das Münchner Oktoberfest zu Ende gegangen. 7,4 Millionen Gäste wurden in den 16 Festtagen seit dem 19. September gezählt, wie die Festleitung in ihrer Abschlussbilanz mitteilte. Auffällig war vor allem der *Zulauf* unter der Woche, der über dem des Vorjahres lag. Allein die Oide Wiesn, der historische Teil des Geländes, verzeichnete 447.000 Besucher.",
+        "Entsprechend hoch fiel nach Angaben der Festleitung der *Ausschank* aus: 6,7 Millionen Maß Festbier wurden getrunken, rund 2,7 Prozent mehr als 2025. Deutlich kräftiger wuchs allerdings die Nachfrage nach Weißbier (plus 12,6 Prozent) und nach alkoholfreiem Bier (plus 10,7 Prozent). Für eine Maß, den traditionellen Literkrug, mussten je nach Zelt zwischen 14,80 und 15,90 Euro bezahlt werden. An den Trinkbrunnen wurden zudem 198 Kubikmeter Wasser gezapft, also 198.000 Liter. Beim Essen *erholte* sich das Hendl nach Jahren rückläufiger Verkäufe, während zugleich mehr vegetarische Gerichte probiert wurden.",
+        "Zur Sicherheit trugen unter anderem mehr als 50 KI-gestützte Kameras bei, mit deren Hilfe gefährliches *Gedränge* frühzeitig erkannt werden soll. Im Fundbüro wurden rund 4.000 Gegenstände registriert, etwa 12 Prozent weniger als im Vorjahr – darunter ein Akkordeon, ein Tibet-Bildband und ein Gebiss. Rückläufig war auch der *Stromverbrauch*: Er ging um etwa 7 Prozent auf 2,65 Millionen Kilowattstunden zurück. Eines fehlte dem Fest allerdings: ein großer Wiesn-Hit, den in allen Zelten jeder mitsingt. Am ehesten setzte sich noch „Gute Laune“ von GroßstadtEngel durch."
+      ],
+      "woerter": [
+        {
+          "de": "der Zulauf",
+          "en": "influx, popularity",
+          "tr": "rağbet, yoğun katılım",
+          "sq": "fluksi, interesimi i madh",
+          "uk": "наплив, приплив відвідувачів",
+          "ar": "الإقبال",
+          "fa": "استقبال، هجوم مراجعان"
+        },
+        {
+          "de": "der Ausschank",
+          "en": "serving of drinks",
+          "tr": "içki servisi, içecek satışı",
+          "sq": "shërbimi i pijeve",
+          "uk": "продаж напоїв на розлив",
+          "ar": "تقديم المشروبات",
+          "fa": "عرضهٔ نوشیدنی"
+        },
+        {
+          "de": "sich erholen",
+          "en": "to recover",
+          "tr": "toparlanmak",
+          "sq": "rimëkëmbem",
+          "uk": "відновлюватися",
+          "ar": "يتعافى",
+          "fa": "بهبود یافتن، دوباره رونق گرفتن"
+        },
+        {
+          "de": "das Gedränge",
+          "en": "crush, dense crowd",
+          "tr": "itiş kakış, sıkışıklık",
+          "sq": "shtyrja, ngjeshja e turmës",
+          "uk": "тиснява",
+          "ar": "التدافع",
+          "fa": "فشار جمعیت، ازدحام"
+        },
+        {
+          "de": "der Stromverbrauch",
+          "en": "electricity consumption",
+          "tr": "elektrik tüketimi",
+          "sq": "konsumi i energjisë elektrike",
+          "uk": "споживання електроенергії",
+          "ar": "استهلاك الكهرباء",
+          "fa": "مصرف برق"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was war an den Besucherzahlen besonders auffällig?",
+          "o": [
+            "Der Zulauf unter der Woche",
+            "Die leeren Zelte am Wochenende",
+            "Der Rückgang auf der Oidn Wiesn"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche Getränke legten prozentual am stärksten zu?",
+          "o": [
+            "Festbier",
+            "Wasser aus den Trinkbrunnen",
+            "Weißbier und alkoholfreies Bier"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie entwickelte sich der Stromverbrauch?",
+          "o": [
+            "Er stieg um 12 Prozent.",
+            "Er sank um etwa 7 Prozent.",
+            "Er blieb gleich."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Die Wiesn in Zahlen",
+      "absaetze": [
+        "Als das Münchner Oktoberfest Anfang Oktober 2026 nach 16 Tagen seine Tore schloss, konnte die Festleitung eine Bilanz vorlegen, die selbst *hartgesottene* Wiesn-Kenner aufhorchen ließ: 7,4 Millionen Gäste seien gekommen, so viele wie nie zuvor. Bemerkenswert sei dabei weniger der Ansturm an den Wochenenden gewesen, der ohnehin zum Fest gehört, als vielmehr der Betrieb unter der Woche, der den des Vorjahres übertroffen habe. Auf die Oide Wiesn, den historischen Teil des Geländes, entfielen allein 447.000 Besucher.",
+        "Wer aus dem Rekord auf einen entsprechend *ungezügelten* Bierkonsum schließt, liegt nur halb richtig. Zwar flossen 6,7 Millionen Maß Festbier, etwa 2,7 Prozent mehr als 2025, doch legten Weißbier mit 12,6 und alkoholfreies Bier mit 10,7 Prozent ungleich stärker zu. Hinzu kommen 198 Kubikmeter Wasser, die sich die Gäste an den Trinkbrunnen holten. Ob dabei der Preis eine Rolle spielte – eine Maß *schlug* mit 14,80 bis 15,90 Euro zu Buche –, geht aus der Bilanz nicht hervor. Auch auf den Tellern verschob sich manches: Das Hendl, dessen Absatz jahrelang geschrumpft war, erholte sich, während zugleich häufiger zu vegetarischen Gerichten gegriffen wurde.",
+        "Jenseits von Küche und Keller fiel die Bilanz nüchterner aus. Über 50 KI-gestützte Kameras sollten gefährliche Verdichtungen in der Menge erkennen, noch bevor sie sich *zuspitzen*. Der Stromverbrauch sank um rund 7 Prozent auf 2,65 Millionen Kilowattstunden. Und im Fundbüro gingen mit etwa 4.000 Fundstücken 12 Prozent weniger ein als im Vorjahr, wenngleich die Liste an *Skurrilität* nichts eingebüßt hat: Sie reicht von einem Akkordeon über einen Tibet-Bildband bis zu einem Gebiss. Einzig einen großen Wiesn-Hit, der durch alle Zelte gezogen wäre, blieb das Fest schuldig; „Gute Laune“ von GroßstadtEngel kam einem solchen noch am nächsten."
+      ],
+      "woerter": [
+        {
+          "de": "hartgesotten",
+          "en": "hardened, seasoned",
+          "tr": "kaşarlanmış, görmüş geçirmiş",
+          "sq": "i regjur, me përvojë të gjatë",
+          "uk": "бувалий, загартований",
+          "ar": "متمرّس، مخضرم",
+          "fa": "کارکشته، کهنه‌کار"
+        },
+        {
+          "de": "ungezügelt",
+          "en": "unrestrained, unbridled",
+          "tr": "dizginsiz, ölçüsüz",
+          "sq": "i shfrenuar",
+          "uk": "нестримний",
+          "ar": "جامح، بلا ضوابط",
+          "fa": "افسارگسیخته، بی‌مهار"
+        },
+        {
+          "de": "zu Buche schlagen (mit)",
+          "en": "to cost, to amount to",
+          "tr": "(şu kadara) mal olmak",
+          "sq": "kushton, peshon (në llogari)",
+          "uk": "обходитися (в суму)",
+          "ar": "يكلّف، يبلغ ثمنه",
+          "fa": "هزینه داشتن، تمام شدن (به مبلغ)"
+        },
+        {
+          "de": "sich zuspitzen",
+          "en": "to come to a head, to escalate",
+          "tr": "kritik hale gelmek, tırmanmak",
+          "sq": "acarohet, përshkallëzohet",
+          "uk": "загострюватися",
+          "ar": "يتفاقم، يتأزّم",
+          "fa": "بحرانی شدن، وخیم شدن"
+        },
+        {
+          "de": "die Skurrilität",
+          "en": "oddity, quirkiness",
+          "tr": "tuhaflık, gariplik",
+          "sq": "çudia, të qenët i pazakontë",
+          "uk": "химерність, дивакуватість",
+          "ar": "الغرابة، الطرافة",
+          "fa": "عجیب‌وغریب بودن، غرابت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was war laut Festleitung an den Besucherzahlen bemerkenswert?",
+          "o": [
+            "Der schwache Besuch der Oidn Wiesn",
+            "Der Ansturm an den Wochenenden",
+            "Der starke Betrieb unter der Woche"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was sagt die Bilanz über den Einfluss des Bierpreises?",
+          "o": [
+            "Darüber sagt sie nichts.",
+            "Der Preis habe viele Gäste abgeschreckt.",
+            "Der Preis sei im Vergleich zu 2025 gesunken."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie veränderte sich die Zahl der Fundstücke?",
+          "o": [
+            "Sie verdoppelte sich.",
+            "Sie ging um 12 Prozent zurück.",
+            "Sie stieg um 7 Prozent."
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

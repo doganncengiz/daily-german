@@ -1,0 +1,432 @@
+{
+  "id": "kleingarten",
+  "kurz": "Kleingarten",
+  "untertitel": "Selin wartet auf ein kleines Stück Garten",
+  "bereich": "Freizeit und Sport",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Selin möchte Tomaten pflanzen",
+      "absaetze": [
+        "Selin wohnt in Berlin. Ihre Wohnung hat keinen Balkon. Sie möchte Tomaten und Blumen *pflanzen*. Am Sonntag geht sie mit einer Freundin zu einer Gartenanlage. Hinter einem kleinen *Zaun* sieht sie grüne Beete.",
+        "Selin fragt nach einem freien Garten. Eine Frau zeigt ihr das richtige Büro. Im Moment ist nichts frei. Selin meldet sich dort an. Ihr Name kommt auf eine *Warteliste*. Einige Monate später bekommt sie eine Nachricht. Ein Garten ist frei geworden.",
+        "Bei einem zweiten Besuch schaut sie alles an. Es gibt eine kleine *Laube* und Platz für Gemüse. Selin liest die Regeln und die Kosten. Dann unterschreibt sie den Vertrag. Zum ersten Arbeitstag bringt sie eine *Gießkanne* mit."
+      ],
+      "woerter": [
+        {
+          "de": "pflanzen",
+          "en": "to plant",
+          "tr": "dikmek",
+          "sq": "mbjell",
+          "uk": "садити",
+          "ar": "يزرع",
+          "fa": "کاشتن"
+        },
+        {
+          "de": "der Zaun",
+          "en": "fence",
+          "tr": "çit",
+          "sq": "gardhi",
+          "uk": "паркан",
+          "ar": "السياج",
+          "fa": "حصار"
+        },
+        {
+          "de": "die Warteliste",
+          "en": "waiting list",
+          "tr": "bekleme listesi",
+          "sq": "lista e pritjes",
+          "uk": "список очікування",
+          "ar": "قائمة الانتظار",
+          "fa": "فهرست انتظار"
+        },
+        {
+          "de": "die Laube",
+          "en": "garden hut",
+          "tr": "bahçe kulübesi",
+          "sq": "kasollja e kopshtit",
+          "uk": "садовий будиночок",
+          "ar": "كوخ الحديقة",
+          "fa": "آلونک باغ"
+        },
+        {
+          "de": "die Gießkanne",
+          "en": "watering can",
+          "tr": "sulama kabı",
+          "sq": "kana për ujitje",
+          "uk": "лійка",
+          "ar": "إبريق الري",
+          "fa": "آب‌پاش دستی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum sucht Selin einen Garten?",
+          "o": [
+            "Sie sucht einen Parkplatz.",
+            "Sie will ein Geschäft eröffnen.",
+            "Sie möchte Tomaten und Blumen pflanzen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was passiert beim ersten Besuch?",
+          "o": [
+            "Sie bekommt sofort alle Schlüssel.",
+            "Sie kommt auf eine Warteliste.",
+            "Sie verkauft eine Laube."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was bringt sie zum ersten Arbeitstag mit?",
+          "o": [
+            "Eine Gießkanne",
+            "Ein neues Sofa",
+            "Einen Fernseher"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Ein Garten wird frei",
+      "absaetze": [
+        "Selin lebte in einer Berliner Wohnung ohne Balkon. Sie wollte gern eigenes *Gemüse* anbauen. Deshalb besuchte sie mit einer Freundin eine Kleingartenanlage. Beim Verein fragte sie nach einem freien Garten. Dann meldete sie sich beim zuständigen Bezirksverband an. Dort kam sie auf die Warteliste.",
+        "Einige Monate später wurde eine kleine *Parzelle* frei. Selin besichtigte sie. Neben einer Laube lagen mehrere Beete. Sie fragte nach der *Pacht* und nach den anderen Kosten. Das Land würde sie nicht kaufen, sondern gegen Geld nutzen. Außerdem gab es Regeln für die Gartenarbeit und das Zusammenleben.",
+        "Selin nahm die Unterlagen mit nach Hause. Sie wollte genug Zeit für den Garten haben. Am nächsten Tag las sie die Regeln noch einmal. Dann entschied sie sich dafür. Beim ersten Arbeitstag half ihr ein *Nachbar*. Gemeinsam machten sie ein Beet frei. Dort wollte Selin später Tomaten pflanzen und im Sommer selbst *ernten*."
+      ],
+      "woerter": [
+        {
+          "de": "das Gemüse",
+          "en": "vegetables",
+          "tr": "sebze",
+          "sq": "perimet",
+          "uk": "овочі",
+          "ar": "الخضروات",
+          "fa": "سبزیجات"
+        },
+        {
+          "de": "die Parzelle",
+          "en": "allotment plot",
+          "tr": "parsel",
+          "sq": "parcela",
+          "uk": "ділянка",
+          "ar": "قطعة الأرض",
+          "fa": "قطعه زمین"
+        },
+        {
+          "de": "die Pacht",
+          "en": "lease payment for land",
+          "tr": "arazi kirası",
+          "sq": "qiraja e tokës",
+          "uk": "орендна плата за землю",
+          "ar": "بدل استئجار الأرض",
+          "fa": "اجاره زمین"
+        },
+        {
+          "de": "der Nachbar",
+          "en": "neighbour",
+          "tr": "komşu",
+          "sq": "fqinji",
+          "uk": "сусід",
+          "ar": "الجار",
+          "fa": "همسایه"
+        },
+        {
+          "de": "ernten",
+          "en": "to harvest",
+          "tr": "hasat etmek",
+          "sq": "korr",
+          "uk": "збирати врожай",
+          "ar": "يحصد",
+          "fa": "برداشت محصول کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was wollte Selin anbauen?",
+          "o": [
+            "Nur große Bäume",
+            "Eigenes Gemüse",
+            "Blumen für einen Laden"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was bedeutet die Pacht in der Geschichte?",
+          "o": [
+            "Sie nutzt das Land gegen Geld.",
+            "Sie kauft die ganze Anlage.",
+            "Sie erhält das Land kostenlos."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wer hilft beim ersten Arbeitstag?",
+          "o": [
+            "Ihre Vermieterin",
+            "Ihr Arbeitgeber",
+            "Ein Nachbar"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Nicht nur ein Platz für einen Liegestuhl",
+      "absaetze": [
+        "Selin vermisste in ihrer Berliner Wohnung einen Balkon. Sie wollte nicht nur draußen sitzen, sondern auch Tomaten und Kräuter anbauen. Gemeinsam mit einer Freundin besuchte sie eine Kleingartenanlage und fragte beim Verein nach einem freien Garten. Dort erklärte man ihr, wie sie sich für eine Parzelle *bewerben* konnte. Zunächst kam sie auf die Warteliste.",
+        "Als einige Monate später ein Angebot kam, ging Selin zur Besichtigung. Sie sah eine kleine Laube, Beete und einen schmalen Weg. Der Vereinsvertreter erläuterte, dass ein Kleingarten der Erholung und dem Anbau für den eigenen Bedarf dient. Nur Rasen und eine große Terrasse wären dafür nicht genug. Die Laube war auch kein Ersatz für einen festen *Wohnsitz*.",
+        "Selin nahm den Vertragsentwurf und die *Gartenordnung* mit. Sie prüfte die laufenden Kosten und fragte nach möglichen weiteren Zahlungen bei der Übernahme. Auch die gemeinsamen Aufgaben im Verein interessierten sie. Sie wollte wissen, wie viel Zeit sie neben ihrer Arbeit einplanen musste.",
+        "Nach dem Lesen entschied Selin sich für die *Übernahme*. Beim ersten Arbeitstag zeigte ein Nachbar ihr die Wasserstelle. Zusammen bereiteten sie ein Beet vor. Selin zeichnete zu Hause einen einfachen *Pflanzplan*. Die Tomaten sollten an einen sonnigen Platz, die Kräuter direkt an den Weg."
+      ],
+      "woerter": [
+        {
+          "de": "sich bewerben",
+          "en": "to apply",
+          "tr": "başvurmak",
+          "sq": "aplikoj",
+          "uk": "подавати заявку",
+          "ar": "يتقدّم بطلب",
+          "fa": "درخواست دادن"
+        },
+        {
+          "de": "der Wohnsitz",
+          "en": "place of residence",
+          "tr": "ikametgâh",
+          "sq": "vendbanimi",
+          "uk": "місце проживання",
+          "ar": "محل الإقامة",
+          "fa": "محل اقامت"
+        },
+        {
+          "de": "die Gartenordnung",
+          "en": "allotment rules",
+          "tr": "bahçe kuralları",
+          "sq": "rregullorja e kopshtit",
+          "uk": "правила користування садом",
+          "ar": "نظام الحديقة",
+          "fa": "مقررات باغ"
+        },
+        {
+          "de": "die Übernahme",
+          "en": "taking over",
+          "tr": "devralma",
+          "sq": "marrja në përdorim",
+          "uk": "перейняття",
+          "ar": "تسلّم",
+          "fa": "تحویل گرفتن"
+        },
+        {
+          "de": "der Pflanzplan",
+          "en": "planting plan",
+          "tr": "dikim planı",
+          "sq": "plani i mbjelljes",
+          "uk": "план посадок",
+          "ar": "خطة الزراعة",
+          "fa": "نقشه کاشت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was wollte Selin außer draußen sitzen?",
+          "o": [
+            "Tomaten und Kräuter anbauen",
+            "Eine Werkstatt eröffnen",
+            "Dauerhaft in der Laube wohnen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was nahm sie zur Prüfung mit?",
+          "o": [
+            "Die Schlüssel aller Nachbarn",
+            "Vertragsentwurf und Gartenordnung",
+            "Den Ausweis des Vereinsvertreters"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wohin sollten die Tomaten?",
+          "o": [
+            "In die dunkle Laube",
+            "Auf den gemeinsamen Parkplatz",
+            "An einen sonnigen Platz"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Vor dem ersten Spatenstich",
+      "absaetze": [
+        "Die Suche nach einem Kleingarten begann für Selin mit dem Wunsch nach eigenen Tomaten. In ihrer Berliner Wohnung ohne Balkon fehlte dafür der Platz. Beim Besuch einer Anlage erfuhr sie, an wen sie sich wenden musste, und ließ sich als Interessentin erfassen. Eine sofortige *Zuteilung* konnte ihr niemand zusagen. Erst einige Monate später erhielt sie ein Angebot zur Besichtigung.",
+        "Die Parzelle gefiel ihr: eine kleine Laube, vorhandene Beete und genügend Sonne. Der Vereinsvertreter sprach jedoch nicht nur über die Vorteile. Ein Kleingarten werde gepachtet und müsse tatsächlich kleingärtnerisch *bewirtschaftet* werden. In den Berliner Hinweisen wird dafür mindestens ein Drittel der Fläche für entsprechende Nutzung genannt, insbesondere Obst und Gemüse für den Eigenbedarf. Selin konnte sich gut vorstellen, einen Teil der vorhandenen Beete weiterzuführen.",
+        "Sie fragte auch nach den Kosten. Neben der laufenden Pacht waren Vereinsbeiträge und weitere vereinbarte Kosten zu berücksichtigen. Für die Übernahme vorhandener Einrichtungen ließ sie sich die vorgesehenen Zahlungen erläutern. Den *Vertragsentwurf* unterschrieb sie erst, nachdem sie Gartenordnung und zeitliche Anforderungen gelesen hatte. Die Laube wollte sie als geschützten Aufenthaltsort bei Gartenarbeit nutzen, nicht als *dauerhaften* Wohnsitz.",
+        "Beim ersten Arbeitseinsatz zeigte ihr ein Nachbar die gemeinschaftliche Wasserstelle. Sie besprachen, wo ihre Tomaten genügend Licht bekommen würden. Selin maß ein Beet aus und zeichnete später einen Pflanzplan. Für die nächsten Wochen nahm sie sich zunächst nur diesen Bereich vor. Erst wenn dort alles vorbereitet war, wollte sie den übrigen Garten *schrittweise* gestalten."
+      ],
+      "woerter": [
+        {
+          "de": "die Zuteilung",
+          "en": "allocation",
+          "tr": "tahsis",
+          "sq": "caktimi",
+          "uk": "виділення",
+          "ar": "التخصيص",
+          "fa": "تخصیص"
+        },
+        {
+          "de": "bewirtschaften",
+          "en": "to cultivate, manage",
+          "tr": "işletmek, ekip biçmek",
+          "sq": "kultivoj",
+          "uk": "обробляти",
+          "ar": "يزرع ويدير",
+          "fa": "کشت و اداره کردن"
+        },
+        {
+          "de": "der Vertragsentwurf",
+          "en": "draft contract",
+          "tr": "sözleşme taslağı",
+          "sq": "projekti i kontratës",
+          "uk": "проєкт договору",
+          "ar": "مسودة العقد",
+          "fa": "پیش‌نویس قرارداد"
+        },
+        {
+          "de": "dauerhaft",
+          "en": "permanent",
+          "tr": "kalıcı",
+          "sq": "i përhershëm",
+          "uk": "постійний",
+          "ar": "دائم",
+          "fa": "دائمی"
+        },
+        {
+          "de": "schrittweise",
+          "en": "step by step",
+          "tr": "adım adım",
+          "sq": "hap pas hapi",
+          "uk": "поступово",
+          "ar": "تدريجيًا",
+          "fa": "گام‌به‌گام"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was konnte Selin beim ersten Besuch nicht zugesagt werden?",
+          "o": [
+            "Ein Ansprechpartner",
+            "Eine sofortige Zuteilung",
+            "Die Möglichkeit, Fragen zu stellen"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wann unterschrieb sie den Vertrag?",
+          "o": [
+            "Schon vor der Besichtigung",
+            "Erst nach der ersten Ernte",
+            "Nach Prüfung von Regeln und zeitlichen Anforderungen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie wollte sie den Garten gestalten?",
+          "o": [
+            "Schrittweise, beginnend mit einem Beet",
+            "Sofort vollständig mit Beton",
+            "Nur mit einer großen Terrasse"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein Garten lässt sich nicht nur besitzen wollen",
+      "absaetze": [
+        "Selin hatte sich lange damit begnügt, in ihrer Berliner Wohnung Kräuter auf dem Fensterbrett zu ziehen. Für Tomaten fehlten ihr Licht und Platz. Als eine Freundin sie in eine Kleingartenanlage mitnahm, wurde aus dem vagen Wunsch ein konkretes Vorhaben. Selin erkundigte sich nach dem Bewerbungsverfahren und ließ ihre Kontaktdaten aufnehmen. Dass daraus kein sofortiger Anspruch auf eine Parzelle *erwuchs*, erklärte ihr die Mitarbeiterin gleich beim ersten Gespräch.",
+        "Einige Monate später durfte sie einen frei gewordenen Garten besichtigen. Die kleine Laube gefiel ihr ebenso wie die bereits angelegten Beete. Hätte sie nur auf das Grün geschaut, hätte sie die Unterlagen wohl schnell unterschrieben. Der Vereinsvertreter lenkte ihre Aufmerksamkeit jedoch auf die *Bewirtschaftung*: Ein Kleingarten diene sowohl der Erholung als auch dem Anbau für den eigenen Bedarf. Eine reine Rasenfläche mit Terrasse würde diesem Zweck nicht gerecht. Selin fragte deshalb, welche Vorgaben die örtliche Gartenordnung konkret enthielt.",
+        "Auch die finanzielle Seite wollte sie *durchdringen*. Das Grundstück würde sie pachten, nicht kaufen. Zu den laufenden Zahlungen konnten weitere Kosten für die Übernahme vorhandener Einrichtungen kommen. Sie ließ sich die einzelnen Positionen erklären und nahm den Entwurf mit nach Hause. Die Laube war nicht für dauerhaftes Wohnen bestimmt; ihren Alltag würde Selin weiterhin in ihrer Wohnung verbringen. Für Gartenpflege und vereinbarte Gemeinschaftsaufgaben musste sie dennoch genügend Zeit *einräumen*.",
+        "Erst nach dieser Prüfung sagte sie zu. Beim ersten Arbeitstag zeigte ein Nachbar ihr die Wasserstelle und half, ein Beet freizumachen. Selin überlegte, wo die Tomaten stehen sollten, und maß die sonnigste Ecke aus. Am Abend zeichnete sie einen Pflanzplan, auf dem noch viele Flächen offenblieben. Sie wollte den Garten nicht in einem Wochenende umgestalten. Zunächst sollten die vorhandenen Beete wieder nutzbar werden; weitere Wünsche würde sie nach den ersten praktischen Erfahrungen *abwägen*."
+      ],
+      "woerter": [
+        {
+          "de": "erwachsen (aus)",
+          "en": "to arise from",
+          "tr": "doğmak",
+          "sq": "lind nga",
+          "uk": "виникати з",
+          "ar": "ينشأ عن",
+          "fa": "ناشی شدن از"
+        },
+        {
+          "de": "die Bewirtschaftung",
+          "en": "cultivation and management",
+          "tr": "ekip biçme, işletme",
+          "sq": "kultivimi",
+          "uk": "обробіток",
+          "ar": "الاستغلال الزراعي",
+          "fa": "کشت و بهره‌برداری"
+        },
+        {
+          "de": "durchdringen",
+          "en": "to understand thoroughly",
+          "tr": "iyice kavramak",
+          "sq": "kuptoj në thellësi",
+          "uk": "глибоко розуміти",
+          "ar": "يفهم بعمق",
+          "fa": "عمیقاً درک کردن"
+        },
+        {
+          "de": "einräumen",
+          "en": "to allocate time",
+          "tr": "zaman ayırmak",
+          "sq": "caktoj kohë",
+          "uk": "виділяти час",
+          "ar": "يخصّص وقتًا",
+          "fa": "وقت اختصاص دادن"
+        },
+        {
+          "de": "abwägen",
+          "en": "to weigh up",
+          "tr": "tartmak, değerlendirmek",
+          "sq": "peshoj mundësitë",
+          "uk": "зважувати",
+          "ar": "يوازن بين الخيارات",
+          "fa": "سنجیدن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was entstand nicht allein durch Selins Eintrag?",
+          "o": [
+            "Eine Kontaktmöglichkeit",
+            "Ein Wunsch nach Tomaten",
+            "Ein sofortiger Anspruch auf einen Garten"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was wollte sie finanziell genau verstehen?",
+          "o": [
+            "Laufende Zahlungen und mögliche Übernahmekosten",
+            "Den Preis aller Wohnungen in Berlin",
+            "Das Gehalt des Vereinsvertreters"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum ließ sie im Pflanzplan Flächen offen?",
+          "o": [
+            "Sie wollte alles sofort verkaufen.",
+            "Sie wollte nach ersten Erfahrungen weitere Entscheidungen treffen.",
+            "Sie durfte keine Pflanzen auswählen."
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

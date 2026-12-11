@@ -1,0 +1,434 @@
+{
+  "id": "weihnachtsmarkt",
+  "kurz": "Weihnachtsmarkt",
+  "untertitel": "Was ein Becher Glühwein wirklich kostet",
+  "datum": "2026-11-08",
+  "artikel": "Freizeit",
+  "bereich": "Feste und Bräuche",
+  "texte": {
+    "A1": {
+      "titel": "Auf dem Weihnachtsmarkt",
+      "absaetze": [
+        "Vor Weihnachten gibt es in Deutschland viele Weihnachtsmärkte. Ein Weihnachtsmarkt ist ein Markt in der Stadt. Dort stehen viele kleine *Stände*. Man kann essen, trinken und Geschenke kaufen. Überall sind *Lichter*.",
+        "Im Jahr 2026 ist der Markt in Frankfurt sehr groß. Er hat mehr als 230 Stände. Der *Eintritt* ist frei. Man braucht kein Ticket. Für Kinder gibt es einen kleinen Kindermarkt.",
+        "Viele Leute trinken auf dem Markt Glühwein. Das ist *heißer* Wein mit Gewürzen. Er ist süß und macht warm. In Frankfurt kostet ein *Becher* 4,50 Euro oder 5 Euro. Die Leute stehen zusammen, trinken und reden. Viele treffen dort Freunde oder Kollegen nach der Arbeit."
+      ],
+      "woerter": [
+        {
+          "de": "der Stand",
+          "en": "stall, stand",
+          "tr": "tezgâh, stant",
+          "sq": "tezga, stenda",
+          "uk": "кіоск, ятка",
+          "ar": "الكشك",
+          "fa": "غرفه، دکه"
+        },
+        {
+          "de": "das Licht",
+          "en": "light",
+          "tr": "ışık",
+          "sq": "drita",
+          "uk": "світло, вогник",
+          "ar": "الضوء",
+          "fa": "چراغ، نور"
+        },
+        {
+          "de": "der Eintritt",
+          "en": "admission",
+          "tr": "giriş (ücreti)",
+          "sq": "hyrja",
+          "uk": "вхід",
+          "ar": "الدخول",
+          "fa": "ورودی"
+        },
+        {
+          "de": "heiß",
+          "en": "hot",
+          "tr": "sıcak",
+          "sq": "i nxehtë",
+          "uk": "гарячий",
+          "ar": "ساخن",
+          "fa": "داغ"
+        },
+        {
+          "de": "der Becher",
+          "en": "mug, cup",
+          "tr": "kupa, bardak",
+          "sq": "gota, kupa",
+          "uk": "кухоль, чашка",
+          "ar": "الكوب",
+          "fa": "لیوان"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was kostet der Eintritt in Frankfurt?",
+          "o": [
+            "5 Euro",
+            "4,50 Euro",
+            "Nichts"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was ist Glühwein?",
+          "o": [
+            "Heißer Wein mit Gewürzen",
+            "Kalter Saft",
+            "Süßer Tee"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie viele Stände hat der Markt in Frankfurt?",
+          "o": [
+            "Genau 100",
+            "Mehr als 230",
+            "Weniger als 50"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Glühwein und Pfand",
+      "absaetze": [
+        "Ende November beginnt in Deutschland die Zeit der Weihnachtsmärkte. Im Jahr 2026 öffnete der Markt in Frankfurt am 23. November, der Markt in Stuttgart zwei Tage später. Beide Märkte sollten bis kurz vor Weihnachten geöffnet bleiben.",
+        "Das bekannteste Getränk auf dem Weihnachtsmarkt ist der Glühwein. Das ist heißer Wein mit Zucker und *Gewürzen* wie Zimt. In Frankfurt kostete ein Becher zwischen 4,50 und 5 Euro. Das war genauso viel wie im Jahr davor. In Stuttgart *verlangten* die meisten Stände 4 bis 4,50 Euro.",
+        "Man muss aber wissen, dass man am Stand zuerst mehr bezahlt. Zum Preis kommt das *Pfand* für den Becher. In Stuttgart waren das 3 Euro. Ein Glühwein für 4 Euro kostete also zuerst 7 Euro. Wenn man den *leeren* Becher zurückbringt, bekommt man das Pfand wieder.",
+        "Der Frankfurter Markt hatte mehr als 230 Stände, und der Eintritt war frei. Kinder hatten 100 Weihnachtsbäume *geschmückt*."
+      ],
+      "woerter": [
+        {
+          "de": "das Gewürz",
+          "en": "spice",
+          "tr": "baharat",
+          "sq": "erëza",
+          "uk": "прянощі, спеція",
+          "ar": "التوابل",
+          "fa": "ادویه"
+        },
+        {
+          "de": "verlangen",
+          "en": "to charge, to ask for",
+          "tr": "(ücret) istemek",
+          "sq": "kërkoj (një çmim)",
+          "uk": "вимагати, брати (ціну)",
+          "ar": "يطلب (سعرًا)",
+          "fa": "(قیمت) خواستن، مطالبه کردن"
+        },
+        {
+          "de": "das Pfand",
+          "en": "deposit",
+          "tr": "depozito",
+          "sq": "depozita",
+          "uk": "застава",
+          "ar": "مبلغ التأمين",
+          "fa": "گرویی، ودیعه"
+        },
+        {
+          "de": "leer",
+          "en": "empty",
+          "tr": "boş",
+          "sq": "bosh",
+          "uk": "порожній",
+          "ar": "فارغ",
+          "fa": "خالی"
+        },
+        {
+          "de": "schmücken",
+          "en": "to decorate",
+          "tr": "süslemek",
+          "sq": "zbukuroj",
+          "uk": "прикрашати",
+          "ar": "يزيّن",
+          "fa": "تزیین کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann öffnete der Markt in Stuttgart?",
+          "o": [
+            "Zwei Tage nach dem Frankfurter Markt",
+            "Am selben Tag wie in Frankfurt",
+            "Erst im Dezember"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie viel bezahlte man in Stuttgart zuerst für einen Glühwein für 4 Euro?",
+          "o": [
+            "4 Euro",
+            "7 Euro",
+            "3 Euro"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wann bekommt man das Pfand zurück?",
+          "o": [
+            "Wenn man einen zweiten Glühwein kauft",
+            "Am nächsten Tag",
+            "Wenn man den leeren Becher zurückbringt"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Der Glühwein wird nicht teurer",
+      "absaetze": [
+        "Für viele gehört ein Weihnachtsmarktbesuch zur Adventszeit. Man trifft sich nach der Arbeit und wärmt sich die Hände an einem Becher Glühwein. 2026 öffnete der Frankfurter Markt am 23. November und sollte bis zum 22. Dezember laufen; der Stuttgarter begann zwei Tage später, mit geplantem Ende am 23. Dezember.",
+        "Wer befürchtet hatte, dass der Glühwein wieder teurer wird, konnte *aufatmen*. In Frankfurt kostete ein Becher zwischen 4,50 und 5 Euro, also genauso viel wie im Vorjahr. In Stuttgart gab es ihn schon ab 3,50 Euro, obwohl die meisten Stände 4 bis 4,50 Euro verlangten. Nach Angaben der *Veranstalter* lagen die Preise damit auf dem Niveau der Vorjahre. Teurer war nur der Winzerglühwein, dessen Preis sich von Stand zu Stand unterschied.",
+        "Zum Preis kommt allerdings das Pfand, das manche Besucher *überrascht*. In Stuttgart betrug es 3 Euro pro Becher und für ein Glas mit Stiel 5 Euro. Man bekommt das Geld zurück, sobald man den Becher abgibt. Ein Becher als *Andenken* ist dagegen keine Rückgabe; dafür gibt es das Pfand nicht zurück.",
+        "Der Frankfurter Markt, der mehr als 230 Stände hatte, kostete keinen Eintritt. Für Familien gab es einen Kindermarkt am Mainkai und 100 Weihnachtsbäume, die Kinder *gestaltet* hatten."
+      ],
+      "woerter": [
+        {
+          "de": "aufatmen",
+          "en": "to breathe a sigh of relief",
+          "tr": "rahat bir nefes almak",
+          "sq": "marr frymë i lehtësuar",
+          "uk": "зітхнути з полегшенням",
+          "ar": "يتنفّس الصعداء",
+          "fa": "نفس راحت کشیدن"
+        },
+        {
+          "de": "der Veranstalter",
+          "en": "organiser",
+          "tr": "organizatör, düzenleyici",
+          "sq": "organizatori",
+          "uk": "організатор",
+          "ar": "المنظِّم",
+          "fa": "برگزارکننده"
+        },
+        {
+          "de": "überraschen",
+          "en": "to surprise",
+          "tr": "şaşırtmak",
+          "sq": "befasoj",
+          "uk": "дивувати",
+          "ar": "يفاجئ",
+          "fa": "غافلگیر کردن"
+        },
+        {
+          "de": "das Andenken",
+          "en": "souvenir, keepsake",
+          "tr": "hatıra",
+          "sq": "kujtimi, suveniri",
+          "uk": "сувенір, пам'ятка",
+          "ar": "التذكار",
+          "fa": "یادگاری"
+        },
+        {
+          "de": "gestalten",
+          "en": "to design, to decorate",
+          "tr": "tasarlamak, biçimlendirmek",
+          "sq": "dizajnoj, formësoj",
+          "uk": "оформлювати, створювати",
+          "ar": "يصمّم، يزيّن",
+          "fa": "طراحی کردن، آراستن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie war der Glühweinpreis in Frankfurt im Vergleich zum Vorjahr?",
+          "o": [
+            "Er war deutlich höher.",
+            "Er war genauso hoch.",
+            "Er war niedriger."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie hoch war das Pfand in Stuttgart für ein Glas mit Stiel?",
+          "o": [
+            "3 Euro",
+            "4,50 Euro",
+            "5 Euro"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was gab es in Frankfurt für Familien?",
+          "o": [
+            "Einen Kindermarkt und von Kindern gestaltete Weihnachtsbäume",
+            "Kostenlosen Glühwein",
+            "Einen eigenen Eingang ohne Wartezeit"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Der Glühweinpreis als Gradmesser",
+      "absaetze": [
+        "Ende November werden in den deutschen Innenstädten Holzbuden aufgebaut und Lichterketten gespannt. Die Weihnachtsmärkte, deren Geschichte bis ins späte Mittelalter zurückreicht, sind längst mehr als ein Ort für Einkäufe: Sie dienen als Treffpunkt nach Feierabend und als fester Programmpunkt betrieblicher Weihnachtsfeiern. 2026 wurde der Frankfurter Markt am 23. November eröffnet, der Stuttgarter folgte zwei Tage darauf; beide sollten unmittelbar vor Heiligabend enden, am 22. beziehungsweise 23. Dezember.",
+        "Aufmerksam verfolgt wird dabei der Preis für einen Becher Glühwein, der vielen als *Gradmesser* dafür gilt, wie teuer der Marktbesuch geworden ist. In diesem Jahr blieb die befürchtete Erhöhung aus. In Frankfurt wurden für einen Becher wie im Vorjahr zwischen 4,50 und 5 Euro verlangt. In Stuttgart war das Getränk bereits ab 3,50 Euro für 0,2 Liter *erhältlich*, wenngleich an den meisten Ständen 4 bis 4,50 Euro fällig wurden. Die Veranstalter sprachen von einem Preisniveau, das dem der Vorjahre entspreche. Lediglich für Winzerglühwein, der aus dem Wein eines einzelnen *Erzeugers* hergestellt wird, musste mehr bezahlt werden.",
+        "Nicht zu unterschätzen ist das Pfand. In Stuttgart wurden 3 Euro pro Becher und 5 Euro für ein Stielglas erhoben, sodass ein Glühwein für 4 Euro zunächst mit 7 Euro *zu Buche schlug*. Anders als *Einwegbecher* werden diese Gefäße jedoch zurückgegeben, und wer das tut, erhält sein Pfand zurück.",
+        "Der Frankfurter Markt zählte mehr als 230 Stände bei freiem Eintritt. Ergänzt wurde das Angebot durch einen Kindermarkt am Mainkai sowie 100 Weihnachtsbäume, die von Kindern gestaltet worden waren."
+      ],
+      "woerter": [
+        {
+          "de": "der Gradmesser",
+          "en": "yardstick, indicator",
+          "tr": "ölçüt, gösterge",
+          "sq": "treguesi, matësi",
+          "uk": "показник, мірило",
+          "ar": "المؤشّر، المقياس",
+          "fa": "شاخص، معیار"
+        },
+        {
+          "de": "erhältlich",
+          "en": "available (to buy)",
+          "tr": "satın alınabilir, mevcut",
+          "sq": "i disponueshëm (për blerje)",
+          "uk": "доступний у продажу",
+          "ar": "متوفّر (للشراء)",
+          "fa": "قابل خرید، موجود"
+        },
+        {
+          "de": "der Erzeuger",
+          "en": "producer, grower",
+          "tr": "üretici",
+          "sq": "prodhuesi",
+          "uk": "виробник",
+          "ar": "المنتِج",
+          "fa": "تولیدکننده"
+        },
+        {
+          "de": "zu Buche schlagen",
+          "en": "to cost, to make itself felt (in the bill)",
+          "tr": "(hesaba) yansımak, mal olmak",
+          "sq": "kushton, rëndon në faturë",
+          "uk": "коштувати, відчутно позначатися на рахунку",
+          "ar": "يكلّف، ينعكس على الحساب",
+          "fa": "هزینه برداشتن، در حساب اثر گذاشتن"
+        },
+        {
+          "de": "der Einwegbecher",
+          "en": "disposable cup",
+          "tr": "tek kullanımlık bardak",
+          "sq": "gota njëpërdorimshe",
+          "uk": "одноразовий стаканчик",
+          "ar": "الكوب ذو الاستعمال الواحد",
+          "fa": "لیوان یک‌بارمصرف"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wofür gilt der Glühweinpreis vielen als Gradmesser?",
+          "o": [
+            "Für die Qualität des Weins",
+            "Für das Wetter im Advent",
+            "Dafür, wie teuer der Marktbesuch geworden ist"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wofür musste mehr bezahlt werden?",
+          "o": [
+            "Für Winzerglühwein",
+            "Für den Eintritt in Frankfurt",
+            "Für den Kindermarkt am Mainkai"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was geschieht bei Rückgabe des Pfandbechers?",
+          "o": [
+            "Der Eintritt wird kostenlos.",
+            "Die Gäste erhalten das Pfand zurück.",
+            "Der Getränkepreis wird ebenfalls erstattet."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Die Eintrittskarte heißt Glühwein",
+      "absaetze": [
+        "Wer im Advent einen Abend auf dem Weihnachtsmarkt plant, tut gut daran, neben dem Termin auch Getränkepreise und Pfand im Blick zu haben. Für 2026 bot sich ein Vergleich zwischen Frankfurt und Stuttgart an, deren Märkte zu den traditionsreichsten des Landes zählen: Der Frankfurter sollte am 23. November beginnen und bis zum 22. Dezember dauern, der Stuttgarter zwei Tage später öffnen und bis zum 23. Dezember laufen.",
+        "Beim Glühwein, dem heißen, mit Zimt und Nelken gewürzten Rotwein, blieb das *Preisniveau* nach Angaben der Veranstalter auf dem Stand der Vorjahre. In Frankfurt wurden zwischen 4,50 und 5 Euro pro Becher genannt, genauso viel wie im Vorjahr. In Stuttgart sollte ein Becher mit 0,2 Litern bereits ab 3,50 Euro zu haben sein; die meisten Stände verlangten jedoch 4 bis 4,50 Euro. Teurer war Winzerglühwein, der direkt vom Weingut stammt und dessen Preis von Stand zu Stand variierte.",
+        "Zum Getränkepreis kam das Pfand. In Stuttgart waren dafür drei Euro pro Becher und fünf Euro für ein Glas mit Stiel zu *veranschlagen*. Wer einen Glühwein für vier Euro bestellte, legte also zunächst sieben Euro auf die Theke. Drei davon wurden freilich nur *vorgestreckt*: Die *Rückerstattung* erfolgte, sobald der Becher wieder abgegeben wurde. Bei einer Runde für vier Personen kommen auf diese Weise rasch zwölf Euro Pfand zusammen, die man erst bei der Rückgabe wiedersieht.",
+        "Der Frankfurter Markt bot über 230 Stände bei freiem Eintritt. Für Familien waren ein Kindermarkt am Mainkai und hundert von Kindern gestaltete Weihnachtsbäume angekündigt. Wer dort länger *verweilen* wollte, hatte reichlich Zeit: Geöffnet war montags bis samstags von 10 bis 21 Uhr, sonntags von 11 bis 21 Uhr. In Stuttgart galten nach dem Eröffnungstag sonntags bis donnerstags die Zeiten von 11 bis 21 Uhr, freitags und samstags blieben die Buden eine Stunde länger offen."
+      ],
+      "woerter": [
+        {
+          "de": "das Preisniveau",
+          "en": "price level",
+          "tr": "fiyat düzeyi",
+          "sq": "niveli i çmimeve",
+          "uk": "рівень цін",
+          "ar": "مستوى الأسعار",
+          "fa": "سطح قیمت‌ها"
+        },
+        {
+          "de": "veranschlagen",
+          "en": "to budget for, to estimate",
+          "tr": "hesaplamak, bütçeye koymak",
+          "sq": "parallogaris",
+          "uk": "закладати в розрахунок",
+          "ar": "يقدّر، يضع في الحسبان",
+          "fa": "برآورد کردن، در بودجه منظور کردن"
+        },
+        {
+          "de": "vorstrecken",
+          "en": "to advance (money), to lay out",
+          "tr": "(parayı) peşin vermek, önden ödemek",
+          "sq": "paguaj paraprakisht, jap hua",
+          "uk": "заплатити наперед, позичити",
+          "ar": "يدفع مقدّمًا، يسلّف",
+          "fa": "پیشاپیش پرداختن، قرض دادن"
+        },
+        {
+          "de": "die Rückerstattung",
+          "en": "refund",
+          "tr": "geri ödeme",
+          "sq": "rimbursimi",
+          "uk": "повернення коштів",
+          "ar": "رد المبلغ",
+          "fa": "بازپرداخت"
+        },
+        {
+          "de": "verweilen",
+          "en": "to linger, to stay a while",
+          "tr": "bir süre kalmak",
+          "sq": "qëndroj për pak",
+          "uk": "затримуватися, перебувати",
+          "ar": "يمكث",
+          "fa": "درنگ کردن، ماندن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was sagten die Veranstalter zum Preisniveau?",
+          "o": [
+            "Es habe sich verdoppelt.",
+            "Es liege auf dem Niveau der Vorjahre.",
+            "Glühwein sei überall gleich teuer."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum zahlt man für einen Glühwein zu vier Euro zunächst sieben Euro?",
+          "o": [
+            "Drei Euro Becherpfand kommen hinzu.",
+            "Drei Euro Eintritt kommen hinzu.",
+            "Das Getränk enthält immer zwei Portionen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche Öffnungszeit wurde für Frankfurt am Sonntag genannt?",
+          "o": [
+            "10 bis 22 Uhr",
+            "11 bis 23 Uhr",
+            "11 bis 21 Uhr"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "id": "stromautobahn",
+  "kurz": "Stromautobahn",
+  "untertitel": "Windstrom von Nord nach Süd",
+  "datum": "2026-12-04",
+  "bereich": "Natur und Wissen",
+  "texte": {
+    "A1": {
+      "titel": "Eine Autobahn für Strom",
+      "absaetze": [
+        "Im Norden von Deutschland ist das Meer. Dort weht oft viel *Wind*. Am Meer stehen viele Windräder. Die Windräder machen *Strom*. Dieser Strom ist sauber.",
+        "Im Süden von Deutschland gibt es viele Fabriken. Die Fabriken brauchen sehr viel Strom. Aber im Süden weht nicht so viel Wind. Der Strom muss also vom Norden in den Süden kommen.",
+        "Im Dezember 2026 wird eine neue *Leitung* vorgestellt. Sie heißt Ultranet. Die Leitung ist 340 Kilometer *lang*. Sie hängt an hohen Masten. Die Leitung bringt den Strom vom Wind zu den Fabriken und zu den Häusern. Die Menschen sagen: Das ist eine Autobahn für Strom. Auf dieser Autobahn fahren aber keine Autos. Dort *fließt* nur Strom."
+      ],
+      "woerter": [
+        {
+          "de": "der Wind",
+          "en": "wind",
+          "tr": "rüzgâr",
+          "sq": "era",
+          "uk": "вітер",
+          "ar": "الريح",
+          "fa": "باد"
+        },
+        {
+          "de": "der Strom",
+          "en": "electricity",
+          "tr": "elektrik",
+          "sq": "rryma, energjia elektrike",
+          "uk": "струм, електрика",
+          "ar": "الكهرباء",
+          "fa": "برق"
+        },
+        {
+          "de": "die Leitung",
+          "en": "(power) line",
+          "tr": "hat",
+          "sq": "linja",
+          "uk": "лінія",
+          "ar": "الخط الكهربائي",
+          "fa": "خط (برق)"
+        },
+        {
+          "de": "lang",
+          "en": "long",
+          "tr": "uzun",
+          "sq": "i gjatë",
+          "uk": "довгий",
+          "ar": "طويل",
+          "fa": "طولانی، بلند"
+        },
+        {
+          "de": "fließen",
+          "en": "to flow",
+          "tr": "akmak",
+          "sq": "rrjedh",
+          "uk": "текти",
+          "ar": "يجري، يتدفّق",
+          "fa": "جاری بودن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo weht oft viel Wind?",
+          "o": [
+            "Im Süden",
+            "Im Norden am Meer",
+            "In den Fabriken"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wer braucht sehr viel Strom?",
+          "o": [
+            "Die Windräder",
+            "Die Autos",
+            "Die Fabriken im Süden"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie lang ist die neue Leitung?",
+          "o": [
+            "340 Kilometer",
+            "34 Kilometer",
+            "3.400 Kilometer"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Windstrom für den Süden",
+      "absaetze": [
+        "Deutschland möchte mehr sauberen Strom benutzen. Ein großer Teil davon kommt von Windrädern. Viele Windräder stehen im Norden und auf dem Meer, weil dort der Wind besonders stark ist. Viel Strom *verbrauchen* aber die Fabriken im Süden und Westen. Deshalb muss man den Strom über das ganze Land transportieren.",
+        "Im Dezember 2026 ist dafür eine neue Leitung fertig geworden. Sie heißt Ultranet und ist ungefähr 340 Kilometer lang. Sie *verbindet* Nordrhein-Westfalen mit Baden-Württemberg. Viele nennen so eine Leitung „Stromautobahn“, weil sie sehr viel Strom über eine lange *Strecke* bringt.",
+        "Für Ultranet musste man nicht alles neu bauen. Die Firmen haben meistens alte Leitungen und alte *Masten* benutzt und sie nur moderner gemacht. Viele Masten mussten dafür nur verändert werden. Drei weitere Stromautobahnen sind noch im Bau. Ihre Kabel sieht man später nicht, denn sie liegen *unter* der Erde."
+      ],
+      "woerter": [
+        {
+          "de": "verbrauchen",
+          "en": "to use, to consume",
+          "tr": "tüketmek",
+          "sq": "konsumoj, harxhoj",
+          "uk": "споживати",
+          "ar": "يستهلك",
+          "fa": "مصرف کردن"
+        },
+        {
+          "de": "verbinden",
+          "en": "to connect",
+          "tr": "bağlamak",
+          "sq": "lidh",
+          "uk": "з'єднувати",
+          "ar": "يربط",
+          "fa": "وصل کردن"
+        },
+        {
+          "de": "die Strecke",
+          "en": "distance, route",
+          "tr": "mesafe, güzergâh",
+          "sq": "distanca, rruga",
+          "uk": "відстань, маршрут",
+          "ar": "المسافة",
+          "fa": "مسافت، مسیر"
+        },
+        {
+          "de": "der Mast",
+          "en": "pylon, mast",
+          "tr": "direk",
+          "sq": "shtylla",
+          "uk": "опора, щогла",
+          "ar": "العمود، البرج",
+          "fa": "دکل"
+        },
+        {
+          "de": "unter der Erde",
+          "en": "underground",
+          "tr": "yer altında",
+          "sq": "nën tokë",
+          "uk": "під землею",
+          "ar": "تحت الأرض",
+          "fa": "زیر زمین"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum stehen viele Windräder im Norden?",
+          "o": [
+            "Weil dort der Wind besonders stark ist",
+            "Weil dort die Fabriken sind",
+            "Weil dort mehr Menschen wohnen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was verbindet die Leitung Ultranet?",
+          "o": [
+            "Deutschland mit Polen",
+            "Nordrhein-Westfalen mit Baden-Württemberg",
+            "Hamburg mit Berlin"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was haben die Firmen beim Bau meistens benutzt?",
+          "o": [
+            "Kabel unter dem Meer",
+            "Ganz neue Masten",
+            "Alte Leitungen und alte Masten"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Die erste Stromautobahn ist fertig",
+      "absaetze": [
+        "Im Dezember 2026 ist in Deutschland die erste große Nord-Süd-Stromautobahn symbolisch in Betrieb gegangen. Die Leitung heißt Ultranet, ist rund 340 Kilometer lang und führt von Meerbusch bei Düsseldorf nach Philippsburg in Baden-Württemberg. Gebaut haben sie zwei *Netzbetreiber*, also Firmen, denen die großen Stromleitungen gehören.",
+        "Warum braucht das Land solche Leitungen? Im Norden und auf dem Meer wird sehr viel Windstrom *erzeugt*. Gebraucht wird er aber auch im Süden und Westen, wo viele Industriebetriebe stehen. Das bisherige Netz ist dafür oft zu schwach. An windigen Tagen sind manche Leitungen so voll, dass man im Norden Windräder *drosseln* muss, während im Süden teure Kraftwerke helfen müssen. Diese Kosten bezahlen am Ende alle Kunden mit ihrer Stromrechnung.",
+        "Ultranet soll dieses Problem kleiner machen. Die Leitung transportiert Gleichstrom, weil dabei auf langen Strecken weniger Energie *verloren* geht. Besonders ist auch die Bauweise: Die Netzbetreiber haben größtenteils vorhandene Masten benutzt und sie umgebaut. So mussten sie keine komplett neue Trasse durch die Landschaft bauen. Drei weitere Stromautobahnen sind noch nicht fertig. Zwei von ihnen werden als Kabel unter der Erde *verlegt*, während Ultranet überwiegend vorhandene Masten nutzt."
+      ],
+      "woerter": [
+        {
+          "de": "der Netzbetreiber",
+          "en": "grid operator",
+          "tr": "şebeke işletmecisi",
+          "sq": "operatori i rrjetit",
+          "uk": "оператор мережі",
+          "ar": "مشغّل الشبكة",
+          "fa": "بهره‌بردار شبکه"
+        },
+        {
+          "de": "erzeugen",
+          "en": "to generate, to produce",
+          "tr": "üretmek",
+          "sq": "prodhoj",
+          "uk": "виробляти",
+          "ar": "يولّد، ينتج",
+          "fa": "تولید کردن"
+        },
+        {
+          "de": "drosseln",
+          "en": "to reduce, to throttle back",
+          "tr": "kısmak, azaltmak",
+          "sq": "pakësoj, ul fuqinë",
+          "uk": "зменшувати потужність",
+          "ar": "يخفّض القدرة",
+          "fa": "کاهش دادن توان"
+        },
+        {
+          "de": "verloren gehen",
+          "en": "to get lost",
+          "tr": "kaybolmak",
+          "sq": "humbet",
+          "uk": "втрачатися",
+          "ar": "يضيع، يُفقد",
+          "fa": "از دست رفتن، هدر رفتن"
+        },
+        {
+          "de": "verlegen",
+          "en": "to lay (cables)",
+          "tr": "(kablo) döşemek",
+          "sq": "shtroj (kabllo)",
+          "uk": "прокладати (кабель)",
+          "ar": "يمدّ (كابلات)",
+          "fa": "(کابل) کشیدن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo wird neben dem Norden ebenfalls viel Strom gebraucht?",
+          "o": [
+            "Im Norden und auf dem Meer",
+            "In Meerbusch",
+            "Im Süden und Westen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum transportiert Ultranet Gleichstrom?",
+          "o": [
+            "Weil dabei auf langen Strecken weniger Energie verloren geht",
+            "Weil Gleichstrom billiger zu erzeugen ist",
+            "Weil die Fabriken nur Gleichstrom benutzen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie wurde die Leitung größtenteils gebaut?",
+          "o": [
+            "Als Kabel unter der Erde",
+            "Mit vorhandenen Masten, die umgebaut wurden",
+            "Auf einer komplett neuen Trasse"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Ein Bypass für das Stromnetz",
+      "absaetze": [
+        "Im Dezember 2026 wurde Ultranet als erste der großen Nord-Süd-Stromautobahnen symbolisch in Betrieb genommen. Die rund 340 Kilometer lange Leitung verbindet Meerbusch-Osterath bei Düsseldorf mit Philippsburg in Baden-Württemberg. Sie wurde von Amprion und TransnetBW gebaut und soll etwa 2.000 Megawatt übertragen. Damit kann Windstrom aus dem Norden auch zu Verbrauchern im Süden und Westen transportiert werden.",
+        "Das bestehende Netz im Rheinland bildet häufig einen *Engpass*, weil es bereits voll ausgelastet ist. Netzbetreiber müssen dann *eingreifen*: Windräder im Norden werden gedrosselt, während im Süden Kraftwerke einspringen. Die Kosten dieser Maßnahmen werden über die Stromrechnungen von allen mitgetragen. Ultranet soll wie ein Bypass wirken und die Energie an der überlasteten Stelle vorbeiführen.",
+        "Übertragen wird Gleichstrom, weil sich damit große Energiemengen über weite Strecken schicken lassen. Eine technische Premiere ist die gemeinsame Führung von Gleichstrom und Wechselstrom an denselben Masten. Statt eine völlig neue *Trasse* zu bauen, wurden überwiegend vorhandene Leitungen *umgerüstet*. Oft mussten dafür nur Isolatoren ausgetauscht oder Masten erhöht werden; lediglich auf einem kurzen Abschnitt in Hessen wurden viele neue Masten errichtet.",
+        "Drei weitere große Gleichstromprojekte waren noch nicht fertig. A-Nord soll Emden mit Meerbusch verbinden und rund 300 Kilometer lang werden; die Fertigstellung war für 2027 vorgesehen. SuedLink und SuedOstLink befanden sich ebenfalls noch im Bau. Anders als bei Ultranet werden diese Leitungen unter der Erde verlegt. Für die *Stromkunden* dürfte sich schon die erste Leitung bemerkbar machen: Die Bundesnetzagentur sprach von einem „wichtigen Meilenstein der Energiewende“ und rechnete damit, dass die Kosten für Eingriffe ins Netz spürbar sinken."
+      ],
+      "woerter": [
+        {
+          "de": "der Engpass",
+          "en": "bottleneck",
+          "tr": "darboğaz",
+          "sq": "pika e ngushtë, ngushtica",
+          "uk": "вузьке місце",
+          "ar": "نقطة اختناق",
+          "fa": "گلوگاه، تنگنا"
+        },
+        {
+          "de": "eingreifen",
+          "en": "to intervene",
+          "tr": "müdahale etmek",
+          "sq": "ndërhyj",
+          "uk": "втручатися",
+          "ar": "يتدخّل",
+          "fa": "مداخله کردن"
+        },
+        {
+          "de": "die Trasse",
+          "en": "route (of a line)",
+          "tr": "güzergâh, hat koridoru",
+          "sq": "traseja",
+          "uk": "траса",
+          "ar": "مسار الخط",
+          "fa": "مسیر (خط)"
+        },
+        {
+          "de": "umrüsten",
+          "en": "to convert, to refit",
+          "tr": "dönüştürmek, yeniden donatmak",
+          "sq": "përshtat, ripajis",
+          "uk": "переобладнати",
+          "ar": "يعيد تجهيز، يحوّل",
+          "fa": "بازتجهیز کردن، تبدیل کردن"
+        },
+        {
+          "de": "der Stromkunde",
+          "en": "electricity customer",
+          "tr": "elektrik müşterisi",
+          "sq": "klienti i energjisë elektrike",
+          "uk": "споживач електроенергії",
+          "ar": "مشترك الكهرباء",
+          "fa": "مشترک برق"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum bildet das Netz im Rheinland häufig einen Engpass?",
+          "o": [
+            "Weil es keine Windräder gibt",
+            "Weil es bereits voll ausgelastet ist",
+            "Weil Strom nur nachts gebraucht wird"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wer trägt die Kosten für Eingriffe ins Netz mit?",
+          "o": [
+            "Nur die Industrie im Süden",
+            "Nur die Windradhersteller",
+            "Die Stromkunden über ihre Rechnungen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was unterscheidet die weiteren Leitungen von Ultranet?",
+          "o": [
+            "Sie werden unter der Erde verlegt.",
+            "Sie transportieren keinen Strom.",
+            "Sie waren bereits alle fertig."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Wenn der Strom am falschen Ort entsteht",
+      "absaetze": [
+        "Im Dezember 2026 wurde in Meerbusch bei Düsseldorf die Stromleitung Ultranet symbolisch in Betrieb genommen – als erste der großen Nord-Süd-Stromautobahnen, die Windstrom aus dem Norden zu den Verbrauchern im Süden und Westen bringen sollen. Die rund 340 Kilometer lange Verbindung reicht von Meerbusch-Osterath in Nordrhein-Westfalen bis Philippsburg in Baden-Württemberg; gebaut wurde sie von den Netzbetreibern Amprion und TransnetBW. *Ausgelegt* ist sie für eine Übertragungsleistung von etwa 2.000 Megawatt.",
+        "Der Bedarf ergibt sich aus der räumlichen Verteilung von Erzeugung und Verbrauch. Im Norden und auf See wird viel Windstrom produziert, während auch die Industrie im Süden und Westen große Strommengen benötigt. Das vorhandene Netz im Rheinland ist häufig bereits voll *ausgelastet*. Ultranet soll die Energie deshalb an diesem Engpass vorbeiführen, ähnlich einem Bypass. Bei überlasteten Leitungen greifen Netzbetreiber bislang ein: Im Norden werden Windräder abgeregelt, während im Süden Kraftwerke einspringen. Die dadurch entstehenden Kosten tragen die Stromkunden über ihre Rechnungen mit.",
+        "Technisch beruht das Projekt auf einem *Kunstgriff*. Ultranet transportiert Gleichstrom, mit dem sich große Energiemengen über weite Strecken schicken lassen – und erstmals hängen Gleichstrom und Wechselstrom an denselben Masten. Statt durchgehend eine neue Trasse zu bauen, rüsteten die Betreiber überwiegend vorhandene Leitungen um. Häufig genügte es, Isolatoren zu tauschen oder Masten zu erhöhen. Nur auf einem kurzen Abschnitt in Hessen, zwischen Ried und Wallstadt, mussten zahlreiche neue Masten errichtet werden.",
+        "Die drei übrigen großen Gleichstromprojekte waren noch nicht so weit. Die rund 300 Kilometer lange Leitung A-Nord von Emden nach Meerbusch sollte 2027 fertig werden; SuedLink und SuedOstLink befanden sich noch im Bau. Anders als Ultranet werden diese Leitungen als *Erdkabel* verlegt. Von der ersten Stromautobahn versprach man sich unterdessen eine spürbare *Entlastung*: Die Bundesnetzagentur sprach von einem „wichtigen Meilenstein der Energiewende“ und erwartete, dass die Kosten für Eingriffe ins Netz nun merklich zurückgingen."
+      ],
+      "woerter": [
+        {
+          "de": "auslegen (für)",
+          "en": "to design (for)",
+          "tr": "(bir şey için) tasarlamak",
+          "sq": "projektoj (për)",
+          "uk": "розраховувати, проєктувати (на)",
+          "ar": "يصمّم (لـ)",
+          "fa": "طراحی کردن (برای)"
+        },
+        {
+          "de": "auslasten",
+          "en": "to use to full capacity",
+          "tr": "tam kapasiteyle kullanmak",
+          "sq": "shfrytëzoj me kapacitet të plotë",
+          "uk": "завантажувати на повну потужність",
+          "ar": "يستخدم بكامل الطاقة الاستيعابية",
+          "fa": "با ظرفیت کامل استفاده کردن"
+        },
+        {
+          "de": "der Kunstgriff",
+          "en": "clever trick, device",
+          "tr": "ustaca çözüm, hüner",
+          "sq": "marifeti, zgjidhja e zgjuar",
+          "uk": "вправний прийом",
+          "ar": "حيلة بارعة",
+          "fa": "ترفند، شگرد"
+        },
+        {
+          "de": "das Erdkabel",
+          "en": "underground cable",
+          "tr": "yer altı kablosu",
+          "sq": "kablloja nëntokësore",
+          "uk": "підземний кабель",
+          "ar": "الكابل الأرضي",
+          "fa": "کابل زیرزمینی"
+        },
+        {
+          "de": "die Entlastung",
+          "en": "relief, reduction of a burden",
+          "tr": "yükün hafiflemesi",
+          "sq": "lehtësimi",
+          "uk": "зменшення навантаження",
+          "ar": "تخفيف العبء",
+          "fa": "کاهش فشار یا هزینه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum wird Ultranet benötigt?",
+          "o": [
+            "Weil es im Süden keine Verbraucher gibt",
+            "Weil Windräder keinen Strom erzeugen",
+            "Weil Strom über ein häufig ausgelastetes Netz zu Verbrauchern transportiert werden muss"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was ist technisch besonders?",
+          "o": [
+            "Gleichstrom und Wechselstrom werden an denselben Masten geführt.",
+            "Es wurden ausschließlich neue Masten gebaut.",
+            "Ultranet liegt vollständig unter der Erde."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was wurde bei den Kosten für Eingriffe ins Netz erwartet?",
+          "o": [
+            "Dass sie sich verdoppeln",
+            "Dass sie merklich zurückgehen",
+            "Dass sie künftig nur die Industrie trägt"
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

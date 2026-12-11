@@ -1,0 +1,430 @@
+{
+  "id": "geburtstag",
+  "kurz": "Geburtstag",
+  "untertitel": "Mira plant eine kleine Pause mit ihrem Team",
+  "bereich": "Feste und Bräuche",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Kuchen für die Kollegen",
+      "absaetze": [
+        "Mira hat am Freitag Geburtstag. Sie arbeitet in einem Büro. Sie fragt ihre Kollegin: „Wie feiert ihr hier?“ Die Kollegin sagt: „Manche bringen einen *Kuchen* mit. Du musst das nicht machen.“ Mira möchte gern eine kleine *Pause* mit dem Team verbringen.",
+        "Sie schreibt eine *Einladung*: Freitag um drei in der Büroküche. Mira bringt Zitronenkuchen und *Obst* mit. Ihr Kollege Leon isst keine Eier. Für ihn ist das Obst gedacht. Am Freitag kommen die Kollegen in die Küche. Sie sagen: „Alles Gute zum Geburtstag!“ Mira freut sich über die *Glückwünsche*. Sie trinken Kaffee und erzählen. Danach räumen sie gemeinsam die Tassen weg und gehen wieder an die Arbeit."
+      ],
+      "fragen": [
+        {
+          "q": "Was bringt Mira zu ihrem Geburtstag mit?",
+          "o": [
+            "Zitronenkuchen und Obst.",
+            "Nur Zitronenkuchen.",
+            "Schokoladenkuchen und Kekse."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum bringt sie auch Obst mit?",
+          "o": [
+            "Leon mag keine Zitronen.",
+            "Leon isst keine Eier.",
+            "Die Kollegen haben keinen Teller für Kuchen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wo trifft sich das Team?",
+          "o": [
+            "In einem Café nach Feierabend.",
+            "In einem Besprechungsraum am Vormittag.",
+            "In der Büroküche."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "der Kuchen",
+          "en": "cake",
+          "tr": "kek, pasta",
+          "sq": "kek, ëmbëlsirë",
+          "uk": "пиріг, тістечко",
+          "ar": "كعكة",
+          "fa": "کیک"
+        },
+        {
+          "de": "die Pause",
+          "en": "break",
+          "tr": "mola",
+          "sq": "pushim",
+          "uk": "перерва",
+          "ar": "استراحة",
+          "fa": "استراحت"
+        },
+        {
+          "de": "die Einladung",
+          "en": "invitation",
+          "tr": "davet",
+          "sq": "ftesë",
+          "uk": "запрошення",
+          "ar": "دعوة",
+          "fa": "دعوت‌نامه، دعوت"
+        },
+        {
+          "de": "das Obst",
+          "en": "fruit",
+          "tr": "meyve",
+          "sq": "fruta",
+          "uk": "фрукти",
+          "ar": "فاكهة",
+          "fa": "میوه"
+        },
+        {
+          "de": "der Glückwunsch",
+          "en": "congratulation, good wish",
+          "tr": "tebrik, iyi dilek",
+          "sq": "urim",
+          "uk": "привітання",
+          "ar": "تهنئة",
+          "fa": "تبریک"
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Eine kleine Feier am Freitag",
+      "absaetze": [
+        "Mira hatte am Freitag Geburtstag. Sie war noch nicht lange in der Firma und fragte ihre Kollegin nach den Gewohnheiten im Team. Manche brachten an ihrem Geburtstag etwas zum Essen mit. Eine Pflicht war das nicht. Mira wollte trotzdem gern eine kleine *Feier* machen.",
+        "Sie schrieb eine Nachricht an das Team. Um drei Uhr sollten alle für eine kurze Pause in die Büroküche kommen. Mira plante einen Zitronenkuchen. Weil ihr Kollege Leon keine Eier aß, wollte sie außerdem frisches Obst mitbringen. Sie fragte nach weiteren Wünschen und stellte ihre *Einkaufsliste* zusammen.",
+        "Am Freitag legte sie den Kuchen auf einen großen *Teller*. Das Obst kam in eine eigene Schüssel. Die Kollegen kamen und *gratulierten* ihr. Mira bedankte sich. Beim Kaffee erzählten sie von ihren Wochenendplänen. Nach der Pause räumten sie gemeinsam die *Tassen* weg. Mira nahm die leere Kuchenform später wieder mit nach Hause."
+      ],
+      "fragen": [
+        {
+          "q": "Warum fragt Mira ihre Kollegin nach den Gewohnheiten im Team?",
+          "o": [
+            "Sie hat schon alle Kollegen zu Hause eingeladen.",
+            "Sie ist noch nicht lange in der Firma.",
+            "Sie möchte am Freitag die Firma verlassen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was macht Mira, bevor sie ihre Einkaufsliste fertigstellt?",
+          "o": [
+            "Sie fragt nach einer neuen Kuchenform im Büro.",
+            "Sie fragt nach einem anderen Termin für ihre Arbeit.",
+            "Sie fragt nach weiteren Wünschen beim Essen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Worüber sprechen die Kollegen beim Kaffee?",
+          "o": [
+            "Über ihre Pläne für das Wochenende.",
+            "Über die Aufgaben in der nächsten Besprechung.",
+            "Über die Regeln für den nächsten Urlaub."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Feier",
+          "en": "celebration, party",
+          "tr": "kutlama, tören",
+          "sq": "festë, kremtim",
+          "uk": "святкування",
+          "ar": "احتفال",
+          "fa": "جشن"
+        },
+        {
+          "de": "die Einkaufsliste",
+          "en": "shopping list",
+          "tr": "alışveriş listesi",
+          "sq": "listë blerjesh",
+          "uk": "список покупок",
+          "ar": "قائمة مشتريات",
+          "fa": "فهرست خرید"
+        },
+        {
+          "de": "der Teller",
+          "en": "plate",
+          "tr": "tabak",
+          "sq": "pjatë",
+          "uk": "тарілка",
+          "ar": "طبق",
+          "fa": "بشقاب"
+        },
+        {
+          "de": "gratulieren",
+          "en": "congratulate",
+          "tr": "tebrik etmek",
+          "sq": "uroj",
+          "uk": "вітати",
+          "ar": "هنّأ",
+          "fa": "تبریک گفتن"
+        },
+        {
+          "de": "die Tasse",
+          "en": "cup",
+          "tr": "fincan",
+          "sq": "filxhan",
+          "uk": "чашка",
+          "ar": "فنجان",
+          "fa": "فنجان"
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Wie feiert das Team eigentlich?",
+      "absaetze": [
+        "Mira war erst seit wenigen Monaten in der Firma. Als ihr Geburtstag näher rückte, fragte sie eine Kollegin, wie Geburtstage im Team üblicherweise gefeiert wurden. Einige brachten Kuchen mit, andere machten nichts Besonderes. Mira wollte aus einer freundlichen *Gewohnheit* keine Pflicht ableiten. Sie entschied sich selbst für eine kurze gemeinsame Kaffeepause.",
+        "In ihrer Einladung nannte sie Freitag, drei Uhr und die Büroküche. Sie kündigte Zitronenkuchen an und fragte nach Wünschen beim Essen. Leon erklärte, dass er keine Eier esse. Deshalb ergänzte Mira frisches Obst und plante eine eigene *Schüssel* dafür. Den Termin stimmte sie mit ihrer Vorgesetzten ab, damit er nicht mit einer Besprechung zusammenfiel. Anschließend kaufte sie die Zutaten und legte Servietten bereit.",
+        "Am Freitag kamen die Kollegen in die Küche. Sie wünschten Mira alles Gute, und sie bedankte sich für die *Aufmerksamkeit*. Niemand musste eine lange Rede halten. Beim Kaffee erzählten sie von ihren Plänen für das Wochenende. Leon nahm sich Obst und half später beim *Aufräumen*. Mira stellte die übrigen Kuchenstücke in eine Dose. Die kurze *Unterhaltung* hatte ihr Gelegenheit gegeben, auch mit Kollegen zu sprechen, mit denen sie sonst hauptsächlich E-Mails austauschte. Danach ging das Team wieder an die Arbeit."
+      ],
+      "fragen": [
+        {
+          "q": "Warum stimmt Mira den Termin mit ihrer Vorgesetzten ab?",
+          "o": [
+            "Damit alle Kollegen denselben Kuchen backen müssen.",
+            "Damit die Pause automatisch den ganzen Nachmittag dauert.",
+            "Damit die Pause nicht mit einer Besprechung zusammenfällt."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Welche neue Gelegenheit bietet Mira die Unterhaltung in der Küche?",
+          "o": [
+            "Sie spricht mit Kollegen, mit denen sie sonst hauptsächlich E-Mails austauscht.",
+            "Sie bespricht mit der Vorgesetzten, welche Besprechungen dauerhaft ausfallen sollen.",
+            "Sie spricht mit Gästen, die nicht zur Firma gehören und sie bisher nicht kennen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was macht Leon nach dem Essen zusätzlich?",
+          "o": [
+            "Er hält eine lange Rede vor dem Team.",
+            "Er hilft beim gemeinsamen Aufräumen.",
+            "Er bringt eine neue Kuchenform für Mira."
+          ],
+          "c": 1
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Gewohnheit",
+          "en": "habit",
+          "tr": "alışkanlık",
+          "sq": "zakon",
+          "uk": "звичка",
+          "ar": "عادة",
+          "fa": "عادت"
+        },
+        {
+          "de": "die Schüssel",
+          "en": "bowl",
+          "tr": "kâse",
+          "sq": "tas",
+          "uk": "миска",
+          "ar": "وعاء",
+          "fa": "کاسه"
+        },
+        {
+          "de": "die Aufmerksamkeit",
+          "en": "kind attention",
+          "tr": "nazik ilgi",
+          "sq": "vëmendje e përzemërt",
+          "uk": "доброзичлива увага",
+          "ar": "اهتمام لطيف",
+          "fa": "توجه محبت‌آمیز"
+        },
+        {
+          "de": "das Aufräumen",
+          "en": "tidying up",
+          "tr": "toplama, düzenleme",
+          "sq": "rregullim",
+          "uk": "прибирання",
+          "ar": "الترتيب",
+          "fa": "مرتب کردن"
+        },
+        {
+          "de": "die Unterhaltung",
+          "en": "conversation",
+          "tr": "sohbet",
+          "sq": "bisedë",
+          "uk": "розмова",
+          "ar": "محادثة",
+          "fa": "گفت‌وگو"
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Eine Einladung ohne großen Aufwand",
+      "absaetze": [
+        "Als Miras Geburtstag näher rückte, war sie unsicher, was in ihrem neuen Büro üblich war. Sie fragte eine Kollegin nach den *Gepflogenheiten* des Teams. Manche brachten Kuchen mit, andere feierten außerhalb der Arbeit oder gar nicht. Mira entschied sich für eine kurze Kaffeepause und stellte keine allgemeine Regel darüber auf, wie Geburtstage in deutschen Betrieben gefeiert werden müssten.",
+        "Den Termin am Freitagnachmittag stimmte sie mit ihrer Vorgesetzten ab. Eine Besprechung sollte nicht durch die kleine Feier unterbrochen werden. In der Einladung nannte Mira deshalb die Büroküche und drei Uhr als Beginn. Außerdem fragte sie nach *Essenswünschen*. Leon teilte ihr mit, dass er keine Eier esse. Zum geplanten Zitronenkuchen nahm sie daher frisches Obst mit, das sie getrennt in einer Schüssel bereitstellte. Die Zutaten ihres Kuchens konnte sie auf Nachfrage nennen.",
+        "Am Freitag richtete Mira Teller, Tassen und Servietten her. Als die Kollegen eintrafen, bedankte sie sich für ihre Glückwünsche. Eine *Ansprache* hatte sie nicht vorbereitet; sie erzählte stattdessen kurz, wie sie den Kuchen gebacken hatte. Daraus entstand ein Gespräch über einfache Rezepte und Wochenendpläne. Leon nahm Obst und stellte später die benutzten Tassen in die Spülmaschine.",
+        "Nach der vereinbarten Pause räumte das Team gemeinsam auf. Mira packte die übrigen Stücke in eine Dose und wischte den Tisch ab. Die Feier war in den *Arbeitsablauf* eingebunden gewesen, ohne den ganzen Nachmittag zu beanspruchen. Für ihre nächste Einladung wusste Mira nun, wen sie bei der *Abstimmung* des Termins ansprechen konnte."
+      ],
+      "fragen": [
+        {
+          "q": "Welche Schlussfolgerung zieht Mira aus den unterschiedlichen Geburtstagsgewohnheiten im Team?",
+          "o": [
+            "Sie wählt eine passende Form für sich, ohne daraus eine Regel für deutsche Betriebe zu machen.",
+            "Sie übernimmt eine verbindliche Regel, die in allen deutschen Betrieben gleich umgesetzt werden muss.",
+            "Sie verzichtet auf jede Absprache, weil unterschiedliche Gewohnheiten eine gemeinsame Pause ausschließen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie kann Mira auf konkrete Fragen zu ihrem Kuchen reagieren?",
+          "o": [
+            "Sie kann die Wünsche aller Kollegen ohne Nachfrage bestätigen.",
+            "Sie kann die verwendeten Zutaten nennen.",
+            "Sie kann die Zutaten durch den Hinweis auf das getrennte Obst ersetzen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie eröffnet Mira das Gespräch, obwohl sie keine Ansprache vorbereitet hat?",
+          "o": [
+            "Sie liest eine allgemeine Geburtstagsregel vor; daraus entsteht eine Diskussion über Pflichten.",
+            "Sie erklärt den nächsten Arbeitsauftrag; daraus entsteht eine Besprechung über Aufgaben.",
+            "Sie erzählt kurz vom Backen; daraus entsteht ein Gespräch über Rezepte."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Gepflogenheit",
+          "en": "custom, practice",
+          "tr": "alışkanlık, gelenek",
+          "sq": "zakon",
+          "uk": "звичай",
+          "ar": "عادة، عُرف",
+          "fa": "رسم، عادت"
+        },
+        {
+          "de": "der Essenswunsch",
+          "en": "food preference",
+          "tr": "yemek tercihi",
+          "sq": "dëshirë lidhur me ushqimin",
+          "uk": "побажання щодо їжі",
+          "ar": "رغبة بشأن الطعام",
+          "fa": "ترجیح غذایی"
+        },
+        {
+          "de": "die Ansprache",
+          "en": "short speech",
+          "tr": "kısa konuşma",
+          "sq": "fjalim i shkurtër",
+          "uk": "коротка промова",
+          "ar": "كلمة قصيرة",
+          "fa": "سخنرانی کوتاه"
+        },
+        {
+          "de": "der Arbeitsablauf",
+          "en": "workflow",
+          "tr": "iş akışı",
+          "sq": "rrjedha e punës",
+          "uk": "робочий процес",
+          "ar": "سير العمل",
+          "fa": "روند کار"
+        },
+        {
+          "de": "die Abstimmung",
+          "en": "coordination",
+          "tr": "koordinasyon",
+          "sq": "bashkërendim",
+          "uk": "узгодження",
+          "ar": "تنسيق",
+          "fa": "هماهنگی"
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Eine Büropause, deren Regeln vorher geklärt werden",
+      "absaetze": [
+        "Mira wollte ihren Geburtstag nicht zwischen zwei E-Mails verstreichen lassen, war aber erst seit wenigen Monaten im Team. Bevor sie eine Einladung verschickte, fragte sie eine Kollegin nach den örtlichen Gewohnheiten. Einige Beschäftigte brächten Kuchen mit, andere verzichteten auf eine Feier im Büro, erklärte diese. Mira musste daraus weder eine Verpflichtung noch eine landesweit geltende *Verhaltensregel* machen. Sie entschied sich für eine kurze Kaffeepause, weil ihr diese Form persönlich gefiel.",
+        "Mit ihrer Vorgesetzten stimmte sie Freitag um drei ab. Der Termin lag nach einer geplanten Besprechung und sollte den weiteren Nachmittag nicht blockieren. In der Einladung nannte sie Ort und Uhrzeit und fragte, ob beim Essen etwas zu berücksichtigen sei. Leon antwortete, er esse keine Eier. Mira ergänzte den Zitronenkuchen deshalb um frisches Obst in einer eigenen Schüssel. Eine pauschale Behauptung, ihr Kuchen sei für alle geeignet, vermied sie. Bei Rückfragen konnte sie die verwendeten Zutaten benennen. Die *Vorbereitung* bestand vor allem aus Einkaufen, Backen und einer kurzen Nachricht an das Team.",
+        "Als die Kollegen in der Büroküche eintrafen, gratulierten sie Mira. Sie bedankte sich, ohne eine längere Rede zu halten. Ein Gespräch über das Rezept entwickelte sich schnell zu einem Austausch über Wochenendpläne. Mira kam dabei auch mit einer Kollegin ins Gespräch, deren Namen sie bisher hauptsächlich aus E-Mail-Verteilern kannte. Leon nahm sich Obst und half später dabei, die Tassen in die Spülmaschine zu stellen. Niemand drängte die anderen, ein bestimmtes Stück Kuchen zu probieren.",
+        "Nach der Pause wurden Tisch und Arbeitsfläche gemeinsam aufgeräumt. Mira verpackte die Reste und stellte ihre Kuchenform zur Seite. Hätte sie eine größere Feier gewollt, wäre dafür eine andere *Absprache* nötig gewesen. Für diesen Nachmittag genügte die vereinbarte *Unterbrechung*. Mit einem letzten Dank für die *Glückwunschkarte* kehrte sie an ihren Schreibtisch zurück."
+      ],
+      "fragen": [
+        {
+          "q": "Woran orientiert Mira ihre Entscheidung für eine kurze Kaffeepause?",
+          "o": [
+            "An einer verbindlichen Verhaltensregel, die sich aus dem Mitbringen von Kuchen durch andere ergibt.",
+            "An ihrer persönlichen Vorliebe, ohne aus der Teamgewohnheit eine Verpflichtung abzuleiten.",
+            "An der Annahme, eine Feier im Büro sei für neue Beschäftigte notwendiger als für langjährige."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Welche Unterscheidung macht Mira bei der Eignung ihres Kuchens?",
+          "o": [
+            "Sie kann Zutaten nennen und leitet daraus ab, dass jeder das gleiche Stück probieren sollte.",
+            "Sie kann Zutaten nennen, hält Rückfragen wegen der getrennten Obstschüssel aber für überflüssig.",
+            "Sie kann Zutaten nennen, behauptet aber nicht pauschal, der Kuchen sei für alle geeignet."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was hätte Mira bei dem Wunsch nach einer größeren Feier berücksichtigen müssen?",
+          "o": [
+            "Dafür wäre eine andere Absprache als für die kurze Unterbrechung nötig gewesen.",
+            "Dafür hätte die vorhandene Absprache unverändert den gesamten Nachmittag freigegeben.",
+            "Dafür hätte sie lediglich mehr Kuchen mitbringen müssen, ohne den Termin erneut abzustimmen."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Verhaltensregel",
+          "en": "rule of conduct",
+          "tr": "davranış kuralı",
+          "sq": "rregull sjelljeje",
+          "uk": "правило поведінки",
+          "ar": "قاعدة سلوك",
+          "fa": "قاعده رفتاری"
+        },
+        {
+          "de": "die Vorbereitung",
+          "en": "preparation",
+          "tr": "hazırlık",
+          "sq": "përgatitje",
+          "uk": "підготовка",
+          "ar": "تحضير، إعداد",
+          "fa": "آمادگی"
+        },
+        {
+          "de": "die Absprache",
+          "en": "agreement, arrangement",
+          "tr": "anlaşma, uzlaşma",
+          "sq": "marrëveshje",
+          "uk": "домовленість",
+          "ar": "اتفاق، تنسيق",
+          "fa": "هماهنگی، توافق"
+        },
+        {
+          "de": "die Unterbrechung",
+          "en": "interruption",
+          "tr": "kesinti",
+          "sq": "ndërprerje",
+          "uk": "перерва",
+          "ar": "انقطاع",
+          "fa": "وقفه"
+        },
+        {
+          "de": "die Glückwunschkarte",
+          "en": "greeting card",
+          "tr": "tebrik kartı",
+          "sq": "kartolinë urimi",
+          "uk": "вітальна листівка",
+          "ar": "بطاقة تهنئة",
+          "fa": "کارت تبریک"
+        }
+      ]
+    }
+  }
+}

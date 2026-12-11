@@ -1,0 +1,433 @@
+{
+  "id": "fahrplan",
+  "kurz": "Fahrplan",
+  "untertitel": "Was sich bei der Bahn im Dezember ändert",
+  "datum": "2026-12-07",
+  "bereich": "Unterwegs",
+  "texte": {
+    "A1": {
+      "titel": "Der neue Fahrplan",
+      "absaetze": [
+        "Jedes Jahr im Dezember gibt es bei der Deutschen Bahn einen neuen *Fahrplan*. Viele Züge fahren dann früher oder später. Im Jahr 2026 ist der Tag der 13. Dezember.",
+        "Es gibt gute *Nachrichten*. Zwischen Hamburg und München fahren schnelle Züge. Sie halten nur in zwei Städten. Die geplante *Fahrt* dauert rund fünf Stunden und 20 Minuten. Zwischen Hamburg und Berlin fährt alle 30 Minuten ein Zug. Die flexiblen *Fahrkarten* bleiben gleich teuer.",
+        "Es gibt auch schlechte Nachrichten. Ein Zug zwischen Frankfurt und Berlin fährt nicht mehr so oft. Dort gibt es eine *Baustelle*.",
+        "Fährst du mit dem Zug zur Arbeit? Dann schau in die App! Vielleicht fährt dein Zug jetzt zu einer anderen Zeit."
+      ],
+      "woerter": [
+        {
+          "de": "der Fahrplan",
+          "en": "timetable",
+          "tr": "sefer tarifesi",
+          "sq": "orari (i trenave)",
+          "uk": "розклад руху",
+          "ar": "جدول المواعيد (للقطارات)",
+          "fa": "برنامه حرکت (قطارها)"
+        },
+        {
+          "de": "die Nachricht",
+          "en": "news",
+          "tr": "haber",
+          "sq": "lajmi",
+          "uk": "новина",
+          "ar": "الخبر",
+          "fa": "خبر"
+        },
+        {
+          "de": "die Fahrt",
+          "en": "journey, trip",
+          "tr": "yolculuk",
+          "sq": "udhëtimi",
+          "uk": "поїздка",
+          "ar": "الرحلة",
+          "fa": "سفر، مسیر"
+        },
+        {
+          "de": "die Fahrkarte",
+          "en": "ticket",
+          "tr": "bilet",
+          "sq": "bileta",
+          "uk": "квиток",
+          "ar": "التذكرة",
+          "fa": "بلیت"
+        },
+        {
+          "de": "die Baustelle",
+          "en": "construction site, roadworks",
+          "tr": "şantiye, yol çalışması",
+          "sq": "kantieri, punimet",
+          "uk": "будівельний майданчик, ремонтні роботи",
+          "ar": "موقع البناء، أعمال الإصلاح",
+          "fa": "محل ساخت‌وساز، کارگاه عمرانی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann gibt es bei der Bahn einen neuen Fahrplan?",
+          "o": [
+            "Jedes Jahr im Dezember",
+            "Jeden Monat",
+            "Nur im Sommer"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie lange dauert die Fahrt von Hamburg nach München?",
+          "o": [
+            "30 Minuten",
+            "Fünf Stunden und 20 Minuten",
+            "13 Stunden"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum fährt ein Zug zwischen Frankfurt und Berlin nicht mehr so oft?",
+          "o": [
+            "Die Fahrkarten sind zu teuer.",
+            "Es gibt keine App.",
+            "Dort gibt es eine Baustelle."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Mehr schnelle Züge",
+      "absaetze": [
+        "Jedes Jahr im Dezember bekommt die Deutsche Bahn einen neuen Fahrplan. 2026 war der Wechsel für den 13. Dezember geplant. Dabei sollten sich viele *Abfahrtszeiten* ändern. Pendler sollten deshalb vorher in die App schauen.",
+        "Im Fernverkehr gab es einige Verbesserungen. Zwischen Hamburg und München standen nun drei besonders schnelle Züge pro Tag und *Richtung* im Plan. Sie hielten nur in Hannover und Nürnberg und sollten ungefähr fünf Stunden und 20 Minuten brauchen. Zwischen Hamburg und Berlin sollte wieder alle 30 Minuten ein Zug fahren. Außerdem konnte man von Frankfurt wieder jeden Tag ohne *Umsteigen* an die Ostsee fahren. Die Preise für flexible Tickets und für die BahnCard blieben gleich.",
+        "Aber es gab auch Nachteile. Zwischen Frankfurt und Berlin fuhr ein ICE nur noch alle zwei Stunden, weil an der *Strecke* gebaut wurde. Und eine Linie von Münster nach Frankfurt gab es gar nicht mehr, weil zu wenige *Fahrgäste* mitfuhren."
+      ],
+      "woerter": [
+        {
+          "de": "die Abfahrtszeit",
+          "en": "departure time",
+          "tr": "kalkış saati",
+          "sq": "ora e nisjes",
+          "uk": "час відправлення",
+          "ar": "موعد المغادرة",
+          "fa": "زمان حرکت"
+        },
+        {
+          "de": "die Richtung",
+          "en": "direction",
+          "tr": "yön",
+          "sq": "drejtimi",
+          "uk": "напрямок",
+          "ar": "الاتجاه",
+          "fa": "جهت، مسیر"
+        },
+        {
+          "de": "das Umsteigen",
+          "en": "changing (trains)",
+          "tr": "aktarma",
+          "sq": "ndërrimi i trenit",
+          "uk": "пересадка",
+          "ar": "تغيير القطار",
+          "fa": "تعویض قطار"
+        },
+        {
+          "de": "die Strecke",
+          "en": "route, line",
+          "tr": "hat, güzergâh",
+          "sq": "linja, rruga",
+          "uk": "маршрут, ділянка колії",
+          "ar": "الخط، المسار",
+          "fa": "مسیر، خط"
+        },
+        {
+          "de": "der Fahrgast",
+          "en": "passenger",
+          "tr": "yolcu",
+          "sq": "udhëtari",
+          "uk": "пасажир",
+          "ar": "الراكب",
+          "fa": "مسافر"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo hielten die schnellen Züge zwischen Hamburg und München?",
+          "o": [
+            "In Berlin und Frankfurt",
+            "In Münster und Kassel",
+            "Nur in Hannover und Nürnberg"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was passierte mit den Preisen für die BahnCard?",
+          "o": [
+            "Sie blieben gleich.",
+            "Sie wurden teurer.",
+            "Sie wurden billiger."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum gab es die Linie von Münster nach Frankfurt nicht mehr?",
+          "o": [
+            "Weil dort gebaut wurde",
+            "Weil zu wenige Fahrgäste mitfuhren",
+            "Weil die Züge zu schnell waren"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Gewinner und Verlierer im neuen Fahrplan",
+      "absaetze": [
+        "Mitte Dezember ist bei der Deutschen Bahn traditionell *Fahrplanwechsel*, und 2026 war er für den 13. Dezember vorgesehen. Wie jedes Jahr änderten sich viele Abfahrtszeiten, sodass sich für Pendler ein Blick in die App lohnte.",
+        "Im Fernverkehr brachte der neue Fahrplan einige Verbesserungen. Zwischen Hamburg und München waren nun täglich drei ICE-Sprinter pro Richtung vorgesehen, die nur in Hannover und Nürnberg halten und die Strecke in rund fünf Stunden und 20 Minuten schaffen sollten. Zwischen Berlin und Stuttgart stieg die Zahl der Sprinter von einem auf drei, und zwischen Hamburg und Berlin kehrte der *Halbstundentakt* zurück. Urlauber konnten sich über eine tägliche Direktverbindung von Frankfurt und Fulda nach Warnemünde freuen. Außerdem blieben der Flexpreis und die Preise für die BahnCard stabil.",
+        "Es gab aber auch Verlierer. Ein ICE zwischen Frankfurt und Berlin *verkehrte* wegen Bauarbeiten nur noch alle zwei Stunden. Die IC-Linie von Münster über Siegen nach Frankfurt wurde ganz *eingestellt*, unter anderem wegen der geringen Nachfrage.",
+        "In Hessen war die rechte Rheinstrecke nach einer Sanierung zwar wieder offen, doch die Züge kamen nur schrittweise zurück. Am Anfang fuhren noch *Ersatzbusse*, und ein Regionalexpress sollte erst eine Woche später starten, weil die neuen Fahrzeuge zu spät geliefert wurden."
+      ],
+      "woerter": [
+        {
+          "de": "der Fahrplanwechsel",
+          "en": "timetable change",
+          "tr": "tarife değişikliği",
+          "sq": "ndryshimi i orarit",
+          "uk": "зміна розкладу руху",
+          "ar": "تغيير جدول المواعيد",
+          "fa": "تغییر برنامه حرکت"
+        },
+        {
+          "de": "der Halbstundentakt",
+          "en": "half-hourly service",
+          "tr": "yarım saatte bir sefer",
+          "sq": "shërbimi çdo gjysmë ore",
+          "uk": "рух кожні пів години",
+          "ar": "رحلة كل نصف ساعة",
+          "fa": "حرکت هر نیم ساعت یک‌بار"
+        },
+        {
+          "de": "verkehren",
+          "en": "to run, to operate (trains, buses)",
+          "tr": "sefer yapmak, işlemek",
+          "sq": "qarkulloj",
+          "uk": "курсувати",
+          "ar": "يسير (بانتظام)، يعمل",
+          "fa": "تردد کردن، حرکت کردن (قطار)"
+        },
+        {
+          "de": "einstellen (eingestellt)",
+          "en": "to discontinue, to stop",
+          "tr": "durdurmak, kaldırmak",
+          "sq": "ndërpres, mbyll",
+          "uk": "припиняти, скасовувати",
+          "ar": "يوقِف، يلغي",
+          "fa": "متوقف کردن، برچیدن"
+        },
+        {
+          "de": "der Ersatzbus",
+          "en": "replacement bus",
+          "tr": "ikame otobüs (tren yerine)",
+          "sq": "autobusi zëvendësues",
+          "uk": "автобус на заміну потяга",
+          "ar": "الحافلة البديلة",
+          "fa": "اتوبوس جایگزین"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie viele ICE-Sprinter waren zwischen Hamburg und München pro Tag und Richtung vorgesehen?",
+          "o": [
+            "Einer",
+            "Drei",
+            "Fünf"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was geschah mit der IC-Linie von Münster über Siegen nach Frankfurt?",
+          "o": [
+            "Sie wurde schneller.",
+            "Sie fuhr nur noch alle zwei Stunden.",
+            "Sie wurde ganz eingestellt."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum sollte ein Regionalexpress in Hessen erst eine Woche später starten?",
+          "o": [
+            "Weil die neuen Fahrzeuge zu spät geliefert wurden",
+            "Weil die Nachfrage zu gering war",
+            "Weil die Preise noch nicht feststanden"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Mehr Sprinter, aber nicht überall mehr Züge",
+      "absaetze": [
+        "Der für den 13. Dezember 2026 angekündigte Fahrplanwechsel der Deutschen Bahn sah wie üblich zahlreiche geänderte Abfahrtszeiten vor. Für Pendler empfahl es sich deshalb, die gewohnte Verbindung vorab in der App zu überprüfen.",
+        "Verbessert wurde vor allem das Angebot zwischen den großen Städten. Zwischen Hamburg und München wurden täglich drei ICE-Sprinter je Richtung eingeplant, die lediglich in Hannover und Nürnberg halten. Die *Fahrzeit* sollte dadurch auf rund fünf Stunden und 20 Minuten sinken, etwa 20 Minuten weniger als zuvor. Zwischen Berlin und Stuttgart wurde das Angebot von einem auf drei Sprinter pro Richtung *ausgeweitet*, zwischen Hamburg und Berlin der Halbstundentakt wiederhergestellt. Hinzu kam eine tägliche Direktverbindung von Frankfurt und Fulda nach Warnemünde. Unverändert blieben der Flexpreis im Fernverkehr sowie die Preise der BahnCard 25, 50 und 100.",
+        "Den Verbesserungen standen jedoch *Einschnitte* gegenüber. Der ICE zwischen Frankfurt und Berlin über Kassel und Braunschweig wurde wegen Bauarbeiten auf einen Zweistundentakt reduziert. Die IC-Linie von Münster und Dortmund über Siegen nach Frankfurt wurde vollständig gestrichen; begründet wurde dies unter anderem mit der geringen Nachfrage.",
+        "Gemischt fiel die Bilanz auch in Hessen aus. Zwar war die rechte Rheinstrecke nach ihrer Generalsanierung wieder *befahrbar*, der Betrieb wurde jedoch nur schrittweise aufgenommen, sodass zunächst weiterhin Ersatzbusse unterwegs waren. Der Rheingau-Loreley-Express sollte sogar erst am 20. Dezember starten, da die neuen Fahrzeuge verspätet geliefert wurden. Zufrieden waren daher nicht alle. Der Nordhessische Verkehrsverbund wies darauf hin, dass Verspätungen und Ausfälle für viele Fahrgäste eine große *Belastung* seien."
+      ],
+      "woerter": [
+        {
+          "de": "die Fahrzeit",
+          "en": "journey time",
+          "tr": "yolculuk süresi",
+          "sq": "koha e udhëtimit",
+          "uk": "час у дорозі",
+          "ar": "مدة الرحلة",
+          "fa": "مدت سفر"
+        },
+        {
+          "de": "ausweiten (ausgeweitet)",
+          "en": "to expand",
+          "tr": "genişletmek",
+          "sq": "zgjeroj",
+          "uk": "розширювати",
+          "ar": "يوسِّع",
+          "fa": "گسترش دادن"
+        },
+        {
+          "de": "der Einschnitt",
+          "en": "cut, cutback",
+          "tr": "kesinti",
+          "sq": "shkurtimi",
+          "uk": "скорочення",
+          "ar": "التقليص، الاقتطاع",
+          "fa": "کاهش، محدودسازی"
+        },
+        {
+          "de": "befahrbar",
+          "en": "passable, open to traffic",
+          "tr": "geçişe açık, kullanılabilir",
+          "sq": "i kalueshëm, i hapur për qarkullim",
+          "uk": "придатний для руху",
+          "ar": "صالح للسير",
+          "fa": "قابل تردد"
+        },
+        {
+          "de": "die Belastung",
+          "en": "burden, strain",
+          "tr": "yük, sıkıntı",
+          "sq": "barra, ngarkesa",
+          "uk": "тягар, навантаження",
+          "ar": "العبء",
+          "fa": "فشار، بار"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Um wie viel sollte die Fahrzeit zwischen Hamburg und München sinken?",
+          "o": [
+            "Um etwa fünf Minuten",
+            "Um etwa zwei Stunden",
+            "Um etwa 20 Minuten"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Womit wurde die Streichung der IC-Linie über Siegen unter anderem begründet?",
+          "o": [
+            "Mit der geringen Nachfrage",
+            "Mit fehlenden Fahrzeugen",
+            "Mit höheren Preisen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie wurde der Betrieb auf der rechten Rheinstrecke aufgenommen?",
+          "o": [
+            "Sofort mit allen Zügen",
+            "Nur schrittweise, zunächst noch mit Ersatzbussen",
+            "Gar nicht, die Strecke blieb gesperrt"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein Fahrplan mit zwei Gesichtern",
+      "absaetze": [
+        "Alljährlich Mitte Dezember ordnet die Deutsche Bahn ihr Angebot neu, und alljährlich lässt sich am Fahrplanwechsel ablesen, wo der Konzern seine Schwerpunkte setzt. Der für den 13. Dezember 2026 angekündigte Wechsel *begünstigte* schnelle Verbindungen zwischen den großen Städten; auf anderen Strecken wurde das Angebot dagegen gekürzt. Zahlreiche Abfahrtszeiten verschoben sich, weshalb es sich für Pendler empfahl, die gewohnte Verbindung vorab in der App nachzuschlagen.",
+        "Auf der Habenseite standen vor allem die Sprinter. Zwischen Hamburg und München sollten täglich drei dieser Züge je Richtung verkehren, die nur in Hannover und Nürnberg halten und die Strecke in rund fünf Stunden und 20 Minuten bewältigen – etwa 20 Minuten schneller als zuvor. Zwischen Berlin und Stuttgart verdreifachte sich die Zahl der Sprinter, zwischen Hamburg und Berlin wurde der Halbstundentakt wieder eingeführt, und wer an die Ostsee wollte, gelangte von Frankfurt und Fulda aus wieder täglich ohne Umsteigen nach Warnemünde. *Unverändert* blieben die Preise: Weder der Flexpreis im Fernverkehr noch die BahnCard 25, 50 und 100 sollten teurer werden.",
+        "Die *Kehrseite* war weniger erfreulich. Zwischen Frankfurt und Berlin wurde das Angebot *ausgedünnt*: Der ICE über Kassel und Braunschweig fuhr baustellenbedingt nur noch alle zwei Stunden. Härter traf es die IC-Linie von Münster und Dortmund über Siegen nach Frankfurt, die ganz gestrichen wurde; die Bahn führte dafür unter anderem die geringe Nachfrage an.",
+        "In Hessen kehrten die Züge nach der Generalsanierung auf die rechte Rheinstrecke zurück, allerdings nur schrittweise, sodass zunächst weiterhin Ersatzbusse unterwegs waren. Der Rheingau-Loreley-Express sollte sogar erst am 20. Dezember starten, weil die neuen Fahrzeuge verspätet geliefert wurden. Zufrieden waren daher nicht alle. Der Geschäftsführer des Nordhessischen Verkehrsverbunds *verwies* auf die Lage der Fahrgäste: Die Einschränkungen durch Verspätungen und Ausfälle seien für viele von ihnen „eine große Belastung“."
+      ],
+      "woerter": [
+        {
+          "de": "begünstigen",
+          "en": "to favour, to benefit",
+          "tr": "kayırmak, lehine olmak",
+          "sq": "favorizoj",
+          "uk": "сприяти, надавати перевагу",
+          "ar": "يحابي، يصبّ في مصلحة",
+          "fa": "به نفع کسی/چیزی بودن، ترجیح دادن"
+        },
+        {
+          "de": "unverändert",
+          "en": "unchanged",
+          "tr": "değişmeden",
+          "sq": "i pandryshuar",
+          "uk": "незмінний",
+          "ar": "دون تغيير",
+          "fa": "بدون تغییر"
+        },
+        {
+          "de": "die Kehrseite",
+          "en": "downside, flip side",
+          "tr": "işin öbür yüzü, olumsuz yanı",
+          "sq": "ana tjetër (e medaljes)",
+          "uk": "зворотний бік",
+          "ar": "الوجه الآخر، الجانب السلبي",
+          "fa": "روی دیگر سکه، جنبهٔ منفی"
+        },
+        {
+          "de": "ausdünnen (ausgedünnt)",
+          "en": "to thin out, to cut back",
+          "tr": "seyreltmek, azaltmak",
+          "sq": "rralloj",
+          "uk": "проріджувати, скорочувати",
+          "ar": "يقلِّل، يخفِّف الكثافة",
+          "fa": "کم‌تراکم کردن، کاستن"
+        },
+        {
+          "de": "verweisen auf",
+          "en": "to point to, to refer to",
+          "tr": "işaret etmek, belirtmek",
+          "sq": "i referohem, vë në dukje",
+          "uk": "вказувати на",
+          "ar": "يشير إلى",
+          "fa": "اشاره کردن به"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was begünstigte der Fahrplanwechsel vom Dezember 2026 laut Text?",
+          "o": [
+            "Die schnellen Verbindungen zwischen den Metropolen",
+            "Den Regionalverkehr in Hessen",
+            "Die IC-Linie über Siegen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was geschah mit der IC-Linie über Siegen?",
+          "o": [
+            "Sie fuhr nur noch alle zwei Stunden.",
+            "Sie wurde ganz gestrichen.",
+            "Sie wurde bis Warnemünde verlängert."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum war der Rheingau-Loreley-Express erst für den 20. Dezember vorgesehen?",
+          "o": [
+            "Wegen höherer Fahrpreise",
+            "Wegen geringer Nachfrage",
+            "Wegen verspäteter Fahrzeuglieferungen"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

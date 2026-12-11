@@ -1,0 +1,431 @@
+{
+  "id": "krankenkasse",
+  "kurz": "Krankenkasse",
+  "untertitel": "Olena wählt eine Krankenkasse und wartet auf ihre Karte",
+  "bereich": "Ämter und Papiere",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Olena braucht eine Krankenkasse",
+      "absaetze": [
+        "Olena wohnt in Leipzig. Sie hat eine neue Arbeit in einem Hotel. Ihr Chef fragt: „Bei welcher *Krankenkasse* sind Sie?“ Olena hat noch keine Krankenkasse. Sie muss eine Kasse *wählen*.",
+        "Am Abend sucht sie im Internet. Es gibt viele Krankenkassen. Olena nimmt eine Kasse und füllt ein *Formular* aus. Sie schickt auch ein Foto. Am nächsten Tag sagt sie ihrem Chef den Namen der Kasse.",
+        "Später kommt ein Brief. Im Brief ist ihre *Gesundheitskarte*. Auf der Karte sind ihr Name und ihr Foto. Olena steckt die Karte in ihre Tasche. Im Winter ist sie krank. Sie geht zu einer Ärztin und zeigt dort ihre Karte. Für diese Kassenleistung muss sie nichts extra *bezahlen*."
+      ],
+      "woerter": [
+        {
+          "de": "die Krankenkasse",
+          "en": "health insurance fund",
+          "tr": "sağlık sigortası kurumu",
+          "sq": "fondi i sigurimit shëndetësor",
+          "uk": "каса медичного страхування",
+          "ar": "صندوق التأمين الصحي",
+          "fa": "صندوق بیمه درمانی"
+        },
+        {
+          "de": "wählen",
+          "en": "to choose",
+          "tr": "seçmek",
+          "sq": "zgjedh",
+          "uk": "вибирати",
+          "ar": "يختار",
+          "fa": "انتخاب کردن"
+        },
+        {
+          "de": "das Formular",
+          "en": "form",
+          "tr": "form",
+          "sq": "formulari",
+          "uk": "бланк, формуляр",
+          "ar": "الاستمارة",
+          "fa": "فرم"
+        },
+        {
+          "de": "die Gesundheitskarte",
+          "en": "health insurance card",
+          "tr": "sağlık kartı",
+          "sq": "karta shëndetësore",
+          "uk": "картка медичного страхування",
+          "ar": "بطاقة التأمين الصحي",
+          "fa": "کارت بیمه درمانی"
+        },
+        {
+          "de": "bezahlen",
+          "en": "to pay",
+          "tr": "ödemek",
+          "sq": "paguaj",
+          "uk": "платити",
+          "ar": "يدفع",
+          "fa": "پرداخت کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo arbeitet Olena?",
+          "o": [
+            "In einer Schule",
+            "In einem Hotel",
+            "In einer Praxis"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was schickt Olena der Krankenkasse?",
+          "o": [
+            "Ein Foto",
+            "Ihren Pass",
+            "Geld"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was zeigt Olena bei der Ärztin?",
+          "o": [
+            "Einen Brief vom Chef",
+            "Ihr Formular",
+            "Ihre Gesundheitskarte"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Die Karte kommt mit der Post",
+      "absaetze": [
+        "Olena hat in Leipzig eine neue Stelle in einem Hotel gefunden. Am ersten Tag fragte ihr Chef nach ihrer Krankenkasse. Der Chef erklärte ihr, dass *Angestellte* in Deutschland eine Krankenversicherung brauchen. Die Kasse darf sie selbst aussuchen.",
+        "Am Abend verglich Olena zwei Kassen im Internet. Dann stellte sie online einen Antrag auf *Mitgliedschaft*. Die Kasse wollte auch ein Foto von ihr haben, weil das Foto auf die Gesundheitskarte kommt. Olena lud ein Bild hoch. Am nächsten Morgen nannte sie ihrem Chef den Namen der Kasse.",
+        "Die Karte kam nicht sofort. Olena hatte aber schon einen Termin bei einer Ärztin. Deshalb rief sie bei der Kasse an. Die Kasse schickte ihr eine *Bescheinigung* für die *Praxis*. Später lag die Karte im Briefkasten. Jetzt nimmt Olena sie immer mit, wenn sie zum Arzt geht. Das Geld für die Kasse überweist sie nicht selbst. Es *geht* direkt von ihrem Lohn ab."
+      ],
+      "woerter": [
+        {
+          "de": "der/die Angestellte",
+          "en": "employee",
+          "tr": "çalışan",
+          "sq": "i punësuari / e punësuara",
+          "uk": "найманий працівник / наймана працівниця",
+          "ar": "الموظف / الموظفة",
+          "fa": "کارمند"
+        },
+        {
+          "de": "die Mitgliedschaft",
+          "en": "membership",
+          "tr": "üyelik",
+          "sq": "anëtarësia",
+          "uk": "членство",
+          "ar": "العضوية",
+          "fa": "عضویت"
+        },
+        {
+          "de": "die Bescheinigung",
+          "en": "certificate, written confirmation",
+          "tr": "belge, yazılı onay",
+          "sq": "vërtetimi",
+          "uk": "довідка",
+          "ar": "الشهادة، الإفادة",
+          "fa": "گواهی"
+        },
+        {
+          "de": "die Praxis",
+          "en": "doctor's practice",
+          "tr": "muayenehane",
+          "sq": "ordinanca e mjekut",
+          "uk": "лікарський кабінет",
+          "ar": "عيادة الطبيب",
+          "fa": "مطب"
+        },
+        {
+          "de": "abgehen (geht … ab)",
+          "en": "to be deducted",
+          "tr": "kesilmek",
+          "sq": "zbritet",
+          "uk": "відраховуватися",
+          "ar": "يُخصم",
+          "fa": "کسر شدن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was erklärte der Chef?",
+          "o": [
+            "Angestellte brauchen eine Krankenversicherung.",
+            "Das Hotel wählt die Kasse für Olena.",
+            "Olena braucht keine Kasse."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum wollte die Kasse ein Foto haben?",
+          "o": [
+            "Für die Internetseite der Kasse",
+            "Für den Chef im Hotel",
+            "Für die Gesundheitskarte"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was tat Olena, weil die Karte noch nicht da war?",
+          "o": [
+            "Sie sagte den Arzttermin ab.",
+            "Sie rief bei der Kasse an.",
+            "Sie wählte eine andere Kasse."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Versichert vom ersten Arbeitstag an",
+      "absaetze": [
+        "Als Olena in Leipzig ihre Stelle an der Rezeption eines Hotels antrat, bat ihr Chef sie um den Namen ihrer Krankenkasse. Sie hatte sich darum noch nicht gekümmert. Er erklärte ihr, dass die meisten Angestellten in Deutschland *gesetzlich* versichert sind und dass sie sich die Kasse selbst aussuchen können.",
+        "Am Abend verglich Olena mehrere Kassen. Sie stellte fest, dass die wichtigsten *Leistungen* überall gleich sind, weil das Gesetz sie vorschreibt. Unterschiede gibt es vor allem beim Zusatzbeitrag und bei einigen Extras. Olena entschied sich für eine Kasse, die ein Büro in ihrer Nähe hatte, und füllte den Antrag online aus. Ihrem Chef teilte sie am nächsten Tag mit, wo sie nun Mitglied war. Die Meldung bei der Kasse *übernahm* danach das Hotel.",
+        "Kurz darauf bat die Kasse um ein Foto für die elektronische Gesundheitskarte. Bis die Karte ankam, vergingen einige Wochen. Weil Olena in dieser Zeit zu einer Ärztin musste, ließ sie sich eine Ersatzbescheinigung schicken, die sie in der Praxis vorlegte. Als die Karte endlich da war, wurde sie beim nächsten Besuch am *Empfang* eingelesen. Auf ihrer ersten Lohnabrechnung sah Olena, dass der *Beitrag* direkt vom Lohn abgezogen wurde. Einen Teil davon zahlte ihr Arbeitgeber."
+      ],
+      "woerter": [
+        {
+          "de": "gesetzlich",
+          "en": "statutory, by law",
+          "tr": "yasal",
+          "sq": "ligjor",
+          "uk": "за законом, державний",
+          "ar": "قانوني، بموجب القانون",
+          "fa": "قانونی، همگانی"
+        },
+        {
+          "de": "die Leistung",
+          "en": "benefit, covered service",
+          "tr": "sigorta kapsamındaki hizmet",
+          "sq": "shërbimi i mbuluar nga sigurimi",
+          "uk": "страхова послуга",
+          "ar": "الخدمة التي يغطيها التأمين",
+          "fa": "خدمت تحت پوشش بیمه"
+        },
+        {
+          "de": "übernehmen",
+          "en": "to take care of, to take over",
+          "tr": "üstlenmek",
+          "sq": "marr përsipër",
+          "uk": "брати на себе",
+          "ar": "يتولّى",
+          "fa": "بر عهده گرفتن"
+        },
+        {
+          "de": "der Empfang",
+          "en": "reception desk",
+          "tr": "resepsiyon, kayıt bankosu",
+          "sq": "recepsioni",
+          "uk": "реєстратура",
+          "ar": "مكتب الاستقبال",
+          "fa": "پذیرش"
+        },
+        {
+          "de": "der Beitrag",
+          "en": "contribution",
+          "tr": "prim",
+          "sq": "kontributi",
+          "uk": "внесок",
+          "ar": "الاشتراك",
+          "fa": "حق بیمه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum sind die wichtigsten Leistungen überall gleich?",
+          "o": [
+            "Weil alle Kassen zusammenarbeiten",
+            "Weil das Gesetz sie vorschreibt",
+            "Weil der Arbeitgeber sie bestimmt"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wofür entschied sich Olena?",
+          "o": [
+            "Für die Kasse ihres Chefs",
+            "Für die Kasse mit den meisten Extras",
+            "Für eine Kasse mit einem Büro in ihrer Nähe"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was legte Olena in der Praxis vor, bevor die Karte da war?",
+          "o": [
+            "Eine Ersatzbescheinigung",
+            "Ihre Lohnabrechnung",
+            "Den Antrag"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Freie Wahl, festgelegte Leistungen",
+      "absaetze": [
+        "Schon vor ihrem ersten Arbeitstag im Leipziger Hotel wurde Olena von der Personalabteilung gebeten, ihre Krankenkasse anzugeben. Sie klärte zunächst ihren bisherigen Versicherungsschutz, denn sie war noch bei keiner deutschen Kasse Mitglied. Als Arbeitnehmerin war sie jedoch *versicherungspflichtig*, und die Wahl der Kasse lag bei ihr.",
+        "Beim Vergleich mehrerer Kassen fiel ihr auf, dass der größte Teil der Leistungen gesetzlich festgelegt ist und sich daher kaum unterscheidet. Abweichungen zeigten sich beim Zusatzbeitrag, den jede Kasse selbst bestimmt, sowie bei freiwilligen Angeboten, etwa *Zuschüssen* zu Gesundheitskursen. Für Olena gab schließlich die Erreichbarkeit den Ausschlag: Eine Kasse unterhielt eine Geschäftsstelle in ihrem Stadtteil und bot Beratung in mehreren Sprachen an. Der Mitgliedsantrag wurde online gestellt; die Anmeldung zur Sozialversicherung erfolgte anschließend durch den Arbeitgeber.",
+        "Wenige Tage später wurde Olena aufgefordert, ein *Lichtbild* hochzuladen, das für die elektronische Gesundheitskarte benötigt wird. Da die Herstellung der Karte einige Wochen dauern kann, erkundigte sie sich, wie sie in der Zwischenzeit ihren Versicherungsschutz nachweisen könne. Die Kasse stellte ihr eine befristete Ersatzbescheinigung aus, die in der Arztpraxis anstelle der Karte akzeptiert wurde.",
+        "Nach Erhalt der Karte ließ Olena sie beim nächsten Termin einlesen; das geschieht in der Regel einmal pro *Quartal*. Auf der ersten Gehaltsabrechnung fand sie den Krankenversicherungsbeitrag als eigenen Posten. Er wird vom Arbeitgeber *einbehalten* und zusammen mit dessen Anteil an die Kasse überwiesen. Die Abrechnung heftete Olena neben dem Begrüßungsschreiben der Kasse ab."
+      ],
+      "woerter": [
+        {
+          "de": "versicherungspflichtig",
+          "en": "subject to compulsory insurance",
+          "tr": "sigorta yükümlüsü",
+          "sq": "i detyruar të sigurohet",
+          "uk": "зобов’язаний бути застрахованим",
+          "ar": "خاضع للتأمين الإلزامي",
+          "fa": "مشمول بیمه اجباری"
+        },
+        {
+          "de": "der Zuschuss",
+          "en": "subsidy, allowance",
+          "tr": "katkı payı, destek",
+          "sq": "subvencioni, ndihma financiare",
+          "uk": "дотація, доплата",
+          "ar": "الإعانة المالية",
+          "fa": "کمک‌هزینه"
+        },
+        {
+          "de": "das Lichtbild",
+          "en": "(passport) photograph",
+          "tr": "vesikalık fotoğraf",
+          "sq": "fotografia (për dokumente)",
+          "uk": "фотографія (на документи)",
+          "ar": "الصورة الشخصية",
+          "fa": "عکس پرسنلی"
+        },
+        {
+          "de": "das Quartal",
+          "en": "quarter (three months)",
+          "tr": "çeyrek yıl, üç aylık dönem",
+          "sq": "tremujori",
+          "uk": "квартал",
+          "ar": "ربع السنة",
+          "fa": "فصل (سه‌ماهه)"
+        },
+        {
+          "de": "einbehalten",
+          "en": "to withhold",
+          "tr": "kesmek, alıkoymak",
+          "sq": "mbaj (nga paga)",
+          "uk": "утримувати (із зарплати)",
+          "ar": "يقتطع",
+          "fa": "کسر و نگه داشتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was unterscheidet die Kassen laut Text?",
+          "o": [
+            "Der größte Teil der Leistungen",
+            "Die Pflicht zur Versicherung",
+            "Der Zusatzbeitrag und freiwillige Angebote"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was gab für Olena den Ausschlag?",
+          "o": [
+            "Die Erreichbarkeit der Kasse",
+            "Der niedrigste Beitrag",
+            "Der Rat der Personalabteilung"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wer überweist Olenas Beitrag an die Kasse?",
+          "o": [
+            "Olena selbst",
+            "Der Arbeitgeber",
+            "Die Arztpraxis"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Was die Karte kann und was nicht",
+      "absaetze": [
+        "Hätte man Olena vor ihrem Umzug nach Leipzig gefragt, wie man in Deutschland zu einer Krankenversicherung komme, hätte sie vermutlich auf den Arbeitgeber verwiesen. Tatsächlich lag die Entscheidung bei ihr selbst: Die Personalabteilung des Hotels teilte ihr mit, sie sei als Arbeitnehmerin pflichtversichert, könne die Kasse jedoch frei wählen; man benötige lediglich rechtzeitig deren Namen, um sie anmelden zu können.",
+        "Olena nahm sich einen Abend Zeit, um die Angebote *gegenüberzustellen*. Dabei stellte sich heraus, dass der Leistungskatalog weitgehend gesetzlich vorgegeben ist und die Kassen sich im Wesentlichen durch den Zusatzbeitrag, einzelne freiwillige Leistungen und ihren Service voneinander abheben. Eine Kollegin riet ihr, nicht allein auf den Beitrag zu achten; ihr selbst sei eine gut erreichbare Geschäftsstelle wichtiger gewesen. Olena *schloss* sich dieser Überlegung an und beantragte die Mitgliedschaft bei einer Kasse mit Beratungsstelle in ihrem Viertel.",
+        "Mit der Aufforderung, ein Lichtbild einzureichen, erhielt sie den Hinweis, die Gesundheitskarte werde ihr per Post zugestellt, was einige Wochen in Anspruch nehmen könne. Da bereits ein Arzttermin anstand, bat sie um eine Ersatzbescheinigung, die ihr *umgehend* ausgestellt wurde. In der Praxis wollte sie wissen, ob sie die Behandlung nun selbst bezahlen müsse. Die Mitarbeiterin verneinte: Die Behandlung sei eine Kassenleistung und werde direkt mit der Kasse abgerechnet. Für bestimmte Medikamente oder Leistungen falle eine *Zuzahlung* an, sofern keine Befreiung greife.",
+        "Als die Karte schließlich eintraf, legte Olena sie zu ihrem Ausweis. Auf der ersten Gehaltsabrechnung entdeckte sie neben dem Krankenversicherungsbeitrag weitere *Abzüge* für die übrigen Zweige der Sozialversicherung und ließ sich die einzelnen Posten von der Kollegin erklären. Die Ersatzbescheinigung, die nun nicht mehr gebraucht wurde, wanderte in den Papierkorb; das Begrüßungsschreiben der Kasse mit ihrer Versichertennummer hob Olena dagegen auf."
+      ],
+      "woerter": [
+        {
+          "de": "gegenüberstellen",
+          "en": "to compare side by side",
+          "tr": "karşılaştırmak",
+          "sq": "krahasoj përballë njëri-tjetrit",
+          "uk": "зіставляти",
+          "ar": "يقارن بين",
+          "fa": "در کنار هم مقایسه کردن"
+        },
+        {
+          "de": "sich anschließen (schloss sich … an)",
+          "en": "to agree with, to go along with",
+          "tr": "katılmak (bir görüşe)",
+          "sq": "bashkohem me (një mendim)",
+          "uk": "приєднуватися (до думки)",
+          "ar": "يوافق على، ينضمّ إلى (رأي)",
+          "fa": "همراه شدن با (نظری)"
+        },
+        {
+          "de": "umgehend",
+          "en": "immediately, without delay",
+          "tr": "derhal",
+          "sq": "menjëherë",
+          "uk": "негайно",
+          "ar": "فورًا",
+          "fa": "بی‌درنگ"
+        },
+        {
+          "de": "die Zuzahlung",
+          "en": "co-payment",
+          "tr": "katılım payı",
+          "sq": "pagesa shtesë nga pacienti",
+          "uk": "доплата пацієнта",
+          "ar": "المساهمة المالية من المريض",
+          "fa": "فرانشیز، سهم پرداختی بیمار"
+        },
+        {
+          "de": "der Abzug",
+          "en": "deduction",
+          "tr": "kesinti",
+          "sq": "zbritja",
+          "uk": "відрахування",
+          "ar": "الخصم",
+          "fa": "کسری"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wozu benötigte die Personalabteilung den Namen der Kasse?",
+          "o": [
+            "Um den Beitrag zu senken",
+            "Um Olena anmelden zu können",
+            "Um ein Lichtbild einzureichen"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was war der Kollegin bei ihrer eigenen Wahl wichtiger gewesen?",
+          "o": [
+            "Eine gut erreichbare Geschäftsstelle",
+            "Ein möglichst niedriger Beitrag",
+            "Eine schnelle Zustellung der Karte"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was bewahrte Olena am Ende auf?",
+          "o": [
+            "Die Ersatzbescheinigung",
+            "Die Aufforderung zum Lichtbild",
+            "Das Begrüßungsschreiben der Kasse"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,432 @@
+{
+  "id": "fahrkarte",
+  "kurz": "Fahrkarte",
+  "untertitel": "Lea fährt mit Bahn und Bus zu einem Freund",
+  "bereich": "Unterwegs",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Leas erste Fahrt",
+      "absaetze": [
+        "Lea besucht einen Freund in Berlin. Sie fährt zuerst mit der Bahn und dann mit dem Bus. Am *Bahnhof* sucht sie einen Automaten. Dort kauft sie eine *Fahrkarte* aus Papier. Sie liest den Text auf der Karte. Diese Karte braucht noch einen Stempel.",
+        "Lea fragt einen Mitarbeiter. Er zeigt ihr ein kleines *Gerät*. Lea steckt die Karte hinein. Jetzt hat sie einen *Stempel*. Erst dann geht sie zur Bahn. Sie legt die Karte in ihre Tasche.",
+        "Später fährt Lea mit dem Bus weiter. Sie braucht ihre Karte noch. Ein Mann kontrolliert die Fahrkarten. Lea *zeigt* ihre Karte. Danach legt sie sie wieder in die Tasche."
+      ],
+      "woerter": [
+        {
+          "de": "der Bahnhof",
+          "en": "train station",
+          "tr": "tren istasyonu",
+          "sq": "stacioni i trenit",
+          "uk": "залізнична станція",
+          "ar": "محطة القطار",
+          "fa": "ایستگاه قطار"
+        },
+        {
+          "de": "die Fahrkarte",
+          "en": "ticket",
+          "tr": "bilet",
+          "sq": "bileta",
+          "uk": "квиток",
+          "ar": "تذكرة السفر",
+          "fa": "بلیت"
+        },
+        {
+          "de": "das Gerät",
+          "en": "device",
+          "tr": "cihaz",
+          "sq": "pajisja",
+          "uk": "пристрій",
+          "ar": "الجهاز",
+          "fa": "دستگاه"
+        },
+        {
+          "de": "der Stempel",
+          "en": "stamp, validation mark",
+          "tr": "damga",
+          "sq": "vula",
+          "uk": "штамп",
+          "ar": "الختم",
+          "fa": "مهر"
+        },
+        {
+          "de": "zeigen",
+          "en": "to show",
+          "tr": "göstermek",
+          "sq": "tregoj",
+          "uk": "показувати",
+          "ar": "يُري",
+          "fa": "نشان دادن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Womit fährt Lea zuerst?",
+          "o": [
+            "Mit dem Bus",
+            "Mit dem Fahrrad",
+            "Mit der Bahn"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was braucht ihre Papierkarte noch?",
+          "o": [
+            "Einen Stempel",
+            "Ein Foto",
+            "Ihre Unterschrift"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was macht Lea bei der Kontrolle?",
+          "o": [
+            "Sie kauft eine neue Tasche.",
+            "Sie zeigt ihre Karte.",
+            "Sie ruft ihren Freund an."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Gekauft und gestempelt",
+      "absaetze": [
+        "Lea ist zu Besuch in Berlin. Sie möchte einen Freund treffen. Dafür fährt sie zuerst mit der Bahn und dann mit dem Bus. Früher war sie immer mit ihm unterwegs. Diesmal fährt sie allein und kauft ihre Karte selbst am *Automaten*.",
+        "Sie prüft die Verbindung und wählt eine passende Papierkarte. Auf der Karte steht, dass sie diese noch *entwerten* muss. Lea kennt das Wort nicht. Ein Mitarbeiter erklärt es ihr: Sie muss die Karte in das kleine Gerät stecken. Dort bekommt sie einen Stempel. Erst dann ist diese Karte *gültig*.",
+        "Lea macht das vor der Fahrt. Dann geht sie zum Zug. Später muss sie in den Bus *umsteigen*. Ihre Karte gilt auch für diesen Teil der Fahrt. Bei einer *Kontrolle* zeigt sie die gestempelte Karte. Sie behält das Ticket bis zum Ende, weil sie es unterwegs noch braucht."
+      ],
+      "woerter": [
+        {
+          "de": "der Automat",
+          "en": "ticket machine",
+          "tr": "bilet makinesi",
+          "sq": "automati i biletave",
+          "uk": "квитковий автомат",
+          "ar": "آلة بيع التذاكر",
+          "fa": "دستگاه فروش بلیت"
+        },
+        {
+          "de": "entwerten",
+          "en": "to validate a ticket",
+          "tr": "bileti damgalatarak geçerli kılmak",
+          "sq": "validoj biletën",
+          "uk": "компостувати квиток",
+          "ar": "يختم التذكرة لتفعيلها",
+          "fa": "با مهر زدن بلیت را معتبر کردن"
+        },
+        {
+          "de": "gültig",
+          "en": "valid",
+          "tr": "geçerli",
+          "sq": "i vlefshëm",
+          "uk": "дійсний",
+          "ar": "صالح",
+          "fa": "معتبر"
+        },
+        {
+          "de": "umsteigen",
+          "en": "to change trains or buses",
+          "tr": "aktarma yapmak",
+          "sq": "ndërroj mjetin e transportit",
+          "uk": "пересідати",
+          "ar": "يبدّل وسيلة النقل",
+          "fa": "عوض کردن وسیله نقلیه"
+        },
+        {
+          "de": "die Kontrolle",
+          "en": "ticket inspection",
+          "tr": "bilet kontrolü",
+          "sq": "kontrolli i biletave",
+          "uk": "перевірка квитків",
+          "ar": "فحص التذاكر",
+          "fa": "بازرسی بلیت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum fragt Lea den Mitarbeiter?",
+          "o": [
+            "Sie kennt das Wort „entwerten“ nicht.",
+            "Sie sucht einen Geldautomaten.",
+            "Sie hat ihre Karte verloren."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wann entwertet sie ihre Karte?",
+          "o": [
+            "Nach dem Besuch",
+            "Vor der Fahrt",
+            "Erst bei der Kontrolle"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was gilt für ihre Karte im Bus?",
+          "o": [
+            "Sie braucht dafür ein Foto.",
+            "Sie muss sie dem Fahrer schenken.",
+            "Sie gilt auch für diesen Teil der Fahrt."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Welche Karte passt zur Strecke?",
+      "absaetze": [
+        "Bei einem Besuch in Berlin wollte Lea einen Freund treffen. Die Verbindung führte zunächst mit der Bahn und anschließend mit dem Bus zu ihm. Weil sie diesmal allein unterwegs war, prüfte sie vor dem Kauf die gesamte *Strecke*. Am Automaten wählte sie eine Papierfahrkarte, deren Geltungsbereich zu ihrer Verbindung passte.",
+        "Die Karte war allerdings noch nicht sofort *nutzbar*. Auf dem Papier stand, dass eine Entwertung nötig war. Lea fragte einen Mitarbeiter, der ihr den passenden Automaten zeigte. Sie steckte das Ticket hinein und kontrollierte danach den Aufdruck. Erst anschließend ging sie zum Zug. Dass man eine Karte bezahlt hat, bedeutet also nicht bei jeder Ticketart, dass man damit schon fahren darf.",
+        "Lea wusste nun auch, warum sie auf die jeweiligen *Hinweise* achten musste. Manche Tickets sind bereits beim Kauf entwertet; bei anderen ist der zusätzliche Schritt nötig. Die Regeln hängen vom Verkehrsunternehmen und von der Ticketart ab.",
+        "Nach der Bahnfahrt stieg Lea in den Bus um. Ihr Ticket deckte diesen Teil der Verbindung ebenfalls ab. Bei einer Kontrolle zeigte sie es vor. Danach steckte sie es wieder in ihre Tasche und behielt es bis zum *Fahrtende*. An der letzten *Haltestelle* wartete ihr Freund bereits auf sie."
+      ],
+      "woerter": [
+        {
+          "de": "die Strecke",
+          "en": "route, distance travelled",
+          "tr": "güzergâh",
+          "sq": "rruga e udhëtimit",
+          "uk": "маршрут",
+          "ar": "المسار",
+          "fa": "مسیر"
+        },
+        {
+          "de": "nutzbar",
+          "en": "usable",
+          "tr": "kullanılabilir",
+          "sq": "i përdorshëm",
+          "uk": "придатний до використання",
+          "ar": "قابل للاستخدام",
+          "fa": "قابل استفاده"
+        },
+        {
+          "de": "der Hinweis",
+          "en": "instruction, notice",
+          "tr": "uyarı, açıklama",
+          "sq": "udhëzimi",
+          "uk": "вказівка",
+          "ar": "الإرشاد",
+          "fa": "راهنما، توضیح"
+        },
+        {
+          "de": "das Fahrtende",
+          "en": "end of the journey",
+          "tr": "yolculuğun sonu",
+          "sq": "fundi i udhëtimit",
+          "uk": "кінець поїздки",
+          "ar": "نهاية الرحلة",
+          "fa": "پایان سفر"
+        },
+        {
+          "de": "die Haltestelle",
+          "en": "stop",
+          "tr": "durak",
+          "sq": "stacioni i ndalimit",
+          "uk": "зупинка",
+          "ar": "الموقف",
+          "fa": "ایستگاه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was prüft Lea vor dem Kauf?",
+          "o": [
+            "Nur die Entfernung zum Bahnhof",
+            "Die gesamte Strecke",
+            "Nur die Abfahrtszeit des Busses"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was erklärt der Text über die Entwertung?",
+          "o": [
+            "Sie ist immer unnötig.",
+            "Sie findet immer erst im Bus statt.",
+            "Sie hängt unter anderem von der Ticketart ab."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wo wartet Leas Freund?",
+          "o": [
+            "An der letzten Haltestelle",
+            "Am Ticketautomaten",
+            "Im ersten Zug"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Der Kauf allein reicht nicht immer",
+      "absaetze": [
+        "Lea war zu Besuch in Berlin und wollte einen Freund treffen, dessen Wohnung sie mit Bahn und Bus erreichen konnte. Bevor sie am Automaten eine Fahrkarte auswählte, prüfte sie die vollständige Verbindung. Dabei achtete sie auf den räumlichen *Geltungsbereich* und die zeitlichen Bedingungen des Tickets. Eine Karte sollte beide Abschnitte ihrer geplanten Fahrt abdecken; allein der Name der ersten Station genügte ihr deshalb nicht als Orientierung.",
+        "Nach dem Kauf fiel ihr ein Hinweis zur notwendigen Entwertung auf. Weil sie mit dieser Ticketart noch nicht vertraut war, wandte sie sich an einen Mitarbeiter. Er zeigte ihr das Gerät, in dem die Papierkarte vor Fahrtbeginn abgestempelt werden musste. Lea ließ das Ticket dort entwerten und prüfte den *Aufdruck*. Anschließend steckte sie es in eine leicht erreichbare Tasche, statt es zusammen mit dem übrigen Papier in ihrem Rucksack zu verstauen.",
+        "Beim Warten auf die Bahn las sie die Hinweise nochmals. Bei ihrer Karte waren der Kauf und die Gültigkeit ab einem bestimmten *Zeitpunkt* zwei getrennte Schritte. Überall ist das nicht so: Je nach *Verkehrsunternehmen* und Ticketart werden manche Karten bereits entwertet verkauft, und ein Ticket auf dem Handy muss gar nicht gestempelt werden. Lea nahm sich vor, auch bei späteren Fahrten die jeweiligen Angaben zu lesen.",
+        "Für den anschließenden Busabschnitt war ihr Ticket ebenfalls passend. Als ein *Kontrolleur* zustieg, konnte sie die gestempelte Karte sofort vorzeigen. Sie bewahrte sie bis zum Ende der Fahrt auf. An der letzten Haltestelle erkannte sie ihren Freund, der neben dem Fahrplan wartete."
+      ],
+      "woerter": [
+        {
+          "de": "der Geltungsbereich",
+          "en": "area of validity",
+          "tr": "geçerlilik bölgesi",
+          "sq": "zona e vlefshmërisë",
+          "uk": "зона дії",
+          "ar": "نطاق الصلاحية",
+          "fa": "محدوده اعتبار"
+        },
+        {
+          "de": "der Aufdruck",
+          "en": "printed mark",
+          "tr": "basılı işaret",
+          "sq": "shënimi i shtypur",
+          "uk": "друкована позначка",
+          "ar": "البيان المطبوع",
+          "fa": "نوشته چاپ‌شده"
+        },
+        {
+          "de": "der Zeitpunkt",
+          "en": "point in time",
+          "tr": "zaman, an",
+          "sq": "çasti",
+          "uk": "момент часу",
+          "ar": "النقطة الزمنية",
+          "fa": "زمان معین"
+        },
+        {
+          "de": "das Verkehrsunternehmen",
+          "en": "transport operator",
+          "tr": "ulaşım işletmesi",
+          "sq": "ndërmarrja e transportit",
+          "uk": "транспортне підприємство",
+          "ar": "شركة النقل",
+          "fa": "شرکت حمل‌ونقل"
+        },
+        {
+          "de": "der Kontrolleur",
+          "en": "ticket inspector",
+          "tr": "bilet kontrol görevlisi",
+          "sq": "kontrollori i biletave",
+          "uk": "контролер",
+          "ar": "مفتش التذاكر",
+          "fa": "بازرس بلیت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welche Fahrt soll die Karte abdecken?",
+          "o": [
+            "Beide Abschnitte mit Bahn und Bus",
+            "Nur den ersten Bahnabschnitt",
+            "Nur eine spätere Rückfahrt"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum fragt Lea einen Mitarbeiter?",
+          "o": [
+            "Ihr Rucksack ist verschwunden.",
+            "Sie kennt diese Ticketart noch nicht.",
+            "Sie sucht ihren Freund im Bahnhof."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wo steckt sie das Ticket nach der Entwertung ein?",
+          "o": [
+            "Bei den übrigen Papieren im Rucksack",
+            "Im Fahrplankasten",
+            "In einer leicht erreichbaren Tasche"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Eine Fahrkarte und ihre Bedingungen",
+      "absaetze": [
+        "Bei ihrem Besuch in Berlin wollte Lea erstmals allein zu einem Freund fahren. Die Verbindung umfasste einen Bahnabschnitt und eine anschließende Busfahrt. Am Automaten verglich sie deshalb nicht nur Preise, sondern prüfte vor allem, ob das ausgewählte Ticket die gesamte Verbindung *umfasste*. Entscheidend waren der räumliche Geltungsbereich und die zeitlichen Nutzungsbedingungen. Würde sie lediglich auf den Namen ihrer ersten Zielstation achten, könnte sie einen Teil der geplanten Fahrt übersehen.",
+        "Mit der gekauften Papierkarte in der Hand wollte Lea bereits zum Zug gehen, als ihr der Hinweis zur Entwertung auffiel. Ein Mitarbeiter erklärte ihr, diese Karte sei erst nach dem Abstempeln für die vorgesehene Fahrt nutzbar. Der Kauf allein sei hier nicht *gleichbedeutend* mit einem sofort gültigen Fahrschein. Lea suchte das gezeigte Gerät auf, steckte das Ticket hinein und kontrollierte anschließend den Aufdruck. Dabei achtete sie darauf, dass der Stempel tatsächlich auf der Karte zu erkennen war. Erst danach ging sie weiter zum Bahnsteig.",
+        "Während sie auf den Zug wartete, las sie die Bedingungen noch einmal. Die *Unterscheidung* zwischen Erwerb und Entwertung war für ihr Ticket wesentlich, ließ sich aber nicht *pauschal* auf sämtliche Fahrkarten übertragen. Manche werden bereits entwertet ausgegeben; bei anderen ist ein zusätzlicher Schritt erforderlich. Welche Bedingungen gelten, richtet sich nach dem jeweiligen Angebot des Verkehrsunternehmens. Lea wollte sich deshalb für künftige Fahrten nicht allein auf die Erinnerung an diesen Automaten verlassen, sondern jeweils die aktuellen Angaben prüfen.",
+        "Nach dem Umstieg in den Bus wurde ihre Fahrkarte kontrolliert. Da sie das Ticket in einer leicht erreichbaren Tasche verstaut hatte, konnte sie es ohne Suchen vorzeigen. Auch nach der Kontrolle behielt sie es bis zum Fahrtende. An der letzten Haltestelle wartete ihr Freund neben dem Fahrplan. Lea steckte die Karte nun in ein anderes Fach, um sie später nicht *versehentlich* für eine weitere Fahrt herauszunehmen."
+      ],
+      "woerter": [
+        {
+          "de": "umfassen",
+          "en": "to include, to cover",
+          "tr": "kapsamak",
+          "sq": "përfshij",
+          "uk": "охоплювати",
+          "ar": "يشمل",
+          "fa": "شامل شدن"
+        },
+        {
+          "de": "gleichbedeutend",
+          "en": "equivalent in meaning",
+          "tr": "aynı anlama gelen",
+          "sq": "me të njëjtin kuptim",
+          "uk": "рівнозначний",
+          "ar": "مرادف في المعنى",
+          "fa": "هم‌معنا"
+        },
+        {
+          "de": "die Unterscheidung",
+          "en": "distinction",
+          "tr": "ayrım",
+          "sq": "dallimi",
+          "uk": "розрізнення",
+          "ar": "التمييز",
+          "fa": "تمایز"
+        },
+        {
+          "de": "pauschal",
+          "en": "across the board, indiscriminately",
+          "tr": "genel olarak, ayrım yapmadan",
+          "sq": "në mënyrë të përgjithshme",
+          "uk": "без розрізнення",
+          "ar": "بشكل تعميمي",
+          "fa": "به‌طور کلی و بدون تفکیک"
+        },
+        {
+          "de": "versehentlich",
+          "en": "accidentally",
+          "tr": "yanlışlıkla",
+          "sq": "pa dashje",
+          "uk": "ненавмисно",
+          "ar": "عن طريق الخطأ",
+          "fa": "سهواً"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was sagt der Mitarbeiter über Leas Karte?",
+          "o": [
+            "Sie gilt ohne Stempel.",
+            "Sie wird erst durch Abstempeln für die Fahrt nutzbar.",
+            "Sie kann nur im Bus bezahlt werden."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was will Lea bei künftigen Fahrten tun?",
+          "o": [
+            "Jeweils die aktuellen Ticketbedingungen prüfen",
+            "Immer dieselbe Papierkarte benutzen",
+            "Nur auf die Farbe des Automaten achten"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum legt sie die Karte am Ende in ein anderes Fach?",
+          "o": [
+            "Ihr Freund sammelt Fahrkarten.",
+            "Sie möchte sie sofort zurückgeben.",
+            "Sie will sie nicht versehentlich für eine weitere Fahrt nehmen."
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

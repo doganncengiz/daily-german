@@ -1,0 +1,430 @@
+{
+  "id": "winterzeit",
+  "kurz": "Winterzeit",
+  "untertitel": "Warum die Uhr im Oktober eine Stunde zurückgeht",
+  "datum": "2026-10-11",
+  "artikel": "Freizeit",
+  "bereich": "Natur und Wissen",
+  "texte": {
+    "A1": {
+      "titel": "Die Uhr geht eine Stunde zurück",
+      "absaetze": [
+        "Im Oktober ändert sich in Deutschland die *Uhrzeit*. Im Jahr 2026 ist das in der Nacht zum 25. Oktober. Es ist ein Sonntag. Um 3 Uhr *stellt* man die Uhr auf 2 Uhr zurück. Die Sommerzeit ist zu Ende. Jetzt beginnt die Winterzeit.",
+        "Die Nacht ist eine Stunde länger. Man kann länger schlafen. Das Handy stellt sich meist *automatisch* um. Aber die Uhr in der Küche oder im Auto stellt man oft selbst.",
+        "Am Morgen ist es jetzt früher *hell*. Am Abend ist es früher dunkel. Manche Menschen sind in den ersten Tagen *müde*. Sie schlafen nicht gut. Im Frühling kommt die Sommerzeit wieder. Dann geht die Uhr eine Stunde vor."
+      ],
+      "woerter": [
+        {
+          "de": "die Uhrzeit",
+          "en": "time (of day)",
+          "tr": "saat (günün saati)",
+          "sq": "ora (koha e ditës)",
+          "uk": "час (на годиннику)",
+          "ar": "الوقت (الساعة)",
+          "fa": "ساعت (وقت)"
+        },
+        {
+          "de": "zurückstellen (stellt … zurück)",
+          "en": "to set back (a clock)",
+          "tr": "geri almak (saati)",
+          "sq": "kthej prapa (orën)",
+          "uk": "переводити назад (годинник)",
+          "ar": "يؤخّر (الساعة)",
+          "fa": "عقب کشیدن (ساعت)"
+        },
+        {
+          "de": "automatisch",
+          "en": "automatically",
+          "tr": "otomatik olarak",
+          "sq": "automatikisht",
+          "uk": "автоматично",
+          "ar": "تلقائيًا",
+          "fa": "خودکار"
+        },
+        {
+          "de": "hell",
+          "en": "light, bright",
+          "tr": "aydınlık",
+          "sq": "me dritë, i ndritshëm",
+          "uk": "світло",
+          "ar": "مضيء",
+          "fa": "روشن"
+        },
+        {
+          "de": "müde",
+          "en": "tired",
+          "tr": "yorgun",
+          "sq": "i lodhur",
+          "uk": "втомлений",
+          "ar": "متعب",
+          "fa": "خسته"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann ändert sich 2026 die Uhrzeit?",
+          "o": [
+            "In der Nacht zum 25. Oktober",
+            "Am 1. Oktober am Morgen",
+            "Am 25. Dezember"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was macht man um 3 Uhr?",
+          "o": [
+            "Man stellt die Uhr auf 4 Uhr vor.",
+            "Man steht auf.",
+            "Man stellt die Uhr auf 2 Uhr zurück."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie ist es jetzt am Abend?",
+          "o": [
+            "Es ist länger hell.",
+            "Es ist früher dunkel.",
+            "Es ist wärmer."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Eine Stunde mehr in der Nacht",
+      "absaetze": [
+        "In der Nacht zum Sonntag, dem 25. Oktober 2026, endete in Deutschland die Sommerzeit. Um 3 Uhr stellte man die Uhren auf 2 Uhr zurück. Wer in dieser Nacht feierte, hatte also eine Stunde mehr Zeit. Viele Uhren stellen sich von selbst um, weil sie ein *Funksignal* bekommen. Bei der Uhr am Backofen oder im Auto muss man es oft selbst machen.",
+        "Die heutige *Zeitumstellung* gibt es in Deutschland seit 1980. Damals wollte man Energie *sparen*. Seit 1996 stellen alle Länder der EU ihre Uhren in derselben Nacht um.",
+        "Nicht alle Menschen mögen das. Manche sind nach der Umstellung müde und schlafen schlecht, fast wie nach einem langen Flug. *Schlafforscher* sagen, dass die Winterzeit besser zum Körper passt. Dafür wird es am Abend früher dunkel. Viele vergessen immer wieder, in welche *Richtung* man die Uhr dreht. Im Frühling stellt man sie eine Stunde vor, im Herbst eine Stunde zurück."
+      ],
+      "woerter": [
+        {
+          "de": "das Funksignal",
+          "en": "radio signal",
+          "tr": "radyo sinyali",
+          "sq": "sinjali radio",
+          "uk": "радіосигнал",
+          "ar": "الإشارة اللاسلكية",
+          "fa": "سیگنال رادیویی"
+        },
+        {
+          "de": "die Zeitumstellung",
+          "en": "changing of the clocks",
+          "tr": "saat değişikliği (yaz/kış saati)",
+          "sq": "ndryshimi i orës",
+          "uk": "переведення годинників",
+          "ar": "تغيير التوقيت",
+          "fa": "تغییر ساعت رسمی"
+        },
+        {
+          "de": "sparen",
+          "en": "to save",
+          "tr": "tasarruf etmek",
+          "sq": "kursej",
+          "uk": "заощаджувати",
+          "ar": "يوفّر",
+          "fa": "صرفه‌جویی کردن"
+        },
+        {
+          "de": "der Schlafforscher",
+          "en": "sleep researcher",
+          "tr": "uyku araştırmacısı",
+          "sq": "studiuesi i gjumit",
+          "uk": "дослідник сну",
+          "ar": "باحث النوم",
+          "fa": "پژوهشگر خواب"
+        },
+        {
+          "de": "die Richtung",
+          "en": "direction",
+          "tr": "yön",
+          "sq": "drejtimi",
+          "uk": "напрямок",
+          "ar": "الاتجاه",
+          "fa": "جهت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum stellen sich viele Uhren von selbst um?",
+          "o": [
+            "Weil sie neu sind",
+            "Weil sie ein Funksignal bekommen",
+            "Weil sie im Auto sind"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Seit wann gibt es die heutige Zeitumstellung in Deutschland?",
+          "o": [
+            "Seit 1996",
+            "Seit 2026",
+            "Seit 1980"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was sagen Schlafforscher?",
+          "o": [
+            "Die Winterzeit passt besser zum Körper.",
+            "Die Sommerzeit ist gesünder.",
+            "Man soll im Herbst länger fliegen."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Warum wir im Oktober die Uhren zurückstellen",
+      "absaetze": [
+        "Zweimal im Jahr werden in Deutschland die Uhren umgestellt. Im Herbst 2026 war es in der Nacht von Samstag, dem 24., auf Sonntag, den 25. Oktober, so weit: Um 3 Uhr wurden die Uhren auf 2 Uhr zurückgestellt, die Sommerzeit endete und die Winterzeit begann. Wer in dieser Nacht feierte oder Nachtschicht hatte, bekam eine Stunde dazu. Die offizielle Zeit *legt* die Physikalisch-Technische Bundesanstalt in Braunschweig fest. Rund 100 Millionen Funkuhren stellen sich nach ihrem Signal automatisch um, während man sich um den Backofen oder die Autouhr meistens selbst kümmern muss.",
+        "Wieder eingeführt wurde die Zeitumstellung in Deutschland am 6. April 1980. Nach der *Ölkrise* von 1973 hoffte man, auf diese Weise Energie zu sparen. Seit 1996 stellen alle EU-Staaten in derselben Nacht um. Viele Menschen würden die Regel gern *abschaffen*: Bei einer Online-Umfrage in der EU waren 84 Prozent der Teilnehmer für ein Ende. Trotzdem galt sie auch 2026 noch.",
+        "Manche Menschen *spüren* die Umstellung wie einen kleinen Jetlag: Sie sind müde, schlafen schlecht und können sich schlechter konzentrieren. Schlafforscher halten die Winterzeit für die bessere Zeit, weil sie eher zur *inneren Uhr* des Menschen passt. Allerdings wird es dann morgens früher hell und abends früher dunkel."
+      ],
+      "woerter": [
+        {
+          "de": "festlegen (legt … fest)",
+          "en": "to set, to determine",
+          "tr": "belirlemek",
+          "sq": "përcaktoj",
+          "uk": "встановлювати, визначати",
+          "ar": "يحدّد",
+          "fa": "تعیین کردن"
+        },
+        {
+          "de": "die Ölkrise",
+          "en": "oil crisis",
+          "tr": "petrol krizi",
+          "sq": "kriza e naftës",
+          "uk": "нафтова криза",
+          "ar": "أزمة النفط",
+          "fa": "بحران نفت"
+        },
+        {
+          "de": "abschaffen",
+          "en": "to abolish, to do away with",
+          "tr": "kaldırmak, yürürlükten kaldırmak",
+          "sq": "heq, shfuqizoj",
+          "uk": "скасувати",
+          "ar": "يلغي",
+          "fa": "لغو کردن، برچیدن"
+        },
+        {
+          "de": "spüren",
+          "en": "to feel, to notice",
+          "tr": "hissetmek",
+          "sq": "ndiej",
+          "uk": "відчувати",
+          "ar": "يشعر بـ",
+          "fa": "حس کردن"
+        },
+        {
+          "de": "die innere Uhr",
+          "en": "body clock",
+          "tr": "biyolojik saat",
+          "sq": "ora e brendshme (biologjike)",
+          "uk": "внутрішній (біологічний) годинник",
+          "ar": "الساعة البيولوجية",
+          "fa": "ساعت درونی (زیستی) بدن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wer legt in Deutschland die offizielle Zeit fest?",
+          "o": [
+            "Die EU-Staaten gemeinsam",
+            "Die Physikalisch-Technische Bundesanstalt in Braunschweig",
+            "Die Schlafforscher"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum wurde die Zeitumstellung 1980 eingeführt?",
+          "o": [
+            "Weil man Energie sparen wollte",
+            "Weil 84 Prozent dafür waren",
+            "Weil es Funkuhren gab"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum halten Schlafforscher die Winterzeit für besser?",
+          "o": [
+            "Weil es abends länger hell ist",
+            "Weil man eine Stunde länger arbeitet",
+            "Weil sie eher zur inneren Uhr passt"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Zeitumstellung: umstritten, aber noch da",
+      "absaetze": [
+        "In der Nacht zum 25. Oktober 2026 endete in Deutschland die Sommerzeit: Um 3 Uhr wurden die Uhren um eine Stunde auf 2 Uhr zurückgestellt. *Maßgeblich* für die offizielle Zeit ist die Physikalisch-Technische Bundesanstalt in Braunschweig. Über das Funksignal DCF77 werden rund 100 Millionen Uhren automatisch umgestellt; lediglich bei Geräten ohne Funkempfang, etwa am Backofen oder im Auto, muss von Hand nachgeholfen werden.",
+        "Die heutige Zeitumstellung besteht in Deutschland seit dem 6. April 1980. Ihre Einführung ging auf die Ölkrise von 1973 zurück: Durch die bessere Nutzung des Tageslichts sollte Energie eingespart werden. Seit 1996 wird in allen EU-Staaten in derselben Nacht umgestellt, und zwar am letzten Sonntag im März und im Oktober. Dennoch ist die Regelung seit Langem *umstritten*. In einer europaweiten Online-Befragung sprachen sich 84 Prozent für ein Ende des Wechsels aus; beteiligt hatten sich allerdings nur 4,6 Millionen Menschen, von denen rund drei Millionen aus Deutschland kamen. Der gemeinsame Termin hat einen praktischen Vorteil: Es entsteht kein *Flickenteppich* unterschiedlicher Uhrzeiten, der Fahr- und Flugpläne durcheinanderbrächte.",
+        "Für manche Menschen bleibt der Wechsel nicht ohne Folgen. Sie erleben ihn wie einen leichten Jetlag, der sich in Müdigkeit, Schlafproblemen und nachlassender Konzentration *äußert*. Schlafforscher geben der Winterzeit den Vorzug, da sie dem natürlichen Rhythmus des Körpers besser entspricht. Der Preis dafür sind Abende, an denen es früh dunkel wird, während die *Dämmerung* am Morgen früher einsetzt. Im Frühjahr, zuletzt am 29. März 2026, wird die Uhr von 2 auf 3 Uhr vorgestellt, im Herbst geht es eine Stunde zurück."
+      ],
+      "woerter": [
+        {
+          "de": "maßgeblich",
+          "en": "authoritative, decisive",
+          "tr": "belirleyici, esas alınan",
+          "sq": "përcaktues, vendimtar",
+          "uk": "визначальний",
+          "ar": "المرجع، الحاسم",
+          "fa": "تعیین‌کننده، مرجع"
+        },
+        {
+          "de": "umstritten",
+          "en": "controversial, disputed",
+          "tr": "tartışmalı",
+          "sq": "i diskutueshëm, i kontestuar",
+          "uk": "суперечливий",
+          "ar": "مثير للجدل",
+          "fa": "بحث‌برانگیز"
+        },
+        {
+          "de": "der Flickenteppich",
+          "en": "patchwork (of differing rules)",
+          "tr": "yamalı bohça (birbirinden farklı kurallar)",
+          "sq": "lara-lara, mozaik rregullash të ndryshme",
+          "uk": "строката мозаїка (різних правил)",
+          "ar": "خليط غير متجانس (من الأنظمة)",
+          "fa": "چهل‌تکه (قواعد ناهمگون)"
+        },
+        {
+          "de": "sich äußern (in)",
+          "en": "to show itself (in), to manifest (as)",
+          "tr": "kendini göstermek, ortaya çıkmak",
+          "sq": "shfaqem (në formën e)",
+          "uk": "проявлятися (у)",
+          "ar": "يتجلّى (في)",
+          "fa": "خود را نشان دادن (به شکل)"
+        },
+        {
+          "de": "die Dämmerung",
+          "en": "dawn, morning twilight",
+          "tr": "şafak, sabah alacakaranlığı",
+          "sq": "agimi",
+          "uk": "світанок",
+          "ar": "الفجر",
+          "fa": "سپیده‌دم"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Bei welchen Geräten muss man von Hand nachhelfen?",
+          "o": [
+            "Bei allen Funkuhren",
+            "Bei Geräten ohne Funkempfang, etwa am Backofen",
+            "Bei Uhren in Braunschweig"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie stimmen die EU-Staaten die Umstellung zeitlich ab?",
+          "o": [
+            "Jedes Land wählt eine andere Woche.",
+            "Nur Deutschland stellt im Oktober um.",
+            "Sie stellen in derselben Nacht um."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum bevorzugen Schlafforscher die Winterzeit?",
+          "o": [
+            "Sie entspricht dem natürlichen Rhythmus des Körpers besser.",
+            "Die Abende bleiben länger hell.",
+            "Sie verhindert jede Müdigkeit."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Die geschenkte Stunde",
+      "absaetze": [
+        "Kaum eine Regelung greift so unauffällig und zugleich so *flächendeckend* in den Alltag ein wie die Zeitumstellung. In der Nacht zum 25. Oktober 2026 war es wieder so weit: Um 3 Uhr sprangen die Uhren auf 2 Uhr zurück, und wer gerade feierte oder Nachtschicht hatte, bekam eine Stunde hinzu. Dass dies weitgehend geräuschlos vonstattengeht, ist der Physikalisch-Technischen Bundesanstalt in Braunschweig zu verdanken, die die offizielle Zeit festlegt. Ihrem Signal, das der Langwellensender DCF77 bei Frankfurt ausstrahlt, folgen rund 100 Millionen Funkuhren; nur Backofen und Autouhr *beharren* gewöhnlich darauf, von Hand gestellt zu werden.",
+        "Eingeführt wurde die heutige Zeitumstellung hierzulande am 6. April 1980. Unter dem Eindruck der Ölkrise von 1973 *versprach* man sich von ihr, Energie einsparen zu können. Seit 1996 stellen sämtliche EU-Staaten in derselben Nacht um. An Kritik hat es seither nicht gefehlt. In einer europaweiten Online-Befragung sprachen sich 84 Prozent für ein Ende des halbjährlichen Wechsels aus – wobei sich lediglich 4,6 Millionen Menschen beteiligten, von denen allein rund drei Millionen aus Deutschland kamen. Repräsentativ war das Ergebnis mithin nicht, und am Verfahren hat sich nichts geändert: Umgestellt wird nach wie vor am letzten Sonntag im März und im Oktober, und zwar überall in der EU im selben Augenblick, sodass die Zeitabstände zwischen den Ländern erhalten bleiben.",
+        "Unterdessen bleibt der Wechsel für manche spürbar. Sie berichten von Müdigkeit, unruhigem Schlaf und nachlassender Konzentration, als hätten sie einen kleinen Jetlag *auszukurieren*. Schlafforscher geben der Winterzeit den Vorzug, weil sie mit der inneren Uhr des Menschen eher im *Einklang* stehe. Erkauft wird das mit früh hereinbrechender Dunkelheit am Abend, während es morgens eher hell wird. Wer sich die Richtung partout nicht merken kann, dem sei gesagt: Im Frühjahr 2026, am 29. März, war die Uhr von 2 auf 3 Uhr vorgesprungen; im Herbst geht es eine Stunde zurück."
+      ],
+      "woerter": [
+        {
+          "de": "flächendeckend",
+          "en": "across the board, everywhere",
+          "tr": "her yeri kapsayan, yaygın",
+          "sq": "gjithëpërfshirës, në mbarë vendin",
+          "uk": "повсюдний",
+          "ar": "شامل لكل مكان",
+          "fa": "فراگیر، سراسری"
+        },
+        {
+          "de": "beharren (auf)",
+          "en": "to insist (on)",
+          "tr": "ısrar etmek, diretmek",
+          "sq": "këmbëngul (në)",
+          "uk": "наполягати (на)",
+          "ar": "يصرّ (على)",
+          "fa": "پافشاری کردن (بر)"
+        },
+        {
+          "de": "sich etwas versprechen (von)",
+          "en": "to hope to gain something (from)",
+          "tr": "(bir şeyden) fayda ummak",
+          "sq": "shpresoj të përfitoj (nga)",
+          "uk": "сподіватися на щось (від)",
+          "ar": "يأمل في تحقيق شيء (من)",
+          "fa": "از چیزی امید نتیجه داشتن"
+        },
+        {
+          "de": "auskurieren",
+          "en": "to get over fully, to cure completely",
+          "tr": "tamamen atlatmak, iyileştirmek",
+          "sq": "shëroj plotësisht, kaloj (një gjendje)",
+          "uk": "повністю вилікувати, перебороти",
+          "ar": "يتعافى تمامًا من",
+          "fa": "کاملاً برطرف کردن، درمان کردن"
+        },
+        {
+          "de": "der Einklang",
+          "en": "harmony, accord",
+          "tr": "uyum",
+          "sq": "harmonia, përputhja",
+          "uk": "гармонія, узгодженість",
+          "ar": "الانسجام",
+          "fa": "هماهنگی، سازگاری"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wem ist es laut Text zu verdanken, dass die Umstellung fast geräuschlos abläuft?",
+          "o": [
+            "Den EU-Staaten",
+            "Den Schlafforschern",
+            "Der Physikalisch-Technischen Bundesanstalt"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was versprach man sich 1980 von der Zeitumstellung?",
+          "o": [
+            "Energie einsparen zu können",
+            "Längeren Schlaf im Herbst",
+            "Eine einheitliche Zeitzone in Europa"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was gilt für die Online-Befragung?",
+          "o": [
+            "Die Mehrheit war gegen ein Ende des Wechsels.",
+            "84 Prozent waren für ein Ende, aber nur 4,6 Millionen Menschen beteiligten sich.",
+            "Rund drei Millionen Teilnehmer kamen aus Braunschweig."
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

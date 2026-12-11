@@ -1,0 +1,431 @@
+{
+  "id": "vorstellungsgespraech",
+  "kurz": "Vorstellungsgespräch",
+  "untertitel": "Ivana stellt sich in einer Kita vor",
+  "bereich": "Arbeit und Geld",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Ivana hat einen Termin",
+      "absaetze": [
+        "Ivana wohnt in Freiburg. Sie ist Erzieherin und sucht Arbeit. Eine Kita lädt sie zu einem *Gespräch* ein. Der Termin ist am Donnerstag um zehn Uhr.",
+        "Am Mittwoch *übt* Ivana. Sie sagt: Ich heiße Ivana. Ich arbeite gern mit Kindern. Sie schreibt auch zwei *Fragen* auf einen Zettel. Dann sucht sie den Weg im Internet. Die Straßenbahn braucht zwanzig Minuten.",
+        "Am Donnerstag fährt Ivana früh los. Sie will *pünktlich* sein. Um zehn vor zehn ist sie in der Kita. Die *Leiterin* sagt Guten Tag und gibt ihr die Hand. Sie fragt viel, und Ivana antwortet ruhig. Dann stellt Ivana ihre zwei Fragen. Am Ende sagt die Leiterin: Wir rufen Sie nächste Woche an."
+      ],
+      "woerter": [
+        {
+          "de": "das Gespräch",
+          "en": "conversation, interview",
+          "tr": "görüşme",
+          "sq": "biseda",
+          "uk": "розмова, співбесіда",
+          "ar": "المقابلة",
+          "fa": "گفت‌وگو، مصاحبه"
+        },
+        {
+          "de": "üben",
+          "en": "to practise",
+          "tr": "prova yapmak, alıştırma yapmak",
+          "sq": "ushtroj",
+          "uk": "тренуватися",
+          "ar": "يتدرّب",
+          "fa": "تمرین کردن"
+        },
+        {
+          "de": "die Frage",
+          "en": "question",
+          "tr": "soru",
+          "sq": "pyetja",
+          "uk": "запитання",
+          "ar": "السؤال",
+          "fa": "پرسش"
+        },
+        {
+          "de": "pünktlich",
+          "en": "on time",
+          "tr": "zamanında, dakik",
+          "sq": "në kohë, i përpiktë",
+          "uk": "вчасно",
+          "ar": "في الموعد",
+          "fa": "سر وقت"
+        },
+        {
+          "de": "die Leiterin",
+          "en": "head, manager (female)",
+          "tr": "müdür (kadın)",
+          "sq": "drejtoresha",
+          "uk": "завідувачка",
+          "ar": "المديرة",
+          "fa": "مدیر (زن)"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann ist der Termin?",
+          "o": [
+            "Am Mittwoch um neun Uhr",
+            "Am Donnerstag um zehn Uhr",
+            "Am Freitag um zehn Uhr"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was schreibt Ivana auf einen Zettel?",
+          "o": [
+            "Ihre Adresse",
+            "Den Namen der Leiterin",
+            "Zwei Fragen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wann ist Ivana in der Kita?",
+          "o": [
+            "Um zehn vor zehn",
+            "Um zehn nach zehn",
+            "Um elf Uhr"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Gut vorbereitet zum Gespräch",
+      "absaetze": [
+        "Ivana ist Erzieherin und wohnt in Freiburg. Sie hatte sich bei einer Kita beworben und bekam eine Einladung zum *Vorstellungsgespräch*. Der Termin war am Donnerstag um zehn Uhr. Ivana freute sich, aber sie war auch *aufgeregt*.",
+        "Am Tag davor las sie die Internetseite der Kita, weil sie mehr über die Gruppen wissen wollte. Dann übte sie Antworten auf typische Fragen: Warum möchten Sie bei uns arbeiten? Was sind Ihre *Stärken*? Sie schrieb auch eigene Fragen auf, zum Beispiel nach den *Arbeitszeiten*. Am Abend legte sie ihre Kleidung und ihre Papiere bereit.",
+        "Am Donnerstag nahm Ivana eine frühere Straßenbahn, weil sie keine *Verspätung* riskieren wollte. Sie war zehn Minuten vor dem Termin da. Die Leiterin begrüßte sie und stellte viele Fragen. Ivana antwortete ruhig und erzählte von ihrer Arbeit mit Kindern. Am Ende stellte sie ihre eigenen Fragen. Die Leiterin sagte, dass sich die Kita in der nächsten Woche meldet."
+      ],
+      "woerter": [
+        {
+          "de": "das Vorstellungsgespräch",
+          "en": "job interview",
+          "tr": "iş görüşmesi",
+          "sq": "intervista e punës",
+          "uk": "співбесіда",
+          "ar": "مقابلة العمل",
+          "fa": "مصاحبهٔ شغلی"
+        },
+        {
+          "de": "aufgeregt",
+          "en": "nervous, excited",
+          "tr": "heyecanlı, gergin",
+          "sq": "i emocionuar, nervoz",
+          "uk": "схвильований",
+          "ar": "متوتّر",
+          "fa": "مضطرب، هیجان‌زده"
+        },
+        {
+          "de": "die Stärke",
+          "en": "strength",
+          "tr": "güçlü yön",
+          "sq": "pika e fortë",
+          "uk": "сильна сторона",
+          "ar": "نقطة القوة",
+          "fa": "نقطهٔ قوت"
+        },
+        {
+          "de": "die Arbeitszeit",
+          "en": "working hours",
+          "tr": "çalışma saatleri",
+          "sq": "orari i punës",
+          "uk": "робочий час",
+          "ar": "ساعات العمل",
+          "fa": "ساعات کاری"
+        },
+        {
+          "de": "die Verspätung",
+          "en": "delay, being late",
+          "tr": "gecikme",
+          "sq": "vonesa",
+          "uk": "запізнення",
+          "ar": "التأخّر",
+          "fa": "تأخیر"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum las Ivana die Internetseite der Kita?",
+          "o": [
+            "Sie suchte die Telefonnummer.",
+            "Sie wollte mehr über die Gruppen wissen.",
+            "Sie wollte den Termin ändern."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum nahm sie eine frühere Straßenbahn?",
+          "o": [
+            "Sie wollte keine Verspätung riskieren.",
+            "Die andere Bahn fuhr an diesem Tag nicht.",
+            "Sie wollte vorher einkaufen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was sagte die Leiterin am Ende?",
+          "o": [
+            "Ivana kann am Montag anfangen.",
+            "Ivana soll noch ein Zeugnis schicken.",
+            "Die Kita meldet sich in der nächsten Woche."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Typische Fragen, eigene Fragen",
+      "absaetze": [
+        "Ivana, die als Erzieherin ausgebildet war, hatte sich bei einer Kita in Freiburg beworben und wurde für Donnerstag um zehn Uhr zum Vorstellungsgespräch eingeladen. Weil sie wusste, dass in solchen Gesprächen oft ähnliche Fragen gestellt werden, bereitete sie sich gründlich vor. Sie überlegte, wie sie sich kurz vorstellen könnte und warum sie gerade in dieser Kita arbeiten wollte. Schwieriger fand sie die Frage nach ihren *Schwächen*. Sie entschied sich für eine ehrliche Antwort: Bei Gesprächen mit Eltern suchte sie manchmal noch nach den richtigen deutschen Wörtern.",
+        "Außerdem las sie die Internetseite der Kita und notierte eigene Fragen, etwa zu den Arbeitszeiten und zur *Einarbeitung* in den ersten Wochen. Die *Anfahrt* prüfte sie ebenfalls und plante eine frühere Straßenbahn ein.",
+        "Am Donnerstag kam sie zehn Minuten vor dem Termin an. Die Leiterin, die das Gespräch zusammen mit einer Kollegin führte, begrüßte sie und bat sie, etwas über sich zu erzählen. Ivana nannte Beispiele aus ihrer früheren Arbeit. Als sie am Ende ihre eigenen Fragen stellte, hatte sie den *Eindruck*, dass das gut ankam. Zum Abschied erklärte die Leiterin, dass Ivana in der folgenden Woche eine *Zusage* oder eine Absage bekommen würde. Das dauert je nach Arbeitgeber unterschiedlich lange."
+      ],
+      "woerter": [
+        {
+          "de": "die Schwäche",
+          "en": "weakness",
+          "tr": "zayıf yön",
+          "sq": "pika e dobët",
+          "uk": "слабка сторона",
+          "ar": "نقطة الضعف",
+          "fa": "نقطهٔ ضعف"
+        },
+        {
+          "de": "die Einarbeitung",
+          "en": "induction, training for a new job",
+          "tr": "işe alıştırma, oryantasyon",
+          "sq": "trajnimi fillestar në punë",
+          "uk": "введення в роботу",
+          "ar": "التدريب التمهيدي في العمل",
+          "fa": "آموزش و آشنایی اولیه با کار"
+        },
+        {
+          "de": "die Anfahrt",
+          "en": "journey there, route",
+          "tr": "gidiş yolu",
+          "sq": "rruga deri atje",
+          "uk": "дорога туди, доїзд",
+          "ar": "طريق الوصول",
+          "fa": "مسیر رفتن"
+        },
+        {
+          "de": "der Eindruck",
+          "en": "impression",
+          "tr": "izlenim",
+          "sq": "përshtypja",
+          "uk": "враження",
+          "ar": "الانطباع",
+          "fa": "برداشت"
+        },
+        {
+          "de": "die Zusage",
+          "en": "acceptance, positive answer",
+          "tr": "olumlu yanıt, kabul",
+          "sq": "përgjigjja pozitive",
+          "uk": "позитивна відповідь",
+          "ar": "الموافقة",
+          "fa": "پاسخ مثبت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welche Frage fand Ivana schwieriger?",
+          "o": [
+            "Die Frage nach ihren Schwächen",
+            "Die Frage nach ihrem Namen",
+            "Die Frage nach ihrer Adresse"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wozu notierte Ivana eigene Fragen?",
+          "o": [
+            "Zum Gehalt und zum Urlaub",
+            "Zur Anfahrt und zum Parkplatz",
+            "Zu den Arbeitszeiten und zur Einarbeitung"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wer führte das Gespräch?",
+          "o": [
+            "Die Leiterin allein",
+            "Die Leiterin zusammen mit einer Kollegin",
+            "Zwei Eltern aus der Kita"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Vorbereitung auf ein Gespräch zu dritt",
+      "absaetze": [
+        "Nachdem sich Ivana als Erzieherin bei einer Freiburger Kita beworben hatte, wurde sie für Donnerstag, zehn Uhr, zum Vorstellungsgespräch eingeladen. In der Einladung wurde auch mitgeteilt, dass das Gespräch von der Leiterin und einer Gruppenerzieherin geführt werden würde. Ivana nutzte den Vorabend zur Vorbereitung. Zunächst las sie auf der Internetseite nach, welches pädagogische *Konzept* die Einrichtung verfolgte. Anschließend ging sie die Fragen durch, mit denen in fast jedem Gespräch zu rechnen ist: die Bitte, sich kurz vorzustellen, die Frage nach der Motivation sowie nach Stärken und Schwächen. Ihre Antworten notierte sie nur in *Stichpunkten*, um sie nicht auswendig aufzusagen.",
+        "Ebenso sorgfältig wurden eigene Fragen vorbereitet, denn auch Bewerberinnen wird in der Regel Gelegenheit gegeben, sich zu erkundigen. Ivana wollte wissen, wie die Einarbeitung organisiert war und wie die Dienstzeiten verteilt wurden. Für die Anfahrt plante sie einen *Puffer* ein und nahm eine frühere Straßenbahn.",
+        "Zehn Minuten vor dem Termin meldete sie sich im Büro an. Das Gespräch verlief sachlich und freundlich. Als nach einer schwierigen Situation aus ihrem Berufsalltag gefragt wurde, schilderte Ivana einen Konflikt zwischen zwei Kindern und ihre Lösung. An einer Stelle verstand sie eine Frage nicht sofort und bat um Wiederholung, was niemanden störte. Ihr ruhiges *Auftreten* half ihr dabei.",
+        "Zum Schluss wurde ihr das weitere *Vorgehen* erklärt: Die Kita führe noch zwei Gespräche und werde sich in der folgenden Woche melden. Solche Fristen unterscheiden sich von Arbeitgeber zu Arbeitgeber. Ivana bedankte sich, verabschiedete sich von beiden und ging zur Haltestelle."
+      ],
+      "woerter": [
+        {
+          "de": "das Konzept",
+          "en": "concept, approach",
+          "tr": "konsept, yaklaşım",
+          "sq": "koncepti",
+          "uk": "концепція",
+          "ar": "النهج، المفهوم",
+          "fa": "رویکرد، طرح کلی"
+        },
+        {
+          "de": "der Stichpunkt",
+          "en": "bullet point, keyword note",
+          "tr": "kısa not, madde",
+          "sq": "shënimi i shkurtër, pika kyçe",
+          "uk": "теза, короткий пункт",
+          "ar": "نقطة مختصرة",
+          "fa": "یادداشت کوتاه، نکتهٔ کلیدی"
+        },
+        {
+          "de": "der Puffer",
+          "en": "time buffer",
+          "tr": "zaman payı",
+          "sq": "rezerva kohore",
+          "uk": "запас часу",
+          "ar": "هامش زمني",
+          "fa": "زمان اضافه برای احتیاط"
+        },
+        {
+          "de": "das Auftreten",
+          "en": "manner, demeanour",
+          "tr": "tavır, duruş",
+          "sq": "sjellja, paraqitja",
+          "uk": "манера триматися",
+          "ar": "طريقة التصرّف والظهور",
+          "fa": "طرز رفتار، منش"
+        },
+        {
+          "de": "das Vorgehen",
+          "en": "procedure, next steps",
+          "tr": "izlenecek yol, süreç",
+          "sq": "mënyra e veprimit, procedura",
+          "uk": "порядок дій",
+          "ar": "طريقة الإجراء",
+          "fa": "روند کار، شیوهٔ اقدام"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum notierte Ivana ihre Antworten nur in Stichpunkten?",
+          "o": [
+            "Sie hatte am Abend wenig Zeit.",
+            "Sie wollte sie nicht auswendig aufsagen.",
+            "Die Kita hatte darum gebeten."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was schilderte Ivana auf die Frage nach einer schwierigen Situation?",
+          "o": [
+            "Einen Streit mit einer früheren Chefin",
+            "Ein Problem mit der Straßenbahn",
+            "Einen Konflikt zwischen zwei Kindern und ihre Lösung"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was wurde ihr zum Schluss erklärt?",
+          "o": [
+            "Die Kita führe noch zwei Gespräche und melde sich in der folgenden Woche.",
+            "Sie solle am nächsten Tag zur Probe arbeiten.",
+            "Die Stelle sei schon vergeben."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Eine Karte mit zwei Fragen",
+      "absaetze": [
+        "Die Einladung kam per E-Mail: Donnerstag, zehn Uhr, das Gespräch werde von der Leiterin und einer Gruppenerzieherin geführt. Ivana, ausgebildete Erzieherin und seit zwei Jahren in Freiburg, hatte sich bei der Kita beworben, ohne ernsthaft mit einer Antwort zu rechnen. Nun blieben ihr drei Tage. Eine frühere Kollegin riet ihr, nichts dem Zufall zu überlassen, zugleich aber keine Sätze auswendig zu lernen; wer *einstudiert* klinge, wirke unsicherer, als er sei.",
+        "Ivana hielt sich daran. Sie las, was die Einrichtung über ihr pädagogisches Konzept veröffentlicht hatte, und überlegte, was sie antworten würde, falls man sie bäte, sich vorzustellen, ihre Beweggründe zu nennen oder über Stärken und Schwächen zu sprechen. Dass solche Fragen kämen, galt ihr als sicher, denn sie gehören zu den *Gepflogenheiten* beinahe jedes Vorstellungsgesprächs. Auf die Frage nach einer Schwäche wollte sie nicht *ausweichend* antworten: Im Gespräch mit Eltern fehle ihr gelegentlich noch der passende deutsche Ausdruck, woran sie in einem Abendkurs arbeite. Eigene Fragen zur Einarbeitung und zu den Dienstzeiten schrieb sie auf eine Karte.",
+        "Am Donnerstag nahm sie eine Straßenbahn früher, als nötig gewesen wäre, und meldete sich zehn Minuten vor der Zeit im Büro. Das Gespräch verlief ruhiger, als sie befürchtet hatte. Als man von ihr wissen wollte, wie sie mit einem Streit zwischen zwei Kindern umgehe, schilderte sie einen Fall aus ihrer früheren Gruppe, statt allgemein zu bleiben. Einmal musste sie nachfragen, weil ihr ein Wort entgangen war; die Leiterin wiederholte den Satz *ohne Umstände*.",
+        "Zuletzt kam Ivanas Karte an die Reihe. Die Leiterin beantwortete beide Fragen und *stellte* eine Entscheidung für die folgende Woche in Aussicht; man führe noch weitere Gespräche. Ivana bedankte sich, gab beiden die Hand und stand kurz darauf wieder an der Haltestelle. Die Karte steckte sie in die Manteltasche."
+      ],
+      "woerter": [
+        {
+          "de": "einstudiert",
+          "en": "rehearsed",
+          "tr": "ezberlenmiş, prova edilmiş",
+          "sq": "i mësuar përmendësh",
+          "uk": "завчений",
+          "ar": "محفوظ ومُتدرَّب عليه",
+          "fa": "از پیش تمرین‌شده، حفظی"
+        },
+        {
+          "de": "die Gepflogenheit",
+          "en": "custom, usual practice",
+          "tr": "teamül, alışılmış uygulama",
+          "sq": "zakoni, praktika e zakonshme",
+          "uk": "усталена практика, звичай",
+          "ar": "العُرف المتّبع",
+          "fa": "رسم، روال معمول"
+        },
+        {
+          "de": "ausweichend",
+          "en": "evasive",
+          "tr": "kaçamak",
+          "sq": "evaziv, duke iu shmangur",
+          "uk": "ухильний",
+          "ar": "مراوغ",
+          "fa": "طفره‌آمیز"
+        },
+        {
+          "de": "ohne Umstände",
+          "en": "without any fuss",
+          "tr": "hiç sorun etmeden",
+          "sq": "pa e bërë problem",
+          "uk": "без зайвих церемоній",
+          "ar": "دون تكلّف",
+          "fa": "بدون تشریفات، به‌سادگی"
+        },
+        {
+          "de": "in Aussicht stellen (stellte … in Aussicht)",
+          "en": "to hold out the prospect of",
+          "tr": "olabileceğini belirtmek",
+          "sq": "lë të kuptohet se diçka mund të ndodhë",
+          "uk": "дати підстави очікувати",
+          "ar": "يُلوّح بإمكانية حدوث شيء",
+          "fa": "احتمال چیزی را مطرح کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was riet die frühere Kollegin?",
+          "o": [
+            "Sich vorzubereiten, aber keine Sätze auswendig zu lernen",
+            "Möglichst wenig über sich zu erzählen",
+            "Die Antworten Wort für Wort aufzuschreiben und vorzulesen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie wollte Ivana auf die Frage nach einer Schwäche antworten?",
+          "o": [
+            "Sie wollte sagen, sie habe keine.",
+            "Sie wollte das Thema wechseln.",
+            "Sie wollte eine konkrete sprachliche Schwierigkeit nennen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was stellte die Leiterin in Aussicht?",
+          "o": [
+            "Einen zweiten Termin am selben Tag",
+            "Eine Entscheidung für die folgende Woche",
+            "Eine sofortige Zusage"
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

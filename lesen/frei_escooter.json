@@ -1,0 +1,429 @@
+{
+  "id": "escooter",
+  "kurz": "E-Scooter",
+  "untertitel": "Amir und Jonas suchen einen erlaubten Weg",
+  "bereich": "Unterwegs",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Mit dem Roller zur Bibliothek",
+      "absaetze": [
+        "Amir und Jonas wollen zur Bibliothek. Beide haben einen eigenen elektrischen *Roller*. Amir prüft das Licht und die *Bremse*. Dann setzt er seinen Helm auf. Jonas möchte kurz bei Amir mitfahren. Amir sagt: „Nein, auf einem E-Scooter darf nur eine Person fahren.“ Jonas nimmt seinen Roller.",
+        "Die Freunde fahren auf dem *Radweg*. Vor der Bibliothek beginnt eine *Fußgängerzone*. Hier gibt es kein Schild mit einer Erlaubnis für E-Scooter. Die Freunde steigen ab und schieben ihre Roller. Vor dem Gebäude suchen sie einen guten Platz. Sie stellen die Roller an die Seite. Der *Eingang* bleibt frei. Jetzt können auch Menschen mit Kinderwagen gut vorbeikommen."
+      ],
+      "fragen": [
+        {
+          "q": "Wie fahren Amir und Jonas?",
+          "o": [
+            "Jeder fährt auf einem eigenen Roller.",
+            "Beide fahren auf Amirs Roller.",
+            "Jonas sitzt hinten auf Amirs Roller."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was machen sie in der Fußgängerzone ohne Freigabe?",
+          "o": [
+            "Sie fahren dort langsam weiter.",
+            "Sie schieben die Roller.",
+            "Sie weichen zum Fahren auf den Gehweg aus."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was bleibt beim Abstellen frei?",
+          "o": [
+            "Nur die Fläche hinter der Tür.",
+            "Nur ein schmaler Spalt neben dem Roller.",
+            "Der Eingang."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "der Roller",
+          "en": "scooter",
+          "tr": "skuter",
+          "sq": "skuter",
+          "uk": "самокат",
+          "ar": "سكوتر",
+          "fa": "اسکوتر"
+        },
+        {
+          "de": "die Bremse",
+          "en": "brake",
+          "tr": "fren",
+          "sq": "frenë",
+          "uk": "гальмо",
+          "ar": "مكبح",
+          "fa": "ترمز"
+        },
+        {
+          "de": "der Radweg",
+          "en": "cycle path",
+          "tr": "bisiklet yolu",
+          "sq": "korsi biçikletash",
+          "uk": "велодоріжка",
+          "ar": "مسار الدراجات",
+          "fa": "مسیر دوچرخه"
+        },
+        {
+          "de": "die Fußgängerzone",
+          "en": "pedestrian zone",
+          "tr": "yaya bölgesi",
+          "sq": "zonë këmbësorësh",
+          "uk": "пішохідна зона",
+          "ar": "منطقة المشاة",
+          "fa": "محدوده پیاده‌رو"
+        },
+        {
+          "de": "der Eingang",
+          "en": "entrance",
+          "tr": "giriş",
+          "sq": "hyrje",
+          "uk": "вхід",
+          "ar": "مدخل",
+          "fa": "ورودی"
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Der kurze Weg ist nicht immer erlaubt",
+      "absaetze": [
+        "Amir und Jonas wollten zusammen zur Bibliothek fahren. Jeder hatte einen eigenen E-Scooter. Bevor sie losfuhren, kontrollierte Amir Licht und Bremsen. Dann setzte er seinen *Helm* auf. Jonas wollte zunächst bei ihm mitfahren. Amir erklärte ihm, dass zwei Personen nicht gemeinsam auf einem solchen Roller fahren dürfen. Also nahm Jonas seinen eigenen.",
+        "Die Freunde benutzten den Radweg. Amir schaute aufmerksam nach vorn, weil am Rand ein Lieferwagen stand. Sie hielten genügend *Abstand*. Vor der Bibliothek begann eine Fußgängerzone. Ein besonderes Schild für E-Scooter gab es dort nicht. Die Freunde mussten deshalb *absteigen* und ihre Roller schieben.",
+        "Neben dem Eingang fanden sie einen Platz zum *Abstellen*. Sie achteten darauf, dass der Weg frei blieb. Eine Frau mit einem Kinderwagen kam problemlos vorbei. Jonas steckte den Schlüssel in seine *Jackentasche*. Dann gingen beide hinein und suchten die Bücher für ihren nächsten Deutschkurs."
+      ],
+      "fragen": [
+        {
+          "q": "Warum schaut Amir auf dem Radweg aufmerksam nach vorn?",
+          "o": [
+            "Neben ihm fährt Jonas ohne Licht.",
+            "Am Rand steht ein Lieferwagen.",
+            "Vor ihm läuft eine Frau mit Büchern."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was macht Amir direkt nach der Kontrolle von Licht und Bremsen?",
+          "o": [
+            "Er stellt seinen Roller ab.",
+            "Er steckt seinen Schlüssel weg.",
+            "Er setzt seinen Helm auf."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum gehen die Freunde in die Bibliothek?",
+          "o": [
+            "Sie suchen Bücher für ihren Deutschkurs.",
+            "Sie suchen einen Schlüssel für den Roller.",
+            "Sie suchen einen Platz für den Lieferwagen."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "der Helm",
+          "en": "helmet",
+          "tr": "kask",
+          "sq": "helmetë",
+          "uk": "шолом",
+          "ar": "خوذة",
+          "fa": "کلاه ایمنی"
+        },
+        {
+          "de": "der Abstand",
+          "en": "gap, distance",
+          "tr": "mesafe, fark",
+          "sq": "largësi, diferencë",
+          "uk": "відстань, розрив",
+          "ar": "مسافة، فارق",
+          "fa": "فاصله"
+        },
+        {
+          "de": "absteigen",
+          "en": "get off a vehicle",
+          "tr": "araçtan inmek",
+          "sq": "zbres nga mjeti",
+          "uk": "сходити з транспортного засобу",
+          "ar": "نزل عن المركبة",
+          "fa": "پیاده شدن"
+        },
+        {
+          "de": "das Abstellen",
+          "en": "parking, putting down",
+          "tr": "park etme",
+          "sq": "parkim",
+          "uk": "паркування",
+          "ar": "ركن",
+          "fa": "پارک کردن"
+        },
+        {
+          "de": "die Jackentasche",
+          "en": "jacket pocket",
+          "tr": "ceket cebi",
+          "sq": "xhep i xhaketës",
+          "uk": "кишеня куртки",
+          "ar": "جيب السترة",
+          "fa": "جیب کت"
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Eine Fahrt mit einem Stück zu Fuß",
+      "absaetze": [
+        "Für den Weg zur Bibliothek wollten Amir und Jonas ihre eigenen E-Scooter benutzen. Jonas schlug scherzhaft vor, gemeinsam auf einem Roller zu fahren. Amir erinnerte ihn daran, dass die *Mitnahme* einer zweiten Person verboten ist. Also holte Jonas seinen eigenen Roller. Beide waren erwachsen. Für E-Scooter gilt im öffentlichen Verkehr grundsätzlich ein Mindestalter von vierzehn Jahren.",
+        "Amir kontrollierte vor der Fahrt Licht und Bremsen. Auch die gültige *Versicherungsplakette* war an seinem Roller angebracht. Die Freunde fuhren auf dem vorhandenen Radweg. Als ein Lieferwagen am Rand hielt, verringerten sie ihre Geschwindigkeit und behielten den Verkehr im Blick. Sie wollten keine enge Lücke zwischen dem Wagen und einem Fahrrad nutzen.",
+        "Vor der Bibliothek begann eine Fußgängerzone. Eine *Freigabe* für E-Scooter war nicht ausgeschildert. Deshalb stiegen beide ab und schoben die Roller bis zum Gebäude. Jonas hatte gedacht, langsames Fahren sei dort immer erlaubt. Nun sah er sich die Schilder genauer an. Am Eingang fanden die Freunde eine geeignete *Abstellfläche*. Die Tür und der Weg blieben frei, sodass eine Frau mit Kinderwagen ohne *Hindernis* passieren konnte. Erst nachdem sie ihre Roller gesichert hatten, gingen Amir und Jonas zu den Bücherregalen."
+      ],
+      "fragen": [
+        {
+          "q": "Welche Altersgrenze nennt der Text für E-Scooter im öffentlichen Verkehr?",
+          "o": [
+            "Man muss mindestens sechzehn Jahre alt sein.",
+            "Man muss mindestens achtzehn Jahre alt sein.",
+            "Man muss mindestens vierzehn Jahre alt sein."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie reagieren die Freunde auf den haltenden Lieferwagen?",
+          "o": [
+            "Sie werden langsamer und verzichten auf die enge Lücke.",
+            "Sie fahren schneller und nutzen die enge Lücke sofort.",
+            "Sie bleiben gleich schnell und fahren dicht am Fahrrad vorbei."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was ist vor der Fahrt an Amirs Roller angebracht?",
+          "o": [
+            "Ein Hinweis auf die Freigabe der Fußgängerzone.",
+            "Eine gültige Versicherungsplakette.",
+            "Eine Erlaubnis zur Mitnahme einer zweiten Person."
+          ],
+          "c": 1
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Mitnahme",
+          "en": "taking along",
+          "tr": "yanında götürme",
+          "sq": "marrja me vete",
+          "uk": "взяття з собою",
+          "ar": "الأخذ",
+          "fa": "بردن"
+        },
+        {
+          "de": "die Versicherungsplakette",
+          "en": "insurance sticker",
+          "tr": "sigorta etiketi",
+          "sq": "etiketë sigurimi",
+          "uk": "страхова наклейка",
+          "ar": "ملصق التأمين",
+          "fa": "برچسب بیمه"
+        },
+        {
+          "de": "die Freigabe",
+          "en": "release, permission",
+          "tr": "izin, onay",
+          "sq": "leje, miratim",
+          "uk": "дозвіл",
+          "ar": "إذن، تصريح",
+          "fa": "مجوز، اجازه"
+        },
+        {
+          "de": "die Abstellfläche",
+          "en": "parking area",
+          "tr": "park alanı",
+          "sq": "hapësirë parkimi",
+          "uk": "місце для паркування",
+          "ar": "مساحة للركن",
+          "fa": "محل پارک"
+        },
+        {
+          "de": "das Hindernis",
+          "en": "obstacle",
+          "tr": "engel",
+          "sq": "pengesë",
+          "uk": "перешкода",
+          "ar": "عائق",
+          "fa": "مانع"
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Warum Amir vor der Bibliothek absteigt",
+      "absaetze": [
+        "Amir und Jonas hatten sich für die Fahrt zur Bibliothek verabredet. Beide besaßen einen eigenen E-Scooter. Als Jonas vorschlug, auf Amirs Fahrzeug mitzufahren, lehnte dieser ab: Die Beförderung einer weiteren Person ist auf solchen Rollern nicht erlaubt. Vor dem Start überprüfte Amir die Beleuchtung und die Bremsen. Seine Versicherungsplakette war gültig, und für das Modell lag die notwendige *Betriebserlaubnis* vor. Seinen Helm setzte er aus eigener Entscheidung auf.",
+        "Die Freunde nutzten den vorhandenen Radweg. E-Scooter dürfen nicht einfach auf den *Gehweg* ausweichen; wo die vorgesehenen Radverkehrsflächen fehlen, kommt grundsätzlich die Fahrbahn infrage. Auf ihrer Strecke war der Radweg jedoch durchgehend vorhanden. Hinter einem haltenden Lieferwagen warteten die beiden kurz, statt sich durch eine enge Lücke zu drängen. Amir hatte rechtzeitig *gebremst*, und Jonas hielt hinter ihm an.",
+        "Die letzten Meter vor der Bibliothek führten durch eine Fußgängerzone. Da kein Zusatzzeichen die Fahrt mit E-Scootern erlaubte, stiegen beide ab. Jonas erkundigte sich, ob er nicht wenigstens im Schritttempo weiterfahren dürfe. Amir zeigte auf die fehlende Erlaubnis; gemeinsam schoben sie ihre Roller bis zum Gebäude. Dort sollte durch das Abstellen niemand *behindert* werden. Sie wählten einen Platz seitlich des Eingangs und ließen die Tür sowie den Durchgang frei. Eine Frau mit Kinderwagen passierte die Stelle, ohne ausweichen zu müssen. Jonas prüfte noch einmal sein Schloss, bevor er Amir hineinfolgte. Die kleine *Unterbrechung* hatte ihre gemeinsame Fahrt lediglich um ein kurzes Stück zu Fuß verlängert."
+      ],
+      "fragen": [
+        {
+          "q": "Welche Fläche kommt grundsätzlich infrage, wenn vorgesehene Radverkehrsflächen fehlen?",
+          "o": [
+            "Die Fahrbahn, nicht einfach der Gehweg.",
+            "Der Gehweg, nicht die vorhandene Fahrbahn.",
+            "Die Fußgängerzone, auch ohne Zusatzzeichen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche Unterscheidung trifft der Text bei Amirs Vorbereitung?",
+          "o": [
+            "Der Helm ist notwendig; die Betriebserlaubnis ersetzt er durch seine eigene Entscheidung.",
+            "Die Betriebserlaubnis ist notwendig; den Helm trägt er aus eigener Entscheidung.",
+            "Die Versicherungsplakette ist freiwillig; der Helm ersetzt die notwendige Betriebserlaubnis."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie entsteht die kurze Wartepause hinter dem Lieferwagen?",
+          "o": [
+            "Jonas fährt in die enge Lücke, und Amir wartet auf dem Gehweg.",
+            "Amir fährt am Fahrrad vorbei, und Jonas wartet im Gegenverkehr.",
+            "Amir bremst rechtzeitig, und Jonas hält hinter ihm an."
+          ],
+          "c": 2
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Betriebserlaubnis",
+          "en": "official approval for a vehicle's use",
+          "tr": "araç kullanım onayı",
+          "sq": "leje për përdorimin e automjetit",
+          "uk": "дозвіл на експлуатацію транспортного засобу",
+          "ar": "ترخيص تشغيل المركبة",
+          "fa": "مجوز بهره‌برداری از وسیله نقلیه"
+        },
+        {
+          "de": "der Gehweg",
+          "en": "pavement, sidewalk",
+          "tr": "kaldırım",
+          "sq": "trotuar",
+          "uk": "тротуар",
+          "ar": "رصيف",
+          "fa": "پیاده‌رو"
+        },
+        {
+          "de": "bremsen",
+          "en": "brake",
+          "tr": "fren yapmak",
+          "sq": "frenoj",
+          "uk": "гальмувати",
+          "ar": "كبح",
+          "fa": "ترمز کردن"
+        },
+        {
+          "de": "behindern",
+          "en": "obstruct, hinder",
+          "tr": "engellemek",
+          "sq": "pengoj",
+          "uk": "перешкоджати",
+          "ar": "أعاق",
+          "fa": "مانع شدن"
+        },
+        {
+          "de": "die Unterbrechung",
+          "en": "interruption",
+          "tr": "kesinti",
+          "sq": "ndërprerje",
+          "uk": "перерва",
+          "ar": "انقطاع",
+          "fa": "وقفه"
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Die letzten Meter werden geschoben",
+      "absaetze": [
+        "Amir und Jonas wollten vor ihrem Deutschkurs Bücher aus der Bibliothek holen. Für die Anfahrt hatten sie ihre privaten E-Scooter vorgesehen. Jonas meinte zunächst, auf einem gemeinsamen Roller ließe sich der Weg ebenso gut zurücklegen. Amir widersprach: Für Elektrokleinstfahrzeuge ist die *Personenbeförderung* verboten. Jonas holte daraufhin sein eigenes Fahrzeug. Beide waren längst über vierzehn, dem gesetzlichen Mindestalter für das Fahren solcher Roller im öffentlichen Straßenverkehr.",
+        "Vor dem Aufbruch kontrollierte Amir Licht und Bremsen. Für sein Modell bestand eine Betriebserlaubnis, die Versicherungsplakette war gültig. Er setzte einen Helm auf und verstaute lose Gegenstände in seiner Tasche. Die Strecke führte überwiegend über einen Radweg. Ein Lieferwagen, dessen Fahrer gerade ausstieg, veranlasste die Freunde zu einer kurzen Pause. Anstatt sich zwischen Fahrzeug und vorbeifahrendem Fahrrad hindurchzudrängen, warteten sie auf eine ausreichend breite Lücke. Amir wollte die *Engstelle* ohne hektische Ausweichbewegung passieren.",
+        "Kurz vor der Bibliothek änderte sich die Situation. Die Zufahrt mündete in eine Fußgängerzone, für die keine entsprechende Erlaubnis durch die *Beschilderung* erkennbar war. Jonas fragte, ob langsames Rollen nicht zulässig sei. Eine geringe Geschwindigkeit ersetze die fehlende Erlaubnis nicht, erklärte Amir. Beide stiegen ab und schoben ihre Fahrzeuge. Der Gehweg war für sie ebenfalls keine beliebig wählbare alternative Fahrspur; die erlaubten *Verkehrsflächen* richteten sich nach den geltenden Regeln und den Schildern vor Ort.",
+        "Am Gebäude suchten sie einen Platz, an dem die Roller keinen Durchgang verstellten. Unmittelbar vor der Tür wäre das Abstellen zwar bequem gewesen, hätte aber den Zugang erschwert. Sie stellten die Fahrzeuge seitlich ab und überprüften, ob der Eingang frei blieb. Aus *Rücksichtnahme* auf eine Frau mit Kinderwagen hielt Jonas den Weg zur Tür frei. Jonas zog am Schloss, um dessen sicheren Verschluss zu prüfen. Dann gingen die Freunde hinein, gaben ihre Bücher zurück und suchten im Regal nach einer Sammlung kurzer Geschichten."
+      ],
+      "fragen": [
+        {
+          "q": "Welchen Denkfehler korrigiert Amir, als Jonas langsames Rollen vorschlägt?",
+          "o": [
+            "Eine geringe Geschwindigkeit hebt die Pflicht zum Abstellen am Bibliothekseingang auf.",
+            "Eine geringe Geschwindigkeit schafft noch keine Erlaubnis für die betreffende Fläche.",
+            "Eine geringe Geschwindigkeit macht den Gehweg automatisch zur zulässigen Fahrspur."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Weshalb warten die Freunde beim aussteigenden Lieferwagenfahrer auf eine breitere Lücke?",
+          "o": [
+            "Sie wollen die Engstelle erst nach dem vollständigen Ausladen des Lieferwagens passieren.",
+            "Sie wollen die Engstelle durch einen Wechsel auf den unmittelbar angrenzenden Gehweg passieren.",
+            "Sie wollen die Engstelle ohne hektisches Ausweichen zwischen Wagen und Fahrrad passieren."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie wägen die Freunde beim Abstellen Bequemlichkeit und Zugänglichkeit ab?",
+          "o": [
+            "Sie verzichten auf den Platz direkt vor der Tür, damit der Zugang offen bleibt.",
+            "Sie bevorzugen den Platz direkt vor der Tür, weil dort kein Fahrrad vorbeifährt.",
+            "Sie wählen den Platz direkt vor der Tür, sobald die Frau mit Kinderwagen hineingeht."
+          ],
+          "c": 0
+        }
+      ],
+      "woerter": [
+        {
+          "de": "die Personenbeförderung",
+          "en": "carrying passengers",
+          "tr": "yolcu taşıma",
+          "sq": "transport personash",
+          "uk": "перевезення пасажирів",
+          "ar": "نقل الركاب",
+          "fa": "حمل مسافر"
+        },
+        {
+          "de": "die Engstelle",
+          "en": "narrow passage",
+          "tr": "dar geçit",
+          "sq": "kalim i ngushtë",
+          "uk": "вузьке місце",
+          "ar": "ممر ضيق",
+          "fa": "گذرگاه باریک"
+        },
+        {
+          "de": "die Beschilderung",
+          "en": "signage",
+          "tr": "tabelalar, işaretler",
+          "sq": "sinjalistikë",
+          "uk": "дорожні знаки",
+          "ar": "اللافتات والإشارات",
+          "fa": "تابلوها و علائم"
+        },
+        {
+          "de": "die Verkehrsfläche",
+          "en": "area designated for traffic",
+          "tr": "trafiğe ayrılmış alan",
+          "sq": "hapësirë e caktuar për qarkullim",
+          "uk": "ділянка для руху",
+          "ar": "مساحة مخصصة لحركة المرور",
+          "fa": "محوطه اختصاص‌یافته به عبور و مرور"
+        },
+        {
+          "de": "die Rücksichtnahme",
+          "en": "consideration for others",
+          "tr": "başkalarını gözetme",
+          "sq": "kujdes ndaj të tjerëve",
+          "uk": "уважність до інших",
+          "ar": "مراعاة الآخرين",
+          "fa": "مراعات دیگران"
+        }
+      ]
+    }
+  }
+}

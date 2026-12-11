@@ -1,0 +1,433 @@
+{
+  "id": "mietvertrag",
+  "kurz": "Mietvertrag",
+  "untertitel": "Sofia liest ihren Vertrag vor der Unterschrift",
+  "bereich": "Wohnen",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Sofia liest den Mietvertrag",
+      "absaetze": [
+        "Sofia wohnt seit einem Monat in Leipzig. Sie hat eine Wohnung gefunden. Heute ist sie bei der Hausverwaltung. Auf dem Tisch liegt der *Mietvertrag*. Sie will alles verstehen.",
+        "Im Vertrag stehen zwei Zahlen. Die Kaltmiete ist die Miete nur für die Wohnung. Die Warmmiete ist die Kaltmiete plus Nebenkosten, zum Beispiel für *Heizung* und Wasser. Sofia zahlt jeden Monat die Warmmiete. Der *Strom* ist nicht dabei. Dafür braucht Sofia einen eigenen Vertrag.",
+        "Sofia zahlt am Anfang auch eine Kaution. Das Geld ist eine *Sicherheit* für den Vermieter. Später zieht Sofia vielleicht aus. Ist dann alles in Ordnung? Dann bekommt sie das Geld zurück. Jetzt *unterschreibt* Sofia den Vertrag. Nächste Woche bekommt sie den Schlüssel."
+      ],
+      "woerter": [
+        {
+          "de": "der Mietvertrag",
+          "en": "rental contract, lease",
+          "tr": "kira sözleşmesi",
+          "sq": "kontrata e qirasë",
+          "uk": "договір оренди",
+          "ar": "عقد الإيجار",
+          "fa": "قرارداد اجاره"
+        },
+        {
+          "de": "die Heizung",
+          "en": "heating",
+          "tr": "ısıtma, kalorifer",
+          "sq": "ngrohja",
+          "uk": "опалення",
+          "ar": "التدفئة",
+          "fa": "گرمایش"
+        },
+        {
+          "de": "der Strom",
+          "en": "electricity",
+          "tr": "elektrik",
+          "sq": "rryma elektrike",
+          "uk": "електроенергія",
+          "ar": "الكهرباء",
+          "fa": "برق"
+        },
+        {
+          "de": "die Sicherheit",
+          "en": "security, guarantee",
+          "tr": "güvence, teminat",
+          "sq": "garancia",
+          "uk": "гарантія, забезпечення",
+          "ar": "الضمان",
+          "fa": "تضمین"
+        },
+        {
+          "de": "unterschreiben",
+          "en": "to sign",
+          "tr": "imzalamak",
+          "sq": "nënshkruaj",
+          "uk": "підписувати",
+          "ar": "يوقّع",
+          "fa": "امضا کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo ist Sofia heute?",
+          "o": [
+            "Bei der Hausverwaltung",
+            "Bei der Bank",
+            "In ihrer alten Wohnung"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was ist die Warmmiete?",
+          "o": [
+            "Nur die Miete für die Wohnung",
+            "Die Kaution für den Vermieter",
+            "Die Kaltmiete plus Nebenkosten"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was ist bei Sofia nicht in der Warmmiete?",
+          "o": [
+            "Das Wasser",
+            "Der Strom",
+            "Die Heizung"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Kaltmiete, Warmmiete und Kaution",
+      "absaetze": [
+        "Sofia wohnt seit einem Monat in Leipzig. Sie suchte lange und fand eine kleine Wohnung. Am Dienstag ging sie zur Hausverwaltung, weil sie dort den Mietvertrag bekommen sollte. Sie wollte ihn zuerst genau lesen.",
+        "Im Vertrag standen mehrere *Beträge*. Die Kaltmiete war 520 Euro. Dazu kamen 160 Euro Nebenkosten für Heizung, Wasser und Müll. Zusammen ist das die Warmmiete. Die Mitarbeiterin sagte, dass der Strom nicht dabei ist. Sofia muss selbst einen *Anbieter* suchen.",
+        "Dann las Sofia das Wort Kaution. Sie muss dem Vermieter am Anfang Geld geben. Er *behält* es, solange sie in der Wohnung wohnt. Wenn sie später auszieht und alles in Ordnung ist, bekommt sie es zurück.",
+        "Sofia fragte auch nach der *Kündigung*. Wenn sie ausziehen will, muss sie dem Vermieter einen Brief schreiben. Die normale Frist ist etwa drei Monate. Der Brief muss am Anfang des Monats beim Vermieter sein. Sofia unterschrieb und bekam eine *Kopie*."
+      ],
+      "woerter": [
+        {
+          "de": "der Betrag",
+          "en": "amount (of money)",
+          "tr": "tutar",
+          "sq": "shuma",
+          "uk": "сума",
+          "ar": "المبلغ",
+          "fa": "مبلغ"
+        },
+        {
+          "de": "der Anbieter",
+          "en": "provider, supplier",
+          "tr": "sağlayıcı, tedarikçi",
+          "sq": "ofruesi",
+          "uk": "постачальник",
+          "ar": "المزوّد",
+          "fa": "ارائه‌دهنده، شرکت تأمین‌کننده"
+        },
+        {
+          "de": "behalten",
+          "en": "to keep",
+          "tr": "elinde tutmak",
+          "sq": "mbaj",
+          "uk": "залишати в себе",
+          "ar": "يحتفظ بـ",
+          "fa": "نگه داشتن"
+        },
+        {
+          "de": "die Kündigung",
+          "en": "notice of termination",
+          "tr": "fesih bildirimi",
+          "sq": "njoftimi për prishjen e kontratës",
+          "uk": "розірвання договору",
+          "ar": "إنهاء العقد",
+          "fa": "فسخ قرارداد"
+        },
+        {
+          "de": "die Kopie",
+          "en": "copy",
+          "tr": "kopya, nüsha",
+          "sq": "kopja",
+          "uk": "копія",
+          "ar": "النسخة",
+          "fa": "نسخه، کپی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum ging Sofia zur Hausverwaltung?",
+          "o": [
+            "Sie wollte ihre Wohnung kündigen.",
+            "Sie sollte dort den Mietvertrag bekommen.",
+            "Sie wollte den Strom bezahlen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie lange behält der Vermieter die Kaution?",
+          "o": [
+            "Solange Sofia in der Wohnung wohnt",
+            "Nur im ersten Monat",
+            "Bis Sofia einen Stromvertrag hat"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was muss Sofia tun, wenn sie ausziehen will?",
+          "o": [
+            "Die Mitarbeiterin anrufen",
+            "Eine neue Kaution zahlen",
+            "Dem Vermieter einen Brief schreiben"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Was Sofia vor der Unterschrift klärte",
+      "absaetze": [
+        "Nach einem Monat in Leipzig hatte Sofia endlich eine Wohnung gefunden. Bevor sie unterschrieb, nahm sie sich bei der Hausverwaltung Zeit für den Mietvertrag, der mehrere Seiten lang war. Die Mitarbeiterin, die ihr gegenübersaß, beantwortete ihre Fragen.",
+        "Zuerst ging es um die Miete. Die Kaltmiete von 520 Euro ist der Preis für die Räume selbst. Hinzu kommt eine monatliche *Vorauszahlung* von 160 Euro für die Nebenkosten, zu denen in Sofias Vertrag Heizung, Wasser und Müllabfuhr gehören. Beide Beträge zusammen ergeben die Warmmiete, die sie jeden Monat *überweist*. Strom und Internet waren nicht enthalten; dafür musste sie eigene Verträge abschließen.",
+        "Als Kaution verlangte der Vermieter drei Kaltmieten. Mehr darf eine Kaution nach dem Gesetz nicht betragen. Sofia erfuhr, dass sie die Summe in drei *Raten* zahlen durfte. Das Geld bekommt sie nach dem Auszug zurück, soweit keine berechtigten Forderungen mehr offen sind.",
+        "Zum Schluss fragte sie nach der *Kündigungsfrist*. Bei ihr waren es grundsätzlich drei Monate. Sie musste den Brief unterschreiben und rechtzeitig zustellen. Eine einfache E-Mail reichte dafür nicht. Sofia unterschrieb den Vertrag. Die Schlüssel sollte sie eine Woche später bei der *Übergabe* der Wohnung bekommen."
+      ],
+      "woerter": [
+        {
+          "de": "die Vorauszahlung",
+          "en": "advance payment",
+          "tr": "peşin ödeme, avans",
+          "sq": "parapagimi",
+          "uk": "авансовий платіж",
+          "ar": "الدفعة المقدّمة",
+          "fa": "پیش‌پرداخت"
+        },
+        {
+          "de": "überweisen",
+          "en": "to transfer (money)",
+          "tr": "havale etmek",
+          "sq": "transferoj para",
+          "uk": "переказувати (гроші)",
+          "ar": "يحوّل (مالًا)",
+          "fa": "حواله کردن، واریز کردن"
+        },
+        {
+          "de": "die Rate",
+          "en": "instalment",
+          "tr": "taksit",
+          "sq": "kësti",
+          "uk": "частковий платіж, внесок",
+          "ar": "القسط",
+          "fa": "قسط"
+        },
+        {
+          "de": "die Kündigungsfrist",
+          "en": "notice period",
+          "tr": "fesih bildirim süresi",
+          "sq": "afati i njoftimit për prishjen e kontratës",
+          "uk": "строк попередження про розірвання",
+          "ar": "مهلة الإشعار بالإنهاء",
+          "fa": "مهلت اعلام فسخ"
+        },
+        {
+          "de": "die Übergabe",
+          "en": "handover",
+          "tr": "teslim",
+          "sq": "dorëzimi",
+          "uk": "передача (квартири)",
+          "ar": "التسليم",
+          "fa": "تحویل"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was gehört in Sofias Vertrag zu den Nebenkosten?",
+          "o": [
+            "Strom und Internet",
+            "Nur die Kaution",
+            "Heizung, Wasser und Müllabfuhr"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie durfte Sofia die Kaution zahlen?",
+          "o": [
+            "In drei Raten",
+            "Erst nach dem Auszug",
+            "Zusammen mit dem Strom"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie musste Sofia kündigen, wenn sie ausziehen wollte?",
+          "o": [
+            "Mit einer E-Mail an die Hausverwaltung",
+            "Auf Papier und mit Unterschrift",
+            "Mit einem Anruf beim Vermieter"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Ein Vertrag wird Punkt für Punkt geprüft",
+      "absaetze": [
+        "Einen Monat nach ihrem Umzug nach Leipzig lag der Mietvertrag für Sofias erste eigene Wohnung in Deutschland vor ihr. Im Büro der Hausverwaltung wurde ihr das Dokument ausgehändigt, und sie bat darum, ihn vor der Unterzeichnung in Ruhe durchgehen zu dürfen.",
+        "Die Miete wurde im Vertrag in zwei Teile *aufgeschlüsselt*. Die Kaltmiete von 520 Euro gilt allein für die Nutzung der Räume. Für die Nebenkosten, die in einer Liste einzeln genannt wurden, war eine monatliche Vorauszahlung von 160 Euro vorgesehen. Einmal im Jahr wird darüber *abgerechnet*: Je nach den tatsächlichen Kosten muss Sofia dann etwas nachzahlen oder erhält Geld zurück. Die Warmmiete von 680 Euro ist also kein fester Endpreis. Strom war in ihrem Vertrag nicht enthalten, was bei Mietwohnungen häufig, aber nicht immer so ist.",
+        "Bei der Kaution hatte sich der Vermieter für die gesetzliche *Obergrenze* entschieden, nämlich drei Kaltmieten. Auf Nachfrage wurde Sofia bestätigt, dass die Zahlung in drei Monatsraten möglich ist und dass das Geld vom Vermögen des Vermieters getrennt angelegt werden muss. Wann genau die Kaution nach dem Auszug zurückgezahlt wird, hängt davon ab, ob noch Forderungen offen sind.",
+        "Schließlich wurde die Kündigung besprochen. Der Vertrag war *unbefristet*; will Sofia ausziehen, muss ihre unterschriebene Kündigung spätestens am dritten Werktag eines Monats eingehen, damit der Vertrag zum Ende des übernächsten Monats endet. Außerdem wurde ein Termin für die Wohnungsübergabe vereinbart, bei dem der Zustand der Räume in einem Protokoll *festgehalten* wird. Danach unterschrieb Sofia beide Exemplare und nahm eines davon mit nach Hause."
+      ],
+      "woerter": [
+        {
+          "de": "aufschlüsseln",
+          "en": "to break down, itemise",
+          "tr": "kalem kalem ayırmak",
+          "sq": "zbërthej sipas zërave",
+          "uk": "розписувати за статтями",
+          "ar": "يفصّل إلى بنود",
+          "fa": "تفکیک کردن، ریز کردن"
+        },
+        {
+          "de": "abrechnen",
+          "en": "to do the final accounting, settle up",
+          "tr": "hesap kesmek, mahsup etmek",
+          "sq": "bëj llogarinë përfundimtare",
+          "uk": "проводити остаточний розрахунок",
+          "ar": "يجري المحاسبة النهائية",
+          "fa": "تسویه حساب کردن"
+        },
+        {
+          "de": "die Obergrenze",
+          "en": "upper limit",
+          "tr": "üst sınır",
+          "sq": "kufiri i sipërm",
+          "uk": "верхня межа",
+          "ar": "الحدّ الأقصى",
+          "fa": "سقف، حد بالا"
+        },
+        {
+          "de": "unbefristet",
+          "en": "open-ended, without a fixed term",
+          "tr": "süresiz",
+          "sq": "pa afat",
+          "uk": "безстроковий",
+          "ar": "غير محدّد المدة",
+          "fa": "بدون مدت معین"
+        },
+        {
+          "de": "festhalten",
+          "en": "to record (in writing)",
+          "tr": "kayda geçirmek",
+          "sq": "shënoj, dokumentoj",
+          "uk": "фіксувати (письмово)",
+          "ar": "يدوّن، يوثّق",
+          "fa": "ثبت کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum ist die Warmmiete kein fester Endpreis?",
+          "o": [
+            "Weil die Kaltmiete jeden Monat neu berechnet wird",
+            "Weil über die Nebenkosten einmal im Jahr abgerechnet wird",
+            "Weil die Kaution darin enthalten ist"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was wurde Sofia zur Kaution bestätigt?",
+          "o": [
+            "Sie kann in drei Monatsraten zahlen.",
+            "Sie muss die Kaution erst beim Auszug zahlen.",
+            "Der Vermieter darf das Geld für sich verwenden."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was geschieht bei der Wohnungsübergabe?",
+          "o": [
+            "Die Nebenkosten werden abgerechnet.",
+            "Die Kündigungsfrist wird neu vereinbart.",
+            "Der Zustand der Räume wird in einem Protokoll festgehalten."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Erst lesen, dann unterschreiben",
+      "absaetze": [
+        "Hätte Sofia den Mietvertrag gleich an Ort und Stelle unterschrieben, wäre ihr manches entgangen. Einen Monat nach ihrer Ankunft in Leipzig hatte sie zwar endlich eine Zusage für eine Wohnung, doch sie bat die Hausverwaltung, das mehrseitige Dokument zunächst in Ruhe lesen zu dürfen. Die Mitarbeiterin meinte, das sei selbstverständlich, und bot ihr einen Platz am Besprechungstisch an.",
+        "Schon die Miete erwies sich als *erklärungsbedürftig*. Die Kaltmiete von 520 Euro, so die Mitarbeiterin, decke ausschließlich die Überlassung der Räume ab. Die Vorauszahlung von 160 Euro für die Nebenkosten beruhe dagegen auf einer Schätzung; erst die jährliche Abrechnung zeige, ob sie ausgereicht habe. Umgelegt werden dürften im Übrigen nur die Kostenarten, die im Vertrag vereinbart seien. Sofia ließ sich die Liste zeigen und stellte fest, dass Strom darin fehlte – ihn würde sie, wie bei vielen Mietwohnungen, selbst bei einem Versorger *beziehen* müssen.",
+        "Die Kaution entsprach mit drei Kaltmieten dem gesetzlich zulässigen Höchstmaß. Auf ihre Frage, ob sich die Summe strecken lasse, erfuhr Sofia, dass sie drei Monatsraten zahlen dürfe und der Vermieter das Geld getrennt von seinem eigenen Vermögen anzulegen habe. Eine feste Frist für die Rückzahlung nach dem Auszug nannte die Mitarbeiterin nicht; der Vermieter dürfe zunächst prüfen, ob ihm noch *Ansprüche* zustünden.",
+        "Blieb die Frage, wie sie aus dem Vertrag wieder herauskäme. Er war auf unbestimmte Zeit geschlossen und enthielt keinen *Kündigungsverzicht*, sodass sie zum Ende des übernächsten Monats kündigen könnte, sofern das Schreiben spätestens am dritten Werktag einginge und ihre *eigenhändige* Unterschrift trüge. Eine einfache E-Mail, betonte die Mitarbeiterin, genüge dafür nicht. Erst als auch der Termin für die Übergabe samt Protokoll feststand, griff Sofia zum Stift. Sie unterschrieb beide Ausfertigungen und steckte ihre in die Tasche."
+      ],
+      "woerter": [
+        {
+          "de": "erklärungsbedürftig",
+          "en": "in need of explanation",
+          "tr": "açıklama gerektiren",
+          "sq": "që kërkon shpjegim",
+          "uk": "такий, що потребує пояснення",
+          "ar": "يحتاج إلى توضيح",
+          "fa": "نیازمند توضیح"
+        },
+        {
+          "de": "beziehen",
+          "en": "to obtain, get (a supply)",
+          "tr": "temin etmek, almak",
+          "sq": "furnizohem me",
+          "uk": "отримувати (від постачальника)",
+          "ar": "يحصل على (من مزوّد)",
+          "fa": "تأمین کردن، دریافت کردن"
+        },
+        {
+          "de": "der Anspruch",
+          "en": "claim",
+          "tr": "talep hakkı, alacak",
+          "sq": "e drejta për të kërkuar (një pagesë)",
+          "uk": "вимога, претензія",
+          "ar": "المطالبة",
+          "fa": "مطالبه، ادعا"
+        },
+        {
+          "de": "der Kündigungsverzicht",
+          "en": "waiver of the right to give notice",
+          "tr": "fesih hakkından feragat",
+          "sq": "heqja dorë nga e drejta e prishjes së kontratës",
+          "uk": "відмова від права розірвання",
+          "ar": "التنازل عن حقّ الإنهاء",
+          "fa": "چشم‌پوشی از حق فسخ"
+        },
+        {
+          "de": "eigenhändig",
+          "en": "in one's own hand, handwritten",
+          "tr": "kendi eliyle atılmış, ıslak (imza)",
+          "sq": "me dorën e vet",
+          "uk": "власноручний",
+          "ar": "بخطّ اليد",
+          "fa": "به دست خود، دستی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Worauf beruht laut der Mitarbeiterin die Vorauszahlung für die Nebenkosten?",
+          "o": [
+            "Auf einer Schätzung",
+            "Auf dem Stromverbrauch des Vormieters",
+            "Auf der Höhe der Kaution"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was sagte die Mitarbeiterin zur Rückzahlung der Kaution?",
+          "o": [
+            "Sie erfolge am Tag des Auszugs.",
+            "Sie sei im Vertrag ausgeschlossen.",
+            "Der Vermieter dürfe zunächst prüfen, ob ihm noch Ansprüche zustünden."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Unter welcher Voraussetzung könnte Sofia mit dreimonatiger Frist kündigen?",
+          "o": [
+            "Wenn sie eine E-Mail an die Hausverwaltung schickt",
+            "Wenn das Schreiben ihre eigenhändige Unterschrift trägt",
+            "Wenn sie zuvor die Kaution vollständig bezahlt hat"
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

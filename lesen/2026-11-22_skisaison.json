@@ -1,0 +1,432 @@
+{
+  "id": "skisaison",
+  "kurz": "Skisaison",
+  "untertitel": "Neuschnee im Allgäu und der Start in den Skiwinter",
+  "datum": "2026-11-22",
+  "artikel": "Freizeit",
+  "bereich": "Freizeit und Sport",
+  "texte": {
+    "A1": {
+      "titel": "Schnee in den Bergen",
+      "absaetze": [
+        "Es ist November 2026. In den *Bergen* im Süden von Deutschland erwarten Fachleute viel Schnee. Es wird kalt. Nachts sind minus acht *Grad* möglich. Die Skifahrer freuen sich. Sie warten schon lange auf den Winter.",
+        "Die Zugspitze ist der höchste Berg in Deutschland. Dort kann man Ski fahren. Der geplante Start ist Ende November. Die Saison *dauert* nach dem Plan bis Mai. Viele Pisten sind leicht. Auch *Anfänger* finden passende Pisten.",
+        "Aber Ski fahren ist teuer. Man braucht eine Karte für den Lift. Die Karte heißt Skipass. In diesem Winter kostet der Skipass mehr als im letzten Jahr. Eine Familie *bezahlt* an einem Tag viel Geld. Der Start hängt vom Schnee ab."
+      ],
+      "woerter": [
+        {
+          "de": "der Berg",
+          "en": "mountain",
+          "tr": "dağ",
+          "sq": "mali",
+          "uk": "гора",
+          "ar": "الجبل",
+          "fa": "کوه"
+        },
+        {
+          "de": "der Grad",
+          "en": "degree",
+          "tr": "derece",
+          "sq": "gradë",
+          "uk": "градус",
+          "ar": "درجة",
+          "fa": "درجه"
+        },
+        {
+          "de": "dauern",
+          "en": "to last",
+          "tr": "sürmek",
+          "sq": "zgjat",
+          "uk": "тривати",
+          "ar": "يستمر",
+          "fa": "طول کشیدن"
+        },
+        {
+          "de": "der Anfänger",
+          "en": "beginner",
+          "tr": "yeni başlayan, acemi",
+          "sq": "fillestari",
+          "uk": "початківець",
+          "ar": "المبتدئ",
+          "fa": "مبتدی"
+        },
+        {
+          "de": "bezahlen",
+          "en": "to pay",
+          "tr": "ödemek",
+          "sq": "paguaj",
+          "uk": "платити",
+          "ar": "يدفع",
+          "fa": "پرداخت کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welches Wetter erwarten Fachleute in den Bergen?",
+          "o": [
+            "Es ist warm und trocken.",
+            "Es regnet viel.",
+            "Schnee und sehr kalte Nächte"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was ist die Zugspitze?",
+          "o": [
+            "Der höchste Berg in Deutschland",
+            "Ein Skipass",
+            "Eine Stadt im Norden"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was kostet in diesem Winter mehr als im letzten Jahr?",
+          "o": [
+            "Das Auto",
+            "Der Skipass",
+            "Das Hotel"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Der Winter kommt ins Allgäu",
+      "absaetze": [
+        "Im November 2026 warteten viele Skifahrer auf den Winter. Anfang November war es in den Alpen lange *trocken*. Danach kam warme Luft aus dem Westen, und es regnete nur. Dann *änderte* sich die Vorhersage: Im Allgäu sollten an einem Tag mehr als 25 Zentimeter Schnee fallen. Nachts waren minus acht Grad möglich.",
+        "Für die *Skigebiete* war das eine gute Nachricht. Auf der Zugspitze sollte die Saison am 27. November beginnen und bis zum 2. Mai 2027 dauern. Dort oben gibt es keine Schneekanonen. Man kann also nur fahren, wenn genug echter Schnee liegt. Die meisten Pisten sind leicht oder *mittelschwer*.",
+        "Leider ist der Spaß nicht billig. Ein Skipass für einen Tag kostete in diesem Winter im *Durchschnitt* 4,2 Prozent mehr als im Jahr davor. Viele Familien überlegen deshalb genau, wie oft sie Ski fahren können."
+      ],
+      "woerter": [
+        {
+          "de": "trocken",
+          "en": "dry",
+          "tr": "kuru",
+          "sq": "i thatë",
+          "uk": "сухий",
+          "ar": "جاف",
+          "fa": "خشک"
+        },
+        {
+          "de": "sich ändern",
+          "en": "to change",
+          "tr": "değişmek",
+          "sq": "ndryshoj",
+          "uk": "змінюватися",
+          "ar": "يتغيّر",
+          "fa": "تغییر کردن"
+        },
+        {
+          "de": "das Skigebiet",
+          "en": "ski resort, ski area",
+          "tr": "kayak merkezi",
+          "sq": "zona e skijimit",
+          "uk": "гірськолижний район",
+          "ar": "منطقة التزلج",
+          "fa": "پیست و منطقهٔ اسکی"
+        },
+        {
+          "de": "mittelschwer",
+          "en": "of medium difficulty",
+          "tr": "orta zorlukta",
+          "sq": "me vështirësi mesatare",
+          "uk": "середньої складності",
+          "ar": "متوسط الصعوبة",
+          "fa": "با سختی متوسط"
+        },
+        {
+          "de": "der Durchschnitt",
+          "en": "average",
+          "tr": "ortalama",
+          "sq": "mesatarja",
+          "uk": "середнє значення",
+          "ar": "المتوسط",
+          "fa": "میانگین"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie war das Wetter Anfang November in den Alpen?",
+          "o": [
+            "Es war lange trocken.",
+            "Es schneite jeden Tag.",
+            "Es war sehr kalt."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum braucht man auf der Zugspitze echten Schnee?",
+          "o": [
+            "Weil die Pisten sehr schwer sind",
+            "Weil es dort keine Schneekanonen gibt",
+            "Weil die Saison nur kurz ist"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was passierte mit dem Preis für den Skipass?",
+          "o": [
+            "Er blieb gleich.",
+            "Er wurde 4,2 Prozent billiger.",
+            "Er wurde im Durchschnitt 4,2 Prozent teurer."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Die Skisaison steht vor der Tür",
+      "absaetze": [
+        "Ende November 2026 begann für Wintersportler in Deutschland eine spannende Woche. Die Meteorologen *sagten* für die Allgäuer Alpen mehr als 25 Zentimeter Neuschnee innerhalb von 24 Stunden voraus. Danach sollte es frostig werden, mit Temperaturen von bis zu minus acht Grad in der Nacht. Für die Skigebiete, die lange auf Schnee gewartet hatten, war das eine *Erleichterung*. Anfang November war es nämlich wochenlang trocken gewesen, und später hatte milde Luft aus dem Westen vor allem Regen gebracht.",
+        "Auf der Zugspitze, dem höchsten Berg Deutschlands, plante die Bergbahn den Saisonstart für den 27. November. Gefahren wird dort auf dem Zugspitzplatt, einer Hochfläche zwischen rund 2.000 und 2.720 Metern Höhe. Weil es dort oben keine Schneekanonen gibt, ist der Betrieb ganz auf Naturschnee *angewiesen*. Ob der Termin wirklich zu halten war, blieb deshalb zunächst offen.",
+        "Auch der Feldberg im Schwarzwald und Winterberg im Sauerland nannten den 27. November als Ziel. In Winterberg helfen spezielle Maschinen, die sogar bei Plusgraden Schnee *erzeugen* können. Billiger wird das Vergnügen allerdings nicht: Nach Angaben des Verbands der Seilbahnen kostete ein Tagesskipass in diesem Winter durchschnittlich 4,2 Prozent mehr als im *Vorjahr*. Für eine Familie mit Kindern kann ein Tag im Schnee also schnell teuer werden."
+      ],
+      "woerter": [
+        {
+          "de": "voraussagen (sagte … voraus)",
+          "en": "to forecast, to predict",
+          "tr": "tahmin etmek, önceden bildirmek",
+          "sq": "parashikoj",
+          "uk": "прогнозувати, передбачати",
+          "ar": "يتنبأ بـ",
+          "fa": "پیش‌بینی کردن"
+        },
+        {
+          "de": "die Erleichterung",
+          "en": "relief",
+          "tr": "rahatlama, ferahlama",
+          "sq": "lehtësimi",
+          "uk": "полегшення",
+          "ar": "الارتياح",
+          "fa": "آسودگی خاطر"
+        },
+        {
+          "de": "angewiesen sein (auf)",
+          "en": "to depend on, to rely on",
+          "tr": "-e bağımlı olmak, muhtaç olmak",
+          "sq": "varem nga, kam nevojë për",
+          "uk": "залежати від",
+          "ar": "يعتمد على",
+          "fa": "وابسته بودن به"
+        },
+        {
+          "de": "erzeugen",
+          "en": "to produce, to generate",
+          "tr": "üretmek",
+          "sq": "prodhoj",
+          "uk": "виробляти, створювати",
+          "ar": "يُنتج",
+          "fa": "تولید کردن"
+        },
+        {
+          "de": "das Vorjahr",
+          "en": "previous year",
+          "tr": "önceki yıl",
+          "sq": "viti i kaluar",
+          "uk": "попередній рік",
+          "ar": "العام السابق",
+          "fa": "سال قبل"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum war der Neuschnee für die Skigebiete eine Erleichterung?",
+          "o": [
+            "Weil die Skipässe dadurch billiger wurden",
+            "Weil es vorher lange trocken gewesen war und dann vor allem geregnet hatte",
+            "Weil die Saison schon im Oktober begonnen hatte"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum blieb der Starttermin auf der Zugspitze zunächst offen?",
+          "o": [
+            "Weil die Bergbahn repariert wurde",
+            "Weil zu wenige Gäste erwartet wurden",
+            "Weil der Betrieb dort ganz auf Naturschnee angewiesen ist"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was ist in Winterberg besonders?",
+          "o": [
+            "Maschinen können dort sogar bei Plusgraden Schnee erzeugen.",
+            "Dort liegt das höchste Skigebiet Deutschlands.",
+            "Der Skipass kostet dort nichts."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Warten auf den Naturschnee",
+      "absaetze": [
+        "Kaum ein Wirtschaftszweig ist so sehr vom Wetter abhängig wie der Wintersport. Das zeigte sich im November 2026 einmal mehr: Nachdem es in den Alpen zu Monatsbeginn ungewöhnlich lange trocken geblieben war und milde Westluft anschließend fast nur Regen gebracht hatte, wurde der erste kräftige *Wintereinbruch* in den Skigebieten sehnlich erwartet. Für die Allgäuer Alpen wurden schließlich mehr als 25 Zentimeter Neuschnee binnen 24 Stunden vorhergesagt, gefolgt von frostigen Nächten mit bis zu minus acht Grad.",
+        "Auf der Zugspitze wurde der Saisonstart für den 27. November angesetzt; bis zum 2. Mai 2027 sollten die Lifte laufen. Das Skigebiet liegt auf dem Zugspitzplatt in einer Höhe von rund 2.000 bis 2.720 Metern und bietet überwiegend leichte bis mittelschwere Pisten. Eine Besonderheit ist der *Verzicht* auf künstliche Beschneiung: Da keine Schneekanonen eingesetzt werden, kann erst gefahren werden, wenn die natürliche Schneedecke ausreicht. Entsprechend *ungewiss* war, ob der Termin eingehalten werden konnte.",
+        "Anders ist die Lage in den Mittelgebirgen. Auch am Feldberg im Schwarzwald und in Winterberg im Sauerland wurde der 27. November als Ziel genannt. In Winterberg kommen allerdings Anlagen zum Einsatz, die selbst bei Plusgraden Schnee herstellen – eine technische Lösung, die den Betrieb besser *planbar* macht.",
+        "Für die Gäste hat die Saison ihren Preis. Dem Verband Deutscher Seilbahnen zufolge ist der Tagesskipass im Durchschnitt um 4,2 Prozent teurer geworden als im Vorwinter. Rechnet man Ausrüstung, Anreise und Verpflegung hinzu, wird ein Skitag für Familien rasch zu einer *beträchtlichen* Ausgabe."
+      ],
+      "woerter": [
+        {
+          "de": "der Wintereinbruch",
+          "en": "onset of winter, sudden arrival of winter weather",
+          "tr": "kışın aniden bastırması",
+          "sq": "ardhja e papritur e dimrit",
+          "uk": "раптовий прихід зими",
+          "ar": "حلول الشتاء المفاجئ",
+          "fa": "آغاز ناگهانی سرمای زمستان"
+        },
+        {
+          "de": "der Verzicht",
+          "en": "doing without, renunciation",
+          "tr": "vazgeçme, feragat",
+          "sq": "heqja dorë",
+          "uk": "відмова",
+          "ar": "الاستغناء، التخلّي",
+          "fa": "چشم‌پوشی، صرف‌نظر"
+        },
+        {
+          "de": "ungewiss",
+          "en": "uncertain",
+          "tr": "belirsiz",
+          "sq": "i pasigurt",
+          "uk": "невизначений, непевний",
+          "ar": "غير مؤكد",
+          "fa": "نامعلوم، نامطمئن"
+        },
+        {
+          "de": "planbar",
+          "en": "plannable, predictable",
+          "tr": "planlanabilir",
+          "sq": "i planifikueshëm",
+          "uk": "передбачуваний, придатний до планування",
+          "ar": "قابل للتخطيط",
+          "fa": "قابل برنامه‌ریزی"
+        },
+        {
+          "de": "beträchtlich",
+          "en": "considerable",
+          "tr": "hatırı sayılır, önemli ölçüde",
+          "sq": "i konsiderueshëm",
+          "uk": "значний",
+          "ar": "كبير، معتبر",
+          "fa": "قابل توجه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum wurde der Wintereinbruch sehnlich erwartet?",
+          "o": [
+            "Weil es zuvor lange trocken gewesen war und dann fast nur geregnet hatte",
+            "Weil die Skigebiete schon seit Oktober geöffnet waren",
+            "Weil die Skipässe sonst teurer geworden wären"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was ist die Besonderheit des Skigebiets auf dem Zugspitzplatt?",
+          "o": [
+            "Es hat nur sehr schwere Pisten.",
+            "Es öffnet nur am Wochenende.",
+            "Es wird nicht künstlich beschneit."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Welchen Vorteil haben die Anlagen in Winterberg?",
+          "o": [
+            "Sie senken den Preis für den Skipass.",
+            "Sie machen den Betrieb besser planbar.",
+            "Sie ersetzen die Lifte."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Zwischen Naturschnee und Technik",
+      "absaetze": [
+        "Im November 2026 hatten die deutschen Skigebiete allen Grund zur Nervosität: Auf einen ungewöhnlich trockenen Monatsbeginn war milde Westluft gefolgt, die den Bergen statt des *ersehnten* Schnees vor allem Regen bescherte. Erst gegen Monatsende zeichnete sich eine Wende ab. Für die Allgäuer Alpen kündigten Meteorologen mehr als 25 Zentimeter Neuschnee binnen eines Tages an, danach Nachtfröste von bis zu minus acht Grad; selbst tagsüber sollten die Temperaturen meist nur zwischen null und sechs Grad liegen.",
+        "Wie unterschiedlich die Betriebe mit dieser *Unwägbarkeit* umgehen, zeigt ein Vergleich. Auf dem Zugspitzplatt, das sich unterhalb des höchsten deutschen Gipfels zwischen rund 2.000 und 2.720 Metern erstreckt, verzichtet man gänzlich auf Schneekanonen. Der für den 27. November vorgesehene Saisonstart stand folglich unter dem Vorbehalt, dass die Natur mitspiele; ob er zu halten sei, galt bis zuletzt als offen. Dafür währt der Winter dort oben lange: Bis zum 2. Mai 2027 sollten die Lifte laufen, auf Pisten, die überwiegend als leicht bis mittelschwer gelten.",
+        "In Winterberg im Sauerland, wo die Berge weitaus niedriger sind, setzt man dagegen auf Technik: Die *Beschneiung* übernehmen dort Maschinen, die selbst bei Plusgraden Schnee erzeugen, während herkömmliche Schneekanonen auf Frost angewiesen sind. Auch Winterberg nannte den 27. November als Ziel, ebenso der Feldberg im Schwarzwald, mit knapp 1.500 Metern der höchste Gipfel der deutschen Mittelgebirge. So peilten drei Gebiete denselben Tag an, obwohl ihre Voraussetzungen kaum unterschiedlicher sein könnten.",
+        "Für die Gäste waren zugleich höhere Preise angekündigt. Nach Angaben des Verbands Deutscher Seilbahnen verteuerte sich der Tagesskipass im Schnitt um 4,2 Prozent gegenüber dem Vorjahr. *Kostspielig* wird ein Skitag vor allem für Familien, die den Pass für jedes Mitglied *einzukalkulieren* haben – von Ausrüstung, Anreise und Verpflegung ganz zu schweigen."
+      ],
+      "woerter": [
+        {
+          "de": "ersehnt",
+          "en": "longed-for",
+          "tr": "özlemle beklenen",
+          "sq": "i shumëpritur",
+          "uk": "довгоочікуваний, жаданий",
+          "ar": "المنتظَر بشوق",
+          "fa": "مورد اشتیاق، چشم‌انتظار"
+        },
+        {
+          "de": "die Unwägbarkeit",
+          "en": "imponderable, unpredictability",
+          "tr": "öngörülemezlik",
+          "sq": "paparashikueshmëria",
+          "uk": "непередбачуваність",
+          "ar": "ما لا يمكن التنبؤ به",
+          "fa": "پیش‌بینی‌ناپذیری"
+        },
+        {
+          "de": "die Beschneiung",
+          "en": "artificial snowmaking",
+          "tr": "yapay karlama",
+          "sq": "prodhimi i dëborës artificiale",
+          "uk": "штучне засніження",
+          "ar": "صناعة الثلج الاصطناعي",
+          "fa": "برف‌سازی مصنوعی"
+        },
+        {
+          "de": "kostspielig",
+          "en": "costly",
+          "tr": "masraflı",
+          "sq": "i kushtueshëm",
+          "uk": "витратний, дорогий",
+          "ar": "مكلف",
+          "fa": "پرهزینه"
+        },
+        {
+          "de": "einkalkulieren",
+          "en": "to factor in",
+          "tr": "hesaba katmak",
+          "sq": "marr parasysh",
+          "uk": "враховувати",
+          "ar": "يأخذ في الحسبان",
+          "fa": "در محاسبه منظور کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Unter welchem Vorbehalt stand der Saisonstart auf dem Zugspitzplatt?",
+          "o": [
+            "Dass genügend Gäste kommen",
+            "Dass genug Naturschnee fällt",
+            "Dass die Schneekanonen rechtzeitig fertig werden"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was unterscheidet Winterberg vom Zugspitzplatt?",
+          "o": [
+            "In Winterberg erzeugen Maschinen auch bei Plusgraden Schnee.",
+            "Winterberg ist höher gelegen.",
+            "Nur auf dem Zugspitzplatt wird künstlicher Schnee erzeugt."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Worauf beziehen sich die 4,2 Prozent?",
+          "o": [
+            "Auf einen einheitlichen Preis aller Skipässe",
+            "Auf die Länge der Saison",
+            "Auf die durchschnittliche Preiserhöhung gegenüber dem Vorjahr"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

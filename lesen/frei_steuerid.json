@@ -1,0 +1,432 @@
+{
+  "id": "steuerid",
+  "kurz": "Steuer-ID",
+  "untertitel": "Tariq bekommt einen Brief mit elf Ziffern",
+  "bereich": "Ämter und Papiere",
+  "stand": "2026-12",
+  "texte": {
+    "A1": {
+      "titel": "Ein Brief für Tariq",
+      "absaetze": [
+        "Tariq wohnt seit vier Wochen in Nürnberg. Er hat seine Wohnung bei der Stadt angemeldet. Heute ist ein Brief im Briefkasten. Der Brief kommt von einem *Amt* für Steuern. Tariq öffnet ihn.",
+        "Im Brief steht eine lange Nummer. Sie hat elf *Ziffern*. Das ist seine Steuer-ID. Tariq versteht nicht alles. Er fragt seine *Nachbarin*. Sie sagt: „Die Nummer ist wichtig. Sie bleibt immer gleich.“",
+        "Am Montag beginnt Tariq eine neue Arbeit in einer *Werkstatt*. Die Chefin braucht die Nummer für den *Lohn*. Tariq macht ein Foto vom Brief. Er gibt der Chefin die Nummer. Den Brief legt er zu Hause in einen Ordner. Er wirft ihn nicht weg."
+      ],
+      "woerter": [
+        {
+          "de": "das Amt",
+          "en": "government office",
+          "tr": "resmî daire",
+          "sq": "zyra shtetërore",
+          "uk": "установа, відомство",
+          "ar": "الدائرة الحكومية",
+          "fa": "اداره"
+        },
+        {
+          "de": "die Ziffer",
+          "en": "digit",
+          "tr": "rakam",
+          "sq": "shifra",
+          "uk": "цифра",
+          "ar": "الرقم (خانة)",
+          "fa": "رقم"
+        },
+        {
+          "de": "die Nachbarin",
+          "en": "neighbour (female)",
+          "tr": "komşu (kadın)",
+          "sq": "fqinja",
+          "uk": "сусідка",
+          "ar": "الجارة",
+          "fa": "همسایه (زن)"
+        },
+        {
+          "de": "die Werkstatt",
+          "en": "workshop, garage",
+          "tr": "atölye, tamirhane",
+          "sq": "punishtja, servisi",
+          "uk": "майстерня",
+          "ar": "الورشة",
+          "fa": "تعمیرگاه، کارگاه"
+        },
+        {
+          "de": "der Lohn",
+          "en": "wage",
+          "tr": "ücret",
+          "sq": "paga",
+          "uk": "заробітна плата",
+          "ar": "الأجر",
+          "fa": "دستمزد"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was steht im Brief?",
+          "o": [
+            "Ein Termin",
+            "Eine Rechnung",
+            "Eine lange Nummer"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wen fragt Tariq?",
+          "o": [
+            "Seine Nachbarin",
+            "Seinen Bruder",
+            "Einen Kollegen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was macht Tariq mit dem Brief?",
+          "o": [
+            "Er wirft ihn weg.",
+            "Er legt ihn in einen Ordner.",
+            "Er schickt ihn zurück."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Die Nummer für die Chefin",
+      "absaetze": [
+        "Tariq ist nach Nürnberg gezogen und hat seine Wohnung angemeldet. Einige Wochen später bekam er einen Brief vom Bundeszentralamt für Steuern. Er hatte nichts *beantragt*. Der Brief kam automatisch, weil er jetzt in Deutschland gemeldet ist.",
+        "In dem Brief stand seine Steuer-ID. Das ist eine Nummer mit elf Ziffern. Die Nummer bekommt man bei der ersten Anmeldung in Deutschland. Sie *gilt* das ganze Leben. Auch nach einem Umzug bleibt sie gleich.",
+        "Danach begann Tariq seine Arbeit in einer Autowerkstatt. Die Chefin gab ihm einen *Personalbogen*. Dort musste er seine Steuer-ID eintragen, weil das Büro sie für die Lohnabrechnung braucht. Tariq fragte nach seiner Steuerklasse. Die Chefin sagte, dass er nichts tun muss. Er ist *ledig*, kinderlos und hat nur diese Arbeit. Deshalb gilt für ihn Steuerklasse I. Das Büro bekommt diese Information elektronisch. Tariq speicherte die Nummer in seinem Handy. Den Brief hat er gut *aufgehoben*."
+      ],
+      "woerter": [
+        {
+          "de": "beantragen",
+          "en": "to apply for",
+          "tr": "başvurmak, talep etmek",
+          "sq": "aplikoj për",
+          "uk": "подавати заяву на",
+          "ar": "يقدّم طلبًا للحصول على",
+          "fa": "درخواست دادن"
+        },
+        {
+          "de": "gelten",
+          "en": "to be valid",
+          "tr": "geçerli olmak",
+          "sq": "vlen",
+          "uk": "бути чинним",
+          "ar": "يسري، يكون صالحًا",
+          "fa": "اعتبار داشتن"
+        },
+        {
+          "de": "der Personalbogen",
+          "en": "personnel questionnaire (new-employee form)",
+          "tr": "personel bilgi formu",
+          "sq": "formulari i të dhënave të punonjësit",
+          "uk": "анкета працівника",
+          "ar": "استمارة بيانات الموظف",
+          "fa": "فرم مشخصات کارمند"
+        },
+        {
+          "de": "ledig",
+          "en": "single, unmarried",
+          "tr": "bekâr",
+          "sq": "beqar",
+          "uk": "неодружений",
+          "ar": "أعزب",
+          "fa": "مجرد"
+        },
+        {
+          "de": "aufheben",
+          "en": "to keep, to save",
+          "tr": "saklamak",
+          "sq": "ruaj",
+          "uk": "зберігати",
+          "ar": "يحتفظ بـ",
+          "fa": "نگه داشتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum kam der Brief?",
+          "o": [
+            "Weil Tariq in Deutschland gemeldet ist",
+            "Weil Tariq einen Antrag gestellt hat",
+            "Weil die Chefin ihn bestellt hat"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was passiert mit der Steuer-ID bei einem Umzug?",
+          "o": [
+            "Sie wird länger.",
+            "Tariq bekommt eine neue.",
+            "Sie bleibt gleich."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum gilt für Tariq Steuerklasse I?",
+          "o": [
+            "Weil er neu in der Firma ist",
+            "Weil er ledig, kinderlos und nur hier beschäftigt ist",
+            "Weil er in Nürnberg wohnt"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Ohne Nummer keine richtige Abrechnung",
+      "absaetze": [
+        "Einige Wochen nachdem Tariq seine Wohnung in Nürnberg angemeldet hatte, lag ein Brief vom Bundeszentralamt für Steuern in seinem Briefkasten. Darin wurde ihm seine steuerliche Identifikationsnummer *mitgeteilt*, die meist einfach Steuer-ID genannt wird. Tariq hatte sie nicht beantragt; sie wird jeder Person, die in Deutschland gemeldet ist, automatisch zugeschickt und bleibt ein Leben lang gleich.",
+        "Als er kurz darauf in einer Autowerkstatt anfing, bat ihn die Chefin um diese Nummer. Sie erklärte ihm, dass das Lohnbüro damit beim Finanzamt die Daten *abruft*, die es für die Abrechnung braucht, zum Beispiel die Steuerklasse. Fehlt die Nummer länger, kann es passieren, dass zunächst mehr Lohnsteuer abgezogen wird als nötig.",
+        "Tariq fragte, ob er die Steuerklasse selbst wählen müsse. Das war nicht nötig: Weil er *unverheiratet* und kinderlos ist und nur eine Stelle hat, gilt Steuerklasse I. Von der Klasse hängt ab, wie viel Lohnsteuer jeden Monat vom *Bruttolohn* abgezogen wird.",
+        "Ein Kollege erzählte, dass er seinen Brief einmal verloren hatte. Er musste die Nummer beim Bundeszentralamt neu *anfordern* und bekam sie wieder nur per Post. Tariq legte seinen Brief deshalb sofort in den Ordner mit den wichtigen Papieren und speicherte die Nummer zusätzlich in seinem Handy."
+      ],
+      "woerter": [
+        {
+          "de": "mitteilen",
+          "en": "to inform, to notify",
+          "tr": "bildirmek",
+          "sq": "njoftoj",
+          "uk": "повідомляти",
+          "ar": "يُبلّغ",
+          "fa": "اطلاع دادن"
+        },
+        {
+          "de": "abrufen",
+          "en": "to retrieve (data)",
+          "tr": "(veri) sorgulayıp almak",
+          "sq": "marr (të dhëna) nga sistemi",
+          "uk": "отримувати (дані) за запитом",
+          "ar": "يستدعي (بيانات)",
+          "fa": "(داده) فراخوانی کردن"
+        },
+        {
+          "de": "unverheiratet",
+          "en": "unmarried",
+          "tr": "evli olmayan",
+          "sq": "i pamartuar",
+          "uk": "неодружений",
+          "ar": "غير متزوج",
+          "fa": "ازدواج‌نکرده"
+        },
+        {
+          "de": "der Bruttolohn",
+          "en": "gross wage",
+          "tr": "brüt ücret",
+          "sq": "paga bruto",
+          "uk": "заробітна плата брутто",
+          "ar": "الأجر الإجمالي",
+          "fa": "دستمزد ناخالص"
+        },
+        {
+          "de": "anfordern",
+          "en": "to request",
+          "tr": "talep etmek",
+          "sq": "kërkoj",
+          "uk": "запитувати, замовляти",
+          "ar": "يطلب",
+          "fa": "درخواست کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wozu braucht das Lohnbüro die Steuer-ID?",
+          "o": [
+            "Um Tariqs Wohnung anzumelden",
+            "Um Daten für die Abrechnung abzurufen",
+            "Um den Brief neu anzufordern"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was kann passieren, wenn die Nummer länger fehlt?",
+          "o": [
+            "Es wird zunächst mehr Lohnsteuer abgezogen.",
+            "Tariq darf nicht arbeiten.",
+            "Er bekommt eine andere Nummer."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie bekam der Kollege seine Nummer wieder?",
+          "o": [
+            "Am Telefon",
+            "Von der Chefin",
+            "Per Post"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Elf Ziffern und eine römische Zahl",
+      "absaetze": [
+        "Wenige Wochen nach der Anmeldung seiner Nürnberger Wohnung wurde Tariq ein Schreiben des Bundeszentralamts für Steuern zugestellt. Es enthielt seine steuerliche Identifikationsnummer, eine elfstellige Zahl, die jeder in Deutschland gemeldeten Person ohne Antrag *zugeteilt* wird. Sie ändert sich weder bei einem Umzug noch bei einem Arbeitgeberwechsel.",
+        "Gebraucht wurde die Nummer schneller als erwartet. Bei seinem Arbeitsbeginn in einer Autowerkstatt erhielt Tariq einen Personalbogen, in den neben *Bankverbindung* und Krankenkasse auch die Steuer-ID einzutragen war. Mit ihr ruft der Arbeitgeber die sogenannten Lohnsteuerabzugsmerkmale elektronisch bei der Finanzverwaltung ab; eine Lohnsteuerkarte aus Papier gibt es nicht mehr. Liegt die Nummer nicht vor, muss unter Umständen *vorläufig* ein höherer Steuerabzug vorgenommen werden, der sich später ausgleichen lässt.",
+        "Zu diesen Merkmalen gehört die Steuerklasse. Sie hängt unter anderem vom *Familienstand* ab: Für den kinderlosen Ledigen Tariq mit nur einer Stelle gilt Steuerklasse I; manche Änderungen müssen beantragt werden. Die Chefin wies ihn darauf hin, dass die Klasse lediglich die Höhe des monatlichen Abzugs bestimmt. Die endgültige Steuer für das ganze Jahr wird erst berechnet, wenn er eine Steuererklärung abgibt.",
+        "Am Abend fotografierte Tariq das Schreiben und legte das Original in seinen Ordner. Die Nummer trug er in den Personalbogen ein, den er am nächsten Morgen in der Werkstatt abgab. Von einem Kollegen wusste er, dass eine verlorene Nummer zwar erneut angefordert werden kann, aus Gründen des Datenschutzes jedoch ausschließlich auf dem Postweg *übermittelt* wird."
+      ],
+      "woerter": [
+        {
+          "de": "zuteilen",
+          "en": "to assign, to allocate",
+          "tr": "tahsis etmek, vermek",
+          "sq": "caktoj, jap",
+          "uk": "присвоювати",
+          "ar": "يخصّص، يمنح",
+          "fa": "اختصاص دادن"
+        },
+        {
+          "de": "die Bankverbindung",
+          "en": "bank details",
+          "tr": "banka hesap bilgileri",
+          "sq": "të dhënat bankare",
+          "uk": "банківські реквізити",
+          "ar": "بيانات الحساب المصرفي",
+          "fa": "مشخصات حساب بانکی"
+        },
+        {
+          "de": "vorläufig",
+          "en": "provisionally, for the time being",
+          "tr": "geçici olarak",
+          "sq": "përkohësisht",
+          "uk": "тимчасово, попередньо",
+          "ar": "مؤقتًا",
+          "fa": "به‌طور موقت"
+        },
+        {
+          "de": "der Familienstand",
+          "en": "marital status",
+          "tr": "medeni durum",
+          "sq": "gjendja civile",
+          "uk": "сімейний стан",
+          "ar": "الحالة الاجتماعية",
+          "fa": "وضعیت تأهل"
+        },
+        {
+          "de": "übermitteln",
+          "en": "to transmit, to send",
+          "tr": "iletmek",
+          "sq": "transmetoj, dërgoj",
+          "uk": "передавати, надсилати",
+          "ar": "يرسل، ينقل",
+          "fa": "ارسال کردن، انتقال دادن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann ändert sich die Identifikationsnummer?",
+          "o": [
+            "Bei einem Umzug",
+            "Bei einem Arbeitgeberwechsel",
+            "Weder bei einem Umzug noch bei einem Arbeitgeberwechsel"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Woraus ergibt sich die Steuerklasse zunächst?",
+          "o": [
+            "Aus dem Antrag des Arbeitnehmers",
+            "Aus dem Familienstand",
+            "Aus der Bankverbindung"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was bestimmt die Steuerklasse laut der Chefin?",
+          "o": [
+            "Die Höhe des monatlichen Abzugs",
+            "Die endgültige Steuer für das Jahr",
+            "Die Zahl der Ziffern in der Nummer"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Zwei Nummern, die man nicht verwechseln sollte",
+      "absaetze": [
+        "Das Schreiben des Bundeszentralamts für Steuern, das Tariq einige Wochen nach seiner Anmeldung in Nürnberg erreichte, hätte er beinahe für Werbung gehalten. Erst beim zweiten Blick erkannte er, dass ihm darin seine steuerliche Identifikationsnummer mitgeteilt wurde. Sie werde, so hieß es, jeder im Inland gemeldeten Person von Amts wegen zugeteilt und behalte ihre Gültigkeit *zeitlebens*, unabhängig von Wohnort, Familienstand oder Beschäftigung.",
+        "Wie wichtig der unscheinbare Brief war, zeigte sich bei seinem Arbeitsantritt in einer Autowerkstatt. Die Chefin erläuterte, das Lohnbüro rufe mit der Steuer-ID sämtliche für den Lohnsteuerabzug *maßgeblichen* Angaben elektronisch ab, darunter die Steuerklasse. Könne ein Beschäftigter die Nummer nicht vorlegen, müsse der Abzug unter Umständen vorübergehend höher ausfallen. Eine Wahl habe Tariq bei der Klasse im Übrigen nicht zu treffen: Als kinderloser Lediger mit einem einzigen Arbeitsverhältnis werde er der Steuerklasse I zugeordnet. Diese lege nur fest, wie viel monatlich einbehalten werde; die *endgültige* Steuer ergebe sich erst aus der Jahresberechnung.",
+        "Im Personalbogen stieß Tariq auf ein weiteres Feld mit der Bezeichnung „Steuernummer“ und wollte dieselbe Zahl ein zweites Mal eintragen. Ein Kollege hielt ihn davon ab. Die Steuernummer, erklärte er, werde vom örtlichen Finanzamt *vergeben*, etwa wenn jemand eine Steuererklärung einreiche oder selbstständig arbeite, und könne sich bei einem Umzug ändern. Mit der Identifikationsnummer habe sie nichts zu tun. Tariq ließ das Feld leer, wie es der Kollege empfohlen hatte.",
+        "Zu Hause legte er das Schreiben in den Ordner, in dem bereits seine Meldebestätigung lag. Sollte der Brief dennoch einmal *abhandenkommen*, ließe sich die Nummer beim Bundeszentralamt erneut anfordern; zugeschickt würde sie allerdings wiederum nur per Post. Tariq klebte einen Zettel mit dem Wort „Steuer-ID“ auf das Trennblatt und stellte den Ordner zurück ins Regal."
+      ],
+      "woerter": [
+        {
+          "de": "zeitlebens",
+          "en": "for one's entire life",
+          "tr": "ömür boyu",
+          "sq": "gjatë gjithë jetës",
+          "uk": "упродовж усього життя",
+          "ar": "مدى الحياة",
+          "fa": "در تمام عمر"
+        },
+        {
+          "de": "maßgeblich",
+          "en": "relevant, decisive",
+          "tr": "belirleyici, esas alınan",
+          "sq": "përcaktues",
+          "uk": "визначальний",
+          "ar": "الحاسم، المعتمَد",
+          "fa": "تعیین‌کننده، ملاک"
+        },
+        {
+          "de": "endgültig",
+          "en": "final, definitive",
+          "tr": "kesin, nihai",
+          "sq": "përfundimtar",
+          "uk": "остаточний",
+          "ar": "نهائي",
+          "fa": "نهایی، قطعی"
+        },
+        {
+          "de": "vergeben",
+          "en": "to assign, to issue",
+          "tr": "vermek, tahsis etmek",
+          "sq": "jap, caktoj",
+          "uk": "надавати, присвоювати",
+          "ar": "يمنح، يصدر",
+          "fa": "اختصاص دادن، صادر کردن"
+        },
+        {
+          "de": "abhandenkommen",
+          "en": "to get lost, to go missing",
+          "tr": "kaybolmak",
+          "sq": "humbet",
+          "uk": "загубитися",
+          "ar": "يضيع، يُفقد",
+          "fa": "گم شدن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wofür hätte Tariq das Schreiben beinahe gehalten?",
+          "o": [
+            "Für eine Rechnung",
+            "Für Werbung",
+            "Für seine Meldebestätigung"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wer vergibt laut dem Kollegen die Steuernummer?",
+          "o": [
+            "Das örtliche Finanzamt",
+            "Das Bundeszentralamt für Steuern",
+            "Das Lohnbüro der Werkstatt"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was tat Tariq mit dem Feld „Steuernummer“?",
+          "o": [
+            "Er trug die Steuer-ID ein.",
+            "Er fragte die Chefin danach.",
+            "Er ließ es leer."
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,433 @@
+{
+  "id": "organspende",
+  "kurz": "Organspende",
+  "untertitel": "Ab 2030 gilt die Widerspruchslösung – was das bedeutet und wie man entscheidet",
+  "datum": "2026-12-10",
+  "bereich": "Gesundheit und Alltag",
+  "texte": {
+    "A1": {
+      "titel": "Ja oder Nein?",
+      "absaetze": [
+        "Elena ist 34 Jahre alt. Sie ist Krankenpflegerin in Köln. Im Dezember 2026 hört sie im Radio: In Deutschland gibt es ein neues *Gesetz* für die Organspende. Es gilt ab 2030.",
+        "Viele Menschen sind sehr krank. Sie brauchen ein neues *Organ*, zum Beispiel ein Herz oder eine *Niere*. Mehr als 8.000 Menschen *warten* in Deutschland auf ein Organ. Das dauert oft viele Jahre.",
+        "Bis jetzt ist es so: Nur wer Ja sagt, ist Spender. Ab 2030 ist es anders: Wer nicht Nein sagt, kann Spender sein. Elena denkt lange nach. Am Abend spricht sie mit ihrem Mann. Sie trifft eine *Entscheidung* und schreibt sie auf."
+      ],
+      "woerter": [
+        {
+          "de": "das Gesetz",
+          "en": "law",
+          "tr": "kanun, yasa",
+          "sq": "ligji",
+          "uk": "закон",
+          "ar": "القانون",
+          "fa": "قانون"
+        },
+        {
+          "de": "das Organ",
+          "en": "organ (of the body)",
+          "tr": "organ",
+          "sq": "organi",
+          "uk": "орган",
+          "ar": "العضو (من أعضاء الجسم)",
+          "fa": "عضو بدن"
+        },
+        {
+          "de": "die Niere",
+          "en": "kidney",
+          "tr": "böbrek",
+          "sq": "veshka",
+          "uk": "нирка",
+          "ar": "الكلية",
+          "fa": "کلیه"
+        },
+        {
+          "de": "warten (auf)",
+          "en": "to wait (for)",
+          "tr": "beklemek",
+          "sq": "pres",
+          "uk": "чекати (на)",
+          "ar": "ينتظر",
+          "fa": "منتظر بودن"
+        },
+        {
+          "de": "die Entscheidung",
+          "en": "decision",
+          "tr": "karar",
+          "sq": "vendimi",
+          "uk": "рішення",
+          "ar": "القرار",
+          "fa": "تصمیم"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist Elena von Beruf?",
+          "o": [
+            "Ärztin",
+            "Krankenpflegerin",
+            "Lehrerin"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Ab wann gilt das neue Gesetz?",
+          "o": [
+            "Ab 2030",
+            "Ab 2026",
+            "Ab 2027"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Mit wem spricht Elena am Abend?",
+          "o": [
+            "Mit ihrer Kollegin",
+            "Mit ihrer Mutter",
+            "Mit ihrem Mann"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Elena trifft eine Entscheidung",
+      "absaetze": [
+        "Elena arbeitet als Krankenpflegerin in Köln. Im Dezember 2026 las sie in der Zeitung, dass Deutschland die Regeln für die Organspende ändert. Die neuen Regeln gelten ab 2030.",
+        "Bis jetzt darf man nach dem *Tod* nur dann Organe geben, wenn man vorher Ja gesagt hat. Viele Menschen haben dafür einen Organspendeausweis. Ab 2030 ist man automatisch ein möglicher *Spender*, wenn man nicht Nein gesagt hat.",
+        "Elena kennt das Problem aus dem Krankenhaus. 2025 gab es in Deutschland nur 985 Spender. Auf der *Warteliste* standen aber über 8.000 Menschen, und mehr als 600 Patienten starben, weil kein Organ kam.",
+        "Am Wochenende sprach Elena mit ihrer Familie. Ihr Bruder wollte noch nachdenken. Elena *entschied* sich schnell. Sie *trug* ihre Entscheidung im Internet in ein Register ein. Dort kann man Ja oder Nein sagen und die Entscheidung später auch ändern."
+      ],
+      "woerter": [
+        {
+          "de": "der Tod",
+          "en": "death",
+          "tr": "ölüm",
+          "sq": "vdekja",
+          "uk": "смерть",
+          "ar": "الموت، الوفاة",
+          "fa": "مرگ"
+        },
+        {
+          "de": "der Spender",
+          "en": "donor",
+          "tr": "bağışçı",
+          "sq": "dhuruesi",
+          "uk": "донор",
+          "ar": "المتبرع",
+          "fa": "اهداکننده"
+        },
+        {
+          "de": "die Warteliste",
+          "en": "waiting list",
+          "tr": "bekleme listesi",
+          "sq": "lista e pritjes",
+          "uk": "список очікування",
+          "ar": "قائمة الانتظار",
+          "fa": "فهرست انتظار"
+        },
+        {
+          "de": "sich entscheiden (entschied sich)",
+          "en": "to decide",
+          "tr": "karar vermek",
+          "sq": "vendos",
+          "uk": "вирішувати, ухвалювати рішення",
+          "ar": "يقرر",
+          "fa": "تصمیم گرفتن"
+        },
+        {
+          "de": "eintragen (trug … ein)",
+          "en": "to enter, to register (in a list)",
+          "tr": "kaydetmek, yazdırmak",
+          "sq": "regjistroj, shënoj",
+          "uk": "вносити, записувати",
+          "ar": "يسجّل، يُدرج",
+          "fa": "ثبت کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie viele Spender gab es 2025 in Deutschland?",
+          "o": [
+            "Über 8.000",
+            "985",
+            "Mehr als 600"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was ist ab 2030 anders?",
+          "o": [
+            "Man braucht einen Organspendeausweis.",
+            "Nur Ärzte dürfen entscheiden.",
+            "Wer nicht Nein gesagt hat, ist ein möglicher Spender."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was machte Elena am Wochenende?",
+          "o": [
+            "Sie trug ihre Entscheidung in ein Register ein.",
+            "Sie arbeitete im Krankenhaus.",
+            "Sie wartete auf ein Organ."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Wer schweigt, ist Spender",
+      "absaetze": [
+        "Elena, die seit acht Jahren als Krankenpflegerin in Köln arbeitet, erfuhr im Dezember 2026 von einem neuen Gesetz: In Deutschland wird die sogenannte Widerspruchslösung bei der Organspende eingeführt. Die Regeln sollen ab 2030 gelten, und vorher soll die Bevölkerung gut informiert werden.",
+        "Bisher dürfen Ärztinnen und Ärzte nach dem Tod nur dann Organe entnehmen, wenn die Person ihre *Zustimmung* gegeben hat, zum Beispiel mit einem Organspendeausweis. Künftig ist es umgekehrt. Wer nicht *ausdrücklich* Nein sagt, gilt als möglicher Spender. Seinen *Widerspruch* kann man in einem Online-Register eintragen, das es seit März 2024 gibt. Rund 631.400 Menschen hatten sich dort bis Dezember 2026 registriert.",
+        "Die *Angehörigen* werden weiterhin gefragt, ob sie eine Erklärung der verstorbenen Person kennen. Eine eigene Entscheidung treffen sie aber nicht mehr. Für Elena ist das ein wichtiger Punkt, denn im Krankenhaus hat sie erlebt, wie schwer diese Frage für Familien in einem traurigen Moment war.",
+        "Deshalb sprach sie mit ihren Eltern, bevor sie ihre Antwort im Register *festhielt*. Ob Ja oder Nein, sagt sie, ist eine persönliche Frage. Ihr Vater wollte zuerst mehr Informationen haben, ihre Mutter hatte schon seit Jahren einen Organspendeausweis in ihrer Tasche."
+      ],
+      "woerter": [
+        {
+          "de": "die Zustimmung",
+          "en": "consent, approval",
+          "tr": "onay, rıza",
+          "sq": "pëlqimi",
+          "uk": "згода",
+          "ar": "الموافقة",
+          "fa": "رضایت، موافقت"
+        },
+        {
+          "de": "ausdrücklich",
+          "en": "explicitly",
+          "tr": "açıkça",
+          "sq": "shprehimisht",
+          "uk": "чітко, явно",
+          "ar": "صراحةً",
+          "fa": "صراحتاً"
+        },
+        {
+          "de": "der Widerspruch",
+          "en": "objection",
+          "tr": "itiraz",
+          "sq": "kundërshtimi",
+          "uk": "заперечення, відмова",
+          "ar": "الاعتراض",
+          "fa": "اعتراض"
+        },
+        {
+          "de": "die Angehörigen (Pl.)",
+          "en": "relatives, next of kin",
+          "tr": "yakınlar, akrabalar",
+          "sq": "të afërmit",
+          "uk": "родичі",
+          "ar": "الأقارب، ذوو المتوفى",
+          "fa": "بستگان"
+        },
+        {
+          "de": "festhalten (hielt … fest)",
+          "en": "to record, to put down in writing",
+          "tr": "kayda geçirmek",
+          "sq": "regjistroj, ruaj me shkrim",
+          "uk": "фіксувати, записувати",
+          "ar": "يدوّن، يثبّت كتابيًا",
+          "fa": "ثبت کردن، مکتوب کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was gilt bisher bei der Organspende?",
+          "o": [
+            "Jeder ist automatisch Spender.",
+            "Organe dürfen nur mit Zustimmung entnommen werden.",
+            "Die Angehörigen entscheiden immer allein."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was ändert sich für die Angehörigen?",
+          "o": [
+            "Sie werden nicht mehr gefragt.",
+            "Sie müssen sich im Register eintragen.",
+            "Sie treffen keine eigene Entscheidung mehr."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was machte Elena, bevor sie ihre Antwort festhielt?",
+          "o": [
+            "Sie sprach mit ihren Eltern.",
+            "Sie fragte ihren Arzt.",
+            "Sie wartete bis 2030."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Die Widerspruchslösung kommt",
+      "absaetze": [
+        "Über kaum eine Frage der Medizin ist in Deutschland so lange diskutiert worden wie über die Organspende. Im Dezember 2026 wurde schließlich ein Gesetz beschlossen, das die bisherige Regel *umkehrt*: Ab 2030 gilt die sogenannte Widerspruchslösung. Bevor das Gesetz *in Kraft tritt*, soll die Bevölkerung umfassend informiert werden.",
+        "Bis dahin gilt die Zustimmungslösung. Organe dürfen nach dem Tod nur *entnommen* werden, wenn die verstorbene Person zu Lebzeiten eingewilligt hat, etwa mit einem Organspendeausweis. Nach der neuen Regel wird dagegen jeder Mensch als möglicher Spender betrachtet, der nicht ausdrücklich widersprochen hat. Ein Nein kann im Organspende-Register hinterlegt werden, das seit März 2024 existiert; bis Dezember 2026 hatten sich dort rund 631.400 Menschen registriert. Die Angehörigen werden zwar weiterhin nach einer bekannten *Erklärung* gefragt, eine eigene Entscheidung wird ihnen jedoch nicht mehr abverlangt.",
+        "Der Hintergrund sind seit Jahren niedrige Zahlen. 2025 wurden in Deutschland nur 985 Organspenderinnen und Organspender gezählt, während über 8.000 Menschen auf der Warteliste standen. Mehr als 600 Patientinnen und Patienten starben, bevor ein passendes Organ gefunden wurde. In den meisten europäischen Ländern ist die Widerspruchslösung schon lange üblich.",
+        "Die Krankenpflegerin Elena aus Köln hat ihre Entscheidung bereits eingetragen. Sie findet es *entlastend*, dass ihre Familie im Ernstfall nicht raten muss. Ihr Bruder dagegen will sich erst noch genauer informieren, bevor er sich festlegt. Genau dafür bleibt bis 2030 Zeit, und die Entscheidung lässt sich im Register jederzeit ändern."
+      ],
+      "woerter": [
+        {
+          "de": "umkehren (kehrt … um)",
+          "en": "to reverse",
+          "tr": "tersine çevirmek",
+          "sq": "përmbys, kthej së prapthi",
+          "uk": "перевертати, змінювати на протилежне",
+          "ar": "يعكس",
+          "fa": "وارونه کردن"
+        },
+        {
+          "de": "in Kraft treten (tritt … in Kraft)",
+          "en": "to come into force",
+          "tr": "yürürlüğe girmek",
+          "sq": "hyn në fuqi",
+          "uk": "набирати чинності",
+          "ar": "يدخل حيز التنفيذ",
+          "fa": "لازم‌الاجرا شدن"
+        },
+        {
+          "de": "entnehmen (entnommen)",
+          "en": "to remove, to take out (organs)",
+          "tr": "(organ) almak",
+          "sq": "heq, marr (organe)",
+          "uk": "вилучати (органи)",
+          "ar": "يستأصل، ينتزع (الأعضاء)",
+          "fa": "برداشتن (عضو)"
+        },
+        {
+          "de": "die Erklärung",
+          "en": "declaration, statement",
+          "tr": "beyan",
+          "sq": "deklarata",
+          "uk": "заява, волевиявлення",
+          "ar": "الإعلان، التصريح",
+          "fa": "اعلامیه، اظهارنامه"
+        },
+        {
+          "de": "entlastend",
+          "en": "relieving, a relief",
+          "tr": "rahatlatıcı, yükü hafifleten",
+          "sq": "lehtësues",
+          "uk": "таке, що полегшує",
+          "ar": "مريح، يخفف العبء",
+          "fa": "آسودگی‌بخش"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo kann man sein Nein hinterlegen?",
+          "o": [
+            "Beim Hausarzt",
+            "Im Organspende-Register",
+            "Bei der Krankenkasse auf Papier"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum wurde die Regel geändert?",
+          "o": [
+            "Weil es seit Jahren zu wenige Spender gibt.",
+            "Weil das Register geschlossen wird.",
+            "Weil die Angehörigen es verlangt haben."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was findet Elena entlastend?",
+          "o": [
+            "Dass sie bis 2030 warten kann.",
+            "Dass die Ärzte allein entscheiden.",
+            "Dass ihre Familie im Ernstfall nicht raten muss."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Schweigen als Antwort?",
+      "absaetze": [
+        "Kaum ein Gesetz ist in Deutschland so lange und so leidenschaftlich umstritten gewesen wie die Neuregelung der Organspende. Im Dezember 2026 fiel schließlich die Entscheidung für die Widerspruchslösung, die ab 2030 gelten soll. Wer bis dahin nicht ausdrücklich widersprochen hat, wird künftig als möglicher Spender betrachtet – eine Umkehr der bisherigen Logik, nach der nur entnommen werden durfte, wer zu Lebzeiten eingewilligt hatte.",
+        "Die Befürworter verweisen auf die Zahlen, die seit Jahren *ernüchternd* sind: 2025 standen 985 Spenderinnen und Spendern mehr als 8.000 Menschen auf der Warteliste gegenüber, und über 600 Patientinnen und Patienten starben, während sie auf ein Organ warteten. In den meisten europäischen Ländern ist die Widerspruchslösung längst Normalität. Kritiker halten dem entgegen, *Schweigen* dürfe nicht als Zustimmung *gedeutet* werden; die Gegenseite antwortete, Schweigen sei ebenso wenig eine Ablehnung.",
+        "Praktisch ändert sich auch die Rolle der Angehörigen. Sie werden zwar weiterhin gefragt, ob ihnen eine Erklärung der verstorbenen Person bekannt sei, eine eigene Entscheidung wird ihnen aber nicht mehr *aufgebürdet*. Ein Nein lässt sich im Organspende-Register hinterlegen, das seit März 2024 besteht und in dem bis Dezember 2026 rund 631.400 Menschen ihre Haltung festgehalten hatten. Bevor das Gesetz in Kraft tritt, soll die Bevölkerung umfassend informiert werden.",
+        "Für die Kölner Krankenpflegerin Elena war die Debatte weniger *abstrakt*, als sie für viele andere sein mag. Sie hat am Krankenbett erlebt, wie Familien in den schwersten Stunden über eine Frage entscheiden mussten, die niemand mit ihnen besprochen hatte. Ihre eigene Antwort hat sie inzwischen eingetragen und mit ihrer Familie geteilt. Ob jemand Ja oder Nein sage, sei letztlich zweitrangig, meint sie; entscheidend sei, dass die Antwort nicht erst in einer Ausnahmesituation von anderen erraten werden müsse."
+      ],
+      "woerter": [
+        {
+          "de": "ernüchternd",
+          "en": "sobering",
+          "tr": "hayal kırıklığı yaratan, ayıltıcı",
+          "sq": "zhgënjyes, kthjellues",
+          "uk": "невтішний, тверезий",
+          "ar": "مُخيِّب، يعيد إلى الواقع",
+          "fa": "ناامیدکننده، هشداردهنده"
+        },
+        {
+          "de": "das Schweigen",
+          "en": "silence",
+          "tr": "sessizlik, susma",
+          "sq": "heshtja",
+          "uk": "мовчання",
+          "ar": "الصمت",
+          "fa": "سکوت"
+        },
+        {
+          "de": "deuten (als)",
+          "en": "to interpret (as)",
+          "tr": "(olarak) yorumlamak",
+          "sq": "interpretoj (si)",
+          "uk": "тлумачити (як)",
+          "ar": "يفسّر (على أنه)",
+          "fa": "تعبیر کردن (به‌عنوان)"
+        },
+        {
+          "de": "aufbürden (bürdet … auf)",
+          "en": "to burden someone with, to impose",
+          "tr": "yüklemek, sırtına yüklemek",
+          "sq": "ngarkoj (me barrë)",
+          "uk": "покладати (тягар) на когось",
+          "ar": "يُحمّل (عبئًا)",
+          "fa": "تحمیل کردن (بار)"
+        },
+        {
+          "de": "abstrakt",
+          "en": "abstract",
+          "tr": "soyut",
+          "sq": "abstrakt",
+          "uk": "абстрактний",
+          "ar": "مجرّد",
+          "fa": "انتزاعی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welches Argument nennen die Befürworter?",
+          "o": [
+            "Die Zahlen sind seit Jahren ernüchternd.",
+            "Schweigen ist keine Zustimmung.",
+            "Die Angehörigen sollen mehr entscheiden."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie verändert sich die Rolle der Angehörigen?",
+          "o": [
+            "Sie müssen das Register führen.",
+            "Sie müssen keine eigene Entscheidung mehr treffen.",
+            "Sie werden gar nicht mehr gefragt."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum war die Debatte für Elena weniger abstrakt?",
+          "o": [
+            "Weil sie selbst auf ein Organ wartet.",
+            "Weil sie das Gesetz mitgeschrieben hat.",
+            "Weil sie am Krankenbett Familien in dieser Lage erlebt hat."
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

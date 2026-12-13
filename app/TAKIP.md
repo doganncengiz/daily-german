@@ -150,8 +150,11 @@ Her ekranı bir sonrakine geçmeden simülatörde göreceksin. Codex 2., 4. ve
 
 ## Aşama 5: App Store
 
-- [ ] **SEN** İsim (İngilizce ve Almanca iyi duyulmalı)
-- [ ] Simge ve ekran görüntüleri
+- [x] İsim: **Lexicon Atlas** (13 Aralık; önce Lesezeit seçilmişti). Uygulama
+      kimliği `com.doganncengiz.lexiconatlas`; App Store'da isim boşta mı, uygulama
+      kaydı açılınca belli olur. Alt başlık önerisi: "Read German, A1–C1"
+- [~] Simge (13 Aralık): lacivert üzerinde beyaz serif "L" ve kırmızı nokta;
+      açılış ekranı beyaz. Ekran görüntüleri: mağaza hazırlığında
 - [ ] Mağaza metni (İngilizce, Almanca)
 - [ ] Gizlilik politikası sayfası
 - [ ] **SEN** Mağazada görünecek iletişim e-postası

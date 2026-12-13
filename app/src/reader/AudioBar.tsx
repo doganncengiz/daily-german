@@ -49,7 +49,7 @@ export function AudioBar({ source, bottom, onFirstPlay, title, level, onHeight }
         if (!isCurrent()) return;
         if (status.didJustFinish || (status.duration > 0 && status.currentTime >= status.duration)) await player.seekTo(0);
         if (!isCurrent()) return;
-        if (nativePlayback) player.setActiveForLockScreen(true, { title, artist: `Daily German · ${level}` });
+        if (nativePlayback) player.setActiveForLockScreen(true, { title, artist: `Lexicon Atlas · ${level}` });
         player.play();
         if (!played.current) { played.current = true; firstPlay.current(); }
       })} style={[styles.button, styles.play]}><Text maxFontSizeMultiplier={1.6} style={styles.playLabel}>{status.playing ? 'Ⅱ' : '▶'}</Text></Pressable>

@@ -135,7 +135,8 @@ Seslendirme
       cümle; Gewusst 1-3-7-14-30 gün sonra, Nochmal aynı turda tekrar.
       iPhone: çalışıyor (13 Aralık)
 - [ ] 8. Ayarlar: çeviri dili, yazı boyutu
-- [ ] 9. Yükleme, boş, çevrimdışı ve hata durumları
+- [x] 9. Yükleme, boş, çevrimdışı ve hata durumları (13 Aralık): çevrimdışı notu,
+      yeni sürüm notu, kaydetme hataları; iPhone: çalışıyor
 
 Her ekranı bir sonrakine geçmeden simülatörde göreceksin. Codex 2., 4. ve
 7. adımdan sonra kodu inceler.
@@ -186,6 +187,7 @@ Her ekranı bir sonrakine geçmeden simülatörde göreceksin. Codex 2., 4. ve
 | Uygulama 3 | Ayrılabilen fiillerde şemaya sığmayan 46+7 eşleşme | bitti, Claude onayladı (24 test, strict build hatasız) |
 | Uygulama 4 | Onaylanan tasarımın denemeye uygulanması | bitti (11 Aralık), Claude onayladı; iPhone denemesi: beğenildi |
 | Uygulama 5 | İçeriği indirme, saklama, çevrimdışı (Claude yaptı; Codex kredisi yoktu) | bitti; iPhone: 103 konu yüklendi |
+| Uygulama 6 | Claude'un adımlarının incelemesi ve TestFlight öncesi cila (kelime silme, sağdan sola, kilit ekranında ses) | bitti, Claude inceledi (13 Aralık): 10 bulgu düzeltildi, expo-doctor 20/20; Claude açılış hızını düzeltti (her açılışta 103 dosya okunmuyor). iPhone: çalışıyor |
 | Spiel 1 | 4 deneme testi (A1, A2, B1, B2) ve `check_spiel.py` (`CODEX_SPIEL.md`) | bitti, Claude onayladı (11 Aralık) |
 | Spiel 2 | Kalan 44 test, A2 düzeltmeleri | bitti, Claude onayladı (48 test, 480 soru) |
 | Spiel 3 | Tahmin edilebilir soruların çeşitlendirilmesi | bitti, Claude onayladı (15 testte 73 soru değişti) |

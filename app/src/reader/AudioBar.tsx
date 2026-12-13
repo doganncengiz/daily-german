@@ -1,31 +1,57 @@
-import { useCallback, useState } from 'react';
+import { useCallback, useRef, useState } from 'react';
 import { Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 import { useFocusEffect } from 'expo-router';
 import { setAudioModeAsync, useAudioPlayer, useAudioPlayerStatus } from 'expo-audio';
+import Constants, { ExecutionEnvironment } from 'expo-constants';
+import type { Level } from './model';
 import { colors } from './theme';
 import type { AudioSource } from '../feed/FeedProvider';
 const time = (value: number) => `${Math.floor((value || 0) / 60)}:${String(Math.floor((value || 0) % 60)).padStart(2, '0')}`;
-export function AudioBar({ source, bottom, onFirstPlay }: { source: AudioSource; bottom: number; onFirstPlay: () => void }) {
+export function AudioBar({ source, bottom, onFirstPlay, title, level, onHeight }: { source: AudioSource; bottom: number; onFirstPlay: () => void; title: string; level: Level; onHeight: (height: number) => void }) {
   // Keep the first source for this player: a copy cached while playing is used next time.
   const [initial] = useState(source);
   const player = useAudioPlayer({ uri: initial.uri }, { updateInterval: 250 });
-  const [played, setPlayed] = useState(false);
+  const played = useRef(false);
+  const firstPlay = useRef(onFirstPlay);
+  const focused = useRef(false);
+  const generation = useRef(0);
+  const busy = useRef(false);
+  const nativePlayback = Constants.executionEnvironment !== ExecutionEnvironment.StoreClient;
   const status = useAudioPlayerStatus(player);
   const [speed, setSpeed] = useState(1);
   const [error, setError] = useState<string | null>(null);
   const { fontScale } = useWindowDimensions();
-  useFocusEffect(useCallback(() => () => { player.pause(); }, [player]));
-  async function act(action: () => void | Promise<void>) {
-    try { await action(); setError(null); } catch { setError('Audio konnte nicht abgespielt werden. Bitte erneut versuchen.'); }
+  useFocusEffect(useCallback(() => {
+    focused.current = true;
+    return () => {
+      focused.current = false;
+      generation.current++;
+      try { player.pause(); } catch { /* player may already be released */ }
+      if (nativePlayback) {
+        try { player.setActiveForLockScreen(false); } catch { /* player may already be released */ }
+      }
+    };
+  }, [player, nativePlayback]));
+  async function act(action: (isCurrent: () => boolean) => void | Promise<void>) {
+    if (busy.current || !focused.current) return;
+    busy.current = true;
+    const epoch = generation.current;
+    const isCurrent = () => focused.current && epoch === generation.current;
+    try { await action(isCurrent); if (focused.current) setError(null); } catch { if (focused.current) setError('Audio konnte nicht abgespielt werden. Bitte versuch es erneut.'); }
+    finally { busy.current = false; }
   }
-  return <View style={[styles.bar, { bottom: Math.max(bottom, 16) }]}>
+  return <View onLayout={event => onHeight(event.nativeEvent.layout.height)} style={[styles.bar, { bottom: Math.max(bottom, 16) }]}>
     <View style={styles.controls}>
-      <Pressable disabled={!status.isLoaded} accessibilityRole="button" accessibilityLabel={status.playing ? 'Pause' : 'Abspielen'} onPress={() => void act(async () => {
+      <Pressable disabled={!status.isLoaded} accessibilityRole="button" accessibilityLabel={status.playing ? 'Pause' : 'Abspielen'} onPress={() => void act(async isCurrent => {
         if (status.playing) { player.pause(); return; }
-        await setAudioModeAsync({ playsInSilentMode: true, shouldPlayInBackground: false });
+        // Expo Go has no background entitlement; native builds get lock-screen controls.
+        await setAudioModeAsync({ playsInSilentMode: true, shouldPlayInBackground: nativePlayback, interruptionMode: 'doNotMix' });
+        if (!isCurrent()) return;
         if (status.didJustFinish || (status.duration > 0 && status.currentTime >= status.duration)) await player.seekTo(0);
+        if (!isCurrent()) return;
+        if (nativePlayback) player.setActiveForLockScreen(true, { title, artist: `Daily German · ${level}` });
         player.play();
-        if (!played) { setPlayed(true); onFirstPlay(); }
+        if (!played.current) { played.current = true; firstPlay.current(); }
       })} style={[styles.button, styles.play]}><Text maxFontSizeMultiplier={1.6} style={styles.playLabel}>{status.playing ? 'Ⅱ' : '▶'}</Text></Pressable>
       <View style={styles.progress}>
         <View style={[styles.times, fontScale > 1.15 && { flexDirection: 'column', alignItems: 'flex-start' }]}><Text maxFontSizeMultiplier={1.6} style={styles.label}>Vorlesen</Text><Text maxFontSizeMultiplier={1.6} style={styles.time}>{time(status.currentTime)} / {time(status.duration)}</Text></View>

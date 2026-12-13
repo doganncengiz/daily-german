@@ -4,7 +4,84 @@ Tasks for the mobile app in `app/`. Read `app/AGENTS.md` first (brief,
 stack, design, rules). Do only the task the user names. Claude reviews the
 result and the user tests it on an iPhone with Expo Go.
 
-## Task 5: download and store the feed, work offline (status: done 2026-12-13 by Claude, Codex had no credit; report `REPORT_TASK5.md`; awaiting the iPhone test)
+## Task 6: review Claude's steps and polish the app for TestFlight (status: implemented by Codex 2026-12-13; expo-doctor, Claude review and device checks pending; report `REPORT_TASK6.md`)
+
+### Why
+
+Codex had no credit on 2026-12-13, so Claude built Phase 3 steps 2, 3, 6, 7
+and 9 alone (commits `9fdfe41`, `ac9bdef`, `961e4da`, `a80c60d`, and the
+step 9 commit after them). `app/AGENTS.md` principle 7 asks for a review by
+the other agent. Next comes a TestFlight build, so a few polish items must
+be finished first. Two parts: review, then polish. Do part A first.
+
+### Part A: review (report first, then fix)
+
+Read `REPORT_TASK5.md`, the decisions in `app/FEED.md` ("Learner data")
+and these files: `src/feed/*`, `src/reader/model.ts`,
+`src/app/(tabs)/index.tsx`, `src/app/(tabs)/words.tsx`,
+`src/app/topic/[id].tsx`, `src/app/practice.tsx`, `src/reader/AudioBar.tsx`,
+`scripts/check-feed.mjs`, `scripts/check-reader.mjs`. Look for:
+
+- Feed: a path that loses a good stored copy; a new index saved before all
+  its topics are stored; races between two syncs or an audio download and
+  the stale-audio cleanup; unbounded memory; ids or file names from the
+  network used unsafely.
+- Learner data: anything that could wipe or corrupt saved words, progress,
+  answers or the flashcard schedule (`parsePreferences`, `update` calls).
+- Reader: the "read" check (end of text visible + 10 s), questions (one
+  try, "Nochmal", `done` kept after a retry), flashcard queue.
+- React: hooks with stale closures, effects that re-run every render,
+  missing cleanup.
+
+Write each finding in the report (file, line, what goes wrong, how
+likely). Fix the ones that are clearly bugs, with a test in the check
+scripts where the logic is pure. List the rest for Claude to decide.
+
+### Part B: polish
+
+1. **Remove a saved word in the Wörter list.** Long-press a row → a
+   confirmation ("„gehen“ entfernen?" with "Entfernen" / "Abbrechen",
+   React Native `Alert`). Also make it reachable for VoiceOver (an
+   accessibility action on the row). Removing also drops its flashcard
+   schedule.
+2. **Right-to-left translations.** When the language is Arabic or Persian,
+   every translation text (word panel, Wörter list, flashcard back) is
+   right-aligned with `writingDirection: 'rtl'`; German text and the app
+   layout stay left-to-right. Check all three places and make them
+   consistent (a small shared helper is fine).
+3. **Audio keeps playing with the screen locked, with lock-screen
+   controls.** In `app.json`, set the expo-audio plugin's
+   `enableBackgroundPlayback` to `true`. In `AudioBar.tsx`, call
+   `setAudioModeAsync({ playsInSilentMode: true, shouldPlayInBackground:
+   true, interruptionMode: 'doNotMix' })` before playing, and
+   `player.setActiveForLockScreen(true, { title: <text title>, artist:
+   'Daily German · <level>' })` while it plays; turn it off when the
+   reader closes. Read `node_modules/expo-audio/build/Audio.types.d.ts`
+   for the exact API. This only works in a real build (TestFlight), not in
+   Expo Go: guard the calls so Expo Go neither crashes nor warns the user.
+   Pass the title and level from the reader to `AudioBar`.
+4. **Small consistency pass.** Every pressable target is at least 44 pt;
+   every button has an `accessibilityLabel` or visible text; German texts
+   use the same tone (du, short sentences). No new features.
+
+### Rules
+
+- Only edit inside `app/`. No new packages (no network in your sandbox).
+- Do not change the feed format, the stored data format (except removing
+  a word), the design, or `app.json` beyond the audio plugin option.
+- Keep `src/feed/sync.ts` free of Expo imports.
+
+### Checks before you finish
+
+1. `npx tsc --noEmit`, `node scripts/check-reader.mjs`,
+   `node scripts/check-feed.mjs` pass.
+2. `npx expo export --platform ios` bundles; `npx expo-doctor` passes.
+3. Report `app/REPORT_TASK6.md`: part A findings (fixed / for Claude),
+   part B changes with file and function, check results, and what the
+   user should try on the phone (the lock-screen part only after the
+   TestFlight build).
+
+## Task 5: download and store the feed, work offline (status: done 2026-12-13 by Claude, Codex had no credit; report `REPORT_TASK5.md`; tested on the iPhone, works)
 
 ### Why
 

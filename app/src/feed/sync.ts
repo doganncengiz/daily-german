@@ -16,25 +16,31 @@ const isObject = (v: unknown): v is Record<string, unknown> => !!v && typeof v =
 const isVersion = (v: unknown): v is string => typeof v === 'string' && /^[0-9a-f]{12}$/.test(v);
 const isSize = (v: unknown): v is number => typeof v === 'number' && Number.isInteger(v) && v > 0;
 // Ids end up in file names: allow only the feed's own id alphabet.
-const isId = (v: unknown): v is string => typeof v === 'string' && /^[a-z0-9][a-z0-9-]*$/.test(v);
+export const isId = (v: unknown): v is string => typeof v === 'string' && v.length <= 128 && /^[a-z0-9][a-z0-9-]*$/.test(v);
+
+export const MAX_TOPIC_BYTES = 2 * 1024 * 1024;
+export const MAX_INDEX_BYTES = 2 * 1024 * 1024;
 
 // Unknown fields are ignored (FEED.md: additive changes stay in v1).
 export function parseIndex(text: string, schema: number): ParsedIndex {
+  if (text.length > MAX_INDEX_BYTES) return { ok: false, reason: 'invalid' };
   let raw: unknown;
   try { raw = JSON.parse(text); } catch { return { ok: false, reason: 'invalid' }; }
   if (!isObject(raw)) return { ok: false, reason: 'invalid' };
   if (raw.schema !== schema) return { ok: false, reason: 'schema' };
   if (typeof raw.audioBase !== 'string' || !Array.isArray(raw.areas) || !Array.isArray(raw.topics)) return { ok: false, reason: 'invalid' };
+  try { resolveUrl(raw.audioBase, 'https://example.org/index.json'); } catch { return { ok: false, reason: 'invalid' }; }
+  if (raw.topics.length > 10000) return { ok: false, reason: 'invalid' };
   const topics: IndexRow[] = [];
   const seen = new Set<string>();
   for (const row of raw.topics) {
-    if (!isObject(row) || !isId(row.id) || seen.has(row.id) || !isVersion(row.v) || !isSize(row.bytes)
+    if (!isObject(row) || !isId(row.id) || seen.has(row.id) || !isVersion(row.v) || !isSize(row.bytes) || row.bytes > MAX_TOPIC_BYTES
       || typeof row.kurz !== 'string' || typeof row.untertitel !== 'string' || typeof row.bereich !== 'string') return { ok: false, reason: 'invalid' };
     seen.add(row.id);
     const audio: Partial<Record<Level, AudioRow>> = {};
     for (const level of LEVELS) {
       const a = isObject(row.audio) ? row.audio[level] : undefined;
-      if (isObject(a) && typeof a.file === 'string' && /^[\w.-]+\.mp3$/.test(a.file) && isSize(a.bytes) && isVersion(a.v)) {
+      if (isObject(a) && typeof a.file === 'string' && /^[\w.-]+\.mp3$/.test(a.file) && isSize(a.bytes) && a.bytes <= 50 * 1024 * 1024 && isVersion(a.v)) {
         audio[level] = { file: a.file, bytes: a.bytes, v: a.v };
       }
     }
@@ -66,17 +72,41 @@ export function mergeRows(previous: IndexRow[], next: IndexRow[], summaries: Sum
 // Checks a downloaded topic file before it may replace the stored one.
 // `digest` is the lowercase hex SHA-256 of the file's bytes.
 export function checkTopic(text: string, size: number, digest: string, row: IndexRow, schema: number): Topic {
+  if (text.length > MAX_TOPIC_BYTES || size > MAX_TOPIC_BYTES) throw new Error("Topic too large");
   if (size !== row.bytes) throw new Error(`${row.id}: ${size} bytes, index says ${row.bytes}`);
   if (!digest.toLowerCase().startsWith(row.v)) throw new Error(`${row.id}: hash does not match ${row.v}`);
   const topic: unknown = JSON.parse(text);
   if (!isObject(topic) || topic.schema !== schema || topic.id !== row.id || !isObject(topic.levels) || !isObject(topic.dict)) {
     throw new Error(`${row.id}: not a schema ${schema} topic`);
   }
-  for (const level of LEVELS) if (!isObject(topic.levels[level])) throw new Error(`${row.id}: level ${level} missing`);
+  const translations = (v: unknown) => isObject(v) && ['en', 'tr', 'sq', 'uk', 'ar', 'fa'].every(l => typeof v[l] === 'string');
+  const dict = topic.dict;
+  if (!['kurz', 'untertitel', 'bereich'].every(k => typeof topic[k] === 'string') ||
+      !Object.values(dict).every(e => isObject(e) && typeof e.lemma === 'string' && translations(e))) throw new Error('Invalid topic dictionary');
+  const segments = (v: unknown): boolean => Array.isArray(v) && v.every(s => typeof s === 'string' ||
+    (isObject(s) && typeof s.t === 'string' && typeof s.d === 'string' && Object.hasOwn(dict, s.d) &&
+      (s.kw === undefined || (Number.isInteger(s.kw) && Number(s.kw) >= 0 && Number(s.kw) < 5)) &&
+      (s.sep === undefined || (Number.isInteger(s.sep) && Number(s.sep) >= 0))));
+  for (const level of LEVELS) {
+    const r = topic.levels[level];
+    if (!isObject(r) || !segments(r.titel) || !Array.isArray(r.absaetze) || !r.absaetze.every(segments) ||
+        !Array.isArray(r.woerter) || r.woerter.length !== 5 || !r.woerter.every(w => isObject(w) && typeof w.de === 'string' && translations(w)) ||
+        !Array.isArray(r.fragen) || r.fragen.length !== 3 || !r.fragen.every(q => isObject(q) && segments(q.q) &&
+          Array.isArray(q.o) && q.o.length === 3 && q.o.every(segments) && Number.isInteger(q.c) && Number(q.c) >= 0 && Number(q.c) < 3)) {
+      throw new Error(`${row.id}: invalid level ${level}`);
+    }
+  }
   return topic as unknown as Topic;
 }
 
-export const audioName = (id: string, level: Level, v: string) => `lesen-${id}-${level}-${v}.mp3`;
+export function topicName(id: string, v: string) {
+  if (!isId(id) || !isVersion(v)) throw new Error('Invalid topic path');
+  return `${id}-${v}.json`;
+}
+export function audioName(id: string, level: Level, v: string) {
+  if (!isId(id) || !LEVELS.includes(level) || !isVersion(v)) throw new Error('Invalid audio path');
+  return `lesen-${id}-${level}-${v}.mp3`;
+}
 
 // Cached audio files that no row points at any more (re-narrated or removed).
 export function staleAudio(names: string[], rows: IndexRow[]): string[] {
@@ -89,7 +119,11 @@ export function staleAudio(names: string[], rows: IndexRow[]): string[] {
 
 // Minimal URL resolution (React Native's URL cannot resolve relative references).
 export function resolveUrl(ref: string, base: string): string {
-  if (/^[a-z][a-z0-9+.-]*:/i.test(ref)) return ref;
+  if (/[\\\s?#]/.test(ref) || ref.startsWith('//')) throw new Error('Invalid feed URL');
+  if (/^[a-z][a-z0-9+.-]*:/i.test(ref)) {
+    if (!/^https?:\/\/[^/@]+(?:\/|$)/i.test(ref)) throw new Error('Only HTTP(S) feed URLs are allowed');
+    return ref;
+  }
   const match = /^([a-z][a-z0-9+.-]*:\/\/[^/]+)(\/[^?#]*)?/i.exec(base);
   if (!match) throw new Error(`Cannot resolve against ${base}`);
   const origin = match[1];

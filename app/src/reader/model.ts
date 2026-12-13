@@ -94,8 +94,9 @@ export const progressKey = (id: string, level: Level) => `${id}:${level}`;
 export const isRead = (p: Preferences, id: string, level: Level) => !!p.progress[progressKey(id, level)]?.read;
 export const isDone = (p: Preferences, id: string, level: Level) => !!p.progress[progressKey(id, level)]?.done;
 export const answersFor = (p: Preferences, id: string, level: Level) => p.progress[progressKey(id, level)]?.answers ?? [null, null, null];
-// One try per question; when all are answered and right, the level is done (and read).
+// One try per question; when all are answered and right, the level is done; reading time is tracked separately.
 export function answer(p: Preferences, id: string, level: Level, question: number, choice: number, questions: Question[], now = new Date()): Preferences {
+  if (!Number.isInteger(question) || !questions[question] || !Number.isInteger(choice) || choice < 0 || choice >= questions[question].o.length) return p;
   const key = progressKey(id, level);
   const old = p.progress[key];
   const answers = [...(old?.answers ?? [null, null, null])];
@@ -103,7 +104,7 @@ export function answer(p: Preferences, id: string, level: Level, question: numbe
   answers[question] = choice;
   const allRight = questions.length > 0 && questions.every((q, i) => answers[i] === q.c);
   const done = !!old?.done || allRight;
-  return { ...p, progress: { ...p.progress, [key]: { read: !!old?.read || allRight, answers, updated: now.toISOString(), ...(done ? { done: true } : {}) } } };
+  return { ...p, progress: { ...p.progress, [key]: { read: !!old?.read, answers, updated: now.toISOString(), ...(done ? { done: true } : {}) } } };
 }
 export function resetAnswers(p: Preferences, id: string, level: Level): Preferences {
   const key = progressKey(id, level);
@@ -134,6 +135,7 @@ export function parsePreferences(raw: string | null, topics: Topic[] = []): Pref
   const value: unknown = JSON.parse(raw);
   if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error('Invalid preferences');
   const v = value as Record<string, unknown>;
+  if ((v.saved !== undefined && !Array.isArray(v.saved)) || (v.progress !== undefined && (!v.progress || typeof v.progress !== 'object' || Array.isArray(v.progress)))) throw new Error('Invalid learner data');
   const saved = new Map<string, SavedWord>();
   for (const item of Array.isArray(v.saved) ? v.saved : []) {
     // Preserve old lemma-only saves; recover translations where available, but
@@ -145,7 +147,7 @@ export function parsePreferences(raw: string | null, topics: Topic[] = []): Pref
     } else if (item && typeof item === 'object' && typeof item.lemma === 'string' && item.lemma.trim()) {
       const valid = item.translations && languages.every(l => typeof item.translations[l] === 'string');
       const box = Number.isInteger(item.box) && item.box >= 0 && item.box <= intervals.length ? item.box as number : undefined;
-      const due = typeof item.due === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(item.due) ? item.due : undefined;
+      const due = typeof item.due === 'string' && validDay(item.due) ? item.due : undefined;
       saved.set(item.lemma, { lemma: item.lemma, translations: valid ? Object.fromEntries(languages.map(l => [l, item.translations[l]])) as Translations : null, sentence: typeof item.sentence === 'string' ? item.sentence : '', ...(box !== undefined ? { box } : {}), ...(due ? { due } : {}) });
     }
   }
@@ -181,9 +183,33 @@ function parseProgress(raw: unknown): Record<string, Progress> {
   for (const [key, item] of Object.entries(raw as Record<string, unknown>)) {
     if (!/^[a-z0-9][a-z0-9-]*:(A1|A2|B1|B2|C1)$/.test(key) || !item || typeof item !== 'object') continue;
     const i = item as Record<string, unknown>;
-    const answers = Array.isArray(i.answers) ? i.answers.slice(0, 3).map(a => typeof a === 'number' && Number.isInteger(a) && a >= 0 ? a : null) : [];
+    const answers = Array.isArray(i.answers) ? i.answers.slice(0, 3).map(a => typeof a === 'number' && Number.isInteger(a) && a >= 0 && a < 3 ? a : null) : [];
     while (answers.length < 3) answers.push(null);
     out[key] = { read: i.read === true, answers, updated: typeof i.updated === 'string' ? i.updated : '', ...(i.done === true ? { done: true } : {}) };
   }
   return out;
+}
+
+// Shared UI logic stays pure for the fixture checks.
+export function translationStyle(language: Language, ltrAlign: 'left' | 'center' = 'left') {
+  const rtl = language === 'ar' || language === 'fa';
+  return { writingDirection: rtl ? 'rtl' as const : 'ltr' as const, textAlign: rtl ? 'right' as const : ltrAlign };
+}
+export function saveSelection(p: Preferences, selection: Selection): Preferences {
+  const next = savedWord(selection);
+  const previous = p.saved.find(w => w.lemma === next.lemma);
+  if (previous?.sentence && previous.translations) return p;
+  return { ...p, saved: previous ? p.saved.map(w => w.lemma === next.lemma ? { ...w, translations: w.translations ?? next.translations, sentence: w.sentence || next.sentence } : w) : [...p.saved, next] };
+}
+export const removeSavedWord = (p: Preferences, lemma: string): Preferences => ({ ...p, saved: p.saved.filter(w => w.lemma !== lemma) });
+export const remainingQueue = (queue: string[], saved: SavedWord[]) => queue.filter(lemma => saved.some(w => w.lemma === lemma));
+export function validDay(day: string) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) return false;
+  const [y, m, d] = day.split('-').map(Number);
+  return localDay(new Date(y, m - 1, d)) === day;
+}
+export const endVisible = (y: number, viewport: number, cover: number, bottom: number) => Number.isFinite(bottom) && bottom >= y && bottom <= y + viewport - cover;
+export type ReadingClock = { elapsed: number; since: number | null };
+export function readingClock(clock: ReadingClock, active: boolean, now: number): ReadingClock {
+  return { elapsed: clock.elapsed + (clock.since === null ? 0 : Math.max(0, now - clock.since)), since: active ? now : null };
 }

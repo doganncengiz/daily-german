@@ -2,8 +2,8 @@
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
 import { AppState } from 'react-native';
 import type { Level, Topic } from '../reader/model';
-import { CONCURRENCY, INDEX_URL, REFRESH_MS, SCHEMA } from './config';
-import { audioUrl, mergeRows, parseIndex, resolveUrl, topicsToFetch, type FeedIndex, type IndexRow, type Summaries } from './sync';
+import { CONCURRENCY, INDEX_URL, REFRESH_MS } from './config';
+import { audioName, audioUrl, mergeRows, resolveUrl, topicsToFetch, type FeedIndex, type IndexRow, type Summaries } from './sync';
 import * as storage from './storage';
 
 export type FeedStatus =
@@ -12,11 +12,13 @@ export type FeedStatus =
   | { kind: 'ready' }
   | { kind: 'offline-empty' }
   | { kind: 'error-empty' };
-export type AudioSource = { uri: string; remote: boolean };
+export type AudioSource = { uri: string; remote: boolean; cache?: { id: string; level: Level; v: string; bytes: number } };
+// Shown above the list when texts exist but the last check could not update them.
+export type FeedNotice = 'offline' | 'update' | null;
 type State = {
-  status: FeedStatus; rows: IndexRow[]; areas: string[]; summaries: Summaries; refreshing: boolean;
+  status: FeedStatus; notice: FeedNotice; rows: IndexRow[]; areas: string[]; summaries: Summaries; refreshing: boolean;
   refresh: () => Promise<void>; loadTopic: (id: string) => Promise<Topic | null>;
-  audioSource: (id: string, level: Level) => AudioSource | null; cacheAudio: (id: string, level: Level) => void;
+  audioSource: (id: string, level: Level) => AudioSource | null; cacheAudio: (source: AudioSource) => void;
 };
 const Context = createContext<State | null>(null);
 
@@ -38,10 +40,15 @@ export function FeedProvider({ children }: { children: ReactNode }) {
   const [areas, setAreas] = useState<string[]>([]);
   const [summaries, setSummaries] = useState<Summaries>({});
   const [refreshing, setRefreshing] = useState(false);
+  const [notice, setNotice] = useState<FeedNotice>(null);
+  const noticeRef = useRef<FeedNotice>(null);
+  const note = useCallback((n: FeedNotice) => { noticeRef.current = n; setNotice(n); }, []);
   const local = useRef<FeedIndex | null>(null);
   const shown = useRef<IndexRow[]>([]);
   const stored = useRef<Summaries>({});
   const running = useRef<Promise<void> | null>(null);
+  const hydrated = useRef(false);
+  const mounted = useRef(true);
   const lastCheck = useRef(0);
   const audioDownloads = useRef(new Set<string>());
 
@@ -55,52 +62,63 @@ export function FeedProvider({ children }: { children: ReactNode }) {
     const hasContent = () => Object.keys(stored.current).length > 0 && shown.current.length > 0;
     let index: FeedIndex;
     try {
-      const response = await fetch(INDEX_URL, { cache: 'no-store' });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const parsed = parseIndex(await response.text(), SCHEMA);
+      const parsed = await storage.downloadIndex(INDEX_URL);
+      if (!mounted.current) return;
       if (!parsed.ok) {
         // Unknown schema or broken index: keep what the phone has.
         if (!hasContent()) setStatus({ kind: 'error-empty' });
+        else note(parsed.reason === 'schema' ? 'update' : null);
         return;
       }
       index = parsed.index;
     } catch {
+      if (!mounted.current) return;
       if (!hasContent()) setStatus({ kind: 'offline-empty' });
+      else note('offline');
       return;
     }
+    note(null);
     const fetchRows = topicsToFetch(stored.current, index);
     const firstInstall = !hasContent();
     let done = 0;
     if (firstInstall) setStatus({ kind: 'loading', done, total: fetchRows.length });
+    const candidate = { ...stored.current };
     const failed = await pool(fetchRows, CONCURRENCY, async row => {
       const summary = await storage.downloadTopic(resolveUrl(`topics/${row.id}.json`, INDEX_URL), row);
-      stored.current = { ...stored.current, [row.id]: summary };
+      candidate[row.id] = summary;
       done++;
-      if (firstInstall) setStatus({ kind: 'loading', done, total: fetchRows.length });
+      if (mounted.current && firstInstall) setStatus({ kind: 'loading', done, total: fetchRows.length });
     });
-    if (fetchRows.length) await storage.saveSummaries(stored.current).catch(() => undefined);
+    if (!mounted.current) return;
     if (failed) {
       // Keep the previous index until every topic of the new one is stored.
       if (firstInstall) setStatus({ kind: 'error-empty' });
-      else setSummaries({ ...stored.current });
       return;
     }
-    const merged = mergeRows(local.current?.topics ?? shown.current, index.topics, stored.current);
+    const merged = mergeRows(local.current?.topics ?? shown.current, index.topics, candidate);
     const saved: FeedIndex = { ...index, topics: merged };
     await storage.saveIndex(saved);
+    stored.current = candidate;
     local.current = saved;
+    await storage.saveSummaries(candidate).catch(() => undefined);
+    if (!mounted.current) return;
     show(merged, index.areas);
     setStatus({ kind: 'ready' });
+    await storage.deleteStaleTopics().catch(() => undefined);
     try { storage.deleteStaleAudio(merged); } catch { /* cache cleanup is best effort */ }
-  }, [show]);
+  }, [show, note]);
 
   const refresh = useCallback(() => {
-    if (!running.current) running.current = sync().finally(() => { running.current = null; });
+    if (!hydrated.current || !mounted.current) return Promise.resolve();
+    if (!running.current) running.current = sync().catch(() => {
+      if (mounted.current && !shown.current.length) setStatus({ kind: 'error-empty' });
+    }).finally(() => { running.current = null; });
     return running.current;
   }, [sync]);
 
   useEffect(() => {
     let active = true;
+    mounted.current = true;
     (async () => {
       try {
         storage.ensureDirs();
@@ -110,44 +128,51 @@ export function FeedProvider({ children }: { children: ReactNode }) {
         if (index) {
           local.current = index;
           show(index.topics.filter(r => s[r.id]), index.areas);
-          setStatus({ kind: 'ready' });
+          if (Object.keys(s).length) setStatus({ kind: 'ready' });
         }
       } catch { /* start as a first install */ }
-      if (active) void refresh();
+      if (active) { hydrated.current = true; void refresh(); }
     })();
     const subscription = AppState.addEventListener('change', state => {
-      if (state === 'active' && Date.now() - lastCheck.current > REFRESH_MS) void refresh();
+      // While offline, retry on every return to the app instead of waiting 30 minutes.
+      if (state === 'active' && (noticeRef.current === 'offline' || Date.now() - lastCheck.current > REFRESH_MS)) void refresh();
     });
-    return () => { active = false; subscription.remove(); };
+    return () => { active = false; mounted.current = false; subscription.remove(); };
   }, [refresh, show]);
 
   const pull = useCallback(async () => {
     setRefreshing(true);
-    try { await refresh(); } finally { setRefreshing(false); }
+    try { await refresh(); } finally { if (mounted.current) setRefreshing(false); }
   }, [refresh]);
 
-  const loadTopic = useCallback((id: string) => storage.readTopic(id).catch(() => null), []);
+  const loadTopic = useCallback(async (id: string) => {
+    const row = shown.current.find(r => r.id === id);
+    return row ? storage.readTopic(row).catch(() => null) : null;
+  }, []);
 
   const audioSource = useCallback((id: string, level: Level): AudioSource | null => {
     const row = shown.current.find(r => r.id === id);
     const audio = row?.audio[level];
     if (!row || !audio || !local.current) return null;
-    const cached = storage.cachedAudio(id, level, audio.v);
-    return cached ? { uri: cached, remote: false } : { uri: audioUrl(local.current, INDEX_URL, audio.file), remote: true };
+    const cached = storage.cachedAudio(id, level, audio.v, audio.bytes);
+    return cached ? { uri: cached, remote: false } : { uri: audioUrl(local.current, INDEX_URL, audio.file), remote: true, cache: { id, level, v: audio.v, bytes: audio.bytes } };
   }, []);
 
   // Called when remote audio starts playing: keep a copy for offline use.
-  const cacheAudio = useCallback((id: string, level: Level) => {
-    const row = shown.current.find(r => r.id === id);
-    const audio = row?.audio[level];
-    const key = `${id}-${level}`;
-    if (!audio || !local.current || audioDownloads.current.has(key)) return;
+  const cacheAudio = useCallback((source: AudioSource) => {
+    if (!source.remote || !source.cache) return;
+    const { id, level, v, bytes } = source.cache;
+    const key = audioName(id, level, v);
+    if (audioDownloads.current.has(key)) return;
     audioDownloads.current.add(key);
-    storage.downloadAudio(audioUrl(local.current, INDEX_URL, audio.file), id, level, audio.v)
-      .catch(() => undefined).finally(() => audioDownloads.current.delete(key));
+    storage.downloadAudio(source.uri, id, level, v, bytes)
+      .catch(() => undefined).finally(() => {
+        audioDownloads.current.delete(key);
+        try { storage.deleteStaleAudio(shown.current); } catch { /* best effort */ }
+      });
   }, []);
 
-  return <Context.Provider value={{ status, rows, areas, summaries, refreshing, refresh: pull, loadTopic, audioSource, cacheAudio }}>
+  return <Context.Provider value={{ status, notice, rows, areas, summaries, refreshing, refresh: pull, loadTopic, audioSource, cacheAudio }}>
     {children}
   </Context.Provider>;
 }

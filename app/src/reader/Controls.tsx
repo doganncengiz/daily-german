@@ -44,6 +44,6 @@ export const styles = StyleSheet.create({
   overlay: { flex: 1, backgroundColor: '#00000033', justifyContent: 'flex-end' },
   sheet: { backgroundColor: colors.surface, borderTopLeftRadius: 22, borderTopRightRadius: 22, padding: 24, maxHeight: '80%' },
   heading: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }, title: { fontFamily: serif, fontSize: 28, color: colors.text, flex: 1 },
-  choice: { minHeight: 52, paddingVertical: 12, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', borderBottomWidth: StyleSheet.hairlineWidth, borderColor: colors.border, gap: 12 },
+  choice: { minWidth: 44, minHeight: 52, paddingVertical: 12, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', borderBottomWidth: StyleSheet.hairlineWidth, borderColor: colors.border, gap: 12 },
   choiceText: { fontSize: 17, color: colors.text, flex: 1 },
 });

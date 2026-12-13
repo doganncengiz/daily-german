@@ -44,6 +44,8 @@ export default function Home() {
   if (status.kind !== 'ready') return <FeedState status={status} retry={() => void feed.refresh()} top={insets.top} />;
   return <View style={{ flex: 1, paddingTop: insets.top }}>
     <View style={styles.header}><Text maxFontSizeMultiplier={1.6} style={styles.title}>Lesen</Text><LevelPicker /></View>
+    {feed.notice && <Text maxFontSizeMultiplier={1.6} accessibilityRole="alert" style={styles.notice}>
+      {feed.notice === 'offline' ? 'Offline · Du liest die gespeicherten Texte. Neue Texte kommen, sobald du wieder online bist.' : 'Neue Texte brauchen eine neuere Version der App. Deine gespeicherten Texte funktionieren weiter.'}</Text>}
     <FlatList data={filtered} keyExtractor={topic => topic.id} contentContainerStyle={{ paddingBottom: 130 + insets.bottom }}
       refreshControl={<RefreshControl refreshing={feed.refreshing} onRefresh={() => void feed.refresh()} tintColor={colors.accent} />}
       ListHeaderComponent={<>
@@ -81,10 +83,11 @@ function FeedState({ status, retry, top }: { status: ReturnType<typeof useFeed>[
 }
 const styles = StyleSheet.create({
   state: { flex: 1, alignItems: 'center', paddingHorizontal: 32, gap: 14 }, stateTitle: { fontFamily: serif, fontSize: 26, fontWeight: '700', color: colors.text, textAlign: 'center' },
-  retry: { marginTop: 8, minHeight: 44, paddingHorizontal: 22, borderRadius: 22, backgroundColor: colors.accent, justifyContent: 'center' }, retryText: { color: 'white', fontSize: 16, fontWeight: '600' },
+  retry: { marginTop: 8, minWidth: 44, minHeight: 44, paddingHorizontal: 22, borderRadius: 22, backgroundColor: colors.accent, justifyContent: 'center' }, retryText: { color: 'white', fontSize: 16, fontWeight: '600' },
+  notice: { marginHorizontal: 20, marginBottom: 6, paddingHorizontal: 14, paddingVertical: 10, borderRadius: 10, backgroundColor: colors.context, color: colors.muted, fontSize: 13, lineHeight: 18 },
   header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: 20, paddingTop: 6, paddingBottom: 6 }, title: { fontFamily: serif, fontSize: 34, fontWeight: '800', letterSpacing: -0.8, color: colors.text },
   areas: { paddingHorizontal: 20, paddingTop: 8, paddingBottom: 12, gap: 14 }, area: { alignItems: 'center', gap: 7, minWidth: 62, maxWidth: 100 }, circle: { width: 58, height: 58, borderRadius: 29, backgroundColor: colors.fill, alignItems: 'center', justifyContent: 'center' }, areaLabel: { fontSize: 12, color: colors.text, textAlign: 'center' },
-  filterHeading: { paddingHorizontal: 20, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }, filterTitle: { fontSize: 13, fontWeight: '600', color: colors.muted }, edit: { minHeight: 44, justifyContent: 'center' }, editText: { color: colors.accent, fontSize: 13 },
+  filterHeading: { paddingHorizontal: 20, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }, filterTitle: { fontSize: 13, fontWeight: '600', color: colors.muted }, edit: { minWidth: 44, minHeight: 44, justifyContent: 'center' }, editText: { color: colors.accent, fontSize: 13 },
   card: { borderBottomWidth: 1, borderColor: colors.border }, row: { flexDirection: 'row', paddingRight: 20, alignItems: 'center', gap: 14 }, cardText: { paddingHorizontal: 20, paddingVertical: 18, gap: 8, flex: 1 },
   eyebrowRow: { flexDirection: 'row', alignItems: 'center', gap: 8 }, newTag: { fontSize: 10, fontWeight: '800', letterSpacing: 0.6, color: 'white', backgroundColor: colors.news, paddingHorizontal: 6, paddingVertical: 2, borderRadius: 3, overflow: 'hidden' }, done: { color: colors.accent, fontWeight: '600' },
   eyebrow: { fontSize: 11, letterSpacing: 0.6, fontWeight: '700', textTransform: 'uppercase', color: colors.accent }, headline: { fontFamily: serif, fontSize: 27, lineHeight: 32, letterSpacing: -0.4, color: colors.text }, rowTitle: { fontFamily: serif, fontSize: 21, lineHeight: 26, letterSpacing: -0.2, color: colors.text },

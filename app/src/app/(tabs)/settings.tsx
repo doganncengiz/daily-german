@@ -20,12 +20,13 @@ function Row({ label, value, onPress, last = false }: { label: string; value: st
 }
 
 export default function Settings() {
-  const { value, update } = usePreferences();
+  const { value, update, error } = usePreferences();
   const insets = useSafeAreaInsets();
   const [open, setOpen] = useState<Open>(null);
   const close = () => setOpen(null);
   return <ScrollView contentContainerStyle={[styles.page, { paddingTop: insets.top + 16, paddingBottom: insets.bottom + 140 }]}>
     <Text maxFontSizeMultiplier={1.6} style={styles.title}>Einstellungen</Text>
+    {error && <Text accessibilityRole="alert" style={{ color: colors.error, marginBottom: 16 }}>{error}</Text>}
     <View style={styles.group}>
       <Row label="Übersetzung" value={languageNames[value.language]} onPress={() => setOpen('language')} />
       <Row label="Niveau" value={value.level} onPress={() => setOpen('level')} />
@@ -47,7 +48,7 @@ const styles = StyleSheet.create({
   page: { paddingHorizontal: 20 },
   title: { fontFamily: serif, fontSize: 34, fontWeight: '700', color: colors.text, marginBottom: 24 },
   group: { backgroundColor: colors.surface, borderRadius: 14, borderWidth: StyleSheet.hairlineWidth, borderColor: colors.border, overflow: 'hidden' },
-  row: { minHeight: 52, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center', gap: 8 },
+  row: { minWidth: 44, minHeight: 52, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center', gap: 8 },
   divider: { borderBottomWidth: StyleSheet.hairlineWidth, borderColor: colors.border },
   label: { flex: 1, fontSize: 17, color: colors.text },
   value: { fontSize: 17, color: colors.muted },

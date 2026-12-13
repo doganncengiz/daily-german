@@ -1,6 +1,6 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import assert from 'node:assert/strict';
-import { selectWord, isSelected, join, parsePreferences, sentenceFor, savedWord, filterTopics, markRead, markOpened, isRead, isNew, answer, resetAnswers, isDone, answersFor, review, dueWords, addDays, localDay } from '../src/reader/model.ts';
+import { selectWord, isSelected, join, parsePreferences, sentenceFor, savedWord, filterTopics, markRead, markOpened, isRead, isNew, answer, resetAnswers, isDone, answersFor, review, dueWords, addDays, localDay, saveSelection, removeSavedWord, translationStyle, remainingQueue, endVisible, readingClock, validDay } from '../src/reader/model.ts';
 const root = new URL('../', import.meta.url);
 const files = readdirSync(new URL('feed-sample/v1/topics/', root));
 let words = 0, resolved = 0, paragraphs = 0, groups = 0, marked = 0;
@@ -114,7 +114,7 @@ console.log('Sentence boundaries, saved-word migration/round-trip and area filte
 
 // Questions (step 6): one try each, done when all right, done survives a retry.
 {
-  const qs = [{ c: 0 }, { c: 2 }, { c: 1 }];
+  const qs = [0, 2, 1].map(c => ({ c, q: ['?'], o: [['a'], ['b'], ['c']] }));
   let p = parsePreferences(null);
   p = answer(p, 't', 'B1', 0, 0, qs);
   assert.equal(answer(p, 't', 'B1', 0, 1, qs), p, 'an answered question is locked');
@@ -125,7 +125,7 @@ console.log('Sentence boundaries, saved-word migration/round-trip and area filte
   p = resetAnswers(p, 't', 'B1');
   assert.deepEqual(answersFor(p, 't', 'B1'), [null, null, null]);
   for (const [i, q] of qs.entries()) p = answer(p, 't', 'B1', i, q.c, qs);
-  assert.ok(isDone(p, 't', 'B1') && isRead(p, 't', 'B1'), 'all right: done and read');
+  assert.ok(isDone(p, 't', 'B1') && !isRead(p, 't', 'B1'), 'quiz completion does not bypass the reading gate');
   p = resetAnswers(p, 't', 'B1');
   assert.ok(isDone(p, 't', 'B1'), 'done survives a retry');
   assert.ok(parsePreferences(JSON.stringify(p)).progress['t:B1'].done, 'done is stored');
@@ -167,3 +167,43 @@ console.log('Sentence boundaries, saved-word migration/round-trip and area filte
   assert.deepEqual([back[0].box, back[0].due, back[1].box, back[1].due], [5, addDays(t, 30), undefined, undefined], 'schedule stored; bad values dropped');
   console.log('Flashcard rules passed.');
 }
+
+// Task 6: saved-word enrichment/removal preserves unrelated learner data.
+{
+  const translations = { en: 'go', tr: 'gitmek', sq: 'shkoj', uk: 'йти', ar: 'يذهب', fa: 'رفتن' };
+  const selection = { entry: { lemma: 'gehen', ...translations }, sentence: 'Wir gehen nach Hause.' };
+  const p = { ...parsePreferences(null), saved: [{ lemma: 'gehen', translations: null, sentence: '', box: 4, due: '2026-12-20' },
+    { lemma: 'bleiben', translations, sentence: 'Wir bleiben.', box: 1, due: '2026-12-14' }], progress: { 'bahn:A1': { read: true, answers: [1, null, null], updated: 'test' } } };
+  const enriched = saveSelection(p, selection);
+  assert.equal(enriched.saved[0].box, 4);
+  assert.equal(enriched.saved[0].due, '2026-12-20');
+  assert.equal(enriched.saved[0].sentence, selection.sentence);
+  assert.equal(saveSelection(enriched, selection), enriched, 'repeat save is harmless');
+  const removed = removeSavedWord(enriched, 'gehen');
+  assert.deepEqual(removed.saved, [p.saved[1]], 'removal drops the schedule with the word');
+  assert.equal(removed.progress, p.progress, 'removal does not touch progress');
+  assert.deepEqual(remainingQueue(['gehen', 'bleiben'], removed.saved), ['bleiben'], 'removed head does not finish other cards');
+  assert.throws(() => parsePreferences('{"saved":{}}'));
+  assert.throws(() => parsePreferences('{"progress":[]}'));
+  assert.equal(validDay('2026-02-30'), false);
+  assert.equal(validDay('2028-02-29'), true);
+  const corrupted = parsePreferences(JSON.stringify({ saved: [{ ...enriched.saved[0], due: '2026-02-30' }], progress: { 'x:A1': { answers: [3, -1, 2] } } }));
+  assert.equal(corrupted.saved[0].due, undefined);
+  assert.deepEqual(corrupted.progress['x:A1'].answers, [null, null, 2]);
+  for (const language of ['ar', 'fa']) assert.deepEqual(translationStyle(language), { writingDirection: 'rtl', textAlign: 'right' });
+  assert.deepEqual(translationStyle('tr'), { writingDirection: 'ltr', textAlign: 'left' });
+}
+// Reading clock pauses while backgrounded/blurred; text end must be in view.
+{
+  assert.equal(endVisible(100, 500, 100, 500), true);
+  assert.equal(endVisible(100, 500, 100, 501), false, 'player covers the end');
+  assert.equal(endVisible(501, 500, 0, 500), false, 'already scrolled beyond the text');
+  assert.equal(endVisible(0, 500, 0, Infinity), false, 'unmeasured level cannot be read');
+  let clock = readingClock({ elapsed: 0, since: null }, true, 0);
+  clock = readingClock(clock, false, 4000);
+  clock = readingClock(clock, true, 60000);
+  assert.equal(clock.elapsed, 4000, 'background time does not count');
+  clock = readingClock(clock, true, 66000);
+  assert.equal(clock.elapsed, 10000);
+}
+console.log('Task 6 learner-data, RTL and reading-clock regressions passed.');

@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
-import { parseIndex, topicsToFetch, mergeRows, checkTopic, staleAudio, audioName, resolveUrl, audioUrl } from '../src/feed/sync.ts';
+import { parseIndex, topicsToFetch, mergeRows, checkTopic, staleAudio, audioName, resolveUrl, audioUrl, topicName, MAX_TOPIC_BYTES, MAX_INDEX_BYTES } from '../src/feed/sync.ts';
 import { summarize } from '../src/reader/model.ts';
 
 const root = new URL('../feed-sample/v1/', import.meta.url);
@@ -75,3 +75,28 @@ assert.equal(audioUrl({ audioBase: '/audio/' }, INDEX_URL, 'x.mp3'), 'https://ex
 assert.equal(resolveUrl('topics/bahn.json', INDEX_URL), 'https://example.org/daily-german/feed/v1/topics/bahn.json');
 
 console.log(`check-feed: ok (${ids.length} sample topics)`);
+
+// Task 6: fail before publishing malformed content, even with a matching hash.
+for (const mutate of [
+  t => { t.levels.A1.titel = null; },
+  t => { t.levels.B2.absaetze = [null]; },
+  t => { t.levels.C1.fragen[0].c = 3; },
+  t => { t.levels.A2.fragen[1].o = []; },
+  t => { t.levels.B1.woerter[0].ar = null; },
+  t => { t.dict[Object.keys(t.dict)[0]].lemma = null; },
+]) {
+  const t = JSON.parse(bytes.toString()); mutate(t);
+  const altered = Buffer.from(JSON.stringify(t));
+  assert.throws(() => checkTopic(altered.toString(), altered.length, sha(altered), { ...row, bytes: altered.length, v: sha(altered).slice(0, 12) }, 1));
+}
+for (const audioBase of ['file:///private/', 'javascript:alert(1)', '//evil.org/', 'https://user@evil.org/']) {
+  assert.equal(parseIndex(JSON.stringify({ ...index, audioBase }), 1).ok, false);
+}
+assert.equal(parseIndex(' '.repeat(MAX_INDEX_BYTES + 1), 1).ok, false);
+const oversized = structuredClone(index); oversized.topics[0].bytes = MAX_TOPIC_BYTES + 1;
+assert.equal(parseIndex(JSON.stringify(oversized), 1).ok, false);
+assert.throws(() => topicName('../bad', row.v));
+assert.throws(() => audioName(row.id, 'A1', '../bad'));
+assert.notEqual(topicName(row.id, row.v), topicName(row.id, 'ffffffffffff'), 'revisions cannot overwrite the committed topic');
+await import('./check-storage.mjs');
+console.log('Task 6 feed validation and recovery regressions passed.');

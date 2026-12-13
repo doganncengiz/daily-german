@@ -35,7 +35,7 @@ export default function TabLayout() {
 }
 const styles = StyleSheet.create({
   bar: { position: 'absolute', left: 20, right: 20, borderRadius: 32, backgroundColor: '#fafaf8', flexDirection: 'row', alignItems: 'stretch', padding: 6, borderWidth: 1, borderColor: '#0000000d', shadowColor: '#000', shadowOpacity: 0.12, shadowRadius: 12, shadowOffset: { width: 0, height: 6 }, elevation: 8 },
-  item: { flex: 1, minHeight: 52, borderRadius: 26, alignItems: 'center', justifyContent: 'center', gap: 3, paddingVertical: 5 },
+  item: { flex: 1, minWidth: 44, minHeight: 52, borderRadius: 26, alignItems: 'center', justifyContent: 'center', gap: 3, paddingVertical: 5 },
   label: { fontSize: 12, fontWeight: '500', color: colors.text, textAlign: 'center' },
   loading: { flex: 1, justifyContent: 'center', alignItems: 'center', gap: 12 }, error: { padding: 12, color: colors.error },
 });

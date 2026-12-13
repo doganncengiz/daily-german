@@ -479,13 +479,17 @@
     "bsp": "Ich möchte auf das Homeoffice nicht verzichten.",
     "dates": [
       "2026-09-06",
-      "2026-09-15"
+      "2026-09-15",
+      "2026-12-13"
     ],
     "sq": "të heqë dorë nga diçka",
     "tr": "-den vazgeçmek, feragat etmek",
     "uk": "відмовлятися від чогось",
     "ar": "يتخلّى عن، يستغني عن",
-    "fa": "چشم‌پوشی کردن از"
+    "fa": "چشم‌پوشی کردن از",
+    "es": "renunciar a algo, prescindir de algo",
+    "fr": "renoncer à quelque chose, se passer de quelque chose",
+    "it": "rinunciare a qualcosa"
   },
   {
     "de": "auf der Hand liegen",
@@ -8456,7 +8460,8 @@
     "dates": [
       "2026-10-03",
       "2026-10-14",
-      "2026-11-01"
+      "2026-11-01",
+      "2026-12-13"
     ],
     "sq": "norma e inflacionit",
     "tr": "enflasyon oranı",
@@ -9665,7 +9670,8 @@
     "erk": "Ein Spieler schießt zwei Tore in einem Spiel.",
     "bsp": "Caci glich mit einem Doppelpack zum 2:2 aus.",
     "dates": [
-      "2026-10-11"
+      "2026-10-11",
+      "2026-12-13"
     ],
     "sq": "dy gola nga i njëjti lojtar",
     "tr": "bir oyuncunun iki golü",
@@ -17029,5 +17035,192 @@
     "es": "el asesoramiento sobre deudas",
     "fr": "le conseil en surendettement",
     "it": "la consulenza per i debiti"
+  },
+  {
+    "de": "der Preistreiber",
+    "en": "price driver, main cause of rising prices",
+    "erk": "Etwas, das die Preise besonders stark nach oben bringt.",
+    "bsp": "Der wichtigste Preistreiber bleibt die Energie.",
+    "dates": [
+      "2026-12-13"
+    ],
+    "sq": "shkaktari kryesor i rritjes së çmimeve",
+    "tr": "fiyat artışının ana nedeni",
+    "uk": "головний чинник зростання цін",
+    "ar": "المحرك الرئيسي لارتفاع الأسعار",
+    "fa": "عامل اصلی افزایش قیمت‌ها",
+    "es": "el impulsor de los precios",
+    "fr": "le moteur de la hausse des prix",
+    "it": "il fattore che fa salire i prezzi"
+  },
+  {
+    "de": "der Kaufkraftverlust",
+    "en": "loss of purchasing power",
+    "erk": "Man bekommt für das gleiche Geld weniger als früher.",
+    "bsp": "Der Kaufkraftverlust durch höhere Preise ist beträchtlich.",
+    "dates": [
+      "2026-12-13"
+    ],
+    "sq": "humbja e fuqisë blerëse",
+    "tr": "satın alma gücü kaybı",
+    "uk": "втрата купівельної спроможності",
+    "ar": "فقدان القوة الشرائية",
+    "fa": "کاهش قدرت خرید",
+    "es": "la pérdida de poder adquisitivo",
+    "fr": "la perte de pouvoir d'achat",
+    "it": "la perdita di potere d'acquisto"
+  },
+  {
+    "de": "beträchtlich",
+    "en": "considerable, significant",
+    "erk": "Ziemlich groß, so groß, dass man es merkt.",
+    "bsp": "Die Mehrkosten für Heizöl sind beträchtlich.",
+    "dates": [
+      "2026-12-13"
+    ],
+    "sq": "i konsiderueshëm",
+    "tr": "kayda değer, epey büyük",
+    "uk": "значний",
+    "ar": "كبير، ملحوظ",
+    "fa": "قابل توجه",
+    "es": "considerable",
+    "fr": "considérable",
+    "it": "considerevole"
+  },
+  {
+    "de": "die Wirtschaftsweisen (Pl.)",
+    "en": "the German Council of Economic Experts",
+    "erk": "Fünf Professoren, die die Bundesregierung in Wirtschaftsfragen beraten.",
+    "bsp": "Die Wirtschaftsweisen rechnen 2027 mit 3,3 Prozent Inflation.",
+    "dates": [
+      "2026-12-13"
+    ],
+    "sq": "Këshilli gjerman i ekspertëve ekonomikë",
+    "tr": "Alman Ekonomi Uzmanları Konseyi",
+    "uk": "Рада економічних експертів Німеччини",
+    "ar": "مجلس الخبراء الاقتصاديين الألماني",
+    "fa": "شورای کارشناسان اقتصادی آلمان",
+    "es": "el Consejo Alemán de Expertos Económicos",
+    "fr": "le Conseil allemand des experts économiques",
+    "it": "il Consiglio tedesco degli esperti economici"
+  },
+  {
+    "de": "das Budget",
+    "en": "budget",
+    "erk": "Das Geld, das man für einen bestimmten Zweck ausgeben kann oder will.",
+    "bsp": "38 Prozent müssen ihr Budget für Weihnachten begrenzen.",
+    "dates": [
+      "2026-12-13"
+    ],
+    "sq": "buxheti",
+    "tr": "bütçe",
+    "uk": "бюджет",
+    "ar": "الميزانية",
+    "fa": "بودجه",
+    "es": "el presupuesto",
+    "fr": "le budget",
+    "it": "il budget"
+  },
+  {
+    "de": "der Gottesdienst",
+    "en": "church service",
+    "erk": "Ein Treffen in der Kirche, bei dem man gemeinsam betet und singt.",
+    "bsp": "Jeder Vierte will an Weihnachten in einen Gottesdienst gehen.",
+    "dates": [
+      "2026-12-13"
+    ],
+    "sq": "mesha, shërbesa në kishë",
+    "tr": "kilise ayini",
+    "uk": "богослужіння",
+    "ar": "القداس، الصلاة في الكنيسة",
+    "fa": "مراسم عبادت در کلیسا",
+    "es": "la misa, el oficio religioso",
+    "fr": "la messe, l'office religieux",
+    "it": "la messa, la funzione religiosa"
+  },
+  {
+    "de": "ausarten (zu etwas)",
+    "en": "to turn into something (negative), to get out of hand",
+    "erk": "Etwas wird viel größer oder anstrengender, als es sein sollte.",
+    "bsp": "Weihnachten kann schnell zu einem Organisationsprojekt ausarten.",
+    "dates": [
+      "2026-12-13"
+    ],
+    "sq": "të kthehet në diçka të tepruar",
+    "tr": "(olumsuz bir şeye) dönüşmek, çığırından çıkmak",
+    "uk": "переростати (в щось), виходити з-під контролю",
+    "ar": "يتحول إلى (شيء سلبي)، يخرج عن السيطرة",
+    "fa": "به چیزی ناخوشایند تبدیل شدن، از کنترل خارج شدن",
+    "es": "degenerar (en algo), desmadrarse",
+    "fr": "dégénérer (en quelque chose)",
+    "it": "degenerare (in qualcosa)"
+  },
+  {
+    "de": "die Besinnlichkeit",
+    "en": "peaceful, reflective mood",
+    "erk": "Eine ruhige Stimmung, in der man Zeit zum Nachdenken und Genießen hat.",
+    "bsp": "Statt Besinnlichkeit gibt es im Dezember oft Stress.",
+    "dates": [
+      "2026-12-13"
+    ],
+    "sq": "qetësia, atmosfera e qetë",
+    "tr": "huzur, dinginlik",
+    "uk": "спокій, споглядальний настрій",
+    "ar": "الهدوء والسكينة",
+    "fa": "آرامش و حال‌وهوای آرام",
+    "es": "el recogimiento, la calma",
+    "fr": "le recueillement, la sérénité",
+    "it": "il raccoglimento, la serenità"
+  },
+  {
+    "de": "überrollen",
+    "en": "to steamroll, to overwhelm",
+    "erk": "Einen Gegner klar und schnell besiegen, sodass er keine Chance hat.",
+    "bsp": "Köln hat Leipzig mit 4:1 überrollt.",
+    "dates": [
+      "2026-12-13"
+    ],
+    "sq": "mund qartë, shtyp kundërshtarin",
+    "tr": "ezip geçmek",
+    "uk": "розгромити",
+    "ar": "يكتسح",
+    "fa": "در هم کوبیدن، شکست سنگین دادن",
+    "es": "arrollar",
+    "fr": "écraser, balayer",
+    "it": "travolgere"
+  },
+  {
+    "de": "das Punktepolster",
+    "en": "points cushion, lead in points",
+    "erk": "Der Vorsprung in Punkten, der einer Mannschaft Sicherheit gibt.",
+    "bsp": "Dortmunds Punktepolster ist dünn.",
+    "dates": [
+      "2026-12-13"
+    ],
+    "sq": "avantazhi në pikë",
+    "tr": "puan farkı, puan avantajı",
+    "uk": "запас очок",
+    "ar": "فارق النقاط",
+    "fa": "اختلاف امتیاز، فاصله امتیازی",
+    "es": "el colchón de puntos",
+    "fr": "l'avance de points",
+    "it": "il vantaggio in punti"
+  },
+  {
+    "de": "nacheinander",
+    "en": "in a row, one after another",
+    "erk": "Mehrmals direkt hintereinander, ohne Pause dazwischen.",
+    "bsp": "Für Leipzig war es die zweite Niederlage nacheinander.",
+    "dates": [
+      "2026-12-13"
+    ],
+    "sq": "njëra pas tjetrës, radhazi",
+    "tr": "üst üste, art arda",
+    "uk": "поспіль",
+    "ar": "على التوالي",
+    "fa": "پشت سر هم",
+    "es": "consecutivo, seguido",
+    "fr": "d'affilée, consécutif",
+    "it": "di fila, consecutivo"
   }
 ]

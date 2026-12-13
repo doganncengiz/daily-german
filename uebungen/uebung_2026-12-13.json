@@ -1,0 +1,80 @@
+{
+  "mc": [
+    {
+      "q": "Wie hoch war die Inflationsrate im November?",
+      "o": [
+        "2,8 Prozent.",
+        "2,6 Prozent.",
+        "3,3 Prozent."
+      ],
+      "c": 1,
+      "why": "Destatis hat <b>2,6 Prozent</b> für November bestätigt. 2,8 Prozent war der Wert im Oktober, und 3,3 Prozent gab es im September – die gleiche Zahl erwarten die Wirtschaftsweisen auch für 2027."
+    },
+    {
+      "q": "Warum erwarten Fachleute für 2027 wieder mehr Inflation?",
+      "o": [
+        "Weil Strom deutlich teurer geworden ist.",
+        "Weil Butter und Milchprodukte teurer werden.",
+        "Weil unter anderem die Senkung der Energiesteuer auf Benzin und Diesel Ende Dezember ausläuft."
+      ],
+      "c": 2,
+      "why": "Ein Grund ist, dass <b>die Senkung der Energiesteuer Ende Dezember ausläuft</b>; dazu kommen höhere Steuern auf Alkohol und Tabak und höhere Zuzahlungen für Medikamente. Strom wurde laut Text um 3,9 Prozent billiger, und Butter und Milchprodukte wurden 5,6 Prozent günstiger."
+    },
+    {
+      "q": "Was nennen in der Ipsos-Umfrage 64 Prozent besonders wichtig?",
+      "o": [
+        "Das Weihnachtsessen mit Familie und Freunden.",
+        "Den Besuch auf dem Weihnachtsmarkt.",
+        "Mehr Entspannung."
+      ],
+      "c": 0,
+      "why": "64 Prozent finden <b>das Weihnachtsessen mit Familie und Freunden</b> besonders wichtig. Den Weihnachtsmarkt nennen 40 Prozent, und mehr Entspannung wünschen sich 46 Prozent."
+    },
+    {
+      "q": "Was zeigt die Umfrage für Booking.com über die Vorbereitung?",
+      "o": [
+        "19 Prozent verbringen mehr Zeit mit Vorbereiten als mit Genießen.",
+        "Ein Haushalt rechnet im Schnitt mit rund 14 Stunden Vorbereitung.",
+        "61 Prozent verzichten ganz auf die Vorbereitung."
+      ],
+      "c": 1,
+      "why": "Laut Opinium-Umfrage braucht ein Haushalt <b>im Schnitt rund 14 Stunden</b> Vorbereitung. Mehr Zeit mit Vorbereiten als mit Genießen verbringen 43 Prozent, nicht 19 – die 19 Prozent planen eine Reise. Und 61 Prozent sprechen von ihren schönsten Erinnerungen, nicht vom Verzicht."
+    },
+    {
+      "q": "Wie stand es zwischen Dortmund und Augsburg zur Pause?",
+      "o": [
+        "4:0 für Dortmund.",
+        "4:2 für Dortmund.",
+        "2:1 für Dortmund."
+      ],
+      "c": 0,
+      "why": "Zur Pause stand es schon <b>4:0</b>. 4:2 war der Endstand, weil Augsburg nach der Pause zweimal traf, und 2:1 war das Ergebnis von Stuttgart gegen Union Berlin."
+    },
+    {
+      "q": "Wer schoss für Köln zwei Tore gegen Leipzig?",
+      "o": [
+        "Said El Mala.",
+        "Francis Onyeka.",
+        "Mikey Moore."
+      ],
+      "c": 2,
+      "why": "<b>Mikey Moore</b> schaffte den Doppelpack in der 5. und 32. Minute. Said El Mala traf nur einmal, per Elfmeter, und Francis Onyeka traf zweimal – aber für Elversberg in Paderborn."
+    }
+  ],
+  "schreib": [
+    "Mein Monatsticket ist <b>um</b> zehn Euro <b>teurer</b> geworden, aber Kaffee kostet im Supermarkt etwas <b>weniger als</b> im Sommer. <span class=\"hint\">Nach dem Komparativ kommt „als“, nicht „wie“: „teurer als letztes Jahr“.</span>",
+    "Im Kurs <b>kommen</b> 60 Prozent mit dem Fahrrad, aber <b>jeder Dritte fährt</b> mit dem Bus. <span class=\"hint\">„Prozent“ + Plural: „60 Prozent kommen“; „jeder Dritte“ + Singular: „jeder Dritte fährt“.</span>",
+    "In diesem Dezember <b>verzichte</b> ich <b>auf</b> teure Geschenke, weil ich für eine Reise im Frühling spare. <span class=\"hint\">„verzichten auf“ + Akkusativ. Mit Pronomen: „Ich verzichte <i>darauf</i>“, nicht „auf es“.</span>",
+    "Für mich ist ein ruhiger Abend mit meiner Familie <b>nach wie vor</b> das Wichtigste am Jahresende. <span class=\"hint\">„nach wie vor“ steht meist direkt nach dem Verb oder dem Subjekt – nie „nach als vor“.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Bei uns feiert man vor allem …",
+      "Am wichtigsten ist mir, dass …",
+      "Was mich jedes Jahr ein bisschen stresst, ist …",
+      "Dieses Jahr verzichte ich auf …, weil …",
+      "Damit es nicht ausartet, …"
+    ],
+    "modell": "Ich komme aus der Türkei, deshalb feiere ich nicht Weihnachten, sondern vor allem Silvester. Am wichtigsten ist mir, dass meine Familie und ein paar Freunde an einem Abend zusammen sind – am liebsten alle unter einem Dach. Was mich jedes Jahr ein bisschen stresst, ist das Kochen, weil am Ende immer mehr Gäste kommen als geplant. Dieses Jahr ist mein <b>Budget</b> kleiner, deshalb <b>verzichte</b> ich <b>auf</b> teures Feuerwerk. Und damit der Abend nicht zu einem großen Projekt <b>ausartet</b>, bringt diesmal jeder Gast ein Gericht mit."
+  }
+}

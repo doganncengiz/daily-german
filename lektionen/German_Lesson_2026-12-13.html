@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 13. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:22px;
+  }
+  .badge{
+    display:inline-block;
+    padding:8px 16px;
+    border-radius:999px;
+    font-size:0.85rem;
+    font-weight:600;
+  }
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-bottom:28px;
+  }
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{
+    font-size:1.5rem;
+    font-weight:700;
+    color:var(--heading);
+    margin:0 0 20px 0;
+  }
+
+  .card{
+    position:relative;
+    background:var(--card-bg);
+    border-radius:20px;
+    padding:32px 34px;
+  }
+  .card p{
+    font-size:1.02rem;
+    line-height:1.75;
+    margin:0 0 20px 0;
+  }
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;
+    right:24px;
+    bottom:-20px;
+    width:44px;
+    height:44px;
+    border-radius:50%;
+    background:#ffffff;
+    border:1px solid var(--border-soft);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    color:#8c8778;
+    font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{
+    color:var(--label-grey);
+    font-size:0.72rem;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    font-weight:700;
+  }
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{
+    padding:14px 0;
+    border-bottom:1px solid #e9e3d2;
+  }
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    color:var(--label-grey);
+    font-weight:700;
+    margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{
+    margin-top:34px;
+    font-size:0.8rem;
+    color:#a39d8c;
+    font-style:italic;
+  }
+
+  .art-kicker{
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    font-size:0.72rem;
+    color:var(--label-grey);
+    font-weight:700;
+    margin:0 0 6px 0;
+  }
+  .art-title{
+    font-size:1.12rem;
+    font-weight:700;
+    color:var(--heading);
+    margin:0 0 14px 0;
+    line-height:1.4;
+  }
+  .card + .card{margin-top:30px;}
+  th.group{padding-top:20px;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Sonntag, 13. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+
+<section id="lese" class="panel active"><div class="label">Wochenend-Ausgabe</div><h2 class="heading">Inflation sinkt auf 2,6 Prozent, Weihnachten ohne Stress, Dortmund legt vor</h2>
+<div class="card"><h3 class="art-kicker">Wirtschaft</h3><h4 class="art-title">Inflation: 2,6 Prozent im November – doch 2027 wird es wieder teurer</h4><p>Das Leben in Deutschland wird nicht mehr ganz so schnell teurer. Das Statistische Bundesamt hat am Donnerstag bestätigt: Die Inflationsrate lag im November bei 2,6 Prozent. Im Oktober waren es noch 2,8 Prozent, im September sogar 3,3 Prozent. „Die Inflationsrate ging im November weiter zurück“, sagte Destatis-Präsidentin Ruth Brand. Der wichtigste Preistreiber bleibt aber die Energie: Sie kostete 9,6 Prozent mehr als vor einem Jahr. Heizöl war sogar um 68,8 Prozent teurer, Benzin und Diesel um 19,8 Prozent. Geholfen hat der Tankrabatt, der seit dem 1. Oktober gilt. Strom wurde dagegen um 3,9 Prozent billiger.</p><p>Bei Lebensmitteln stiegen die Preise insgesamt nur um 0,8 Prozent. Es lohnt sich aber, genau hinzusehen: Gemüse kostete 8,9 Prozent mehr, Eier sogar 15,5 Prozent. Butter und Milchprodukte wurden dagegen 5,6 Prozent günstiger. Auch Spielzeug ist billiger geworden – minus 5,3 Prozent, eine gute Nachricht kurz vor Weihnachten.</p><p>Eine Entwarnung ist das trotzdem nicht. „Der Kaufkraftverlust durch höhere Preise ist nach wie vor beträchtlich“, sagt der Ökonom Michael Heise von HQ Trust. Für 2027 rechnen die Wirtschaftsweisen wieder mit 3,3 Prozent. Ein Grund: Die Senkung der Energiesteuer auf Benzin und Diesel läuft Ende Dezember aus. Außerdem sollen die Steuern auf Alkohol und Tabak und die Zuzahlungen für Medikamente steigen.</p></div>
+<div class="card"><h3 class="art-kicker">Freizeit</h3><h4 class="art-title">Dritter Advent: Die meisten wünschen sich ein ruhigeres Fest</h4><p>Heute ist der dritte Advent, in elf Tagen ist Heiligabend. Für viele beginnt jetzt die anstrengendste Phase des Jahres: Geschenke kaufen, das Essen planen, Besuche organisieren. Dabei wünschen sich die meisten vor allem eins – Zeit mit Familie und Freunden. In einer Umfrage von Ipsos infas nennen 64 Prozent das Weihnachtsessen mit Familie und Freunden besonders wichtig. 46 Prozent wünschen sich mehr Entspannung.</p><p>Auch die Traditionen sind beliebt: 47 Prozent ist die Dekoration wichtig, 44 Prozent der Adventskranz und 40 Prozent der Besuch auf dem Weihnachtsmarkt. Jeder Vierte will an Weihnachten in einen Gottesdienst gehen. Beim Geld sind viele vorsichtig: 38 Prozent müssen wegen höherer Kosten für Energie und Lebensmittel ihr Budget begrenzen. 55 Prozent wollen höchstens 300 Euro für Geschenke ausgeben, 13 Prozent verzichten ganz darauf.</p><p>Wie viel Arbeit hinter dem Fest steckt, zeigt eine Umfrage von Opinium für Booking.com: Ein Haushalt rechnet im Schnitt mit rund 14 Stunden Vorbereitung, und 43 Prozent verbringen mehr Zeit mit Vorbereiten als mit Genießen. „Weihnachten kann schnell zu einem Organisationsprojekt ausarten“, sagt der Psychologe René Träder. „Kein Wunder, wenn sich statt Besinnlichkeit eher Stress einstellt.“ Trotzdem sagen 61 Prozent, dass zu ihren schönsten Erinnerungen die ganze Familie unter einem Dach gehört. Und 19 Prozent planen über die Feiertage eine Reise.</p></div>
+<div class="card"><h3 class="art-kicker">Sport</h3><h4 class="art-title">Dortmund legt vor, Köln überrollt Leipzig – heute muss Bayern nachziehen</h4><p>Borussia Dortmund hat am 13. Spieltag vorgelegt. Gegen den FC Augsburg gewann der BVB am Samstag 4:2 und hat jetzt 30 Punkte. Schon zur Pause stand es 4:0: Nach einem Augsburger Eigentor in der 17. Minute trafen Fábio Silva, Felix Nmecha und Serhou Guirassy. Nach der Pause verkürzte Augsburg durch Anton Kade und Fabian Rieder auf 2:4, mehr gelang aber nicht.</p><p>Die Überraschung des Tages gab es in Köln. Der 1. FC Köln schlug RB Leipzig mit 4:1. Mikey Moore schaffte einen Doppelpack (5. und 32. Minute), Said El Mala traf per Elfmeter, und Ragnar Ache machte in der 72. Minute alles klar. Für Leipzig war es nach dem 1:3 gegen Mainz die zweite Niederlage nacheinander. Union Berlin verlor auch das zweite Spiel unter Trainer Jess Thorup, diesmal 1:2 beim VfB Stuttgart. Im Duell der Aufsteiger gewann die SV Elversberg mit 4:1 in Paderborn, Francis Onyeka traf zweimal.</p><p>Dortmunds Punktepolster ist aber dünn. Bayern hat 26 Punkte und ein Spiel weniger. Heute um 17:30 Uhr spielen die Münchner in Hoffenheim – mit einem Sieg wären sie bis auf einen Punkt dran. Leverkusen (25 Punkte) spielt um 19:30 Uhr in Bremen, Freiburg (24 Punkte) schon um 15:30 Uhr in Mainz.</p><div class="next-btn" onclick="goNext()">↓</div></div>
+</section>
+<section id="vokabular" class="panel"><div class="label">Vokabular</div><h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card"><table><tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+<tr><th class="group" colspan="4">Wirtschaft</th></tr>
+<tr><td>die Inflationsrate <span class="rep">(Wiederholung)</span></td><td>inflation rate</td><td>Die Zahl, die zeigt, um wie viel Prozent die Preise in einem Jahr gestiegen sind.</td><td>Die Inflationsrate lag im November bei 2,6 Prozent.</td></tr>
+<tr><td>der Preistreiber</td><td>price driver, main cause of rising prices</td><td>Etwas, das die Preise besonders stark nach oben bringt.</td><td>Der wichtigste Preistreiber bleibt die Energie.</td></tr>
+<tr><td>der Kaufkraftverlust</td><td>loss of purchasing power</td><td>Man bekommt für das gleiche Geld weniger als früher.</td><td>Der Kaufkraftverlust durch höhere Preise ist beträchtlich.</td></tr>
+<tr><td>beträchtlich</td><td>considerable, significant</td><td>Ziemlich groß, so groß, dass man es merkt.</td><td>Die Mehrkosten für Heizöl sind beträchtlich.</td></tr>
+<tr><td>die Wirtschaftsweisen (Pl.)</td><td>the German Council of Economic Experts</td><td>Fünf Professoren, die die Bundesregierung in Wirtschaftsfragen beraten.</td><td>Die Wirtschaftsweisen rechnen 2027 mit 3,3 Prozent Inflation.</td></tr>
+<tr><th class="group" colspan="4">Freizeit</th></tr>
+<tr><td>auf etwas verzichten <span class="rep">(Wiederholung)</span></td><td>to do without something, to give something up</td><td>Etwas bewusst nicht haben oder nicht machen.</td><td>13 Prozent verzichten ganz auf Geschenke.</td></tr>
+<tr><td>das Budget</td><td>budget</td><td>Das Geld, das man für einen bestimmten Zweck ausgeben kann oder will.</td><td>38 Prozent müssen ihr Budget für Weihnachten begrenzen.</td></tr>
+<tr><td>der Gottesdienst</td><td>church service</td><td>Ein Treffen in der Kirche, bei dem man gemeinsam betet und singt.</td><td>Jeder Vierte will an Weihnachten in einen Gottesdienst gehen.</td></tr>
+<tr><td>ausarten (zu etwas)</td><td>to turn into something (negative), to get out of hand</td><td>Etwas wird viel größer oder anstrengender, als es sein sollte.</td><td>Weihnachten kann schnell zu einem Organisationsprojekt ausarten.</td></tr>
+<tr><td>die Besinnlichkeit</td><td>peaceful, reflective mood</td><td>Eine ruhige Stimmung, in der man Zeit zum Nachdenken und Genießen hat.</td><td>Statt Besinnlichkeit gibt es im Dezember oft Stress.</td></tr>
+<tr><th class="group" colspan="4">Sport</th></tr>
+<tr><td>der Doppelpack <span class="rep">(Wiederholung)</span></td><td>brace, two goals in one game</td><td>Ein Spieler schießt in einem Spiel zwei Tore.</td><td>Mikey Moore schaffte gegen Leipzig einen Doppelpack.</td></tr>
+<tr><td>überrollen</td><td>to steamroll, to overwhelm</td><td>Einen Gegner klar und schnell besiegen, sodass er keine Chance hat.</td><td>Köln hat Leipzig mit 4:1 überrollt.</td></tr>
+<tr><td>nacheinander</td><td>in a row, one after another</td><td>Mehrmals direkt hintereinander, ohne Pause dazwischen.</td><td>Für Leipzig war es die zweite Niederlage nacheinander.</td></tr>
+<tr><td>das Punktepolster</td><td>points cushion, lead in points</td><td>Der Vorsprung in Punkten, der einer Mannschaft Sicherheit gibt.</td><td>Dortmunds Punktepolster ist dünn.</td></tr>
+</table><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="ausdruecke" class="panel"><div class="label">Ausdrücke</div><h2 class="heading">Nützliche Ausdrücke</h2><div class="card"><ul class="expr"><li><b>„nach wie vor“</b> — Immer noch, wie bisher. Klingt etwas sachlicher als „immer noch“ und passt gut in E-Mails und Meetings.<br><i>Der Kaufkraftverlust ist nach wie vor beträchtlich.</i></li><li><b>„Es lohnt sich, genau hinzusehen.“</b> — Auf den ersten Blick sieht alles einfach aus, aber im Detail gibt es Unterschiede. Auch im Job: „Bei diesem Angebot lohnt es sich, genau hinzusehen.“<br><i>Es lohnt sich aber, genau hinzusehen: Gemüse kostete 8,9 Prozent mehr.</i></li><li><b>„Das ist (noch) keine Entwarnung.“</b> — Die Lage ist besser, aber die Gefahr ist nicht vorbei.<br><i>Eine Entwarnung ist das trotzdem nicht.</i></li><li><b>„im Schnitt“</b> — Im Durchschnitt; sehr häufig in der gesprochenen Sprache.<br><i>Ein Haushalt rechnet im Schnitt mit rund 14 Stunden Vorbereitung.</i></li><li><b>„Kein Wunder, wenn/dass …“</b> — Das ist ganz normal und leicht zu verstehen.<br><i>Kein Wunder, wenn sich statt Besinnlichkeit eher Stress einstellt.</i></li><li><b>„(bis auf …) dran sein“</b> — Umgangssprachlich: ganz nah hinter jemandem sein, im Sport oder bei einem Ziel.<br><i>Mit einem Sieg wären die Bayern bis auf einen Punkt dran.</i></li></ul><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="grammatik" class="panel"><div class="label">Grammatik</div><h2 class="heading">Grammatikbewusstsein</h2><div class="card"><div class="grammar-block"><p><b>Veränderungen in Prozent: „um 3,9 Prozent billiger“, „9,6 Prozent mehr als“.</b> Wenn man sagt, wie stark sich ein Preis verändert, steht der Unterschied mit „um“ vor dem Komparativ: „Strom wurde <i>um</i> 3,9 Prozent <i>billiger</i>.“ Das „um“ darf man auch weglassen: „Gemüse kostete 8,9 Prozent mehr.“ Der Vergleichspunkt kommt mit „als“: „9,6 Prozent mehr <i>als</i> vor einem Jahr.“ Ein Endpunkt dagegen mit „auf“ oder „bei“: „Die Inflation sank <i>auf</i> 2,6 Prozent“ – „Sie lag <i>bei</i> 2,6 Prozent.“ Typische Fehler: „teurer wie vor einem Jahr“ (richtig: <i>als</i>) und „die Inflation sank um 2,6 Prozent“, wenn man den neuen Wert meint.</p></div><div class="grammar-block"><p><b>„64 Prozent nennen …“ – „Jeder Vierte will …“: Singular oder Plural?</b> Bei Prozentzahlen über eins steht das Verb normalerweise im Plural: „46 Prozent <i>wünschen</i> sich mehr Entspannung.“ – „13 Prozent <i>verzichten</i> ganz darauf.“ Bei „jeder Vierte“, „jeder Dritte“ oder „jeder Siebte“ steht dagegen der Singular: „Jeder Vierte <i>will</i> in einen Gottesdienst gehen.“ Und wer die Person meint, sagt „ein Prozent der Befragten <i>ist</i> …“ – mit Singular. Typischer Fehler: „Jeder Vierte wollen …“ – „jeder“ ist immer Singular.</p></div><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="uebung" class="panel"><div class="label">Übung</div><h2 class="heading">Mini-Übung</h2><div class="card"><div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Wie hoch war die Inflationsrate im November?</li><li>Warum erwarten Fachleute für 2027 wieder mehr Inflation?</li><li>Was nennen in der Ipsos-Umfrage 64 Prozent besonders wichtig?</li><li>Was zeigt die Umfrage für Booking.com über die Vorbereitung?</li><li>Wie stand es zwischen Dortmund und Augsburg zur Pause?</li><li>Wer schoss für Köln zwei Tore gegen Leipzig?</li></ol></div><div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Beschreibe eine Preisveränderung mit „um … Prozent teurer/billiger“ oder „… Prozent mehr als“: Was ist in deinem Alltag teurer oder billiger geworden?</li><li>Schreibe einen Satz mit „… Prozent“ + Verb im Plural und einen mit „jeder Dritte/Vierte“ + Verb im Singular – zum Beispiel über deinen Kurs oder dein Team.</li><li>Benutze „auf etwas verzichten“: Worauf verzichtest du in diesem Dezember – und warum?</li><li>Benutze „nach wie vor“: Was ist für dich am Jahresende nach wie vor wichtig?</li></ol></div><div class="uebung-block"><h3>Sprechanlass</h3><p>Erzähle in fünf Sätzen: Wie verbringst du die Feiertage am Jahresende – Weihnachten, Silvester oder ein anderes Fest? Was ist dir dabei wichtig, und was stresst dich? Benutze „das Budget“, „auf etwas verzichten“ und „ausarten“.</p></div><div class="next-btn" onclick="goNext()">↓</div></div></section>
+
+<p class="source">Quellen, Stand 13. Dezember 2026: <a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html">Statistisches Bundesamt: Pressemitteilung Nr. 429, Inflationsrate im November 2026, 10. Dezember</a>; <a href="https://fashionunited.de/nachrichten/business/inflationsrate-weiter-gesunken-2027-anstieg-erwartet/2026121069742">FashionUnited / dpa: Inflationsrate weiter gesunken – 2027 Anstieg erwartet, 10. Dezember</a>; <a href="https://de.nachrichten.yahoo.com/umfrage-weihnachten-gemeinsame-zeit-familie-122728239.html">Yahoo Nachrichten / AFP: Umfrage zu Weihnachten (Ipsos infas), 3. Dezember</a>; <a href="https://www.presseportal.de/pm/81375/6396812">Booking.com / presseportal: Weihnachten mal woanders? (Opinium-Umfrage), 24. November</a>; <a href="https://www.fussballnationalmannschaft.net/fussball-heute-ergebnisse-tabelle-bundesliga-samstag-123354011.html">fussballnationalmannschaft.net: Bundesliga, 13. Spieltag, Ergebnisse und Tabelle, 12. Dezember</a>; <a href="https://www.fussballdaten.de/kalender/heute/">fussballdaten.de: Spiele am 12. Dezember 2026</a>. Für B1/B2 vereinfacht. Die Inflationsprognose für 2027 stammt aus dem dpa-Bericht; Tabellenstand vor den Sonntagsspielen.</p></div>
+
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

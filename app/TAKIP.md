@@ -120,7 +120,10 @@ Seslendirme
       Claude yazdı, Codex kredisi bitmişti; `app/REPORT_TASK5.md`). 103 konu
       ilk açılışta iner, sesler dinlerken önbelleğe alınır. iPhone: 103 konu
       yüklendi (13 Aralık)
-- [ ] 3. Yaşam alanına göre konu listesi
+- [x] 3. Yaşam alanına göre konu listesi (13 Aralık, Claude): metnin sonuna
+      gelince seviye başına "✓ Gelesen"; son 7 günün açılmamış dersleri "NEU";
+      alan simgeleri isimle eşleşiyor. iPhone: NEU (kırmızı) ve "✓ Gelesen"
+      çalışıyor (13 Aralık)
 - [ ] 4. Okuma ekranı: seviye değiştirme, kelimeye dokunma, kelime kaydetme
 - [ ] 5. Ses oynatıcı
 - [ ] 6. Sorular

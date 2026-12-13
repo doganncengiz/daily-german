@@ -57,14 +57,36 @@ export function sentenceFor(segments: Segment[], index: number): string {
 export const sizeNames = ['small', 'medium', 'large'] as const;
 export type TextSize = typeof sizeNames[number];
 export type SavedWord = { lemma: string; translations: Translations | null; sentence: string };
-export type Preferences = { level: Level; language: Language; saved: SavedWord[]; textSize: TextSize; followedAreas: string[] };
-export const defaults: Preferences = { level: 'A1', language: 'tr', saved: [], textSize: 'medium', followedAreas: [] };
+// Learner progress, keyed "<topic id>:<level>" (app/FEED.md, "Learner data"). `answers` is for step 6.
+export type Progress = { read: boolean; answers: (number | null)[]; updated: string };
+export type Preferences = {
+  level: Level; language: Language; saved: SavedWord[]; textSize: TextSize; followedAreas: string[];
+  progress: Record<string, Progress>; opened: string[];
+};
+export const defaults: Preferences = { level: 'A1', language: 'tr', saved: [], textSize: 'medium', followedAreas: [], progress: {}, opened: [] };
+export const progressKey = (id: string, level: Level) => `${id}:${level}`;
+export const isRead = (p: Preferences, id: string, level: Level) => !!p.progress[progressKey(id, level)]?.read;
+export function markRead(p: Preferences, id: string, level: Level, now = new Date()): Preferences {
+  const key = progressKey(id, level);
+  if (p.progress[key]?.read) return p;
+  const old = p.progress[key];
+  return { ...p, progress: { ...p.progress, [key]: { read: true, answers: old?.answers ?? [null, null, null], updated: now.toISOString() } } };
+}
+export const markOpened = (p: Preferences, id: string): Preferences => p.opened.includes(id) ? p : { ...p, opened: [...p.opened, id] };
+// "Neu": a dated topic from the last 7 days (today included) that was never opened.
+export function isNew(datum: string | null, id: string, opened: string[], today = new Date()): boolean {
+  if (!datum || !/^\d{4}-\d{2}-\d{2}$/.test(datum) || opened.includes(id)) return false;
+  const local = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+  const [y, m, d] = datum.split('-').map(Number);
+  const days = Math.round((local.getTime() - new Date(y, m - 1, d).getTime()) / 86400000);
+  return days >= 0 && days < 7;
+}
 export function savedWord(selection: Selection): SavedWord {
   const { lemma, en, tr, sq, uk, ar, fa } = selection.entry;
   return { lemma, translations: { en, tr, sq, uk, ar, fa }, sentence: selection.sentence };
 }
 export function parsePreferences(raw: string | null, topics: Topic[] = []): Preferences {
-  if (!raw) return { ...defaults, saved: [], followedAreas: [] };
+  if (!raw) return { ...defaults, saved: [], followedAreas: [], progress: {}, opened: [] };
   const value: unknown = JSON.parse(raw);
   if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error('Invalid preferences');
   const v = value as Record<string, unknown>;
@@ -87,6 +109,8 @@ export function parsePreferences(raw: string | null, topics: Topic[] = []): Pref
     textSize: sizeNames.includes(v.textSize as TextSize) ? v.textSize as TextSize : 'medium',
     followedAreas: Array.isArray(v.followedAreas) ? [...new Set(v.followedAreas.filter((s): s is string => typeof s === 'string'))] : [],
     saved: [...saved.values()],
+    progress: parseProgress(v.progress),
+    opened: Array.isArray(v.opened) ? [...new Set(v.opened.filter((s): s is string => typeof s === 'string'))] : [],
   };
 }
 export function filterTopics<T extends { bereich: string }>(topics: T[], area: string | null, followed: string[]): T[] {
@@ -103,4 +127,17 @@ export function summarize(topic: Topic, v: string) {
     minutes[level] = readingMinutes(topic.levels[level]);
   }
   return { v, titel, minutes };
+}
+
+function parseProgress(raw: unknown): Record<string, Progress> {
+  const out: Record<string, Progress> = {};
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return out;
+  for (const [key, item] of Object.entries(raw as Record<string, unknown>)) {
+    if (!/^[a-z0-9][a-z0-9-]*:(A1|A2|B1|B2|C1)$/.test(key) || !item || typeof item !== 'object') continue;
+    const i = item as Record<string, unknown>;
+    const answers = Array.isArray(i.answers) ? i.answers.slice(0, 3).map(a => typeof a === 'number' && Number.isInteger(a) && a >= 0 ? a : null) : [];
+    while (answers.length < 3) answers.push(null);
+    out[key] = { read: i.read === true, answers, updated: typeof i.updated === 'string' ? i.updated : '' };
+  }
+  return out;
 }

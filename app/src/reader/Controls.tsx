@@ -1,7 +1,7 @@
 import { useState, type ReactNode } from 'react';
 import { Modal, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { levels, sizeNames } from './model';
+import { levels, sizeNames, isRead } from './model';
 import { usePreferences } from './preferences';
 import { colors, serif } from './theme';
 import { Icon } from './Icon';
@@ -23,12 +23,13 @@ export function Choice({ label, selected, onPress }: { label: string; selected: 
     <Text maxFontSizeMultiplier={1.6} style={[styles.choiceText, selected && { color: colors.accent, fontWeight: '600' }]}>{label}</Text>{selected && <Icon name="check" color={colors.accent} />}
   </Pressable>;
 }
-export function LevelPicker({ outlined = false }: { outlined?: boolean }) {
+// With `topicId` (in the reader), levels already read show a mark.
+export function LevelPicker({ outlined = false, topicId }: { outlined?: boolean; topicId?: string }) {
   const { value, update } = usePreferences();
   const [open, setOpen] = useState(false);
   return <><Pressable accessibilityRole="button" accessibilityLabel={`Niveau wählen, aktuell ${value.level}`} style={styles.touch} onPress={() => setOpen(true)}>
     <Text maxFontSizeMultiplier={1.6} style={[styles.pill, outlined && styles.outlined]}>{value.level} ▾</Text>
-  </Pressable><ChoiceSheet title="Dein Niveau" visible={open} close={() => setOpen(false)}>{levels.map(level => <Choice key={level} label={level} selected={level === value.level} onPress={() => { update(p => ({ ...p, level })); setOpen(false); }} />)}</ChoiceSheet></>;
+  </Pressable><ChoiceSheet title="Dein Niveau" visible={open} close={() => setOpen(false)}>{levels.map(level => <Choice key={level} label={topicId && isRead(value, topicId, level) ? `${level}  ·  ✓ gelesen` : level} selected={level === value.level} onPress={() => { update(p => ({ ...p, level })); setOpen(false); }} />)}</ChoiceSheet></>;
 }
 export function SizePicker() {
   const { value, update } = usePreferences();

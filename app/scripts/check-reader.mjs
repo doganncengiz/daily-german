@@ -1,6 +1,6 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import assert from 'node:assert/strict';
-import { selectWord, isSelected, join, parsePreferences, sentenceFor, savedWord, filterTopics } from '../src/reader/model.ts';
+import { selectWord, isSelected, join, parsePreferences, sentenceFor, savedWord, filterTopics, markRead, markOpened, isRead, isNew } from '../src/reader/model.ts';
 const root = new URL('../', import.meta.url);
 const files = readdirSync(new URL('feed-sample/v1/topics/', root));
 let words = 0, resolved = 0, paragraphs = 0, groups = 0, marked = 0;
@@ -43,8 +43,8 @@ for (const file of files) {
     }
   }
 }
-assert.deepEqual(parsePreferences(null), { level: 'A1', language: 'tr', saved: [], textSize: 'medium', followedAreas: [] });
-assert.deepEqual(parsePreferences('{"level":"bad","language":"de","saved":["gehen","gehen",4]}'), { level: 'A1', language: 'tr', saved: [{ lemma: 'gehen', translations: null, sentence: '' }], textSize: 'medium', followedAreas: [] });
+assert.deepEqual(parsePreferences(null), { level: 'A1', language: 'tr', saved: [], textSize: 'medium', followedAreas: [], progress: {}, opened: [] });
+assert.deepEqual(parsePreferences('{"level":"bad","language":"de","saved":["gehen","gehen",4]}'), { level: 'A1', language: 'tr', saved: [{ lemma: 'gehen', translations: null, sentence: '' }], textSize: 'medium', followedAreas: [], progress: {}, opened: [] });
 assert.equal(parsePreferences('{"level":"C1","language":"ar","saved":[]}').level, 'C1');
 assert.throws(() => parsePreferences('{'));
 assert.equal(resolved, words);
@@ -92,3 +92,22 @@ assert.deepEqual(filterTopics(sampleTopics,null,['Unterwegs']), [sampleTopics[0]
 assert.deepEqual(filterTopics(sampleTopics,'Wohnen',['Unterwegs']), [sampleTopics[1]]);
 assert.deepEqual(filterTopics(sampleTopics,'Sport',[]), []);
 console.log('Sentence boundaries, saved-word migration/round-trip and area filters passed.');
+
+// Progress and "Neu" (step 3).
+{
+  let p = parsePreferences(null);
+  p = markRead(p, 'bahn', 'A2', new Date('2026-12-13T10:00:00Z'));
+  assert.ok(isRead(p, 'bahn', 'A2') && !isRead(p, 'bahn', 'B1'), 'read marks are per level');
+  assert.equal(markRead(p, 'bahn', 'A2'), p, 'marking twice changes nothing');
+  p = markOpened(markOpened(p, 'bahn'), 'bahn');
+  assert.deepEqual(p.opened, ['bahn']);
+  const back = parsePreferences(JSON.stringify(p));
+  assert.deepEqual(back.progress, { 'bahn:A2': { read: true, answers: [null, null, null], updated: '2026-12-13T10:00:00.000Z' } });
+  assert.deepEqual(parsePreferences('{"progress":{"bad key":{"read":true},"x:A1":{"read":true,"answers":[1,"a"]}}}').progress,
+    { 'x:A1': { read: true, answers: [1, null, null], updated: '' } }, 'bad progress entries are dropped or repaired');
+  const today = new Date(2026, 11, 13, 9);
+  assert.ok(isNew('2026-12-13', 'a', [], today) && isNew('2026-12-07', 'a', [], today), 'today and six days ago are new');
+  assert.ok(!isNew('2026-12-06', 'a', [], today) && !isNew('2026-12-14', 'a', [], today), 'older or future dates are not');
+  assert.ok(!isNew('2026-12-12', 'a', ['a'], today) && !isNew(null, 'a', [], today), 'opened or undated topics are not');
+  console.log('Progress and new-topic rules passed.');
+}

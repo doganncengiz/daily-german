@@ -8,7 +8,7 @@ import { useFeed } from '../../feed/FeedProvider';
 import { AudioBar } from '../../reader/AudioBar';
 import { colors, serif, textSizes } from '../../reader/theme';
 import { usePreferences } from '../../reader/preferences';
-import { isSelected, savedWord, readingMinutes, selectWord, type Segment, type Selection, type Topic } from '../../reader/model';
+import { isRead, isSelected, markOpened, markRead, savedWord, readingMinutes, selectWord, type Segment, type Selection, type Topic } from '../../reader/model';
 
 import { LevelPicker, SizePicker, languageNames } from '../../reader/Controls';
 import { Icon } from '../../reader/Icon';
@@ -46,6 +46,28 @@ function Reader({ topic }: { topic: Topic }) {
     close(); scroll.current?.scrollTo({ y: 0, animated: false });
   }, [level, close]);
   useEffect(() => { if (selection) sheet.current?.snapToIndex(0); }, [selection]);
+  useEffect(() => { update(p => markOpened(p, topic.id)); }, [topic.id]); // eslint-disable-line react-hooks/exhaustive-deps
+  // "Read" = the end of the text was on screen, and the level was open for at least 10 seconds.
+  const audioCover = source ? 96 + Math.max(insets.bottom, 16) : 0;
+  const geometry = useRef({ y: 0, viewport: 0, textBottom: Number.POSITIVE_INFINITY, cover: 0, reached: false, openedAt: Date.now() });
+  geometry.current.cover = audioCover;
+  const done = isRead(value, topic.id, level);
+  const latest = useRef({ update, id: topic.id, level, done });
+  latest.current = { update, id: topic.id, level, done };
+  const check = useCallback(() => {
+    const g = geometry.current;
+    if (g.y + g.viewport - g.cover >= g.textBottom) g.reached = true;
+    if (g.reached && !latest.current.done && Date.now() - g.openedAt >= 10000) {
+      const { update: save, id, level: l } = latest.current;
+      latest.current.done = true;
+      save(p => markRead(p, id, l));
+    }
+  }, []);
+  useEffect(() => {
+    Object.assign(geometry.current, { reached: false, openedAt: Date.now(), y: 0 });
+    const timer = setTimeout(check, 10500);
+    return () => clearTimeout(timer);
+  }, [level, check]);
   const tap = (paragraph: number, index: number) => {
     const next = selectWord(topic, level, paragraph, index);
     if (!next) return;
@@ -63,8 +85,10 @@ function Reader({ topic }: { topic: Topic }) {
   const rtl = language === 'ar' || language === 'fa';
   const isSaved = selection ? saved.some(w => w.lemma === selection.entry.lemma) : false;
   return <View style={styles.screen}>
-    <Stack.Screen options={{ title: '', headerBackTitle: 'Lesen', headerRight: () => <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}><LevelPicker outlined /><SizePicker /></View> }} />
-    <ScrollView ref={scroll} contentInsetAdjustmentBehavior="never">
+    <Stack.Screen options={{ title: '', headerBackTitle: 'Lesen', headerRight: () => <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}><LevelPicker outlined topicId={topic.id} /><SizePicker /></View> }} />
+    <ScrollView ref={scroll} contentInsetAdjustmentBehavior="never" scrollEventThrottle={250}
+      onScroll={e => { geometry.current.y = e.nativeEvent.contentOffset.y; geometry.current.viewport = e.nativeEvent.layoutMeasurement.height; check(); }}
+      onLayout={e => { geometry.current.viewport = e.nativeEvent.layout.height; check(); }}>
       <Pressable accessible={false} onPress={close} style={[styles.text, { paddingBottom: panelHeight + 48 }]}>
       <Text maxFontSizeMultiplier={1.6} style={styles.eyebrow}>{topic.bereich}</Text>
       {error && <Text maxFontSizeMultiplier={1.6} accessibilityRole="alert" style={styles.error}>{error}</Text>}
@@ -72,6 +96,8 @@ function Reader({ topic }: { topic: Topic }) {
       <Text maxFontSizeMultiplier={1.6} style={styles.subtitle}>{topic.untertitel}</Text>
       <Text maxFontSizeMultiplier={1.6} style={styles.meta}>{readingMinutes(reading)} Min. Lesezeit · Tippe auf ein Wort für die Bedeutung</Text>
       {reading.absaetze.length ? reading.absaetze.map((segments, p) => paragraph(segments, p)) : <Text maxFontSizeMultiplier={1.6}>Dieser Text ist noch leer.</Text>}
+      {/* Marks where the text ends, for the "read" check. */}
+      <View onLayout={e => { geometry.current.textBottom = e.nativeEvent.layout.y; check(); }} />
       </Pressable>
     </ScrollView>
     {source && <AudioBar key={`${topic.id}-${level}`} source={source} onFirstPlay={() => { if (source.remote) feed.cacheAudio(topic.id, level); }} bottom={insets.bottom} />}

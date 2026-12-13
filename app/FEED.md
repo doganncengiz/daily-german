@@ -141,7 +141,10 @@ Fixed now so feed changes cannot break it:
   last 7 days that were never opened).
 - Saved word: key = lemma → `{lemma, translations: {en,tr,sq,uk,ar,fa},
   from: "<id>:<level>", saved}`. Translations are copied at save time, so
-  flashcards work even if the topic changes or disappears.
+  flashcards work even if the topic changes or disappears. As built:
+  `{lemma, translations, sentence, box?, due?}`; `box`/`due` (local date)
+  schedule the flashcards: "Gewusst" moves up a box (1, 3, 7, 14, 30 days),
+  "Nochmal" starts over today.
 - Nothing stores paragraph indexes, word positions, text or file names.
 - A topic that disappears from the index stays readable from the phone's
   copy; its progress is kept.

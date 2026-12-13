@@ -64,7 +64,24 @@ export function sentenceFor(segments: Segment[], index: number): string {
 }
 export const sizeNames = ['small', 'medium', 'large'] as const;
 export type TextSize = typeof sizeNames[number];
-export type SavedWord = { lemma: string; translations: Translations | null; sentence: string };
+// `box`/`due` drive the flashcards (step 7); a word without `due` is due now.
+export type SavedWord = { lemma: string; translations: Translations | null; sentence: string; box?: number; due?: string };
+// Days until a known word comes back, by box after the answer (1 → 1 day … 5+ → 30 days).
+export const intervals = [1, 3, 7, 14, 30];
+const pad = (n: number) => String(n).padStart(2, '0');
+export const localDay = (d = new Date()) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+export function addDays(day: string, days: number) {
+  const [y, m, d] = day.split('-').map(Number);
+  return localDay(new Date(y, m - 1, d + days));
+}
+export const isDue = (word: SavedWord, today: string) => !word.due || word.due <= today;
+export const dueWords = (saved: SavedWord[], today: string) => saved.filter(w => isDue(w, today));
+// "Gewusst" moves a word up one box and schedules it; "Nochmal" starts it over (due today).
+export function review(word: SavedWord, known: boolean, today: string): SavedWord {
+  if (!known) return { ...word, box: 0, due: today };
+  const box = Math.min((word.box ?? 0) + 1, intervals.length);
+  return { ...word, box, due: addDays(today, intervals[box - 1]) };
+}
 // Learner progress, keyed "<topic id>:<level>" (app/FEED.md, "Learner data").
 // `answers`: the option chosen per question (one try each); `done`: all three were right once.
 export type Progress = { read: boolean; answers: (number | null)[]; updated: string; done?: boolean };
@@ -127,7 +144,9 @@ export function parsePreferences(raw: string | null, topics: Topic[] = []): Pref
       if (!saved.has(item)) saved.set(item, { lemma: item, translations, sentence: '' });
     } else if (item && typeof item === 'object' && typeof item.lemma === 'string' && item.lemma.trim()) {
       const valid = item.translations && languages.every(l => typeof item.translations[l] === 'string');
-      saved.set(item.lemma, { lemma: item.lemma, translations: valid ? Object.fromEntries(languages.map(l => [l, item.translations[l]])) as Translations : null, sentence: typeof item.sentence === 'string' ? item.sentence : '' });
+      const box = Number.isInteger(item.box) && item.box >= 0 && item.box <= intervals.length ? item.box as number : undefined;
+      const due = typeof item.due === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(item.due) ? item.due : undefined;
+      saved.set(item.lemma, { lemma: item.lemma, translations: valid ? Object.fromEntries(languages.map(l => [l, item.translations[l]])) as Translations : null, sentence: typeof item.sentence === 'string' ? item.sentence : '', ...(box !== undefined ? { box } : {}), ...(due ? { due } : {}) });
     }
   }
   return {

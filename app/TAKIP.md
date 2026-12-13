@@ -130,7 +130,10 @@ Seslendirme
       deneme, anında yeşil/kırmızı; üçü doğruysa "✓ Geschafft", değilse
       "Nochmal". Sorulardaki kelimelere de dokunulabiliyor. iPhone: çalışıyor
       (13 Aralık)
-- [ ] 7. Kaydedilen kelimeler ve kartlar
+- [x] 7. Kaydedilen kelimeler ve kartlar (13 Aralık, Claude): Wörter'de "12
+      Wörter heute fällig" ve Üben; ön yüz Almanca, arka yüz çeviri ve metindeki
+      cümle; Gewusst 1-3-7-14-30 gün sonra, Nochmal aynı turda tekrar.
+      iPhone: çalışıyor (13 Aralık)
 - [ ] 8. Ayarlar: çeviri dili, yazı boyutu
 - [ ] 9. Yükleme, boş, çevrimdışı ve hata durumları
 

@@ -1,6 +1,6 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import assert from 'node:assert/strict';
-import { selectWord, isSelected, join, parsePreferences, sentenceFor, savedWord, filterTopics, markRead, markOpened, isRead, isNew, answer, resetAnswers, isDone, answersFor } from '../src/reader/model.ts';
+import { selectWord, isSelected, join, parsePreferences, sentenceFor, savedWord, filterTopics, markRead, markOpened, isRead, isNew, answer, resetAnswers, isDone, answersFor, review, dueWords, addDays, localDay } from '../src/reader/model.ts';
 const root = new URL('../', import.meta.url);
 const files = readdirSync(new URL('feed-sample/v1/topics/', root));
 let words = 0, resolved = 0, paragraphs = 0, groups = 0, marked = 0;
@@ -147,4 +147,23 @@ console.log('Sentence boundaries, saved-word migration/round-trip and area filte
     }
   }
   console.log(`Question words: ${n} resolved.`);
+}
+
+// Flashcards (step 7): spaced repeats.
+{
+  const t = '2026-12-13';
+  assert.equal(addDays('2026-12-30', 3), '2027-01-02');
+  assert.equal(localDay(new Date(2026, 0, 5)), '2026-01-05');
+  let w = { lemma: 'gehen', translations: null, sentence: '' };
+  assert.deepEqual(dueWords([w], t), [w], 'a new word is due');
+  w = review(w, true, t); assert.deepEqual([w.box, w.due], [1, '2026-12-14']);
+  w = review(w, true, '2026-12-14'); assert.deepEqual([w.box, w.due], [2, '2026-12-17']);
+  assert.deepEqual(dueWords([w], '2026-12-16'), [], 'not due before its day');
+  assert.equal(dueWords([w], '2026-12-17').length, 1);
+  w = review(w, false, '2026-12-17'); assert.deepEqual([w.box, w.due], [0, '2026-12-17'], 'missed: starts over today');
+  for (let i = 0; i < 8; i++) w = review(w, true, t);
+  assert.deepEqual([w.box, w.due], [5, addDays(t, 30)], 'top box repeats every 30 days');
+  const back = parsePreferences(JSON.stringify({ saved: [w, { lemma: 'x', box: 99, due: 'soon' }] })).saved;
+  assert.deepEqual([back[0].box, back[0].due, back[1].box, back[1].due], [5, addDays(t, 30), undefined, undefined], 'schedule stored; bad values dropped');
+  console.log('Flashcard rules passed.');
 }

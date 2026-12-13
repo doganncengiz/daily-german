@@ -11,6 +11,7 @@ export default function Layout() {
     <Stack screenOptions={{ headerTintColor: colors.accent, headerStyle: { backgroundColor: colors.background }, contentStyle: { backgroundColor: colors.background }, headerShadowVisible: false }}>
       <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
       <Stack.Screen name="topic/[id]" options={{ title: 'Lesen', headerBackTitle: 'Lesen', gestureEnabled: true }} />
+      <Stack.Screen name="practice" options={{ title: 'Üben', headerBackTitle: 'Wörter', presentation: 'modal' }} />
     </Stack>
   </FeedProvider></PreferencesProvider></SafeAreaProvider></GestureHandlerRootView>;
 }

@@ -263,7 +263,8 @@ def main():
             break
         synth(ssml, AUDIO_OUT / name, key, region)
         month_usage["reader"] += len(ssml)
-        files[name] = {"fingerprint": fingerprint, "voice": "azure:" + voice_key, "rate": rate}
+        files[name] = {"fingerprint": fingerprint, "voice": "azure:" + voice_key, "rate": rate,
+                       "bytes": (AUDIO_OUT / name).stat().st_size}
         done += 1
         save_json(USAGE_FILE, usage)
         save_json(MANIFEST_FILE, {"version": manifest["version"], "files": dict(sorted(files.items()))})

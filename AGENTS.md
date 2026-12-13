@@ -272,6 +272,7 @@ sprechen_teil23.json            B2 speaking exam Teil 2 and 3: Redemittel, pract
 build_sprechen.py               generates website/sprechen-b2.html from both sprechen_*.json files
 lesen/                          graded reader: one JSON file per topic, five texts each (A1, A2, B1, B2, C1)
 build_lesen.py                  generates website/lesen.html from lesen/*.json
+lesen_audio.py                  address of the reader-audio site; publish_lesen_audio.py copies MP3s there
 build_feed.py                   app content feed website/feed/v1/ (index + one file per topic), run by build_site.py with --strict; spec in app/FEED.md
 lesen_trennbar.json             separable-verb pairs per topic/level for the feed (check with check_trennbar.py)
 patch_vocab_lang.py             injects the language dropdown into each lesson's vocab table (mutates website/*.html)
@@ -570,11 +571,18 @@ B2). Tapping a word shows its translation in a bar fixed to the bottom of
 the screen. A level counts as done (✓ on its chip) once all three questions
 are answered correctly; state lives in `localStorage["dg-lesen-thema"]`,
 `["dg-lesen-niveau"]` and `["dg-lesen-done"]`. Narration comes from
-`generate_lesen_audio.py` (Azure), which writes `audio/lesen-<id>-<level>.mp3`;
-the page shows a player only for texts whose MP3 exists, and shares the
-saved speed `dg-audio-rate` with the lessons.
-**After adding or editing reader texts, run
-`python3 generate_lesen_audio.py` before `python3 build_site.py`.**
+`generate_lesen_audio.py` (Azure), which writes `audio/lesen-<id>-<level>.mp3`
+and records its size in `audio/manifest.json`. These MP3s are git-ignored and
+published in a separate repository, `daily-german-audio` (GitHub Pages,
+https://doganncengiz.github.io/daily-german-audio/, decided 2026-12-13;
+address in `lesen_audio.py`). The page and the app feed show a player for
+texts the manifest lists, playing from that site; the page shares the saved
+speed `dg-audio-rate` with the lessons.
+**After adding or editing reader texts: `python3 generate_lesen_audio.py`,
+then `python3 publish_lesen_audio.py` (copies into `../daily-german-audio`),
+then push the audio repository before (or with) this one.** Move to another
+host (Cloudflare R2 planned past ~800 MB or a few hundred users) by changing
+`lesen_audio.BASE` only.
 
 ## Design system / hard constraints
 

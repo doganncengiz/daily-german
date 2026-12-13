@@ -1,6 +1,6 @@
 # Takip listesi: okuma uygulaması
 
-Son güncelleme: 10 Aralık 2026. Bu dosya senin için; her iş bittiğinde Claude
+Son güncelleme: 13 Aralık 2026. Bu dosya senin için; her iş bittiğinde Claude
 günceller. Ayrıntılı plan `PLAN.md` içinde (İngilizce, ajanlar için).
 
 İşaretler: `[x]` bitti · `[~]` sürüyor · `[ ]` başlamadı · **SEN** = senden
@@ -95,8 +95,11 @@ Seslendirme
       sözlük konu dosyalarının içinde). Eksik kelime varsa build durur;
       kaldırılan konuların dosyaları silinir (10 Aralık)
 - [ ] Bütün dosyaların indirilebildiğini doğrulayan kontrol
-- [ ] Seslerin nerede barınacağına karar (tüm sesler yaklaşık 250 MB;
-      GitHub Pages sınırı 1 GB)
+- [x] Seslerin barınması (13 Aralık): ayrı `daily-german-audio` deposu,
+      GitHub Pages. Okuma sesleri ana depoda artık commit edilmiyor; adres
+      tek yerde (`lesen_audio.py`), büyüyünce Cloudflare R2'ye taşınabilir
+- [x] `daily-german-audio` yayında (13 Aralık): 303 ses, hepsi kontrol edildi
+- [ ] **SEN** Ana depodaki ses değişikliklerini commit edip push et
 
 ## Aşama 3: Uygulama (iPhone)
 

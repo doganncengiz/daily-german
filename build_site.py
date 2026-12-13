@@ -86,6 +86,8 @@ if AUDIO_SRC.is_dir():
     AUDIO_OUT = OUT / "audio"
     AUDIO_OUT.mkdir(exist_ok=True)
     for f in AUDIO_SRC.glob("*.mp3"):
+        if f.name.startswith("lesen-"):
+            continue  # reader narration is served from the audio site (lesen_audio.py)
         shutil.copy2(f, AUDIO_OUT / f.name)
 
 # group by month

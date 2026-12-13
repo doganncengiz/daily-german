@@ -68,14 +68,13 @@ fields it does not know.
 - `v`: first 12 hex digits of the SHA-256 of the topic file's bytes. The
   app re-downloads a topic only when `v` changes, and keeps the old copy
   until the new one is complete and valid.
-- `audio`: only levels whose MP3 exists. `v` is the fingerprint prefix from
+- `audio`: only levels whose MP3 is listed (with `bytes`) in the manifest. `v` is the fingerprint prefix from
   `audio/manifest.json`, so a re-narrated file replaces the cached one.
 - `audioBase` is a URL reference resolved against the URL of `index.json`.
-  It defaults to `../../audio/`, which reaches `website/audio/` from
-  `website/feed/v1/index.json`. An absolute URL can move audio to another
-  host (decision p2-03) without an app release. The sample references the
-  same relative URL but does not contain audio; its serving layout must
-  supply that path or the builder must be given `--audio-base <URL>`.
+  It defaults to `lesen_audio.BASE`, the separate audio site
+  https://doganncengiz.github.io/daily-german-audio/ (decision p2-03,
+  2026-12-13). Changing that one value moves audio to another host without
+  an app release.
 - `kind`: `everyday` (has `stand`) or `lesson` (has `datum`).
 - Topics are listed newest first by `datum`/`stand`, then by id.
 
@@ -228,9 +227,12 @@ Decision 5 is done: the three topics have `stand: "2026-12"`.
 - Sorting uses descending ISO `datum` or `stand`, then ascending id for
   ties. On a shared month prefix, a dated topic sorts before month-only
   entries. The fixed area list uses the source reader's nine areas.
-- Audio metadata comes only from MP3s present in the repository `audio/`
-  directory. Each requires a 64-digit lowercase SHA-256 fingerprint in
-  `audio/manifest.json`; the index uses its first 12 digits. Audio is never
+- Audio metadata comes from `audio/manifest.json`, not from files on disk
+  (the MP3s are git-ignored and published to the audio site). Each listed
+  reader MP3 needs a 64-digit lowercase SHA-256 fingerprint and a positive
+  `bytes`; a local copy, if present, must have that size; a local MP3 with
+  no manifest entry is an error. The index uses the fingerprint's first 12
+  digits. Audio is never
   copied. The build trusts the manifest's synthesis fingerprint, which is
   not a checksum of the MP3 bytes.
 - The separable overlay follows Task 10's paragraph/sentence indexes after

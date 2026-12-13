@@ -13,6 +13,7 @@ import tempfile
 
 from lesen_woerter import WORD, resolve
 from check_trennbar import resolve_records
+import lesen_audio
 
 ROOT = Path(__file__).resolve().parent
 LEVELS = ('A1', 'A2', 'B1', 'B2', 'C1')
@@ -334,18 +335,27 @@ def make_topic(source, dictionary, overlay, file, errors):
 
 
 def audio_metadata(root, tid, manifest, errors):
+    """Reader MP3s are served from the separate audio site (lesen_audio.BASE),
+    so the committed audio/manifest.json, not the git-ignored local files,
+    says which levels have narration. A local copy must match the manifest."""
     audio = {}
     for level in LEVELS:
         name = f'lesen-{tid}-{level}.mp3'
         path = root / 'audio' / name
-        if not path.is_file():
-            continue
         record = manifest.get(name)
-        fingerprint = record.get('fingerprint') if isinstance(record, dict) else None
+        if not isinstance(record, dict):
+            if path.is_file():
+                errors.append(issue('audio/manifest.json', level, message=f'missing/invalid fingerprint for {name}'))
+            continue
+        fingerprint, size = record.get('fingerprint'), record.get('bytes')
         if not isinstance(fingerprint, str) or not re.fullmatch(r'[0-9a-f]{64}', fingerprint):
             errors.append(issue('audio/manifest.json', level, message=f'missing/invalid fingerprint for {name}'))
+        elif not isinstance(size, int) or isinstance(size, bool) or size <= 0:
+            errors.append(issue('audio/manifest.json', level, message=f'missing/invalid bytes for {name}'))
+        elif path.is_file() and path.stat().st_size != size:
+            errors.append(issue('audio/manifest.json', level, message=f'local {name} differs from manifest bytes'))
         else:
-            audio[level] = {'file': name, 'bytes': path.stat().st_size, 'v': fingerprint[:12]}
+            audio[level] = {'file': name, 'bytes': size, 'v': fingerprint[:12]}
     return audio
 
 
@@ -380,10 +390,6 @@ def validate_output(directory, sources, registry, root, selected=None):
         data = path.read_bytes()
         if row['bytes'] != len(data) or row['v'] != version(data):
             errors.append(issue(path, message='index bytes/hash mismatch'))
-        for level, audio in row['audio'].items():
-            audio_path = root / 'audio' / audio['file']
-            if not audio_path.is_file() or audio_path.stat().st_size != audio['bytes']:
-                errors.append(issue(path, level, message='audio file missing or size mismatch'))
         source = sources[tid][1]
         if topic.get('schema') != 1 or any(topic.get(k) != source[k] for k in ('id', 'kurz', 'untertitel', 'bereich')):
             errors.append(issue(path, message='topic schema/metadata mismatch'))
@@ -476,7 +482,7 @@ def validate_output(directory, sources, registry, root, selected=None):
         raise FeedError(errors)
 
 
-def build(root=ROOT, out=None, only=None, strict=False, audio_base='../../audio/'):
+def build(root=ROOT, out=None, only=None, strict=False, audio_base=lesen_audio.BASE):
     root = Path(root)
     out = Path(out) if out is not None else root / 'website' / 'feed'
     sources, dictionary, registry, warnings = validate_sources(root, strict)
@@ -556,7 +562,7 @@ def main():
     parser.add_argument('--only', nargs='+', help='build a sample containing these topic ids')
     parser.add_argument('--out', type=Path, default=ROOT / 'website' / 'feed', help='parent of v1/')
     parser.add_argument('--strict', action='store_true', help='fail on unresolved title/question/option words too')
-    parser.add_argument('--audio-base', default='../../audio/', help='URL resolved relative to index.json')
+    parser.add_argument('--audio-base', default=lesen_audio.BASE, help='URL resolved relative to index.json')
     args = parser.parse_args()
     try:
         result = build(out=args.out, only=args.only, strict=args.strict, audio_base=args.audio_base)

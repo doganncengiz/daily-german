@@ -76,7 +76,7 @@ class FeedTests(unittest.TestCase):
                     q = text['fragen'][int(parts[1])]
                     raw = q['q'] if len(parts) == 2 else q['o'][int(parts[3])]
                 self.assertEqual(raw.replace('*', ''), feed.join_segments(segments))
-        self.assertEqual(505, count)
+        self.assertEqual(5 * len(self.originals), count)
 
     def test_topic_files_are_deterministic(self):
         self.build()
@@ -122,7 +122,7 @@ class FeedTests(unittest.TestCase):
         self.assertEqual('live', registry['anmeldung'])
         self.assertEqual('retired', registry['older-topic'])
         self.assertEqual(['anmeldung'], list(self.versions()))
-        self.assertEqual(101, sum(v == 'live' for v in registry.values()))
+        self.assertEqual(len(self.originals), sum(v == 'live' for v in registry.values()))
 
     def test_all_broken_source_errors_reported_before_writes(self):
         topic = self.load('lesen/frei_anmeldung.json')
@@ -339,10 +339,19 @@ class FeedTests(unittest.TestCase):
             self.build()
         self.assertFalse(self.out.exists())
         self.write('audio/manifest.json', {'files': {name: {'fingerprint': 'a' * 64}}})
+        with self.assertRaisesRegex(feed.FeedError, 'missing/invalid bytes'):
+            self.build()
+        self.write('audio/manifest.json', {'files': {name: {'fingerprint': 'a' * 64, 'bytes': 11}}})
+        with self.assertRaisesRegex(feed.FeedError, 'differs from manifest'):
+            self.build()
+        self.write('audio/manifest.json', {'files': {name: {'fingerprint': 'a' * 64, 'bytes': 10}}})
         self.build(only=['anmeldung'])
         row = self.load('out/v1/index.json')['topics'][0]
         self.assertEqual({'A1': {'file': name, 'bytes': 10, 'v': 'a' * 12}}, row['audio'])
         self.assertFalse((self.out / 'audio').exists())
+        (self.root / 'audio' / name).unlink()  # published elsewhere: the manifest is enough
+        self.build(only=['anmeldung'])
+        self.assertEqual(10, self.load('out/v1/index.json')['topics'][0]['audio']['A1']['bytes'])
 
     def test_output_validator_detects_tampered_file(self):
         self.build(only=['anmeldung'])

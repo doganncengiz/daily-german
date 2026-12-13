@@ -75,10 +75,12 @@ for thema in data["themen"]:
                 sys.exit(f'lesen/{where} Frage "{frage["q"]}" hat ungültiges "c"')
         text_count += 1
 
-# Narration is optional: a text gets a player only if generate_audio.py has
-# already produced audio/lesen-<id>-<level>.mp3 (copied here by build_site.py).
+# Narration is optional: a text gets a player only if audio/manifest.json
+# lists its MP3; the files are served from the audio site (lesen_audio.py).
+import lesen_audio
+_published = lesen_audio.published(Path(__file__).resolve().parent)
 audio = [f'{t["id"]}|{n}' for t in data["themen"] for n in data["niveaus"]
-         if (OUT / "audio" / f'lesen-{t["id"]}-{n}.mp3').exists()]
+         if f'lesen-{t["id"]}-{n}.mp3' in _published]
 
 for thema in themen:
     del thema["_file"]
@@ -233,6 +235,7 @@ const LANG_KEY = "dg-lang";
 const TOPIC_KEY = "dg-lesen-thema";
 const LEVEL_KEY = "dg-lesen-niveau";
 const DONE_KEY = "dg-lesen-done";
+const AUDIO_BASE = __AUDIO_BASE__;
 const AUDIO = __AUDIO__;            // "topic|level" keys that have narration
 const RATE_KEY = "dg-audio-rate";   // shared with the lesson players
 const RATES = [1, 0.75, 1.25];
@@ -323,7 +326,7 @@ function syncPlayer(){
 }
 function loadAudio(){
   player.pause();
-  if(hasAudio()){player.src = "audio/lesen-"+topic+"-"+level+".mp3"; player.playbackRate = rate; player.defaultPlaybackRate = rate;}
+  if(hasAudio()){player.src = AUDIO_BASE+"lesen-"+topic+"-"+level+".mp3"; player.playbackRate = rate; player.defaultPlaybackRate = rate;}
   else player.removeAttribute("src");
 }
 ["play","pause","ended","timeupdate","loadedmetadata"].forEach(ev => player.addEventListener(ev, syncPlayer));
@@ -418,6 +421,6 @@ loadAudio(); renderChips(); renderText();
 </html>
 '''
 
-html = template.replace("__DATA__", payload).replace("__AUDIO__", json.dumps(audio))
+html = template.replace("__DATA__", payload).replace("__AUDIO__", json.dumps(audio)).replace("__AUDIO_BASE__", json.dumps(lesen_audio.BASE))
 (OUT / "lesen.html").write_text(html, encoding="utf-8")
 print(f"lesen.html -> {OUT}  ({len(data['themen'])} topics, {text_count} texts, {len(audio)} with audio)")

@@ -8,7 +8,7 @@ import { useFeed } from '../../feed/FeedProvider';
 import { AudioBar } from '../../reader/AudioBar';
 import { colors, serif, textSizes } from '../../reader/theme';
 import { usePreferences } from '../../reader/preferences';
-import { isRead, isSelected, markOpened, markRead, savedWord, readingMinutes, selectWord, type Segment, type Selection, type Topic } from '../../reader/model';
+import { answer, answersFor, isRead, isSelected, join, markOpened, markRead, resetAnswers, type Place, savedWord, readingMinutes, selectWord, type Segment, type Selection, type Topic } from '../../reader/model';
 
 import { LevelPicker, SizePicker, languageNames } from '../../reader/Controls';
 import { Icon } from '../../reader/Icon';
@@ -68,20 +68,32 @@ function Reader({ topic }: { topic: Topic }) {
     const timer = setTimeout(check, 10500);
     return () => clearTimeout(timer);
   }, [level, check]);
-  const tap = (paragraph: number, index: number) => {
+  const tap = (paragraph: Place, index: number) => {
     const next = selectWord(topic, level, paragraph, index);
     if (!next) return;
     setSelection(next);
     void Haptics.selectionAsync().catch(() => {});
   };
-  function paragraph(segments: Segment[], p: number, title = false) {
-    return <Text key={p} allowFontScaling maxFontSizeMultiplier={1.6} style={title ? styles.title : [styles.body, textSizes[textSize]]} onPress={close}>
+  function paragraph(segments: Segment[], p: Place, title = false, style?: object) {
+    return <Text key={String(p)} allowFontScaling maxFontSizeMultiplier={1.6} style={style ?? (title ? styles.title : [styles.body, textSizes[textSize]])} onPress={close}>
       {segments.map((segment, i) => typeof segment === 'string' ? segment :
         <Text maxFontSizeMultiplier={1.6} key={i} suppressHighlighting accessibilityRole="button" accessibilityLabel={segment.t}
           accessibilityHint="Übersetzung anzeigen" onPress={event => { event.stopPropagation(); tap(p, i); }}
           style={[segment.kw !== undefined && styles.keyword, isSelected(selection, p, i, segment) && styles.selected]}>{segment.t}</Text>)}
     </Text>;
   }
+  // Questions (step 6): one try each; the result and "Nochmal" appear when all are answered.
+  const questions = reading.fragen ?? [];
+  const answers = answersFor(value, topic.id, level);
+  const answered = questions.filter((_, i) => answers[i] !== null && answers[i] !== undefined).length;
+  const rightCount = questions.filter((q, i) => answers[i] === q.c).length;
+  const choose = (question: number, option: number) => {
+    update(p => answer(p, topic.id, level, question, option, questions));
+    void Haptics.notificationAsync(option === questions[question].c ? Haptics.NotificationFeedbackType.Success : Haptics.NotificationFeedbackType.Error).catch(() => {});
+  };
+  const resultText = rightCount === questions.length ? 'Alles richtig – dieses Niveau ist geschafft.'
+    : rightCount === 0 ? 'Lies den Text noch einmal in Ruhe und versuch es dann erneut.'
+    : 'Fast! Schau dir die grünen Antworten an und lies die Stelle im Text nach.';
   const rtl = language === 'ar' || language === 'fa';
   const isSaved = selection ? saved.some(w => w.lemma === selection.entry.lemma) : false;
   return <View style={styles.screen}>
@@ -98,6 +110,34 @@ function Reader({ topic }: { topic: Topic }) {
       {reading.absaetze.length ? reading.absaetze.map((segments, p) => paragraph(segments, p)) : <Text maxFontSizeMultiplier={1.6}>Dieser Text ist noch leer.</Text>}
       {/* Marks where the text ends, for the "read" check. */}
       <View onLayout={e => { geometry.current.textBottom = e.nativeEvent.layout.y; check(); }} />
+      {questions.length > 0 && <View style={styles.quiz}>
+        <Text maxFontSizeMultiplier={1.6} accessibilityRole="header" style={styles.quizTitle}>Hast du alles verstanden?</Text>
+        <Text maxFontSizeMultiplier={1.6} style={styles.quizHint}>Drei Fragen zum Text. Du hast pro Frage einen Versuch und siehst sofort, ob die Antwort stimmt.</Text>
+        {questions.map((question, qi) => {
+          const chosen = answers[qi];
+          const locked = chosen !== null && chosen !== undefined;
+          return <View key={qi} style={styles.question}>
+            {paragraph(question.q, `q${qi}`, false, styles.questionText)}
+            {question.o.map((option, oi) => {
+              const right = locked && oi === question.c;
+              const wrong = locked && oi === chosen && oi !== question.c;
+              return <Pressable key={oi} disabled={locked} onPress={() => choose(qi, oi)} accessibilityRole="button"
+                accessibilityState={{ disabled: locked, selected: oi === chosen }}
+                accessibilityLabel={`${join(option)}${right ? ', richtige Antwort' : ''}${wrong ? ', falsch' : ''}`}
+                style={({ pressed }) => [styles.option, right && styles.optionRight, wrong && styles.optionWrong, pressed && { opacity: 0.7 }]}>
+                <Text maxFontSizeMultiplier={1.6} style={[styles.optionText, right && { color: colors.right }, wrong && { color: colors.news }]}>{join(option)}</Text>
+                {right && <Icon name="check" color={colors.right} size={16} />}
+                {wrong && <Icon name="close" color={colors.news} size={14} />}
+              </Pressable>;
+            })}
+          </View>;
+        })}
+        {answered === questions.length && <View accessibilityLiveRegion="polite" style={styles.result}>
+          <Text maxFontSizeMultiplier={1.6} style={styles.resultText}><Text style={{ fontWeight: '700' }}>{rightCount} von {questions.length} richtig.</Text> {resultText}</Text>
+          {rightCount < questions.length && <Pressable accessibilityRole="button" onPress={() => update(p => resetAnswers(p, topic.id, level))} style={({ pressed }) => [styles.retry, pressed && { opacity: 0.7 }]}>
+            <Text maxFontSizeMultiplier={1.6} style={styles.retryText}>Nochmal</Text></Pressable>}
+        </View>}
+      </View>}
       </Pressable>
     </ScrollView>
     {source && <AudioBar key={`${topic.id}-${level}`} source={source} onFirstPlay={() => { if (source.remote) feed.cacheAudio(topic.id, level); }} bottom={insets.bottom} />}
@@ -128,6 +168,14 @@ function Reader({ topic }: { topic: Topic }) {
   </View>;
 }
 const styles = StyleSheet.create({
+  quiz: { marginTop: 8, paddingTop: 24, borderTopWidth: 1, borderColor: colors.border, gap: 6 },
+  quizTitle: { fontFamily: serif, fontSize: 24, fontWeight: '700', color: colors.text }, quizHint: { fontSize: 14, lineHeight: 20, color: colors.muted, marginBottom: 10 },
+  question: { marginTop: 14, gap: 8 }, questionText: { fontFamily: serif, fontSize: 19, lineHeight: 27, color: colors.text, marginBottom: 2 },
+  option: { minHeight: 48, borderWidth: 1, borderColor: colors.border, borderRadius: 12, paddingHorizontal: 16, paddingVertical: 12, flexDirection: 'row', alignItems: 'center', gap: 10 },
+  optionRight: { borderColor: colors.right, backgroundColor: colors.rightFill }, optionWrong: { borderColor: colors.news, backgroundColor: colors.wrongFill },
+  optionText: { flex: 1, fontSize: 16, lineHeight: 22, color: colors.text },
+  result: { marginTop: 18, padding: 16, borderRadius: 12, backgroundColor: colors.context, gap: 12 }, resultText: { fontSize: 15, lineHeight: 22, color: colors.text },
+  retry: { alignSelf: 'flex-start', minHeight: 44, paddingHorizontal: 20, borderRadius: 22, backgroundColor: colors.accent, justifyContent: 'center' }, retryText: { color: 'white', fontSize: 15, fontWeight: '600' },
   screen: { flex: 1, backgroundColor: colors.background }, center: { flex: 1, alignItems: 'center', justifyContent: 'center', padding: 24, gap: 12 },
   text: { paddingHorizontal: 24, paddingTop: 10 }, eyebrow: { fontSize: 11, letterSpacing: 0.6, textTransform: 'uppercase', fontWeight: '700', color: colors.accent, marginBottom: 10 },
   title: { color: colors.text, fontFamily: serif, fontSize: 33, lineHeight: 37, fontWeight: '400', letterSpacing: -0.5, marginBottom: 10 },

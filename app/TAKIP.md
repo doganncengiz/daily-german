@@ -126,7 +126,10 @@ Seslendirme
       çalışıyor (13 Aralık)
 - [ ] 4. Okuma ekranı: seviye değiştirme, kelimeye dokunma, kelime kaydetme
 - [ ] 5. Ses oynatıcı
-- [ ] 6. Sorular
+- [x] 6. Sorular (13 Aralık, Claude): metnin altında 3 soru, her soruya tek
+      deneme, anında yeşil/kırmızı; üçü doğruysa "✓ Geschafft", değilse
+      "Nochmal". Sorulardaki kelimelere de dokunulabiliyor. iPhone: çalışıyor
+      (13 Aralık)
 - [ ] 7. Kaydedilen kelimeler ve kartlar
 - [ ] 8. Ayarlar: çeviri dili, yazı boyutu
 - [ ] 9. Yükleme, boş, çevrimdışı ve hata durumları

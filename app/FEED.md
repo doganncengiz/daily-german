@@ -134,7 +134,11 @@ for all 101).
 
 Fixed now so feed changes cannot break it:
 - Progress: key `"<id>:<level>"` → `{read: bool, answers: [0|1|2|null ×3],
-  updated}`.
+  updated, done?: true}`. `read`: the end of the text was on screen (at
+  least 10 s open). `answers`: one try per question; "Nochmal" clears them.
+  `done`: all three were right once; it stays after a retry.
+- Opened topics: list of ids, for the "NEU" tag (dated lessons from the
+  last 7 days that were never opened).
 - Saved word: key = lemma → `{lemma, translations: {en,tr,sq,uk,ar,fa},
   from: "<id>:<level>", saved}`. Translations are copied at save time, so
   flashcards work even if the topic changes or disappears.

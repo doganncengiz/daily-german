@@ -1,6 +1,6 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import assert from 'node:assert/strict';
-import { selectWord, isSelected, join, parsePreferences, sentenceFor, savedWord, filterTopics, markRead, markOpened, isRead, isNew } from '../src/reader/model.ts';
+import { selectWord, isSelected, join, parsePreferences, sentenceFor, savedWord, filterTopics, markRead, markOpened, isRead, isNew, answer, resetAnswers, isDone, answersFor } from '../src/reader/model.ts';
 const root = new URL('../', import.meta.url);
 const files = readdirSync(new URL('feed-sample/v1/topics/', root));
 let words = 0, resolved = 0, paragraphs = 0, groups = 0, marked = 0;
@@ -110,4 +110,41 @@ console.log('Sentence boundaries, saved-word migration/round-trip and area filte
   assert.ok(!isNew('2026-12-06', 'a', [], today) && !isNew('2026-12-14', 'a', [], today), 'older or future dates are not');
   assert.ok(!isNew('2026-12-12', 'a', ['a'], today) && !isNew(null, 'a', [], today), 'opened or undated topics are not');
   console.log('Progress and new-topic rules passed.');
+}
+
+// Questions (step 6): one try each, done when all right, done survives a retry.
+{
+  const qs = [{ c: 0 }, { c: 2 }, { c: 1 }];
+  let p = parsePreferences(null);
+  p = answer(p, 't', 'B1', 0, 0, qs);
+  assert.equal(answer(p, 't', 'B1', 0, 1, qs), p, 'an answered question is locked');
+  p = answer(p, 't', 'B1', 1, 1, qs);
+  p = answer(p, 't', 'B1', 2, 1, qs);
+  assert.deepEqual(answersFor(p, 't', 'B1'), [0, 1, 1]);
+  assert.ok(!isDone(p, 't', 'B1'), 'one wrong answer: not done');
+  p = resetAnswers(p, 't', 'B1');
+  assert.deepEqual(answersFor(p, 't', 'B1'), [null, null, null]);
+  for (const [i, q] of qs.entries()) p = answer(p, 't', 'B1', i, q.c, qs);
+  assert.ok(isDone(p, 't', 'B1') && isRead(p, 't', 'B1'), 'all right: done and read');
+  p = resetAnswers(p, 't', 'B1');
+  assert.ok(isDone(p, 't', 'B1'), 'done survives a retry');
+  assert.ok(parsePreferences(JSON.stringify(p)).progress['t:B1'].done, 'done is stored');
+  assert.ok(isRead(markRead(p, 't', 'B1'), 't', 'B1') && isDone(markRead(p, 't', 'B2'), 't', 'B1'));
+  console.log('Question rules passed.');
+}
+
+// Every word in every question resolves when tapped (place "q<i>").
+{
+  let n = 0;
+  for (const file of readdirSync(new URL('feed-sample/v1/topics/', root))) {
+    const topic = JSON.parse(readFileSync(new URL(`feed-sample/v1/topics/${file}`, root)));
+    for (const [level, reading] of Object.entries(topic.levels)) {
+      assert.equal(reading.fragen.length, 3, `${topic.id} ${level}: three questions`);
+      for (const [qi, q] of reading.fragen.entries()) {
+        assert.ok(q.o.length === 3 && q.c >= 0 && q.c < 3, `${topic.id} ${level} q${qi}: options`);
+        for (const [i, s] of q.q.entries()) if (typeof s !== 'string') { assert.ok(selectWord(topic, level, `q${qi}`, i), `${topic.id} ${level} q${qi}: ${s.t}`); n++; }
+      }
+    }
+  }
+  console.log(`Question words: ${n} resolved.`);
 }

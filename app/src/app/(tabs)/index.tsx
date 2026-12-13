@@ -6,7 +6,7 @@ import { useFeed } from '../../feed/FeedProvider';
 import type { IndexRow } from '../../feed/sync';
 import { usePreferences } from '../../reader/preferences';
 import { colors, serif } from '../../reader/theme';
-import { filterTopics, isNew, isRead } from '../../reader/model';
+import { filterTopics, isDone, isNew, isRead } from '../../reader/model';
 import { Choice, ChoiceSheet, LevelPicker } from '../../reader/Controls';
 import { Icon, type IconName } from '../../reader/Icon';
 // Short label and icon per feed area, by name; an unknown new area still shows with its own name.
@@ -22,13 +22,14 @@ function TopicCard({ topic, featured, image }: { topic: IndexRow; featured: bool
   const { value } = usePreferences();
   const summary = useFeed().summaries[topic.id];
   const read = isRead(value, topic.id, value.level);
+  const done = isDone(value, topic.id, value.level);
   const fresh = isNew(topic.datum, topic.id, value.opened);
   return <Pressable accessibilityRole="button" onPress={() => router.push({ pathname: '/topic/[id]', params: { id: topic.id } })} style={({ pressed }) => [styles.card, !featured && styles.row, pressed && { opacity: 0.65 }]}>
     {featured && image && <Image source={image} style={styles.heroImage} />}
     <View style={styles.cardText}><View style={styles.eyebrowRow}>{fresh && <Text maxFontSizeMultiplier={1.6} style={styles.newTag}>NEU</Text>}<Text maxFontSizeMultiplier={1.6} style={styles.eyebrow}>{topic.bereich}</Text></View>
       <Text maxFontSizeMultiplier={1.6} style={featured ? styles.headline : styles.rowTitle}>{summary?.titel[value.level] ?? topic.kurz}</Text>
       {featured && <Text maxFontSizeMultiplier={1.6} style={styles.subtitle}>{topic.untertitel}</Text>}
-      <Text maxFontSizeMultiplier={1.6} style={styles.meta}>{summary?.minutes[value.level] ?? 1} Min. · {topic.audio[value.level] ? 'Lesen und hören' : 'Lesen'}{read && <Text style={styles.done}>  ·  ✓ Gelesen</Text>}</Text>
+      <Text maxFontSizeMultiplier={1.6} style={styles.meta}>{summary?.minutes[value.level] ?? 1} Min. · {topic.audio[value.level] ? 'Lesen und hören' : 'Lesen'}{(done || read) && <Text style={styles.done}>  ·  ✓ {done ? 'Geschafft' : 'Gelesen'}</Text>}</Text>
     </View>{!featured && image && <Image source={image} style={styles.thumbnail} />}
   </Pressable>;
 }

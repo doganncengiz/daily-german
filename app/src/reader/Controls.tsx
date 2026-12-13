@@ -1,7 +1,7 @@
 import { useState, type ReactNode } from 'react';
 import { Modal, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { levels, sizeNames, isRead } from './model';
+import { levels, sizeNames, isRead, isDone } from './model';
 import { usePreferences } from './preferences';
 import { colors, serif } from './theme';
 import { Icon } from './Icon';
@@ -29,7 +29,7 @@ export function LevelPicker({ outlined = false, topicId }: { outlined?: boolean;
   const [open, setOpen] = useState(false);
   return <><Pressable accessibilityRole="button" accessibilityLabel={`Niveau wählen, aktuell ${value.level}`} style={styles.touch} onPress={() => setOpen(true)}>
     <Text maxFontSizeMultiplier={1.6} style={[styles.pill, outlined && styles.outlined]}>{value.level} ▾</Text>
-  </Pressable><ChoiceSheet title="Dein Niveau" visible={open} close={() => setOpen(false)}>{levels.map(level => <Choice key={level} label={topicId && isRead(value, topicId, level) ? `${level}  ·  ✓ gelesen` : level} selected={level === value.level} onPress={() => { update(p => ({ ...p, level })); setOpen(false); }} />)}</ChoiceSheet></>;
+  </Pressable><ChoiceSheet title="Dein Niveau" visible={open} close={() => setOpen(false)}>{levels.map(level => <Choice key={level} label={!topicId ? level : isDone(value, topicId, level) ? `${level}  ·  ✓ geschafft` : isRead(value, topicId, level) ? `${level}  ·  ✓ gelesen` : level} selected={level === value.level} onPress={() => { update(p => ({ ...p, level })); setOpen(false); }} />)}</ChoiceSheet></>;
 }
 export function SizePicker() {
   const { value, update } = usePreferences();

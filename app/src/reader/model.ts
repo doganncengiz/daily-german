@@ -10,18 +10,26 @@ export type Reading = {
   titel: Segment[];
   absaetze: Segment[][];
   woerter: (Translations & { de: string })[];
+  fragen: Question[];
 };
+export type Question = { q: Segment[]; o: Segment[][]; c: number };
+// Where a segment list sits in a level: -1 title, n paragraph n, "q<i>" question i.
+export type Place = number | `q${number}`;
+export function segmentsAt(reading: Reading, place: Place): Segment[] | undefined {
+  if (typeof place === 'string') return reading.fragen?.[Number(place.slice(1))]?.q;
+  return place === -1 ? reading.titel : reading.absaetze[place];
+}
 export type Topic = {
   schema: number; id: string; kurz: string; untertitel: string; bereich: string;
   levels: Record<Level, Reading>; dict: Record<string, Entry>;
 };
-export type Selection = { paragraph: number; index: number; word: Word; entry: Entry; form: string; sentence: string };
+export type Selection = { paragraph: Place; index: number; word: Word; entry: Entry; form: string; sentence: string };
 export const join = (segments: Segment[]) => segments.map(s => typeof s === 'string' ? s : s.t).join('');
 
 // A combined separable verb takes precedence over a marked span's translation.
-export function selectWord(topic: Topic, level: Level, paragraph: number, index: number): Selection | null {
+export function selectWord(topic: Topic, level: Level, paragraph: Place, index: number): Selection | null {
   const reading = topic.levels[level];
-  const segments = paragraph === -1 ? reading.titel : reading.absaetze[paragraph];
+  const segments = segmentsAt(reading, paragraph);
   const word = segments?.[index];
   if (!word || typeof word === 'string' || !topic.dict[word.d]) return null;
   const keyword = word.kw === undefined ? undefined : reading.woerter[word.kw];
@@ -29,7 +37,7 @@ export function selectWord(topic: Topic, level: Level, paragraph: number, index:
   const group = word.sep === undefined ? [word] : segments.filter((s): s is Word => typeof s !== 'string' && s.sep === word.sep);
   return { paragraph, index, word, entry, form: group.map(w => w.t).join(' … '), sentence: sentenceFor(segments, index) };
 }
-export function isSelected(selection: Selection | null, paragraph: number, index: number, word: Word) {
+export function isSelected(selection: Selection | null, paragraph: Place, index: number, word: Word) {
   return !!selection && selection.paragraph === paragraph && (selection.word.sep === undefined
     ? selection.index === index : selection.word.sep === word.sep);
 }
@@ -57,8 +65,9 @@ export function sentenceFor(segments: Segment[], index: number): string {
 export const sizeNames = ['small', 'medium', 'large'] as const;
 export type TextSize = typeof sizeNames[number];
 export type SavedWord = { lemma: string; translations: Translations | null; sentence: string };
-// Learner progress, keyed "<topic id>:<level>" (app/FEED.md, "Learner data"). `answers` is for step 6.
-export type Progress = { read: boolean; answers: (number | null)[]; updated: string };
+// Learner progress, keyed "<topic id>:<level>" (app/FEED.md, "Learner data").
+// `answers`: the option chosen per question (one try each); `done`: all three were right once.
+export type Progress = { read: boolean; answers: (number | null)[]; updated: string; done?: boolean };
 export type Preferences = {
   level: Level; language: Language; saved: SavedWord[]; textSize: TextSize; followedAreas: string[];
   progress: Record<string, Progress>; opened: string[];
@@ -66,11 +75,29 @@ export type Preferences = {
 export const defaults: Preferences = { level: 'A1', language: 'tr', saved: [], textSize: 'medium', followedAreas: [], progress: {}, opened: [] };
 export const progressKey = (id: string, level: Level) => `${id}:${level}`;
 export const isRead = (p: Preferences, id: string, level: Level) => !!p.progress[progressKey(id, level)]?.read;
+export const isDone = (p: Preferences, id: string, level: Level) => !!p.progress[progressKey(id, level)]?.done;
+export const answersFor = (p: Preferences, id: string, level: Level) => p.progress[progressKey(id, level)]?.answers ?? [null, null, null];
+// One try per question; when all are answered and right, the level is done (and read).
+export function answer(p: Preferences, id: string, level: Level, question: number, choice: number, questions: Question[], now = new Date()): Preferences {
+  const key = progressKey(id, level);
+  const old = p.progress[key];
+  const answers = [...(old?.answers ?? [null, null, null])];
+  if (answers[question] !== null && answers[question] !== undefined) return p;
+  answers[question] = choice;
+  const allRight = questions.length > 0 && questions.every((q, i) => answers[i] === q.c);
+  const done = !!old?.done || allRight;
+  return { ...p, progress: { ...p.progress, [key]: { read: !!old?.read || allRight, answers, updated: now.toISOString(), ...(done ? { done: true } : {}) } } };
+}
+export function resetAnswers(p: Preferences, id: string, level: Level): Preferences {
+  const key = progressKey(id, level);
+  const old = p.progress[key];
+  return old ? { ...p, progress: { ...p.progress, [key]: { ...old, answers: [null, null, null] } } } : p;
+}
 export function markRead(p: Preferences, id: string, level: Level, now = new Date()): Preferences {
   const key = progressKey(id, level);
   if (p.progress[key]?.read) return p;
   const old = p.progress[key];
-  return { ...p, progress: { ...p.progress, [key]: { read: true, answers: old?.answers ?? [null, null, null], updated: now.toISOString() } } };
+  return { ...p, progress: { ...p.progress, [key]: { ...old, read: true, answers: old?.answers ?? [null, null, null], updated: now.toISOString() } } };
 }
 export const markOpened = (p: Preferences, id: string): Preferences => p.opened.includes(id) ? p : { ...p, opened: [...p.opened, id] };
 // "Neu": a dated topic from the last 7 days (today included) that was never opened.
@@ -137,7 +164,7 @@ function parseProgress(raw: unknown): Record<string, Progress> {
     const i = item as Record<string, unknown>;
     const answers = Array.isArray(i.answers) ? i.answers.slice(0, 3).map(a => typeof a === 'number' && Number.isInteger(a) && a >= 0 ? a : null) : [];
     while (answers.length < 3) answers.push(null);
-    out[key] = { read: i.read === true, answers, updated: typeof i.updated === 'string' ? i.updated : '' };
+    out[key] = { read: i.read === true, answers, updated: typeof i.updated === 'string' ? i.updated : '', ...(i.done === true ? { done: true } : {}) };
   }
   return out;
 }

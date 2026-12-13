@@ -4,6 +4,119 @@ Tasks for the mobile app in `app/`. Read `app/AGENTS.md` first (brief,
 stack, design, rules). Do only the task the user names. Claude reviews the
 result and the user tests it on an iPhone with Expo Go.
 
+## Task 7: questions after the text, points and streak, sentence highlighting (status: open, written 2026-12-13)
+
+Agreed with the user on 2026-12-13. Three parts; do them in order and keep
+each part's checks green before the next. Claude does topic pictures
+separately (needs network).
+
+### Part A: questions only after the text
+
+- The three questions stay hidden while reading. At the end of the text
+  (after the "read" marker) show a button **„Fragen beantworten“**;
+  tapping it reveals the questions below, as they look today.
+- If the level already has answers or is `done`, show the questions
+  directly (no button), so a returning user sees the result.
+- Changing level hides them again unless that level has answers.
+
+### Part B: points and a daily streak
+
+Rules (decided, keep exactly):
+- **+10** for a correct answer, **once per question ever** (topic, level,
+  question index). A correct answer after „Nochmal“ earns the 10 only if
+  that question never earned it before. Wrong answers: 0.
+- **+20 bonus** the first time a level becomes `done`.
+- **+2** for „Gewusst“ on a flashcard, at most once per word per day.
+- **Streak**: consecutive local days with at least one level marked read
+  or one question answered. Same day: unchanged; the day after the last
+  active day: +1; a later day: back to 1. A day without activity does not
+  reset the stored value until the next activity (show the stored streak
+  as 0 if the last active day is before yesterday).
+- Store in the preferences object, additive and validated in
+  `parsePreferences` (bad values → defaults): `points: number`,
+  `streak: {count, last}` (`last` = local `YYYY-MM-DD`), per progress entry
+  `earned?: boolean[3]` and `bonus?: true`, per saved word `rewarded?:
+  YYYY-MM-DD`. Existing users start at 0 points (no back-pay). Never touch
+  existing fields.
+- Pure functions in `model.ts` (`award…`, `touchStreak`), used by
+  `answer`, `markRead` and the flashcard rating. Tests in
+  `check-reader.mjs` for: once-per-question, retry after Nochmal, bonus
+  once, flashcard daily cap, streak same day / next day / gap / year
+  change, parsing bad values.
+- UI: a compact chip in the Lesen header next to the level picker:
+  points and streak (SF Symbols `star.fill` and `flame.fill` via
+  `Icon.tsx`, add Android/web equivalents), e.g. „★ 120 · 🔥 3“ drawn with
+  icons, not emoji. VoiceOver label „120 Punkte, 3 Tage in Folge“.
+  On a correct answer show „+10“ (and „+20“ for the bonus) briefly in the
+  answered option; on Gewusst a small „+2“. Respect reduced motion.
+
+### Part C: highlight the sentence being read
+
+Timing data does not exist yet. Build it from the pauses in the MP3s.
+
+1. **`lesen_timings.py`** (repository root, standard library only; may
+   call macOS `afconvert`, which is built in; no ffmpeg, no new
+   packages). For each reader MP3 listed with `bytes` in
+   `audio/manifest.json` and present in `audio/`:
+   - Decode to 16 kHz mono PCM (`afconvert -f WAVE -d LEI16@16000 -c 1`)
+     into a temporary file; compute loudness per 10 ms frame; find silent
+     runs (threshold relative to the file's own level; tune it).
+   - The narration (see `generate_lesen_audio.py`, `paragraphs_of` and
+     `ssml_for`) is: title (with a final full stop), then each paragraph
+     with `*` removed, joined by a fixed `PARAGRAPH_BREAK_MS` pause.
+     Units = the title, then the sentences of each paragraph, split with
+     the feed's rule `(?<=[.!?:]) ` (as in `app/FEED.md`).
+   - Align: paragraph boundaries first (the longest pauses, one per
+     paragraph gap, in order), then inside each paragraph the k−1
+     longest pauses in order for k sentences. If a span has too few
+     pauses, place the missing starts proportionally by character count
+     and count the file as `estimated`.
+   - Write `audio/timings.json`: `{ "<mp3 name>": { "fingerprint": <the
+     manifest fingerprint>, "starts": [seconds, 2 decimals, one per unit,
+     first 0] , "estimated": n } }`, sorted, UTF-8, `indent=1`. Keyed by
+     fingerprint so a re-narrated file is recomputed. Skip unchanged
+     files on re-runs.
+   - Put the alignment in a pure function and test it with synthetic
+     pause lists (`tests/test_timings.py`, `unittest`).
+   - Print a summary: files done, files with estimates, worst cases.
+2. **Feed** (`build_feed.py`, `app/FEED.md`): when `audio/timings.json`
+   has an entry with the same fingerprint, add `marks: [...]` to that
+   level's `audio` row in `index.json` (additive, schema 1). Drop it with
+   a warning (not an error) if its length differs from the level's unit
+   count or it is not ascending. Extend `tests/test_feed.py`.
+3. **App**: `sync.ts` keeps `marks` when valid (optional). The reader
+   maps units to text ranges (title, then sentences per paragraph, same
+   boundary rule as `sentenceFor`) and, while audio plays, gives the
+   current sentence a soft background (a new theme token that keeps
+   the text readable). `AudioBar` reports `currentTime` to the
+   reader (no extra timers beyond its existing status updates). If the
+   sentence is off screen, scroll it into view gently, but not while the
+   user is scrolling or the word panel is open. No marks → no highlight.
+   Test the unit-to-range mapping in `check-reader.mjs`.
+4. Run the script on the 303 existing files and commit nothing; report
+   the numbers. Claude regenerates the feed and the user checks a few
+   texts by ear on the phone.
+
+### Rules
+
+- Allowed outside `app/` for this task: new `lesen_timings.py`, new
+  `audio/timings.json`, `build_feed.py`, `tests/`, `app/FEED.md`, and the
+  file list in the root `AGENTS.md`. Do not change any MP3,
+  `audio/manifest.json`, the reader texts or `generate_lesen_audio.py`.
+- No new packages. Keep `src/feed/sync.ts` free of Expo imports.
+- Keep the agreed design; German UI texts in the same short du tone.
+
+### Checks before you finish
+
+1. `npx tsc --noEmit`, `node scripts/check-reader.mjs`,
+   `node scripts/check-feed.mjs` pass; `python3 -m unittest discover -s
+   tests` passes; `python3 build_feed.py --strict --out /tmp/feedcheck`
+   passes with marks present.
+2. `npx expo export --platform ios` bundles.
+3. Report `app/REPORT_TASK7.md`: what changed per part, the timing
+   summary (how many files exact / estimated, the worst five), check
+   results, and a phone test list.
+
 ## Task 6: review Claude's steps and polish the app for TestFlight (status: implemented by Codex 2026-12-13; expo-doctor, Claude review and device checks pending; report `REPORT_TASK6.md`)
 
 ### Why

@@ -89,9 +89,18 @@ export function parsePreferences(raw: string | null, topics: Topic[] = []): Pref
     saved: [...saved.values()],
   };
 }
-export function filterTopics(topics: Topic[], area: string | null, followed: string[]): Topic[] {
+export function filterTopics<T extends { bereich: string }>(topics: T[], area: string | null, followed: string[]): T[] {
   return topics.filter(t => area ? t.bereich === area : !followed.length || followed.includes(t.bereich));
 }
 export function readingMinutes(reading: Reading) {
   return Math.max(1, Math.ceil(reading.absaetze.map(join).join(' ').split(/\s+/).length / 120));
+}
+// What the topic list needs from a topic file, kept so the list never loads all files.
+export function summarize(topic: Topic, v: string) {
+  const titel: Partial<Record<Level, string>> = {}, minutes: Partial<Record<Level, number>> = {};
+  for (const level of levels) {
+    titel[level] = join(topic.levels[level].titel);
+    minutes[level] = readingMinutes(topic.levels[level]);
+  }
+  return { v, titel, minutes };
 }

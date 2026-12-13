@@ -99,7 +99,9 @@ Seslendirme
       GitHub Pages. Okuma sesleri ana depoda artık commit edilmiyor; adres
       tek yerde (`lesen_audio.py`), büyüyünce Cloudflare R2'ye taşınabilir
 - [x] `daily-german-audio` yayında (13 Aralık): 303 ses, hepsi kontrol edildi
-- [ ] **SEN** Ana depodaki ses değişikliklerini commit edip push et
+- [x] Ana depo push edildi (13 Aralık); site ve uygulama paketi sesleri
+      yeni adresten çalıyor. Ana sitenin Pages ayarı "GitHub Actions"
+      kalmalı (yanlışlıkla "Deploy from a branch" olunca site bozuldu)
 
 ## Aşama 3: Uygulama (iPhone)
 
@@ -114,7 +116,10 @@ Seslendirme
       menü Lesen / Wörter / Einstellungen; fotoğraflar ve "Spiel" sekmesi
       sonraya. Codex'e verilebilir: `app/CODEX_APP.md` Görev 4
 - [ ] 1. Proje kurulumu, gezinme, renkler ve yazı tipleri
-- [ ] 2. İçeriği indirme ve telefonda saklama, çevrimdışı çalışma
+- [x] 2. İçeriği indirme ve telefonda saklama, çevrimdışı çalışma (13 Aralık,
+      Claude yazdı, Codex kredisi bitmişti; `app/REPORT_TASK5.md`). 103 konu
+      ilk açılışta iner, sesler dinlerken önbelleğe alınır. iPhone: 103 konu
+      yüklendi (13 Aralık)
 - [ ] 3. Yaşam alanına göre konu listesi
 - [ ] 4. Okuma ekranı: seviye değiştirme, kelimeye dokunma, kelime kaydetme
 - [ ] 5. Ses oynatıcı
@@ -171,6 +176,7 @@ Her ekranı bir sonrakine geçmeden simülatörde göreceksin. Codex 2., 4. ve
 | Uygulama 2 | Paket build, kontrol, testler, örnek paket | bitti, Claude onayladı |
 | Uygulama 3 | Ayrılabilen fiillerde şemaya sığmayan 46+7 eşleşme | bitti, Claude onayladı (24 test, strict build hatasız) |
 | Uygulama 4 | Onaylanan tasarımın denemeye uygulanması | bitti (11 Aralık), Claude onayladı; iPhone denemesi: beğenildi |
+| Uygulama 5 | İçeriği indirme, saklama, çevrimdışı (Claude yaptı; Codex kredisi yoktu) | bitti; iPhone: 103 konu yüklendi |
 | Spiel 1 | 4 deneme testi (A1, A2, B1, B2) ve `check_spiel.py` (`CODEX_SPIEL.md`) | bitti, Claude onayladı (11 Aralık) |
 | Spiel 2 | Kalan 44 test, A2 düzeltmeleri | bitti, Claude onayladı (48 test, 480 soru) |
 | Spiel 3 | Tahmin edilebilir soruların çeşitlendirilmesi | bitti, Claude onayladı (15 testte 73 soru değişti) |

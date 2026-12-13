@@ -3,9 +3,13 @@ import { Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-na
 import { useFocusEffect } from 'expo-router';
 import { setAudioModeAsync, useAudioPlayer, useAudioPlayerStatus } from 'expo-audio';
 import { colors } from './theme';
+import type { AudioSource } from '../feed/FeedProvider';
 const time = (value: number) => `${Math.floor((value || 0) / 60)}:${String(Math.floor((value || 0) % 60)).padStart(2, '0')}`;
-export function AudioBar({ source, bottom }: { source: number; bottom: number }) {
-  const player = useAudioPlayer(source, { updateInterval: 250 });
+export function AudioBar({ source, bottom, onFirstPlay }: { source: AudioSource; bottom: number; onFirstPlay: () => void }) {
+  // Keep the first source for this player: a copy cached while playing is used next time.
+  const [initial] = useState(source);
+  const player = useAudioPlayer({ uri: initial.uri }, { updateInterval: 250 });
+  const [played, setPlayed] = useState(false);
   const status = useAudioPlayerStatus(player);
   const [speed, setSpeed] = useState(1);
   const [error, setError] = useState<string | null>(null);
@@ -21,6 +25,7 @@ export function AudioBar({ source, bottom }: { source: number; bottom: number })
         await setAudioModeAsync({ playsInSilentMode: true, shouldPlayInBackground: false });
         if (status.didJustFinish || (status.duration > 0 && status.currentTime >= status.duration)) await player.seekTo(0);
         player.play();
+        if (!played) { setPlayed(true); onFirstPlay(); }
       })} style={[styles.button, styles.play]}><Text maxFontSizeMultiplier={1.6} style={styles.playLabel}>{status.playing ? 'Ⅱ' : '▶'}</Text></Pressable>
       <View style={styles.progress}>
         <View style={[styles.times, fontScale > 1.15 && { flexDirection: 'column', alignItems: 'flex-start' }]}><Text maxFontSizeMultiplier={1.6} style={styles.label}>Vorlesen</Text><Text maxFontSizeMultiplier={1.6} style={styles.time}>{time(status.currentTime)} / {time(status.duration)}</Text></View>
@@ -29,8 +34,8 @@ export function AudioBar({ source, bottom }: { source: number; bottom: number })
       <Pressable disabled={!status.isLoaded} accessibilityRole="button" accessibilityLabel="Zehn Sekunden zurück" onPress={() => void act(() => player.seekTo(Math.max(0, status.currentTime - 10)))} style={styles.button}><Text maxFontSizeMultiplier={1.6} style={styles.rewind}>↶<Text maxFontSizeMultiplier={1.6} style={{ fontSize: 11 }}>10</Text></Text></Pressable>
       <Pressable accessibilityRole="button" accessibilityLabel={`Tempo ${speed}. Ändern`} onPress={() => void act(() => { const next = speed === 1 ? 0.75 : 1; player.setPlaybackRate(next); setSpeed(next); })} style={styles.button}><Text maxFontSizeMultiplier={1.6} style={styles.label}>{speed === 1 ? '1×' : '0,75×'}</Text></Pressable>
     </View>
-    {(!status.isLoaded || status.isBuffering) && !status.error && <Text maxFontSizeMultiplier={1.6} style={styles.message}>Audio wird geladen …</Text>}
-    {(error || status.error) && <Text maxFontSizeMultiplier={1.6} accessibilityRole="alert" style={styles.message}>{error || 'Audio ist nicht verfügbar.'}</Text>}
+    {(!status.isLoaded || status.isBuffering) && !status.error && !error && <Text maxFontSizeMultiplier={1.6} style={styles.message}>Audio wird geladen …</Text>}
+    {(error || status.error) && <Text maxFontSizeMultiplier={1.6} accessibilityRole="alert" style={styles.message}>{error || (initial.remote ? 'Zum Hören brauchst du Internet. Der Text funktioniert auch offline.' : 'Audio ist nicht verfügbar.')}</Text>}
   </View>;
 }
 const styles = StyleSheet.create({

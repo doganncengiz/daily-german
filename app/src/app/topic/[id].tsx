@@ -4,8 +4,7 @@ import { Stack, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import BottomSheet, { BottomSheetScrollView } from '@gorhom/bottom-sheet';
 import * as Haptics from 'expo-haptics';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { topics } from '../../data/topics';
-import { audio } from '../../data/audio';
+import { useFeed } from '../../feed/FeedProvider';
 import { AudioBar } from '../../reader/AudioBar';
 import { colors, serif, textSizes } from '../../reader/theme';
 import { usePreferences } from '../../reader/preferences';
@@ -16,9 +15,16 @@ import { Icon } from '../../reader/Icon';
 
 export default function TopicRoute() {
   const { id } = useLocalSearchParams<{ id: string }>();
-  const topic = topics.find(t => t.id === id);
+  const { loadTopic } = useFeed();
+  const [topic, setTopic] = useState<Topic | null | undefined>(undefined);
+  useEffect(() => {
+    let active = true;
+    setTopic(undefined);
+    loadTopic(id).then(t => { if (active) setTopic(t); });
+    return () => { active = false; };
+  }, [id, loadTopic]);
   const { ready } = usePreferences();
-  if (!ready) return <View style={styles.center}><ActivityIndicator color={colors.accent} /><Text maxFontSizeMultiplier={1.6}>Text wird geladen …</Text></View>;
+  if (!ready || topic === undefined) return <View style={styles.center}><ActivityIndicator color={colors.accent} /><Text maxFontSizeMultiplier={1.6}>Text wird geladen …</Text></View>;
   if (!topic) return <View style={styles.center}><Text maxFontSizeMultiplier={1.6} style={styles.body}>Dieser Text ist nicht verfügbar.</Text><Text maxFontSizeMultiplier={1.6}>Bitte gehe zurück und wähle ein Thema.</Text></View>;
   return <Reader key={topic.id} topic={topic} />;
 }
@@ -32,7 +38,8 @@ function Reader({ topic }: { topic: Topic }) {
   const insets = useSafeAreaInsets();
   const { height, fontScale } = useWindowDimensions();
   const panelHeight = Math.min(height * 0.68, 380 * Math.min(fontScale, 1.6) + insets.bottom);
-  const source = audio[`${topic.id}-${level}`];
+  const feed = useFeed();
+  const source = feed.audioSource(topic.id, level);
   const close = useCallback(() => { sheet.current?.close(); setSelection(null); }, []);
   useFocusEffect(useCallback(() => () => { close(); }, [close]));
   useEffect(() => {
@@ -67,7 +74,7 @@ function Reader({ topic }: { topic: Topic }) {
       {reading.absaetze.length ? reading.absaetze.map((segments, p) => paragraph(segments, p)) : <Text maxFontSizeMultiplier={1.6}>Dieser Text ist noch leer.</Text>}
       </Pressable>
     </ScrollView>
-    {source !== undefined && <AudioBar key={`${topic.id}-${level}`} source={source} bottom={insets.bottom} />}
+    {source && <AudioBar key={`${topic.id}-${level}`} source={source} onFirstPlay={() => { if (source.remote) feed.cacheAudio(topic.id, level); }} bottom={insets.bottom} />}
     <BottomSheet ref={sheet} index={-1} snapPoints={[panelHeight]} enableDynamicSizing={false} enablePanDownToClose
       backgroundStyle={{ backgroundColor: colors.surface }} handleIndicatorStyle={{ backgroundColor: colors.softAccent }}
       onClose={() => setSelection(null)}>

@@ -4,6 +4,117 @@ Tasks for the mobile app in `app/`. Read `app/AGENTS.md` first (brief,
 stack, design, rules). Do only the task the user names. Claude reviews the
 result and the user tests it on an iPhone with Expo Go.
 
+## Task 5: download and store the feed, work offline (status: done 2026-12-13 by Claude, Codex had no credit; report `REPORT_TASK5.md`; awaiting the iPhone test)
+
+### Why
+
+The prototype reads three topics bundled into the app (`src/data/topics.ts`,
+`src/data/audio.ts`, `assets/audio/`). Principle 2 in `app/AGENTS.md`: the
+app ships no texts. This task replaces the bundle with the live feed, so
+all 103 topics, and every new daily topic, reach the phone without an app
+release, and the app keeps working offline (principle 1). This is Phase 3,
+step 2 in `PLAN.md`; screens stay as they are apart from the states below.
+
+### Sources
+
+- Feed: `https://doganncengiz.github.io/daily-german/feed/v1/index.json`
+  and `topics/<id>.json` next to it. Schema and rules: `app/FEED.md`.
+  Today: 103 topics, about 12 MB (3 MB compressed in transfer).
+- Audio: `audioBase` from the index (now
+  `https://doganncengiz.github.io/daily-german-audio/`) + `audio[level].file`.
+  Resolve `audioBase` against the index URL (`new URL(base, indexUrl)`),
+  never hard-code the audio host.
+- Put the index URL in one constant (`src/feed/config.ts`).
+- Claude installed `expo-file-system` (~58.0); use its current `File` /
+  `Directory` / `Paths` API. `File.digest('SHA-256')` hashes a file
+  natively, so no crypto package. No other new packages.
+
+### Behaviour (decided; do not change without asking)
+
+1. **Text: download everything.** On first launch, fetch the index, then
+   every topic file (at most 4 requests at a time). The home screen shows
+   progress ("Themen werden geladen … 37 / 103") until done. After that the
+   whole reading side works offline.
+2. **Updates.** On each launch and when the app returns to the foreground
+   (at most once per 30 minutes; pull-to-refresh on the home screen forces
+   it), fetch the index and download only topics whose `v` changed or are
+   new. Failures are silent when a usable copy exists; the next check
+   retries.
+3. **Never lose a good copy.** Write each download to a temporary file,
+   check it, then replace the old one. Check: byte length equals `bytes`,
+   SHA-256 of the file's bytes starts with `v`, JSON parses,
+   `schema === 1`, `id` matches. A failing file is discarded and the old
+   copy kept. Save the new index locally only after all its topics are
+   stored; until then keep using the previous local index. A topic missing
+   from a newer index stays on the phone and stays in the list (FEED.md,
+   "Learner data").
+4. **Unknown schema.** If the index `schema` is not 1, keep the local copy
+   and do not update (later: tell the user to update the app).
+5. **Audio: on demand, then cached.** When the user plays a level with
+   audio: if the cached file exists, play it; otherwise play the remote URL
+   and download it to the cache in the background. Cache name includes the
+   audio `v` (`lesen-<id>-<level>-<v>.mp3`); when `v` changes, delete the
+   old file. Offline with no cached file: the player shows that the audio
+   needs a connection; the text still works. No "download all audio"
+   button yet.
+6. **Memory.** Do not keep all topic files in memory. The home screen
+   uses the index rows plus a small per-topic summary that you compute when
+   a topic file is stored (title and reading minutes per level, needed by
+   the current cards) and keep in a local summary file. The reader loads
+   one topic file when it opens.
+7. **First launch offline.** No content yet: a full-screen message ("Keine
+   Verbindung. Zum ersten Laden brauchst du Internet.") with a retry
+   button. Download error with a usable copy: no blocking message.
+
+### Code shape
+
+- `src/feed/sync.ts`: pure functions, no Expo imports, so Node can test
+  them: parse and check an index, decide what to download and which cached
+  audio to delete (old local index + new index → plan), check a topic
+  file's text against its row, resolve audio URLs, build a topic summary.
+- `src/feed/storage.ts`: files on the phone (`Paths.document`/feed/…:
+  `index.json`, `summary.json`, `topics/<id>.json`; audio under
+  `Paths.cache`). Only this file touches expo-file-system.
+- `src/feed/FeedProvider.tsx` (or a hook): state for the screens
+  (`loading` with progress, `ready`, `offline-empty`, `error-empty`), the
+  refresh trigger, `loadTopic(id)`, `audioSource(id, level)`.
+- Replace the use of `src/data/topics.ts` and `src/data/audio.ts` in the
+  screens. Then delete those two files, `assets/audio/` and
+  `scripts/copy-sample-audio.mjs`. Keep `feed-sample/` for the tests.
+- Learner data (`preferences.tsx`, saved words) is untouched; it never
+  points at file names or positions.
+
+### Rules
+
+- Only edit inside `app/`. Do not touch `../lesen/`, `../audio/`, the
+  website or the build scripts.
+- No backend, no paid service, no analytics.
+- Must work on Android too (principle 4): no iOS-only API.
+- Keep the agreed design (Task 4); new texts in German, short, in the
+  same style.
+
+### Checks before you finish
+
+1. `npx tsc --noEmit` passes.
+2. `node scripts/check-reader.mjs` still passes.
+3. New `node scripts/check-feed.mjs` tests `sync.ts` with fixtures built
+   from `feed-sample/`: first install (everything to fetch); one topic
+   changed; a topic removed from the index (kept); a file with the wrong
+   length or hash (rejected); unknown schema (no update); audio `v`
+   changed (old cache file listed for deletion); audioBase relative and
+   absolute.
+4. `npx expo export --platform ios` builds (bundle check; no device
+   needed).
+5. Network test you cannot do (no network in your sandbox): describe in
+   the report exactly what the user should try on the phone (first launch
+   online; flight mode; reopen; play audio online, then offline).
+
+### Report
+
+`app/REPORT_TASK5.md`: what changed, how each behaviour above is
+implemented (file and function), the check results, anything you were
+unsure about, and the phone test list.
+
 ## Task 4: apply the agreed design to the prototype (status: done 2026-12-11, reviewed by Claude)
 
 ### Why

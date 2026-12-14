@@ -272,6 +272,8 @@ sprechen_teil23.json            B2 speaking exam Teil 2 and 3: Redemittel, pract
 build_sprechen.py               generates website/sprechen-b2.html from both sprechen_*.json files
 lesen/                          graded reader: one JSON file per topic, five texts each (A1, A2, B1, B2, C1)
 build_lesen.py                  generates website/lesen.html from lesen/*.json
+lesen_timings.py                derives reader sentence starts from MP3 pauses (macOS afconvert; standard library)
+audio/timings.json             fingerprint-matched sentence starts + estimate counts, exported as optional feed audio marks
 lesen_audio.py                  address of the reader-audio site; publish_lesen_audio.py copies MP3s there
 build_feed.py                   app content feed website/feed/v1/ (index + one file per topic), run by build_site.py with --strict; spec in app/FEED.md
 lesen_trennbar.json             separable-verb pairs per topic/level for the feed (check with check_trennbar.py)

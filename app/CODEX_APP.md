@@ -4,7 +4,7 @@ Tasks for the mobile app in `app/`. Read `app/AGENTS.md` first (brief,
 stack, design, rules). Do only the task the user names. Claude reviews the
 result and the user tests it on an iPhone with Expo Go.
 
-## Task 7: questions after the text, points and streak, sentence highlighting (status: open, written 2026-12-13)
+## Task 7: questions after the text, points and streak, sentence highlighting (status: done 2026-12-14, reviewed by Claude: approved; Claude added weak-boundary runs to the timing alignment: dates and abbreviations no longer take a pause)
 
 Agreed with the user on 2026-12-13. Three parts; do them in order and keep
 each part's checks green before the next. Claude does topic pictures

@@ -3,6 +3,8 @@ import type { ComponentProps } from 'react';
 import { colors } from './theme';
 type Names = ComponentProps<typeof SymbolView>['name'];
 const icons = {
+  points: { ios: 'star.fill', android: 'star', web: 'star' },
+  flame: { ios: 'flame.fill', android: 'local_fire_department', web: 'local_fire_department' },
   read: { ios: 'book', android: 'menu_book', web: 'menu_book' },
   words: { ios: 'bookmark', android: 'bookmark_border', web: 'bookmark_border' },
   saved: { ios: 'bookmark.fill', android: 'bookmark', web: 'bookmark' },

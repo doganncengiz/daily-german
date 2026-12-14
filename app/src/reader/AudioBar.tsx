@@ -1,4 +1,4 @@
-import { useCallback, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 import { useFocusEffect } from 'expo-router';
 import { setAudioModeAsync, useAudioPlayer, useAudioPlayerStatus } from 'expo-audio';
@@ -7,7 +7,7 @@ import type { Level } from './model';
 import { colors } from './theme';
 import type { AudioSource } from '../feed/FeedProvider';
 const time = (value: number) => `${Math.floor((value || 0) / 60)}:${String(Math.floor((value || 0) % 60)).padStart(2, '0')}`;
-export function AudioBar({ source, bottom, onFirstPlay, title, level, onHeight }: { source: AudioSource; bottom: number; onFirstPlay: () => void; title: string; level: Level; onHeight: (height: number) => void }) {
+export function AudioBar({ source, bottom, onFirstPlay, title, level, onHeight, onProgress }: { source: AudioSource; bottom: number; onFirstPlay: () => void; title: string; level: Level; onHeight: (height: number) => void; onProgress: (seconds: number, playing: boolean, marks?: number[]) => void }) {
   // Keep the first source for this player: a copy cached while playing is used next time.
   const [initial] = useState(source);
   const player = useAudioPlayer({ uri: initial.uri }, { updateInterval: 250 });
@@ -18,6 +18,7 @@ export function AudioBar({ source, bottom, onFirstPlay, title, level, onHeight }
   const busy = useRef(false);
   const nativePlayback = Constants.executionEnvironment !== ExecutionEnvironment.StoreClient;
   const status = useAudioPlayerStatus(player);
+  useEffect(() => { onProgress(status.currentTime, status.playing && !status.didJustFinish, initial.marks); }, [status.currentTime, status.playing, status.didJustFinish, initial.marks, onProgress]);
   const [speed, setSpeed] = useState(1);
   const [error, setError] = useState<string | null>(null);
   const { fontScale } = useWindowDimensions();

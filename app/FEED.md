@@ -70,6 +70,22 @@ fields it does not know.
   until the new one is complete and valid.
 - `audio`: only levels whose MP3 is listed (with `bytes`) in the manifest. `v` is the fingerprint prefix from
   `audio/manifest.json`, so a re-narrated file replaces the cached one.
+- Optional `audio[level].marks` (added 2026-12-14, schema still 1): strictly
+  increasing finite seconds, first value 0, one start for the whole title and
+  then each paragraph's sentences split by the literal rule `(?<=[.!?:]) `.
+  Questions/options are excluded. Example: `"marks": [0, 3.42, 8.19]`.
+  `lesen_timings.py` decodes local reader MP3s to mono PCM16/16 kHz via macOS
+  `afconvert`, finds pauses from 10 ms RMS frames (2.5% of the file's 75th
+  percentile RMS, minimum silent run 180 ms), and aligns the longest pauses
+  to paragraph gaps first, then sentence gaps. Missing boundaries use
+  character-proportional estimates between observed anchors.
+  `audio/timings.json` stores MP3-name → `{fingerprint, starts, estimated}`;
+  `estimated` counts starts without a detected pause. A matching fingerprint
+  is required for export; invalid counts/order are dropped with a warning,
+  even in strict mode. No marks means ordinary playback without highlighting.
+  This is pause-based estimation, not speech recognition or verified forced
+  alignment. Regenerate after narration with `python3 lesen_timings.py`;
+  unchanged fingerprints are skipped (`--force` retunes existing files).
 - `audioBase` is a URL reference resolved against the URL of `index.json`.
   It defaults to `lesen_audio.BASE`, the separate audio site
   https://doganncengiz.github.io/daily-german-audio/ (decision p2-03,
@@ -145,6 +161,17 @@ Fixed now so feed changes cannot break it:
   `{lemma, translations, sentence, box?, due?}`; `box`/`due` (local date)
   schedule the flashcards: "Gewusst" moves up a box (1, 3, 7, 14, 30 days),
   "Nochmal" starts over today.
+- Rewards (additive, 2026-12-14): preferences `points` is a nonnegative safe
+  integer (default 0); `streak` is `{count, last}` with a local ISO date
+  (default `{count: 0, last: ""}`). Progress may have `earned: boolean[3]`
+  and `bonus: true`; saved words may have `rewarded: YYYY-MM-DD`.
+  Correct answers award 10 once per question, completion awards 20 once,
+  Gewusst awards 2 once per saved word/local day. Retry preserves reward
+  flags; flashcards alone do not advance the streak. Reading or answering
+  advances it on consecutive local days; display an expired streak as 0
+  without changing stored history until the next activity. Existing users
+  start with zero points; existing `done` levels receive no retroactive bonus.
+  Invalid new values default safely; existing fields retain their meaning.
 - Nothing stores paragraph indexes, word positions, text or file names.
 - A topic that disappears from the index stays readable from the phone's
   copy; its progress is kept.

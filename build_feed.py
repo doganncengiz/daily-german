@@ -14,6 +14,7 @@ import tempfile
 from lesen_woerter import WORD, resolve
 from check_trennbar import resolve_records
 import lesen_audio
+from lesen_timings import units_by_paragraph, valid_starts
 
 ROOT = Path(__file__).resolve().parent
 LEVELS = ('A1', 'A2', 'B1', 'B2', 'C1')
@@ -334,7 +335,7 @@ def make_topic(source, dictionary, overlay, file, errors):
     return result
 
 
-def audio_metadata(root, tid, manifest, errors):
+def audio_metadata(root, tid, manifest, errors, source=None, timings=None, warnings=None):
     """Reader MP3s are served from the separate audio site (lesen_audio.BASE),
     so the committed audio/manifest.json, not the git-ignored local files,
     says which levels have narration. A local copy must match the manifest."""
@@ -356,6 +357,13 @@ def audio_metadata(root, tid, manifest, errors):
             errors.append(issue('audio/manifest.json', level, message=f'local {name} differs from manifest bytes'))
         else:
             audio[level] = {'file': name, 'bytes': size, 'v': fingerprint[:12]}
+            timing = (timings or {}).get(name)
+            if isinstance(timing, dict) and timing.get('fingerprint') == fingerprint and source:
+                count = sum(map(len, units_by_paragraph(source['texte'][level])))
+                if valid_starts(timing.get('starts'), count):
+                    audio[level]['marks'] = timing['starts']
+                elif warnings is not None:
+                    warnings.append(f'audio/timings.json: {name}: dropping invalid marks (expected {count} ascending starts from 0)')
     return audio
 
 
@@ -502,11 +510,17 @@ def build(root=ROOT, out=None, only=None, strict=False, audio_base=lesen_audio.B
     if not isinstance(manifest, dict) or not isinstance(manifest.get('files', {}), dict):
         errors.append(issue(manifest_path, message='manifest files must be an object'))
         manifest = {}
+    timing_warnings = []
+    timings_path = root / 'audio' / 'timings.json'
+    timings = read_json(timings_path, timing_warnings, {}) if timings_path.exists() else {}
+    if not isinstance(timings, dict):
+        timing_warnings.append('audio/timings.json: expected object; ignoring timings')
+        timings = {}
     files, rows = {}, []
     # Validate optional overlays/audio globally, even for a sample build.
     for tid, (file, source) in sources.items():
         topic = make_topic(source, dictionary, overlay.get(tid, {}), file, errors)
-        audio = audio_metadata(root, tid, manifest.get('files', {}), errors)
+        audio = audio_metadata(root, tid, manifest.get('files', {}), errors, source, timings, timing_warnings)
         if tid not in chosen:
             continue
         data = packed(topic)
@@ -554,7 +568,7 @@ def build(root=ROOT, out=None, only=None, strict=False, audio_base=lesen_audio.B
             'gzip_bytes': sum(len(gzip.compress(data, mtime=0)) for data in payloads),
             'warning_occurrences': sum(w[1] for w in selected_warnings),
             'warning_forms': len({form for w in selected_warnings for form in w[3]}),
-            'warnings': [w[2] for w in selected_warnings]}
+            'warnings': [w[2] for w in selected_warnings] + timing_warnings}
 
 
 def main():

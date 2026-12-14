@@ -5,9 +5,10 @@ import { router } from 'expo-router';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import * as Haptics from 'expo-haptics';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { dueWords, localDay, review, remainingQueue, translationStyle } from '../reader/model';
+import { dueWords, localDay, awardFlashcard, remainingQueue, translationStyle } from '../reader/model';
 import { usePreferences } from '../reader/preferences';
 import { languageNames } from '../reader/Controls';
+import { Reward } from '../reader/Reward';
 import { colors, serif } from '../reader/theme';
 
 export default function Practice() {
@@ -21,6 +22,7 @@ function Session() {
   // The session is fixed when the screen opens; ratings change the schedule, not the queue's members.
   const [queue, setQueue] = useState(() => dueWords(value.saved, localDay()).map(w => w.lemma));
   const [total] = useState(queue.length);
+  const [reward, setReward] = useState(0);
   const [known, setKnown] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const available = remainingQueue(queue, value.saved);
@@ -36,7 +38,8 @@ function Session() {
     if (!word || !flipped || revealed.current !== word.lemma) return;
     revealed.current = null;
     const today = localDay();
-    update(p => ({ ...p, saved: p.saved.map(w => w.lemma === word.lemma ? review(w, gotIt, today) : w) }));
+    if (gotIt && word.rewarded !== today) setReward(n => n + 1);
+    update(p => awardFlashcard(p, word.lemma, gotIt, today));
     void Haptics.selectionAsync().catch(() => {});
     setFlipped(false);
     setQueue(gotIt ? available.slice(1) : [...available.slice(1), available[0]]);
@@ -45,6 +48,7 @@ function Session() {
 
   if (!word) {
     return <View style={[styles.center, { paddingBottom: insets.bottom + 24 }]}>
+      {reward > 0 && <Reward key={reward} text="+2" />}
       <Text maxFontSizeMultiplier={1.6} accessibilityRole="header" style={styles.doneTitle}>{total ? 'Fertig für heute!' : 'Heute ist nichts fällig.'}</Text>
       <Text maxFontSizeMultiplier={1.6} style={styles.doneText}>{total ? `Du hast ${known} ${known === 1 ? 'Wort' : 'Wörter'} wiederholt. Gewusste Wörter kommen in ein paar Tagen wieder.` : 'Speichere beim Lesen neue Wörter oder komm morgen wieder.'}</Text>
       <Pressable accessibilityRole="button" onPress={() => router.back()} style={({ pressed }) => [styles.primary, pressed && { opacity: 0.7 }]}>
@@ -53,6 +57,7 @@ function Session() {
   }
 
   return <View style={[styles.screen, { paddingBottom: insets.bottom + 16 }]}>
+    {reward > 0 && <Reward key={reward} text="+2" />}
     {error && <Text maxFontSizeMultiplier={1.6} accessibilityRole="alert" style={styles.error}>{error}</Text>}
     <Text maxFontSizeMultiplier={1.6} style={styles.count}>{known + 1 > total ? total : known + 1} / {total}</Text>
     <Pressable accessibilityRole="button" accessibilityLabel={flipped ? `${word.lemma}: ${word.translations?.[value.language] ?? ''}` : `${word.lemma}. Tippen zum Umdrehen`}

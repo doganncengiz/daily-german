@@ -1,5 +1,5 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
-import { ActivityIndicator, AppState, Pressable, ScrollView, StyleSheet, Text, View, useWindowDimensions, type ScrollViewInstance } from 'react-native';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { AccessibilityInfo, ActivityIndicator, AppState, Pressable, ScrollView, StyleSheet, Text, View, useWindowDimensions, type ScrollViewInstance } from 'react-native';
 import { Stack, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import BottomSheet, { BottomSheetScrollView } from '@gorhom/bottom-sheet';
 import * as Haptics from 'expo-haptics';
@@ -8,9 +8,10 @@ import { useFeed } from '../../feed/FeedProvider';
 import { AudioBar } from '../../reader/AudioBar';
 import { colors, serif, textSizes } from '../../reader/theme';
 import { usePreferences } from '../../reader/preferences';
-import { answer, answersFor, isRead, isSelected, join, markOpened, markRead, resetAnswers, type Place, saveSelection, translationStyle, endVisible, readingClock, type ReadingClock, readingMinutes, selectWord, type Segment, type Selection, type Topic } from '../../reader/model';
+import { answer, answersFor, hasQuestionsStarted, narrationUnits, unitPieces, currentNarrationUnit, textLineOffsets, isRead, isSelected, join, markOpened, markRead, resetAnswers, type Place, saveSelection, translationStyle, endVisible, readingClock, type ReadingClock, readingMinutes, selectWord, type Segment, type Selection, type Topic } from '../../reader/model';
 
 import { LevelPicker, SizePicker, languageNames } from '../../reader/Controls';
+import { Reward } from '../../reader/Reward';
 import { Icon } from '../../reader/Icon';
 
 export default function TopicRoute() {
@@ -32,6 +33,19 @@ function Reader({ topic }: { topic: Topic }) {
   const { value, update, error } = usePreferences();
   const { level, language, saved, textSize } = value;
   const reading = topic.levels[level];
+  const units = useMemo(() => narrationUnits(reading), [reading]);
+  const [activeUnit, setActiveUnit] = useState(-1);
+  const reducedMotion = useRef(true);
+  useEffect(() => {
+    let active = true;
+    AccessibilityInfo.isReduceMotionEnabled().then(v => { if (active) reducedMotion.current = v; });
+    const sub = AccessibilityInfo.addEventListener('reduceMotionChanged', v => { reducedMotion.current = v; });
+    return () => { active = false; sub.remove(); };
+  }, []);
+  const layouts = useRef(new Map<number, { y?: number; lines?: ReturnType<typeof textLineOffsets> }>());
+  const manualScroll = useRef({ dragging: false, momentum: false, until: 0 });
+  const autoScroll = useRef({ unit: -1, at: 0 });
+  const [questionsOpen, setQuestionsOpen] = useState(() => hasQuestionsStarted(value, topic.id, level));
   const [selection, setSelection] = useState<Selection | null>(null);
   const sheet = useRef<BottomSheet>(null);
   const scroll = useRef<ScrollViewInstance>(null);
@@ -53,9 +67,8 @@ function Reader({ topic }: { topic: Topic }) {
   const geometry = useRef({ y: 0, viewport: 0, textBottom: Number.POSITIVE_INFINITY, cover: 0, reached: false, clock: { elapsed: 0, since: null } as ReadingClock });
   geometry.current.cover = selection ? panelHeight : audioCover;
   const focused = useRef(false);
-  const done = isRead(value, topic.id, level);
-  const latest = useRef({ update, id: topic.id, level, done });
-  latest.current = { update, id: topic.id, level, done };
+  const latest = useRef({ update, id: topic.id, level, done: false });
+  latest.current = { ...latest.current, update, id: topic.id, level };
   const check = useCallback(() => {
     const g = geometry.current;
     if (!focused.current || AppState.currentState !== 'active') return;
@@ -82,6 +95,25 @@ function Reader({ topic }: { topic: Topic }) {
       clearInterval(timer); subscription.remove();
     };
   }, [check]));
+  const playbackView = useRef({ selection, units });
+  playbackView.current = { selection, units };
+  const onProgress = useCallback((seconds: number, playing: boolean, marks?: number[]) => {
+    const view = playbackView.current;
+    const index = playing ? currentNarrationUnit(marks, view.units, seconds) : -1;
+    setActiveUnit(previous => previous === index ? previous : index);
+    const unit = view.units[index];
+    const manual = manualScroll.current;
+    if (!unit || !focused.current || AppState.currentState !== 'active' || view.selection || manual.dragging || manual.momentum || Date.now() < manual.until) return;
+    const layout = layouts.current.get(unit.place);
+    const line = layout?.lines?.find(l => l.start <= unit.start && l.end > unit.start);
+    if (layout?.y === undefined || !line) return;
+    const top = layout.y + line.y;
+    const g = geometry.current;
+    if (top >= g.y && top + line.height <= g.y + g.viewport - g.cover) return;
+    if (autoScroll.current.unit === index && Date.now() - autoScroll.current.at < 1000) return;
+    autoScroll.current = { unit: index, at: Date.now() };
+    scroll.current?.scrollTo({ y: Math.max(0, top - 32), animated: !reducedMotion.current });
+  }, []);
   const tap = (paragraph: Place, index: number) => {
     const next = selectWord(topic, level, paragraph, index);
     if (!next) return;
@@ -89,11 +121,17 @@ function Reader({ topic }: { topic: Topic }) {
     void Haptics.selectionAsync().catch(() => {});
   };
   function paragraph(segments: Segment[], p: Place, title = false, style?: object) {
-    return <Text key={String(p)} allowFontScaling maxFontSizeMultiplier={1.6} style={style ?? (title ? styles.title : [styles.body, textSizes[textSize]])} onPress={close}>
-      {segments.map((segment, i) => typeof segment === 'string' ? segment :
-        <Text maxFontSizeMultiplier={1.6} key={i} suppressHighlighting accessibilityRole="button" accessibilityLabel={segment.t}
-          accessibilityHint="Übersetzung anzeigen" onPress={event => { event.stopPropagation(); tap(p, i); }}
-          style={[segment.kw !== undefined && styles.keyword, isSelected(selection, p, i, segment) && styles.selected]}>{segment.t}</Text>)}
+    const renderPiece = ({ segment, index }: { segment: Segment; index: number }) => typeof segment === 'string' ? segment :
+      <Text maxFontSizeMultiplier={1.6} key={index} suppressHighlighting accessibilityRole="button" accessibilityLabel={segment.t}
+        accessibilityHint="Übersetzung anzeigen" onPress={event => { event.stopPropagation(); tap(p, index); }}
+        style={[segment.kw !== undefined && styles.keyword, isSelected(selection, p, index, segment) && styles.selected]}>{segment.t}</Text>;
+    const ranges = typeof p === 'number' ? units.map((unit, index) => ({ ...unit, index })).filter(u => u.place === p) : [];
+    return <Text key={String(p)} allowFontScaling maxFontSizeMultiplier={1.6} style={style ?? (title ? styles.title : [styles.body, textSizes[textSize]])} onPress={close}
+      onLayout={e => { if (typeof p === 'number') layouts.current.set(p, { ...layouts.current.get(p), y: e.nativeEvent.layout.y }); }}
+      onTextLayout={e => { if (typeof p === 'number') layouts.current.set(p, { ...layouts.current.get(p), lines: textLineOffsets(join(segments), e.nativeEvent.lines) }); }}>
+      {ranges.length ? ranges.map((unit, i) => <Text key={unit.index} style={unit.index === activeUnit ? { backgroundColor: colors.narration } : undefined}>
+        {unitPieces(segments, unit.start, i + 1 < ranges.length ? ranges[i + 1].start : unit.end).map(renderPiece)}
+      </Text>) : segments.map((segment, index) => renderPiece({ segment, index }))}
     </Text>;
   }
   // Questions (step 6): one try each; the result and "Nochmal" appear when all are answered.
@@ -101,7 +139,11 @@ function Reader({ topic }: { topic: Topic }) {
   const answers = answersFor(value, topic.id, level);
   const answered = questions.filter((_, i) => answers[i] !== null && answers[i] !== undefined).length;
   const rightCount = questions.filter((q, i) => answers[i] === q.c).length;
+  const [reward, setReward] = useState<{ question: number; text: string; serial: number } | null>(null);
   const choose = (question: number, option: number) => {
+    const next = answer(value, topic.id, level, question, option, questions);
+    const delta = next.points - value.points;
+    if (delta) setReward({ question, text: delta === 30 ? '+10 · +20' : `+${delta}`, serial: Date.now() });
     update(p => answer(p, topic.id, level, question, option, questions));
     void Haptics.notificationAsync(option === questions[question].c ? Haptics.NotificationFeedbackType.Success : Haptics.NotificationFeedbackType.Error).catch(() => {});
   };
@@ -111,7 +153,11 @@ function Reader({ topic }: { topic: Topic }) {
   const isSaved = selection ? saved.some(w => w.lemma === selection.entry.lemma) : false;
   return <View style={styles.screen}>
     <Stack.Screen options={{ title: '', headerBackTitle: 'Lesen', headerRight: () => <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}><LevelPicker outlined topicId={topic.id} /><SizePicker /></View> }} />
-    <ScrollView ref={scroll} contentInsetAdjustmentBehavior="never" scrollEventThrottle={250}
+    <ScrollView ref={scroll} contentInsetAdjustmentBehavior="never" scrollEventThrottle={100}
+      onScrollBeginDrag={() => { manualScroll.current.dragging = true; }}
+      onScrollEndDrag={() => { manualScroll.current.dragging = false; manualScroll.current.until = Date.now() + 3000; }}
+      onMomentumScrollBegin={() => { manualScroll.current.momentum = true; }}
+      onMomentumScrollEnd={() => { manualScroll.current.momentum = false; manualScroll.current.until = Date.now() + 3000; }}
       onScroll={e => { geometry.current.y = e.nativeEvent.contentOffset.y; geometry.current.viewport = e.nativeEvent.layoutMeasurement.height; check(); }}
       onLayout={e => { geometry.current.viewport = e.nativeEvent.layout.height; check(); }}>
       <Pressable accessible={false} onPress={close} style={[styles.text, { paddingBottom: panelHeight + 48 }]}>
@@ -123,7 +169,8 @@ function Reader({ topic }: { topic: Topic }) {
       {reading.absaetze.length ? reading.absaetze.map((segments, p) => paragraph(segments, p)) : <Text maxFontSizeMultiplier={1.6}>Dieser Text ist noch leer.</Text>}
       {/* Marks where the text ends, for the "read" check. */}
       <View onLayout={e => { geometry.current.textBottom = e.nativeEvent.layout.y; check(); }} />
-      {questions.length > 0 && <View style={styles.quiz}>
+      {questions.length > 0 && !questionsOpen && <Pressable accessibilityRole="button" onPress={() => setQuestionsOpen(true)} style={styles.retry}><Text maxFontSizeMultiplier={1.6} style={styles.retryText}>Fragen beantworten</Text></Pressable>}
+      {questions.length > 0 && questionsOpen && <View style={styles.quiz}>
         <Text maxFontSizeMultiplier={1.6} accessibilityRole="header" style={styles.quizTitle}>Hast du alles verstanden?</Text>
         <Text maxFontSizeMultiplier={1.6} style={styles.quizHint}>Drei Fragen zum Text. Du hast pro Frage einen Versuch und siehst sofort, ob die Antwort stimmt.</Text>
         {questions.map((question, qi) => {
@@ -139,6 +186,7 @@ function Reader({ topic }: { topic: Topic }) {
                 accessibilityLabel={`${join(option)}${right ? ', richtige Antwort' : ''}${wrong ? ', falsch' : ''}`}
                 style={({ pressed }) => [styles.option, right && styles.optionRight, wrong && styles.optionWrong, pressed && { opacity: 0.7 }]}>
                 <Text maxFontSizeMultiplier={1.6} style={[styles.optionText, right && { color: colors.right }, wrong && { color: colors.news }]}>{join(option)}</Text>
+                {oi === chosen && reward?.question === qi && <Reward key={reward.serial} text={reward.text} />}
                 {right && <Icon name="check" color={colors.right} size={16} />}
                 {wrong && <Icon name="close" color={colors.news} size={14} />}
               </Pressable>;
@@ -153,7 +201,7 @@ function Reader({ topic }: { topic: Topic }) {
       </View>}
       </Pressable>
     </ScrollView>
-    {source && <AudioBar key={`${topic.id}-${level}`} source={source} onHeight={setAudioHeight} title={join(reading.titel)} level={level} onFirstPlay={() => { if (source.remote) feed.cacheAudio(source); }} bottom={insets.bottom} />}
+    {source && <AudioBar key={`${topic.id}-${level}`} source={source} onProgress={onProgress} onHeight={setAudioHeight} title={join(reading.titel)} level={level} onFirstPlay={() => { if (source.remote) feed.cacheAudio(source); }} bottom={insets.bottom} />}
     <BottomSheet ref={sheet} index={-1} snapPoints={[panelHeight]} enableDynamicSizing={false} enablePanDownToClose
       backgroundStyle={{ backgroundColor: colors.surface }} handleIndicatorStyle={{ backgroundColor: colors.softAccent }}
       onClose={() => setSelection(null)}>

@@ -8,6 +8,7 @@ import { usePreferences } from '../../reader/preferences';
 import { colors, serif } from '../../reader/theme';
 import { filterTopics, isDone, isNew, isRead } from '../../reader/model';
 import { Choice, ChoiceSheet, LevelPicker } from '../../reader/Controls';
+import { PointsChip } from '../../reader/PointsChip';
 import { Icon, type IconName } from '../../reader/Icon';
 // Short label and icon per feed area, by name; an unknown new area still shows with its own name.
 const areaLook: Record<string, { label: string; icon: IconName }> = {
@@ -43,7 +44,7 @@ export default function Home() {
   const { status } = feed;
   if (status.kind !== 'ready') return <FeedState status={status} retry={() => void feed.refresh()} top={insets.top} />;
   return <View style={{ flex: 1, paddingTop: insets.top }}>
-    <View style={styles.header}><Text maxFontSizeMultiplier={1.6} style={styles.title}>Lesen</Text><LevelPicker /></View>
+    <View style={styles.header}><Text maxFontSizeMultiplier={1.6} style={styles.title}>Lesen</Text><View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}><PointsChip /><LevelPicker /></View></View>
     {feed.notice && <Text maxFontSizeMultiplier={1.6} accessibilityRole="alert" style={styles.notice}>
       {feed.notice === 'offline' ? 'Offline · Du liest die gespeicherten Texte. Neue Texte kommen, sobald du wieder online bist.' : 'Neue Texte brauchen eine neuere Version der App. Deine gespeicherten Texte funktionieren weiter.'}</Text>}
     <FlatList data={filtered} keyExtractor={topic => topic.id} contentContainerStyle={{ paddingBottom: 130 + insets.bottom }}

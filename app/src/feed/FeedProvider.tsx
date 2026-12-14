@@ -12,7 +12,7 @@ export type FeedStatus =
   | { kind: 'ready' }
   | { kind: 'offline-empty' }
   | { kind: 'error-empty' };
-export type AudioSource = { uri: string; remote: boolean; cache?: { id: string; level: Level; v: string; bytes: number } };
+export type AudioSource = { uri: string; remote: boolean; marks?: number[]; cache?: { id: string; level: Level; v: string; bytes: number } };
 // Shown above the list when texts exist but the last check could not update them.
 export type FeedNotice = 'offline' | 'update' | null;
 type State = {
@@ -155,7 +155,7 @@ export function FeedProvider({ children }: { children: ReactNode }) {
     const audio = row?.audio[level];
     if (!row || !audio || !local.current) return null;
     const cached = storage.cachedAudio(id, level, audio.v, audio.bytes);
-    return cached ? { uri: cached, remote: false } : { uri: audioUrl(local.current, INDEX_URL, audio.file), remote: true, cache: { id, level, v: audio.v, bytes: audio.bytes } };
+    return cached ? { uri: cached, remote: false, marks: audio.marks } : { uri: audioUrl(local.current, INDEX_URL, audio.file), remote: true, marks: audio.marks, cache: { id, level, v: audio.v, bytes: audio.bytes } };
   }, []);
 
   // Called when remote audio starts playing: keep a copy for offline use.

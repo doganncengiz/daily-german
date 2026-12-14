@@ -100,3 +100,19 @@ assert.throws(() => audioName(row.id, 'A1', '../bad'));
 assert.notEqual(topicName(row.id, row.v), topicName(row.id, 'ffffffffffff'), 'revisions cannot overwrite the committed topic');
 await import('./check-storage.mjs');
 console.log('Task 6 feed validation and recovery regressions passed.');
+
+// Optional marks survive both index parsing and local-index round trips.
+{
+ const timed=structuredClone(index);
+ timed.topics[0].audio.A1={file:'test.mp3',bytes:100,v:'aaaaaaaaaaaa',marks:[0,1.25,4]};
+ const loaded=parseIndex(JSON.stringify(timed),1);
+ assert.deepEqual(loaded.index.topics[0].audio.A1.marks,[0,1.25,4]);
+ assert.deepEqual(parseIndex(JSON.stringify(loaded.index),1).index.topics[0].audio.A1.marks,[0,1.25,4]);
+ for(const marks of [[],[0,0],[1,2],[0,-1],[0,null],[0,'1']]) {
+  timed.topics[0].audio.A1.marks=marks;
+  const parsed=parseIndex(JSON.stringify(timed),1);
+  assert.ok(parsed.ok);
+  assert.equal(parsed.index.topics[0].audio.A1.marks,undefined,'bad timings never remove playable audio');
+ }
+}
+console.log('Task 7 C: optional audio marks validation passed.');

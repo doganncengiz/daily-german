@@ -65,7 +65,7 @@ export function sentenceFor(segments: Segment[], index: number): string {
 export const sizeNames = ['small', 'medium', 'large'] as const;
 export type TextSize = typeof sizeNames[number];
 // `box`/`due` drive the flashcards (step 7); a word without `due` is due now.
-export type SavedWord = { lemma: string; translations: Translations | null; sentence: string; box?: number; due?: string };
+export type SavedWord = { lemma: string; translations: Translations | null; sentence: string; box?: number; due?: string; rewarded?: string };
 // Days until a known word comes back, by box after the answer (1 → 1 day … 5+ → 30 days).
 export const intervals = [1, 3, 7, 14, 30];
 const pad = (n: number) => String(n).padStart(2, '0');
@@ -84,12 +84,12 @@ export function review(word: SavedWord, known: boolean, today: string): SavedWor
 }
 // Learner progress, keyed "<topic id>:<level>" (app/FEED.md, "Learner data").
 // `answers`: the option chosen per question (one try each); `done`: all three were right once.
-export type Progress = { read: boolean; answers: (number | null)[]; updated: string; done?: boolean };
+export type Progress = { read: boolean; answers: (number | null)[]; updated: string; done?: boolean; earned?: boolean[]; bonus?: true };
 export type Preferences = {
   level: Level; language: Language; saved: SavedWord[]; textSize: TextSize; followedAreas: string[];
-  progress: Record<string, Progress>; opened: string[];
+  progress: Record<string, Progress>; opened: string[]; points: number; streak: { count: number; last: string };
 };
-export const defaults: Preferences = { level: 'A1', language: 'tr', saved: [], textSize: 'medium', followedAreas: [], progress: {}, opened: [] };
+export const defaults: Preferences = { level: 'A1', language: 'tr', saved: [], textSize: 'medium', followedAreas: [], progress: {}, opened: [], points: 0, streak: { count: 0, last: '' } };
 export const progressKey = (id: string, level: Level) => `${id}:${level}`;
 export const isRead = (p: Preferences, id: string, level: Level) => !!p.progress[progressKey(id, level)]?.read;
 export const isDone = (p: Preferences, id: string, level: Level) => !!p.progress[progressKey(id, level)]?.done;
@@ -104,7 +104,8 @@ export function answer(p: Preferences, id: string, level: Level, question: numbe
   answers[question] = choice;
   const allRight = questions.length > 0 && questions.every((q, i) => answers[i] === q.c);
   const done = !!old?.done || allRight;
-  return { ...p, progress: { ...p.progress, [key]: { read: !!old?.read, answers, updated: now.toISOString(), ...(done ? { done: true } : {}) } } };
+  const next = { ...p, progress: { ...p.progress, [key]: { ...old, read: !!old?.read, answers, updated: now.toISOString(), ...(done ? { done: true } : {}) } } };
+  return touchStreak(awardAnswer(next, key, question, choice === questions[question].c, allRight && !old?.done), localDay(now));
 }
 export function resetAnswers(p: Preferences, id: string, level: Level): Preferences {
   const key = progressKey(id, level);
@@ -113,9 +114,9 @@ export function resetAnswers(p: Preferences, id: string, level: Level): Preferen
 }
 export function markRead(p: Preferences, id: string, level: Level, now = new Date()): Preferences {
   const key = progressKey(id, level);
-  if (p.progress[key]?.read) return p;
+  if (p.progress[key]?.read) return touchStreak(p, localDay(now));
   const old = p.progress[key];
-  return { ...p, progress: { ...p.progress, [key]: { ...old, read: true, answers: old?.answers ?? [null, null, null], updated: now.toISOString() } } };
+  return touchStreak({ ...p, progress: { ...p.progress, [key]: { ...old, read: true, answers: old?.answers ?? [null, null, null], updated: now.toISOString() } } }, localDay(now));
 }
 export const markOpened = (p: Preferences, id: string): Preferences => p.opened.includes(id) ? p : { ...p, opened: [...p.opened, id] };
 // "Neu": a dated topic from the last 7 days (today included) that was never opened.
@@ -131,7 +132,7 @@ export function savedWord(selection: Selection): SavedWord {
   return { lemma, translations: { en, tr, sq, uk, ar, fa }, sentence: selection.sentence };
 }
 export function parsePreferences(raw: string | null, topics: Topic[] = []): Preferences {
-  if (!raw) return { ...defaults, saved: [], followedAreas: [], progress: {}, opened: [] };
+  if (!raw) return { ...defaults, saved: [], followedAreas: [], progress: {}, opened: [], points: 0, streak: { count: 0, last: '' } };
   const value: unknown = JSON.parse(raw);
   if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error('Invalid preferences');
   const v = value as Record<string, unknown>;
@@ -148,7 +149,7 @@ export function parsePreferences(raw: string | null, topics: Topic[] = []): Pref
       const valid = item.translations && languages.every(l => typeof item.translations[l] === 'string');
       const box = Number.isInteger(item.box) && item.box >= 0 && item.box <= intervals.length ? item.box as number : undefined;
       const due = typeof item.due === 'string' && validDay(item.due) ? item.due : undefined;
-      saved.set(item.lemma, { lemma: item.lemma, translations: valid ? Object.fromEntries(languages.map(l => [l, item.translations[l]])) as Translations : null, sentence: typeof item.sentence === 'string' ? item.sentence : '', ...(box !== undefined ? { box } : {}), ...(due ? { due } : {}) });
+      saved.set(item.lemma, { lemma: item.lemma, translations: valid ? Object.fromEntries(languages.map(l => [l, item.translations[l]])) as Translations : null, sentence: typeof item.sentence === 'string' ? item.sentence : '', ...(box !== undefined ? { box } : {}), ...(due ? { due } : {}), ...(typeof item.rewarded === 'string' && validDay(item.rewarded) ? { rewarded: item.rewarded } : {}) });
     }
   }
   return {
@@ -156,6 +157,8 @@ export function parsePreferences(raw: string | null, topics: Topic[] = []): Pref
     language: languages.includes(v.language as Language) ? v.language as Language : 'tr',
     textSize: sizeNames.includes(v.textSize as TextSize) ? v.textSize as TextSize : 'medium',
     followedAreas: Array.isArray(v.followedAreas) ? [...new Set(v.followedAreas.filter((s): s is string => typeof s === 'string'))] : [],
+    points: nonnegativeInteger(v.points) ? v.points as number : 0,
+    streak: parseStreak(v.streak),
     saved: [...saved.values()],
     progress: parseProgress(v.progress),
     opened: Array.isArray(v.opened) ? [...new Set(v.opened.filter((s): s is string => typeof s === 'string'))] : [],
@@ -185,7 +188,7 @@ function parseProgress(raw: unknown): Record<string, Progress> {
     const i = item as Record<string, unknown>;
     const answers = Array.isArray(i.answers) ? i.answers.slice(0, 3).map(a => typeof a === 'number' && Number.isInteger(a) && a >= 0 && a < 3 ? a : null) : [];
     while (answers.length < 3) answers.push(null);
-    out[key] = { read: i.read === true, answers, updated: typeof i.updated === 'string' ? i.updated : '', ...(i.done === true ? { done: true } : {}) };
+    out[key] = { read: i.read === true, answers, updated: typeof i.updated === 'string' ? i.updated : '', ...(i.done === true ? { done: true } : {}), ...(Array.isArray(i.earned) && i.earned.length === 3 && i.earned.every(e => typeof e === 'boolean') ? { earned: i.earned as boolean[] } : {}), ...(i.bonus === true ? { bonus: true as const } : {}) };
   }
   return out;
 }
@@ -212,4 +215,72 @@ export const endVisible = (y: number, viewport: number, cover: number, bottom: n
 export type ReadingClock = { elapsed: number; since: number | null };
 export function readingClock(clock: ReadingClock, active: boolean, now: number): ReadingClock {
   return { elapsed: clock.elapsed + (clock.since === null ? 0 : Math.max(0, now - clock.since)), since: active ? now : null };
+}
+
+export const hasQuestionsStarted = (p: Preferences, id: string, level: Level) => isDone(p, id, level) || answersFor(p, id, level).some(a => a !== null);
+
+const nonnegativeInteger = (v: unknown) => typeof v === 'number' && Number.isSafeInteger(v) && v >= 0;
+function parseStreak(raw: unknown): Preferences['streak'] {
+  const s = raw as Preferences['streak'] | null;
+  return s && nonnegativeInteger(s.count) && s.count > 0 && typeof s.last === 'string' && validDay(s.last)
+    ? { count: s.count, last: s.last } : { count: 0, last: '' };
+}
+export function touchStreak(p: Preferences, today = localDay()): Preferences {
+  if (!validDay(today) || p.streak.last === today) return p;
+  return { ...p, streak: { count: p.streak.last === addDays(today, -1) ? p.streak.count + 1 : 1, last: today } };
+}
+export const displayedStreak = (p: Preferences, today = localDay()) => p.streak.last === today || p.streak.last === addDays(today, -1) ? p.streak.count : 0;
+export function awardAnswer(p: Preferences, key: string, question: number, correct: boolean, firstDone: boolean): Preferences {
+  const progress = p.progress[key];
+  if (!progress || !correct) return p;
+  const earned = [...(progress.earned ?? [false, false, false])];
+  const reward = earned[question] ? 0 : 10;
+  earned[question] = true;
+  const bonus = firstDone && !progress.bonus ? 20 : 0;
+  return { ...p, points: p.points + reward + bonus, progress: { ...p.progress, [key]: { ...progress, earned, ...(bonus ? { bonus: true } : {}) } } };
+}
+export function awardFlashcard(p: Preferences, lemma: string, known: boolean, today = localDay()): Preferences {
+  const word = p.saved.find(w => w.lemma === lemma);
+  if (!word) return p;
+  const reward = known && word.rewarded !== today ? 2 : 0;
+  return { ...p, points: p.points + reward, saved: p.saved.map(w => w.lemma === lemma ? { ...review(w, known, today), ...(reward ? { rewarded: today } : {}) } : w) };
+}
+
+export type NarrationUnit = { place: number; start: number; end: number };
+// UTF-16 offsets match JavaScript strings and native text line contents. Titles
+// are one unit even when they contain punctuation; questions are never narrated.
+export function narrationUnits(reading: Reading): NarrationUnit[] {
+  const units: NarrationUnit[] = [{ place: -1, start: 0, end: join(reading.titel).length }];
+  reading.absaetze.forEach((segments, place) => {
+    const text = join(segments);
+    const starts = [0, ...Array.from(text.matchAll(/(?<=[.!?:]) /g), m => m.index + 1)];
+    starts.forEach((start, i) => units.push({ place, start, end: i + 1 < starts.length ? starts[i + 1] - 1 : text.length }));
+  });
+  return units;
+}
+export function unitPieces(segments: Segment[], start: number, end: number): { segment: Segment; index: number }[] {
+  let offset = 0;
+  return segments.flatMap((segment, index) => {
+    const text = typeof segment === 'string' ? segment : segment.t;
+    const left = Math.max(start, offset), right = Math.min(end, offset + text.length);
+    offset += text.length;
+    return left < right ? [{ segment: typeof segment === 'string' ? text.slice(left - offset + text.length, right - offset + text.length) : segment, index }] : [];
+  });
+}
+export function currentNarrationUnit(marks: number[] | undefined, units: NarrationUnit[], seconds: number): number {
+  if (!marks || marks.length !== units.length || !Number.isFinite(seconds) || seconds < 0) return -1;
+  let low = 0, high = marks.length;
+  while (low < high) { const mid = (low + high) >>> 1; if (marks[mid] <= seconds) low = mid + 1; else high = mid; }
+  return low - 1;
+}
+// onTextLayout gives actual wrapped line text; never guess a line if native text
+// cannot be matched. In that case highlighting works without automatic scrolling.
+export function textLineOffsets(text: string, lines: { text: string; y: number; height: number }[]) {
+  let cursor = 0;
+  return lines.flatMap(line => {
+    const start = text.indexOf(line.text, cursor);
+    if (start < 0 || !line.text) return [];
+    cursor = start + line.text.length;
+    return [{ start, end: cursor, y: line.y, height: line.height }];
+  });
 }

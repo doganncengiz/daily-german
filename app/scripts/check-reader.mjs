@@ -43,8 +43,8 @@ for (const file of files) {
     }
   }
 }
-assert.deepEqual(parsePreferences(null), { level: 'A1', language: 'tr', saved: [], textSize: 'medium', followedAreas: [], progress: {}, opened: [] });
-assert.deepEqual(parsePreferences('{"level":"bad","language":"de","saved":["gehen","gehen",4]}'), { level: 'A1', language: 'tr', saved: [{ lemma: 'gehen', translations: null, sentence: '' }], textSize: 'medium', followedAreas: [], progress: {}, opened: [] });
+assert.deepEqual(parsePreferences(null), { level: 'A1', language: 'tr', saved: [], textSize: 'medium', followedAreas: [], progress: {}, opened: [], points: 0, streak: { count: 0, last: '' } });
+assert.deepEqual(parsePreferences('{"level":"bad","language":"de","saved":["gehen","gehen",4]}'), { level: 'A1', language: 'tr', saved: [{ lemma: 'gehen', translations: null, sentence: '' }], textSize: 'medium', followedAreas: [], progress: {}, opened: [], points: 0, streak: { count: 0, last: '' } });
 assert.equal(parsePreferences('{"level":"C1","language":"ar","saved":[]}').level, 'C1');
 assert.throws(() => parsePreferences('{'));
 assert.equal(resolved, words);
@@ -98,7 +98,7 @@ console.log('Sentence boundaries, saved-word migration/round-trip and area filte
   let p = parsePreferences(null);
   p = markRead(p, 'bahn', 'A2', new Date('2026-12-13T10:00:00Z'));
   assert.ok(isRead(p, 'bahn', 'A2') && !isRead(p, 'bahn', 'B1'), 'read marks are per level');
-  assert.equal(markRead(p, 'bahn', 'A2'), p, 'marking twice changes nothing');
+  assert.equal(markRead(p, 'bahn', 'A2', new Date('2026-12-13T10:00:00.000Z')), p, 'marking twice changes nothing');
   p = markOpened(markOpened(p, 'bahn'), 'bahn');
   assert.deepEqual(p.opened, ['bahn']);
   const back = parsePreferences(JSON.stringify(p));
@@ -207,3 +207,84 @@ console.log('Sentence boundaries, saved-word migration/round-trip and area filte
   assert.equal(clock.elapsed, 10000);
 }
 console.log('Task 6 learner-data, RTL and reading-clock regressions passed.');
+
+const { hasQuestionsStarted } = await import('../src/reader/model.ts');
+{
+ const p = parsePreferences(null);
+ assert.equal(hasQuestionsStarted(p, 'x', 'A1'), false);
+ const returning = { ...p, progress: { 'x:A1': { read: true, answers: [null, 0, null], updated: '' }, 'x:B1': { read: true, answers: [null,null,null], done: true, updated: '' } } };
+ assert.equal(hasQuestionsStarted(returning, 'x', 'A1'), true);
+ assert.equal(hasQuestionsStarted(returning, 'x', 'B1'), true);
+ assert.equal(hasQuestionsStarted(returning, 'x', 'A2'), false);
+}
+console.log('Task 7 A: question reveal rules passed.');
+
+const { awardFlashcard, touchStreak, displayedStreak } = await import('../src/reader/model.ts');
+{
+ const qs = [0,1,2].map(c => ({ c, q:['?'], o:[['a'],['b'],['c']] }));
+ let p = parsePreferences(null);
+ const date = new Date(2026,11,31,12);
+ p = answer(p,'rewards','A1',0,0,qs,date);
+ assert.equal(p.points,10);
+ assert.equal(answer(p,'rewards','A1',0,0,qs,date).points,10);
+ p = answer(p,'rewards','A1',1,0,qs,date);
+ assert.equal(p.points,10);
+ p = resetAnswers(p,'rewards','A1');
+ for (let i=0;i<3;i++) p=answer(p,'rewards','A1',i,i,qs,date);
+ assert.equal(p.points,50,'three unique correct answers and one bonus');
+ p=resetAnswers(p,'rewards','A1');
+ for (let i=0;i<3;i++) p=answer(p,'rewards','A1',i,i,qs,date);
+ assert.equal(p.points,50,'retry cannot repeat any reward');
+ assert.equal(parsePreferences(JSON.stringify(p)).points,50);
+ assert.deepEqual(parsePreferences(JSON.stringify(p)).progress,p.progress);
+ let old=parsePreferences(JSON.stringify({progress:{'old:A1':{done:true,read:true,answers:[0,1,2],updated:''}}}));
+ assert.equal(old.points,0,'migration never back-pays');
+ old=resetAnswers(old,'old','A1');
+ for(let i=0;i<3;i++) old=answer(old,'old','A1',i,i,qs,date);
+ assert.equal(old.points,30,'old done flag cannot earn a completion bonus again');
+ p={...p,saved:[{lemma:'gehen',translations:null,sentence:''}]};
+ p=awardFlashcard(p,'gehen',true,'2026-12-31'); assert.equal(p.points,52);
+ p=awardFlashcard(p,'gehen',false,'2026-12-31');
+ p=awardFlashcard(p,'gehen',true,'2026-12-31'); assert.equal(p.points,52);
+ p=awardFlashcard(p,'gehen',true,'2027-01-01'); assert.equal(p.points,54);
+ assert.equal(p.streak.last,'2026-12-31','flashcards do not advance streak');
+ p=touchStreak(p,'2026-12-31');assert.equal(p.streak.count,1);
+ p=touchStreak(p,'2027-01-01');assert.equal(p.streak.count,2);
+ assert.equal(displayedStreak(p,'2027-01-02'),2);
+ assert.equal(displayedStreak(p,'2027-01-03'),0);
+ p=touchStreak(p,'2027-01-03');assert.equal(p.streak.count,1);
+ for(const points of [-1,1.2,'10',null,Number.MAX_SAFE_INTEGER+1]) assert.equal(parsePreferences(JSON.stringify({points})).points,0);
+ const bad=parsePreferences(JSON.stringify({streak:{count:-2,last:'2026-02-30'},progress:{'x:A1':{earned:[true,1,false],bonus:1}},saved:[{lemma:'x',rewarded:'2026-02-30'}]}));
+ assert.deepEqual(bad.streak,{count:0,last:''});assert.equal(bad.progress['x:A1'].earned,undefined);assert.equal(bad.progress['x:A1'].bonus,undefined);assert.equal(bad.saved[0].rewarded,undefined);
+}
+console.log('Task 7 B: reward caps, migration, streak calendar and validation passed.');
+
+const { narrationUnits, unitPieces, currentNarrationUnit, textLineOffsets } = await import('../src/reader/model.ts');
+{
+ const reading = { titel: ['Titel: ein Test.'], absaetze: [[{t:'Dr',d:'Dr'}, '. ', {t:'Mina',d:'Mina'}, ' liest: Ja! Ende? Gut.'], ['Ein Satz.']] };
+ const units = narrationUnits(reading);
+ assert.deepEqual(units.map(u => join(unitPieces(u.place === -1 ? reading.titel : reading.absaetze[u.place], u.start, u.end).map(p=>p.segment))), ['Titel: ein Test.', 'Dr.', 'Mina liest:', 'Ja!', 'Ende?', 'Gut.', 'Ein Satz.']);
+ for (const place of [-1,0,1]) {
+   const segments = place === -1 ? reading.titel : reading.absaetze[place];
+   const ranges = units.filter(u=>u.place===place);
+   const pieces = ranges.flatMap((u,i)=>unitPieces(segments,u.start,ranges[i+1]?.start??u.end));
+   assert.equal(join(pieces.map(p=>p.segment)),join(segments),'rendering preserves every space and punctuation');
+   for(const p of pieces) if(typeof p.segment!=='string') assert.equal(p.segment,segments[p.index],'word taps retain original segment index');
+ }
+ const marks=[0,2,4,6,8,10,12];
+ assert.equal(currentNarrationUnit(marks,units,5),2);
+ assert.equal(currentNarrationUnit(marks,units,4),2);
+ assert.equal(currentNarrationUnit(marks,units,1),0,'rewind updates selection');
+ assert.equal(currentNarrationUnit(marks,units,100),6);
+ assert.equal(currentNarrationUnit(undefined,units,1),-1);
+ assert.equal(currentNarrationUnit([0],units,1),-1,'mismatched marks disable highlight');
+ assert.deepEqual(textLineOffsets('Ein Satz.',[{text:'Ein ',y:0,height:20},{text:'Satz.',y:20,height:20}]).map(l=>[l.start,l.end]),[[0,4],[4,9]]);
+ for (const file of files) {
+   const topic=JSON.parse(readFileSync(new URL(`feed-sample/v1/topics/${file}`,root)));
+   for(const reading of Object.values(topic.levels)) {
+     const units=narrationUnits(reading);
+     assert.equal(units.length,1+reading.absaetze.reduce((n,p)=>n+join(p).split(/(?<=[.!?:]) /).length,0));
+   }
+ }
+}
+console.log('Task 7 C: narration ranges, original word indices, seek and line mapping passed.');

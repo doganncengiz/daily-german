@@ -353,6 +353,24 @@ class FeedTests(unittest.TestCase):
         self.build(only=['anmeldung'])
         self.assertEqual(10, self.load('out/v1/index.json')['topics'][0]['audio']['A1']['bytes'])
 
+    def test_optional_timing_marks(self):
+        name = 'lesen-anmeldung-A1.mp3'
+        self.write('audio/manifest.json', {'files': {name: {'fingerprint': 'a' * 64, 'bytes': 10}}})
+        count = sum(map(len, feed.units_by_paragraph(self.originals['anmeldung']['texte']['A1'])))
+        starts = list(range(count))
+        self.write('audio/timings.json', {name: {'fingerprint': 'a' * 64, 'starts': starts, 'estimated': 0}})
+        result = self.build(only=['anmeldung'], strict=True)
+        self.assertEqual(self.load('out/v1/index.json')['topics'][0]['audio']['A1']['marks'], starts)
+        self.assertFalse(result['warnings'])
+        self.write('audio/timings.json', {name: {'fingerprint': 'b' * 64, 'starts': starts}})
+        self.build(only=['anmeldung'])
+        self.assertNotIn('marks', self.load('out/v1/index.json')['topics'][0]['audio']['A1'])
+        for bad in [starts[:-1], [0] * count, [1] + starts[1:], [0, float('nan')] + starts[2:]]:
+            self.write('audio/timings.json', {name: {'fingerprint': 'a' * 64, 'starts': bad}})
+            result = self.build(only=['anmeldung'], strict=True)
+            self.assertTrue(any('dropping invalid marks' in w for w in result['warnings']))
+            self.assertNotIn('marks', self.load('out/v1/index.json')['topics'][0]['audio']['A1'])
+
     def test_output_validator_detects_tampered_file(self):
         self.build(only=['anmeldung'])
         topic = self.topic('anmeldung')

@@ -1,7 +1,7 @@
 // Pure feed logic: no Expo imports, so scripts/check-feed.mjs can test it in Node.
 import type { Level, Topic } from '../reader/model';
 
-export type AudioRow = { file: string; bytes: number; v: string };
+export type AudioRow = { file: string; bytes: number; v: string; marks?: number[] };
 export type IndexRow = {
   id: string; v: string; bytes: number; kurz: string; untertitel: string; bereich: string;
   kind: string; stand: string | null; datum: string | null; audio: Partial<Record<Level, AudioRow>>;
@@ -41,7 +41,7 @@ export function parseIndex(text: string, schema: number): ParsedIndex {
     for (const level of LEVELS) {
       const a = isObject(row.audio) ? row.audio[level] : undefined;
       if (isObject(a) && typeof a.file === 'string' && /^[\w.-]+\.mp3$/.test(a.file) && isSize(a.bytes) && a.bytes <= 50 * 1024 * 1024 && isVersion(a.v)) {
-        audio[level] = { file: a.file, bytes: a.bytes, v: a.v };
+        audio[level] = { file: a.file, bytes: a.bytes, v: a.v, ...(validMarks(a.marks) ? { marks: a.marks as number[] } : {}) };
       }
     }
     topics.push({
@@ -138,4 +138,9 @@ export function resolveUrl(ref: string, base: string): string {
 
 export function audioUrl(index: Pick<FeedIndex, 'audioBase'>, indexUrl: string, file: string): string {
   return resolveUrl(file, resolveUrl(index.audioBase, indexUrl));
+}
+
+export function validMarks(value: unknown): value is number[] {
+  return Array.isArray(value) && value.length > 0 && value.length <= 10000 && value[0] === 0 &&
+    value.every((t, i) => typeof t === 'number' && Number.isFinite(t) && t >= 0 && (i === 0 || t > value[i - 1]));
 }

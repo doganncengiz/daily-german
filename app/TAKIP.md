@@ -142,10 +142,10 @@ Her ekranı bir sonrakine geçmeden simülatörde göreceksin. Codex 2., 4. ve
 7. adımdan sonra kodu inceler.
 
 Yeni istekler (13 Aralık, kararlar alındı)
-- [x] Sorular metin bitince: sonda „Fragen beantworten“ düğmesi (Codex, 14 Aralık; telefon kontrolü bekliyor)
-- [x] Puan ve seri (Codex, 14 Aralık; telefon kontrolü bekliyor): doğru cevap +10 (her soru bir kez), 3/3 için +20, kartta
+- [x] Sorular metin bitince: sonda „Fragen beantworten“ düğmesi (Codex, 14 Aralık; iPhone: çalışıyor)
+- [x] Puan ve seri (Codex, 14 Aralık; iPhone: çalışıyor): doğru cevap +10 (her soru bir kez), 3/3 için +20, kartta
       Gewusst +2 (günde kelime başına bir kez); arka arkaya günler serisi (Codex)
-- [x] Ses çalarken okunan cümle vurgulanır (Codex, 14 Aralık; kulakla kontrol bekliyor); zamanlama MP3'lerdeki
+- [x] Ses çalarken okunan cümle vurgulanır (Codex, 14 Aralık; Claude tarih/kısaltma düzeltmesi; iPhone: sesi takip ediyor); zamanlama MP3'lerdeki
       duraklamalardan çıkarılır (Codex)
 - [ ] Konu fotoğrafları: Unsplash, fotoğrafçı adıyla. **SEN** ücretsiz Unsplash
       geliştirici anahtarı; Claude adayları bulur, sen tek sayfada onaylarsın
@@ -200,7 +200,7 @@ Yeni istekler (13 Aralık, kararlar alındı)
 | Uygulama 4 | Onaylanan tasarımın denemeye uygulanması | bitti (11 Aralık), Claude onayladı; iPhone denemesi: beğenildi |
 | Uygulama 5 | İçeriği indirme, saklama, çevrimdışı (Claude yaptı; Codex kredisi yoktu) | bitti; iPhone: 103 konu yüklendi |
 | Uygulama 6 | Claude'un adımlarının incelemesi ve TestFlight öncesi cila (kelime silme, sağdan sola, kilit ekranında ses) | bitti, Claude inceledi (13 Aralık): 10 bulgu düzeltildi, expo-doctor 20/20; Claude açılış hızını düzeltti (her açılışta 103 dosya okunmuyor). iPhone: çalışıyor |
-| Uygulama 7 | Sorular metin bitince (düğme), puan ve günlük seri, sesle cümle takibi (duraklamalardan zamanlama) | Codex uyguladı (14 Aralık): 303 ses zamanlandı (253 duraklamalı, 50 tahminli); testler ve iOS paketleme geçti. Claude incelemesi ve telefon kontrolü bekliyor. `REPORT_TASK7.md` |
+| Uygulama 7 | Sorular metin bitince (düğme), puan ve günlük seri, sesle cümle takibi (duraklamalardan zamanlama) | bitti, Claude inceledi ve zamanlamayı düzeltti; iPhone: çalışıyor (14 Aralık) |
 | Spiel 1 | 4 deneme testi (A1, A2, B1, B2) ve `check_spiel.py` (`CODEX_SPIEL.md`) | bitti, Claude onayladı (11 Aralık) |
 | Spiel 2 | Kalan 44 test, A2 düzeltmeleri | bitti, Claude onayladı (48 test, 480 soru) |
 | Spiel 3 | Tahmin edilebilir soruların çeşitlendirilmesi | bitti, Claude onayladı (15 testte 73 soru değişti) |

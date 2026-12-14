@@ -1502,7 +1502,8 @@
     "bsp": "Ich schicke dir heute noch einen ersten Entwurf.",
     "dates": [
       "2026-09-14",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-14"
     ],
     "sq": "drafti, versioni i parë",
     "tr": "taslak, ilk versiyon",
@@ -6446,7 +6447,8 @@
     "bsp": "Das Verbot wird schrittweise an allen Bahnhöfen eingeführt.",
     "dates": [
       "2026-07-22",
-      "2026-10-20"
+      "2026-10-20",
+      "2026-12-14"
     ],
     "sq": "hap pas hapi, gradualisht",
     "tr": "adım adım, kademeli olarak",
@@ -17222,5 +17224,107 @@
     "es": "consecutivo, seguido",
     "fr": "d'affilée, consécutif",
     "it": "di fila, consecutivo"
+  },
+  {
+    "de": "die Banknote",
+    "en": "banknote",
+    "erk": "Ein Geldschein aus Papier oder Kunststoff, z. B. ein Zehn-Euro-Schein.",
+    "bsp": "Die EZB zeigt heute das Design der neuen Banknoten.",
+    "dates": [
+      "2026-12-14"
+    ],
+    "sq": "kartëmonedha",
+    "tr": "banknot",
+    "uk": "банкнота",
+    "ar": "الورقة النقدية",
+    "fa": "اسکناس",
+    "es": "el billete",
+    "fr": "le billet de banque",
+    "it": "la banconota"
+  },
+  {
+    "de": "das Sicherheitsmerkmal",
+    "en": "security feature",
+    "erk": "Ein besonderes Detail, an dem man erkennt, dass etwas echt ist.",
+    "bsp": "Halten Sie den Schein gegen das Licht, dann sehen Sie ein Sicherheitsmerkmal.",
+    "dates": [
+      "2026-12-14"
+    ],
+    "sq": "elementi i sigurisë",
+    "tr": "güvenlik özelliği",
+    "uk": "захисна ознака",
+    "ar": "ميزة أمنية",
+    "fa": "نشانه امنیتی",
+    "es": "el elemento de seguridad",
+    "fr": "le signe de sécurité",
+    "it": "l'elemento di sicurezza"
+  },
+  {
+    "de": "die Fälschung",
+    "en": "forgery, counterfeit",
+    "erk": "Eine Kopie, die man als echt ausgeben will, obwohl sie es nicht ist.",
+    "bsp": "Die Kassiererin hat sofort gemerkt, dass der Schein eine Fälschung war.",
+    "dates": [
+      "2026-12-14"
+    ],
+    "sq": "falsifikimi",
+    "tr": "sahte, sahtecilik",
+    "uk": "підробка",
+    "ar": "التزوير، النسخة المزورة",
+    "fa": "جعل، تقلب",
+    "es": "la falsificación",
+    "fr": "la contrefaçon, le faux",
+    "it": "la falsificazione, il falso"
+  },
+  {
+    "de": "erschweren",
+    "en": "to make more difficult",
+    "erk": "Etwas schwieriger machen.",
+    "bsp": "Neue Sicherheitsmerkmale sollen Fälschungen erschweren.",
+    "dates": [
+      "2026-12-14"
+    ],
+    "sq": "vështirësoj",
+    "tr": "zorlaştırmak",
+    "uk": "ускладнювати",
+    "ar": "يُصعِّب",
+    "fa": "سخت‌تر کردن",
+    "es": "dificultar",
+    "fr": "rendre plus difficile",
+    "it": "rendere più difficile"
+  },
+  {
+    "de": "in Umlauf kommen",
+    "en": "to come into circulation",
+    "erk": "Neues Geld wird ausgegeben, und die Menschen können damit bezahlen.",
+    "bsp": "Die neuen Scheine sollen ab Anfang der 2030er Jahre in Umlauf kommen.",
+    "dates": [
+      "2026-12-14"
+    ],
+    "sq": "të hyjë në qarkullim",
+    "tr": "tedavüle girmek",
+    "uk": "входити в обіг",
+    "ar": "يدخل التداول",
+    "fa": "وارد گردش شدن",
+    "es": "entrar en circulación",
+    "fr": "entrer en circulation",
+    "it": "entrare in circolazione"
+  },
+  {
+    "de": "gültig",
+    "en": "valid",
+    "erk": "Etwas darf man offiziell noch benutzen.",
+    "bsp": "Die alten Euro-Scheine bleiben gültig.",
+    "dates": [
+      "2026-12-14"
+    ],
+    "sq": "i vlefshëm",
+    "tr": "geçerli",
+    "uk": "дійсний",
+    "ar": "صالح",
+    "fa": "معتبر",
+    "es": "válido",
+    "fr": "valable",
+    "it": "valido"
   }
 ]

@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "Wann und wo stellt die EZB das Design der neuen Scheine vor?",
+      "o": [
+        "Am 21. September, nach dem Ende der Online-Umfrage.",
+        "Heute um 17:30 Uhr in Frankfurt.",
+        "Erst ab Anfang der 2030er Jahre."
+      ],
+      "c": 1,
+      "why": "Christine Lagarde stellt das Design <b>heute um 17:30 Uhr in Frankfurt</b> vor. Am 21. September endete nur die Umfrage, und ab Anfang der 2030er Jahre sollen die Scheine in Umlauf kommen – das ist nicht der Termin der Präsentation."
+    },
+    {
+      "q": "Wer trifft die endgültige Entscheidung über das Design?",
+      "o": [
+        "Die fast zehn Millionen Menschen aus der Online-Umfrage.",
+        "Eine unabhängige Jury allein.",
+        "Der EZB-Rat."
+      ],
+      "c": 2,
+      "why": "Die endgültige Entscheidung trifft <b>der EZB-Rat</b>. Die Umfrage, die Fachleute und die Jury spielen dabei nur „eine Rolle“ – sie entscheiden nicht selbst."
+    },
+    {
+      "q": "Was passiert mit den alten Euro-Scheinen?",
+      "o": [
+        "Sie bleiben gültig, niemand muss sie umtauschen.",
+        "Man muss sie bis 2030 bei der Bank umtauschen.",
+        "Sie werden seit 2013 nach und nach eingesammelt."
+      ],
+      "c": 0,
+      "why": "Im Text steht: Umtauschen muss niemand etwas – <b>die alten Scheine bleiben gültig</b>. Eine Frist bis 2030 nennt der Text nicht, und 2013 ist das Jahr, seit dem die <i>aktuelle</i> Serie ausgegeben wird."
+    }
+  ],
+  "schreib": [
+    "In unserem Büro <b>sollen</b> im Januar neue Laptops <b>verteilt werden</b>. <span class=\"hint\">Reihenfolge am Ende: erst das Partizip („verteilt“), dann „werden“ – nicht „sollen werden verteilt“.</span>",
+    "<b>Wer</b> eine Frage zur Arbeitszeit <b>hat</b>, <b>kann</b> sich direkt an Frau Yılmaz wenden. <span class=\"hint\">Nach dem „wer“-Satz kommt sofort das Verb des Hauptsatzes – ohne zusätzliches „er“ oder „sie“.</span>",
+    "Beim Bezahlen <b>spielt</b> für mich vor allem die Geschwindigkeit <b>eine Rolle</b>, deshalb nehme ich meistens die Karte. <span class=\"hint\">„eine Rolle spielen“ – nicht „eine Rolle machen“. Verneint: „Das spielt keine Rolle.“</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Ich bezahle meistens …, weil …",
+      "Für mich spielt … eine große Rolle.",
+      "Bargeld hat den Vorteil, dass …",
+      "Wenn ich wählen dürfte, würde ich … nehmen.",
+      "Mir gefällt der Entwurf mit …, weil …"
+    ],
+    "modell": "Im Supermarkt bezahle ich fast immer mit Karte, weil es schneller geht. Auf dem Wochenmarkt und beim Bäcker nehme ich aber lieber Bargeld, denn dort kann man nicht überall mit Karte zahlen. Für mich spielt auch die Kontrolle eine Rolle: Wenn ich eine <b>Banknote</b> in der Hand habe, sehe ich besser, wie viel Geld ich ausgebe. Bei den neuen Scheinen würde ich den <b>Entwurf</b> mit den Vögeln wählen, weil Vögel keine Grenzen kennen – das passt gut zu Europa. Gut finde ich, dass die alten Scheine <b>gültig</b> bleiben und niemand sie umtauschen muss."
+  }
+}

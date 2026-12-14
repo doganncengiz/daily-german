@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 14. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;}
+  .badge{display:inline-block;padding:8px 16px;border-radius:999px;font-size:0.85rem;font-weight:600;}
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;}
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{font-size:1.5rem;font-weight:700;color:var(--heading);margin:0 0 20px 0;}
+
+  .card{position:relative;background:var(--card-bg);border-radius:20px;padding:32px 34px;}
+  .card p{font-size:1.02rem;line-height:1.75;margin:0 0 20px 0;}
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;right:24px;bottom:-20px;width:44px;height:44px;
+    border-radius:50%;background:#ffffff;border:1px solid var(--border-soft);
+    display:flex;align-items:center;justify-content:center;
+    cursor:pointer;color:#8c8778;font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{color:var(--label-grey);font-size:0.72rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;}
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{padding:14px 0;border-bottom:1px solid #e9e3d2;}
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;text-transform:uppercase;letter-spacing:.1em;
+    color:var(--label-grey);font-weight:700;margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{margin-top:34px;font-size:0.8rem;color:#a39d8c;font-style:italic;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Montag, 14. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+  <section id="lese" class="panel active">
+    <div class="label">Lesetext · Vorbereitet am 14. Dezember</div>
+    <h2 class="heading">Callas oder Eisvogel? Heute zeigt die EZB, wie die neuen Euro-Scheine aussehen</h2>
+    <div class="card">
+      <p>Wer heute mit einem Zehn-Euro-Schein bezahlt, hat ein Stück Geschichte in der Hand: Die aktuelle Serie wird seit 2013 nach und nach ausgegeben. Jetzt plant die Europäische Zentralbank (EZB) die nächste Generation. Heute um 17:30 Uhr stellt EZB-Präsidentin Christine Lagarde in Frankfurt vor, wie die neuen <b>Banknoten</b> aussehen sollen. Wer möchte, kann live auf dem YouTube-Kanal der EZB zuschauen.</p><p>Zur Auswahl stehen zehn <b>Entwürfe</b> zu zwei Themen: „Europäische Kultur“ und „Flüsse und Vögel“. Beim ersten Thema zeigen die Scheine berühmte Europäerinnen und Europäer, zum Beispiel Ludwig van Beethoven, Marie Curie, Leonardo da Vinci oder die Sängerin Maria Callas. Beim zweiten Thema sind Vögel wie der Eisvogel und der Weißstorch zu sehen, auf der Rückseite europäische Institutionen wie das Parlament oder die EZB.</p><p>Auch die Bürgerinnen und Bürger durften mitreden. An einer Online-Umfrage, die bis zum 21. September lief, haben laut EZB fast zehn Millionen Menschen teilgenommen. Die endgültige Entscheidung trifft aber der EZB-Rat. Dabei spielen auch die Meinungen von Fachleuten und eine unabhängige Jury eine Rolle.</p><p>Warum braucht man überhaupt neue Scheine? Die EZB nennt drei Gründe. Neue <b>Sicherheitsmerkmale</b> sollen <b>Fälschungen</b> <b>erschweren</b>. Die Scheine sollen länger halten und umweltfreundlicher hergestellt werden. Und Menschen mit einer Sehbehinderung sollen sie leichter erkennen können.</p><p>Geduld braucht man trotzdem: Die neuen Banknoten sollen erst ab Anfang der 2030er Jahre <b>schrittweise</b> <b>in Umlauf kommen</b>. Beim letzten Wechsel hat es rund sechs Jahre gedauert, bis alle Werte erneuert waren. Umtauschen muss niemand etwas – die alten Scheine bleiben <b>gültig</b>.</p>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="vokabular" class="panel">
+    <div class="label">Vokabular</div>
+    <h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card">
+      <table>
+        <tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+        <tr><td>der Entwurf <span class="rep">(Wiederholung)</span></td><td>draft, design</td><td>Ein erster Plan oder eine Zeichnung, wie etwas später aussehen soll.</td><td>Für die neuen Scheine gibt es zehn Entwürfe.</td></tr><tr><td>schrittweise <span class="rep">(Wiederholung)</span></td><td>gradually, step by step</td><td>Nicht alles auf einmal, sondern Stück für Stück.</td><td>Die neuen Banknoten kommen schrittweise in Umlauf.</td></tr><tr><td>die Banknote</td><td>banknote</td><td>Ein Geldschein aus Papier oder Kunststoff, z. B. ein Zehn-Euro-Schein.</td><td>Die EZB zeigt heute das Design der neuen Banknoten.</td></tr><tr><td>das Sicherheitsmerkmal</td><td>security feature</td><td>Ein besonderes Detail, an dem man erkennt, dass etwas echt ist.</td><td>Halten Sie den Schein gegen das Licht, dann sehen Sie ein Sicherheitsmerkmal.</td></tr><tr><td>die Fälschung</td><td>forgery, counterfeit</td><td>Eine Kopie, die man als echt ausgeben will, obwohl sie es nicht ist.</td><td>Die Kassiererin hat sofort gemerkt, dass der Schein eine Fälschung war.</td></tr><tr><td>erschweren</td><td>to make more difficult</td><td>Etwas schwieriger machen.</td><td>Neue Sicherheitsmerkmale sollen Fälschungen erschweren.</td></tr><tr><td>in Umlauf kommen</td><td>to come into circulation</td><td>Neues Geld wird ausgegeben, und die Menschen können damit bezahlen.</td><td>Die neuen Scheine sollen ab Anfang der 2030er Jahre in Umlauf kommen.</td></tr><tr><td>gültig</td><td>valid</td><td>Etwas darf man offiziell noch benutzen.</td><td>Die alten Euro-Scheine bleiben gültig.</td></tr>
+      </table>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="ausdruecke" class="panel">
+    <div class="label">Ausdrücke</div>
+    <h2 class="heading">Nützliche Ausdrücke</h2>
+    <div class="card">
+      <ul class="expr"><li><b>„zur Auswahl stehen“</b> — Es gibt mehrere Möglichkeiten, aus denen man wählen kann. Typisch im Job: „Zur Auswahl stehen zwei Termine.“<br><i>Zur Auswahl stehen zehn Entwürfe zu zwei Themen.</i></li><li><b>„mitreden dürfen“</b> — Seine Meinung sagen dürfen, die dann auch zählt.<br><i>Auch die Bürgerinnen und Bürger durften mitreden.</i></li><li><b>„die Entscheidung treffen“</b> — Nicht „machen“: Eine Entscheidung <i>trifft</i> man. Mit „endgültig“ heißt es: Danach ändert sich nichts mehr.<br><i>Die endgültige Entscheidung trifft der EZB-Rat.</i></li><li><b>„eine Rolle spielen“</b> — Wichtig sein, Einfluss haben. Auch verneint: „Das spielt keine Rolle.“ = Das ist egal.<br><i>Dabei spielen auch die Meinungen von Fachleuten eine Rolle.</i></li><li><b>„Geduld braucht man trotzdem.“</b> — Etwas Gutes kommt, aber nicht sofort. Im Alltag oft: „Da braucht man ein bisschen Geduld.“<br><i>Geduld braucht man trotzdem: Die Scheine kommen erst in den 2030er Jahren.</i></li></ul>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="grammatik" class="panel">
+    <div class="label">Grammatik</div>
+    <h2 class="heading">Grammatikbewusstsein</h2>
+    <div class="card">
+      <div class="grammar-block"><p><b>Passiv mit Modalverb: „Die Scheine sollen umweltfreundlicher hergestellt werden.“</b> Das Modalverb (sollen, müssen, können) steht auf Position 2, am Ende kommen Partizip II + „werden“. So spricht man über Pläne, ohne zu sagen, wer genau etwas tut: „Die Entwürfe <i>sollen</i> heute <i>vorgestellt werden</i>.“ – „Alte Scheine <i>müssen</i> nicht <i>umgetauscht werden</i>.“ Typischer Fehler: „Die Scheine sollen werden hergestellt.“ – „werden“ steht immer ganz am Ende, nach dem Partizip.</p></div>
+      <div class="grammar-block"><p><b>„Wer …, …“: „Wer möchte, kann live zuschauen.“</b> Mit „wer“ beginnt ein Nebensatz, der eine Person allgemein beschreibt („jede Person, die …“). Danach folgt der Hauptsatz – direkt mit dem Verb: „Wer heute mit einem Zehn-Euro-Schein <i>bezahlt</i>, <i>hat</i> ein Stück Geschichte in der Hand.“ Oft kann man „der“ dazwischensetzen: „Wer früh kommt, (der) bekommt einen Platz.“ Typischer Fehler: „Wer möchte, er kann zuschauen.“ Ein zusätzliches „er“ ist falsch.</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="uebung" class="panel">
+    <div class="label">Übung</div>
+    <h2 class="heading">Mini-Übung</h2>
+    <div class="card">
+      <div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Wann und wo stellt die EZB das Design der neuen Scheine vor?</li><li>Wer trifft die endgültige Entscheidung über das Design?</li><li>Was passiert mit den alten Euro-Scheinen?</li></ol></div>
+      <div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Benutze Passiv mit Modalverb (sollen/müssen + Partizip II + werden): Was soll in deiner Firma, deinem Kurs oder deiner Stadt bald geändert werden?</li><li>Schreibe einen Satz mit „Wer …, …“: Gib einen Tipp für neue Kolleginnen und Kollegen oder neue Kursteilnehmer.</li><li>Benutze „eine Rolle spielen“: Was spielt für dich beim Bezahlen eine Rolle – Bargeld oder Karte?</li></ol></div>
+      <div class="uebung-block"><h3>Sprechanlass</h3><p>Erzähle in fünf Sätzen: Bezahlst du lieber bar oder mit Karte – und warum? Welches Motiv würdest du für die neuen Euro-Scheine wählen: eine berühmte Person oder einen Vogel? Benutze „die Banknote“, „der Entwurf“ und „gültig“.</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+
+  <p class="source">Quellen (Stand: 14. Dezember 2026, Morgen, vor der Präsentation): <a href="https://www.boersennews.de/nachrichten/artikel/dpa/eisvogel-oder-maria-callas-ezb-zeigt-neue-euro-banknoten/5389882/">boersennews.de / dpa: Eisvogel oder Maria Callas – EZB zeigt neue Euro-Banknoten, 14.12.2026</a>; <a href="https://newstime.joyn.de/themen/panorama/neue-euro-scheine-ezb-design-232011">Joyn newstime: Neue Euro-Scheine – EZB enthüllt Design für nächste Generation, 14.12.2026</a>; <a href="https://www.ad-hoc-news.de/wirtschaft/neue-euro-banknoten-ezb-entscheidet-ueber-zehn-designs/70669781">AD HOC NEWS: Neue Euro-Banknoten – EZB entscheidet über zehn Designs, 14.12.2026</a>; <a href="https://www.finanzen.net/nachricht/zinsen/ezb-praesentiert-design-neuer-euro-banknoten-16115885">finanzen.net: EZB präsentiert Design neuer Euro-Banknoten, 14.12.2026</a>. Für B1/B2 vereinfacht. Welcher Entwurf gewonnen hat, stand bei Redaktionsschluss noch nicht fest.</p>
+</div>
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

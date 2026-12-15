@@ -104,6 +104,19 @@ ol li{line-height:1.65;}
   .card{padding:0;}
   h2.heading{font-size:1.7rem;}
   .card p{font-size:1.06rem;}
+  /* Stacked vocab cards for every lesson. Lessons from 2026-10-25 on carry
+     these rules themselves; older ones (July–October) did not, so their
+     4-column table was cramped on phones. Same markup in all lessons. */
+  #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+  #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+  #vokabular tr:has(td){padding:14px 0;}
+  #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+  #vokabular td::before{display:block;font-weight:700;margin-bottom:4px;}
+  #vokabular td:nth-child(1)::before{content:"Deutsch";}
+  #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+  #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+  #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+  #vokabular th.group{display:block;width:100%;}
   #vokabular td::before{color:var(--muted);text-transform:uppercase;letter-spacing:.1em;font-size:.64rem;}
   #vokabular tr:has(td){border-bottom:1px solid var(--border-soft);}
   #vokabular th.group{padding:18px 0 8px;}

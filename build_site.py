@@ -152,17 +152,20 @@ index = f"""<!DOCTYPE html>
     color:var(--muted);font-weight:700;margin:0 0 14px;}}
   .intro{{font-family:var(--serif);font-size:1.15rem;line-height:1.6;color:#3d3d3a;margin:0 0 30px;}}
 
-  /* section links: flat rows between thin black rules, whole row clickable */
-  a.dict,a.prep,a.sprech,a.lesen{{position:relative;display:block;text-decoration:none;
-    padding:16px 48px 18px 0;border-top:1px solid var(--rule);color:inherit;cursor:pointer;
-    transition:background .15s,padding .15s;}}
-  a.lesen{{border-bottom:1px solid var(--rule);margin-bottom:36px;}}
+  /* section links: 2x2 grid of bordered boxes, whole box clickable */
+  .tools{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0 0 40px;}}
+  a.dict,a.prep,a.sprech,a.lesen{{position:relative;display:flex;flex-direction:column;text-decoration:none;
+    padding:18px 20px 60px;border:1px solid var(--border);border-top:3px solid var(--rule);
+    background:#fff;color:inherit;cursor:pointer;
+    transition:background .15s,border-color .15s,transform .15s,box-shadow .15s;}}
   a.dict::after,a.prep::after,a.sprech::after,a.lesen::after,a.latest::after{{content:"→";
     position:absolute;right:12px;top:50%;transform:translateY(-50%);
     width:32px;height:32px;border-radius:50%;border:1px solid var(--border);
     display:grid;place-items:center;font-size:1rem;color:var(--ink);background:#fff;
     transition:background .15s,color .15s,border-color .15s;}}
-  a.dict:hover,a.prep:hover,a.sprech:hover,a.lesen:hover{{background:var(--accent-bg);padding-left:12px;}}
+  a.dict::after,a.prep::after,a.sprech::after,a.lesen::after{{top:auto;bottom:16px;right:16px;transform:none;}}
+  a.dict:hover,a.prep:hover,a.sprech:hover,a.lesen:hover{{background:var(--accent-bg);
+    border-color:var(--ink);transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.06);}}
   a.dict:hover::after,a.prep:hover::after,a.sprech:hover::after,a.lesen:hover::after,a.latest:hover::after{{
     background:var(--ink);border-color:var(--ink);color:#fff;}}
   a.dict .dt,a.prep .pt,a.sprech .st,a.lesen .rt{{display:block;font-family:var(--serif);
@@ -208,6 +211,9 @@ index = f"""<!DOCTYPE html>
     a.latest::after{{right:14px;}}
     ul.lessons a{{flex-direction:column;gap:2px;}}
     ul.lessons .d{{flex:none;}}
+    .tools{{grid-template-columns:1fr;gap:10px;}}
+    a.dict,a.prep,a.sprech,a.lesen{{padding:16px 60px 18px 16px;}}
+    a.dict::after,a.prep::after,a.sprech::after,a.lesen::after{{top:50%;bottom:auto;transform:translateY(-50%);}}
   }}
 </style>
 </head>
@@ -226,6 +232,7 @@ index = f"""<!DOCTYPE html>
   Grammatik und eine Mini-Übung. Alle Themen kommen aus aktuellen deutschen
   Nachrichten — Wirtschaft, Sport, Technik und Alltag in Deutschland.</p>
 
+  <div class="tools">
   <a class="dict" href="woerterbuch.html">
     <span class="label">Wörterbuch</span>
     <span class="dt">Alle Vokabeln an einem Ort</span>
@@ -253,6 +260,7 @@ index = f"""<!DOCTYPE html>
     <span class="rd">Kurze Texte von A1 bis C1 &middot; markierte Wörter antippen
     &middot; drei Fragen mit sofortigem Feedback</span>
   </a>
+  </div>
 
   {latest_block}
 

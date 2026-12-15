@@ -162,6 +162,7 @@ template = r'''<!DOCTYPE html>
   .w{border:none;background:none;padding:0;color:inherit;cursor:pointer;font-weight:600;
     border-bottom:2px dotted var(--accent);line-height:1.3;}
   .w:hover{border-bottom-style:solid;}
+  .nw{white-space:nowrap;}
   .w.on{background:var(--accent-strong);border-bottom-style:solid;border-radius:2px 2px 0 0;}
 
   .player{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 20px;}
@@ -316,8 +317,11 @@ function renderChips(){
 // Marked words (*so*) become buttons; the n-th one belongs to woerter[n].
 function paragraphs(text){
   let n = 0;
-  return text.absaetze.map(p => "<p>" + esc(p).replace(/\*(.+?)\*/g, (m,word) =>
-    `<button type="button" class="w" data-w="${n++}">${word}</button>`) + "</p>").join("");
+  // Punctuation right after a word stays glued to it (no line break before "." etc.).
+  return text.absaetze.map(p => "<p>" + esc(p).replace(/\*(.+?)\*([.,;:!?…“”"»)]*)/g, (m,word,punct) => {
+    const b = `<button type="button" class="w" data-w="${n++}">${word}</button>`;
+    return punct ? `<span class="nw">${b}${punct}</span>` : b;
+  }) + "</p>").join("");
 }
 function wordCount(text){return text.absaetze.join(" ").replace(/\*/g,"").split(/\s+/).filter(Boolean).length;}
 

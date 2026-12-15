@@ -115,9 +115,7 @@ html = f"""<!DOCTYPE html>
 </head>
 <body>
 <div class="wrap">
-  <p class="back"><a href="index.html">&larr; Alle Lektionen</a>
-    <span style="color:#cfc8b4;margin:0 8px;">&middot;</span>
-    <a href="verben-mit-praepositionen.html">Verben + Präpositionen</a></p>
+  <p class="back"><a href="index.html">&larr; Alle Lektionen</a><span>&middot;</span><a href="verben-mit-praepositionen.html">Verben + Präpositionen</a><span>&middot;</span><a href="sprechen-b2.html">Sprechen B2</a><span>&middot;</span><a href="lesen.html">Lesen A1–C1</a></p>
 
   <div class="meta-row">
     <span class="badge badge-date">{len(rows)} Wörter</span>

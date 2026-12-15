@@ -90,9 +90,18 @@ for L in lessons:
         groups.append((key, []))
     groups[-1][1].append(L)
 
+# Only the newest month is open; older months are collapsed <details>
+# blocks (no JS) so the page stays short as the archive grows.
 rows = []
-for (y, mo), items in groups:
-    rows.append(f'<div class="month">{MONTHS[mo-1]} {y}</div>')
+for gi, ((y, mo), items) in enumerate(groups):
+    if gi == 0:
+        rows.append(f'<div class="month">{MONTHS[mo-1]} {y}</div>')
+    else:
+        if gi == 1:
+            rows.append('<div class="archive-label">Frühere Monate</div>')
+        rows.append('<details class="older">')
+        rows.append(f'<summary><span class="mname">{MONTHS[mo-1]} {y}</span>'
+                    f'<span class="mcount">{len(items)} Lektionen</span></summary>')
     rows.append('<ul class="lessons">')
     for L in items:
         dt = L["date"]
@@ -103,6 +112,8 @@ for (y, mo), items in groups:
             f'<span class="t">{L["title"]}</span></a></li>'
         )
     rows.append("</ul>")
+    if gi > 0:
+        rows.append("</details>")
 listing = "\n".join(rows)
 
 newest = lessons[0] if lessons else None
@@ -189,6 +200,20 @@ index = f"""<!DOCTYPE html>
   .wrap > .label{{margin:0;padding-top:16px;border-top:3px solid var(--rule);}}
   .month{{font-family:var(--serif);font-size:1.25rem;font-weight:700;color:var(--heading);
     margin:22px 0 4px;padding-bottom:8px;border-bottom:1px solid var(--rule);}}
+  .archive-label{{margin:44px 0 0;padding-top:16px;border-top:3px solid var(--rule);color:var(--accent);
+    font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;}}
+  details.older{{border-bottom:1px solid var(--border);}}
+  details.older summary{{list-style:none;display:flex;align-items:baseline;gap:14px;cursor:pointer;
+    padding:16px 40px 16px 4px;position:relative;transition:background .15s;}}
+  details.older summary::-webkit-details-marker{{display:none;}}
+  details.older summary:hover{{background:var(--accent-bg);}}
+  details.older summary::after{{content:"+";position:absolute;right:12px;top:50%;transform:translateY(-50%);
+    font-size:1.4rem;line-height:1;color:var(--ink);}}
+  details.older[open] summary::after{{content:"−";}}
+  details.older[open] summary{{border-bottom:1px solid var(--rule);}}
+  details.older .mname{{font-family:var(--serif);font-size:1.25rem;font-weight:700;color:var(--heading);}}
+  details.older .mcount{{font-size:.8rem;color:var(--muted);}}
+  details.older ul.lessons li:last-child{{border-bottom:0;}}
   ul.lessons{{list-style:none;padding:0;margin:0;}}
   ul.lessons li{{border-bottom:1px solid var(--border-soft);}}
   ul.lessons a{{position:relative;display:flex;gap:16px;align-items:baseline;padding:12px 32px 12px 4px;

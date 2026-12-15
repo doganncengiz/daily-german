@@ -116,3 +116,42 @@ console.log('Task 6 feed validation and recovery regressions passed.');
  }
 }
 console.log('Task 7 C: optional audio marks validation passed.');
+
+// Task 8: untrusted optional photo metadata never invalidates a topic row.
+{
+ const { imageUrl, imagePrefetchPlan } = await import('../src/feed/sync.ts');
+ const image = { url: 'https://images.unsplash.com/photo-example?ixid=keep-me', color: '#A0b1c2', alt: 'Ein Zug', author: 'A Photographer', authorLink: 'https://unsplash.com/@photographer?utm_source=lexicon_atlas', photoLink: 'https://unsplash.com/photos/example' };
+ const withImage = value => {
+   const data=structuredClone(index); data.topics[0].image=value;
+   const parsed=parseIndex(JSON.stringify(data),1);
+   assert.ok(parsed.ok,'invalid photo never rejects the index');
+   assert.equal(parsed.index.topics.length,index.topics.length);
+   return parsed.index;
+ };
+ assert.deepEqual(withImage(image).topics[0].image,image);
+ assert.deepEqual(parseIndex(JSON.stringify(withImage(image)),1).index.topics[0].image,image,'offline index retains credit metadata');
+ const {alt,...withoutAlt}=image;
+ assert.equal(withImage(withoutAlt).topics[0].image.alt,'');
+ for (const invalid of [undefined,null,{}, {...image,url:'http://images.unsplash.com/photo-a'},
+   {...image,url:'https://example.org/photo'}, {...image,url:'https://images.unsplash.com.evil.org/photo'},
+   {...image,authorLink:'https://unsplash.com.evil.org/@x'}, {...image,photoLink:'http://unsplash.com/photos/x'},
+   {...image,color:'#abc'}, {...image,color:'red'}, {...image,color:'#12345g'},
+   {...image,author:''}, {...image,author:'   '}, {...image,author:'a'.repeat(101)}, {...image,alt:123}]) {
+   assert.equal(withImage(invalid).topics[0].image,undefined);
+ }
+ assert.equal(imageUrl(image,104*3,78*3),image.url+'&w=312&h=234&fit=crop&auto=format&q=70');
+ assert.equal(imageUrl(image,390*3,220*3),image.url+'&w=1170&h=660&fit=crop&auto=format&q=70');
+ assert.equal(imageUrl(image,2000,1000),image.url+'&w=1600&h=800&fit=crop&auto=format&q=70');
+ assert.equal(imageUrl(image,103.6,77.7),image.url+'&w=104&h=78&fit=crop&auto=format&q=70');
+ assert.equal(imageUrl({...image,url:'https://images.unsplash.com/photo-a'},20,10),'https://images.unsplash.com/photo-a?w=20&h=10&fit=crop&auto=format&q=70');
+ assert.equal(imageUrl(image,NaN,-1),image.url+'&w=1&h=1&fit=crop&auto=format&q=70');
+ const rows=withImage(image).topics;
+ rows[1].image=image;
+ const plan=imagePrefetchPlan(rows,390,3,new Set());
+ assert.deepEqual(plan.originals,[image.url]);
+ assert.deepEqual(new Set(plan.urls),new Set([imageUrl(image,312,234),imageUrl(image,1170,660)]));
+ assert.deepEqual(imagePrefetchPlan(rows,800,3,new Set(plan.originals)),{originals:[],urls:[]},'refresh/rotation cannot prefetch a source twice');
+ const noHero=structuredClone(rows);delete noHero[0].image;
+ assert.deepEqual(imagePrefetchPlan(noHero,390,3,new Set()).urls,[imageUrl(image,312,234)],'a missing first photo does not promote another row to hero');
+}
+console.log('Task 8: photo validation, sizing, offline metadata and prefetch deduplication passed.');

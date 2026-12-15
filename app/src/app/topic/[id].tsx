@@ -1,10 +1,11 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { AccessibilityInfo, ActivityIndicator, AppState, Pressable, ScrollView, StyleSheet, Text, View, useWindowDimensions, type ScrollViewInstance } from 'react-native';
+import { ActivityIndicator, AppState, Pressable, ScrollView, StyleSheet, Text, View, useWindowDimensions, type ScrollViewInstance } from 'react-native';
 import { Stack, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import BottomSheet, { BottomSheetScrollView } from '@gorhom/bottom-sheet';
 import * as Haptics from 'expo-haptics';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useFeed } from '../../feed/FeedProvider';
+import { TopicPhoto, PhotoCredit, useReducedMotion } from '../../reader/TopicPhoto';
 import { AudioBar } from '../../reader/AudioBar';
 import { colors, serif, textSizes } from '../../reader/theme';
 import { usePreferences } from '../../reader/preferences';
@@ -35,13 +36,9 @@ function Reader({ topic }: { topic: Topic }) {
   const reading = topic.levels[level];
   const units = useMemo(() => narrationUnits(reading), [reading]);
   const [activeUnit, setActiveUnit] = useState(-1);
-  const reducedMotion = useRef(true);
-  useEffect(() => {
-    let active = true;
-    AccessibilityInfo.isReduceMotionEnabled().then(v => { if (active) reducedMotion.current = v; });
-    const sub = AccessibilityInfo.addEventListener('reduceMotionChanged', v => { reducedMotion.current = v; });
-    return () => { active = false; sub.remove(); };
-  }, []);
+  const reduceMotion = useReducedMotion();
+  const reducedMotion = useRef(reduceMotion);
+  reducedMotion.current = reduceMotion;
   const layouts = useRef(new Map<number, { y?: number; lines?: ReturnType<typeof textLineOffsets> }>());
   const manualScroll = useRef({ dragging: false, momentum: false, until: 0 });
   const autoScroll = useRef({ unit: -1, at: 0 });
@@ -50,9 +47,11 @@ function Reader({ topic }: { topic: Topic }) {
   const sheet = useRef<BottomSheet>(null);
   const scroll = useRef<ScrollViewInstance>(null);
   const insets = useSafeAreaInsets();
-  const { height, fontScale } = useWindowDimensions();
+  const { width, height, fontScale } = useWindowDimensions();
+  const [contentWidth, setContentWidth] = useState(width);
   const panelHeight = Math.min(height * 0.68, 380 * Math.min(fontScale, 1.6) + insets.bottom);
   const feed = useFeed();
+  const image = feed.rows.find(row => row.id === topic.id)?.image;
   const source = feed.audioSource(topic.id, level);
   const close = useCallback(() => { sheet.current?.close(); setSelection(null); }, []);
   useFocusEffect(useCallback(() => () => { close(); }, [close]));
@@ -159,8 +158,12 @@ function Reader({ topic }: { topic: Topic }) {
       onMomentumScrollBegin={() => { manualScroll.current.momentum = true; }}
       onMomentumScrollEnd={() => { manualScroll.current.momentum = false; manualScroll.current.until = Date.now() + 3000; }}
       onScroll={e => { geometry.current.y = e.nativeEvent.contentOffset.y; geometry.current.viewport = e.nativeEvent.layoutMeasurement.height; check(); }}
-      onLayout={e => { geometry.current.viewport = e.nativeEvent.layout.height; check(); }}>
+      onLayout={e => { geometry.current.viewport = e.nativeEvent.layout.height; setContentWidth(e.nativeEvent.layout.width); check(); }}>
       <Pressable accessible={false} onPress={close} style={[styles.text, { paddingBottom: panelHeight + 48 }]}>
+      {image && <View style={{ marginHorizontal: -24, marginTop: -10, marginBottom: 10 }}>
+        <TopicPhoto image={image} id={topic.id} kurz={topic.kurz} width={contentWidth} height={Math.min(contentWidth * 2 / 3, 280)} reducedMotion={reduceMotion} />
+        <PhotoCredit image={image} />
+      </View>}
       <Text maxFontSizeMultiplier={1.6} style={styles.eyebrow}>{topic.bereich}</Text>
       {error && <Text maxFontSizeMultiplier={1.6} accessibilityRole="alert" style={styles.error}>{error}</Text>}
       {paragraph(reading.titel, -1, true)}

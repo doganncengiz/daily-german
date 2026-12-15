@@ -1,13 +1,14 @@
 import { useState } from 'react';
 import { router } from 'expo-router';
-import { ActivityIndicator, FlatList, Image, Pressable, RefreshControl, ScrollView, StyleSheet, Text, View, type ImageSourcePropType } from 'react-native';
+import { ActivityIndicator, FlatList, Pressable, RefreshControl, ScrollView, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useFeed } from '../../feed/FeedProvider';
-import type { IndexRow } from '../../feed/sync';
+import type { IndexRow, TopicImage } from '../../feed/sync';
 import { usePreferences } from '../../reader/preferences';
 import { colors, serif } from '../../reader/theme';
 import { filterTopics, isDone, isNew, isRead } from '../../reader/model';
 import { Choice, ChoiceSheet, LevelPicker } from '../../reader/Controls';
+import { TopicPhoto, useReducedMotion } from '../../reader/TopicPhoto';
 import { PointsChip } from '../../reader/PointsChip';
 import { Icon, type IconName } from '../../reader/Icon';
 // Short label and icon per feed area, by name; an unknown new area still shows with its own name.
@@ -19,22 +20,25 @@ const areaLook: Record<string, { label: string; icon: IconName }> = {
   'Familie und Lernen': { label: 'Familie', icon: 'family' },
 };
 const look = (area: string) => areaLook[area] ?? { label: area.split(' ')[0], icon: 'star' as IconName };
-function TopicCard({ topic, featured, image }: { topic: IndexRow; featured: boolean; image?: ImageSourcePropType }) {
+function TopicCard({ topic, featured, image, reducedMotion }: { topic: IndexRow; featured: boolean; image?: TopicImage; reducedMotion: boolean }) {
+  const { width: windowWidth } = useWindowDimensions();
+  const [width, setWidth] = useState(windowWidth);
   const { value } = usePreferences();
   const summary = useFeed().summaries[topic.id];
   const read = isRead(value, topic.id, value.level);
   const done = isDone(value, topic.id, value.level);
   const fresh = isNew(topic.datum, topic.id, value.opened);
-  return <Pressable accessibilityRole="button" onPress={() => router.push({ pathname: '/topic/[id]', params: { id: topic.id } })} style={({ pressed }) => [styles.card, !featured && styles.row, pressed && { opacity: 0.65 }]}>
-    {featured && image && <Image source={image} style={styles.heroImage} />}
+  return <Pressable onLayout={e => setWidth(e.nativeEvent.layout.width)} accessibilityRole="button" onPress={() => router.push({ pathname: '/topic/[id]', params: { id: topic.id } })} style={({ pressed }) => [styles.card, !featured && styles.row, pressed && { opacity: 0.65 }]}>
+    {featured && image && <TopicPhoto image={image} id={topic.id} kurz={topic.kurz} width={width} height={220} reducedMotion={reducedMotion} style={styles.heroImage} />}
     <View style={styles.cardText}><View style={styles.eyebrowRow}>{fresh && <Text maxFontSizeMultiplier={1.6} style={styles.newTag}>NEU</Text>}<Text maxFontSizeMultiplier={1.6} style={styles.eyebrow}>{topic.bereich}</Text></View>
       <Text maxFontSizeMultiplier={1.6} style={featured ? styles.headline : styles.rowTitle}>{summary?.titel[value.level] ?? topic.kurz}</Text>
       {featured && <Text maxFontSizeMultiplier={1.6} style={styles.subtitle}>{topic.untertitel}</Text>}
       <Text maxFontSizeMultiplier={1.6} style={styles.meta}>{summary?.minutes[value.level] ?? 1} Min. · {topic.audio[value.level] ? 'Lesen und hören' : 'Lesen'}{(done || read) && <Text style={styles.done}>  ·  ✓ {done ? 'Geschafft' : 'Gelesen'}</Text>}</Text>
-    </View>{!featured && image && <Image source={image} style={styles.thumbnail} />}
+    </View>{!featured && (image ? <TopicPhoto image={image} id={topic.id} kurz={topic.kurz} width={104} height={78} reducedMotion={reducedMotion} style={styles.thumbnail} /> : <View accessible={false} style={styles.thumbnail} />)}
   </Pressable>;
 }
 export default function Home() {
+  const reducedMotion = useReducedMotion();
   const { value, update } = usePreferences();
   const [area, setArea] = useState<string | null>(null);
   const [edit, setEdit] = useState(false);
@@ -60,7 +64,7 @@ export default function Home() {
         <View style={{ height: 8, backgroundColor: colors.fill }} />
       </>}
       ListEmptyComponent={<View style={styles.empty}><Text maxFontSizeMultiplier={1.6} style={styles.subtitle}>Für diese Auswahl gibt es noch keine Texte.</Text><Text maxFontSizeMultiplier={1.6} style={styles.meta}>Wähle einen anderen Bereich oder ändere deine Auswahl unter „Bearbeiten“.</Text></View>}
-      renderItem={({ item, index: position }) => <TopicCard topic={item} featured={position === 0} />} />
+      renderItem={({ item, index: position }) => <TopicCard topic={item} image={item.image} featured={position === 0} reducedMotion={reducedMotion} />} />
     <ChoiceSheet title="Deine Bereiche" visible={edit} close={() => setEdit(false)}>
       <Text maxFontSizeMultiplier={1.6} style={styles.subtitle}>„Für dich“ zeigt die Bereiche, denen du folgst. Ohne Auswahl siehst du alle Themen.</Text>
       {feed.areas.map(item => <Choice key={item} label={item} selected={value.followedAreas.includes(item)} onPress={() => update(p => ({ ...p, followedAreas: p.followedAreas.includes(item) ? p.followedAreas.filter(a => a !== item) : [...p.followedAreas, item] }))} />)}
@@ -92,5 +96,5 @@ const styles = StyleSheet.create({
   card: { borderBottomWidth: 1, borderColor: colors.border }, row: { flexDirection: 'row', paddingRight: 20, alignItems: 'center', gap: 14 }, cardText: { paddingHorizontal: 20, paddingVertical: 18, gap: 8, flex: 1 },
   eyebrowRow: { flexDirection: 'row', alignItems: 'center', gap: 8 }, newTag: { fontSize: 10, fontWeight: '800', letterSpacing: 0.6, color: 'white', backgroundColor: colors.news, paddingHorizontal: 6, paddingVertical: 2, borderRadius: 3, overflow: 'hidden' }, done: { color: colors.accent, fontWeight: '600' },
   eyebrow: { fontSize: 11, letterSpacing: 0.6, fontWeight: '700', textTransform: 'uppercase', color: colors.accent }, headline: { fontFamily: serif, fontSize: 27, lineHeight: 32, letterSpacing: -0.4, color: colors.text }, rowTitle: { fontFamily: serif, fontSize: 21, lineHeight: 26, letterSpacing: -0.2, color: colors.text },
-  subtitle: { color: colors.muted, fontSize: 16, lineHeight: 22 }, meta: { color: colors.muted, fontSize: 13, lineHeight: 20 }, empty: { padding: 24, gap: 12 }, heroImage: { width: '100%', height: 220 }, thumbnail: { width: 104, height: 78 },
+  subtitle: { color: colors.muted, fontSize: 16, lineHeight: 22 }, meta: { color: colors.muted, fontSize: 13, lineHeight: 20 }, empty: { padding: 24, gap: 12 }, heroImage: { width: '100%', height: 220 }, thumbnail: { width: 104, height: 78, borderRadius: 6, flexShrink: 0 },
 });

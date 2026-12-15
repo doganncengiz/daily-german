@@ -2,9 +2,10 @@
 import type { Level, Topic } from '../reader/model';
 
 export type AudioRow = { file: string; bytes: number; v: string; marks?: number[] };
+export type TopicImage = { url: string; color: string; alt: string; author: string; authorLink: string; photoLink: string };
 export type IndexRow = {
   id: string; v: string; bytes: number; kurz: string; untertitel: string; bereich: string;
-  kind: string; stand: string | null; datum: string | null; audio: Partial<Record<Level, AudioRow>>;
+  image?: TopicImage; kind: string; stand: string | null; datum: string | null; audio: Partial<Record<Level, AudioRow>>;
 };
 export type FeedIndex = { schema: number; generated: string; audioBase: string; areas: string[]; topics: IndexRow[] };
 export type TopicSummary = { v: string; titel: Partial<Record<Level, string>>; minutes: Partial<Record<Level, number>> };
@@ -44,9 +45,11 @@ export function parseIndex(text: string, schema: number): ParsedIndex {
         audio[level] = { file: a.file, bytes: a.bytes, v: a.v, ...(validMarks(a.marks) ? { marks: a.marks as number[] } : {}) };
       }
     }
+    const image = parseImage(row.image);
     topics.push({
       id: row.id, v: row.v, bytes: row.bytes, kurz: row.kurz, untertitel: row.untertitel, bereich: row.bereich,
       kind: typeof row.kind === 'string' ? row.kind : 'lesson', stand: typeof row.stand === 'string' ? row.stand : null,
+      ...(image ? { image } : {}),
       datum: typeof row.datum === 'string' ? row.datum : null, audio,
     });
   }
@@ -143,4 +146,40 @@ export function audioUrl(index: Pick<FeedIndex, 'audioBase'>, indexUrl: string, 
 export function validMarks(value: unknown): value is number[] {
   return Array.isArray(value) && value.length > 0 && value.length <= 10000 && value[0] === 0 &&
     value.every((t, i) => typeof t === 'number' && Number.isFinite(t) && t >= 0 && (i === 0 || t > value[i - 1]));
+}
+
+function parseImage(value: unknown): TopicImage | undefined {
+  if (!isObject(value) || typeof value.url !== 'string' || !value.url.startsWith('https://images.unsplash.com/') ||
+      typeof value.authorLink !== 'string' || !value.authorLink.startsWith('https://unsplash.com/') ||
+      typeof value.photoLink !== 'string' || !value.photoLink.startsWith('https://unsplash.com/') ||
+      typeof value.color !== 'string' || !/^#[0-9a-f]{6}$/i.test(value.color) ||
+      typeof value.author !== 'string' || !value.author.trim() || value.author.length > 100 ||
+      (value.alt !== undefined && typeof value.alt !== 'string')) return undefined;
+  return { url: value.url, color: value.color, alt: value.alt ?? '', author: value.author,
+    authorLink: value.authorLink, photoLink: value.photoLink };
+}
+// Inputs are device pixels (layout points × PixelRatio at the caller). Preserve
+// the crop aspect ratio if the width cap reduces the requested resolution.
+export function imageUrl(image: TopicImage, width: number, height: number): string {
+  const w = Number.isFinite(width) && width > 0 ? width : 1;
+  const h = Number.isFinite(height) && height > 0 ? height : 1;
+  const scale = Math.min(1, 1600 / w);
+  const pixelsW = Math.max(1, Math.min(1600, Math.round(w * scale)));
+  const pixelsH = Math.max(1, Math.round(h * scale));
+  // Keep the original URL (including Unsplash tracking); add only transforms.
+  const [base, fragment] = image.url.split('#', 2);
+  const separator = base.includes('?') ? (/[?&]$/.test(base) ? '' : '&') : '?';
+  return `${base}${separator}w=${pixelsW}&h=${pixelsH}&fit=crop&auto=format&q=70${fragment === undefined ? '' : `#${fragment}`}`;
+}
+export function imagePrefetchPlan(rows: IndexRow[], width: number, ratio: number, seen: ReadonlySet<string>) {
+  const originals = new Set<string>();
+  const urls = new Set<string>();
+  rows.forEach((row, i) => {
+    const image = row.image;
+    if (!image || seen.has(image.url)) return;
+    originals.add(image.url);
+    urls.add(imageUrl(image, 104 * ratio, 78 * ratio));
+    if (i === 0) urls.add(imageUrl(image, width * ratio, 220 * ratio));
+  });
+  return { originals: [...originals], urls: [...urls] };
 }

@@ -4,7 +4,7 @@ Tasks for the mobile app in `app/`. Read `app/AGENTS.md` first (brief,
 stack, design, rules). Do only the task the user names. Claude reviews the
 result and the user tests it on an iPhone with Expo Go.
 
-## Task 8: topic photos in the list and the reader (status: open since 2026-12-14)
+## Task 8: topic photos in the list and the reader (status: done 2026-12-15, reviewed by Claude: approved; iPhone: photos and credit show; report `REPORT_TASK8.md`)
 
 Agreed with the user on 2026-12-14. Claude chose the photos with the user
 and the feed already carries them: every index row may have an optional

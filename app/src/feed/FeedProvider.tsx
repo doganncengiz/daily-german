@@ -1,9 +1,10 @@
 // Feed state for the screens: first download, background updates, topic and audio access.
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
-import { AppState } from 'react-native';
+import { Image } from 'expo-image';
+import { AppState, Dimensions, PixelRatio } from 'react-native';
 import type { Level, Topic } from '../reader/model';
 import { CONCURRENCY, INDEX_URL, REFRESH_MS } from './config';
-import { audioName, audioUrl, mergeRows, resolveUrl, topicsToFetch, type FeedIndex, type IndexRow, type Summaries } from './sync';
+import { imagePrefetchPlan, audioName, audioUrl, mergeRows, resolveUrl, topicsToFetch, type FeedIndex, type IndexRow, type Summaries } from './sync';
 import * as storage from './storage';
 
 export type FeedStatus =
@@ -21,6 +22,14 @@ type State = {
   audioSource: (id: string, level: Level) => AudioSource | null; cacheAudio: (source: AudioSource) => void;
 };
 const Context = createContext<State | null>(null);
+// Once per original feed URL per app run, including failed attempts. Expo owns
+// the disk cache; this module never stores image bytes itself.
+const prefetchedImages = new Set<string>();
+function prefetchImages(rows: IndexRow[]) {
+  const plan = imagePrefetchPlan(rows, Dimensions.get('window').width, PixelRatio.get(), prefetchedImages);
+  plan.originals.forEach(url => prefetchedImages.add(url));
+  if (plan.urls.length) void Image.prefetch(plan.urls, 'disk').catch(() => undefined);
+}
 
 // Runs `work` over `items`, at most `limit` at a time; returns how many failed.
 async function pool<T>(items: T[], limit: number, work: (item: T) => Promise<void>) {
@@ -104,6 +113,7 @@ export function FeedProvider({ children }: { children: ReactNode }) {
     if (!mounted.current) return;
     show(merged, index.areas);
     setStatus({ kind: 'ready' });
+    try { prefetchImages(merged); } catch { /* photos are best effort */ }
     await storage.deleteStaleTopics().catch(() => undefined);
     try { storage.deleteStaleAudio(merged); } catch { /* cache cleanup is best effort */ }
   }, [show, note]);

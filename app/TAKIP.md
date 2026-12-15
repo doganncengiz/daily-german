@@ -147,10 +147,13 @@ Yeni istekler (13 Aralık, kararlar alındı)
       Gewusst +2 (günde kelime başına bir kez); arka arkaya günler serisi (Codex)
 - [x] Ses çalarken okunan cümle vurgulanır (Codex, 14 Aralık; Claude tarih/kısaltma düzeltmesi; iPhone: sesi takip ediyor); zamanlama MP3'lerdeki
       duraklamalardan çıkarılır (Codex)
-- [~] Konu fotoğrafları: Unsplash, fotoğrafçı adıyla. Anahtar `.env` içinde;
+- [x] Konu fotoğrafları: Unsplash, fotoğrafçı adıyla. Anahtar `.env` içinde;
       103 konunun hepsi için fotoğrafı sen seçtin (14 Aralık). Seçimler
       `lesen_bilder.json`'a yazılıyor, içerik paketi fotoğrafı taşıyor.
-      Uygulama kısmı Codex'te: **SEN** "Read app/CODEX_APP.md and do Task 8."
+      Uygulama kısmı Codex tarafından yapıldı (15 Aralık): liste/okuma fotoğrafları,
+      kaynak bağlantıları ve çevrimdışı önbellek; testler ve iOS paketleme geçti.
+      Claude inceledi, iPhone: fotoğraflar ve kaynak satırı görünüyor (15 Aralık).
+      Her konuya tek fotoğraf, bütün seviyelerde aynı (senin kararın).
       Yayından önce Unsplash "production" onayı (ücretsiz, ekran görüntüsü ister)
 
 ## Aşama 4: Gerçek kullanıcılarla test
@@ -204,6 +207,7 @@ Yeni istekler (13 Aralık, kararlar alındı)
 | Uygulama 5 | İçeriği indirme, saklama, çevrimdışı (Claude yaptı; Codex kredisi yoktu) | bitti; iPhone: 103 konu yüklendi |
 | Uygulama 6 | Claude'un adımlarının incelemesi ve TestFlight öncesi cila (kelime silme, sağdan sola, kilit ekranında ses) | bitti, Claude inceledi (13 Aralık): 10 bulgu düzeltildi, expo-doctor 20/20; Claude açılış hızını düzeltti (her açılışta 103 dosya okunmuyor). iPhone: çalışıyor |
 | Uygulama 7 | Sorular metin bitince (düğme), puan ve günlük seri, sesle cümle takibi (duraklamalardan zamanlama) | bitti, Claude inceledi ve zamanlamayı düzeltti; iPhone: çalışıyor (14 Aralık) |
+| Uygulama 8 | Liste ve okuma ekranında konu fotoğrafları, Unsplash kaynakları, önbellek | Codex uyguladı (15 Aralık); testler ve iOS paketleme geçti; Claude/telefon kontrolü bekliyor. `REPORT_TASK8.md` |
 | Spiel 1 | 4 deneme testi (A1, A2, B1, B2) ve `check_spiel.py` (`CODEX_SPIEL.md`) | bitti, Claude onayladı (11 Aralık) |
 | Spiel 2 | Kalan 44 test, A2 düzeltmeleri | bitti, Claude onayladı (48 test, 480 soru) |
 | Spiel 3 | Tahmin edilebilir soruların çeşitlendirilmesi | bitti, Claude onayladı (15 testte 73 soru değişti) |

@@ -1800,7 +1800,8 @@
       "2026-08-13",
       "2026-09-07",
       "2026-09-30",
-      "2026-11-05"
+      "2026-11-05",
+      "2026-12-16"
     ],
     "sq": "mungesa e fuqisë punëtore të kualifikuar",
     "tr": "nitelikli iş gücü açığı",
@@ -1831,13 +1832,17 @@
     "erk": "Etwas klar entscheiden und schriftlich bestimmen.",
     "bsp": "Firmen sollten festlegen, wer die Inhalte vor der Veröffentlichung prüft.",
     "dates": [
-      "2026-08-17"
+      "2026-08-17",
+      "2026-12-17"
     ],
     "sq": "të përcaktojë",
     "tr": "belirlemek, saptamak",
     "uk": "визначати, встановлювати",
     "ar": "يحدّد",
-    "fa": "تعیین کردن"
+    "fa": "تعیین کردن",
+    "es": "fijar, establecer",
+    "fr": "fixer, définir",
+    "it": "stabilire, fissare"
   },
   {
     "de": "die Finanzierungsrunde",
@@ -3152,13 +3157,17 @@
     "erk": "Ein Versuch im kleinen Rahmen, bevor man etwas überall einführt.",
     "bsp": "45 Unternehmen nahmen an dem Pilotprojekt teil.",
     "dates": [
-      "2026-08-13"
+      "2026-08-13",
+      "2026-12-17"
     ],
     "sq": "projekti pilot",
     "tr": "pilot proje",
     "uk": "пілотний проєкт",
     "ar": "مشروع تجريبي",
-    "fa": "پروژه آزمایشی"
+    "fa": "پروژه آزمایشی",
+    "es": "proyecto piloto",
+    "fr": "projet pilote",
+    "it": "progetto pilota"
   },
   {
     "de": "platzen",
@@ -5435,13 +5444,17 @@
     "erk": "Jemandem helfen, indem man Kosten, Arbeit oder Druck reduziert.",
     "bsp": "Die Reform soll kleine Unternehmen finanziell entlasten.",
     "dates": [
-      "2026-07-11"
+      "2026-07-11",
+      "2026-12-16"
     ],
     "sq": "të lehtësosh barrën",
     "tr": "yükünü hafifletmek",
     "uk": "полегшувати навантаження",
     "ar": "يخفّف العبء عن",
-    "fa": "از بار کسی کاستن"
+    "fa": "از بار کسی کاستن",
+    "es": "aliviar, descargar",
+    "fr": "soulager, décharger",
+    "it": "alleggerire, sgravare"
   },
   {
     "de": "die Büropräsenz",
@@ -6282,7 +6295,8 @@
       "2026-07-21",
       "2026-09-18",
       "2026-10-13",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-15"
     ],
     "sq": "rritja",
     "tr": "artış",
@@ -13674,7 +13688,8 @@
     "erk": "Man tut etwas schon vorher, damit nichts Schlimmes passiert.",
     "bsp": "Wir haben vorsorglich alle Passwörter geändert.",
     "dates": [
-      "2026-11-13"
+      "2026-11-13",
+      "2026-12-15"
     ],
     "sq": "si masë paraprake",
     "tr": "önlem olarak",
@@ -17326,5 +17341,311 @@
     "es": "válido",
     "fr": "valable",
     "it": "valido"
+  },
+  {
+    "de": "die Atemwegserkrankung",
+    "en": "respiratory illness",
+    "erk": "Eine Krankheit in Nase, Hals oder Lunge, z. B. Husten oder Schnupfen.",
+    "bsp": "Rund 7,4 Millionen Menschen hatten eine neue Atemwegserkrankung.",
+    "dates": [
+      "2026-12-15"
+    ],
+    "sq": "sëmundje e rrugëve të frymëmarrjes",
+    "tr": "solunum yolu hastalığı",
+    "uk": "захворювання дихальних шляхів",
+    "ar": "مرض في الجهاز التنفسي",
+    "fa": "بیماری تنفسی",
+    "es": "enfermedad respiratoria",
+    "fr": "maladie respiratoire",
+    "it": "malattia respiratoria"
+  },
+  {
+    "de": "harmlos",
+    "en": "harmless",
+    "erk": "Nicht gefährlich.",
+    "bsp": "Meistens stecken harmlose Erkältungsviren dahinter.",
+    "dates": [
+      "2026-12-15"
+    ],
+    "sq": "i padëmshëm",
+    "tr": "zararsız",
+    "uk": "нешкідливий",
+    "ar": "غير ضار",
+    "fa": "بی‌خطر",
+    "es": "inofensivo",
+    "fr": "inoffensif",
+    "it": "innocuo"
+  },
+  {
+    "de": "anstecken",
+    "en": "to infect (someone)",
+    "erk": "Eine Krankheit an eine andere Person weitergeben.",
+    "bsp": "Bleib lieber zu Hause, sonst steckst du das ganze Team an.",
+    "dates": [
+      "2026-12-15"
+    ],
+    "sq": "ia ngjit sëmundjen dikujt",
+    "tr": "(hastalık) bulaştırmak",
+    "uk": "заражати",
+    "ar": "يُعدي",
+    "fa": "(بیماری را) سرایت دادن",
+    "es": "contagiar",
+    "fr": "contaminer",
+    "it": "contagiare"
+  },
+  {
+    "de": "sich krankmelden",
+    "en": "to call in sick",
+    "erk": "Dem Arbeitgeber sagen, dass man krank ist und nicht arbeiten kann.",
+    "bsp": "Ich habe mich heute Morgen um 7 Uhr bei meiner Chefin krankgemeldet.",
+    "dates": [
+      "2026-12-15"
+    ],
+    "sq": "njoftoj se jam i sëmurë",
+    "tr": "işe hasta olduğunu bildirmek",
+    "uk": "повідомити роботодавця про хворобу",
+    "ar": "يبلّغ العمل بأنه مريض",
+    "fa": "بیماری خود را به محل کار اطلاع دادن",
+    "es": "avisar en el trabajo de que se está enfermo",
+    "fr": "se déclarer malade",
+    "it": "mettersi in malattia"
+  },
+  {
+    "de": "die Krankschreibung",
+    "en": "sick note, doctor's certificate",
+    "erk": "Ein Papier vom Arzt: Man ist krank und kann nicht arbeiten.",
+    "bsp": "Ab dem vierten Krankheitstag braucht man eine Krankschreibung.",
+    "dates": [
+      "2026-12-15"
+    ],
+    "sq": "raport mjekësor për pushim",
+    "tr": "hastalık raporu",
+    "uk": "лікарняний",
+    "ar": "شهادة إجازة مرضية",
+    "fa": "گواهی استعلاجی",
+    "es": "baja médica",
+    "fr": "arrêt maladie",
+    "it": "certificato di malattia"
+  },
+  {
+    "de": "sich auskurieren",
+    "en": "to recover fully (by resting)",
+    "erk": "Zu Hause bleiben und sich ausruhen, bis man wieder ganz gesund ist.",
+    "bsp": "Mit Fieber solltest du dich erst auskurieren.",
+    "dates": [
+      "2026-12-15"
+    ],
+    "sq": "shërohem plotësisht",
+    "tr": "tamamen iyileşmek",
+    "uk": "повністю одужати",
+    "ar": "يتعافى تمامًا",
+    "fa": "کاملاً خوب شدن (با استراحت)",
+    "es": "curarse del todo",
+    "fr": "se rétablir complètement",
+    "it": "guarire completamente"
+  },
+  {
+    "de": "der Pflegeroboter",
+    "en": "care robot",
+    "erk": "Eine Maschine, die in der Pflege von alten oder kranken Menschen hilft.",
+    "bsp": "Im Seniorenzentrum ist seit dem Frühjahr ein Pflegeroboter im Einsatz.",
+    "dates": [
+      "2026-12-16"
+    ],
+    "sq": "robot kujdesi",
+    "tr": "bakım robotu",
+    "uk": "робот для догляду",
+    "ar": "روبوت رعاية",
+    "fa": "ربات مراقبت",
+    "es": "robot asistencial",
+    "fr": "robot d'assistance aux soins",
+    "it": "robot assistenziale"
+  },
+  {
+    "de": "pflegebedürftig",
+    "en": "in need of care",
+    "erk": "Ein Mensch braucht jeden Tag Hilfe, z. B. beim Waschen oder Essen.",
+    "bsp": "Die Zahl der pflegebedürftigen Menschen steigt.",
+    "dates": [
+      "2026-12-16"
+    ],
+    "sq": "që ka nevojë për kujdes",
+    "tr": "bakıma muhtaç",
+    "uk": "який потребує догляду",
+    "ar": "بحاجة إلى رعاية",
+    "fa": "نیازمند مراقبت",
+    "es": "dependiente, necesitado de cuidados",
+    "fr": "dépendant, ayant besoin de soins",
+    "it": "non autosufficiente"
+  },
+  {
+    "de": "die Pflegekraft",
+    "en": "nurse, care worker",
+    "erk": "Eine Person, die beruflich alte oder kranke Menschen pflegt.",
+    "bsp": "Im Heim fehlen ausgebildete Pflegekräfte.",
+    "dates": [
+      "2026-12-16"
+    ],
+    "sq": "punonjës/e kujdesi, infermier/e",
+    "tr": "bakım personeli, hemşire",
+    "uk": "доглядальник, медсестра",
+    "ar": "عامل رعاية، ممرض",
+    "fa": "پرستار، مراقب",
+    "es": "cuidador/a, enfermero/a",
+    "fr": "soignant/e, aide-soignant/e",
+    "it": "operatore sanitario, infermiere"
+  },
+  {
+    "de": "selbstständig",
+    "en": "independently, on one's own",
+    "erk": "Ohne Hilfe von anderen.",
+    "bsp": "Selbstständig arbeitende Pflegeroboter gibt es bisher nicht.",
+    "dates": [
+      "2026-12-16"
+    ],
+    "sq": "në mënyrë të pavarur",
+    "tr": "bağımsız, kendi başına",
+    "uk": "самостійно",
+    "ar": "بشكل مستقل",
+    "fa": "به‌طور مستقل",
+    "es": "de forma autónoma",
+    "fr": "de manière autonome",
+    "it": "in modo autonomo"
+  },
+  {
+    "de": "die Einsamkeit",
+    "en": "loneliness",
+    "erk": "Das Gefühl, allein zu sein und niemanden zum Reden zu haben.",
+    "bsp": "Gegen Einsamkeit hilft oft ein echtes Gespräch.",
+    "dates": [
+      "2026-12-16"
+    ],
+    "sq": "vetmia",
+    "tr": "yalnızlık",
+    "uk": "самотність",
+    "ar": "الوحدة",
+    "fa": "تنهایی",
+    "es": "la soledad",
+    "fr": "la solitude",
+    "it": "la solitudine"
+  },
+  {
+    "de": "die Akzeptanz",
+    "en": "acceptance",
+    "erk": "Die Menschen finden etwas gut oder sind bereit, es zu benutzen.",
+    "bsp": "Für neue Technik ist die Akzeptanz der Nutzer wichtig.",
+    "dates": [
+      "2026-12-16"
+    ],
+    "sq": "pranimi",
+    "tr": "kabul görme, benimsenme",
+    "uk": "прийняття, схвалення",
+    "ar": "القبول",
+    "fa": "پذیرش",
+    "es": "la aceptación",
+    "fr": "l'acceptation",
+    "it": "l'accettazione"
+  },
+  {
+    "de": "autonom",
+    "en": "autonomous, self-driving",
+    "erk": "Ein Fahrzeug fährt allein, ein Computer lenkt.",
+    "bsp": "In Darmstadt sind acht autonome Shuttles unterwegs.",
+    "dates": [
+      "2026-12-17"
+    ],
+    "sq": "autonom, vetëdrejtues",
+    "tr": "otonom, sürücüsüz",
+    "uk": "автономний, безпілотний",
+    "ar": "ذاتي القيادة",
+    "fa": "خودران، خودگردان",
+    "es": "autónomo",
+    "fr": "autonome",
+    "it": "autonomo, a guida autonoma"
+  },
+  {
+    "de": "fahrerlos",
+    "en": "driverless",
+    "erk": "Ohne Fahrer oder Fahrerin.",
+    "bsp": "Auch Hamburg testet fahrerlose Busse.",
+    "dates": [
+      "2026-12-17"
+    ],
+    "sq": "pa shofer",
+    "tr": "sürücüsüz",
+    "uk": "без водія",
+    "ar": "بدون سائق",
+    "fa": "بدون راننده",
+    "es": "sin conductor",
+    "fr": "sans conducteur",
+    "it": "senza conducente"
+  },
+  {
+    "de": "einsetzen",
+    "en": "to deploy, to put into service",
+    "erk": "Etwas oder jemanden für eine Aufgabe benutzen.",
+    "bsp": "Die Hochbahn will die Busse ab Ende 2026 auf normalen Linien einsetzen.",
+    "dates": [
+      "2026-12-17"
+    ],
+    "sq": "vë në përdorim",
+    "tr": "devreye sokmak, kullanmak",
+    "uk": "запроваджувати, використовувати",
+    "ar": "يستخدم، يُدخل في الخدمة",
+    "fa": "به کار گرفتن",
+    "es": "poner en servicio, emplear",
+    "fr": "mettre en service, utiliser",
+    "it": "impiegare, mettere in servizio"
+  },
+  {
+    "de": "an Bord",
+    "en": "on board",
+    "erk": "In einem Bus, Zug, Schiff oder Flugzeug.",
+    "bsp": "Zunächst sind noch Begleitpersonen an Bord.",
+    "dates": [
+      "2026-12-17"
+    ],
+    "sq": "në bord",
+    "tr": "araçta, gemide",
+    "uk": "на борту",
+    "ar": "على متن",
+    "fa": "در داخل (هواپیما، کشتی، اتوبوس)",
+    "es": "a bordo",
+    "fr": "à bord",
+    "it": "a bordo"
+  },
+  {
+    "de": "die Strecke",
+    "en": "route, distance",
+    "erk": "Der Weg, den ein Fahrzeug von einem Ort zum anderen fährt.",
+    "bsp": "Die Strecke des autonomen Busses wird länger.",
+    "dates": [
+      "2026-12-17"
+    ],
+    "sq": "itinerari, rruga",
+    "tr": "güzergâh, mesafe",
+    "uk": "маршрут, відрізок",
+    "ar": "المسار، المسافة",
+    "fa": "مسیر",
+    "es": "el trayecto, la ruta",
+    "fr": "le trajet, le parcours",
+    "it": "il percorso, il tragitto"
+  },
+  {
+    "de": "zuverlässig",
+    "en": "reliable, reliably",
+    "erk": "Man kann sich darauf verlassen, es funktioniert immer.",
+    "bsp": "Die Technik muss auch bei Schnee zuverlässig funktionieren.",
+    "dates": [
+      "2026-12-17"
+    ],
+    "sq": "i besueshëm",
+    "tr": "güvenilir",
+    "uk": "надійний, надійно",
+    "ar": "موثوق",
+    "fa": "قابل اعتماد",
+    "es": "fiable",
+    "fr": "fiable",
+    "it": "affidabile"
   }
 ]

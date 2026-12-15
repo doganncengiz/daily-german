@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "Wo arbeiten die Roboter Emma und Paul?",
+      "o": [
+        "In einem Krankenhaus in München.",
+        "In Seniorenzentren in Albershausen und Ilfeld.",
+        "In einer Pflegeschule in Göppingen."
+      ],
+      "c": 1,
+      "why": "Emma ist im <b>Haus im Wiesengrund in Albershausen</b>, Paul im <b>Seniorenpflegeheim Sonnenhof in Ilfeld</b>. München kommt nur bei Garmi vor, und das ist ein Forschungsprojekt der TU München, kein Heim."
+    },
+    {
+      "q": "Warum testen Pflegeheime solche Roboter?",
+      "o": [
+        "Weil es zu wenige Pflegekräfte gibt und die Zahl der Pflegebedürftigen steigt.",
+        "Weil Roboter billiger sind als Pflegekräfte.",
+        "Weil die Bewohner keine Menschen mehr sehen wollen."
+      ],
+      "c": 0,
+      "why": "Im Text steht: <b>Die Zahl der pflegebedürftigen Menschen steigt, aber es fehlen ausgebildete Pflegekräfte.</b> Über Kosten sagt der Text nichts, und viele Bewohner möchten gerade echte Gespräche mit Menschen."
+    },
+    {
+      "q": "Was sagen Fachleute über die Rolle von Robotern in der Pflege?",
+      "o": [
+        "Roboter sollen Pflegekräfte bald ganz ersetzen.",
+        "Roboter sind in der Pflege nicht erlaubt.",
+        "Roboter sollen Pflegekräfte unterstützen, aber nicht ersetzen."
+      ],
+      "c": 2,
+      "why": "Fachleute betonen: <b>Roboter sollen unterstützen, aber nicht ersetzen.</b> Selbstständig arbeitende Pflegeroboter gibt es bisher nicht, und die Geräte brauchen noch Menschen, die sie bedienen."
+    }
+  ],
+  "schreib": [
+    "An der Ampel steht eine <b>wartende</b> Frau mit einem <b>weinenden</b> Kind, und in ihrer Tasche hört man ein <b>klingelndes</b> Handy. <span class=\"hint\">Partizip I = Infinitiv + d, dann die normale Adjektivendung: warten → wartend → eine wartende Frau.</span>",
+    "Das <b>gestern reparierte</b> Fahrrad steht wieder im Hof. Den <b>im Internet bestellten</b> Kühlschrank bringt die Firma morgen. <span class=\"hint\">Was im Relativsatz vor dem Verb steht (gestern, im Internet), kommt im Partizipialattribut vor das Partizip.</span>",
+    "Ein Roboter im Heim kann Getränke bringen oder Musik abspielen. Er soll die Pflegekräfte <b>unterstützen, aber nicht ersetzen</b>. Waschen, trösten und zuhören sollten weiter Menschen. <span class=\"hint\">„unterstützen“ und „ersetzen“ haben beide eine Akkusativergänzung: die Pflegekräfte.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Wenn ich alt bin, würde ich mich (nicht) gern von einem Roboter helfen lassen, weil …",
+      "Ein Roboter könnte zum Beispiel …",
+      "Gegen Einsamkeit hilft meiner Meinung nach …",
+      "In meinem Heimatland werden alte Menschen meistens …",
+      "Die Pflegekräfte sollten …"
+    ],
+    "modell": "Wenn ich alt bin, würde ich mich bei einfachen Dingen gern von einem Roboter helfen lassen, zum Beispiel beim Tragen oder wenn ich meine Tabletten vergesse. Er könnte die <b>Pflegekräfte</b> <b>entlasten</b>, damit sie mehr Zeit für Gespräche haben. Gegen <b>Einsamkeit</b> hilft meiner Meinung nach aber nur ein echter Mensch. In meinem Heimatland werden alte Menschen meistens in der Familie gepflegt, oft von den Töchtern. Pflegeheime gibt es dort viel weniger als in Deutschland."
+  }
+}

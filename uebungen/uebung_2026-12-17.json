@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "Wie funktioniert das Angebot von KIRA für die Fahrgäste?",
+      "o": [
+        "Man kauft ein Ticket beim Fahrer.",
+        "Angemeldete Fahrgäste bestellen den Bus kostenlos per App.",
+        "Der Bus fährt jede Stunde nach festem Fahrplan durch ganz Hessen."
+      ],
+      "c": 1,
+      "why": "Im Text steht: <b>Angemeldete Fahrgäste können die Shuttles im Pilotbetrieb kostenlos per App bestellen.</b> Einen Fahrer gibt es nicht – ein Computer lenkt –, und die Shuttles fahren nur in der Region Darmstadt-Offenbach."
+    },
+    {
+      "q": "Was plant die Hamburger Hochbahn ab Ende 2026?",
+      "o": [
+        "Sie will sechs autonome Fahrzeuge auf normalen Linien einsetzen.",
+        "Sie will alle Busfahrer durch Computer ersetzen.",
+        "Sie will das Projekt KIRA nach Hamburg holen."
+      ],
+      "c": 0,
+      "why": "Geplant sind <b>drei RoboShuttles und drei RoboMidibusse</b> auf normalen Linien – <b>zusätzlich</b> zu den bekannten Bussen, also kein Ersatz für alle Fahrer. KIRA ist ein anderes Projekt in Darmstadt-Offenbach."
+    },
+    {
+      "q": "Warum wird es noch dauern, bis autonome Busse überall fahren?",
+      "o": [
+        "Weil fahrerlose Fahrzeuge in Deutschland verboten sind.",
+        "Weil es genug Busfahrerinnen und Busfahrer gibt.",
+        "Weil die Technik teuer ist und bei jedem Wetter zuverlässig funktionieren muss."
+      ],
+      "c": 2,
+      "why": "Der Text nennt <b>teure Technik, Regen, Schnee und Baustellen</b> und das fehlende Vertrauen mancher Fahrgäste. Verboten sind die Fahrzeuge nicht: Seit 2021 dürfen sie auf festgelegten Strecken fahren. Und Busfahrer fehlen – das ist gerade ein Grund für die Projekte."
+    }
+  ],
+  "schreib": [
+    "ein <b>autonom fahrender</b> Bus – eine <b>genau festgelegte</b> Strecke – ein <b>an der Haltestelle wartender</b> Fahrgast <span class=\"hint\">Aktiv und gleichzeitig → Partizip I (fahrend, wartend); passiv → Partizip II (festgelegt). Die Endung richtet sich nach Artikel und Kasus wie bei jedem Adjektiv.</span>",
+    "Die Haltestelle vor meinem Haus <b>muss</b> dringend <b>renoviert werden</b>. Am Abend <b>sollten</b> mehr Busse <b>eingesetzt werden</b>. <span class=\"hint\">Am Ende steht immer Partizip II + „werden“ – das Modalverb steht auf Position 2.</span>",
+    "Ich würde in einen fahrerlosen Bus einsteigen, wenn er <b>zuverlässig</b> fährt. Am Anfang fände ich es gut, wenn noch eine Begleitperson <b>an Bord</b> ist. Für Strecken am Abend wäre so ein Bus sehr praktisch. <span class=\"hint\">„an Bord“ steht ohne Artikel: „an Bord sein“, „an Bord gehen“.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Ich bin jeden Morgen etwa … Minuten unterwegs.",
+      "Dort, wo ich wohne, fahren die Busse …",
+      "Die Strecke zum Kurs / zur Arbeit ist …",
+      "Ein Kleinbus auf Bestellung könnte …",
+      "Man sollte mehr Busse einsetzen, weil …"
+    ],
+    "modell": "Ich bin jeden Morgen etwa 40 Minuten <b>unterwegs</b>: zuerst mit dem Bus, dann mit der S-Bahn. Dort, wo ich wohne, fahren die Busse tagsüber alle 20 Minuten, aber am Abend nur noch einmal pro Stunde. Die <b>Strecke</b> zum Kurs ist nicht lang, aber ich muss oft lange warten. Ein autonomer Kleinbus auf Bestellung könnte mir am Abend sehr helfen. Die Stadt sollte solche Busse zuerst dort <b>einsetzen</b>, wo heute kaum etwas fährt."
+  }
+}

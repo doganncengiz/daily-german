@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "Wie viele Menschen hatten laut RKI in der Woche vom 30. November bis 6. Dezember eine neue Atemwegserkrankung?",
+      "o": [
+        "Rund 7.500 Menschen.",
+        "Rund 7,4 Millionen Menschen.",
+        "Rund 15.100 Menschen."
+      ],
+      "c": 1,
+      "why": "Das RKI schätzt <b>rund 7,4 Millionen</b> neue Atemwegserkrankungen. 7.500 ist der Wert pro 100.000 Einwohner aus der Vorwoche, und 15.100 ist der Wert pro 100.000 bei Kindern – beides sind keine Gesamtzahlen."
+    },
+    {
+      "q": "Warum ist das noch keine Grippewelle?",
+      "o": [
+        "Weil die echte Grippe bisher kaum eine Rolle spielt.",
+        "Weil die Zahl der Erkrankungen gegenüber der Vorwoche gesunken ist.",
+        "Weil vor allem das Coronavirus hinter den Erkrankungen steckt."
+      ],
+      "c": 0,
+      "why": "Im Text steht: <b>Die Influenza spielt bisher kaum eine Rolle.</b> Die Zahl ist nicht gesunken, sondern von 7.500 auf 8.900 pro 100.000 gestiegen. Und meistens stecken harmlose Erkältungsviren dahinter – beim Coronavirus gibt es nur einen Anstieg."
+    },
+    {
+      "q": "Wann braucht man laut Text spätestens eine Krankschreibung vom Arzt?",
+      "o": [
+        "Immer schon am ersten Krankheitstag.",
+        "Erst wenn man Fieber hat.",
+        "Wenn die Krankheit länger als drei Kalendertage dauert."
+      ],
+      "c": 2,
+      "why": "Laut Text braucht man die Krankschreibung, <b>wenn die Krankheit länger als drei Kalendertage dauert</b> – spätestens am nächsten Arbeitstag. Ab dem ersten Tag verlangen sie nur <i>viele</i> Arbeitgeber, nicht alle. Fieber ist im Text der Grund, zu Hause zu bleiben, nicht die Regel für die Krankschreibung."
+    }
+  ],
+  "schreib": [
+    "Wenn ich erkältet bin, trinke ich viel Tee und schlafe lange, <b>statt</b> trotzdem ins Fitnessstudio <b>zu gehen</b>. <span class=\"hint\">Das „zu“ nicht vergessen – und bei trennbaren Verben steht es in der Mitte: „statt mitzukommen“.</span>",
+    "<b>Hat</b> jemand Fieber, <b>bleibt</b> er bitte zu Hause und arbeitet nicht im Büro. <span class=\"hint\">Nach dem Komma kommt sofort wieder ein Verb – nicht „…, er bleibt zu Hause“.</span>",
+    "Guten Morgen Frau Becker, ich <b>muss mich</b> heute leider <b>krankmelden</b>. Ich gehe gleich zum Arzt und gebe Ihnen Bescheid, wie lange ich ausfalle. <span class=\"hint\">„sich krankmelden“ ist reflexiv: „ich melde mich krank“ – nicht „ich melde krank“.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Mit leichtem Schnupfen gehe ich meistens …, weil …",
+      "Bei Fieber bleibe ich auf jeden Fall …",
+      "Ich möchte niemanden anstecken, deshalb …",
+      "In meinem Heimatland ist es üblich, dass …",
+      "Hier in Deutschland finde ich gut / seltsam, dass …"
+    ],
+    "modell": "Mit leichtem Schnupfen gehe ich meistens zur Arbeit, aber ich halte Abstand und wasche oft die Hände. Habe ich Fieber, bleibe ich auf jeden Fall zu Hause und <b>melde mich</b> früh am Morgen <b>krank</b>. Ich möchte im Büro niemanden <b>anstecken</b>, und ehrlich gesagt kann ich mit Fieber sowieso nicht gut arbeiten. In meinem Heimatland gehen viele Leute auch krank zur Arbeit, weil sie Angst um ihren Job haben. Hier finde ich gut, dass man sich <b>auskurieren</b> kann und die <b>Krankschreibung</b> direkt elektronisch an die Krankenkasse geht."
+  }
+}

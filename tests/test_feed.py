@@ -391,5 +391,30 @@ class FeedTests(unittest.TestCase):
         self.assertEqual(before, (self.out / 'v1/index.json').read_bytes())
 
 
+class ImageTests(unittest.TestCase):
+    GOOD = {'url': 'https://images.unsplash.com/photo-1?ixid=x&ixlib=rb-4.1.0', 'color': '#a1b2c3', 'alt': 'A train',
+            'author': 'Ana B', 'author_link': 'https://unsplash.com/@ana?utm_source=lexicon_atlas&utm_medium=referral',
+            'photo_link': 'https://unsplash.com/photos/x?utm_source=lexicon_atlas&utm_medium=referral', 'id': 'x'}
+
+    def test_valid_record_maps_to_camel_case(self):
+        warnings = []
+        image = feed.image_metadata(self.GOOD, 'bahn', warnings)
+        self.assertEqual(image, {'url': self.GOOD['url'], 'color': '#a1b2c3', 'alt': 'A train', 'author': 'Ana B',
+                                 'authorLink': self.GOOD['author_link'], 'photoLink': self.GOOD['photo_link']})
+        self.assertEqual(warnings, [])
+
+    def test_missing_record_is_silent(self):
+        warnings = []
+        self.assertIsNone(feed.image_metadata(None, 'bahn', warnings))
+        self.assertEqual(warnings, [])
+
+    def test_invalid_records_are_dropped_with_warning(self):
+        for key, value in [('url', 'https://evil.example/p.jpg'), ('url', 'http://images.unsplash.com/p'),
+                           ('author_link', 'javascript:alert(1)'), ('color', 'red'), ('author', ' ')]:
+            warnings = []
+            self.assertIsNone(feed.image_metadata({**self.GOOD, key: value}, 'bahn', warnings), key)
+            self.assertEqual(len(warnings), 1)
+
+
 if __name__ == '__main__':
     unittest.main()

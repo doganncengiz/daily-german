@@ -367,6 +367,31 @@ def audio_metadata(root, tid, manifest, errors, source=None, timings=None, warni
     return audio
 
 
+IMAGE_URL = re.compile(r'https://images\.unsplash\.com/[^\s"<>]+')
+UNSPLASH_LINK = re.compile(r'https://unsplash\.com/[^\s"<>]+')
+HEX_COLOR = re.compile(r'#[0-9a-fA-F]{6}')
+
+
+def image_metadata(record, tid, warnings):
+    """Optional hand-picked Unsplash photo (lesen_bilder.json) for an index row.
+
+    The app hotlinks `url` (Unsplash API rule) and adds its own size parameters;
+    the credit line links the photographer and photo page. Invalid records are
+    dropped with a warning, so a bad photo never blocks a feed build."""
+    if record is None:
+        return None
+    ok = (isinstance(record, dict) and isinstance(record.get('url'), str) and IMAGE_URL.fullmatch(record['url'])
+          and nonempty(record.get('author')) and len(record['author']) <= 100
+          and all(isinstance(record.get(k), str) and UNSPLASH_LINK.fullmatch(record[k]) for k in ('author_link', 'photo_link'))
+          and isinstance(record.get('color'), str) and HEX_COLOR.fullmatch(record['color'])
+          and isinstance(record.get('alt', ''), str))
+    if not ok:
+        warnings.append(f'lesen_bilder.json: {tid}: dropping invalid photo record')
+        return None
+    return {'url': record['url'], 'color': record['color'], 'alt': record.get('alt', '')[:200],
+            'author': record['author'].strip(), 'authorLink': record['author_link'], 'photoLink': record['photo_link']}
+
+
 def validate_output(directory, sources, registry, root, selected=None):
     """Rules 8–11 on files read back from disk, including all textual fields."""
     errors = []
@@ -516,6 +541,13 @@ def build(root=ROOT, out=None, only=None, strict=False, audio_base=lesen_audio.B
     if not isinstance(timings, dict):
         timing_warnings.append('audio/timings.json: expected object; ignoring timings')
         timings = {}
+    images_path = root / 'lesen_bilder.json'
+    images = read_json(images_path, timing_warnings, {}) if images_path.exists() else {}
+    if not isinstance(images, dict):
+        timing_warnings.append('lesen_bilder.json: expected object; ignoring photos')
+        images = {}
+    for tid in sorted(set(images) - set(sources)):
+        timing_warnings.append(f'lesen_bilder.json: unknown topic {tid!r}')
     files, rows = {}, []
     # Validate optional overlays/audio globally, even for a sample build.
     for tid, (file, source) in sources.items():
@@ -529,6 +561,9 @@ def build(root=ROOT, out=None, only=None, strict=False, audio_base=lesen_audio.B
                      'kurz': source['kurz'], 'untertitel': source['untertitel'],
                      'bereich': source['bereich'], 'kind': 'everyday' if 'stand' in source else 'lesson',
                      'stand': source.get('stand'), 'datum': source.get('datum'), 'audio': audio})
+        image = image_metadata(images.get(tid), tid, timing_warnings)
+        if image:
+            rows[-1]['image'] = image
     if errors:
         raise FeedError(errors)
     rows.sort(key=lambda row: row['id'])

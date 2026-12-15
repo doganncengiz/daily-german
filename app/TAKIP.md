@@ -147,8 +147,11 @@ Yeni istekler (13 Aralık, kararlar alındı)
       Gewusst +2 (günde kelime başına bir kez); arka arkaya günler serisi (Codex)
 - [x] Ses çalarken okunan cümle vurgulanır (Codex, 14 Aralık; Claude tarih/kısaltma düzeltmesi; iPhone: sesi takip ediyor); zamanlama MP3'lerdeki
       duraklamalardan çıkarılır (Codex)
-- [ ] Konu fotoğrafları: Unsplash, fotoğrafçı adıyla. **SEN** ücretsiz Unsplash
-      geliştirici anahtarı; Claude adayları bulur, sen tek sayfada onaylarsın
+- [~] Konu fotoğrafları: Unsplash, fotoğrafçı adıyla. Anahtar `.env` içinde;
+      103 konunun hepsi için fotoğrafı sen seçtin (14 Aralık). Seçimler
+      `lesen_bilder.json`'a yazılıyor, içerik paketi fotoğrafı taşıyor.
+      Uygulama kısmı Codex'te: **SEN** "Read app/CODEX_APP.md and do Task 8."
+      Yayından önce Unsplash "production" onayı (ücretsiz, ekran görüntüsü ister)
 
 ## Aşama 4: Gerçek kullanıcılarla test
 

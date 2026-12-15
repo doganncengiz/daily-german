@@ -86,6 +86,20 @@ fields it does not know.
   This is pause-based estimation, not speech recognition or verified forced
   alignment. Regenerate after narration with `python3 lesen_timings.py`;
   unchanged fingerprints are skipped (`--force` retunes existing files).
+- Optional `image` (added 2026-12-14, schema still 1): one hand-picked
+  Unsplash photo per topic, from the committed `lesen_bilder.json`
+  (written by `lesen_bilder.py apply`, which also sends Unsplash's required
+  download event). Shape:
+  `{"url": "https://images.unsplash.com/photo-…?ixid=…", "color": "#404026",
+  "alt": "…", "author": "Valentin Karisch", "authorLink": "https://unsplash.com/@…?utm_source=lexicon_atlas&utm_medium=referral",
+  "photoLink": "https://unsplash.com/photos/…?utm_source=…"}`.
+  Unsplash API rules: the app must hotlink `url` (never re-host it), may
+  append its own size parameters (`&w=…&h=…&fit=crop&auto=format&q=…`),
+  and must show the credit „Foto: <author> / Unsplash“ with `authorLink`
+  and an Unsplash link. `color` is the photo's average colour for a
+  placeholder. The build accepts only `https://images.unsplash.com/` URLs,
+  `https://unsplash.com/` links and `#rrggbb` colours; anything else is
+  dropped with a warning. Topics without a photo have no `image`.
 - `audioBase` is a URL reference resolved against the URL of `index.json`.
   It defaults to `lesen_audio.BASE`, the separate audio site
   https://doganncengiz.github.io/daily-german-audio/ (decision p2-03,

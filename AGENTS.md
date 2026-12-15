@@ -274,6 +274,9 @@ lesen/                          graded reader: one JSON file per topic, five tex
 build_lesen.py                  generates website/lesen.html from lesen/*.json
 lesen_timings.py                derives reader sentence starts from MP3 pauses (macOS afconvert; standard library)
 audio/timings.json             fingerprint-matched sentence starts + estimate counts, exported as optional feed audio marks
+lesen_bilder.py                Unsplash photo search (`search`) and recording of hand-picked photos (`apply`); key from .env
+lesen_bilder_suche.json        English Unsplash search term per topic
+lesen_bilder.json              chosen photo per topic (hotlink URL, colour, credit), exported as optional feed `image`
 lesen_audio.py                  address of the reader-audio site; publish_lesen_audio.py copies MP3s there
 build_feed.py                   app content feed website/feed/v1/ (index + one file per topic), run by build_site.py with --strict; spec in app/FEED.md
 lesen_trennbar.json             separable-verb pairs per topic/level for the feed (check with check_trennbar.py)

@@ -4,6 +4,78 @@ Tasks for the mobile app in `app/`. Read `app/AGENTS.md` first (brief,
 stack, design, rules). Do only the task the user names. Claude reviews the
 result and the user tests it on an iPhone with Expo Go.
 
+## Task 8: topic photos in the list and the reader (status: open since 2026-12-14)
+
+Agreed with the user on 2026-12-14. Claude chose the photos with the user
+and the feed already carries them: every index row may have an optional
+`image` (see `app/FEED.md`, „Optional `image`“). Only app work is left.
+
+### Feed parsing (`src/feed/sync.ts`, no Expo imports)
+
+- Add `image?: TopicImage` to `IndexRow`,
+  `TopicImage = {url, color, alt, author, authorLink, photoLink}`.
+- Keep it only if `url` starts with `https://images.unsplash.com/`, both
+  links start with `https://unsplash.com/`, `color` matches `#rrggbb`,
+  `author` is a non-empty string ≤ 100 chars, `alt` a string (default
+  `''`). Otherwise drop `image` silently; the row stays valid.
+- `imageUrl(image, width, height)` (pure): append
+  `&w=<w>&h=<h>&fit=crop&auto=format&q=70` with `w`/`h` = rounded device
+  pixels (layout size × `PixelRatio`, capped at 1600 wide). Tests in
+  `check-feed.mjs` for parsing (valid, bad host, `http:`, bad colour,
+  missing) and `imageUrl`.
+
+### Where photos appear
+
+1. **Lesen list** (`(tabs)/index.tsx`): `TopicCard` already has an
+   `image` prop with `heroImage` (first card, full width, 220 high) and
+   `thumbnail` (104×78) styles. Feed it from `topic.image` with
+   **expo-image** (`expo-image` is already installed; replace RN `Image`
+   there). Thumbnails get a small radius (6) and the card's text keeps its
+   width when a topic has no photo.
+2. **Reader** (`topic/[id].tsx`): the photo at the top of the scroll
+   content, full width, aspect 3:2, max height 280, above the title. Under
+   it, small and muted: „Foto: **<author>** / **Unsplash**“; author opens
+   `authorLink`, „Unsplash“ opens
+   `https://unsplash.com/?utm_source=lexicon_atlas&utm_medium=referral`
+   (`Linking.openURL` or `expo-web-browser` if installed; no new package).
+   Accessible: the image uses `alt` as its label (fallback „Foto zum Thema
+   <kurz>“), the credit links have role `link`.
+3. The list does not show the credit (Unsplash accepts the credit on the
+   detail view); the reader always does.
+
+### Loading, caching, offline
+
+- `expo-image` with `placeholder={{ backgroundColor: image.color }}` style
+  (or a View behind it), `transition={200}` (0 when reduced motion is on),
+  `contentFit="cover"`, `cachePolicy="disk"`, and a stable
+  `recyclingKey` = topic id.
+- After a successful feed sync (in `FeedProvider`, not on every render),
+  prefetch the hero size of the first card and the thumbnail size for all
+  rows with `Image.prefetch(urls, 'disk')`, at most once per `image.url`
+  per app run (≈6 MB in total, mobile data allowed). Failure is silent.
+- Offline or failed load: the colour placeholder stays; no error text, no
+  broken-image icon, layout does not jump.
+
+### Rules
+
+- Change only files in `app/` (the feed side is done). Do not edit
+  `lesen_bilder.json` or `build_feed.py`.
+- No new packages. Hotlink only the feed URL plus size parameters; never
+  download photos into app storage yourself (the expo-image disk cache is
+  fine).
+- Keep the agreed design and the du tone; dark mode must keep the credit
+  readable.
+
+### Checks before you finish
+
+1. `npx tsc --noEmit`, `node scripts/check-reader.mjs`,
+   `node scripts/check-feed.mjs` pass.
+2. `npx expo export --platform ios` bundles.
+3. Report `app/REPORT_TASK8.md`: what changed, check results, and a phone
+   test list (first card hero, thumbnails, reader photo and credit links,
+   airplane mode after one online launch, a topic without photo, dark
+   mode, large text).
+
 ## Task 7: questions after the text, points and streak, sentence highlighting (status: done 2026-12-14, reviewed by Claude: approved; Claude added weak-boundary runs to the timing alignment: dates and abbreviations no longer take a pause)
 
 Agreed with the user on 2026-12-13. Three parts; do them in order and keep

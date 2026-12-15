@@ -37,68 +37,79 @@ html = f"""<!DOCTYPE html>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wörterbuch — Deutsch täglich</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
 <style>
   :root{{color-scheme:light;
-    --page-bg:#ffffff; --card-bg:#f6f2e9;
-    --badge-date-bg:#f3e6c8; --badge-date-text:#7a6535;
-    --badge-level-bg:#e6f0e1; --badge-level-text:#3f6b3f;
-    --label-grey:#9a9488; --heading:#1c1c1c; --body-text:#2c2c2a;
-    --border-soft:#eae5d6;}}
+    --page-bg:#fff;--card-bg:#fff;--accent-bg:#f6f5f1;--accent-strong:#ebe9e3;
+    --ink:#121212;--accent:#c4420f;--heading:#121212;--body:#2b2b2b;--body-text:#2b2b2b;
+    --muted:#6e6e6a;--label-grey:#6e6e6a;--border:#dcdbd6;--border-soft:#ebeae5;--rule:#121212;
+    --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+    --sans:"Inter",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;}}
   *{{box-sizing:border-box;}}
-  html{{font-size:14px;}}
-  body{{font-family:"Segoe UI",Helvetica,Arial,sans-serif;background:var(--page-bg);
-    color:var(--body-text);margin:0;padding:26px 24px 80px;}}
+  html{{font-size:15px;}}
+  body{{font-family:var(--sans);background:var(--page-bg);-webkit-font-smoothing:antialiased;
+    color:var(--body);margin:0;padding:22px 24px 80px;}}
   .wrap{{max-width:980px;margin:0 auto;}}
-  .back{{font-size:0.85rem;margin:0 0 16px;}}
-  .back a{{color:#8c8778;text-decoration:none;}}
-  .meta-row{{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;}}
-  .badge{{display:inline-block;padding:8px 16px;border-radius:999px;
-    font-size:0.85rem;font-weight:600;}}
-  .badge-date{{background:var(--badge-date-bg);color:var(--badge-date-text);}}
-  .badge-level{{background:var(--badge-level-bg);color:var(--badge-level-text);}}
-  h1{{font-size:1.55rem;font-weight:700;color:var(--heading);margin:0 0 8px;}}
-  .intro{{font-size:0.97rem;line-height:1.7;color:#55514a;margin:0 0 20px;}}
+  .back{{font-size:.82rem;margin:0 0 18px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;
+    font-weight:600;letter-spacing:.01em;}}
+  .back a{{display:inline-flex;align-items:center;gap:6px;color:var(--ink);text-decoration:none;
+    background:#fff;border:1px solid var(--border);border-radius:999px;padding:7px 14px;
+    box-shadow:0 1px 2px rgba(0,0,0,.06);transition:border-color .15s,background .15s;}}
+  .back a:hover{{border-color:var(--ink);background:var(--accent-bg);}}
+  .back a:active{{background:var(--accent-strong);}}
+  .back a:first-child{{background:var(--ink);border-color:var(--ink);color:#fff;}}
+  .back a:first-child:hover{{background:#333;}}
+  .back span{{display:none;}}
+  .meta-row{{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:10px;}}
+  .badge{{display:inline-block;padding:0;border-radius:0;background:none;
+    font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;}}
+  .badge-date{{color:var(--accent);}}
+  .badge-level{{color:var(--muted);}}
+  h1{{font-family:var(--serif);font-weight:700;font-size:2.35rem;line-height:1.12;letter-spacing:-.01em;
+    color:var(--heading);margin:0 0 12px;padding-top:18px;border-top:3px solid var(--rule);}}
+  .meta-row + h1{{margin-top:0;}}
+  .intro{{font-family:var(--serif);font-size:1.12rem;line-height:1.6;color:#3d3d3a;margin:0 0 24px;max-width:760px;}}
 
-  .controls{{display:flex;flex-wrap:wrap;gap:10px;align-items:center;
-    margin-bottom:8px;}}
-  .controls input,.controls select{{
-    font-family:inherit;font-size:0.9rem;color:var(--body-text);
-    background:#fff;border:1px solid var(--border-soft);border-radius:999px;
-    padding:10px 16px;outline:none;}}
+  .controls{{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:8px;}}
+  .controls input,.controls select{{font-family:inherit;font-size:.92rem;color:var(--ink);
+    background:#fff;border:1px solid var(--border);border-radius:4px;padding:10px 14px;outline:none;}}
   .controls input{{flex:1 1 240px;min-width:0;}}
-  .controls input:focus,.controls select:focus{{border-color:#c9c0a6;}}
+  .controls input:hover,.controls select:hover{{border-color:#a9a8a2;}}
+  .controls input:focus,.controls select:focus{{border-color:var(--ink);}}
+  .controls input:focus-visible,.controls select:focus-visible{{outline:2px solid var(--accent);outline-offset:2px;}}
   .controls select{{cursor:pointer;font-weight:600;}}
-  .count{{font-size:0.8rem;color:var(--label-grey);margin:0 0 14px;}}
+  .count{{font-size:.8rem;color:var(--muted);margin:0 0 14px;}}
 
-  .card{{background:var(--card-bg);border-radius:20px;padding:22px 24px;}}
-  table{{width:100%;border-collapse:collapse;font-size:0.93rem;}}
-  th,td{{text-align:left;padding:11px 8px;border-bottom:1px solid #e9e3d2;
-    vertical-align:top;}}
-  th{{color:var(--label-grey);font-size:0.72rem;text-transform:uppercase;
-    letter-spacing:.08em;font-weight:700;white-space:nowrap;}}
+  .card{{background:var(--card-bg);border-radius:0;padding:0;border-top:1px solid var(--rule);}}
+  table{{width:100%;border-collapse:collapse;font-size:.93rem;}}
+  th,td{{text-align:left;padding:11px 10px 11px 0;border-bottom:1px solid var(--border-soft);vertical-align:top;}}
+  th{{color:var(--muted);font-size:.7rem;text-transform:uppercase;letter-spacing:.12em;font-weight:700;
+    white-space:nowrap;border-bottom:1px solid var(--border);padding-top:12px;}}
   tbody tr:last-child td{{border-bottom:none;}}
   td.de{{font-weight:600;color:var(--heading);width:22%;}}
-  td.tr{{width:24%;}}
-  td.erk{{color:#55514a;}}
-  td.bsp{{color:#6b6558;font-style:italic;}}
+  td.tr{{width:24%;color:var(--ink);}}
+  td.erk{{color:#4a4a47;}}
+  td.bsp{{color:var(--muted);font-family:var(--serif);font-style:italic;font-size:.98rem;}}
   td[dir="rtl"]{{text-align:right;font-size:1rem;line-height:1.7;}}
-  .reps{{display:inline-block;margin-left:6px;font-size:0.72rem;
-    color:#a39d8c;font-weight:400;font-style:italic;}}
-  .empty{{padding:28px 8px;color:var(--label-grey);text-align:center;}}
-  .note{{margin-top:22px;font-size:0.8rem;color:#a39d8c;font-style:italic;
-    line-height:1.75;}}
+  .reps{{display:inline-block;margin-left:6px;font-size:.7rem;color:var(--accent);font-weight:700;
+    font-style:normal;letter-spacing:.04em;}}
+  .empty{{padding:28px 8px;color:var(--muted);text-align:center;font-style:italic;}}
+  .note{{margin-top:28px;padding-top:14px;border-top:1px solid var(--border);font-size:.78rem;
+    color:var(--muted);line-height:1.7;}}
 
   @media (max-width:760px){{
-    body{{padding:20px 12px 70px;}}
-    .card{{padding:16px 14px;border-radius:16px;}}
+    body{{padding:16px 16px 70px;}}
+    h1{{font-size:1.85rem;}}
+    .card{{padding:0;}}
     thead{{display:none;}}
-    tbody tr{{display:block;padding:14px 2px;
-      border-bottom:1px solid #e9e3d2;}}
+    tbody tr{{display:block;padding:14px 0;border-bottom:1px solid var(--border-soft);}}
     tbody tr:last-child{{border-bottom:none;}}
     td{{display:block;border:none;padding:2px 0;width:auto !important;}}
-    td.de{{font-size:1.05rem;}}
-    td.tr{{color:#3f6b3f;font-weight:600;}}
-    td.erk,td.bsp{{font-size:0.9rem;}}
+    td.de{{font-size:1.08rem;}}
+    td.tr{{color:var(--ink);font-weight:600;}}
+    td.erk,td.bsp{{font-size:.9rem;}}
   }}
 </style>
 </head>

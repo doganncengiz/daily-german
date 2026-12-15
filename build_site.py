@@ -35,44 +35,36 @@ for f in sorted(LESSON_DIR.glob("German_Lesson_*.html")):
 lessons.sort(key=lambda x: x["date"], reverse=True)
 
 BACK_LINK = (
-    '<p style="max-width:760px;margin:0 auto 18px;padding:0 24px;'
-    'font-size:0.85rem;">'
-    '<a href="index.html" style="color:#8c8778;text-decoration:none;">'
-    '&larr; Alle Lektionen</a>'
-    '<span style="color:#cfc8b4;margin:0 8px;">&middot;</span>'
-    '<a href="woerterbuch.html" style="color:#8c8778;text-decoration:none;">'
-    'Wörterbuch</a>'
-    '<span style="color:#cfc8b4;margin:0 8px;">&middot;</span>'
-    '<a href="verben-mit-praepositionen.html" '
-    'style="color:#8c8778;text-decoration:none;">'
-    'Verben + Präpositionen</a>'
-    '<span style="color:#cfc8b4;margin:0 8px;">&middot;</span>'
-    '<a href="sprechen-b2.html" style="color:#8c8778;text-decoration:none;">'
-    'Sprechen B2</a>'
-    '<span style="color:#cfc8b4;margin:0 8px;">&middot;</span>'
-    '<a href="lesen.html" style="color:#8c8778;text-decoration:none;">'
-    'Lesen A1–C1</a></p>'
+    '<p class="back">'
+    '<a href="index.html">&larr; Alle Lektionen</a><span>&middot;</span>'
+    '<a href="woerterbuch.html">Wörterbuch</a><span>&middot;</span>'
+    '<a href="verben-mit-praepositionen.html">Verben + Präpositionen</a><span>&middot;</span>'
+    '<a href="sprechen-b2.html">Sprechen B2</a><span>&middot;</span>'
+    '<a href="lesen.html">Lesen A1–C1</a></p>'
 )
 VIEWPORT = '<meta name="viewport" content="width=device-width, initial-scale=1">'
+FONT_LINKS = (
+    '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
+    '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
+    '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700'
+    '&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">'
+)
+# shared editorial look for all lessons (lesson_theme.css), injected as a
+# second inline <style> AFTER each lesson's own one, so it overrides the older
+# style variants without editing lektionen/ and pages stay self-contained
+THEME_CSS = (Path(__file__).parent / "lesson_theme.css").read_text(encoding="utf-8")
+THEME_BLOCK = '<style id="lesson-theme">\n' + THEME_CSS + '</style>'
 
 def prepare(html):
-    """Make a lesson page web/phone friendly: add viewport + back link."""
+    """Make a lesson page web/phone friendly: add viewport, back link, theme."""
     if 'name="viewport"' not in html:
         html = html.replace("<meta charset=\"UTF-8\">",
                             "<meta charset=\"UTF-8\">\n" + VIEWPORT, 1)
     if 'href="index.html"' not in html:
         html = html.replace("<body>", "<body>\n" + BACK_LINK, 1)
-    # let the cards breathe on narrow screens
-    if "@media (max-width:560px)" not in html:
-        html = html.replace(
-            "</style>",
-            "  @media (max-width:560px){\n"
-            "    body{padding:20px 12px 70px;}\n"
-            "    .card{padding:22px 18px;border-radius:16px;}\n"
-            "    table{font-size:0.86rem;}\n"
-            "    th,td{padding:8px 5px;}\n"
-            "    h2.heading{font-size:1.3rem;}\n"
-            "  }\n</style>", 1)
+    if 'id="lesson-theme"' not in html:
+        html = html.replace("</style>",
+                            "</style>\n" + FONT_LINKS + "\n" + THEME_BLOCK, 1)
     return html
 
 for L in lessons:
@@ -131,79 +123,90 @@ index = f"""<!DOCTYPE html>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BSK70 – Deutsch täglich | Lesen &amp; Üben</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
 <style>
   :root{{color-scheme:light;
-    --page-bg:#ffffff; --card-bg:#f6f2e9;
-    --badge-date-bg:#f3e6c8; --badge-date-text:#7a6535;
-    --badge-level-bg:#e6f0e1; --badge-level-text:#3f6b3f;
-    --label-grey:#9a9488; --heading:#1c1c1c; --body-text:#2c2c2a;
-    --border-soft:#eae5d6;}}
+    --page-bg:#fff;--accent-bg:#f6f5f1;--accent-strong:#ebe9e3;
+    --ink:#121212;--accent:#c4420f;--heading:#121212;--body-text:#2b2b2b;
+    --muted:#6e6e6a;--border:#dcdbd6;--border-soft:#ebeae5;--rule:#121212;
+    --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+    --sans:"Inter",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;}}
   *{{box-sizing:border-box;}}
-  html{{font-size:14px;}}
-  body{{font-family:"Segoe UI",Helvetica,Arial,sans-serif;background:var(--page-bg);
-    color:var(--body-text);margin:0;padding:32px 24px 80px;}}
+  html{{font-size:15px;}}
+  body{{font-family:var(--sans);background:var(--page-bg);-webkit-font-smoothing:antialiased;
+    color:var(--body-text);margin:0;padding:26px 24px 80px;}}
   .wrap{{max-width:760px;margin:0 auto;}}
-  .meta-row{{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;}}
-  .badge{{display:inline-block;padding:8px 16px;border-radius:999px;
-    font-size:0.85rem;font-weight:600;}}
-  .badge-date{{background:var(--badge-date-bg);color:var(--badge-date-text);}}
-  .badge-level{{background:var(--badge-level-bg);color:var(--badge-level-text);}}
-  .label{{text-transform:uppercase;letter-spacing:.12em;font-size:0.78rem;
-    color:var(--label-grey);font-weight:600;margin-bottom:8px;display:block;}}
-  h1{{font-size:1.65rem;font-weight:700;color:var(--heading);margin:0 0 10px 0;}}
-  .tagline{{text-transform:uppercase;letter-spacing:.12em;font-size:0.78rem;
-    color:var(--label-grey);font-weight:600;margin:0 0 12px;}}
-  .intro{{font-size:1rem;line-height:1.7;color:#55514a;margin:0 0 28px 0;}}
-  a.latest{{display:block;background:var(--card-bg);border-radius:20px;
-    padding:26px 30px;text-decoration:none;margin-bottom:34px;}}
-  a.latest .lt{{display:block;font-size:1.3rem;font-weight:700;
-    color:var(--heading);margin:4px 0 8px;line-height:1.35;}}
-  a.latest .ld{{display:block;font-size:0.88rem;color:#8c8778;}}
-  a.latest:hover .lt{{text-decoration:underline;}}
-  a.dict{{display:block;background:#eef3ea;border-radius:20px;
-    padding:22px 26px;text-decoration:none;margin-bottom:14px;}}
-  a.dict .dt{{display:block;font-size:1.12rem;font-weight:700;
-    color:#2f4f2f;margin:4px 0 6px;}}
-  a.dict .dd{{display:block;font-size:0.85rem;color:#5d7a5d;line-height:1.6;}}
-  a.dict .label{{color:#6d8a6d;}}
-  a.dict:hover .dt{{text-decoration:underline;}}
-  a.prep{{display:block;background:#edf5f8;border-radius:20px;
-    padding:22px 26px;text-decoration:none;margin-bottom:14px;}}
-  a.prep .pt{{display:block;font-size:1.12rem;font-weight:700;
-    color:#315d70;margin:4px 0 6px;}}
-  a.prep .pd{{display:block;font-size:0.85rem;color:#5e7f8d;line-height:1.6;}}
-  a.prep .label{{color:#6e95a5;}}
-  a.prep:hover .pt{{text-decoration:underline;}}
-  a.sprech{{display:block;background:#f8ece4;border-radius:20px;
-    padding:22px 26px;text-decoration:none;margin-bottom:14px;}}
-  a.sprech .st{{display:block;font-size:1.12rem;font-weight:700;
-    color:#7a4a35;margin:4px 0 6px;}}
-  a.sprech .sd{{display:block;font-size:0.85rem;color:#a07460;line-height:1.6;}}
-  a.sprech .label{{color:#a9806c;}}
-  a.sprech:hover .st{{text-decoration:underline;}}
-  a.lesen{{display:block;background:#f1ecf6;border-radius:20px;
-    padding:22px 26px;text-decoration:none;margin-bottom:14px;}}
-  a.lesen .rt{{display:block;font-size:1.12rem;font-weight:700;
-    color:#5a4578;margin:4px 0 6px;}}
-  a.lesen .rd{{display:block;font-size:0.85rem;color:#8a78a6;line-height:1.6;}}
-  a.lesen .label{{color:#9a8ab3;}}
-  a.lesen:hover .rt{{text-decoration:underline;}}
-  .month{{text-transform:uppercase;letter-spacing:.12em;font-size:0.76rem;
-    color:var(--label-grey);font-weight:700;margin:26px 0 10px;}}
+  a:focus-visible{{outline:2px solid var(--accent);outline-offset:2px;}}
+  .meta-row{{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:14px;}}
+  .badge{{display:inline-block;font-size:.72rem;font-weight:700;text-transform:uppercase;
+    letter-spacing:.12em;}}
+  .badge-date{{color:var(--accent);}}
+  .badge-level{{color:var(--muted);padding-left:14px;border-left:1px solid var(--border);}}
+  .label{{text-transform:uppercase;letter-spacing:.12em;font-size:.7rem;
+    color:var(--accent);font-weight:700;margin-bottom:6px;display:block;}}
+  h1{{font-family:var(--serif);font-weight:700;font-size:2.6rem;line-height:1.1;letter-spacing:-.015em;
+    color:var(--heading);margin:0 0 10px;padding-top:18px;border-top:3px solid var(--rule);}}
+  .tagline{{text-transform:uppercase;letter-spacing:.12em;font-size:.72rem;
+    color:var(--muted);font-weight:700;margin:0 0 14px;}}
+  .intro{{font-family:var(--serif);font-size:1.15rem;line-height:1.6;color:#3d3d3a;margin:0 0 30px;}}
+
+  /* section links: flat rows between thin black rules, whole row clickable */
+  a.dict,a.prep,a.sprech,a.lesen{{position:relative;display:block;text-decoration:none;
+    padding:16px 48px 18px 0;border-top:1px solid var(--rule);color:inherit;cursor:pointer;
+    transition:background .15s,padding .15s;}}
+  a.lesen{{border-bottom:1px solid var(--rule);margin-bottom:36px;}}
+  a.dict::after,a.prep::after,a.sprech::after,a.lesen::after,a.latest::after{{content:"→";
+    position:absolute;right:12px;top:50%;transform:translateY(-50%);
+    width:32px;height:32px;border-radius:50%;border:1px solid var(--border);
+    display:grid;place-items:center;font-size:1rem;color:var(--ink);background:#fff;
+    transition:background .15s,color .15s,border-color .15s;}}
+  a.dict:hover,a.prep:hover,a.sprech:hover,a.lesen:hover{{background:var(--accent-bg);padding-left:12px;}}
+  a.dict:hover::after,a.prep:hover::after,a.sprech:hover::after,a.lesen:hover::after,a.latest:hover::after{{
+    background:var(--ink);border-color:var(--ink);color:#fff;}}
+  a.dict .dt,a.prep .pt,a.sprech .st,a.lesen .rt{{display:block;font-family:var(--serif);
+    font-size:1.3rem;font-weight:700;line-height:1.25;color:var(--heading);margin:2px 0 5px;}}
+  a.dict .dd,a.prep .pd,a.sprech .sd,a.lesen .rd{{display:block;font-size:.84rem;
+    color:var(--muted);line-height:1.6;}}
+  a.dict:hover .dt,a.prep:hover .pt,a.sprech:hover .st,a.lesen:hover .rt{{
+    text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;}}
+
+  /* newest lesson: grey block with accent bar, like a tip */
+  a.latest{{position:relative;display:block;background:var(--accent-bg);border-left:3px solid var(--accent);
+    padding:20px 64px 22px 22px;text-decoration:none;margin-bottom:40px;cursor:pointer;
+    transition:background .15s;}}
+  a.latest:hover{{background:var(--accent-strong);}}
+  a.latest::after{{right:18px;}}
+  a.latest .lt{{display:block;font-family:var(--serif);font-size:1.6rem;font-weight:700;
+    color:var(--heading);margin:4px 0 8px;line-height:1.2;}}
+  a.latest .ld{{display:block;font-size:.84rem;color:var(--muted);}}
+  a.latest:hover .lt{{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;}}
+
+  .wrap > .label{{margin:0;padding-top:16px;border-top:3px solid var(--rule);}}
+  .month{{font-family:var(--serif);font-size:1.25rem;font-weight:700;color:var(--heading);
+    margin:22px 0 4px;padding-bottom:8px;border-bottom:1px solid var(--rule);}}
   ul.lessons{{list-style:none;padding:0;margin:0;}}
   ul.lessons li{{border-bottom:1px solid var(--border-soft);}}
-  ul.lessons li:last-child{{border-bottom:none;}}
-  ul.lessons a{{display:flex;gap:16px;align-items:baseline;padding:13px 4px;
-    text-decoration:none;}}
-  ul.lessons a:hover{{background:#faf8f2;}}
-  ul.lessons .d{{flex:0 0 140px;font-size:0.82rem;color:#a39d8c;}}
-  ul.lessons .t{{font-size:0.98rem;color:var(--heading);font-weight:600;
-    line-height:1.45;}}
-  ul.lessons a:hover .t{{text-decoration:underline;}}
-  .foot{{margin-top:40px;font-size:0.8rem;color:#a39d8c;font-style:italic;
-    line-height:1.7;}}
+  ul.lessons a{{position:relative;display:flex;gap:16px;align-items:baseline;padding:12px 32px 12px 4px;
+    text-decoration:none;cursor:pointer;transition:background .15s;}}
+  ul.lessons a::after{{content:"›";position:absolute;right:10px;top:50%;transform:translateY(-52%);
+    font-size:1.35rem;line-height:1;color:#b8b7b1;transition:color .15s,right .15s;}}
+  ul.lessons a:hover{{background:var(--accent-bg);}}
+  ul.lessons a:hover::after{{color:var(--ink);right:6px;}}
+  ul.lessons .d{{flex:0 0 150px;font-size:.8rem;color:var(--muted);}}
+  ul.lessons .t{{font-size:1rem;color:var(--heading);font-weight:600;line-height:1.45;}}
+  ul.lessons a:hover .t{{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;}}
+  .foot{{margin-top:40px;padding-top:14px;border-top:1px solid var(--border);font-size:.78rem;
+    color:var(--muted);line-height:1.7;}}
   @media (max-width:560px){{
-    ul.lessons a{{flex-direction:column;gap:3px;}}
+    body{{padding:16px 16px 70px;}}
+    h1{{font-size:2rem;}}
+    .intro{{font-size:1.06rem;}}
+    a.latest .lt{{font-size:1.35rem;}}
+    a.latest{{padding:18px 56px 20px 16px;}}
+    a.latest::after{{right:14px;}}
+    ul.lessons a{{flex-direction:column;gap:2px;}}
     ul.lessons .d{{flex:none;}}
   }}
 </style>

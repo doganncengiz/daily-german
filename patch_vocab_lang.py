@@ -33,14 +33,15 @@ NATIVE = {"en": "English", "tr": "Türkçe", "sq": "Shqip",
           "es": "Español", "fr": "Français", "it": "Italiano"}
 
 SELECT_CSS = """
-  .langbar{display:flex;justify-content:flex-end;margin:-6px 0 12px;}
+  .langbar{display:flex;justify-content:flex-end;align-items:center;margin:-8px 0 12px;}
   .langbar select{
     font-family:inherit;font-size:0.82rem;font-weight:600;
-    color:#8c8778;background:#ffffff;
-    border:1px solid var(--border-soft);border-radius:999px;
-    padding:8px 14px;cursor:pointer;outline:none;}
-  .langbar select:hover{border-color:#d8d2bf;}
-  .langbar select:focus{border-color:#c9c0a6;}
+    color:var(--ink,#121212);background:#ffffff;
+    border:1px solid var(--border,#dcdbd6);border-radius:4px;
+    padding:7px 12px;cursor:pointer;outline:none;
+    transition:border-color .15s;}
+  .langbar select:hover{border-color:var(--ink,#121212);}
+  .langbar select:focus-visible{outline:2px solid var(--accent,#c4420f);outline-offset:2px;}
   td.meaning[dir="rtl"]{text-align:right;font-size:1rem;}
 """
 

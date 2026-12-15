@@ -109,6 +109,8 @@ WAS ES GIBT
 4. 82 Lektionsseiten, die neueren mit sechs Tabs: Lesetext, Vokabular,
    Ausdrücke, Grammatik, Übung, Lösungen.
 
+[Historisch: Am 2026-12-15 wurde die Seite auf einen redaktionellen Stil umgestellt (weiß, Tinte #121212, Akzent #c4420f, Source Serif 4 + Inter über Google Fonts). Aktuelle Regeln: AGENTS.md, Abschnitt „Design system / hard constraints“.]
+
 DIE BESTEHENDE FARBWELT — bitte beibehalten, sie gefällt mir:
 
   Seitenhintergrund   #ffffff
@@ -144,6 +146,8 @@ HARTE TECHNISCHE GRENZEN — bitte nicht verletzen
 - Jede Seite muss eine einzige, in sich geschlossene HTML-Datei sein. CSS und
   JS inline. Keine externen Dateien, kein CDN, keine Frameworks, kein
   Build-Schritt, kein React, kein Tailwind. Reines HTML, CSS und Vanilla-JS.
+  (Ausnahme seit 2026-12-15: Google Fonts für Inter und Source Serif 4, mit
+  Systemschrift als Fallback.)
 - Die Seiten müssen auf dem Handy funktionieren. Viele meiner Teilnehmenden
   haben keinen Laptop. Die Vokabeltabelle bricht unter 760px in gestapelte
   Karten um; das muss so bleiben.

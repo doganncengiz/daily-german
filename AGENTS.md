@@ -210,7 +210,7 @@ Every `.card` inside `<section id="lese">` gets a custom player (one per
 card — one for a weekday lesson, three for a weekend one, one per article):
 accessible play/pause, -15s, +15s, a saved 0.75×/1×/1.25× speed control,
 and an elapsed/total time readout, styled to match
-the site's existing pill-button look (not the browser's native `<audio
+the site's button style (black play button, bordered secondary buttons) (not the browser's native `<audio
 controls>` widget — `patch_audio.py` hides the real `<audio>` element and
 drives it from four buttons instead). Plays a pre-generated MP3 of that
 card's paragraph text, read aloud in German.
@@ -273,6 +273,7 @@ praepositionsverben.json        154 verb/preposition entries imported from the t
 uebungen/                       dated exercise data, kept out of the project root
   uebung_YYYY-MM-DD.json        exercise content for one lesson (90 exist so far)
 build_site.py                   orchestrator: builds website/index.html + copies lessons, then calls the five scripts below
+lesson_theme.css                editorial CSS overrides inlined into every copied lesson by build_site.py (not a file in website/)
 build_dict.py                   generates website/woerterbuch.html from vocab.json
 build_prep_verbs.py             generates website/verben-mit-praepositionen.html (reference + 10-question game)
 sprechen_themen.json            B2 speaking-exam phrase bank: general Redemittel + the 8 official Teil 1A topics
@@ -381,7 +382,10 @@ python3 build_site.py
 
 This regenerates everything under `website/`:
 1. Copies each `lektionen/German_Lesson_*.html` into `website/`, adding a
-   mobile viewport tag and an "← Alle Lektionen" back link.
+   mobile viewport tag, the top link row ("← Alle Lektionen" etc.), the Google
+   Fonts links and the contents of `lesson_theme.css` as a second inline
+   `<style id="lesson-theme">` after the lesson's own one (the editorial look,
+   overriding all older style variants; `lektionen/` stays untouched).
 2. Copies `audio/*.mp3` into `website/audio/`, if the `audio/` folder exists.
 3. Builds `website/index.html` (archive, newest first, grouped by month).
 4. Calls `build_dict.py` → `website/woerterbuch.html`.
@@ -606,7 +610,11 @@ Design prompt; keep both in sync if either changes.)
 - **Every page is one self-contained HTML file.** Inline CSS and JS only. No
   external files, no CDN, no framework, no build step, no React/Tailwind.
   Plain HTML/CSS/vanilla JS — this is intentional so the whole thing is just
-  a folder of files on a static host.
+  a folder of files on a static host. **One exception (user, 2026-12-15):**
+  Google Fonts `<link>` lines for Inter and Source Serif 4. Every font stack
+  must fall back to system fonts (Georgia / -apple-system) so a page still
+  works when Google Fonts does not load. Shared lesson CSS
+  (`lesson_theme.css`) is inlined at build time, never linked.
 - **Must work on phones** — many students have no laptop. The vocab table
   collapses to stacked cards under 760px; preserve that breakpoint pattern
   for any new tabular content.
@@ -622,10 +630,18 @@ Design prompt; keep both in sync if either changes.)
   `[...,'loesungen']` once `patch_uebung.py` has run on a lesson.
 - **German stays the UI language everywhere.** Only the vocab meaning column
   (and the dictionary's translation column) switches language.
-- Color tokens, font stack, and general visual tone (calm, editorial,
-  cream cards `#f6f2e9` on white, no gradients/shadows) are documented in
-  `PROMPTS.md` — treat that palette as fixed unless the user asks for a
-  redesign.
+- **Visual style (redesign 2026-12-15, user-approved, loosely inspired by
+  The Athletic's editorial look):** white page, ink `#121212`, one accent
+  `#c4420f` used sparingly (small uppercase labels, active markers), borders
+  `#dcdbd6` / `#ebeae5`, grey blocks `#f6f5f1`. Serif headings and reading
+  text (Source Serif 4), UI and body in Inter. Flat sections separated by
+  1px black rules instead of cream cards; h1 has a 3px black top rule. Chips
+  white with border, active black; primary buttons black, radius 4px; tabs
+  underlined. **Everything clickable must look clickable** (user request):
+  the top nav is pill buttons (first one black), list rows and cards get a
+  hover state and an arrow/chevron. Right/wrong answers stay green/red. The
+  reference implementation is the CSS in `build_sprechen.py`; the old cream
+  palette in `PROMPTS.md` is historical.
 
 ## Gaps / open tasks
 

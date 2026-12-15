@@ -24,30 +24,32 @@ import sys
 from pathlib import Path
 
 CSS = """
-  .lese-player{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 16px 0;}
+  .lese-player{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 18px 0;
+    padding:0 0 14px 0;border-bottom:1px solid var(--border-soft,#ebeae5);}
   .lese-player audio{display:none;}
   .lp-btn{
-    border:1px solid var(--border-soft);background:#ffffff;
-    color:var(--tab-inactive-text);border-radius:999px;
-    width:36px;height:36px;flex:0 0 auto;
+    border:1px solid var(--border,#dcdbd6);background:#ffffff;
+    color:var(--ink,#121212);border-radius:4px;
+    width:38px;height:38px;flex:0 0 auto;
     display:flex;align-items:center;justify-content:center;
-    font-size:0.95rem;cursor:pointer;transition:all .15s ease;
+    font-family:inherit;font-size:0.95rem;cursor:pointer;
+    transition:border-color .15s,background .15s;
   }
-  .lp-btn:hover{border-color:#d8d2bf;color:var(--heading);}
-  .lp-btn:focus-visible{outline:2px solid var(--badge-date-text);outline-offset:2px;}
-  .lp-btn:disabled{opacity:.45;cursor:not-allowed;}
+  .lp-btn:hover{border-color:var(--ink,#121212);background:var(--accent-bg,#f6f5f1);}
+  .lp-btn:focus-visible{outline:2px solid var(--accent,#c4420f);outline-offset:2px;}
+  .lp-btn:disabled{opacity:.4;cursor:not-allowed;background:#fff;border-color:var(--border,#dcdbd6);}
   .lp-play{
-    width:auto;min-width:94px;height:42px;padding:0 14px;gap:7px;font-size:.86rem;
-    background:var(--tab-active-bg);color:var(--tab-active-text);
-    border-color:var(--tab-active-bg);
+    width:auto;min-width:104px;height:40px;padding:0 16px;gap:8px;font-size:.88rem;font-weight:600;
+    background:var(--ink,#121212);color:#fff;border-color:var(--ink,#121212);
   }
-  .lp-play:hover{color:var(--tab-active-text);}
-  .lp-play-icon{font-size:1rem;line-height:1;}
-  .lp-seek{width:44px;font-size:.78rem;font-weight:700;}
-  .lp-rate{width:48px;font-size:.78rem;font-weight:700;}
+  .lp-play:hover{background:#333;color:#fff;border-color:#333;}
+  .lp-play[aria-pressed="true"]{background:var(--accent,#c4420f);border-color:var(--accent,#c4420f);}
+  .lp-play-icon{font-size:.9rem;line-height:1;}
+  .lp-seek{width:46px;font-size:.78rem;font-weight:700;}
+  .lp-rate{width:50px;font-size:.78rem;font-weight:700;}
   .lp-time{
-    font-size:0.78rem;color:var(--label-grey);
-    font-variant-numeric:tabular-nums;margin-left:2px;
+    font-size:0.78rem;color:var(--muted,#6e6e6a);
+    font-variant-numeric:tabular-nums;margin-left:4px;
   }
 """
 

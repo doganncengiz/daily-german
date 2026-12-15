@@ -406,7 +406,7 @@
         "nr": 10,
         "thema": "Kinderbetreuung und Arbeitszeiten",
         "offiziell": false,
-        "frage1": "Die Kita meiner Tochter schließt heute früher. Wer könnte bei dir spontan helfen?",
+        "frage1": "Unsere Kita ist nächste Woche zwei Tage zu. Kennst du jemanden, der spontan babysitten kann?",
         "frage2": "Ich würde gern an vier Tagen länger arbeiten. Wie würdest du deine Arbeitswoche gestalten?"
       },
       {
@@ -422,6 +422,62 @@
         "offiziell": false,
         "frage1": "Bei uns sitzen neue Kollegen anfangs oft allein. Wie lernst du neue Kollegen kennen?",
         "frage2": "Für Samstag ist Regen angekündigt. Was unternimmst du gern bei schlechtem Wetter?"
+      },
+      {
+        "nr": 13,
+        "thema": "Jahreszeiten und Feiertage",
+        "offiziell": false,
+        "frage1": "Ich freue mich schon auf den Frühling. Welche Jahreszeit magst du am liebsten?",
+        "frage2": "Zwischen den Jahren habe ich frei. Wie verbringst du die Feiertage?"
+      },
+      {
+        "nr": 14,
+        "thema": "Geburtstag und Konzerte",
+        "offiziell": false,
+        "frage1": "Unsere Kollegin hat nächste Woche Geburtstag. Was könnten wir ihr schenken?",
+        "frage2": "Am Freitag spielt eine Band im Stadtpark. Gehst du gern auf Konzerte?"
+      },
+      {
+        "nr": 15,
+        "thema": "Haustiere und Umzug",
+        "offiziell": false,
+        "frage1": "Wir haben seit Kurzem einen Hund. Hast du ein Haustier oder hättest du gern eins?",
+        "frage2": "Ich ziehe nächsten Monat um. Wie hast du deinen letzten Umzug organisiert?"
+      },
+      {
+        "nr": 16,
+        "thema": "Gesundheit und Smartphone",
+        "offiziell": false,
+        "frage1": "Im Moment sind viele im Team erkältet. Was tust du, um gesund zu bleiben?",
+        "frage2": "Ich will abends weniger aufs Handy schauen. Wie viel Zeit verbringst du am Smartphone?"
+      },
+      {
+        "nr": 17,
+        "thema": "Einkaufen und Sprachen",
+        "offiziell": false,
+        "frage1": "Samstags kaufe ich am liebsten auf dem Wochenmarkt ein. Wo kaufst du ein?",
+        "frage2": "Neben Deutsch möchte ich noch Spanisch lernen. Welche Sprachen sprichst du?"
+      },
+      {
+        "nr": 18,
+        "thema": "Ehrenamt und Lesen",
+        "offiziell": false,
+        "frage1": "Am Wochenende helfe ich im Sportverein mit. Engagierst du dich auch irgendwo?",
+        "frage2": "Ich lese gerade einen spannenden Krimi. Was liest oder schaust du zurzeit?"
+      },
+      {
+        "nr": 19,
+        "thema": "Familie und Ausgehen",
+        "offiziell": false,
+        "frage1": "Meine Eltern kommen nächste Woche zu Besuch. Wie oft siehst du deine Familie?",
+        "frage2": "Im Zentrum hat ein neues Café eröffnet. Wohin gehst du gern nach der Arbeit?"
+      },
+      {
+        "nr": 20,
+        "thema": "Ausflüge und Garten",
+        "offiziell": false,
+        "frage1": "Ich war noch nie in den Alpen. Welche Gegend in Deutschland gefällt dir?",
+        "frage2": "Auf meinem Balkon wachsen jetzt Tomaten. Hast du einen Garten oder Balkon?"
       }
     ],
     "beispiele": [
@@ -1644,6 +1700,311 @@
             "uk": "призначати особу на заміну",
             "ar": "تحديد شخص بديل",
             "fa": "جانشین تعیین کردن"
+          }
+        ]
+      },
+      {
+        "nr": 11,
+        "kurz": "Befund an falschen Patienten",
+        "offiziell": false,
+        "situation": "Sie arbeiten am Empfang einer Hausarztpraxis. Gestern wurde ein Laborbefund per E-Mail an einen falschen Patienten geschickt, und der Betroffene hat sich heute beschwert.",
+        "aufgabe": "Überlegen Sie zusammen mit Ihrer Gesprächspartnerin oder Ihrem Gesprächspartner, wie Sie in dieser Situation angemessen reagieren.",
+        "stichpunkte": [
+          "falscher Empfänger: wie kontaktieren? was verlangen?",
+          "betroffener Patient: wie entschuldigen? was anbieten?",
+          "Datenschutz: wen informieren?",
+          "langfristig: Versand von Befunden ändern?",
+          "…?"
+        ],
+        "wortschatz": [
+          {
+            "de": "der Laborbefund",
+            "en": "lab results",
+            "tr": "laboratuvar sonucu",
+            "sq": "rezultati i laboratorit",
+            "uk": "результати аналізів",
+            "ar": "نتيجة التحليل المخبري",
+            "fa": "جواب آزمایش"
+          },
+          {
+            "de": "die Datenschutzpanne",
+            "en": "data breach",
+            "tr": "kişisel veri ihlali",
+            "sq": "shkelja e mbrojtjes së të dhënave",
+            "uk": "порушення захисту даних",
+            "ar": "خرق حماية البيانات",
+            "fa": "نقض حفاظت از داده‌ها"
+          },
+          {
+            "de": "die Schweigepflicht",
+            "en": "duty of confidentiality",
+            "tr": "sır saklama yükümlülüğü",
+            "sq": "detyrimi i ruajtjes së sekretit",
+            "uk": "обов’язок зберігати таємницю",
+            "ar": "واجب السرية المهنية",
+            "fa": "تعهد رازداری"
+          },
+          {
+            "de": "den Datenschutzbeauftragten informieren",
+            "en": "to inform the data protection officer",
+            "tr": "veri koruma sorumlusunu bilgilendirmek",
+            "sq": "të njoftosh përgjegjësin për mbrojtjen e të dhënave",
+            "uk": "повідомити уповноваженого із захисту даних",
+            "ar": "إبلاغ مسؤول حماية البيانات",
+            "fa": "به مسئول حفاظت از داده‌ها اطلاع دادن"
+          },
+          {
+            "de": "um Löschung der E-Mail bitten",
+            "en": "to ask for the email to be deleted",
+            "tr": "e-postanın silinmesini rica etmek",
+            "sq": "të kërkosh fshirjen e emailit",
+            "uk": "попросити видалити електронний лист",
+            "ar": "طلب حذف الرسالة الإلكترونية",
+            "fa": "درخواست حذف ایمیل کردن"
+          }
+        ]
+      },
+      {
+        "nr": 12,
+        "kurz": "Beinahe-Unfall in der Produktion",
+        "offiziell": false,
+        "situation": "Sie arbeiten in der Produktion eines Metallbetriebs. Heute ist ein Kollege an einer Maschine auf ausgelaufenem Öl ausgerutscht und hat sich nur durch Glück nicht verletzt.",
+        "aufgabe": "Überlegen Sie zusammen mit Ihrer Gesprächspartnerin oder Ihrem Gesprächspartner, wie Sie in dieser Situation angemessen reagieren.",
+        "stichpunkte": [
+          "Unfallstelle: sofort sichern?",
+          "Kollege: Erste Hilfe? Meldung?",
+          "Ursache: Leck an der Maschine? Reinigung?",
+          "langfristig: Kontrollen? Unterweisung?",
+          "…?"
+        ],
+        "wortschatz": [
+          {
+            "de": "der Arbeitsschutz",
+            "en": "occupational safety",
+            "tr": "iş güvenliği",
+            "sq": "mbrojtja në punë",
+            "uk": "охорона праці",
+            "ar": "السلامة المهنية",
+            "fa": "ایمنی کار"
+          },
+          {
+            "de": "der Beinahe-Unfall",
+            "en": "near miss",
+            "tr": "ramak kala olay",
+            "sq": "aksidenti i shmangur për pak",
+            "uk": "ледь не нещасний випадок",
+            "ar": "حادث وشيك",
+            "fa": "شبه‌حادثه"
+          },
+          {
+            "de": "die Gefahrenstelle absperren",
+            "en": "to cordon off the hazard area",
+            "tr": "tehlikeli alanı kapatmak",
+            "sq": "të izolosh vendin e rrezikshëm",
+            "uk": "огородити небезпечне місце",
+            "ar": "تطويق موضع الخطر",
+            "fa": "محل خطر را محصور کردن"
+          },
+          {
+            "de": "die Sicherheitsunterweisung",
+            "en": "safety briefing",
+            "tr": "iş güvenliği eğitimi",
+            "sq": "udhëzimi për sigurinë",
+            "uk": "інструктаж з техніки безпеки",
+            "ar": "التوجيه بشأن السلامة",
+            "fa": "آموزش ایمنی"
+          },
+          {
+            "de": "einen Vorfall melden",
+            "en": "to report an incident",
+            "tr": "bir olayı bildirmek",
+            "sq": "të raportosh një incident",
+            "uk": "повідомити про інцидент",
+            "ar": "الإبلاغ عن حادثة",
+            "fa": "گزارش دادن یک حادثه"
+          }
+        ]
+      },
+      {
+        "nr": 13,
+        "kurz": "Streit um die Rechnung in der Werkstatt",
+        "offiziell": false,
+        "situation": "Sie arbeiten in einer Autowerkstatt. Ein Kunde, der wenig Deutsch spricht, soll für die Inspektion fast doppelt so viel bezahlen wie erwartet und sagt, niemand habe ihn über zusätzliche Reparaturen informiert.",
+        "aufgabe": "Überlegen Sie zusammen mit Ihrer Gesprächspartnerin oder Ihrem Gesprächspartner, wie Sie in dieser Situation angemessen reagieren.",
+        "stichpunkte": [
+          "Kunde: wie beruhigen? wie verständigen?",
+          "Rechnung: prüfen? Entgegenkommen?",
+          "Auftrag: wer hat ihn angenommen? was wurde vereinbart?",
+          "langfristig: Zusatzarbeiten nur nach Zustimmung?",
+          "…?"
+        ],
+        "wortschatz": [
+          {
+            "de": "der Kostenvoranschlag",
+            "en": "cost estimate",
+            "tr": "fiyat teklifi",
+            "sq": "preventivi",
+            "uk": "кошторис",
+            "ar": "عرض الأسعار التقديري",
+            "fa": "برآورد هزینه"
+          },
+          {
+            "de": "die Zusatzreparatur",
+            "en": "additional repair",
+            "tr": "ek onarım",
+            "sq": "riparimi shtesë",
+            "uk": "додатковий ремонт",
+            "ar": "إصلاح إضافي",
+            "fa": "تعمیر اضافی"
+          },
+          {
+            "de": "auf Kulanz",
+            "en": "as a goodwill gesture",
+            "tr": "iyi niyet jesti olarak",
+            "sq": "si gjest dashamirësie",
+            "uk": "як жест доброї волі",
+            "ar": "كبادرة حسن نية",
+            "fa": "از روی حسن نیت"
+          },
+          {
+            "de": "die Zustimmung des Kunden einholen",
+            "en": "to obtain the customer’s consent",
+            "tr": "müşterinin onayını almak",
+            "sq": "të marrësh pëlqimin e klientit",
+            "uk": "отримати згоду клієнта",
+            "ar": "الحصول على موافقة العميل",
+            "fa": "موافقت مشتری را گرفتن"
+          },
+          {
+            "de": "ein Missverständnis aufklären",
+            "en": "to clear up a misunderstanding",
+            "tr": "bir yanlış anlamayı gidermek",
+            "sq": "të sqarosh një keqkuptim",
+            "uk": "з’ясувати непорозуміння",
+            "ar": "توضيح سوء فهم",
+            "fa": "سوءتفاهم را برطرف کردن"
+          }
+        ]
+      },
+      {
+        "nr": 14,
+        "kurz": "Neue Zeiterfassung im Pflegedienst",
+        "offiziell": false,
+        "situation": "Sie arbeiten in der Verwaltung eines ambulanten Pflegedienstes. Seit zwei Wochen gibt es eine neue App zur Zeiterfassung, aber viele Beschäftigte kommen damit nicht zurecht, und in mehreren Stundenzetteln fehlen Arbeitszeiten.",
+        "aufgabe": "Überlegen Sie zusammen mit Ihrer Gesprächspartnerin oder Ihrem Gesprächspartner, wie Sie in dieser Situation angemessen reagieren.",
+        "stichpunkte": [
+          "fehlende Zeiten: wie nachtragen?",
+          "Beschäftigte: wie unterstützen? Schulung?",
+          "Lohnabrechnung: Termin halten? wen informieren?",
+          "langfristig: Ansprechperson? Anleitung?",
+          "…?"
+        ],
+        "wortschatz": [
+          {
+            "de": "die Zeiterfassung",
+            "en": "time tracking",
+            "tr": "mesai takibi",
+            "sq": "regjistrimi i orarit të punës",
+            "uk": "облік робочого часу",
+            "ar": "تسجيل ساعات العمل",
+            "fa": "ثبت ساعات کار"
+          },
+          {
+            "de": "der Stundenzettel",
+            "en": "timesheet",
+            "tr": "çalışma saati çizelgesi",
+            "sq": "fleta e orëve të punës",
+            "uk": "табель робочого часу",
+            "ar": "كشف ساعات العمل",
+            "fa": "برگهٔ ساعات کار"
+          },
+          {
+            "de": "die Lohnabrechnung",
+            "en": "payroll",
+            "tr": "maaş bordrosu",
+            "sq": "llogaritja e pagës",
+            "uk": "нарахування зарплати",
+            "ar": "حساب الأجور",
+            "fa": "محاسبهٔ حقوق"
+          },
+          {
+            "de": "Arbeitszeiten nachtragen",
+            "en": "to add missing working hours",
+            "tr": "eksik çalışma saatlerini sonradan girmek",
+            "sq": "të plotësosh më vonë orët e punës",
+            "uk": "дописати робочий час",
+            "ar": "إضافة ساعات العمل الناقصة لاحقا",
+            "fa": "ساعات کار جاافتاده را بعداً ثبت کردن"
+          },
+          {
+            "de": "eine Kurzanleitung erstellen",
+            "en": "to write a quick guide",
+            "tr": "kısa bir kullanım kılavuzu hazırlamak",
+            "sq": "të përgatitësh një udhëzues të shkurtër",
+            "uk": "скласти коротку інструкцію",
+            "ar": "إعداد دليل مختصر",
+            "fa": "راهنمای کوتاه تهیه کردن"
+          }
+        ]
+      },
+      {
+        "nr": 15,
+        "kurz": "Verspätete Kühlware in der Spedition",
+        "offiziell": false,
+        "situation": "Sie arbeiten in der Disposition einer Spedition. Ein Lkw mit Kühlware steht wegen einer Autobahnsperrung im Stau und kommt mindestens vier Stunden zu spät bei einem Supermarkt an.",
+        "aufgabe": "Überlegen Sie zusammen mit Ihrer Gesprächspartnerin oder Ihrem Gesprächspartner, wie Sie in dieser Situation angemessen reagieren.",
+        "stichpunkte": [
+          "Fahrer: Kühlung? Lenkzeit? andere Route?",
+          "Supermarkt: wann informieren? neuer Termin?",
+          "andere Touren: was verschiebt sich?",
+          "langfristig: Pufferzeiten? Notfallplan?",
+          "…?"
+        ],
+        "wortschatz": [
+          {
+            "de": "die Kühlkette",
+            "en": "cold chain",
+            "tr": "soğuk zincir",
+            "sq": "zinxhiri i ftohtë",
+            "uk": "холодовий ланцюг",
+            "ar": "سلسلة التبريد",
+            "fa": "زنجیرهٔ سرما"
+          },
+          {
+            "de": "die Lieferverzögerung",
+            "en": "delivery delay",
+            "tr": "teslimat gecikmesi",
+            "sq": "vonesa në dorëzim",
+            "uk": "затримка поставки",
+            "ar": "تأخر التسليم",
+            "fa": "تأخیر در تحویل"
+          },
+          {
+            "de": "die Umleitung",
+            "en": "detour",
+            "tr": "alternatif güzergâh",
+            "sq": "devijimi",
+            "uk": "об’їзд",
+            "ar": "طريق بديل",
+            "fa": "مسیر انحرافی"
+          },
+          {
+            "de": "die Lenkzeit",
+            "en": "driving time",
+            "tr": "sürüş süresi",
+            "sq": "koha e drejtimit të mjetit",
+            "uk": "час керування",
+            "ar": "مدة القيادة",
+            "fa": "زمان رانندگی"
+          },
+          {
+            "de": "einen neuen Liefertermin vereinbaren",
+            "en": "to arrange a new delivery time",
+            "tr": "yeni bir teslimat zamanı kararlaştırmak",
+            "sq": "të caktosh një orar të ri dorëzimi",
+            "uk": "домовитися про новий час поставки",
+            "ar": "الاتفاق على موعد تسليم جديد",
+            "fa": "زمان تحویل جدیدی تعیین کردن"
           }
         ]
       }

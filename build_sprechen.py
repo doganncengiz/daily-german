@@ -258,6 +258,19 @@ template = r'''<!DOCTYPE html>
     </div>
 
     <div class="card">
+      <span class="label">Punkte</span>
+      <h2>60 Punkte im Sprechen – so verteilen sie sich</h2>
+      <p>Sprechen ist ein Viertel der Prüfung (60 von 240 Punkten). Die Hälfte gibt es für die Aufgaben selbst, die andere Hälfte für deine Sprache in der ganzen Prüfung:</p>
+      <div class="steps">
+        <div class="step"><small>Kriterium I</small><b>Teil 1: 12</b><span>1A 5 · 1B 5 · 1C 2 Punkte</span></div>
+        <div class="step"><small>Kriterium I</small><b>Teil 2: 8</b><span>Mit Kollegen sprechen</span></div>
+        <div class="step"><small>Kriterium I</small><b>Teil 3: 10</b><span>Lösungswege diskutieren – der größte Einzelteil</span></div>
+        <div class="step"><small>Kriterien II–IV</small><b>30</b><span>Aussprache, Richtigkeit, Spektrum – je 10</span></div>
+      </div>
+      <p class="hint" style="margin-top:12px;">Bestanden ist die Prüfung mit 144 von 240 Punkten. Außerdem müssen drei der vier Prüfungsteile (Lesen, Hören, Schreiben, Sprechen) über 60 % liegen, im Sprechen also bei mindestens 36 Punkten. Ein Teil darf schwächer sein, aber nicht unter 40 %.</p>
+    </div>
+
+    <div class="card">
       <span class="label">Häufige Fehler</span>
       <h2>Was Punkte kostet</h2>
       <ul class="plain">
@@ -320,7 +333,7 @@ template = r'''<!DOCTYPE html>
         <li><b>Auf die andere Person eingehen:</b> Nimm auf, was sie sagt, und frag nach. Zwei Monologe nacheinander sind kein Gespräch.</li>
         <li><b>Flüssig sprechen:</b> Kurze, natürliche Sätze sind besser als lange, die abbrechen. Wenn dir ein Wort fehlt, umschreib es.</li>
       </ul>
-      <p class="hint" style="margin-top:12px;">Kommunikative Aufgabenbewältigung wird für Teil 2 einzeln bewertet; Aussprache, formale Richtigkeit und Spektrum gelten für die ganze Prüfung.</p>
+      <p class="hint" style="margin-top:12px;">Kommunikative Aufgabenbewältigung wird für Teil 2 einzeln bewertet (bis zu 8 Punkte); Aussprache, formale Richtigkeit und Spektrum gelten für die ganze Prüfung.</p>
     </div>
     <div class="next"><button type="button" data-view="t2-redemittel" data-scroll>Weiter zu 2: Redemittel &rarr;</button></div>
   </section>
@@ -378,7 +391,7 @@ template = r'''<!DOCTYPE html>
         <li><b>Ton am Arbeitsplatz:</b> höflich, aber direkt. „Das ist keine gute Idee“ klingt hart; „Ich weiß nicht, ob das reicht, weil …“ klingt kollegial.</li>
         <li><b>Zusammenarbeit:</b> Nimm Vorschläge auf („Wenn wir das machen, dann …“), statt nur eigene Ideen aufzuzählen.</li>
       </ul>
-      <p class="hint" style="margin-top:12px;">Kommunikative Aufgabenbewältigung wird für Teil 3 einzeln bewertet; Aussprache, formale Richtigkeit und Spektrum gelten für die ganze Prüfung.</p>
+      <p class="hint" style="margin-top:12px;">Kommunikative Aufgabenbewältigung wird für Teil 3 einzeln bewertet (bis zu 10 Punkte, mehr als jeder andere Teil); Aussprache, formale Richtigkeit und Spektrum gelten für die ganze Prüfung.</p>
     </div>
     <div class="next"><button type="button" data-view="t3-redemittel" data-scroll>Weiter zu 2: Redemittel &rarr;</button></div>
   </section>
@@ -396,7 +409,7 @@ template = r'''<!DOCTYPE html>
   </section>
   </div>
 
-  <p class="note">Ablauf, Themen, Bewertungskriterien und die mit „offiziell“ markierten Aufgaben in Teil 2 und 3 nach dem offiziellen Übungstest 1 „Deutsch-Test für den Beruf B2“ (telc gGmbH / BAMF). Die übrigen Übungsaufgaben, die Redemittel, Beispielvorträge, Beispielgespräche, Prüferfragen und Fehlerbeispiele sind eigene Formulierungen für diesen Kurs und noch nicht von einer Lehrkraft gegengelesen; die Prüferfragen sind Beispiele, keine offiziellen Fragen. Die Übersetzungen sind maschinell erstellt und nicht von Muttersprachlern geprüft – im Zweifel gilt der deutsche Satz.</p>
+  <p class="note">Ablauf, Themen, Bewertungskriterien, Punkte und die mit „offiziell“ markierten Aufgaben in Teil 2 und 3 nach dem offiziellen Übungstest 1 „Deutsch-Test für den Beruf B2“ (telc gGmbH / BAMF). Die übrigen Übungsaufgaben, die Redemittel, Beispielvorträge, Beispielgespräche, Prüferfragen und Fehlerbeispiele sind eigene Formulierungen für diesen Kurs und noch nicht von einer Lehrkraft gegengelesen; die Prüferfragen sind Beispiele, keine offiziellen Fragen. Die Übersetzungen sind maschinell erstellt und nicht von Muttersprachlern geprüft – im Zweifel gilt der deutsche Satz.</p>
 </main>
 
 <script>

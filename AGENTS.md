@@ -59,6 +59,14 @@ feedback, not just read.
   `sprechen_teil23.json`. Its two `"offiziell": true` tasks are copied from
   the official Übungstest 1 (pp. 28–29); the format text follows pp. 26 and
   44–45. All other content is written by Codex (brief: `CODEX_SPRECHEN_3.md`).
+  On 2026-12-15 Claude added Teil 2 cards 13–20 (new small-talk themes:
+  seasons, birthdays, pets, health, shopping, volunteering, family,
+  trips), Teil 3 tasks 11–15 (doctor's office data breach, near miss in
+  production, garage bill dispute, new time-tracking app, delayed
+  refrigerated truck) without model dialogues, reworded card 10's
+  question 1, and a "60 Punkte" card on Teil 1's Prüfung step. The points
+  come from the official Übungstest 1 (2022), p. 47 and 49: Kriterium I
+  1A 5, 1B 5, 1C 2, Teil 2 8, Teil 3 10; Kriterien II–IV 10 each.
 - A **Lesen A1–C1** graded reader (added 2026-12-06, modelled on the app
   "Readle") offers each topic as five short texts, one per level A1, A2, B1,
   B2 and C1 (about 105 / 140 / 190 / 235 / 280 words; the user found a

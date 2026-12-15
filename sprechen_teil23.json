@@ -666,6 +666,502 @@
             "Gern, dann bringe ich ein paar Quizfragen mit. Wir sammeln Ideen und schauen, was den anderen gefällt. Das wird bestimmt ein netter Abend."
           ]
         ]
+      },
+      {
+        "titel": "Beispiel · Jahreszeiten und Feiertage",
+        "aufgabe": 13,
+        "dialog": [
+          [
+            "B",
+            "*Auf meiner Karte steht die Frage: Welche Jahreszeit magst du am liebsten?* Ich freue mich jedenfalls schon auf den Frühling. Dann ist es abends wieder länger hell."
+          ],
+          [
+            "A",
+            "Ich mag eigentlich den Herbst am liebsten. Ich gehe gern im Wald spazieren, wenn die Blätter bunt werden und die Luft so klar ist."
+          ],
+          [
+            "B",
+            "Ach echt? Den Herbst finde ich oft zu grau und nass. Im November fällt es mir richtig schwer, morgens aufzustehen."
+          ],
+          [
+            "A",
+            "*Das kenne ich auch.* Aber dann mache ich es mir zu Hause gemütlich, mit Tee und einem guten Buch. *Und wie ist das bei dir?* Was machst du im Frühling als Erstes?"
+          ],
+          [
+            "B",
+            "Sobald es wärmer wird, hole ich mein Fahrrad aus dem Keller. Am Wochenende fahre ich dann oft am Fluss entlang und mache ein Picknick."
+          ],
+          [
+            "A",
+            "Das klingt herrlich. Den Sommer mag ich dagegen nicht so sehr, weil es in meiner Wohnung unter dem Dach schnell sehr heiß wird."
+          ],
+          [
+            "B",
+            "*Das kann ich gut verstehen.* Bei dreißig Grad kann ich auch nicht gut schlafen. Dann fahre ich lieber an einen See und kühle mich ab."
+          ],
+          [
+            "A",
+            "Gute Idee. *Auf meiner Karte geht es um die Feiertage.* Zwischen den Jahren habe ich frei. Wie verbringst du die Feiertage?"
+          ],
+          [
+            "B",
+            "Ich fahre zu meiner Familie in den Norden. Wir kochen zusammen, spielen Karten und gehen am zweiten Feiertag immer an den Strand, auch wenn es eiskalt ist."
+          ],
+          [
+            "A",
+            "Im Winter an den Strand? *Erzähl mal ein bisschen mehr davon.*"
+          ],
+          [
+            "B",
+            "Es ist wunderschön, weil kaum jemand dort ist. Man hört nur den Wind und das Meer. Danach trinken wir in einem kleinen Café heißen Kakao. Und du, hast du schon Pläne?"
+          ],
+          [
+            "A",
+            "Noch nicht genau. *Am liebsten würde ich ein paar Tage in die Berge fahren.* Leider sind die Hotels dort schon ziemlich teuer."
+          ],
+          [
+            "B",
+            "Hast du schon nach einer Ferienwohnung geschaut? Ein Freund von mir hat letztes Jahr kurzfristig eine günstige gefunden, weil jemand abgesagt hatte."
+          ],
+          [
+            "A",
+            "*Danke für den Tipp!* Das versuche ich heute Abend gleich. Wenn es klappt, schicke ich dir ein Foto vom Schnee."
+          ]
+        ]
+      },
+      {
+        "titel": "Beispiel · Geburtstag und Konzerte",
+        "aufgabe": 14,
+        "dialog": [
+          [
+            "B",
+            "Unsere Kollegin hat nächste Woche Geburtstag. Was könnten wir ihr schenken? Ich möchte nicht schon wieder einen Gutschein kaufen, das wirkt so unpersönlich."
+          ],
+          [
+            "A",
+            "*Da bin ich ganz deiner Meinung.* Letztes Jahr hat sie Blumen und einen Gutschein bekommen. Sie hat sich zwar gefreut, aber es war nichts Besonderes."
+          ],
+          [
+            "B",
+            "Weißt du, wofür sie sich interessiert? Ich arbeite erst seit ein paar Monaten mit ihr zusammen und kenne sie noch nicht so gut."
+          ],
+          [
+            "A",
+            "Sie kocht sehr gern, besonders asiatisch. In der Pause erzählt sie oft von neuen Rezepten, die sie ausprobiert hat. Vielleicht ein Kochkurs?"
+          ],
+          [
+            "B",
+            "Das ist eine schöne Idee. *Ich fände es schön, wenn wir alle zusammenlegen.* Dann reicht das Geld auch für einen richtig guten Kurs."
+          ],
+          [
+            "A",
+            "*Das klingt nach einem guten Plan.* Ich frage morgen die anderen und sammle das Geld ein. Kannst du dich um die Karte kümmern?"
+          ],
+          [
+            "B",
+            "Klar, ich besorge eine und lasse alle unterschreiben. Sollen wir an ihrem Geburtstag auch einen Kuchen mitbringen?"
+          ],
+          [
+            "A",
+            "Gern, ich backe einen. *Ich habe noch eine andere Frage: Gehst du gern auf Konzerte?* Am Freitag spielt nämlich eine Band im Stadtpark."
+          ],
+          [
+            "B",
+            "Ach echt? Welche Musik machen die denn? *Normalerweise gehe ich eher in kleine Clubs, weil es dort nicht so voll ist.*"
+          ],
+          [
+            "A",
+            "Soweit ich weiß, spielen sie Jazz und ein bisschen Soul. Der Eintritt ist frei, und man kann einfach auf der Wiese sitzen und zuhören."
+          ],
+          [
+            "B",
+            "Das klingt entspannt. Große Konzerte in Hallen mag ich nämlich nicht so. Einmal habe ich drei Stunden in der Menge gestanden und kaum etwas gesehen."
+          ],
+          [
+            "A",
+            "*Das kenne ich auch.* Deshalb mag ich Konzerte unter freiem Himmel. Man kann kommen und gehen, wann man will. Wollen wir zusammen hingehen?"
+          ],
+          [
+            "B",
+            "Gern! Ich könnte eine Decke und etwas zu trinken mitbringen. Weißt du, wann das Konzert anfängt?"
+          ],
+          [
+            "A",
+            "Um sieben. Wir könnten uns direkt nach der Arbeit am Eingang treffen. Hoffentlich bleibt es trocken, für Freitag ist nämlich Regen angesagt."
+          ]
+        ]
+      },
+      {
+        "titel": "Beispiel · Haustiere und Umzug",
+        "aufgabe": 15,
+        "dialog": [
+          [
+            "B",
+            "Wir haben seit Kurzem einen Hund, er heißt Bruno. Hast du ein Haustier oder hättest du gern eins?"
+          ],
+          [
+            "A",
+            "Ich habe eine Katze, sie heißt Mimi und ist schon zwölf Jahre alt. Einen Hund hätte ich auch gern, aber dafür habe ich leider zu wenig Zeit."
+          ],
+          [
+            "B",
+            "*Das kann ich gut verstehen.* Ein Hund braucht wirklich viel Aufmerksamkeit. Ich stehe jetzt jeden Morgen eine halbe Stunde früher auf, um mit ihm rauszugehen."
+          ],
+          [
+            "A",
+            "*Ach echt? Wie kam es dazu?* Ich dachte immer, du hättest morgens lieber deine Ruhe."
+          ],
+          [
+            "B",
+            "Eigentlich schon. Aber wir haben ihn aus dem Tierheim geholt, weil er dort schon so lange war. Inzwischen genieße ich die Spaziergänge sogar."
+          ],
+          [
+            "A",
+            "Wie schön! Und was macht er, während du hier bist? Bleibt er den ganzen Tag allein?"
+          ],
+          [
+            "B",
+            "Nein, mein Mitbewohner arbeitet meistens im Homeoffice. Und dienstags bringe ich Bruno zu einer Nachbarin, die selbst zwei Hunde hat."
+          ],
+          [
+            "A",
+            "Praktisch! *Auf meiner Karte geht es um einen Umzug.* Ich ziehe nächsten Monat um. Wie hast du deinen letzten Umzug organisiert?"
+          ],
+          [
+            "B",
+            "Puh, das ist schon drei Jahre her. *Ich habe die Erfahrung gemacht, dass man nicht früh genug anfangen kann.* Ich habe zwei Monate vorher die ersten Kisten gepackt."
+          ],
+          [
+            "A",
+            "So früh? Ich habe bis jetzt noch gar nichts gemacht. Hast du eine Umzugsfirma beauftragt?"
+          ],
+          [
+            "B",
+            "Nein, Freunde haben mir geholfen, und wir haben einen Transporter gemietet. Danach habe ich für alle Pizza bestellt. Wie willst du es machen?"
+          ],
+          [
+            "A",
+            "Ich habe ziemlich viele Möbel, und die neue Wohnung liegt im vierten Stock ohne Aufzug. Alles selbst tragen? *Für mich wäre das nichts, weil ich oft Rückenschmerzen habe.*"
+          ],
+          [
+            "B",
+            "Dann lohnt sich eine Firma bestimmt. Hol dir aber mehrere Angebote, die Preise sind sehr unterschiedlich. Und beschrifte jede Kiste mit dem Zimmer, in das sie kommt."
+          ],
+          [
+            "A",
+            "*Danke für den Tipp!* Das mit den Kisten mache ich auf jeden Fall. Und Mimi bringe ich an dem Tag zu meiner Schwester, damit sie keinen Stress hat."
+          ]
+        ]
+      },
+      {
+        "titel": "Beispiel · Gesundheit und Smartphone",
+        "aufgabe": 16,
+        "dialog": [
+          [
+            "B",
+            "Im Moment sind viele im Team erkältet. Was tust du, um gesund zu bleiben? Ich habe das Gefühl, dass es mich auch bald erwischt."
+          ],
+          [
+            "A",
+            "*Bei mir ist es so: Ich gehe jeden Tag mindestens eine halbe Stunde an die frische Luft.* Auch wenn es regnet. Außerdem trinke ich viel Tee."
+          ],
+          [
+            "B",
+            "Jeden Tag? *Wie machst du das genau?* Wenn ich abends nach Hause komme, ist es schon dunkel, und ich habe keine Lust mehr."
+          ],
+          [
+            "A",
+            "Ich gehe in der Mittagspause. Nach dem Essen drehe ich eine Runde um den Block. Danach bin ich viel wacher als vorher."
+          ],
+          [
+            "B",
+            "Das sollte ich auch mal ausprobieren. Ich esse mittags meistens am Schreibtisch. Gesund ist das bestimmt nicht."
+          ],
+          [
+            "A",
+            "*Das kenne ich auch.* Früher habe ich das auch so gemacht. Und was machst du, wenn du merkst, dass eine Erkältung kommt?"
+          ],
+          [
+            "B",
+            "Dann gehe ich früh ins Bett und esse viel Obst. Und ich wasche mir öfter die Hände, gerade jetzt im Büro. *Mir ist wichtig, dass ich niemanden anstecke.*"
+          ],
+          [
+            "A",
+            "Sehr vernünftig. *Ich habe noch eine andere Frage: Wie viel Zeit verbringst du am Smartphone?* Ich will abends nämlich weniger aufs Handy schauen."
+          ],
+          [
+            "B",
+            "Oje, gute Frage. Ehrlich gesagt zu viel. Laut meinem Handy sind es fast drei Stunden am Tag, vor allem abends auf dem Sofa."
+          ],
+          [
+            "A",
+            "Bei mir sind es ungefähr zwei. Am schlimmsten ist es im Bett. Gestern wollte ich nur kurz die Nachrichten lesen, und plötzlich war es Mitternacht."
+          ],
+          [
+            "B",
+            "*Das kann ich gut verstehen.* Deshalb lege ich mein Handy abends inzwischen in die Küche. Neben meinem Bett steht jetzt wieder ein alter Wecker."
+          ],
+          [
+            "A",
+            "Und funktioniert das? Ich hätte Angst, eine wichtige Nachricht zu verpassen."
+          ],
+          [
+            "B",
+            "Am Anfang war es komisch, aber jetzt schlafe ich besser. Wer wirklich etwas Dringendes hat, ruft sowieso an. Probier es doch mal eine Woche aus."
+          ],
+          [
+            "A",
+            "Okay, ich versuche es ab heute. *Danke für den Tipp!* Nächste Woche erzähle ich dir, ob ich durchgehalten habe."
+          ]
+        ]
+      },
+      {
+        "titel": "Beispiel · Einkaufen und Sprachen",
+        "aufgabe": 17,
+        "dialog": [
+          [
+            "B",
+            "Samstags kaufe ich am liebsten auf dem Wochenmarkt ein. Wo kaufst du ein? Dort gibt es so frisches Gemüse, und man kann sich mit den Händlern unterhalten."
+          ],
+          [
+            "A",
+            "Ich gehe meistens in den Supermarkt bei mir um die Ecke. *Normalerweise kaufe ich nach der Arbeit schnell ein, was ich brauche.*"
+          ],
+          [
+            "B",
+            "*Und wie gefällt dir das?* Mich stressen volle Supermärkte am Abend immer ein bisschen."
+          ],
+          [
+            "A",
+            "Es geht. Praktisch ist es schon, aber an der Kasse muss man oft lange warten. Ist der Markt denn nicht viel teurer?"
+          ],
+          [
+            "B",
+            "Manches schon, zum Beispiel Käse. Aber Obst und Gemüse kosten kaum mehr, und sie halten länger. *Mir ist wichtig, dass die Sachen aus der Region kommen.*"
+          ],
+          [
+            "A",
+            "*Darüber habe ich noch nicht viel nachgedacht.* Aber du hast recht, die Tomaten aus dem Supermarkt schmecken im Winter nach gar nichts."
+          ],
+          [
+            "B",
+            "Komm doch mal am Samstag mit! Der Markt ist bis eins geöffnet, und danach könnten wir dort noch einen Kaffee trinken."
+          ],
+          [
+            "A",
+            "Gern, das mache ich. *Auf meiner Karte geht es um Sprachen.* Neben Deutsch möchte ich noch Spanisch lernen. Welche Sprachen sprichst du?"
+          ],
+          [
+            "B",
+            "Meine Muttersprache ist Polnisch, Deutsch spreche ich seit acht Jahren, und Englisch habe ich in der Schule gelernt. Warum ausgerechnet Spanisch?"
+          ],
+          [
+            "A",
+            "Ich war im Sommer in Spanien und konnte mich kaum unterhalten. Das hat mich geärgert. *Ich fände es schön, wenn ich beim nächsten Mal wenigstens im Restaurant bestellen könnte.*"
+          ],
+          [
+            "B",
+            "Das schaffst du bestimmt. Möchtest du einen Kurs machen oder mit einer App lernen?"
+          ],
+          [
+            "A",
+            "Erst mal mit einer App, jeden Tag zehn Minuten. *Was würdest du lieber machen?* Du hast ja schon viel Erfahrung mit Sprachen."
+          ],
+          [
+            "B",
+            "Ich würde einen Kurs machen. *Ich habe die Erfahrung gemacht, dass ich allein schnell die Motivation verliere.* In einer Gruppe muss man außerdem sprechen, und das ist das Wichtigste."
+          ],
+          [
+            "A",
+            "Da hast du recht. Ich schaue heute Abend mal, ob die Volkshochschule noch einen Abendkurs für Anfänger anbietet."
+          ]
+        ]
+      },
+      {
+        "titel": "Beispiel · Ehrenamt und Lesen",
+        "aufgabe": 18,
+        "dialog": [
+          [
+            "B",
+            "Am Wochenende helfe ich im Sportverein mit. Engagierst du dich auch irgendwo? Ich trainiere dort samstags eine Jugendmannschaft im Volleyball."
+          ],
+          [
+            "A",
+            "*Ach echt? Wie kam es dazu?* Ich wusste gar nicht, dass du Volleyball spielst."
+          ],
+          [
+            "B",
+            "Ich habe selbst zwanzig Jahre lang gespielt. Als der alte Trainer aufgehört hat, haben sie jemanden gesucht, und ich habe einfach Ja gesagt."
+          ],
+          [
+            "A",
+            "Das ist doch toll. Ist das nicht ziemlich viel Arbeit neben dem Job?"
+          ],
+          [
+            "B",
+            "Manchmal schon, vor allem wenn am Sonntag noch ein Turnier ist. Aber die Jugendlichen sind so motiviert, das gibt mir viel Energie. *Und wie ist das bei dir?*"
+          ],
+          [
+            "A",
+            "Früher habe ich bei einer Essensausgabe für Bedürftige geholfen. Seit ich im Schichtdienst arbeite, klappt das zeitlich leider nicht mehr. *Ich fände es schön, wenn ich wieder etwas Regelmäßiges finden würde.*"
+          ],
+          [
+            "B",
+            "Vielleicht passt ja etwas, wo man flexibel ist. Unser Verein sucht zum Beispiel immer Leute, die bei Festen am Kuchenstand helfen."
+          ],
+          [
+            "A",
+            "Gute Idee, sag mir einfach Bescheid, wenn das nächste Fest ist. *Ich habe noch eine andere Frage: Was liest oder schaust du zurzeit?* Ich lese gerade einen spannenden Krimi."
+          ],
+          [
+            "B",
+            "Ehrlich gesagt lese ich wenig. Abends schaue ich lieber Serien. Gerade schaue ich eine über eine Ärztin auf einer Insel in der Nordsee."
+          ],
+          [
+            "A",
+            "Klingt gemütlich. Mein Krimi spielt auch an der Küste, in einem kleinen Fischerdorf. Gestern konnte ich kaum aufhören zu lesen."
+          ],
+          [
+            "B",
+            "*Erzähl mal ein bisschen mehr davon.* Worum geht es genau?"
+          ],
+          [
+            "A",
+            "Eine Kommissarin ermittelt nach einem Mord am Hafen. Jeder im Dorf scheint etwas zu verheimlichen. Mehr verrate ich nicht, vielleicht willst du ihn ja selbst lesen."
+          ],
+          [
+            "B",
+            "Warum nicht? *Normalerweise schlafe ich beim Lesen nach zehn Seiten ein*, aber bei einem guten Krimi wäre das vielleicht anders."
+          ],
+          [
+            "A",
+            "Ich leihe ihn dir, sobald ich fertig bin. Das dauert höchstens noch eine Woche. Dann können wir in der Pause darüber reden."
+          ]
+        ]
+      },
+      {
+        "titel": "Beispiel · Familie und Ausgehen",
+        "aufgabe": 19,
+        "dialog": [
+          [
+            "B",
+            "Meine Eltern kommen nächste Woche zu Besuch. Wie oft siehst du deine Familie? Ich muss bis dahin unbedingt noch meine Wohnung aufräumen."
+          ],
+          [
+            "A",
+            "Leider nicht so oft. Meine Familie lebt in Portugal, deshalb fliege ich meistens nur einmal im Jahr hin, im Sommer."
+          ],
+          [
+            "B",
+            "Das ist ja ziemlich weit weg. Vermisst du sie nicht sehr?"
+          ],
+          [
+            "A",
+            "Doch, manchmal schon. Aber wir telefonieren fast jeden Sonntag per Video. *Früher war das bei mir anders.* Da habe ich nur ab und zu eine kurze Nachricht geschrieben."
+          ],
+          [
+            "B",
+            "*Das kann ich gut verstehen.* Meine Eltern wohnen nur zwei Stunden entfernt, trotzdem sehe ich sie höchstens alle zwei Monate. Irgendwie kommt immer etwas dazwischen."
+          ],
+          [
+            "A",
+            "Und was habt ihr vor, wenn sie da sind?"
+          ],
+          [
+            "B",
+            "Mein Vater will unbedingt ins Museum, meine Mutter möchte vor allem einkaufen gehen. *Ich fände es schön, wenn wir einfach mal zusammen kochen würden.*"
+          ],
+          [
+            "A",
+            "Das wäre bestimmt ein schöner Abend. *Auf meiner Karte geht es um das Ausgehen nach der Arbeit.* Im Zentrum hat ein neues Café eröffnet. Wohin gehst du gern nach der Arbeit?"
+          ],
+          [
+            "B",
+            "*Normalerweise fahre ich direkt nach Hause*, ehrlich gesagt. Aber freitags gehe ich manchmal mit Freunden in eine kleine Bar am Fluss. Welches Café meinst du denn?"
+          ],
+          [
+            "A",
+            "Das neben der Buchhandlung am Marktplatz. Es gibt dort selbst gebackenen Kuchen und abends auch Wein. Ich war am Montag kurz drin."
+          ],
+          [
+            "B",
+            "Ach, das habe ich schon gesehen! Ist es eher ruhig, oder kann man dort auch gut mit mehreren Leuten sitzen?"
+          ],
+          [
+            "A",
+            "Es ist ziemlich gemütlich, mit großen Sofas und vielen Pflanzen. *Am liebsten würde ich dort mal nach Feierabend in Ruhe ein Stück Kuchen essen.* Hast du Lust mitzukommen?"
+          ],
+          [
+            "B",
+            "Gern! Vielleicht am Donnerstag? Und wenn es mir dort gefällt, gehe ich nächste Woche gleich noch einmal mit meinen Eltern hin."
+          ],
+          [
+            "A",
+            "Donnerstag passt mir gut. Dann weißt du schon vorher, ob sich der Kuchen lohnt."
+          ]
+        ]
+      },
+      {
+        "titel": "Beispiel · Ausflüge und Garten",
+        "aufgabe": 20,
+        "dialog": [
+          [
+            "B",
+            "Ich war noch nie in den Alpen. Welche Gegend in Deutschland gefällt dir? Ich suche nämlich noch ein Ziel für meinen Urlaub im Frühjahr."
+          ],
+          [
+            "A",
+            "*Lass mich kurz überlegen.* Es gibt so viele schöne Gegenden. Am besten gefällt mir wahrscheinlich die Sächsische Schweiz mit ihren Felsen und Wanderwegen."
+          ],
+          [
+            "B",
+            "Davon habe ich schon gehört. Ist das sehr anstrengend? Ich bin nicht besonders sportlich."
+          ],
+          [
+            "A",
+            "Es gibt Touren für jedes Niveau. Ich bin letzten Herbst drei Tage gewandert und habe jeden Abend in einer anderen Pension übernachtet."
+          ],
+          [
+            "B",
+            "*Bei mir ist das ein bisschen anders.* Ich mag eher das Meer. Letzten Sommer war ich an der Ostsee und bin jeden Tag mit dem Rad an der Küste entlanggefahren."
+          ],
+          [
+            "A",
+            "Das klingt auch schön. Und warum willst du jetzt in die Alpen?"
+          ],
+          [
+            "B",
+            "Eine Freundin hat mir so begeistert davon erzählt. *Am liebsten würde ich einmal auf einer Hütte übernachten* und morgens den Sonnenaufgang über den Bergen sehen."
+          ],
+          [
+            "A",
+            "Das musst du unbedingt machen. Aber reservier rechtzeitig, die Hütten sind oft schnell ausgebucht. *Auf meiner Karte geht es um Gärten und Balkone.* Auf meinem Balkon wachsen jetzt Tomaten. Hast du einen Garten oder Balkon?"
+          ],
+          [
+            "B",
+            "Nur einen kleinen Balkon, und da steht im Moment nur mein Fahrrad. Tomaten selbst anbauen? *Wie machst du das genau?*"
+          ],
+          [
+            "A",
+            "Das ist gar nicht so schwer. Ich habe kleine Pflanzen gekauft und sie in große Töpfe gesetzt. Wichtig ist nur, dass sie viel Sonne und jeden Tag Wasser bekommen."
+          ],
+          [
+            "B",
+            "Mein Balkon liegt nach Süden. *Darüber habe ich noch nicht viel nachgedacht.* Aber eigentlich wäre der Platz ideal."
+          ],
+          [
+            "A",
+            "Dann probier es doch aus! Kräuter wie Basilikum oder Minze sind auch einfach. *Ich habe die Erfahrung gemacht, dass sie selbst bei wenig Pflege gut wachsen.*"
+          ],
+          [
+            "B",
+            "*Danke für den Tipp!* Dann bringe ich das Fahrrad in den Keller und fange im Frühling mit Kräutern an."
+          ],
+          [
+            "A",
+            "Super. Und wenn du Fragen hast, zeig mir einfach ein Foto von deinen Pflanzen."
+          ]
+        ]
       }
     ],
     "fehler": [
@@ -2217,6 +2713,356 @@
           [
             "B",
             "Genau. In einer Stunde treffen wir uns wieder an der Rezeption. Morgen schlagen wir die Checkliste in der Teambesprechung vor und vereinbaren, wer sie pflegt. *Gut, dann machen wir es so.*"
+          ]
+        ]
+      },
+      {
+        "titel": "Beispiel · Befund an falschen Patienten",
+        "aufgabe": 11,
+        "dialog": [
+          [
+            "A",
+            "Gestern ist ein Laborbefund per E-Mail an den falschen Patienten gegangen. *Das dringendste Problem ist die E-Mail im fremden Postfach.* Ich würde dem falschen Empfänger sofort schreiben und ihn bitten, sie zu löschen."
+          ],
+          [
+            "B",
+            "*Ich verstehe deinen Vorschlag, aber eine weitere E-Mail halte ich für riskant.* Ich würde ihn lieber anrufen, seine Nummer steht ja in der Akte."
+          ],
+          [
+            "A",
+            "Stimmt, am Telefon erreichen wir ihn auch schneller. Wir bitten ihn um Löschung der E-Mail und darum, den Befund nicht weiterzugeben. Reicht uns da eine mündliche Zusage?"
+          ],
+          [
+            "B",
+            "Lieber nicht. *Wie wäre es, wenn wir ihn zusätzlich um eine kurze schriftliche Bestätigung bitten?* Ein Satz genügt, zum Beispiel: „Ich habe die E-Mail gelöscht und nicht weitergeleitet.“ Das brauchen wir für unsere Dokumentation."
+          ],
+          [
+            "A",
+            "Einverstanden, den Anruf mache ich gleich. Und der betroffene Patient? Er war heute Morgen sehr wütend, und das verstehe ich. Es geht schließlich um seine Gesundheitsdaten."
+          ],
+          [
+            "B",
+            "Wir sollten uns ehrlich entschuldigen und ihm sagen, was passiert ist und was wir schon unternommen haben. Außerdem könnte ihm die Ärztin ein persönliches Gespräch über den Befund anbieten."
+          ],
+          [
+            "A",
+            "Gute Idee. Dann kann sie auch seine medizinischen Fragen beantworten, das dürfen wir am Empfang ja gar nicht. *Wer müsste darüber informiert werden?* Die Praxisleitung natürlich, aber eigentlich ist das doch eine Datenschutzpanne."
+          ],
+          [
+            "B",
+            "Genau, deshalb müssen wir noch heute unseren Datenschutzbeauftragten informieren. Bei Datenschutzpannen gibt es kurze Fristen. Er prüft, ob der Fall der Aufsichtsbehörde gemeldet werden muss."
+          ],
+          [
+            "A",
+            "Dann schreibe ich alles auf: wann die E-Mail verschickt wurde, an wen und welche Daten betroffen sind. Aber wie verhindern wir, dass so etwas wieder passiert?"
+          ],
+          [
+            "B",
+            "*Langfristig sollten wir Befunde gar nicht mehr als normale E-Mail verschicken.* Am besten nur noch über ein sicheres, verschlüsseltes Patientenportal."
+          ],
+          [
+            "A",
+            "*Das könnte schwierig werden, weil viele ältere Patienten kein Portal benutzen.* Die rufen lieber an oder holen ihren Befund ab. Ich würde die E-Mail nicht ganz abschaffen, sondern die Adresse vor jedem Versand von einer zweiten Person prüfen lassen."
+          ],
+          [
+            "B",
+            "*Vielleicht finden wir einen Mittelweg.* Wer möchte, bekommt den Befund über das Portal oder persönlich. Bis das Portal läuft, prüfen immer zwei Personen die Adresse, und wir verschicken nur, wenn der Patient schriftlich zugestimmt hat."
+          ],
+          [
+            "A",
+            "So machen wir das. Noch eine Idee: Wir sollten bei jedem Besuch kurz fragen, ob die E-Mail-Adresse noch stimmt. Vielleicht war einfach eine alte Adresse gespeichert."
+          ],
+          [
+            "B",
+            "Das klären wir, wenn wir den Ablauf von gestern nachvollziehen, aber ohne jemandem die Schuld zu geben. Die Schweigepflicht gilt für uns alle, und Fehler passieren. *Eine kurze Checkliste könnte uns helfen.* Die entwerfe ich bis Freitag."
+          ],
+          [
+            "A",
+            "*Dann halten wir fest: Ich rufe den falschen Empfänger an und dokumentiere den Vorfall.* Du informierst heute die Praxisleitung und den Datenschutzbeauftragten und bittest die Ärztin um das Gespräch mit dem Patienten."
+          ],
+          [
+            "B",
+            "Genau. Die Entschuldigung beim Patienten übernehme ich auch, sobald der Termin mit der Ärztin feststeht. Um siebzehn Uhr setzen wir uns noch einmal zusammen."
+          ]
+        ]
+      },
+      {
+        "titel": "Beispiel · Beinahe-Unfall in der Produktion",
+        "aufgabe": 12,
+        "dialog": [
+          [
+            "A",
+            "Gerade ist ein Kollege an Maschine drei auf ausgelaufenem Öl ausgerutscht. Zum Glück konnte er sich am Geländer festhalten. *Wir sollten jetzt Schritt für Schritt vorgehen.* Zuerst muss die Stelle gesichert werden, bevor noch jemand stürzt."
+          ],
+          [
+            "B",
+            "*Damit bin ich einverstanden.* Ich sperre die Gefahrenstelle mit Band und Warnschild ab und streue Ölbindemittel. Wenn der Boden sauber ist, kann die Maschine aber gleich wieder laufen. Der Auftrag muss heute noch raus."
+          ],
+          [
+            "A",
+            "*Dabei sollten wir bedenken, dass das Öl irgendwoher kommt.* Wenn die Maschine ein Leck hat, läuft gleich wieder Öl aus. Ich finde, sie bleibt aus, bis die Instandhaltung sie geprüft hat."
+          ],
+          [
+            "B",
+            "Du hast recht, Sicherheit geht vor. *Stattdessen könnten wir den Auftrag auf Maschine fünf umlegen.* Die ist heute nicht voll ausgelastet. Das kläre ich mit dem Schichtleiter. Wie geht es eigentlich dem Kollegen?"
+          ],
+          [
+            "A",
+            "Er sagt, ihm sei nichts passiert, aber er war ziemlich blass. Ich möchte, dass sich unser Ersthelfer ihn trotzdem kurz ansieht. Manchmal merkt man Schmerzen erst später, zum Beispiel im Rücken oder im Handgelenk."
+          ],
+          [
+            "B",
+            "Genau. Wenn er doch Beschwerden hat, tragen wir das ins Verbandbuch ein, und er sollte zum Arzt gehen. Den Beinahe-Unfall müssen wir aber auf jeden Fall melden, auch wenn niemand verletzt wurde."
+          ],
+          [
+            "A",
+            "*Wer müsste darüber informiert werden?* Der Meister natürlich. Und die Fachkraft für Arbeitsschutz, oder?"
+          ],
+          [
+            "B",
+            "Ja, beide. Ich melde den Vorfall schriftlich über das Formular im Intranet. So sehen wir später, ob es an dieser Stelle öfter Probleme gibt. Aber woher kommt das Öl überhaupt?"
+          ],
+          [
+            "A",
+            "Unter der Hydraulikleitung war eine kleine Pfütze. Vielleicht ist eine Dichtung kaputt. Das muss die Instandhaltung beurteilen, nicht wir. Ich rufe dort direkt an und lasse einen Auftrag anlegen."
+          ],
+          [
+            "B",
+            "Gut. *Langfristig sollten wir die Maschinen regelmäßiger auf Lecks kontrollieren.* Zum Beispiel bei jedem Schichtwechsel ein kurzer Blick unter die Maschine. Das dauert keine zwei Minuten."
+          ],
+          [
+            "A",
+            "*Ich bin nicht sicher, ob das bei jedem Schichtwechsel klappt.* Gerade in der Spätschicht sind wir oft zu wenige. Einmal täglich mit einer festen verantwortlichen Person wäre realistischer."
+          ],
+          [
+            "B",
+            "Okay, einmal täglich, aber mit Unterschrift auf einer Liste. Außerdem sollten wir den Fall in der nächsten Sicherheitsunterweisung besprechen. Viele wissen gar nicht, wo das Ölbindemittel steht."
+          ],
+          [
+            "A",
+            "Das bringt mich auf eine Idee: An jede Maschine gehört ein kleiner Behälter mit Bindemittel und eine kurze Anleitung. Dann muss niemand lange suchen, wenn wieder etwas ausläuft."
+          ],
+          [
+            "B",
+            "Gute Idee, das kostet kaum etwas. *Dann halten wir fest: Ich sperre ab, kläre die Sache mit Maschine fünf und melde den Beinahe-Unfall.* Den Meister rufe ich auch gleich an."
+          ],
+          [
+            "A",
+            "*Du übernimmst die Meldung, und ich kümmere mich um den Ersthelfer und die Instandhaltung.* Den Vorschlag mit den Behältern und der täglichen Kontrolle schreibe ich bis Freitag für den Meister auf."
+          ],
+          [
+            "B",
+            "Einverstanden. Nach der Mittagspause schauen wir zusammen, was die Instandhaltung gefunden hat. Ich hole jetzt das Absperrband."
+          ]
+        ]
+      },
+      {
+        "titel": "Beispiel · Streit um die Rechnung in der Werkstatt",
+        "aufgabe": 13,
+        "dialog": [
+          [
+            "A",
+            "Der Kunde am Tresen ist sehr aufgebracht. Er soll für die Inspektion fast doppelt so viel bezahlen wie erwartet und sagt, niemand habe ihn über eine Zusatzreparatur informiert. Er spricht nur wenig Deutsch."
+          ],
+          [
+            "B",
+            "*Lass uns zuerst klären, was passiert ist.* Aber nicht am Tresen, da hören alle anderen Kunden zu. Ich bitte ihn lieber ins Besprechungszimmer. Wie verständigen wir uns mit ihm?"
+          ],
+          [
+            "A",
+            "Wir sprechen langsam, benutzen einfache Sätze und gehen die Rechnung Punkt für Punkt mit ihm durch. Außerdem fragen wir, welche Sprache er spricht. Vielleicht kann jemand aus dem Team dolmetschen."
+          ],
+          [
+            "B",
+            "*Das halte ich für sinnvoll.* Wenn niemand seine Sprache spricht, gibt es auch Telefondolmetscher. Wir können ihm auch anbieten, später mit einer Person seines Vertrauens wiederzukommen."
+          ],
+          [
+            "A",
+            "Gut. Ich würde ihm außerdem sofort zehn Prozent Rabatt anbieten. Dann sieht er, dass wir ihn ernst nehmen, und die Situation entspannt sich schneller."
+          ],
+          [
+            "B",
+            "*Ich verstehe deinen Vorschlag, aber wir wissen noch gar nicht, was vereinbart war.* Vielleicht hat er der Zusatzreparatur zugestimmt, vielleicht auch nicht. Bevor wir über Geld reden, sollten wir den Auftrag prüfen."
+          ],
+          [
+            "A",
+            "Stimmt, sonst versprechen wir etwas, das wir später nicht halten können. *Habe ich dich richtig verstanden: Wir prüfen zuerst den Auftrag und entscheiden dann über ein Entgegenkommen?*"
+          ],
+          [
+            "B",
+            "Genau. Auf dem Auftrag steht, wer ihn angenommen hat. Dort sollte auch notiert sein, ob jemand ihn wegen der Bremsbeläge angerufen hat. Wenn es keine Zustimmung gibt, können wir die Zusatzreparatur eigentlich nicht berechnen."
+          ],
+          [
+            "A",
+            "Und wenn er zugestimmt, aber den Preis nicht verstanden hat? Dann wäre es ein Missverständnis, das wir aufklären müssen. *Wie wäre es, wenn wir ihm in diesem Fall auf Kulanz einen Teil der Arbeitskosten erlassen?* Darüber muss aber der Werkstattleiter entscheiden."
+          ],
+          [
+            "B",
+            "Einverstanden. *Ich kümmere mich um die Auftragsunterlagen und spreche mit dem Kollegen, der den Auftrag angenommen hat.* Ohne Vorwürfe, ich will nur das Missverständnis aufklären."
+          ],
+          [
+            "A",
+            "Dann bleibe ich beim Kunden, erkläre ihm, was wir gerade prüfen, und sage ihm, dass er in zwanzig Minuten eine Antwort bekommt."
+          ],
+          [
+            "B",
+            "Gut. *Damit das nicht wieder passiert, sollten wir Zusatzarbeiten nur noch nach Zustimmung des Kunden machen.* Und zwar schriftlich, per SMS oder E-Mail mit dem genauen Preis, damit es später keinen Streit gibt."
+          ],
+          [
+            "A",
+            "Ein Anruf allein reicht oft nicht, das stimmt. Gerade bei Kunden, die wenig Deutsch sprechen, ist ein schriftlicher Kostenvoranschlag in einfacher Sprache wichtig. Wir könnten auch ein Foto vom kaputten Teil mitschicken."
+          ],
+          [
+            "B",
+            "Gute Idee, ein Foto erklärt mehr als viele Worte. Außerdem könnten wir bei der Auftragsannahme eine Kostengrenze notieren. Bis zu diesem Betrag hat der Kunde dann schon zugestimmt, darüber fragen wir vorher nach."
+          ],
+          [
+            "A",
+            "*Dann halten wir fest: Ich betreue den Kunden und organisiere, falls nötig, einen Telefondolmetscher.* Du prüfst den Auftrag und sprichst mit dem Kollegen und dem Werkstattleiter über ein mögliches Entgegenkommen."
+          ],
+          [
+            "B",
+            "Ja. *Wir sprechen uns um halb drei noch einmal.* Die neue Regel für Zusatzarbeiten schreibe ich bis Montag für das Team auf. Bis gleich."
+          ]
+        ]
+      },
+      {
+        "titel": "Beispiel · Neue Zeiterfassung im Pflegedienst",
+        "aufgabe": 14,
+        "dialog": [
+          [
+            "A",
+            "In mehreren Stundenzetteln fehlen Arbeitszeiten, und die Lohnabrechnung soll nächste Woche raus. *Wir müssen eine Lösung finden, weil sonst einige Leute zu wenig Geld bekommen.* Ich könnte die fehlenden Zeiten einfach aus dem Dienstplan nachtragen. Das geht schnell."
+          ],
+          [
+            "B",
+            "*Dabei sollten wir bedenken, dass der Dienstplan nur die geplanten Zeiten zeigt.* Im ambulanten Dienst dauern Touren oft länger, zum Beispiel wegen eines Staus oder eines Notfalls bei einer Patientin. Dann würden Überstunden einfach verloren gehen."
+          ],
+          [
+            "A",
+            "Das stimmt, das wäre unfair. *Vielleicht finden wir einen Mittelweg.* Ich trage die geplanten Zeiten als Vorschlag ein, und die Betroffenen prüfen und korrigieren sie. Erst mit ihrer Unterschrift sind die Zeiten bestätigt."
+          ],
+          [
+            "B",
+            "Einverstanden. So sparen wir Zeit, und trotzdem stimmen die Stunden am Ende. Zum Prüfen können sie auch die Tourenpläne und die Leistungsnachweise nutzen. Darauf stehen ja die Uhrzeiten der Einsätze."
+          ],
+          [
+            "A",
+            "Gut. Aber das eigentliche Problem ist die neue App zur Zeiterfassung. Viele kommen damit nicht zurecht, besonders die Kolleginnen und Kollegen, die selten mit dem Smartphone arbeiten. *Wie wäre es, wenn wir eine kurze Schulung anbieten?*"
+          ],
+          [
+            "B",
+            "Grundsätzlich gern. *Das könnte schwierig werden, weil fast alle im Schichtdienst arbeiten.* Einen gemeinsamen Termin finden wir kaum. Ich würde lieber zwei kurze Termine anbieten, einen morgens und einen nachmittags, jeweils direkt nach der Übergabe."
+          ],
+          [
+            "A",
+            "Gute Idee, dann verliert niemand zusätzliche Zeit. Bis dahin können alle bei mir anrufen, wenn sie nicht weiterkommen. Und die Lohnabrechnung? Schaffen wir den Termin?"
+          ],
+          [
+            "B",
+            "Wenn alle Korrekturen bis Donnerstag da sind, ja. *Kannst du bis morgen die betroffenen Pflegekräfte informieren?* Am besten mit einer Liste der Tage, an denen Zeiten fehlen."
+          ],
+          [
+            "A",
+            "Mache ich, aber jede Person bekommt nur ihre eigene Liste, nicht alles in die Gruppe. Das Lohnbüro sollten wir jetzt schon warnen, dass einige Daten etwas später kommen. *Wer müsste darüber informiert werden?* Nur das Lohnbüro oder auch die Pflegedienstleitung?"
+          ],
+          [
+            "B",
+            "Beide. Die Pflegedienstleitung muss Bescheid wissen, weil sie die Korrekturen freigibt. *Langfristig sollten wir eine feste Ansprechperson für die App benennen.* Jemand aus der Pflege, der sich gut auskennt, wäre ideal."
+          ],
+          [
+            "A",
+            "Und wir sollten eine Kurzanleitung mit Bildschirmfotos erstellen, die alle aufs Diensthandy bekommen. Außerdem würde ich jeden Montag prüfen, wo Einträge fehlen. Dann fällt so etwas nicht erst kurz vor der Abrechnung auf."
+          ],
+          [
+            "B",
+            "Das ist ein guter Punkt. Wir sollten auch fragen, was genau an der App schwierig ist, und das an den Anbieter weitergeben. Vielleicht lassen sich manche Funktionen einfacher einstellen."
+          ],
+          [
+            "A",
+            "Gern. Die Rückmeldungen dafür sammle ich gleich bei meinen Anrufen."
+          ],
+          [
+            "B",
+            "Gut. Wer die Ansprechperson wird, entscheidet am besten die Pflegedienstleitung. Ich frage sie heute danach."
+          ],
+          [
+            "A",
+            "*Dann halten wir fest: Ich schreibe heute allen Betroffenen und trage die geplanten Zeiten als Vorschlag ein.* Du informierst Lohnbüro und Pflegedienstleitung und organisierst die beiden Schulungstermine."
+          ],
+          [
+            "B",
+            "Genau, und bis Ende des Monats erstelle ich mit der Ansprechperson die Kurzanleitung. Donnerstagmittag prüfen wir zusammen, ob alle Korrekturen da sind."
+          ]
+        ]
+      },
+      {
+        "titel": "Beispiel · Verspätete Kühlware in der Spedition",
+        "aufgabe": 15,
+        "dialog": [
+          [
+            "A",
+            "Der Lkw mit der Kühlware für den Supermarkt steht wegen einer Autobahnsperrung im Stau und kommt mindestens vier Stunden zu spät. *Das dringendste Problem ist die Kühlkette.* Hast du schon mit dem Fahrer gesprochen?"
+          ],
+          [
+            "B",
+            "Ja, gerade eben. Das Kühlaggregat läuft, und die Temperatur liegt bei vier Grad. Ich habe ihn gebeten, die Anzeige jede halbe Stunde zu kontrollieren und sofort anzurufen, wenn sie steigt. Der Kraftstoff für die Kühlung reicht noch lange."
+          ],
+          [
+            "A",
+            "Gut. Gibt es keine Umleitung? Wenn er an der nächsten Ausfahrt abfährt und die Landstraße nimmt, wäre er vielleicht nur zwei Stunden zu spät."
+          ],
+          [
+            "B",
+            "*Das könnte schwierig werden, weil er schon seit fünf Uhr unterwegs ist.* Für einen langen Umweg reicht seine Lenkzeit wahrscheinlich nicht. Nach viereinhalb Stunden Fahrt braucht er eine Pause von fünfundvierzig Minuten, und die muss er einhalten."
+          ],
+          [
+            "A",
+            "Stimmt, die Pause ist Pflicht, da gibt es keine Diskussion. *Stattdessen könnten wir die Verkehrslage jede halbe Stunde prüfen.* Er nimmt die Umleitung nur, wenn sie wirklich schneller ist und seine Lenkzeit sicher reicht."
+          ],
+          [
+            "B",
+            "Einverstanden. Und der Supermarkt? Ich würde die Warenannahme sofort anrufen."
+          ],
+          [
+            "A",
+            "Sollten wir nicht lieber warten, bis wir genau wissen, wann er ankommt? In einer Stunde können wir vielleicht schon eine feste Uhrzeit nennen."
+          ],
+          [
+            "B",
+            "Ich würde trotzdem jetzt anrufen. Die Warenannahme muss vielleicht Personal umplanen, und wenn sie es erst kurz vorher erfährt, ärgert sie sich zu Recht. Wir nennen eine ungefähre Zeit und melden uns wieder, sobald wir mehr wissen."
+          ],
+          [
+            "A",
+            "Okay. *Das hätte den Vorteil, dass der Markt selbst planen kann.* *Ich übernehme das Telefonat.* Ich frage auch, wie lange die Warenannahme heute geöffnet ist, und vereinbare einen neuen Liefertermin."
+          ],
+          [
+            "B",
+            "Gut. Dann schaue ich mir die anderen Touren an. Der Fahrer sollte heute Nachmittag noch zwei Bäckereien beliefern. Das schafft er mit dieser Verspätung auf keinen Fall mehr."
+          ],
+          [
+            "A",
+            "*Wäre es möglich, die Nachmittagstour einem anderen Fahrer zu geben?* Sonst müssen wir die Bäckereien auch anrufen und ihnen einen neuen Termin vorschlagen."
+          ],
+          [
+            "B",
+            "Ich prüfe, wer heute frei ist oder seine Tour früher beendet. Falls niemand kann, informiere ich die Bäckereien bis spätestens zwölf Uhr. Aber eigentlich zeigt der Fall, dass unsere Pläne zu knapp sind."
+          ],
+          [
+            "A",
+            "Ja. *Langfristig sollten wir bei Kühltouren Pufferzeiten einplanen.* Und wir brauchen einen Notfallplan mit allen Telefonnummern der Warenannahmen, damit wir bei einer Lieferverzögerung nicht erst suchen müssen."
+          ],
+          [
+            "B",
+            "Und noch etwas: Die Temperatur sollte während der ganzen Fahrt automatisch gespeichert werden. Dann können wir dem Kunden bei der Ankunft zeigen, dass die Kühlkette nicht unterbrochen war."
+          ],
+          [
+            "A",
+            "Gute Idee, das schafft Vertrauen. *Dann halten wir fest: Ich rufe jetzt den Supermarkt an und kläre den neuen Liefertermin.* Du kümmerst dich um die Nachmittagstour und bleibst mit dem Fahrer in Kontakt."
+          ],
+          [
+            "B",
+            "Genau. *Wir sprechen uns um elf noch einmal.* Den Vorschlag für Pufferzeiten und den Notfallplan bringe ich am Montag in die Teambesprechung ein."
           ]
         ]
       }

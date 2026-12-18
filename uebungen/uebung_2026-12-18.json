@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "Wie viele Händler sind laut der neuen HDE-Umfrage mit ihrem Geschäft unzufrieden?",
+      "o": [
+        "55 Prozent",
+        "76 Prozent",
+        "72 Prozent"
+      ],
+      "c": 2,
+      "why": "Im Text steht: <b>72 Prozent sind mit ihrem Geschäft unzufrieden.</b> 55 Prozent waren es vor dem ersten Advent, und 76 Prozent ist der Anteil der Händler, die von weniger Kundschaft als im Vorjahr berichten."
+    },
+    {
+      "q": "Was zeigen die neuen Zahlen zum Konsumklima für Januar?",
+      "o": [
+        "Der Wert steigt um 1,1 Punkte, weil die Preise sinken.",
+        "Der Wert fällt auf minus 31,2 Punkte, 1,1 Punkte weniger als im Dezember.",
+        "Der Wert bleibt genauso wie im Dezember."
+      ],
+      "c": 1,
+      "why": "NIM und GfK sagen <b>minus 31,2 Punkte</b> voraus – <b>1,1 Punkte weniger</b> als im Dezember. Der Wert steigt also nicht und bleibt auch nicht gleich; die hohen Preise für Energie und Lebensmittel belasten den Konsum."
+    },
+    {
+      "q": "Was erwartet der HDE trotz allem für November und Dezember?",
+      "o": [
+        "Einen Umsatz von 129,2 Milliarden Euro, zwei Prozent mehr als im Vorjahr.",
+        "Einen Umsatz, der um zwei Prozent unter dem Vorjahr liegt.",
+        "Dass jeder Mensch 263 Euro für Geschenke ausgibt."
+      ],
+      "c": 0,
+      "why": "Der HDE rechnet mit <b>129,2 Milliarden Euro, zwei Prozent mehr als im Vorjahr</b> (die gestiegenen Preise sind eingerechnet). 263 Euro pro Person waren es 2025; für 2026 erwartet der Verband im Schnitt 262 Euro."
+    }
+  ],
+  "schreib": [
+    "Dieses Jahr kaufe ich <b>weniger</b> Geschenke <b>als</b> letztes Jahr. Die Lebensmittel sind <b>teurer als</b> 2025. Ich bestelle <b>mehr</b> online <b>als</b> früher. Der Weihnachtsmarkt ist <b>genauso</b> voll <b>wie</b> immer. <span class=\"hint\">Nach dem Komparativ immer „als“ – „wie“ nur bei Gleichheit (so … wie, genauso … wie).</span>",
+    "Die Geschenke <b>sind</b> schon <b>gekauft</b>. Der Baum <b>ist geschmückt</b>. Die Preise <b>sind eingerechnet</b>. <span class=\"hint\">Zustand = „sein“ + Partizip II. Wer „werden“ benutzt, beschreibt den Vorgang, nicht das Ergebnis.</span>",
+    "Ich schenke lieber <b>Gutscheine</b>, weil jeder selbst aussuchen kann. <b>Im Schnitt</b> gebe ich pro Person etwa 30 Euro aus. Dieses Jahr <b>halte</b> ich <b>mich</b> aber etwas <b>zurück</b>. <span class=\"hint\">„sich zurückhalten“ ist trennbar und reflexiv: „ich halte mich zurück“ – das „mich“ nicht vergessen.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Ich kaufe meine Geschenke meistens …, weil …",
+      "Dieses Jahr gebe ich mehr / weniger aus als letztes Jahr.",
+      "Ich rechne damit, dass …",
+      "Viele in meinem Umfeld sind verunsichert, deshalb …",
+      "Mit … war ich eher unzufrieden."
+    ],
+    "modell": "Meine Geschenke kaufe ich meistens online, weil ich nach der Arbeit wenig Zeit habe. Für meine Nichten kaufe ich aber gern im Laden ein, denn dort kann ich die Spielsachen ansehen. Dieses Jahr gebe ich etwas weniger aus als letztes Jahr, weil Miete und Lebensmittel teurer geworden sind. Viele in meinem Umfeld sind <b>verunsichert</b> und <b>halten sich</b> auch <b>zurück</b>. Mit dem Paketdienst war ich letzte Woche ziemlich <b>unzufrieden</b>, deshalb <b>rechne</b> ich <b>damit</b>, dass ich die letzten Geschenke doch im Geschäft kaufe – vielleicht einfach einen <b>Gutschein</b>."
+  }
+}

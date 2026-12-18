@@ -6259,13 +6259,17 @@
     "erk": "Etwas schwerer oder schwieriger machen.",
     "bsp": "Steigende Energiepreise haben die Wirtschaft belastet.",
     "dates": [
-      "2026-07-21"
+      "2026-07-21",
+      "2026-12-18"
     ],
     "sq": "të rëndosh, të ngarkosh",
     "tr": "yük oluşturmak, zorlamak",
     "uk": "обтяжувати, створювати навантаження",
     "ar": "يثقل كاهل، يضغط على",
-    "fa": "تحت فشار گذاشتن، سنگین کردن بار"
+    "fa": "تحت فشار گذاشتن، سنگین کردن بار",
+    "es": "pesar sobre, lastrar",
+    "fr": "peser sur",
+    "it": "gravare su"
   },
   {
     "de": "die Insolvenz",
@@ -15256,7 +15260,8 @@
     "erk": "Die Verkäufe der Geschäfte in den Wochen vor Weihnachten.",
     "bsp": "Für das Weihnachtsgeschäft gibt es wenig Rückenwind.",
     "dates": [
-      "2026-11-28"
+      "2026-11-28",
+      "2026-12-18"
     ],
     "sq": "shitjet e Krishtlindjeve",
     "tr": "yılbaşı satış sezonu",
@@ -17647,5 +17652,107 @@
     "es": "fiable",
     "fr": "fiable",
     "it": "affidabile"
+  },
+  {
+    "de": "unzufrieden",
+    "en": "dissatisfied, unhappy",
+    "erk": "Man findet etwas nicht gut genug, man ist nicht zufrieden.",
+    "bsp": "72 Prozent der Händler sind mit ihrem Geschäft unzufrieden.",
+    "dates": [
+      "2026-12-18"
+    ],
+    "sq": "i pakënaqur",
+    "tr": "memnun olmayan",
+    "uk": "незадоволений",
+    "ar": "غير راضٍ",
+    "fa": "ناراضی",
+    "es": "insatisfecho",
+    "fr": "mécontent",
+    "it": "insoddisfatto"
+  },
+  {
+    "de": "die Kundschaft",
+    "en": "customers, clientele",
+    "erk": "Alle Kundinnen und Kunden eines Geschäfts zusammen.",
+    "bsp": "Viele Händler berichten von weniger Kundschaft als im Vorjahr.",
+    "dates": [
+      "2026-12-18"
+    ],
+    "sq": "klientët",
+    "tr": "müşteriler",
+    "uk": "клієнти, покупці",
+    "ar": "الزبائن",
+    "fa": "مشتریان",
+    "es": "la clientela",
+    "fr": "la clientèle",
+    "it": "la clientela"
+  },
+  {
+    "de": "zusätzlich",
+    "en": "additional, extra",
+    "erk": "Noch dazu, mehr als vorher oder als normal.",
+    "bsp": "Der Black Friday hat kaum zusätzliche Käufer gebracht.",
+    "dates": [
+      "2026-12-18"
+    ],
+    "sq": "shtesë",
+    "tr": "ek, ilave",
+    "uk": "додатковий",
+    "ar": "إضافي",
+    "fa": "اضافی",
+    "es": "adicional",
+    "fr": "supplémentaire",
+    "it": "aggiuntivo"
+  },
+  {
+    "de": "der Gutschein",
+    "en": "voucher, gift card",
+    "erk": "Ein Papier oder eine Karte, mit der man in einem Geschäft für einen bestimmten Betrag einkaufen kann.",
+    "bsp": "Gutscheine sind als Geschenk sehr beliebt.",
+    "dates": [
+      "2026-12-18"
+    ],
+    "sq": "kuponi, karta dhuratë",
+    "tr": "hediye çeki",
+    "uk": "подарунковий сертифікат",
+    "ar": "قسيمة شراء",
+    "fa": "کارت هدیه",
+    "es": "el vale, la tarjeta regalo",
+    "fr": "le bon d’achat",
+    "it": "il buono"
+  },
+  {
+    "de": "verunsichert",
+    "en": "unsettled, insecure",
+    "erk": "Man weiß nicht, was kommt, und fühlt sich deshalb nicht sicher.",
+    "bsp": "Viele Menschen sind von der politischen Lage verunsichert.",
+    "dates": [
+      "2026-12-18"
+    ],
+    "sq": "i pasigurt",
+    "tr": "tedirgin, kaygılı",
+    "uk": "невпевнений, стривожений",
+    "ar": "قلق، غير واثق",
+    "fa": "نگران، بی‌اطمینان",
+    "es": "inseguro, desconcertado",
+    "fr": "inquiet, déstabilisé",
+    "it": "insicuro, disorientato"
+  },
+  {
+    "de": "einrechnen",
+    "en": "to include, to factor in",
+    "erk": "Bei einer Rechnung oder Prognose etwas mitzählen.",
+    "bsp": "In der Prognose sind die gestiegenen Preise schon eingerechnet.",
+    "dates": [
+      "2026-12-18"
+    ],
+    "sq": "përfshij në llogari",
+    "tr": "hesaba katmak",
+    "uk": "враховувати в розрахунку",
+    "ar": "يُدخل في الحساب",
+    "fa": "در محاسبه منظور کردن",
+    "es": "incluir en el cálculo",
+    "fr": "inclure dans le calcul",
+    "it": "includere nel calcolo"
   }
 ]

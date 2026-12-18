@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 18. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;}
+  .badge{display:inline-block;padding:8px 16px;border-radius:999px;font-size:0.85rem;font-weight:600;}
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;}
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{font-size:1.5rem;font-weight:700;color:var(--heading);margin:0 0 20px 0;}
+
+  .card{position:relative;background:var(--card-bg);border-radius:20px;padding:32px 34px;}
+  .card p{font-size:1.02rem;line-height:1.75;margin:0 0 20px 0;}
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;right:24px;bottom:-20px;width:44px;height:44px;
+    border-radius:50%;background:#ffffff;border:1px solid var(--border-soft);
+    display:flex;align-items:center;justify-content:center;
+    cursor:pointer;color:#8c8778;font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{color:var(--label-grey);font-size:0.72rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;}
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{padding:14px 0;border-bottom:1px solid #e9e3d2;}
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;text-transform:uppercase;letter-spacing:.1em;
+    color:var(--label-grey);font-weight:700;margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{margin-top:34px;font-size:0.8rem;color:#a39d8c;font-style:italic;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Freitag, 18. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+  <section id="lese" class="panel active">
+    <div class="label">Lesetext · Vorbereitet am 18. Dezember</div>
+    <h2 class="heading">72 Prozent unzufrieden: Der Handel hofft auf die letzten Tage vor Weihnachten</h2>
+    <div class="card">
+      <p>Morgen ist der letzte Samstag vor Weihnachten. Für viele Geschäfte ist das eine der letzten Chancen, das Jahr noch zu retten. Denn bisher läuft das <b>Weihnachtsgeschäft</b> schlecht. Das zeigt eine Umfrage des Handelsverbands Deutschland (HDE) unter rund 300 Händlerinnen und Händlern vom 11. bis 13. Dezember: 72 Prozent sind mit ihrem Geschäft <b>unzufrieden</b>. Vor dem ersten Advent waren es noch 55 Prozent. Nur etwa jeder siebte Händler ist zufrieden. Bei kleinen Firmen liegt die Unzufriedenheit sogar bei 80 Prozent.</p><p>Besonders beunruhigend: 76 Prozent der Händler berichten von weniger <b>Kundschaft</b> als im Vorjahr, und 61 Prozent blicken pessimistisch auf den Rest der Saison. Schon der Black Friday hat kaum <b>zusätzliche</b> Käufer gebracht. Gefragt waren bisher vor allem Haushaltswaren, Winterkleidung, Spielzeug, Bücher und <b>Gutscheine</b>.</p><p>Warum halten sich die Menschen zurück? HDE-Hauptgeschäftsführer Stefan Genth meint: „Viele Menschen sind von der politischen Lage <b>verunsichert</b> und sparen lieber.“ Passend dazu sind heute neue Zahlen zum Konsumklima erschienen. Die Marktforscher von NIM und GfK sagen für Januar einen Wert von minus 31,2 Punkten voraus – 1,1 Punkte weniger als im Dezember. Vor allem die hohen Preise für Energie und Lebensmittel <b>belasten</b> den Konsum, erklärt NIM-Experte Rolf Bürkl.</p><p>Trotzdem gibt der Verband die Hoffnung nicht auf. Für November und Dezember rechnet der HDE mit einem Umsatz von 129,2 Milliarden Euro, das sind zwei Prozent mehr als im Vorjahr. Dabei sind die gestiegenen Preise schon <b>eingerechnet</b>. Pro Person wollen die Menschen im Schnitt 262 Euro für Geschenke ausgeben, einen Euro weniger als 2025. Genth setzt auf den Endspurt: „Erfahrungsgemäß zählen die Tage unmittelbar vor den Feiertagen zu den umsatzstärksten des Jahres.“ Für viele Händler heißt das: Die Tage bis Heiligabend entscheiden über das ganze Jahr.</p>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="vokabular" class="panel">
+    <div class="label">Vokabular</div>
+    <h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card">
+      <table>
+        <tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+        <tr><td>das Weihnachtsgeschäft <span class="rep">(Wiederholung)</span></td><td>Christmas sales, Christmas trade</td><td>Die Verkäufe der Geschäfte in den Wochen vor Weihnachten.</td><td>Bisher läuft das Weihnachtsgeschäft schlecht.</td></tr><tr><td>belasten <span class="rep">(Wiederholung)</span></td><td>to burden, to weigh on</td><td>Etwas schwerer oder schwieriger machen.</td><td>Die hohen Preise für Energie und Lebensmittel belasten den Konsum.</td></tr><tr><td>unzufrieden</td><td>dissatisfied, unhappy</td><td>Man findet etwas nicht gut genug, man ist nicht zufrieden.</td><td>72 Prozent der Händler sind mit ihrem Geschäft unzufrieden.</td></tr><tr><td>die Kundschaft</td><td>customers, clientele</td><td>Alle Kundinnen und Kunden eines Geschäfts zusammen.</td><td>Viele Händler berichten von weniger Kundschaft als im Vorjahr.</td></tr><tr><td>zusätzlich</td><td>additional, extra</td><td>Noch dazu, mehr als vorher oder als normal.</td><td>Der Black Friday hat kaum zusätzliche Käufer gebracht.</td></tr><tr><td>der Gutschein</td><td>voucher, gift card</td><td>Ein Papier oder eine Karte, mit der man in einem Geschäft für einen bestimmten Betrag einkaufen kann.</td><td>Gutscheine sind als Geschenk sehr beliebt.</td></tr><tr><td>verunsichert</td><td>unsettled, insecure</td><td>Man weiß nicht, was kommt, und fühlt sich deshalb nicht sicher.</td><td>Viele Menschen sind von der politischen Lage verunsichert.</td></tr><tr><td>einrechnen</td><td>to include, to factor in</td><td>Bei einer Rechnung oder Prognose etwas mitzählen.</td><td>In der Prognose sind die gestiegenen Preise schon eingerechnet.</td></tr>
+      </table>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="ausdruecke" class="panel">
+    <div class="label">Ausdrücke</div>
+    <h2 class="heading">Nützliche Ausdrücke</h2>
+    <div class="card">
+      <ul class="expr"><li><b>„jeder Siebte / jede Vierte“</b> — So sagt man Anteile im Alltag, statt mit Prozent. „Jeder siebte Händler“ = etwa 14 Prozent.<br><i>Nur etwa jeder siebte Händler ist zufrieden.</i></li><li><b>„sich zurückhalten“</b> — Weniger tun oder kaufen als sonst, vorsichtig sein.<br><i>Warum halten sich die Menschen beim Einkaufen zurück?</i></li><li><b>„mit etwas rechnen“</b> — Etwas erwarten. Auch negativ: „Damit habe ich nicht gerechnet.“<br><i>Der HDE rechnet mit einem Umsatz von 129,2 Milliarden Euro.</i></li><li><b>„im Schnitt“</b> — Durchschnittlich. Sehr häufig in Nachrichten und im Gespräch.<br><i>Im Schnitt geben die Menschen 262 Euro für Geschenke aus.</i></li><li><b>„die Hoffnung (nicht) aufgeben“</b> — (Nicht) aufhören zu hoffen.<br><i>Trotz schlechter Zahlen gibt der Verband die Hoffnung nicht auf.</i></li></ul>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="grammatik" class="panel">
+    <div class="label">Grammatik</div>
+    <h2 class="heading">Grammatikbewusstsein</h2>
+    <div class="card">
+      <div class="grammar-block"><p><b>Vergleiche mit „als“: „weniger Kundschaft als im Vorjahr“</b> Nach einem Komparativ (mehr, weniger, besser, teurer …) steht <i>als</i>: „zwei Prozent mehr <i>als</i> im Vorjahr“, „1,1 Punkte weniger <i>als</i> im Dezember“. <i>Wie</i> benutzt man nur, wenn zwei Dinge gleich sind: „so viel <i>wie</i> im letzten Jahr“, „genauso schlecht <i>wie</i> im November“. Typischer Fehler, den man in Deutschland oft hört: „mehr wie letztes Jahr“ – das ist Umgangssprache, im Kurs und in der Prüfung heißt es „mehr <i>als</i>“.</p></div><div class="grammar-block"><p><b>Zustandspassiv: „Die Preise sind schon eingerechnet.“</b> Mit <i>sein</i> + Partizip II beschreibt man ein Ergebnis, einen Zustand: Die Arbeit ist fertig. Mit <i>werden</i> + Partizip II beschreibt man den Vorgang: „Die Preise <i>werden</i> eingerechnet“ (jemand rechnet sie gerade ein) → „Die Preise <i>sind</i> eingerechnet“ (das ist schon erledigt). Weitere Beispiele aus dem Alltag: „Die Geschenke sind gekauft.“ „Der Laden ist geschlossen.“ Typischer Fehler: „Der Laden wird geschlossen“, wenn man meint, dass er jetzt zu ist – das heißt eher: Er schließt gerade oder bald für immer.</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="uebung" class="panel">
+    <div class="label">Übung</div>
+    <h2 class="heading">Mini-Übung</h2>
+    <div class="card">
+      <div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Wie viele Händler sind laut der neuen HDE-Umfrage mit ihrem Geschäft unzufrieden?</li><li>Was zeigen die neuen Zahlen zum Konsumklima für Januar?</li><li>Was erwartet der HDE trotz allem für November und Dezember?</li></ol></div>
+      <div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Vergleiche dieses Jahr mit dem letzten Jahr: Schreibe drei Sätze mit „mehr / weniger / teurer … als“ und einen Satz mit „genauso … wie“.</li><li>Verwandle ins Zustandspassiv: „Man hat die Geschenke schon gekauft.“ – „Man hat den Baum geschmückt.“ – „Man hat die Preise eingerechnet.“</li><li>Schenkst du lieber Gutscheine oder richtige Geschenke? Schreibe 3–4 Sätze und benutze „im Schnitt“ und „sich zurückhalten“.</li></ol></div>
+      <div class="uebung-block"><h3>Sprechanlass</h3><p>Erzähle in fünf Sätzen: Wie kaufst du Geschenke für Weihnachten oder für ein anderes Fest – im Laden oder online? Gibst du in diesem Jahr mehr oder weniger aus als letztes Jahr, und warum? Benutze „unzufrieden“, „verunsichert“ und „mit etwas rechnen“.</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+
+  <p class="source">Quellen (Stand: 18. Dezember 2026): <a href="https://fashionunited.de/nachrichten/einzelhandel/weiter-probleme-im-weihnachtsgeschaft-handler-innen-enttauscht/2026121469786">FashionUnited/dpa: Weiter Probleme im Weihnachtsgeschäft, 14.12.2026</a>; <a href="https://lebensmittelpraxis.de/handel-aktuell/zentrale-management/50701-hde-umfrage-weihnachtsgeschaeft-enttaeuscht-die-meisten-einzelhaendler-bisher.html">Lebensmittel Praxis: HDE-Umfrage, 14.12.2026</a>; <a href="https://lebensmittelpraxis.de/handel-aktuell/zentrale-management/50579-deutscher-einzelhandel-weihnachtsgeschaeft-2026-startet-schwach.html">Lebensmittel Praxis: Weihnachtsgeschäft 2026 startet schwach, 30.11.2026</a>; <a href="https://www.mobiflip.de/weihnachtsgeschaeft-2026-haendler-verlieren-die-hoffnung/">mobiFlip, 13.12.2026</a>; <a href="https://www.finanzen.at/nachrichten/aktien/deutschland-stimmung-unter-verbrauchern-bleibt-trueb-1036846662">finanzen.at/dpa-AFX: Stimmung unter Verbrauchern bleibt trüb, 18.12.2026</a>. Für B1/B2 vereinfacht. Die Umfrage gibt die Einschätzung der Händler wieder, keine fertigen Umsatzzahlen.</p>
+</div>
+
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

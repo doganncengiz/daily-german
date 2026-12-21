@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 21. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;}
+  .badge{display:inline-block;padding:8px 16px;border-radius:999px;font-size:0.85rem;font-weight:600;}
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;}
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{font-size:1.5rem;font-weight:700;color:var(--heading);margin:0 0 20px 0;}
+
+  .card{position:relative;background:var(--card-bg);border-radius:20px;padding:32px 34px;}
+  .card p{font-size:1.02rem;line-height:1.75;margin:0 0 20px 0;}
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;right:24px;bottom:-20px;width:44px;height:44px;
+    border-radius:50%;background:#ffffff;border:1px solid var(--border-soft);
+    display:flex;align-items:center;justify-content:center;
+    cursor:pointer;color:#8c8778;font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{color:var(--label-grey);font-size:0.72rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;}
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{padding:14px 0;border-bottom:1px solid #e9e3d2;}
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;text-transform:uppercase;letter-spacing:.1em;
+    color:var(--label-grey);font-weight:700;margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{margin-top:34px;font-size:0.8rem;color:#a39d8c;font-style:italic;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Montag, 21. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+  <section id="lese" class="panel active">
+    <div class="label">Lesetext · Vorbereitet am 21. Dezember</div>
+    <h2 class="heading">Volle Züge, volle Straßen: Wann die Reise zu Weihnachten am stressigsten wird</h2>
+    <div class="card">
+      <p>Diese Woche machen sich Millionen Menschen auf den Weg zu Familie und Freunden. In Hamburg, Schleswig-Holstein, Mecklenburg-Vorpommern, Sachsen-Anhalt und im Saarland war schon am Freitag der letzte Schultag. In den anderen Bundesländern beginnen die Weihnachtsferien am Mittwoch, dem 23. Dezember. Für den <b>Reiseverkehr</b> heißt das: Die nächsten Tage werden voll.</p><p>Weil Heiligabend in diesem Jahr auf einen Donnerstag fällt, <b>verteilen sich</b> die Reisen auf mehrere Tage. Das sorgt laut Deutscher Bahn „für etwas Entspannung“. Trotzdem erwartet die Bahn die meisten <b>Fahrgäste</b> am 22., 23. und 27. Dezember. Besonders voll werden die ICE- und Intercity-Züge von München nach Berlin, Frankfurt und Köln. Eine Bahnsprecherin rät: „Wir empfehlen Reisenden, früh zu buchen und <b>Zeitpuffer</b> <b>einzuplanen</b>.“ Wer sicher sitzen will, sollte einen Platz reservieren. In der App DB Navigator sieht man außerdem, wie hoch die <b>Auslastung</b> eines Zuges voraussichtlich ist. Und wer flexibel ist, kann auf <b>Randzeiten</b> <b>ausweichen</b>, also früh am Morgen oder spät am Abend fahren.</p><p>Auf den Autobahnen rechnet der ADAC auch am Dienstag und Mittwoch mit Staus. Am 24. Dezember selbst sind die Straßen meist deutlich leerer. Ein hohes Staurisiko gibt es dann wieder am Sonntag nach Weihnachten und am Ende der Ferien, am 2. und 3. Januar. Der Rat des Automobilclubs: „Wer zeitlich flexibel ist, sollte nach Möglichkeit auf weniger stark frequentierte Reisezeiten ausweichen.“</p><p>Auch an den Flughäfen wird es eng. München erwartet in den bayerischen Ferien 1,8 Millionen Passagiere, der Hauptstadtflughafen BER rund 840.000 über die Feiertage und den Jahreswechsel. An beiden Flughäfen ist der 3. Januar der stärkste Tag: In München rechnet man mit etwa 113.000, am BER mit rund 76.000 Reisenden. Düsseldorf erwartete allein am vergangenen Wochenende rund 157.000 Passagiere. Und wer an Heiligabend noch fliegen will, kann das übrigens: In München starten die letzten Flüge gegen 22:15 Uhr.</p>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="vokabular" class="panel">
+    <div class="label">Vokabular</div>
+    <h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card">
+      <table>
+        <tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+        <tr><td>der Puffer <span class="rep">(Wiederholung)</span></td><td>buffer, extra time</td><td>Zusätzliche Zeit, die man einplant, falls etwas schiefgeht.</td><td>Die Bahn empfiehlt, über die Feiertage einen Zeitpuffer einzuplanen.</td></tr><tr><td>der Fahrgast <span class="rep">(Wiederholung)</span></td><td>passenger</td><td>Eine Person, die mit Bus oder Bahn fährt.</td><td>Die Bahn erwartet die meisten Fahrgäste am 22., 23. und 27. Dezember.</td></tr><tr><td>der Reiseverkehr</td><td>holiday traffic, travel traffic</td><td>Alle Menschen, die gleichzeitig mit Auto, Bahn oder Flugzeug verreisen.</td><td>Vor Weihnachten ist der Reiseverkehr besonders stark.</td></tr><tr><td>sich verteilen</td><td>to spread out, to be distributed</td><td>Nicht alles kommt an einem Punkt oder Tag zusammen, sondern an mehreren.</td><td>Die Reisen verteilen sich in diesem Jahr auf mehrere Tage.</td></tr><tr><td>einplanen</td><td>to plan in, to allow for</td><td>Etwas schon vorher in seinen Plan aufnehmen.</td><td>Ich plane für die Fahrt zu meinen Eltern eine Stunde mehr ein.</td></tr><tr><td>die Auslastung</td><td>occupancy, how full something is</td><td>Wie voll ein Zug, Bus oder Flugzeug ist.</td><td>In der App sieht man, wie hoch die Auslastung eines Zuges ist.</td></tr><tr><td>die Randzeit</td><td>off-peak time (early morning or late evening)</td><td>Eine Uhrzeit am frühen Morgen oder späten Abend, wenn weniger Menschen unterwegs sind.</td><td>Wer flexibel ist, fährt lieber zu Randzeiten.</td></tr><tr><td>ausweichen (auf)</td><td>to switch to (an alternative), to avoid</td><td>Etwas anderes wählen, weil das Erste zu voll oder schwierig ist.</td><td>Wenn der Zug voll ist, weiche ich auf einen früheren Zug aus.</td></tr>
+      </table>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="ausdruecke" class="panel">
+    <div class="label">Ausdrücke</div>
+    <h2 class="heading">Nützliche Ausdrücke</h2>
+    <div class="card">
+      <ul class="expr"><li><b>„sich auf den Weg machen“</b> — Losgehen oder losfahren, eine Reise beginnen.<br><i>Diese Woche machen sich Millionen Menschen auf den Weg zu ihrer Familie.</i></li><li><b>„auf einen Tag fallen“</b> — So sagt man, an welchem Wochentag ein Datum oder Feiertag liegt.<br><i>Heiligabend fällt in diesem Jahr auf einen Donnerstag.</i></li><li><b>„Es wird eng.“</b> — Es wird sehr voll – oder: Die Zeit wird knapp.<br><i>Kurz vor den Feiertagen wird es an den Flughäfen eng.</i></li><li><b>„nach Möglichkeit“</b> — Wenn es möglich ist. Etwas formeller als „wenn es geht“.<br><i>Fahren Sie nach Möglichkeit nicht am Sonntag nach Weihnachten.</i></li><li><b>„Wer …, (der) …“</b> — Ein Ratschlag oder eine Regel für alle Personen, auf die etwas zutrifft.<br><i>Wer sicher sitzen will, sollte einen Platz reservieren.</i></li></ul>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="grammatik" class="panel">
+    <div class="label">Grammatik</div>
+    <h2 class="heading">Grammatikbewusstsein</h2>
+    <div class="card">
+      <div class="grammar-block"><p><b>„Wer flexibel ist, kann früher fahren.“ – Sätze mit „wer“ ohne Bezugswort</b> Mit <i>wer</i> spricht man über alle Personen, für die etwas gilt. Im <i>wer</i>-Satz steht das Verb am Ende: „Wer flexibel <i>ist</i>, …“. Danach kommt sofort das Verb des Hauptsatzes: „…, <i>kann</i> auf Randzeiten ausweichen.“ Manchmal steht noch <i>der</i> dazwischen: „Wer zu spät bucht, <i>der</i> steht im Zug.“ Typische Fehler: „Wer ist flexibel, kann …“ (Verb nicht am Ende) oder „Wer flexibel ist, er kann …“ – das „er“ ist falsch, richtig ist nichts oder „der“.</p></div><div class="grammar-block"><p><b>„früh zu buchen und Zeitpuffer einzuplanen“ – zu + Infinitiv bei trennbaren Verben</b> Nach Verben wie <i>empfehlen, raten, vergessen, versuchen</i> oder nach „Es ist wichtig, …“ steht oft <i>zu</i> + Infinitiv. Bei normalen Verben steht <i>zu</i> vor dem Verb: „früh <i>zu</i> buchen“. Bei trennbaren Verben steht <i>zu</i> in der Mitte und alles wird ein Wort: ein<i>zu</i>planen, los<i>zu</i>fahren, aus<i>zu</i>weichen, an<i>zu</i>kommen. Typischer Fehler: „zu einplanen“ oder „zu losfahren“. Bei <i>reservieren</i> (nicht trennbar) bleibt es bei „<i>zu</i> reservieren“.</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="uebung" class="panel">
+    <div class="label">Übung</div>
+    <h2 class="heading">Mini-Übung</h2>
+    <div class="card">
+      <div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>An welchen Tagen erwartet die Deutsche Bahn die meisten Fahrgäste?</li><li>Was rät der ADAC Autofahrerinnen und Autofahrern?</li><li>Welcher Tag ist an den Flughäfen München und BER der stärkste?</li></ol></div>
+      <div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Schreibe drei Ratschläge für Reisende vor Weihnachten mit „Wer …, (der) …“.</li><li>Ergänze mit zu + Infinitiv: „Ich empfehle dir, … (früh losfahren).“ – „Vergiss nicht, … (einen Platz reservieren).“ – „Es ist sinnvoll, … (einen Puffer einplanen).“</li><li>Was machst du über die Feiertage? Schreibe 3–4 Sätze und benutze „sich auf den Weg machen“ und „ausweichen auf“.</li></ol></div>
+      <div class="uebung-block"><h3>Sprechanlass</h3><p>Erzähle in fünf Sätzen: Verreist du über die Feiertage oder bleibst du zu Hause? Wenn du reist: Wann und womit fährst du, und warum gerade dann? Welche Tipps hast du gegen Stress auf der Reise? Benutze „die Randzeit“, „die Auslastung“ und „der Puffer“.</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+
+  <p class="source">Quellen (Stand: 21. Dezember 2026): <a href="https://www.zdfheute.de/panorama/weihnachten-verkehr-stau-ferien-100.html">ZDFheute/dpa: Verkehr vor Weihnachten – Wo Reisenden jetzt Stau droht, 18.12.2026</a>; <a href="https://www.schwaebische.de/regional/bayern/auf-bayern-rollen-im-reiseverkehr-mehrere-wellen-zu-5092322">Schwäbische Zeitung/dpa: Auf Bayern rollen im Reiseverkehr mehrere Wellen zu, 17.12.2026</a>. Für B1/B2 vereinfacht. Die Passagierzahlen sind Prognosen der Flughäfen, keine gezählten Werte.</p>
+</div>
+
+
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

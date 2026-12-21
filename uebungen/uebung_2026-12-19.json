@@ -1,0 +1,80 @@
+{
+  "mc": [
+    {
+      "q": "Wie hat sich der ifo-Geschäftsklimaindex im Dezember entwickelt?",
+      "o": [
+        "Er ist auf 90,8 Punkte gestiegen, wie die Ökonomen erwartet hatten.",
+        "Er ist leicht von 90,6 auf 90,7 Punkte gestiegen.",
+        "Er ist zum ersten Mal seit dem Frühjahr 2023 gesunken."
+      ],
+      "c": 1,
+      "why": "Der Wert stieg <b>von 90,6 auf 90,7 Punkte</b> – der achte Anstieg in Folge. 90,8 Punkte hatten die Ökonomen nur erwartet, und das Frühjahr 2023 wird genannt, weil der Index jetzt so hoch ist wie seitdem nicht mehr."
+    },
+    {
+      "q": "In welchem Bereich hat sich die Stimmung verbessert?",
+      "o": [
+        "Bei den Dienstleistern.",
+        "In der Autoindustrie.",
+        "Im Einzelhandel."
+      ],
+      "c": 0,
+      "why": "Im Text steht: <b>Bei den Dienstleistern hat sich die Stimmung aufgehellt.</b> Die Autoindustrie steckt weiter in der Krise, und im Handel ging es nach unten – viele Einzelhändler berichten von einem schwachen Weihnachtsgeschäft."
+    },
+    {
+      "q": "Bis wann muss man ein Paket bei DHL abgeben, damit es vor Heiligabend ankommt?",
+      "o": [
+        "Bis Samstag, den 19. Dezember.",
+        "Bis Dienstag, den 22. Dezember.",
+        "Bis Montag, den 21. Dezember."
+      ],
+      "c": 2,
+      "why": "Bei DHL reicht es <b>bis Montag, den 21. Dezember</b>. Samstag ist die Frist bei Hermes, und am Dienstag geht nur noch der teure Expressversand."
+    },
+    {
+      "q": "Wie viele Sendungen sortiert DHL an einem normalen Arbeitstag?",
+      "o": [
+        "Etwa 13 Millionen.",
+        "Etwa 7,5 Millionen.",
+        "Etwa 11.000."
+      ],
+      "c": 1,
+      "why": "An einem normalen Arbeitstag sind es <b>etwa 7,5 Millionen</b>. 13 Millionen waren der Rekord in der Black Week, und 11.000 ist die Zahl der zusätzlichen Fahrzeuge."
+    },
+    {
+      "q": "Warum ist diese Darts-WM aus deutscher Sicht eine Rekord-WM?",
+      "o": [
+        "Weil Deutschland mehr Spieler schickt als die Niederlande.",
+        "Weil zum ersten Mal ein Deutscher Titelverteidiger ist.",
+        "Weil neun deutsche Spieler dabei sind, so viele wie noch nie."
+      ],
+      "c": 2,
+      "why": "<b>Neun Deutsche haben sich qualifiziert, so viele wie noch nie.</b> Die Niederlande schicken mit 18 Spielern mehr, und der Titelverteidiger ist der Engländer Luke Littler."
+    },
+    {
+      "q": "Was passiert heute beim Spiel Pietreczko gegen Klose?",
+      "o": [
+        "Einer der beiden Deutschen scheidet aus.",
+        "Klose spielt seine zehnte WM.",
+        "Der Sieger bekommt eine Million Pfund."
+      ],
+      "c": 0,
+      "why": "Weil zwei Deutsche gegeneinander spielen, ist sicher: <b>Einer der beiden scheidet heute aus.</b> Die zehnte WM spielt Max Hopp – Klose ist zum ersten Mal dabei –, und die Million bekommt nur der Weltmeister am Ende."
+    }
+  ],
+  "schreib": [
+    "Ich bin jetzt drei Tage <b>in Folge</b> mit dem Fahrrad zur Arbeit gefahren. Es hat eine Woche <b>in Folge</b> geregnet. <span class=\"hint\">„in Folge“ steht nach der Zeitangabe oder Zahl: „drei Tage in Folge“, nicht „in Folge drei Tage“.</span>",
+    "Ich <b>hatte mit</b> viel Schnee <b>gerechnet</b>, aber dann regnete es nur. Ich <b>hatte</b> das Geschenk schon <b>bestellt</b>, als der Laden es billiger anbot. <span class=\"hint\">„rechnen mit“ + Dativ: „mit viel Schnee“ – und im Plusquamperfekt steht „hatte“ auf Position 2, das Partizip am Ende.</span>",
+    "13 Millionen Pakete <b>wurden sortiert</b>. 11.000 Fahrzeuge <b>wurden eingesetzt</b>. Viele Gutscheine <b>wurden</b> per E-Mail <b>verschickt</b>. <span class=\"hint\">Plural-Subjekt → „wurden“. Bei trennbaren Verben steht das „ge“ in der Mitte: eingesetzt.</span>",
+    "Liebe Ana, es tut mir leid: Ich <b>bin</b> mit deinem Paket <b>zu spät dran</b>. Die <b>Frist</b> bei Hermes war heute, und ich habe es nicht mehr in den PaketShop geschafft. <span class=\"hint\">„zu spät dran sein“ ist umgangssprachlich – gut für Nachrichten an Freunde, nicht für eine E-Mail an die Chefin.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Vor einem großen Fest muss ich mich immer beeilen, weil …",
+      "Geschenke verschicke ich meistens … / kaufe ich lieber …",
+      "Die Frist für … habe ich (nicht) geschafft.",
+      "Über die Feiertage schaue ich gern …",
+      "Aus meiner Sicht ist … am schönsten."
+    ],
+    "modell": "Vor Weihnachten muss ich <b>mich</b> immer <b>beeilen</b>, weil ich bis zum 23. arbeite. Meine Familie lebt in Spanien, deshalb verschicke ich die Geschenke schon Anfang Dezember – für Pakete ins Ausland sind die <b>Fristen</b> nämlich früh <b>abgelaufen</b>. Dieses Jahr war ich trotzdem fast <b>zu spät dran</b>: Ich habe das letzte Paket erst am 14. Dezember <b>abgegeben</b>. Über die Feiertage schaue ich gern Darts, weil die Stimmung im Ally Pally so lustig ist. <b>Aus meiner Sicht</b> ist das die beste Sportsendung im Winter."
+  }
+}

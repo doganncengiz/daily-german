@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 19. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:22px;
+  }
+  .badge{
+    display:inline-block;
+    padding:8px 16px;
+    border-radius:999px;
+    font-size:0.85rem;
+    font-weight:600;
+  }
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-bottom:28px;
+  }
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{
+    font-size:1.5rem;
+    font-weight:700;
+    color:var(--heading);
+    margin:0 0 20px 0;
+  }
+
+  .card{
+    position:relative;
+    background:var(--card-bg);
+    border-radius:20px;
+    padding:32px 34px;
+  }
+  .card p{
+    font-size:1.02rem;
+    line-height:1.75;
+    margin:0 0 20px 0;
+  }
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;
+    right:24px;
+    bottom:-20px;
+    width:44px;
+    height:44px;
+    border-radius:50%;
+    background:#ffffff;
+    border:1px solid var(--border-soft);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    color:#8c8778;
+    font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{
+    color:var(--label-grey);
+    font-size:0.72rem;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    font-weight:700;
+  }
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{
+    padding:14px 0;
+    border-bottom:1px solid #e9e3d2;
+  }
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    color:var(--label-grey);
+    font-weight:700;
+    margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{
+    margin-top:34px;
+    font-size:0.8rem;
+    color:#a39d8c;
+    font-style:italic;
+  }
+
+  .art-kicker{
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    font-size:0.72rem;
+    color:var(--label-grey);
+    font-weight:700;
+    margin:0 0 6px 0;
+  }
+  .art-title{
+    font-size:1.12rem;
+    font-weight:700;
+    color:var(--heading);
+    margin:0 0 14px 0;
+    line-height:1.4;
+  }
+  .card + .card{margin-top:30px;}
+  th.group{padding-top:20px;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Samstag, 19. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+
+<section id="lese" class="panel active"><div class="label">Wochenend-Ausgabe</div><h2 class="heading">Ifo-Index steigt leicht, letzte Frist für Weihnachtspakete, neun Deutsche im Ally Pally</h2>
+<div class="card"><h3 class="art-kicker">Wirtschaft</h3><h4 class="art-title">Ifo-Geschäftsklima: Achter Anstieg in Folge – aber kaum Schwung</h4><p>Die Stimmung in der deutschen Wirtschaft wird besser – aber nur sehr langsam. Das zeigt der ifo-Geschäftsklimaindex, den das Münchner ifo-Institut am Donnerstag veröffentlicht hat. Im Dezember stieg der Wert von 90,6 auf 90,7 Punkte. Das ist der achte Anstieg in Folge und der höchste Stand seit dem Frühjahr 2023. Für den Index befragt das Institut jeden Monat rund 9.000 Unternehmen. Ökonomen hatten allerdings mit 90,8 Punkten gerechnet. Der Index ist also gestiegen, aber weniger als erwartet.</p><p>„Die Erholung der deutschen Wirtschaft bleibt zum <b>Jahresausgang</b> <b>verhalten</b>“, sagte ifo-Präsident Clemens Fuest. Die Firmen bewerten ihre aktuelle Lage zwar besser, für das erste Halbjahr 2027 sind sie aber etwas <b>pessimistischer</b>.</p><p>Ein Blick in die einzelnen Branchen zeigt große Unterschiede. Bei den Dienstleistern hat sich die Stimmung aufgehellt. In der Industrie ist der Index dagegen gesunken: Die Elektroindustrie <b>boomt</b>, die Autoindustrie steckt weiter in der Krise. Auch im Handel ging es nach unten, vor allem bei den Erwartungen. Viele Einzelhändler berichten von einem schwachen Weihnachtsgeschäft. Am Bau fiel der Index leicht: Die aktuellen Geschäfte laufen besser, der Blick nach vorn ist aber skeptischer.</p><p>Für Beschäftigte heißt das: Ein großer <b>Aufschwung</b> ist noch nicht in Sicht. Aber nach Jahren mit vielen schlechten Nachrichten ist eine langsame Verbesserung immerhin ein Anfang.</p></div>
+<div class="card"><h3 class="art-kicker">Freizeit</h3><h4 class="art-title">Weihnachtspost: Für viele ist heute die letzte Chance</h4><p>Wer Geschenke per Post verschicken will, muss sich jetzt beeilen. Heiligabend ist am Donnerstag, und die Paketdienste haben klare <b>Fristen</b>. Bei Hermes ist heute, Samstag, der letzte Tag: Wer sein Paket bis heute in einem PaketShop <b>abgibt</b>, kann mit einer <b>Zustellung</b> bis Heiligabend rechnen. Bei DHL reicht es noch bis Montag, den 21. Dezember – das gilt für Pakete und Briefe. Auch DPD und GLS nehmen Pakete noch am Montag an, allerdings nur bis 12 Uhr. Wer es ganz eilig hat, kann am Dienstag noch einen teuren Expressversand bei DHL buchen. Wichtig: Diese Termine sind Empfehlungen, keine Garantie. Wer kein Risiko eingehen will, bringt sein Paket also lieber heute zur Post.</p><p>Für die Paketdienste sind die Wochen vor Weihnachten die stressigste Zeit des Jahres. Anfang Dezember, in der Black Week, hat DHL einen neuen Rekord gemeldet: In 24 Stunden wurden in Deutschland rund 13 Millionen Sendungen sortiert. An einem normalen Arbeitstag sind es etwa 7,5 Millionen. Um die Mengen zu schaffen, setzt DHL 11.000 zusätzliche Fahrzeuge und mehr als 10.000 <b>Aushilfskräfte</b> ein.</p><p>Wer Pakete ins Ausland schicken will, ist meistens zu spät dran: Für die meisten Länder in Europa sind die Fristen schon <b>abgelaufen</b>. Ein Tipp für alle, die es nicht mehr schaffen: ein Gutschein per E-Mail. Der kommt garantiert pünktlich an.</p></div>
+<div class="card"><h3 class="art-kicker">Sport</h3><h4 class="art-title">Darts-WM: Neun Deutsche im Ally Pally – heute gibt es ein deutsches Duell</h4><p>Seit dem 11. Dezember fliegen in London wieder die Pfeile. Im Alexandra Palace, den die Fans nur „Ally Pally“ nennen, läuft die Darts-Weltmeisterschaft. 128 Spieler sind dabei, das Finale ist am 3. Januar. Es wird im Modus „Best of 13“ gespielt: Wer zuerst sieben Sätze gewinnt, ist Weltmeister. Es geht um viel Geld: Das <b>Preisgeld</b> liegt insgesamt bei rund fünf Millionen Pfund, der Weltmeister bekommt eine Million.</p><p>Aus deutscher Sicht ist es eine Rekord-WM: Neun Deutsche haben sich <b>qualifiziert</b>, so viele wie noch nie. Im letzten Jahr waren es acht. Nur England (40) und die Niederlande (18) schicken mehr Spieler. Drei Deutsche sind zum ersten Mal dabei: Daniel Klose, Paul Krohne und Leon Weber. Der bekannteste Name ist Martin Schindler – er hat als erster Deutscher ein großes Turnier der Profi-Organisation PDC gewonnen.</p><p>Der Start lief gut: Max Hopp, der seine zehnte WM spielt, gewann sein erstes Spiel <b>knapp</b> mit 3:2. Auch Gabriel Clemens setzte sich mit 3:2 durch, Lukas Wenig gewann sogar klar mit 3:0. Heute trifft Ricardo Pietreczko auf den WM-Neuling Daniel Klose. Sicher ist also: Einer der beiden <b>scheidet</b> heute <b>aus</b>.</p><p>Der große Favorit ist aber ein Engländer: Titelverteidiger Luke Littler will zum dritten Mal in Folge Weltmeister werden. In Deutschland zeigt Sport1 die Spiele live im Free-TV.</p><div class="next-btn" onclick="goNext()">↓</div></div>
+</section>
+<section id="vokabular" class="panel"><div class="label">Vokabular</div><h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card"><table><tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+<tr><th class="group" colspan="4">Wirtschaft</th></tr>
+<tr><td>verhalten <span class="rep">(Wiederholung)</span></td><td>restrained, subdued</td><td>Nicht stark, eher vorsichtig und langsam.</td><td>Die Erholung der Wirtschaft bleibt zum Jahresende verhalten.</td></tr>
+<tr><td>pessimistisch</td><td>pessimistic</td><td>Man erwartet, dass die Zukunft schlecht wird.</td><td>Für das erste Halbjahr 2027 sind die Firmen etwas pessimistischer.</td></tr>
+<tr><td>der Jahresausgang</td><td>end of the year</td><td>Die letzten Tage oder Wochen eines Jahres.</td><td>Zum Jahresausgang bleibt die Erholung verhalten.</td></tr>
+<tr><td>boomen</td><td>to boom</td><td>Sehr gut laufen und schnell wachsen.</td><td>Die Elektroindustrie boomt, die Autoindustrie steckt in der Krise.</td></tr>
+<tr><td>der Aufschwung</td><td>upswing, economic recovery</td><td>Eine Zeit, in der es der Wirtschaft deutlich besser geht.</td><td>Ein großer Aufschwung ist noch nicht in Sicht.</td></tr>
+<tr><th class="group" colspan="4">Freizeit</th></tr>
+<tr><td>die Frist <span class="rep">(Wiederholung)</span></td><td>deadline</td><td>Ein Zeitpunkt, bis zu dem man etwas erledigen muss.</td><td>Vor Weihnachten haben die Paketdienste klare Fristen.</td></tr>
+<tr><td>abgeben</td><td>to hand in, to drop off</td><td>Etwas jemandem geben oder an einen Ort bringen, z. B. ein Paket in der Filiale.</td><td>Bei Hermes muss man das Paket bis Samstag abgeben.</td></tr>
+<tr><td>die Zustellung</td><td>delivery</td><td>Wenn der Bote ein Paket oder einen Brief nach Hause bringt.</td><td>Man kann mit einer Zustellung bis Heiligabend rechnen.</td></tr>
+<tr><td>die Aushilfskraft</td><td>temporary worker</td><td>Eine Person, die nur für kurze Zeit mitarbeitet, z. B. wenn besonders viel zu tun ist.</td><td>DHL setzt mehr als 10.000 Aushilfskräfte ein.</td></tr>
+<tr><td>ablaufen</td><td>to expire, to run out (a deadline)</td><td>Eine Frist ist zu Ende, danach ist es zu spät.</td><td>Für die meisten Länder in Europa sind die Fristen schon abgelaufen.</td></tr>
+<tr><th class="group" colspan="4">Sport</th></tr>
+<tr><td>das Preisgeld <span class="rep">(Wiederholung)</span></td><td>prize money</td><td>Das Geld, das man bei einem Wettbewerb gewinnen kann.</td><td>Das Preisgeld liegt bei rund fünf Millionen Pfund.</td></tr>
+<tr><td>sich qualifizieren</td><td>to qualify</td><td>Durch gute Leistungen das Recht bekommen, bei einem Turnier mitzuspielen.</td><td>Neun Deutsche haben sich für die WM qualifiziert.</td></tr>
+<tr><td>knapp</td><td>narrowly, by a small margin</td><td>Mit sehr kleinem Unterschied.</td><td>Max Hopp gewann sein erstes Spiel knapp mit 3:2.</td></tr>
+<tr><td>ausscheiden</td><td>to be eliminated, to drop out</td><td>In einem Turnier verlieren und danach nicht mehr mitspielen dürfen.</td><td>Einer der beiden Deutschen scheidet heute aus.</td></tr>
+</table><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="ausdruecke" class="panel"><div class="label">Ausdrücke</div><h2 class="heading">Nützliche Ausdrücke</h2><div class="card"><ul class="expr"><li><b>„… in Folge“</b> — Mehrmals direkt nacheinander, ohne Pause dazwischen.<br><i>Das ist der achte Anstieg in Folge.</i></li><li><b>„(noch) nicht in Sicht“</b> — Etwas ist noch nicht zu sehen und kommt wohl nicht so bald.<br><i>Ein großer Aufschwung ist noch nicht in Sicht.</i></li><li><b>„sich beeilen müssen“</b> — Schnell machen müssen, weil die Zeit knapp ist.<br><i>Wer Geschenke verschicken will, muss sich jetzt beeilen.</i></li><li><b>„zu spät dran sein“</b> — Umgangssprachlich: Man ist zu spät, die Zeit ist schon vorbei.<br><i>Für Pakete ins Ausland bist du jetzt leider zu spät dran.</i></li><li><b>„aus deutscher Sicht“</b> — Wenn man es von Deutschland aus betrachtet. Auch: aus meiner Sicht.<br><i>Aus deutscher Sicht ist es eine Rekord-WM.</i></li><li><b>„auf jemanden treffen“</b> — Im Sport: gegen jemanden spielen. Im Alltag auch: jemanden zufällig sehen.<br><i>Heute trifft Pietreczko auf Klose.</i></li></ul><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="grammatik" class="panel"><div class="label">Grammatik</div><h2 class="heading">Grammatikbewusstsein</h2><div class="card"><div class="grammar-block"><p><b>„Ökonomen hatten mit 90,8 Punkten gerechnet.“ – Plusquamperfekt</b> Das Plusquamperfekt (<i>hatte/war</i> + Partizip II) zeigt: Das passierte noch <i>vor</i> einem anderen Moment in der Vergangenheit. Zuerst kam die Erwartung („hatten gerechnet“), dann das Ergebnis („der Wert stieg auf 90,7“). Genauso: „Ich hatte das Paket schon abgegeben, als die Frist ablief.“ Typischer Fehler: Viele benutzen hier nur das Perfekt („Ökonomen haben mit 90,8 gerechnet“). Das ist nicht falsch, aber man hört nicht mehr, was zuerst war.</p></div><div class="grammar-block"><p><b>„In 24 Stunden wurden 13 Millionen Sendungen sortiert.“ – Passiv im Präteritum</b> In Nachrichten ist oft nicht wichtig, <i>wer</i> etwas macht, sondern <i>was</i> passiert. Dann benutzt man das Passiv: <i>werden</i> + Partizip II, in der Vergangenheit <i>wurde/wurden</i>. Das Verb richtet sich nach dem Subjekt: „Ein Paket <i>wurde</i> sortiert“, aber „13 Millionen Sendungen <i>wurden</i> sortiert“. Typischer Fehler: „13 Millionen Pakete wurde sortiert“ – bei einem Subjekt im Plural muss es <i>wurden</i> heißen.</p></div><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="uebung" class="panel"><div class="label">Übung</div><h2 class="heading">Mini-Übung</h2><div class="card"><div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Wie hat sich der ifo-Geschäftsklimaindex im Dezember entwickelt?</li><li>In welchem Bereich hat sich die Stimmung verbessert?</li><li>Bis wann muss man ein Paket bei DHL abgeben, damit es vor Heiligabend ankommt?</li><li>Wie viele Sendungen sortiert DHL an einem normalen Arbeitstag?</li><li>Warum ist diese Darts-WM aus deutscher Sicht eine Rekord-WM?</li><li>Was passiert heute beim Spiel Pietreczko gegen Klose?</li></ol></div><div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Schreibe zwei Sätze über dich mit „… in Folge“ (zum Beispiel über Sport, Arbeit oder das Wetter).</li><li>Plusquamperfekt: Was hattest du erwartet, und was ist dann passiert? Schreibe zwei Sätze nach dem Muster „Ich hatte mit … gerechnet, aber dann …“.</li><li>Forme ins Passiv Präteritum um: „Man sortierte 13 Millionen Pakete.“ – „Man setzte 11.000 Fahrzeuge ein.“ – „Man verschickte viele Gutscheine per E-Mail.“</li><li>Schreibe eine kurze Nachricht an eine Freundin: Du schaffst es nicht mehr, ihr Paket rechtzeitig abzugeben. Benutze „zu spät dran sein“ und „die Frist“.</li></ol></div><div class="uebung-block"><h3>Sprechanlass</h3><p>Erzähle in fünf Sätzen: Wie verbringst du die letzten Tage vor einem großen Fest? Verschickst du Geschenke oder kaufst du in letzter Minute? Und schaust du über die Feiertage Sport im Fernsehen, zum Beispiel Darts oder Fußball? Benutze „sich beeilen müssen“, „die Frist“ und „aus meiner Sicht“.</p></div><div class="next-btn" onclick="goNext()">↓</div></div></section>
+
+<p class="source">Quellen, Stand 19. Dezember 2026: <a href="https://www.ifo.de/en/press-release/2026-12-17/ifo-business-climate-rises-slightly-december-2026">ifo Institut: ifo Business Climate Rises Slightly (December 2026), 17. Dezember</a>; <a href="https://www.finanzen.net/nachricht/aktien/roundup-deutschland-ifo-geschaeftsklima-verbessert-sich-etwas-16122473">finanzen.net / dpa-AFX: Ifo-Geschäftsklima verbessert sich etwas, 17. Dezember</a>; <a href="https://www.infranken.de/ratgeber/verbraucher/versandfristen-weihnachten-2026-dhl-hermes-dpd-gls-art-6411571">inFranken: Versandfristen Weihnachten 2026, 19. Dezember</a>; <a href="https://www.drohnen.de/101880/weihnachten-2026-pakete-fristen-dhl/">drohnen.de: Weihnachten 2026 – Fristen von DHL, Hermes, DPD und GLS, 16. Dezember</a>; <a href="https://www.zdfheute.de/sport/darts-wm-2027-london-ally-pally-wissenswertes-zum-turnier-100.html">ZDFheute: Darts-WM 2027, 11. Dezember</a>; <a href="https://ran.joyn.de/sports/darts/darts-wm/darts-wm2027-so-viele-deutsche-spieler-sind-dieses-jahr-im-ally-pally-am-start-220321">ran: So viele deutsche Spieler sind im Ally Pally am Start, 15. Dezember</a>. Für B1/B2 vereinfacht. Die Versandfristen sind Empfehlungen der Paketdienste für Sendungen innerhalb Deutschlands.</p></div>
+
+
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

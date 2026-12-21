@@ -1,0 +1,80 @@
+{
+  "mc": [
+    {
+      "q": "Wie hoch ist der Mindestlohn ab dem 1. Januar 2027?",
+      "o": [
+        "13,90 Euro pro Stunde.",
+        "14,60 Euro pro Stunde.",
+        "15 Euro pro Stunde."
+      ],
+      "c": 1,
+      "why": "Der Mindestlohn steigt <b>von 13,90 auf 14,60 Euro</b>. 13,90 Euro ist der alte Wert, und 15 Euro ist im Text die höchste Zuzahlung für Medikamente, kein Stundenlohn."
+    },
+    {
+      "q": "Was wird ab Januar teurer?",
+      "o": [
+        "Das Deutschlandticket: Es kostet 66,80 Euro statt 63 Euro.",
+        "Der Strom, weil die Stromsteuer steigt.",
+        "Minijobs, weil die Verdienstgrenze auf 603 Euro sinkt."
+      ],
+      "c": 0,
+      "why": "<b>Das Deutschlandticket kostet ab Januar 66,80 Euro statt 63 Euro.</b> Die Stromsteuer sinkt dagegen fast auf null, und die Minijob-Grenze steigt von 603 auf 633 Euro."
+    },
+    {
+      "q": "Warum ist die Umfrage von kaufDA nicht repräsentativ?",
+      "o": [
+        "Weil nur Menschen unter 35 Jahren mitgemacht haben.",
+        "Weil YouGov im letzten Jahr ein anderes Ergebnis hatte.",
+        "Weil vor allem Frauen und ältere Menschen geantwortet haben."
+      ],
+      "c": 2,
+      "why": "<b>Zwei Drittel der Befragten sind Frauen, fast drei Viertel sind 50 oder älter</b> – die Gruppe ist anders gemischt als die Bevölkerung. Die unter 35-Jährigen sind nur eine Gruppe in der Umfrage, und das YouGov-Ergebnis ist ein Vergleich, nicht der Grund."
+    },
+    {
+      "q": "Wie viele der über 65-Jährigen essen laut kaufDA an Heiligabend Kartoffelsalat mit Würstchen?",
+      "o": [
+        "16 Prozent.",
+        "38 Prozent.",
+        "31 Prozent."
+      ],
+      "c": 1,
+      "why": "Bei den über 65-Jährigen sind es <b>38 Prozent</b>. 16 Prozent gilt für die unter 35-Jährigen, und 31 Prozent ist der Wert für alle Befragten zusammen."
+    },
+    {
+      "q": "Warum steht Leverkusen jetzt an der Tabellenspitze?",
+      "o": [
+        "Weil Bayern gegen Bremen verloren hat.",
+        "Weil Leverkusen schon Herbstmeister ist.",
+        "Weil Leverkusen 4:1 gegen Frankfurt gewann und Dortmund in Leipzig verlor."
+      ],
+      "c": 2,
+      "why": "Leverkusen <b>gewann 4:1 gegen Frankfurt</b>, und <b>Dortmund verlor 0:2 in Leipzig</b> – so zog Leverkusen vorbei. Bayern hat gegen Bremen 2:0 gewonnen, und der Herbstmeister steht erst Mitte Januar fest."
+    },
+    {
+      "q": "Wann geht die Bundesliga nach der Winterpause weiter?",
+      "o": [
+        "Am Freitag, dem 8. Januar, mit Dortmund gegen Mainz.",
+        "Mitte Januar, nach dem 17. Spieltag.",
+        "Heute Abend mit Schalke gegen Gladbach."
+      ],
+      "c": 0,
+      "why": "<b>Weiter geht es am Freitag, dem 8. Januar, mit Dortmund gegen Mainz.</b> Mitte Januar entscheidet sich nur, wer Herbstmeister wird, und Schalke gegen Gladbach ist das letzte Spiel vor der Pause."
+    }
+  ],
+  "schreib": [
+    "Vom höheren Mindestlohn <b>profitiere</b> ich direkt, weil ich in einem Café arbeite. Die Stromsteuer sinkt – <b>davon profitieren</b> alle Haushalte. <span class=\"hint\">„profitieren von“ + Dativ; für eine Sache aus dem Satz davor: „davon“, nicht „von das“.</span>",
+    "Mit mehr Zeit <b>würde</b> ich jeden Tag Deutsch <b>üben</b>. Ohne Deutschlandticket <b>würde</b> ich mit dem Auto zur Arbeit <b>fahren</b>. Mit einem Sieg <b>würde</b> Freiburg auf Platz zwei <b>springen</b>. <span class=\"hint\">Nach „Mit …“ / „Ohne …“ kommt sofort „würde“ – der Infinitiv steht am Ende.</span>",
+    "Bei uns <b>kommt</b> an Neujahr immer Börek <b>auf den Tisch</b>. Das ist <b>der Klassiker</b>, den schon meine Großmutter gemacht hat. <span class=\"hint\">„auf den Tisch kommen“ ist trennbar wie ein normales Verb: „Was kommt auf den Tisch?“ – Akkusativ nach „auf“ (Richtung).</span>",
+    "Leverkusen <b>ist an</b> Dortmund <b>vorbeigezogen</b> und steht jetzt auf Platz eins. Mit einem Sieg würde Freiburg <b>mit</b> Dortmund <b>gleichziehen</b>. <span class=\"hint\">„vorbeiziehen“ bildet das Perfekt mit „sein“ (Bewegung): „ist vorbeigezogen“.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Bei uns kommt an … meistens … auf den Tisch.",
+      "Der Klassiker in meiner Familie ist …",
+      "Das Essen spielt eine große Rolle, weil …",
+      "Diese Tradition hält sich, obwohl …",
+      "Bei uns ist … eine echte Glaubensfrage."
+    ],
+    "modell": "Bei uns <b>kommt</b> zu Weihnachten keine Gans <b>auf den Tisch</b>, sondern Raclette. Das ist seit zehn Jahren <b>der Klassiker</b> in unserer Familie, weil jeder selbst aussuchen kann, was er isst. Meine Mutter muss nicht stundenlang kochen, und das <b>spielt</b> für sie <b>eine große Rolle</b>. Obwohl meine Kinder inzwischen erwachsen sind, <b>hält sich</b> die Tradition sehr <b>hartnäckig</b>. Eine echte <b>Glaubensfrage</b> gibt es aber auch bei uns: Kommt Ananas in die Pfanne oder nicht?"
+  }
+}

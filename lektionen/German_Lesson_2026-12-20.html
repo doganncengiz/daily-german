@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 20. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:22px;
+  }
+  .badge{
+    display:inline-block;
+    padding:8px 16px;
+    border-radius:999px;
+    font-size:0.85rem;
+    font-weight:600;
+  }
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-bottom:28px;
+  }
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{
+    font-size:1.5rem;
+    font-weight:700;
+    color:var(--heading);
+    margin:0 0 20px 0;
+  }
+
+  .card{
+    position:relative;
+    background:var(--card-bg);
+    border-radius:20px;
+    padding:32px 34px;
+  }
+  .card p{
+    font-size:1.02rem;
+    line-height:1.75;
+    margin:0 0 20px 0;
+  }
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;
+    right:24px;
+    bottom:-20px;
+    width:44px;
+    height:44px;
+    border-radius:50%;
+    background:#ffffff;
+    border:1px solid var(--border-soft);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    color:#8c8778;
+    font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{
+    color:var(--label-grey);
+    font-size:0.72rem;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    font-weight:700;
+  }
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{
+    padding:14px 0;
+    border-bottom:1px solid #e9e3d2;
+  }
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    color:var(--label-grey);
+    font-weight:700;
+    margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{
+    margin-top:34px;
+    font-size:0.8rem;
+    color:#a39d8c;
+    font-style:italic;
+  }
+
+  .art-kicker{
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    font-size:0.72rem;
+    color:var(--label-grey);
+    font-weight:700;
+    margin:0 0 6px 0;
+  }
+  .art-title{
+    font-size:1.12rem;
+    font-weight:700;
+    color:var(--heading);
+    margin:0 0 14px 0;
+    line-height:1.4;
+  }
+  .card + .card{margin-top:30px;}
+  th.group{padding-top:20px;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Sonntag, 20. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+
+<section id="lese" class="panel active"><div class="label">Wochenend-Ausgabe</div><h2 class="heading">Mehr Mindestlohn ab Januar, Kartoffelsalat an Heiligabend, Leverkusen überwintert oben</h2>
+<div class="card"><h3 class="art-kicker">Wirtschaft</h3><h4 class="art-title">Ab 1. Januar: 14,60 Euro Mindestlohn – und ein teureres Deutschlandticket</h4><p>In zwölf Tagen beginnt das neue Jahr, und für viele Beschäftigte gibt es dann mehr Geld. Der gesetzliche <b>Mindestlohn</b> steigt am 1. Januar von 13,90 auf 14,60 Euro pro Stunde. Das ist ein Plus von rund fünf Prozent. Davon profitieren vor allem Menschen, die in der Gastronomie, im Handel oder in der Reinigung arbeiten.</p><p>Weil der Mindestlohn steigt, steigt auch die Verdienstgrenze für <b>Minijobs</b>: von 603 auf 633 Euro im Monat. Wer einen Minijob hat, kann also 30 Euro mehr verdienen und bleibt trotzdem im Minijob. Auch Auszubildende bekommen mehr: Die gesetzliche <b>Mindestvergütung</b> liegt für alle, die 2027 eine Ausbildung beginnen, bei 764 Euro im ersten Jahr.</p><p>Auf der anderen Seite wird manches teurer. Das Deutschlandticket kostet ab Januar 66,80 Euro statt 63 Euro im Monat. Und wer Medikamente braucht, muss in der Apotheke mehr <b>zuzahlen</b>: mindestens 7,50 Euro statt 5 Euro pro Packung, höchstens 15 statt 10 Euro.</p><p>Eine kleine Entlastung gibt es beim Strom: Die Stromsteuer sinkt für ein Jahr fast auf null. Nach Angaben des Deutschen Gewerkschaftsbunds spart ein Haushalt, der 3.500 Kilowattstunden im Jahr verbraucht, dadurch rund 81 Euro. Für eine Familie ist das kein großer Betrag – aber zusammen mit dem höheren Lohn <b>bleibt</b> am Monatsende vielleicht etwas mehr <b>übrig</b>.</p></div>
+<div class="card"><h3 class="art-kicker">Freizeit</h3><h4 class="art-title">Vierter Advent: Was kommt an Heiligabend auf den Tisch?</h4><p>Heute ist der vierte Advent, in vier Tagen ist Heiligabend. In vielen Küchen ist die wichtigste Frage längst entschieden: Es gibt Kartoffelsalat mit Würstchen. Das Gericht ist einfach, günstig und lässt sich gut vorbereiten – ideal für einen Abend, an dem man lieber Zeit mit der Familie verbringt als in der Küche. Den aufwendigen Braten gibt es dann oft erst am ersten Feiertag.</p><p>Wie beliebt der <b>Klassiker</b> ist, zeigt eine Umfrage des Prospekt-Portals kaufDA unter rund 2.000 Nutzerinnen und Nutzern: 31 Prozent essen an Heiligabend Kartoffelsalat mit Würstchen. Bei 23 Prozent gibt es Gans, Ente oder einen anderen Braten. Fisch und Raclette kommen auf jeweils 9 Prozent, Fondue auf 4 Prozent. Vegetarisch oder vegan essen nur 3,5 Prozent.</p><p>Allerdings ist die Umfrage nicht <b>repräsentativ</b>: Zwei Drittel der Befragten sind Frauen, fast drei Viertel sind 50 Jahre oder älter. Und das Alter spielt eine große Rolle. Bei den über 65-Jährigen essen 38 Prozent Kartoffelsalat, bei den unter 35-Jährigen nur 16 Prozent. Eine Umfrage von YouGov kam im letzten Jahr auf 26 Prozent.</p><p>Warum hält sich die Tradition so <b>hartnäckig</b>? Viele verbinden das Essen mit ihrer Kindheit. Gestritten wird trotzdem – nämlich darüber, ob in den Kartoffelsalat Mayonnaise gehört oder Essig und Öl. Das ist in vielen Familien eine echte <b>Glaubensfrage</b>.</p></div>
+<div class="card"><h3 class="art-kicker">Sport</h3><h4 class="art-title">Leverkusen geht als Tabellenführer in die Winterpause</h4><p>Die Bundesliga verabschiedet sich in die <b>Winterpause</b> – und Bayer Leverkusen steht ganz oben. Am Samstag gewann die Werkself deutlich mit 4:1 gegen Eintracht Frankfurt und hat jetzt 31 Punkte. Weil Borussia Dortmund gleichzeitig mit 0:2 bei RB Leipzig verlor, <b>zog</b> Leverkusen am BVB <b>vorbei</b>. Dortmund ist mit 30 Punkten Zweiter.</p><p>Der FC Bayern hatte schon am Freitagabend gewonnen: 2:0 gegen Werder Bremen. Mit 29 Punkten liegen die Münchner auf Platz drei, haben aber das beste Torverhältnis der Spitzengruppe. Die Spitze ist also so eng wie lange nicht. Heute kann noch der SC Freiburg (27 Punkte) eingreifen: Mit einem Sieg gegen den VfB Stuttgart würde Freiburg mit Dortmund <b>gleichziehen</b>.</p><p>In den anderen Spielen am Samstag gab es viele Tore, aber nur einen Sieger: Augsburg gewann ein turbulentes Spiel gegen Paderborn mit 3:2. Mainz und Köln trennten sich 2:2, Elversberg und der HSV 1:1. Heute Abend um 19:30 Uhr schließen Schalke und Gladbach das Fußballjahr ab.</p><p>Danach haben die Spieler knapp drei Wochen frei. Weiter geht es am Freitag, dem 8. Januar, mit dem Spiel Dortmund gegen Mainz. Wer am Ende <b>Herbstmeister</b> wird, entscheidet sich erst Mitte Januar – nach dem 17. Spieltag. Bis dahin dürfen die Fans in Leverkusen über die Feiertage von der Meisterschaft träumen.</p><div class="next-btn" onclick="goNext()">↓</div></div>
+</section>
+<section id="vokabular" class="panel"><div class="label">Vokabular</div><h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card"><table><tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+<tr><th class="group" colspan="4">Wirtschaft</th></tr>
+<tr><td>der Mindestlohn <span class="rep">(Wiederholung)</span></td><td>minimum wage</td><td>Der niedrigste Lohn pro Stunde, den ein Arbeitgeber zahlen darf.</td><td>Der Mindestlohn steigt am 1. Januar auf 14,60 Euro.</td></tr>
+<tr><td>der Minijob</td><td>mini-job (small job with limited pay)</td><td>Eine kleine Arbeit mit wenig Lohn – ab 2027 bis 633 Euro im Monat.</td><td>Wer einen Minijob hat, darf ab Januar 633 Euro im Monat verdienen.</td></tr>
+<tr><td>die Mindestvergütung</td><td>minimum pay (for trainees)</td><td>Das Geld, das ein Azubi mindestens bekommen muss.</td><td>Die Mindestvergütung im ersten Ausbildungsjahr liegt 2027 bei 764 Euro.</td></tr>
+<tr><td>zuzahlen</td><td>to co-pay, to pay part yourself</td><td>Einen Teil selbst bezahlen, den Rest zahlt zum Beispiel die Krankenkasse.</td><td>Für Medikamente muss man ab Januar mehr zuzahlen.</td></tr>
+<tr><td>übrig bleiben</td><td>to be left over</td><td>Etwas ist am Ende noch da, man hat es nicht verbraucht.</td><td>Am Monatsende bleibt vielleicht etwas mehr Geld übrig.</td></tr>
+<tr><th class="group" colspan="4">Freizeit</th></tr>
+<tr><td>repräsentativ <span class="rep">(Wiederholung)</span></td><td>representative</td><td>Eine Umfrage ist repräsentativ, wenn die Befragten so gemischt sind wie die ganze Bevölkerung.</td><td>Die Umfrage von kaufDA ist nicht repräsentativ.</td></tr>
+<tr><td>der Klassiker</td><td>classic</td><td>Etwas, das es schon lange gibt und das immer noch sehr beliebt ist.</td><td>Kartoffelsalat mit Würstchen ist der Klassiker an Heiligabend.</td></tr>
+<tr><td>hartnäckig</td><td>persistent, stubborn</td><td>Etwas bleibt sehr lange und geht nicht leicht weg.</td><td>Die Tradition hält sich hartnäckig.</td></tr>
+<tr><td>die Glaubensfrage</td><td>matter of conviction (something people argue about)</td><td>Eine Frage, bei der jeder fest an seine eigene Meinung glaubt.</td><td>Mayonnaise oder Essig und Öl – das ist in vielen Familien eine Glaubensfrage.</td></tr>
+<tr><th class="group" colspan="4">Sport</th></tr>
+<tr><td>die Winterpause <span class="rep">(Wiederholung)</span></td><td>winter break</td><td>Die Pause in der Bundesliga über Weihnachten und Neujahr.</td><td>Leverkusen geht als Tabellenführer in die Winterpause.</td></tr>
+<tr><td>vorbeiziehen (an)</td><td>to overtake, to move past</td><td>Jemanden überholen und danach vor ihm sein.</td><td>Leverkusen zog in der Tabelle an Dortmund vorbei.</td></tr>
+<tr><td>gleichziehen (mit)</td><td>to draw level (with)</td><td>Genauso viele Punkte haben wie ein anderer.</td><td>Mit einem Sieg würde Freiburg mit Dortmund gleichziehen.</td></tr>
+<tr><td>der Herbstmeister</td><td>half-season champion</td><td>Die Mannschaft, die nach der Hinrunde auf Platz eins steht.</td><td>Wer Herbstmeister wird, entscheidet sich erst Mitte Januar.</td></tr>
+</table><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="ausdruecke" class="panel"><div class="label">Ausdrücke</div><h2 class="heading">Nützliche Ausdrücke</h2><div class="card"><ul class="expr"><li><b>„davon profitieren“</b> — Einen Vorteil von etwas haben. „Davon“ ersetzt das, was vorher genannt wurde.<br><i>Vom höheren Mindestlohn profitieren vor allem Menschen in der Gastronomie.</i></li><li><b>„auf der anderen Seite“</b> — Leitet den Gegensatz ein: Es gibt auch Nachteile oder eine andere Sicht.<br><i>Auf der anderen Seite wird manches teurer.</i></li><li><b>„auf den Tisch kommen“</b> — Gegessen werden, serviert werden. Im Büro auch: besprochen werden.<br><i>Was kommt bei euch an Heiligabend auf den Tisch?</i></li><li><b>„eine große Rolle spielen“</b> — Sehr wichtig sein, großen Einfluss haben.<br><i>Beim Weihnachtsessen spielt das Alter eine große Rolle.</i></li><li><b>„sich halten“</b> — Bestehen bleiben, nicht verschwinden – für Traditionen, Gerüchte, Wetter.<br><i>Die Tradition hält sich hartnäckig.</i></li><li><b>„so eng wie lange nicht“</b> — Die Abstände sind sehr klein – kleiner als in der letzten Zeit.<br><i>An der Tabellenspitze ist es so eng wie lange nicht.</i></li></ul><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="grammatik" class="panel"><div class="label">Grammatik</div><h2 class="heading">Grammatikbewusstsein</h2><div class="card"><div class="grammar-block"><p><b>„Mit einem Sieg würde Freiburg gleichziehen.“ – Konjunktiv II ohne „wenn“</b> Mit <i>würde</i> + Infinitiv spricht man über etwas, das (noch) nicht real ist. Die Bedingung muss nicht immer ein <i>wenn</i>-Satz sein. Oft reicht <i>mit</i> oder <i>ohne</i> + Dativ: „Mit einem Sieg würde Freiburg gleichziehen“ = „Wenn Freiburg gewinnt, würde es gleichziehen.“ Genauso: „Ohne Deutschlandticket würde ich mehr Auto fahren.“ Typischer Fehler: „Mit einem Sieg Freiburg würde gleichziehen“ – das konjugierte Verb <i>würde</i> steht auch hier auf Position 2.</p></div><div class="grammar-block"><p><b>„Davon profitieren vor allem …“ – da(r) + Präposition</b> Viele Verben haben eine feste Präposition: profitieren <i>von</i>, rechnen <i>mit</i>, sich streiten <i>über</i>. Meint man eine Sache, ersetzt man sie durch <i>da</i> + Präposition: <i>davon, damit</i>. Beginnt die Präposition mit einem Vokal, kommt ein <i>r</i> dazu: <i>darüber, darauf</i> („Gestritten wird darüber, ob …“). Bei Personen benutzt man dagegen ein Pronomen: „Ich denke an meine Oma – ich denke an <i>sie</i>.“ Typischer Fehler: „von das profitieren“ oder „über das streiten“ – richtig ist <i>davon</i> und <i>darüber</i>.</p></div><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="uebung" class="panel"><div class="label">Übung</div><h2 class="heading">Mini-Übung</h2><div class="card"><div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Wie hoch ist der Mindestlohn ab dem 1. Januar 2027?</li><li>Was wird ab Januar teurer?</li><li>Warum ist die Umfrage von kaufDA nicht repräsentativ?</li><li>Wie viele der über 65-Jährigen essen laut kaufDA an Heiligabend Kartoffelsalat mit Würstchen?</li><li>Warum steht Leverkusen jetzt an der Tabellenspitze?</li><li>Wann geht die Bundesliga nach der Winterpause weiter?</li></ol></div><div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Was ändert sich für dich im neuen Jahr? Schreibe zwei Sätze mit „profitieren von“ oder „davon profitieren“.</li><li>Konjunktiv II ohne „wenn“: Ergänze drei Sätze – „Mit mehr Zeit würde ich …“, „Ohne Deutschlandticket würde ich …“, „Mit einem Sieg würde …“.</li><li>Beschreibe das typische Festessen in deiner Familie oder in deinem Herkunftsland. Benutze „auf den Tisch kommen“ und „der Klassiker“.</li><li>Beschreibe die Tabelle in zwei bis drei Sätzen. Benutze „vorbeiziehen an“ und „gleichziehen mit“.</li></ol></div><div class="uebung-block"><h3>Sprechanlass</h3><p>Erzähle in fünf Sätzen: Was gibt es bei dir an einem wichtigen Fest zu essen? Ist das eine alte Tradition, und wer kocht? Gibt es in deiner Familie auch eine „Glaubensfrage“ beim Essen? Benutze „der Klassiker“, „eine große Rolle spielen“ und „sich halten“.</p></div><div class="next-btn" onclick="goNext()">↓</div></div></section>
+
+<p class="source">Quellen, Stand 20. Dezember 2026: <a href="https://www.dgb.de/service/ratgeber/was-aendert-sich-2027/">DGB: Was ändert sich 2027?, Stand 11. Dezember</a>; <a href="https://ms-aktuell.de/welt/aenderungen-januar-2027-04-12-2026/">ms-aktuell: Was sich für Verbraucher ab Januar 2027 ändert, 4. Dezember</a>; <a href="https://www.tageskarte.io/detail/das-aendert-sich-2027-fuer-arbeitgeber-und-arbeitnehmer.html">Tageskarte: Das ändert sich 2027 für Arbeitgeber und Arbeitnehmer, 9. Dezember</a>; <a href="https://www.kaufda.de/insights/weihnachtsessen-umfrage/">kaufDA: Festessen-Umfrage 2026, 16. Dezember</a>; <a href="https://www.t-online.de/finanzen/aktuelles/id_101054966/kartoffelsalat-mit-wuerstchen-etwas-guenstiger-als-2024.html">t-online / dpa: Kartoffelsalat mit Würstchen (YouGov-Umfrage 2025)</a>; <a href="https://www.kicker.de/bundesliga/spieltag">kicker: Bundesliga, 14. Spieltag</a>; <a href="https://em2024.org/nachrichten/bundesliga-winterpause/">em2024.org: Bundesliga-Winterpause 2026/27</a>. Für B1/B2 vereinfacht. Tabellenstand vor den Sonntagsspielen; die kaufDA-Umfrage ist nach eigenen Angaben nicht repräsentativ.</p></div>
+
+
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

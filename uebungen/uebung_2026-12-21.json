@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "An welchen Tagen erwartet die Deutsche Bahn die meisten Fahrgäste?",
+      "o": [
+        "Am 24. Dezember, weil Heiligabend auf einen Donnerstag fällt.",
+        "Am 2. und 3. Januar, am Ende der Ferien.",
+        "Am 22., 23. und 27. Dezember."
+      ],
+      "c": 2,
+      "why": "Die Bahn erwartet die meisten Fahrgäste <b>am 22., 23. und 27. Dezember</b>. Der 2. und 3. Januar sind die Tage mit hohem <i>Staurisiko</i> laut ADAC, und dass Heiligabend auf einen Donnerstag fällt, verteilt die Reisen gerade auf mehrere Tage."
+    },
+    {
+      "q": "Was rät der ADAC Autofahrerinnen und Autofahrern?",
+      "o": [
+        "Am Sonntag nach Weihnachten zu fahren, weil die Straßen dann leer sind.",
+        "Wenn möglich zu Zeiten zu fahren, in denen weniger los ist.",
+        "In der App DB Navigator die Auslastung zu prüfen."
+      ],
+      "c": 1,
+      "why": "Der ADAC sagt: <b>„Wer zeitlich flexibel ist, sollte nach Möglichkeit auf weniger stark frequentierte Reisezeiten ausweichen.“</b> Am Sonntag nach Weihnachten ist das Staurisiko hoch, nicht niedrig, und der DB Navigator ist ein Tipp der Bahn, nicht des ADAC."
+    },
+    {
+      "q": "Welcher Tag ist an den Flughäfen München und BER der stärkste?",
+      "o": [
+        "Der 3. Januar.",
+        "Der vergangene Sonntag, der 20. Dezember.",
+        "Heiligabend."
+      ],
+      "c": 0,
+      "why": "Im Text steht: <b>An beiden Flughäfen ist der 3. Januar der stärkste Tag</b> (München etwa 113.000, BER rund 76.000 Reisende). Die 157.000 Passagiere am vergangenen Wochenende betreffen Düsseldorf, und an Heiligabend starten in München nur noch die letzten Flüge."
+    }
+  ],
+  "schreib": [
+    "<b>Wer</b> mit dem Auto <b>fährt</b>, <b>sollte</b> am 24. Dezember losfahren. <b>Wer</b> einen Sitzplatz <b>will</b>, <b>muss</b> reservieren. <b>Wer</b> zu spät <b>bucht</b>, <b>der steht</b> im Zug. <span class=\"hint\">Im „wer“-Satz steht das Verb am Ende, danach direkt das Verb des Hauptsatzes – kein „er“ dazwischen.</span>",
+    "Ich empfehle dir, früh <b>loszufahren</b>. Vergiss nicht, einen Platz <b>zu reservieren</b>. Es ist sinnvoll, einen Puffer <b>einzuplanen</b>. <span class=\"hint\">Trennbare Verben: „zu“ in die Mitte (loszufahren, einzuplanen). „reservieren“ ist nicht trennbar, also „zu reservieren“.</span>",
+    "Am 23. Dezember <b>mache</b> ich <b>mich auf den Weg</b> zu meiner Schwester nach Köln. Weil die Züge dann sehr voll sind, <b>weiche</b> ich <b>auf</b> einen Zug am frühen Morgen <b>aus</b>. <span class=\"hint\">„ausweichen“ ist trennbar: „ich weiche … aus“ – und die Alternative kommt mit „auf“ + Akkusativ.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Über die Feiertage fahre ich zu … / bleibe ich zu Hause, weil …",
+      "Ich mache mich am … auf den Weg.",
+      "Ich fahre lieber zu Randzeiten, denn …",
+      "Vorher schaue ich mir die Auslastung an.",
+      "Mein Tipp: Wer …, sollte …"
+    ],
+    "modell": "Über die Feiertage fahre ich zu meinen Eltern nach Leipzig. Ich <b>mache mich</b> schon am Dienstag <b>auf den Weg</b>, weil die Bahn am 22. und 23. Dezember viele <b>Fahrgäste</b> erwartet und ich nicht im Gang stehen möchte. Deshalb nehme ich einen Zug um sechs Uhr morgens – zu einer <b>Randzeit</b> ist es ruhiger. Vorher schaue ich in der App nach, wie hoch die <b>Auslastung</b> ist, und reserviere einen Platz. Mein Tipp: Wer mit Kindern reist, sollte immer einen <b>Puffer</b> <b>einplanen</b>, denn irgendetwas dauert immer länger."
+  }
+}

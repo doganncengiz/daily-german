@@ -3254,13 +3254,17 @@
     "erk": "Zusätzliche Zeit, die man einplant, falls etwas schiefgeht.",
     "bsp": "Ich plane bei Bahnfahrten immer eine Stunde Puffer ein.",
     "dates": [
-      "2026-09-16"
+      "2026-09-16",
+      "2026-12-21"
     ],
     "sq": "rezerva kohore",
     "tr": "tampon, yedek süre",
     "uk": "запас часу, буфер",
     "ar": "هامش زمني احتياطي",
-    "fa": "حاشیه زمانی، ذخیره وقت"
+    "fa": "حاشیه زمانی، ذخیره وقت",
+    "es": "el margen de tiempo",
+    "fr": "la marge de temps",
+    "it": "il margine di tempo"
   },
   {
     "de": "der Rekordmeister",
@@ -5076,13 +5080,17 @@
     "erk": "Eine Spielpause im Dezember und Januar.",
     "bsp": "Nach 14 Spieltagen beginnt die Winterpause.",
     "dates": [
-      "2026-08-25"
+      "2026-08-25",
+      "2026-12-20"
     ],
     "sq": "pushimi dimëror",
     "tr": "devre arası, kış arası",
     "uk": "зимова перерва",
     "ar": "فترة التوقف الشتوي",
-    "fa": "تعطیلات زمستانی لیگ"
+    "fa": "تعطیلات زمستانی لیگ",
+    "es": "el parón invernal",
+    "fr": "la trêve hivernale",
+    "it": "la pausa invernale"
   },
   {
     "de": "der Winzer / die Winzerin",
@@ -6904,7 +6912,8 @@
     "erk": "Der niedrigste Lohn pro Stunde, den ein Betrieb zahlen muss.",
     "bsp": "Der Mindestlohn steigt zum 1. Januar auf 14,60 Euro.",
     "dates": [
-      "2026-09-20"
+      "2026-09-20",
+      "2026-12-20"
     ],
     "sq": "paga minimale",
     "tr": "asgari ücret",
@@ -7165,7 +7174,8 @@
     "dates": [
       "2026-09-21",
       "2026-11-02",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-19"
     ],
     "sq": "afati",
     "tr": "süre, ihbar süresi",
@@ -8861,7 +8871,8 @@
     "erk": "Eine Person, die mit Bus oder Bahn fährt.",
     "bsp": "Für Fahrgäste wird es jetzt noch schwieriger.",
     "dates": [
-      "2026-10-05"
+      "2026-10-05",
+      "2026-12-21"
     ],
     "sq": "pasagjeri",
     "tr": "yolcu",
@@ -8948,7 +8959,8 @@
     "erk": "Das Geld, das man mit einem Preis bekommt.",
     "bsp": "Das Preisgeld beträgt 12 Millionen schwedische Kronen.",
     "dates": [
-      "2026-10-06"
+      "2026-10-06",
+      "2026-12-19"
     ],
     "sq": "shuma e çmimit",
     "tr": "ödül parası",
@@ -10486,7 +10498,8 @@
     "erk": "So ausgewählt, dass die befragte Gruppe die untersuchte Bevölkerung möglichst gut abbildet.",
     "bsp": "Die Studie beruht auf einer repräsentativen Umfrage.",
     "dates": [
-      "2026-10-18"
+      "2026-10-18",
+      "2026-12-20"
     ],
     "sq": "përfaqësues",
     "tr": "temsili",
@@ -12686,7 +12699,8 @@
     "bsp": "Die Nachfrage nach neuen Autos bleibt verhalten.",
     "dates": [
       "2026-11-04",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-19"
     ],
     "sq": "i përmbajtur, i dobët",
     "tr": "çekingen, zayıf",
@@ -17754,5 +17768,464 @@
     "es": "incluir en el cálculo",
     "fr": "inclure dans le calcul",
     "it": "includere nel calcolo"
+  },
+  {
+    "de": "der Reiseverkehr",
+    "en": "holiday traffic, travel traffic",
+    "erk": "Alle Menschen, die gleichzeitig mit Auto, Bahn oder Flugzeug verreisen.",
+    "bsp": "Vor Weihnachten ist der Reiseverkehr besonders stark.",
+    "dates": [
+      "2026-12-21"
+    ],
+    "sq": "trafiku i udhëtimeve",
+    "tr": "seyahat trafiği",
+    "uk": "рух мандрівників, сезонний транспортний потік",
+    "ar": "حركة السفر",
+    "fa": "ترافیک سفر",
+    "es": "el tráfico de viajeros",
+    "fr": "le trafic des départs en vacances",
+    "it": "il traffico delle vacanze"
+  },
+  {
+    "de": "sich verteilen",
+    "en": "to spread out, to be distributed",
+    "erk": "Nicht alles kommt an einem Punkt oder Tag zusammen, sondern an mehreren.",
+    "bsp": "Die Reisen verteilen sich in diesem Jahr auf mehrere Tage.",
+    "dates": [
+      "2026-12-21"
+    ],
+    "sq": "shpërndahet",
+    "tr": "dağılmak",
+    "uk": "розподілятися",
+    "ar": "يتوزّع",
+    "fa": "پخش شدن",
+    "es": "repartirse, distribuirse",
+    "fr": "se répartir",
+    "it": "distribuirsi, ripartirsi"
+  },
+  {
+    "de": "einplanen",
+    "en": "to plan in, to allow for",
+    "erk": "Etwas schon vorher in seinen Plan aufnehmen.",
+    "bsp": "Ich plane für die Fahrt zu meinen Eltern eine Stunde mehr ein.",
+    "dates": [
+      "2026-12-21"
+    ],
+    "sq": "e parashikoj në plan",
+    "tr": "planlamak, hesaba katmak",
+    "uk": "закладати в план, передбачати",
+    "ar": "يحسب حسابه مسبقاً",
+    "fa": "در برنامه در نظر گرفتن",
+    "es": "prever, tener en cuenta",
+    "fr": "prévoir",
+    "it": "prevedere, mettere in conto"
+  },
+  {
+    "de": "die Auslastung",
+    "en": "occupancy, how full something is",
+    "erk": "Wie voll ein Zug, Bus oder Flugzeug ist.",
+    "bsp": "In der App sieht man, wie hoch die Auslastung eines Zuges ist.",
+    "dates": [
+      "2026-12-21"
+    ],
+    "sq": "shkalla e mbushjes",
+    "tr": "doluluk oranı",
+    "uk": "завантаженість",
+    "ar": "نسبة الإشغال",
+    "fa": "میزان پر بودن",
+    "es": "la ocupación",
+    "fr": "le taux d'occupation",
+    "it": "il tasso di occupazione"
+  },
+  {
+    "de": "die Randzeit",
+    "en": "off-peak time (early morning or late evening)",
+    "erk": "Eine Uhrzeit am frühen Morgen oder späten Abend, wenn weniger Menschen unterwegs sind.",
+    "bsp": "Wer flexibel ist, fährt lieber zu Randzeiten.",
+    "dates": [
+      "2026-12-21"
+    ],
+    "sq": "orari kur ka pak njerëz",
+    "tr": "yoğun olmayan saat",
+    "uk": "непіковий час",
+    "ar": "وقت خارج الذروة",
+    "fa": "ساعت خلوت",
+    "es": "la hora valle",
+    "fr": "les heures creuses",
+    "it": "la fascia oraria fuori punta"
+  },
+  {
+    "de": "ausweichen (auf)",
+    "en": "to switch to (an alternative), to avoid",
+    "erk": "Etwas anderes wählen, weil das Erste zu voll oder schwierig ist.",
+    "bsp": "Wenn der Zug voll ist, weiche ich auf einen früheren Zug aus.",
+    "dates": [
+      "2026-12-21"
+    ],
+    "sq": "kaloj te një zgjidhje tjetër",
+    "tr": "(başka bir seçeneğe) yönelmek",
+    "uk": "переходити на інший варіант",
+    "ar": "يلجأ إلى بديل",
+    "fa": "سراغ گزینه دیگری رفتن",
+    "es": "recurrir a, optar por",
+    "fr": "se rabattre sur",
+    "it": "ripiegare su"
+  },
+  {
+    "de": "pessimistisch",
+    "en": "pessimistic",
+    "erk": "Man erwartet, dass die Zukunft schlecht wird.",
+    "bsp": "Für das erste Halbjahr 2027 sind die Firmen etwas pessimistischer.",
+    "dates": [
+      "2026-12-19"
+    ],
+    "sq": "pesimist",
+    "tr": "karamsar",
+    "uk": "песимістичний",
+    "ar": "متشائم",
+    "fa": "بدبین",
+    "es": "pesimista",
+    "fr": "pessimiste",
+    "it": "pessimista"
+  },
+  {
+    "de": "der Jahresausgang",
+    "en": "end of the year",
+    "erk": "Die letzten Tage oder Wochen eines Jahres.",
+    "bsp": "Zum Jahresausgang bleibt die Erholung verhalten.",
+    "dates": [
+      "2026-12-19"
+    ],
+    "sq": "fundi i vitit",
+    "tr": "yıl sonu",
+    "uk": "кінець року",
+    "ar": "نهاية العام",
+    "fa": "پایان سال",
+    "es": "el final del año",
+    "fr": "la fin de l'année",
+    "it": "la fine dell'anno"
+  },
+  {
+    "de": "boomen",
+    "en": "to boom",
+    "erk": "Sehr gut laufen und schnell wachsen.",
+    "bsp": "Die Elektroindustrie boomt, die Autoindustrie steckt in der Krise.",
+    "dates": [
+      "2026-12-19"
+    ],
+    "sq": "lulëzon, rritet shpejt",
+    "tr": "hızla büyümek, patlama yaşamak",
+    "uk": "переживати бум",
+    "ar": "يزدهر",
+    "fa": "رونق داشتن",
+    "es": "estar en auge",
+    "fr": "être en plein essor",
+    "it": "essere in forte crescita"
+  },
+  {
+    "de": "der Aufschwung",
+    "en": "upswing, economic recovery",
+    "erk": "Eine Zeit, in der es der Wirtschaft deutlich besser geht.",
+    "bsp": "Ein großer Aufschwung ist noch nicht in Sicht.",
+    "dates": [
+      "2026-12-19"
+    ],
+    "sq": "rritja ekonomike",
+    "tr": "ekonomik canlanma",
+    "uk": "економічне піднесення",
+    "ar": "الانتعاش الاقتصادي",
+    "fa": "رونق اقتصادی",
+    "es": "el repunte, la recuperación",
+    "fr": "la reprise",
+    "it": "la ripresa"
+  },
+  {
+    "de": "abgeben",
+    "en": "to hand in, to drop off",
+    "erk": "Etwas jemandem geben oder an einen Ort bringen, z. B. ein Paket in der Filiale.",
+    "bsp": "Bei Hermes muss man das Paket bis Samstag abgeben.",
+    "dates": [
+      "2026-12-19"
+    ],
+    "sq": "dorëzoj",
+    "tr": "teslim etmek",
+    "uk": "здавати, віддавати",
+    "ar": "يسلّم",
+    "fa": "تحویل دادن",
+    "es": "entregar",
+    "fr": "déposer, remettre",
+    "it": "consegnare"
+  },
+  {
+    "de": "die Zustellung",
+    "en": "delivery",
+    "erk": "Wenn der Bote ein Paket oder einen Brief nach Hause bringt.",
+    "bsp": "Man kann mit einer Zustellung bis Heiligabend rechnen.",
+    "dates": [
+      "2026-12-19"
+    ],
+    "sq": "dorëzimi i postës",
+    "tr": "teslimat",
+    "uk": "доставка",
+    "ar": "التوصيل",
+    "fa": "تحویل مرسوله",
+    "es": "la entrega",
+    "fr": "la livraison",
+    "it": "la consegna"
+  },
+  {
+    "de": "die Aushilfskraft",
+    "en": "temporary worker",
+    "erk": "Eine Person, die nur für kurze Zeit mitarbeitet, z. B. wenn besonders viel zu tun ist.",
+    "bsp": "DHL setzt mehr als 10.000 Aushilfskräfte ein.",
+    "dates": [
+      "2026-12-19"
+    ],
+    "sq": "punëtori i përkohshëm",
+    "tr": "geçici işçi",
+    "uk": "тимчасовий працівник",
+    "ar": "عامل مؤقت",
+    "fa": "نیروی کار موقت",
+    "es": "el trabajador temporal",
+    "fr": "le renfort temporaire, l'intérimaire",
+    "it": "il lavoratore temporaneo"
+  },
+  {
+    "de": "ablaufen",
+    "en": "to expire, to run out (a deadline)",
+    "erk": "Eine Frist ist zu Ende, danach ist es zu spät.",
+    "bsp": "Für die meisten Länder in Europa sind die Fristen schon abgelaufen.",
+    "dates": [
+      "2026-12-19"
+    ],
+    "sq": "skadon",
+    "tr": "(süre) dolmak",
+    "uk": "спливати (про термін)",
+    "ar": "ينتهي (الموعد)",
+    "fa": "تمام شدن (مهلت)",
+    "es": "vencer, expirar",
+    "fr": "expirer",
+    "it": "scadere"
+  },
+  {
+    "de": "sich qualifizieren",
+    "en": "to qualify",
+    "erk": "Durch gute Leistungen das Recht bekommen, bei einem Turnier mitzuspielen.",
+    "bsp": "Neun Deutsche haben sich für die WM qualifiziert.",
+    "dates": [
+      "2026-12-19"
+    ],
+    "sq": "kualifikohem",
+    "tr": "katılma hakkı kazanmak",
+    "uk": "кваліфікуватися",
+    "ar": "يتأهّل",
+    "fa": "واجد شرایط شدن، صعود کردن",
+    "es": "clasificarse",
+    "fr": "se qualifier",
+    "it": "qualificarsi"
+  },
+  {
+    "de": "knapp",
+    "en": "narrowly, by a small margin",
+    "erk": "Mit sehr kleinem Unterschied.",
+    "bsp": "Max Hopp gewann sein erstes Spiel knapp mit 3:2.",
+    "dates": [
+      "2026-12-19"
+    ],
+    "sq": "me pak diferencë",
+    "tr": "kıl payı",
+    "uk": "з невеликою перевагою",
+    "ar": "بفارق ضئيل",
+    "fa": "با اختلاف کم",
+    "es": "por la mínima, por poco",
+    "fr": "de justesse",
+    "it": "di misura"
+  },
+  {
+    "de": "ausscheiden",
+    "en": "to be eliminated, to drop out",
+    "erk": "In einem Turnier verlieren und danach nicht mehr mitspielen dürfen.",
+    "bsp": "Einer der beiden Deutschen scheidet heute aus.",
+    "dates": [
+      "2026-12-19"
+    ],
+    "sq": "eliminohem",
+    "tr": "elenmek",
+    "uk": "вибувати",
+    "ar": "يُقصى من المنافسة",
+    "fa": "حذف شدن",
+    "es": "quedar eliminado",
+    "fr": "être éliminé",
+    "it": "essere eliminato"
+  },
+  {
+    "de": "der Minijob",
+    "en": "mini-job (small job with limited pay)",
+    "erk": "Eine kleine Arbeit mit wenig Lohn – ab 2027 bis 633 Euro im Monat.",
+    "bsp": "Wer einen Minijob hat, darf ab Januar 633 Euro im Monat verdienen.",
+    "dates": [
+      "2026-12-20"
+    ],
+    "sq": "punë e vogël me pagë të kufizuar (Minijob)",
+    "tr": "mini iş (düşük ücretli küçük iş)",
+    "uk": "мініджоб (підробіток з обмеженим заробітком)",
+    "ar": "وظيفة صغيرة محدودة الأجر",
+    "fa": "مینی‌جاب (کار کوچک با درآمد محدود)",
+    "es": "el minijob (empleo pequeño de bajo salario)",
+    "fr": "le mini-job (petit emploi à salaire limité)",
+    "it": "il minijob (lavoretto a reddito limitato)"
+  },
+  {
+    "de": "die Mindestvergütung",
+    "en": "minimum pay (for trainees)",
+    "erk": "Das Geld, das ein Azubi mindestens bekommen muss.",
+    "bsp": "Die Mindestvergütung im ersten Ausbildungsjahr liegt 2027 bei 764 Euro.",
+    "dates": [
+      "2026-12-20"
+    ],
+    "sq": "paga minimale për nxënësit në formim",
+    "tr": "asgari çıraklık ücreti",
+    "uk": "мінімальна винагорода (для учнів)",
+    "ar": "الحد الأدنى لأجر المتدرّب",
+    "fa": "حداقل حقوق کارآموز",
+    "es": "la remuneración mínima (de aprendices)",
+    "fr": "la rémunération minimale (des apprentis)",
+    "it": "la retribuzione minima (degli apprendisti)"
+  },
+  {
+    "de": "zuzahlen",
+    "en": "to co-pay, to pay part yourself",
+    "erk": "Einen Teil selbst bezahlen, den Rest zahlt zum Beispiel die Krankenkasse.",
+    "bsp": "Für Medikamente muss man ab Januar mehr zuzahlen.",
+    "dates": [
+      "2026-12-20"
+    ],
+    "sq": "paguaj një pjesë vetë",
+    "tr": "katkı payı ödemek",
+    "uk": "доплачувати",
+    "ar": "يدفع جزءاً من التكلفة",
+    "fa": "سهم خود را پرداختن",
+    "es": "pagar un copago",
+    "fr": "payer une participation",
+    "it": "pagare una quota, il ticket"
+  },
+  {
+    "de": "übrig bleiben",
+    "en": "to be left over",
+    "erk": "Etwas ist am Ende noch da, man hat es nicht verbraucht.",
+    "bsp": "Am Monatsende bleibt vielleicht etwas mehr Geld übrig.",
+    "dates": [
+      "2026-12-20"
+    ],
+    "sq": "mbetet",
+    "tr": "artmak, geriye kalmak",
+    "uk": "залишатися",
+    "ar": "يتبقّى",
+    "fa": "باقی ماندن",
+    "es": "sobrar, quedar",
+    "fr": "rester",
+    "it": "avanzare, rimanere"
+  },
+  {
+    "de": "der Klassiker",
+    "en": "classic",
+    "erk": "Etwas, das es schon lange gibt und das immer noch sehr beliebt ist.",
+    "bsp": "Kartoffelsalat mit Würstchen ist der Klassiker an Heiligabend.",
+    "dates": [
+      "2026-12-20"
+    ],
+    "sq": "klasiku",
+    "tr": "klasik",
+    "uk": "класика",
+    "ar": "الكلاسيكي، الشيء التقليدي المحبوب",
+    "fa": "کلاسیک، چیز همیشگی",
+    "es": "el clásico",
+    "fr": "le classique",
+    "it": "il classico"
+  },
+  {
+    "de": "hartnäckig",
+    "en": "persistent, stubborn",
+    "erk": "Etwas bleibt sehr lange und geht nicht leicht weg.",
+    "bsp": "Die Tradition hält sich hartnäckig.",
+    "dates": [
+      "2026-12-20"
+    ],
+    "sq": "këmbëngulës, i qëndrueshëm",
+    "tr": "inatçı, kalıcı",
+    "uk": "стійкий, наполегливий",
+    "ar": "عنيد، راسخ",
+    "fa": "سرسخت، ماندگار",
+    "es": "tenaz, persistente",
+    "fr": "tenace",
+    "it": "tenace, ostinato"
+  },
+  {
+    "de": "die Glaubensfrage",
+    "en": "matter of conviction (something people argue about)",
+    "erk": "Eine Frage, bei der jeder fest an seine eigene Meinung glaubt.",
+    "bsp": "Mayonnaise oder Essig und Öl – das ist in vielen Familien eine Glaubensfrage.",
+    "dates": [
+      "2026-12-20"
+    ],
+    "sq": "çështje bindjeje",
+    "tr": "inanç meselesi",
+    "uk": "питання переконань",
+    "ar": "مسألة قناعة شخصية",
+    "fa": "مسئله اعتقادی و سلیقه‌ای",
+    "es": "una cuestión de fe",
+    "fr": "une question de principe",
+    "it": "una questione di fede"
+  },
+  {
+    "de": "vorbeiziehen (an)",
+    "en": "to overtake, to move past",
+    "erk": "Jemanden überholen und danach vor ihm sein.",
+    "bsp": "Leverkusen zog in der Tabelle an Dortmund vorbei.",
+    "dates": [
+      "2026-12-20"
+    ],
+    "sq": "kaloj përpara",
+    "tr": "geçmek, öne geçmek",
+    "uk": "обходити, випереджати",
+    "ar": "يتجاوز",
+    "fa": "سبقت گرفتن، جلو زدن",
+    "es": "adelantar, superar",
+    "fr": "dépasser",
+    "it": "superare, sorpassare"
+  },
+  {
+    "de": "gleichziehen (mit)",
+    "en": "to draw level (with)",
+    "erk": "Genauso viele Punkte haben wie ein anderer.",
+    "bsp": "Mit einem Sieg würde Freiburg mit Dortmund gleichziehen.",
+    "dates": [
+      "2026-12-20"
+    ],
+    "sq": "barazohem me",
+    "tr": "(biriyle) eşitlenmek",
+    "uk": "зрівнятися з",
+    "ar": "يتساوى مع (في النقاط)",
+    "fa": "هم‌امتیاز شدن با",
+    "es": "igualar a",
+    "fr": "égaler, rejoindre",
+    "it": "raggiungere, pareggiare con"
+  },
+  {
+    "de": "der Herbstmeister",
+    "en": "half-season champion",
+    "erk": "Die Mannschaft, die nach der Hinrunde auf Platz eins steht.",
+    "bsp": "Wer Herbstmeister wird, entscheidet sich erst Mitte Januar.",
+    "dates": [
+      "2026-12-20"
+    ],
+    "sq": "kampioni i gjysmës së parë të sezonit",
+    "tr": "ilk yarı şampiyonu",
+    "uk": "переможець першого кола",
+    "ar": "بطل الدور الأول",
+    "fa": "قهرمان نیم‌فصل",
+    "es": "el campeón de invierno",
+    "fr": "le champion d'automne",
+    "it": "il campione d'inverno"
   }
 ]

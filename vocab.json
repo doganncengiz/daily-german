@@ -109,13 +109,17 @@
     "erk": "Was man vorher gemeinsam vereinbart hat.",
     "bsp": "Wir brauchen klare Absprachen, wer wann im Büro ist.",
     "dates": [
-      "2026-09-06"
+      "2026-09-06",
+      "2026-12-22"
     ],
     "sq": "marrëveshja, mirëkuptimi",
     "tr": "mutabakat, anlaşma",
     "uk": "домовленість",
     "ar": "اتفاق، تفاهم",
-    "fa": "توافق، هماهنگی"
+    "fa": "توافق، هماهنگی",
+    "es": "el acuerdo, lo acordado",
+    "fr": "l'accord, l'arrangement",
+    "it": "l'accordo, l'intesa"
   },
   {
     "de": "absteigen (ist abgestiegen)",
@@ -3237,7 +3241,8 @@
     "dates": [
       "2026-08-05",
       "2026-08-06",
-      "2026-10-08"
+      "2026-10-08",
+      "2026-12-22"
     ],
     "sq": "parashikimi",
     "tr": "tahmin, öngörü",
@@ -18227,5 +18232,209 @@
     "es": "el campeón de invierno",
     "fr": "le champion d'automne",
     "it": "il campione d'inverno"
+  },
+  {
+    "de": "erreichbar",
+    "en": "reachable, available",
+    "erk": "So, dass man jemanden anrufen oder ihm schreiben kann und eine Antwort bekommt.",
+    "bsp": "Im Urlaub bin ich für die Firma nicht erreichbar.",
+    "dates": [
+      "2026-12-22"
+    ],
+    "sq": "i arritshëm",
+    "tr": "ulaşılabilir",
+    "uk": "доступний для зв’язку",
+    "ar": "يمكن الوصول إليه، متاح",
+    "fa": "در دسترس",
+    "es": "localizable, disponible",
+    "fr": "joignable",
+    "it": "raggiungibile, reperibile"
+  },
+  {
+    "de": "abschalten",
+    "en": "to switch off, to unwind",
+    "erk": "Nicht mehr an die Arbeit oder an Probleme denken und sich entspannen.",
+    "bsp": "Beim Kochen kann ich am besten abschalten.",
+    "dates": [
+      "2026-12-22"
+    ],
+    "sq": "shkëputem, çlodhem mendërisht",
+    "tr": "kafasını dinlemek, rahatlamak",
+    "uk": "відключитися, розслабитися",
+    "ar": "ينفصل ذهنيًا، يسترخي",
+    "fa": "ذهن خود را آزاد کردن",
+    "es": "desconectar",
+    "fr": "déconnecter, décrocher",
+    "it": "staccare (la spina)"
+  },
+  {
+    "de": "zwischen den Jahren",
+    "en": "between Christmas and New Year",
+    "erk": "Die Tage nach Weihnachten bis Neujahr.",
+    "bsp": "Zwischen den Jahren ist es im Büro sehr ruhig.",
+    "dates": [
+      "2026-12-22"
+    ],
+    "sq": "midis Krishtlindjeve dhe Vitit të Ri",
+    "tr": "Noel ile yılbaşı arasında",
+    "uk": "між Різдвом і Новим роком",
+    "ar": "بين عيد الميلاد ورأس السنة",
+    "fa": "بین کریسمس و سال نو",
+    "es": "entre Navidad y Año Nuevo",
+    "fr": "entre Noël et le Nouvel An",
+    "it": "tra Natale e Capodanno"
+  },
+  {
+    "de": "berufstätig",
+    "en": "working, employed",
+    "erk": "Wer einen Beruf hat und arbeitet, ist berufstätig.",
+    "bsp": "Meine Eltern sind beide noch berufstätig.",
+    "dates": [
+      "2026-12-22"
+    ],
+    "sq": "i punësuar",
+    "tr": "çalışan",
+    "uk": "працюючий",
+    "ar": "عامل، موظف",
+    "fa": "شاغل",
+    "es": "que trabaja, en activo",
+    "fr": "qui travaille, en activité",
+    "it": "che lavora, occupato"
+  },
+  {
+    "de": "der Notfall",
+    "en": "emergency",
+    "erk": "Eine gefährliche oder sehr dringende Situation, in der man sofort etwas tun muss.",
+    "bsp": "Rufen Sie mich im Urlaub bitte nur im Notfall an.",
+    "dates": [
+      "2026-12-22"
+    ],
+    "sq": "rasti urgjent",
+    "tr": "acil durum",
+    "uk": "екстрений випадок",
+    "ar": "حالة طارئة",
+    "fa": "وضعیت اضطراری",
+    "es": "la emergencia",
+    "fr": "l'urgence",
+    "it": "l'emergenza"
+  },
+  {
+    "de": "grundsätzlich",
+    "en": "in principle, generally",
+    "erk": "Als allgemeine Regel – aber Ausnahmen sind möglich.",
+    "bsp": "Grundsätzlich muss man im Urlaub nicht ans Telefon gehen.",
+    "dates": [
+      "2026-12-22"
+    ],
+    "sq": "në parim",
+    "tr": "prensip olarak, genel olarak",
+    "uk": "у принципі, загалом",
+    "ar": "من حيث المبدأ",
+    "fa": "اصولاً، به‌طور کلی",
+    "es": "en principio, por regla general",
+    "fr": "en principe",
+    "it": "in linea di principio"
+  },
+  {
+    "de": "die Schneedecke",
+    "en": "snow cover",
+    "erk": "Eine Schicht Schnee, die auf dem Boden liegt.",
+    "bsp": "Für weiße Weihnachten muss an allen drei Tagen eine Schneedecke liegen.",
+    "dates": [
+      "2026-12-22"
+    ],
+    "sq": "shtresa e borës",
+    "tr": "kar örtüsü",
+    "uk": "сніговий покрив",
+    "ar": "الغطاء الثلجي",
+    "fa": "پوشش برف",
+    "es": "la capa de nieve",
+    "fr": "la couche de neige",
+    "it": "il manto nevoso"
+  },
+  {
+    "de": "das Flachland",
+    "en": "lowlands, flat country",
+    "erk": "Ein Gebiet ohne Berge, mit wenig Höhe.",
+    "bsp": "Im Flachland gibt es an Weihnachten nur selten Schnee.",
+    "dates": [
+      "2026-12-22"
+    ],
+    "sq": "ultësira, fusha",
+    "tr": "ova, düzlük",
+    "uk": "рівнина",
+    "ar": "الأراضي المنخفضة",
+    "fa": "دشت، زمین هموار",
+    "es": "la llanura, las tierras bajas",
+    "fr": "la plaine",
+    "it": "la pianura"
+  },
+  {
+    "de": "die Wahrscheinlichkeit",
+    "en": "probability, likelihood",
+    "erk": "Wie groß die Chance ist, dass etwas passiert.",
+    "bsp": "Die Wahrscheinlichkeit für weiße Weihnachten liegt bei etwa 15 Prozent.",
+    "dates": [
+      "2026-12-22"
+    ],
+    "sq": "probabiliteti",
+    "tr": "olasılık",
+    "uk": "імовірність",
+    "ar": "الاحتمال",
+    "fa": "احتمال",
+    "es": "la probabilidad",
+    "fr": "la probabilité",
+    "it": "la probabilità"
+  },
+  {
+    "de": "der Niederschlag",
+    "en": "precipitation (rain, snow)",
+    "erk": "Wasser, das vom Himmel fällt: Regen, Schnee oder Hagel.",
+    "bsp": "In Berlin rechnet man mit gelegentlichem Niederschlag.",
+    "dates": [
+      "2026-12-22"
+    ],
+    "sq": "reshjet",
+    "tr": "yağış",
+    "uk": "опади",
+    "ar": "الهطول (المطر أو الثلج)",
+    "fa": "بارش",
+    "es": "la precipitación",
+    "fr": "les précipitations",
+    "it": "le precipitazioni"
+  },
+  {
+    "de": "die Glätte",
+    "en": "slippery roads, ice",
+    "erk": "Die Straße oder der Weg ist rutschig, zum Beispiel durch Eis.",
+    "bsp": "Im Südosten warnte der Wetterdienst vor Nebel und Glätte.",
+    "dates": [
+      "2026-12-22"
+    ],
+    "sq": "rrëshqitja në rrugë (nga akulli)",
+    "tr": "yolda kayganlık, buzlanma",
+    "uk": "ожеледиця",
+    "ar": "الانزلاق على الطرق (الجليد)",
+    "fa": "لغزندگی جاده (یخ‌زدگی)",
+    "es": "el hielo en la calzada",
+    "fr": "le verglas",
+    "it": "il ghiaccio sulle strade"
+  },
+  {
+    "de": "das Tauwetter",
+    "en": "thaw, mild weather that melts snow",
+    "erk": "Es wird wärmer, und Schnee und Eis schmelzen.",
+    "bsp": "Rund um Weihnachten kommt oft Tauwetter, und der Schnee ist wieder weg.",
+    "dates": [
+      "2026-12-22"
+    ],
+    "sq": "shkrirja e borës (mot i butë)",
+    "tr": "karların eridiği ılık hava",
+    "uk": "відлига",
+    "ar": "طقس دافئ يذيب الثلج",
+    "fa": "هوای ملایم و ذوب برف",
+    "es": "el deshielo",
+    "fr": "le redoux, le dégel",
+    "it": "il disgelo"
   }
 ]

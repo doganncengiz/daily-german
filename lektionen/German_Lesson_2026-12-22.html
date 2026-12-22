@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 22. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:22px;
+  }
+  .badge{
+    display:inline-block;
+    padding:8px 16px;
+    border-radius:999px;
+    font-size:0.85rem;
+    font-weight:600;
+  }
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-bottom:28px;
+  }
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{
+    font-size:1.5rem;
+    font-weight:700;
+    color:var(--heading);
+    margin:0 0 20px 0;
+  }
+
+  .card{
+    position:relative;
+    background:var(--card-bg);
+    border-radius:20px;
+    padding:32px 34px;
+  }
+  .card p{
+    font-size:1.02rem;
+    line-height:1.75;
+    margin:0 0 20px 0;
+  }
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;
+    right:24px;
+    bottom:-20px;
+    width:44px;
+    height:44px;
+    border-radius:50%;
+    background:#ffffff;
+    border:1px solid var(--border-soft);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    color:#8c8778;
+    font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{
+    color:var(--label-grey);
+    font-size:0.72rem;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    font-weight:700;
+  }
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{
+    padding:14px 0;
+    border-bottom:1px solid #e9e3d2;
+  }
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    color:var(--label-grey);
+    font-weight:700;
+    margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{
+    margin-top:34px;
+    font-size:0.8rem;
+    color:#a39d8c;
+    font-style:italic;
+  }
+
+  .art-kicker{
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    font-size:0.72rem;
+    color:var(--label-grey);
+    font-weight:700;
+    margin:0 0 6px 0;
+  }
+  .art-title{
+    font-size:1.12rem;
+    font-weight:700;
+    color:var(--heading);
+    margin:0 0 14px 0;
+    line-height:1.4;
+  }
+  .card + .card{margin-top:30px;}
+  th.group{padding-top:20px;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Dienstag, 22. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+<section id="lese" class="panel active"><div class="label">Doppelausgabe · Vorbereitet am 22. Dezember</div><h2 class="heading">Im Urlaub erreichbar? 42 Prozent sagen ja – und an Weihnachten gibt es Regen statt Schnee</h2>
+<div class="card"><h3 class="art-kicker">Arbeit</h3><h4 class="art-title">Urlaub mit Diensthandy: 42 Prozent bleiben für den Job erreichbar</h4><p>Zwei Drittel der <b>Berufstätigen</b> in Deutschland haben an Weihnachten, <b>zwischen den Jahren</b> oder an Neujahr frei. Doch nicht alle lassen die Arbeit wirklich hinter sich. Laut einer Umfrage des Digitalverbands Bitkom bleiben 42 Prozent von ihnen auch im Urlaub für den Job <b>erreichbar</b>. Eine knappe Mehrheit von 53 Prozent ist in dieser Zeit beruflich gar nicht ansprechbar.</p><p>Und wie läuft der Kontakt? Am häufigsten über Kurznachrichten, etwa per WhatsApp oder Signal (41 Prozent). Danach folgen das Telefon (36 Prozent), E-Mails (rund ein Drittel) und Videoanrufe (24 Prozent). Ältere bleiben häufiger in Kontakt als Jüngere: Bei den über 30-Jährigen sind es 45 Prozent, bei den 16- bis 29-Jährigen nur 30 Prozent.</p><p>Langfristig ist die Zahl deutlich gesunken. 2019 waren noch 71 Prozent im Weihnachtsurlaub erreichbar, 2023 waren es 49 Prozent. Im letzten Jahr lag der Wert bei 43 Prozent – er hat sich also kaum verändert. Im Sommer ist es übrigens ganz anders: Im Juli 2026 blieben zwei Drittel im Sommerurlaub für die Arbeit erreichbar.</p><p>Bitkom-Chef Bernhard Rohleder empfiehlt klare <b>Absprachen</b> und feste Vertretungsregeln, damit man sich wirklich erholen kann. Arbeitsrechtler erinnern außerdem daran, dass der Urlaub zur Erholung da ist. <b>Grundsätzlich</b> muss man im Urlaub also nicht ans Telefon gehen – nur in einem echten <b>Notfall</b> kann etwas anderes gelten. Wer vorher alles mit den Kolleginnen und Kollegen klärt, kann über die Feiertage leichter <b>abschalten</b>.</p></div>
+<div class="card"><h3 class="art-kicker">Wetter</h3><h4 class="art-title">Regen statt Schnee: Warum weiße Weihnachten so selten geworden sind</h4><p>Viele wünschen sich zum Fest Schnee vor der Haustür. Doch daraus wird wohl auch in diesem Jahr nichts. Laut <b>Prognose</b> des Deutschen Wetterdienstes (DWD) ist das Wetter an den Feiertagen „alles andere als winterlich“. Milde Luft kommt aus dem Südwesten. Kalte Luft aus dem Osten, die Schnee bis ins <b>Flachland</b> bringen könnte, ist nicht in Sicht.</p><p>An Heiligabend liegen die Höchstwerte zwischen 7 und 12 Grad. Der Himmel ist meist bedeckt, an der Nordsee und in den Bergen kann es stürmisch werden. Schnee fällt nur in den höchsten Lagen, etwa in den Alpen und im Erzgebirge ab 800 bis 1000 Metern. In Berlin rechnet der DWD mit sieben bis neun Grad und gelegentlichem <b>Niederschlag</b>. Im Südosten warnte er schon zu Wochenbeginn vor Nebel und <b>Glätte</b>.</p><p>Für weiße Weihnachten gilt beim DWD eine strenge Regel: Vom 24. bis zum 26. Dezember muss jeden Morgen um 7 Uhr eine geschlossene <b>Schneedecke</b> von mindestens einem Zentimeter liegen. Von 1991 bis 2020 lag die <b>Wahrscheinlichkeit</b> dafür deutschlandweit bei etwa 15 Prozent, von 1961 bis 1990 noch bei 29 Prozent. In Köln waren es nur 3,3 Prozent, in Berlin und Hamburg 6,7 Prozent.</p><p>Dazu kommt das sogenannte <b>Weihnachtstauwetter</b>: In vielen Jahren wird es rund um die Feiertage milder, und frischer Schnee schmilzt schnell wieder. Fast überall in Deutschland lag an Weihnachten zuletzt im Jahr 2010 Schnee. Wer Schnee sehen will, muss also in die Berge fahren.</p><div class="next-btn" onclick="goNext()">↓</div></div>
+</section>
+<section id="vokabular" class="panel"><div class="label">Vokabular</div><h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card"><table><tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+<tr><th class="group" colspan="4">Arbeit</th></tr>
+<tr><td>die Absprache <span class="rep">(Wiederholung)</span></td><td>agreement, arrangement</td><td>Was man vorher gemeinsam vereinbart hat.</td><td>Wir brauchen klare Absprachen, wer wann im Büro ist.</td></tr>
+<tr><td>erreichbar</td><td>reachable, available</td><td>So, dass man jemanden anrufen oder ihm schreiben kann und eine Antwort bekommt.</td><td>Im Urlaub bin ich für die Firma nicht erreichbar.</td></tr>
+<tr><td>berufstätig</td><td>working, employed</td><td>Wer einen Beruf hat und arbeitet, ist berufstätig.</td><td>Meine Eltern sind beide noch berufstätig.</td></tr>
+<tr><td>zwischen den Jahren</td><td>between Christmas and New Year</td><td>Die Tage nach Weihnachten bis Neujahr.</td><td>Zwischen den Jahren ist es im Büro sehr ruhig.</td></tr>
+<tr><td>grundsätzlich</td><td>in principle, generally</td><td>Als allgemeine Regel – aber Ausnahmen sind möglich.</td><td>Grundsätzlich muss man im Urlaub nicht ans Telefon gehen.</td></tr>
+<tr><td>der Notfall</td><td>emergency</td><td>Eine gefährliche oder sehr dringende Situation, in der man sofort etwas tun muss.</td><td>Rufen Sie mich im Urlaub bitte nur im Notfall an.</td></tr>
+<tr><td>abschalten</td><td>to switch off, to unwind</td><td>Nicht mehr an die Arbeit oder an Probleme denken und sich entspannen.</td><td>Beim Kochen kann ich am besten abschalten.</td></tr>
+<tr><th class="group" colspan="4">Wetter</th></tr>
+<tr><td>die Prognose <span class="rep">(Wiederholung)</span></td><td>forecast, projection</td><td>Eine Einschätzung darüber, wie sich etwas in der Zukunft entwickeln wird.</td><td>Biontech hat seine Prognose nach unten korrigiert.</td></tr>
+<tr><td>das Flachland</td><td>lowlands, flat country</td><td>Ein Gebiet ohne Berge, mit wenig Höhe.</td><td>Im Flachland gibt es an Weihnachten nur selten Schnee.</td></tr>
+<tr><td>der Niederschlag</td><td>precipitation (rain, snow)</td><td>Wasser, das vom Himmel fällt: Regen, Schnee oder Hagel.</td><td>In Berlin rechnet man mit gelegentlichem Niederschlag.</td></tr>
+<tr><td>die Glätte</td><td>slippery roads, ice</td><td>Die Straße oder der Weg ist rutschig, zum Beispiel durch Eis.</td><td>Im Südosten warnte der Wetterdienst vor Nebel und Glätte.</td></tr>
+<tr><td>die Schneedecke</td><td>snow cover</td><td>Eine Schicht Schnee, die auf dem Boden liegt.</td><td>Für weiße Weihnachten muss an allen drei Tagen eine Schneedecke liegen.</td></tr>
+<tr><td>die Wahrscheinlichkeit</td><td>probability, likelihood</td><td>Wie groß die Chance ist, dass etwas passiert.</td><td>Die Wahrscheinlichkeit für weiße Weihnachten liegt bei etwa 15 Prozent.</td></tr>
+<tr><td>das Tauwetter</td><td>thaw, mild weather that melts snow</td><td>Es wird wärmer, und Schnee und Eis schmelzen.</td><td>Rund um Weihnachten kommt oft Tauwetter, und der Schnee ist wieder weg.</td></tr>
+</table><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="ausdruecke" class="panel"><div class="label">Ausdrücke</div><h2 class="heading">Nützliche Ausdrücke</h2><div class="card"><ul class="expr"><li><b>„die Arbeit hinter sich lassen“</b> — Nicht mehr an die Arbeit denken und sich um andere Dinge kümmern.<br><i>Im Urlaub möchte ich die Arbeit ganz hinter mir lassen.</i></li><li><b>„in Kontakt bleiben (mit)“</b> — Weiter miteinander sprechen oder schreiben.<br><i>Viele bleiben auch im Urlaub mit der Firma in Kontakt.</i></li><li><b>„Daraus wird nichts.“</b> — Ein Wunsch oder Plan klappt nicht.<br><i>Wir wollten Schlitten fahren, aber daraus wird wohl nichts.</i></li><li><b>„nicht in Sicht sein“</b> — Etwas kommt in nächster Zeit nicht.<br><i>Kalte Luft aus dem Osten ist nicht in Sicht.</i></li><li><b>„alles andere als …“</b> — Überhaupt nicht …; das Gegenteil von …<br><i>Das Wetter ist alles andere als winterlich.</i></li><li><b>„mit etwas rechnen“</b> — Etwas erwarten, weil es wahrscheinlich ist.<br><i>In Berlin rechnet der DWD mit sieben bis neun Grad.</i></li></ul><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="grammatik" class="panel"><div class="label">Grammatik</div><h2 class="heading">Grammatikbewusstsein</h2><div class="card"><div class="grammar-block"><p><b>„Man muss nicht“ oder „man darf nicht“?</b> Die beiden Sätze sehen ähnlich aus, bedeuten aber etwas ganz anderes. <i>nicht müssen</i> heißt: Es ist nicht nötig, aber man kann es tun. „Im Urlaub <i>muss</i> man <i>nicht</i> ans Telefon gehen.“ – Wer möchte, darf trotzdem. <i>nicht dürfen</i> heißt: Es ist verboten. „Während der Fahrt <i>darf</i> man <i>nicht</i> telefonieren.“ Typischer Fehler: „Ich muss nicht rauchen“, wenn man sagen will, dass Rauchen verboten ist. Richtig: „Hier <i>darf</i> man <i>nicht</i> rauchen.“ Merke: nicht müssen = nicht nötig; nicht dürfen = verboten.</p></div><div class="grammar-block"><p><b>„Es regnet.“ – Das Wetter-„es“</b> Bei Wetterverben gibt es keine Person, die etwas tut. Deshalb steht <i>es</i> als Subjekt: <i>es regnet, es schneit, es friert, es wird stürmisch, es bleibt mild</i>. Dieses <i>es</i> darf nicht fehlen, auch wenn ein anderes Satzglied vorne steht: „In den Bergen <i>kann es</i> stürmisch werden.“ – „Rund um die Feiertage <i>wird es</i> milder.“ Typischer Fehler: „Heute regnet.“ oder „In den Bergen wird stürmisch.“ Richtig: „Heute regnet <i>es</i>.“</p></div><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="uebung" class="panel"><div class="label">Übung</div><h2 class="heading">Mini-Übung</h2><div class="card"><div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Wie viele Berufstätige mit Urlaub bleiben laut Bitkom über die Feiertage für den Job erreichbar?</li><li>Wie halten die meisten Erreichbaren Kontakt mit der Arbeit?</li><li>Was empfiehlt Bitkom-Chef Bernhard Rohleder?</li><li>Welches Wetter erwartet der DWD an Heiligabend?</li><li>Wann spricht der DWD von „weißen Weihnachten“?</li><li>Wie hat sich die Chance auf weiße Weihnachten verändert?</li></ol></div><div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Schreibe zwei Sätze über Regeln im Urlaub oder bei der Arbeit: einen mit „muss nicht“ und einen mit „darf nicht“.</li><li>Schreibe drei Sätze über das Wetter an verschiedenen Orten. Benutze das Wetter-„es“ (es regnet, es schneit, es wird …).</li><li>Bist du zwischen den Jahren für deine Arbeit erreichbar? Schreibe zwei Sätze mit „erreichbar“ und „im Notfall“.</li><li>Wie ist der Winter in deinem Heimatland? Schreibe zwei Sätze mit „alles andere als“ und „nicht in Sicht sein“.</li></ol></div><div class="uebung-block"><h3>Sprechanlass</h3><p>Erzähle in fünf Sätzen: Was machst du zwischen den Jahren? Bist du für deine Arbeit erreichbar, und wie kannst du am besten abschalten? Wie ist das Wetter im Dezember in deinem Heimatland? Benutze „die Absprache“, „erreichbar“ und das Wetter-„es“.</p></div><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<p class="source">Quellen (Stand: 22. Dezember 2026): <a href="https://www.teltarif.de/weihnachten-urlaub-erreichbarkeit-smartphone-bitkom/news/108751.html">teltarif.de: Weihnachtsurlaub – Vier von zehn Berufstätigen bleiben erreichbar, 21.12.2026</a>; <a href="https://www.etailment.de/magazin/2026-12-21-weihnachten-mit-diensthandy-42-prozent-bleiben-erreichbar">etailment: Weihnachten mit Diensthandy – 42 Prozent bleiben erreichbar, 21.12.2026</a>; <a href="https://www.berliner-zeitung.de/article/neue-dwd-prognose-dauerregen-und-zwoelf-grad-an-heiligabend-die-weisse-weihnacht-faellt-aus-10721885">Berliner Zeitung/dpa: Neue DWD-Prognose – Dauerregen und zwölf Grad an Heiligabend, 20.12.2026</a>; <a href="https://www.volksstimme.de/panorama/das-wetter-zum-fest-wolken-und-regen-statt-weisser-weihnacht-4378165">Volksstimme/dpa: Wolken und Regen statt weißer Weihnacht, 22.12.2026</a>; <a href="https://www.heidelberg24.de/wetter/weisse-weihnachten-2026-chancen-laut-daten-dwd-deutschland-94640279.html">Heidelberg24: Weiße Weihnachten 2026 – Chancen laut DWD-Daten, 15.12.2026</a>. Für B1/B2 vereinfacht. Die Bitkom-Umfrage ist repräsentativ (1.004 Befragte, davon 554 Berufstätige). Die Temperaturen sind eine Vorhersage; die Prozentzahlen zum Schnee sind DWD-Werte für 1961–1990 und 1991–2020. Der Satz zum Urlaubsrecht ist eine allgemeine Information, keine Rechtsberatung.</p></div>
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

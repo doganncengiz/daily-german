@@ -1,0 +1,80 @@
+{
+  "mc": [
+    {
+      "q": "Wie viele Berufstätige mit Urlaub bleiben laut Bitkom über die Feiertage für den Job erreichbar?",
+      "o": [
+        "71 Prozent",
+        "42 Prozent",
+        "53 Prozent"
+      ],
+      "c": 1,
+      "why": "Es sind <b>42 Prozent</b>. 71 Prozent war der Wert von 2019, und 53 Prozent sind die Berufstätigen, die im Urlaub gar nicht erreichbar sind."
+    },
+    {
+      "q": "Wie halten die meisten Erreichbaren Kontakt mit der Arbeit?",
+      "o": [
+        "Per E-Mail.",
+        "Per Videoanruf.",
+        "Per Kurznachricht, zum Beispiel über WhatsApp oder Signal."
+      ],
+      "c": 2,
+      "why": "<b>Kurznachrichten</b> liegen mit 41 Prozent vorn. E-Mails nutzt rund ein Drittel, Videoanrufe 24 Prozent."
+    },
+    {
+      "q": "Was empfiehlt Bitkom-Chef Bernhard Rohleder?",
+      "o": [
+        "Klare Absprachen und feste Vertretungsregeln.",
+        "Das Diensthandy immer mit in den Urlaub zu nehmen.",
+        "Im Urlaub nur noch E-Mails zu lesen."
+      ],
+      "c": 0,
+      "why": "Rohleder empfiehlt <b>klare Absprachen und Vertretungsregeln</b>, damit man sich wirklich erholen kann. Von Diensthandy oder E-Mails im Urlaub rät er nicht zu."
+    },
+    {
+      "q": "Welches Wetter erwartet der DWD an Heiligabend?",
+      "o": [
+        "Schnee im ganzen Land bei minus 5 Grad.",
+        "Meist bedeckten Himmel und 7 bis 12 Grad.",
+        "Viel Sonne und Frühlingstemperaturen über 15 Grad."
+      ],
+      "c": 1,
+      "why": "Die Höchstwerte liegen <b>zwischen 7 und 12 Grad</b>, der Himmel ist <b>meist bedeckt</b>. Schnee gibt es nur in den höchsten Lagen, und von über 15 Grad steht nichts im Text."
+    },
+    {
+      "q": "Wann spricht der DWD von „weißen Weihnachten“?",
+      "o": [
+        "Wenn vom 24. bis 26. Dezember jeden Morgen mindestens ein Zentimeter Schnee liegt.",
+        "Wenn es an Heiligabend mindestens einmal schneit.",
+        "Wenn irgendwo in den Bergen Schnee liegt."
+      ],
+      "c": 0,
+      "why": "Die Regel ist streng: <b>an allen drei Tagen</b>, morgens um 7 Uhr, eine geschlossene <b>Schneedecke</b> von mindestens einem Zentimeter. Ein bisschen Schneefall an einem Tag reicht nicht."
+    },
+    {
+      "q": "Wie hat sich die Chance auf weiße Weihnachten verändert?",
+      "o": [
+        "Sie ist von 15 auf 29 Prozent gestiegen.",
+        "Sie ist gleich geblieben.",
+        "Sie ist von 29 auf etwa 15 Prozent gesunken."
+      ],
+      "c": 2,
+      "why": "Von 1961 bis 1990 lag die Wahrscheinlichkeit bei <b>29 Prozent</b>, von 1991 bis 2020 nur noch bei <b>etwa 15 Prozent</b>. Die Chance ist also kleiner geworden."
+    }
+  ],
+  "schreib": [
+    "Im Urlaub <b>muss</b> ich <b>nicht</b> ans Telefon gehen. Beim Autofahren <b>darf</b> ich <b>nicht</b> telefonieren. <span class=\"hint\">nicht müssen = nicht nötig; nicht dürfen = verboten.</span>",
+    "In Köln <b>regnet es</b> an Heiligabend. In den Alpen <b>schneit es</b>. An der Nordsee <b>wird es</b> stürmisch. <span class=\"hint\">Bei Wetterverben steht immer „es“, auch wenn der Satz mit einem Ort oder einer Zeit beginnt.</span>",
+    "<b>Zwischen den Jahren</b> bin ich für meine Firma <b>nicht erreichbar</b>, nur im <b>Notfall</b> kann mein Chef mich anrufen. <span class=\"hint\">„zwischen den Jahren“ = die Tage zwischen Weihnachten und Neujahr; „im Notfall“ ohne Artikel „einem“ ist auch möglich.</span>",
+    "Das Wetter ist <b>alles andere als</b> winterlich, und Schnee <b>ist nicht in Sicht</b>. <span class=\"hint\">„alles andere als“ + Adjektiv = überhaupt nicht; „in Sicht sein“ = bald kommen.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Im Urlaub bin ich (nicht) erreichbar, weil …",
+      "Bei uns gibt es eine Absprache: …",
+      "Am besten kann ich abschalten, wenn …",
+      "In meiner Heimat ist es im Dezember …",
+      "Weiße Weihnachten habe ich (noch nie / einmal) erlebt."
+    ],
+    "modell": "„Zwischen den Jahren habe ich frei, und ich bin für die Firma <b>nicht erreichbar</b>. Mit meiner Kollegin habe ich eine klare <b>Absprache</b>: Sie übernimmt meine Kunden, und nur im <b>Notfall</b> ruft sie mich an. Am besten kann ich <b>abschalten</b>, wenn ich draußen spazieren gehe. Leider <b>regnet es</b> laut <b>Prognose</b> an Weihnachten. In meiner Heimat <b>ist es</b> im Dezember auch mild, deshalb habe ich noch nie weiße Weihnachten erlebt.“"
+  }
+}

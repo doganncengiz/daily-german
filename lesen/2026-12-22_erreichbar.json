@@ -1,0 +1,432 @@
+{
+  "id": "erreichbar",
+  "kurz": "Erreichbar im Urlaub",
+  "untertitel": "Wie viele Menschen im Weihnachtsurlaub 2026 für die Arbeit erreichbar blieben",
+  "datum": "2026-12-22",
+  "bereich": "Arbeit und Geld",
+  "texte": {
+    "A1": {
+      "titel": "Murat hat Urlaub",
+      "absaetze": [
+        "Murat arbeitet in einem Büro in Köln. Es ist Dezember 2026, und bald ist Weihnachten. Murat hat eine Woche *Urlaub*. Er ist zu Hause bei seiner Familie.",
+        "Murat hat zwei Handys. Ein Handy ist privat. Das andere Handy ist für die Arbeit. Viele Menschen lesen auch im Urlaub *Nachrichten* von der Arbeit. Murat möchte das nicht. Er möchte sich *ausruhen*.",
+        "Vor dem Urlaub spricht Murat mit seiner *Kollegin* Anna. Anna arbeitet an diesen Tagen. Sie hilft den Kunden und beantwortet die E-Mails. Murat *macht* das Handy für die Arbeit aus. Er legt es in den Schrank. Am Abend isst die Familie zusammen. Das Handy ist still."
+      ],
+      "woerter": [
+        {
+          "de": "der Urlaub",
+          "en": "holiday, time off work",
+          "tr": "izin, tatil",
+          "sq": "pushimi",
+          "uk": "відпустка",
+          "ar": "الإجازة",
+          "fa": "مرخصی"
+        },
+        {
+          "de": "die Nachricht",
+          "en": "message",
+          "tr": "mesaj",
+          "sq": "mesazhi",
+          "uk": "повідомлення",
+          "ar": "الرسالة",
+          "fa": "پیام"
+        },
+        {
+          "de": "sich ausruhen",
+          "en": "to rest",
+          "tr": "dinlenmek",
+          "sq": "pushoj",
+          "uk": "відпочивати",
+          "ar": "يستريح",
+          "fa": "استراحت کردن"
+        },
+        {
+          "de": "die Kollegin",
+          "en": "colleague (female)",
+          "tr": "kadın iş arkadaşı",
+          "sq": "kolegia",
+          "uk": "колега (жінка)",
+          "ar": "الزميلة",
+          "fa": "همکار (زن)"
+        },
+        {
+          "de": "ausmachen (macht … aus)",
+          "en": "to switch off",
+          "tr": "kapatmak",
+          "sq": "fik",
+          "uk": "вимикати",
+          "ar": "يُطفئ",
+          "fa": "خاموش کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo arbeitet Murat?",
+          "o": [
+            "In einem Büro",
+            "In einer Schule",
+            "In einem Restaurant"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie viele Handys hat Murat?",
+          "o": [
+            "Eins",
+            "Zwei",
+            "Drei"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wer beantwortet die E-Mails?",
+          "o": [
+            "Murat",
+            "Murats Familie",
+            "Anna"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Weihnachten ohne Diensthandy",
+      "absaetze": [
+        "Im Dezember 2026 hatte Murat von Weihnachten bis Neujahr frei. Er arbeitet in Köln bei einer Firma für Büromöbel. Im Jahr davor war sein Urlaub nicht ruhig, weil sein *Diensthandy* oft klingelte. Er las jeden Tag E-Mails, und seine Kinder waren *enttäuscht*.",
+        "Vielen Menschen ging es wie Murat. Bei einer *Umfrage* im Herbst 2026 sagten 42 Prozent der Berufstätigen mit Weihnachtsurlaub, dass die Firma sie auch in dieser Zeit erreichen kann.",
+        "Diesmal wollte Murat es besser machen. Er sprach schon Anfang Dezember mit seiner Kollegin Anna. Sie bekam seine *Aufgaben*, und er zeigte ihr alle wichtigen Dateien. Dann schrieb er eine *automatische* Antwort für seine E-Mails: „Ich bin ab dem 4. Januar wieder da.“ Am 23. Dezember machte er das Handy aus. An Weihnachten spielte er mit den Kindern, und niemand rief an."
+      ],
+      "woerter": [
+        {
+          "de": "das Diensthandy",
+          "en": "work phone",
+          "tr": "iş telefonu",
+          "sq": "celulari i punës",
+          "uk": "робочий мобільний телефон",
+          "ar": "هاتف العمل",
+          "fa": "موبایل کاری"
+        },
+        {
+          "de": "enttäuscht",
+          "en": "disappointed",
+          "tr": "hayal kırıklığına uğramış",
+          "sq": "i zhgënjyer",
+          "uk": "розчарований",
+          "ar": "خائب الأمل",
+          "fa": "ناامید، دلخور"
+        },
+        {
+          "de": "die Umfrage",
+          "en": "survey",
+          "tr": "anket",
+          "sq": "anketa",
+          "uk": "опитування",
+          "ar": "استطلاع الرأي",
+          "fa": "نظرسنجی"
+        },
+        {
+          "de": "die Aufgabe",
+          "en": "task",
+          "tr": "görev",
+          "sq": "detyra",
+          "uk": "завдання",
+          "ar": "المهمة",
+          "fa": "وظیفه، کار"
+        },
+        {
+          "de": "automatisch",
+          "en": "automatic",
+          "tr": "otomatik",
+          "sq": "automatik",
+          "uk": "автоматичний",
+          "ar": "تلقائي",
+          "fa": "خودکار"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum war Murats Urlaub im Jahr davor nicht ruhig?",
+          "o": [
+            "Weil die Kinder krank waren.",
+            "Weil er umziehen musste.",
+            "Weil sein Diensthandy oft klingelte."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Mit wem sprach Murat Anfang Dezember?",
+          "o": [
+            "Mit Anna",
+            "Mit einem Kunden",
+            "Mit seiner Mutter"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Ab wann war Murat wieder im Büro?",
+          "o": [
+            "Ab dem 23. Dezember",
+            "Ab dem 4. Januar",
+            "Ab dem 1. Januar"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Im Urlaub, aber erreichbar",
+      "absaetze": [
+        "Viele Berufstätige haben an Weihnachten frei, aber nicht alle lassen die Arbeit wirklich hinter sich. Das zeigte eine Umfrage, die im Dezember 2026 veröffentlicht wurde: Von den Menschen, die über die Feiertage Urlaub hatten, blieben 42 Prozent für ihre Firma *erreichbar*. Am häufigsten lief der Kontakt über *Kurznachrichten*, danach folgten Anrufe und E-Mails.",
+        "Auch Murat, der in Köln für einen Büromöbelhändler arbeitet, kannte das Problem. Obwohl er im Jahr davor Urlaub hatte, beantwortete er sogar an Heiligabend Fragen von Kunden. Seine Frau ärgerte sich darüber, und er selbst konnte kaum *abschalten*. Das wollte er nicht noch einmal erleben.",
+        "Deshalb bereitete er sich diesmal besser vor. Zwei Wochen vor dem Fest traf er sich mit seiner Kollegin Anna, die zwischen den Jahren im Büro war. Gemeinsam machten sie eine Liste mit allen offenen *Aufträgen*. Außerdem schrieb Murat eine *Abwesenheitsnotiz*, in der Annas Telefonnummer stand.",
+        "Mit seiner Chefin vereinbarte er, dass man ihn nur in einem echten Notfall anrufen durfte. Das Diensthandy blieb in der Schublade. Als er am 4. Januar zurückkam, warteten zwar viele E-Mails auf ihn, aber die wichtigsten Fragen hatte Anna schon beantwortet."
+      ],
+      "woerter": [
+        {
+          "de": "erreichbar",
+          "en": "reachable, available",
+          "tr": "ulaşılabilir",
+          "sq": "i arritshëm",
+          "uk": "доступний для зв’язку",
+          "ar": "يمكن الوصول إليه",
+          "fa": "در دسترس"
+        },
+        {
+          "de": "die Kurznachricht",
+          "en": "text message",
+          "tr": "kısa mesaj",
+          "sq": "mesazhi i shkurtër",
+          "uk": "коротке повідомлення",
+          "ar": "الرسالة القصيرة",
+          "fa": "پیام کوتاه"
+        },
+        {
+          "de": "abschalten",
+          "en": "to switch off, to stop thinking about work",
+          "tr": "kafasını dinlemek, işi unutmak",
+          "sq": "shkëputem nga puna",
+          "uk": "відключитися від роботи",
+          "ar": "ينفصل ذهنيًا عن العمل",
+          "fa": "فکر کار را کنار گذاشتن"
+        },
+        {
+          "de": "der Auftrag",
+          "en": "order (from a customer)",
+          "tr": "sipariş",
+          "sq": "porosia",
+          "uk": "замовлення",
+          "ar": "الطلبية",
+          "fa": "سفارش"
+        },
+        {
+          "de": "die Abwesenheitsnotiz",
+          "en": "out-of-office reply",
+          "tr": "ofis dışı yanıtı",
+          "sq": "njoftimi i mungesës",
+          "uk": "автовідповідь про відсутність",
+          "ar": "رسالة الغياب التلقائية",
+          "fa": "پیام خودکار عدم حضور"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie lief der Kontakt mit der Firma am häufigsten?",
+          "o": [
+            "Über Kurznachrichten",
+            "Über E-Mails",
+            "Über Anrufe"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was stand in Murats Abwesenheitsnotiz?",
+          "o": [
+            "Eine Liste mit offenen Aufträgen",
+            "Annas Telefonnummer",
+            "Die Adresse seiner Chefin"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wann durfte die Firma Murat anrufen?",
+          "o": [
+            "Jeden Morgen",
+            "An Heiligabend",
+            "Nur in einem echten Notfall"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "„Nur kurz die Mails checken“",
+      "absaetze": [
+        "„Nur kurz die Mails checken“ – mit diesem Satz begann bei Murat früher fast jeder Weihnachtsurlaub. Der Kölner, der bei einem Büromöbelhändler Großkunden betreut, war damit keineswegs allein. Laut einer telefonischen Umfrage, für die im Herbst 2026 gut tausend Menschen befragt wurden, hatten 66 Prozent der Berufstätigen über die Feiertage frei. 42 Prozent von ihnen waren trotz Urlaub beruflich erreichbar, während 53 Prozent die freie Zeit nutzten, um komplett von der Arbeit abzuschalten.",
+        "Auffällig war der Unterschied zwischen den *Altersgruppen*: Bei den 16- bis 29-Jährigen lag der Anteil der Erreichbaren bei 30 Prozent, bei den über 30-Jährigen dagegen bei 45 Prozent. Langfristig ist die ständige Erreichbarkeit allerdings *zurückgegangen*. 2019 hatten noch 71 Prozent angegeben, im Weihnachtsurlaub für den Job ansprechbar zu sein.",
+        "Eine *Verpflichtung* dazu besteht in Deutschland in der Regel nicht, denn der gesetzliche Urlaub ist zur Erholung gedacht. Anders kann es in einem Notfall aussehen, etwa wenn nur eine einzige Person ein dringend benötigtes Passwort kennt.",
+        "Genau das wollte Murat vermeiden. Rechtzeitig vor dem Fest wurden deshalb alle nötigen *Zugangsdaten* an seine Kollegin Anna weitergegeben, und die laufenden Aufträge wurden in einer gemeinsamen Liste festgehalten. Für die Kunden war damit klar geregelt, wer zwischen den Jahren *zuständig* war. Als Murat Anfang Januar wieder an seinem Schreibtisch saß, hatte ihn kein einziger Anruf aus der Firma erreicht. Die meisten Kunden hatten seine Abwesenheit nicht einmal bemerkt."
+      ],
+      "woerter": [
+        {
+          "de": "die Altersgruppe",
+          "en": "age group",
+          "tr": "yaş grubu",
+          "sq": "grupmosha",
+          "uk": "вікова група",
+          "ar": "الفئة العمرية",
+          "fa": "گروه سنی"
+        },
+        {
+          "de": "zurückgehen (ist zurückgegangen)",
+          "en": "to decline, to decrease",
+          "tr": "azalmak, gerilemek",
+          "sq": "bie, zvogëlohet",
+          "uk": "зменшуватися",
+          "ar": "يتراجع، ينخفض",
+          "fa": "کاهش یافتن"
+        },
+        {
+          "de": "die Verpflichtung",
+          "en": "obligation",
+          "tr": "yükümlülük",
+          "sq": "detyrimi",
+          "uk": "обов’язок",
+          "ar": "الالتزام",
+          "fa": "تعهد، الزام"
+        },
+        {
+          "de": "die Zugangsdaten (Pl.)",
+          "en": "login details",
+          "tr": "giriş bilgileri",
+          "sq": "të dhënat e hyrjes",
+          "uk": "дані для входу",
+          "ar": "بيانات الدخول",
+          "fa": "اطلاعات ورود"
+        },
+        {
+          "de": "zuständig",
+          "en": "responsible, in charge",
+          "tr": "sorumlu, yetkili",
+          "sq": "përgjegjës",
+          "uk": "відповідальний",
+          "ar": "مسؤول، مختص",
+          "fa": "مسئول"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie viele der über 30-Jährigen waren erreichbar?",
+          "o": [
+            "30 Prozent",
+            "66 Prozent",
+            "45 Prozent"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum muss man im gesetzlichen Urlaub in der Regel nicht erreichbar sein?",
+          "o": [
+            "Weil die meisten Firmen geschlossen sind",
+            "Weil dieser Urlaub zur Erholung gedacht ist",
+            "Weil Diensthandys im Urlaub verboten sind"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was wurde vor dem Fest an Anna weitergegeben?",
+          "o": [
+            "Die nötigen Zugangsdaten",
+            "Murats privates Handy",
+            "Der Schlüssel zu Murats Wohnung"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Wenn der Feierabend auf sich warten lässt",
+      "absaetze": [
+        "Wer Urlaub hat, arbeitet nicht, so zumindest die Theorie. Dass die Grenze zwischen Beruf und Privatleben in der Praxis *durchlässig* ist, belegte im Dezember 2026 eine Umfrage, der zufolge 42 Prozent der Berufstätigen, die über die Feiertage frei hatten, für ihren Arbeitgeber ansprechbar blieben. Zwar war der Anteil seit 2019, als er noch bei 71 Prozent gelegen hatte, erheblich gesunken; zuletzt jedoch *stagnierte* die Entwicklung, denn schon ein Jahr zuvor waren es 43 Prozent gewesen.",
+        "Murat, der bei einem Kölner Büromöbelhändler Großkunden betreut, hätte sich lange Zeit selbst zu dieser Gruppe gezählt. Er habe geglaubt, erzählte er später, ohne ihn gehe es nicht, und jede unbeantwortete Nachricht habe ihm ein schlechtes Gewissen bereitet. Erst als seine Tochter an Heiligabend fragte, ob der Chef denn auch zum Essen komme, wurde ihm bewusst, wie sehr ihn das Diensthandy *vereinnahmte*.",
+        "Rechtlich wäre er ohnehin kaum verpflichtet gewesen, ans Telefon zu gehen. Der gesetzliche Mindesturlaub dient der Erholung, weshalb Arbeitgeber eine ständige Erreichbarkeit grundsätzlich nicht voraussetzen dürfen; lediglich in Notfällen oder bei vertraglich gewährten zusätzlichen Urlaubstagen könne etwas anderes gelten, heißt es in juristischen Ratgebern.",
+        "Entscheidend war für Murat am Ende weniger das Recht als die Organisation. Er besprach mit seiner Kollegin Anna sämtliche offenen *Vorgänge*, übergab ihr die Zugangsdaten und bat seine Kunden, sich zwischen den Jahren an sie zu wenden. Einen Moment der *Versuchung* gab es trotzdem: Am zweiten Feiertag habe er das Handy schon in der Hand gehabt, es dann aber ausgeschaltet zurück in die Schublade gelegt. Als er am 4. Januar ins Büro zurückkehrte, lag auf seinem Schreibtisch eine Notiz von Anna: Alles sei erledigt, nur die Kaffeemaschine habe ihn vermisst."
+      ],
+      "woerter": [
+        {
+          "de": "durchlässig",
+          "en": "permeable, not clearly separated",
+          "tr": "geçirgen",
+          "sq": "i depërtueshëm",
+          "uk": "проникний, нечіткий",
+          "ar": "قابل للاختراق، غير فاصل",
+          "fa": "نفوذپذیر"
+        },
+        {
+          "de": "stagnieren",
+          "en": "to stagnate",
+          "tr": "durağanlaşmak",
+          "sq": "stagnoj, ngec në vend",
+          "uk": "стагнувати, застигнути",
+          "ar": "يركد، يتوقف عن التقدم",
+          "fa": "راکد ماندن"
+        },
+        {
+          "de": "vereinnahmen",
+          "en": "to take over, to monopolise (someone)",
+          "tr": "tamamen meşgul etmek, ele geçirmek",
+          "sq": "pushtoj plotësisht (dikë)",
+          "uk": "повністю поглинати (когось)",
+          "ar": "يستحوذ على",
+          "fa": "کاملاً به خود مشغول کردن"
+        },
+        {
+          "de": "der Vorgang",
+          "en": "case, matter (in an office)",
+          "tr": "iş dosyası, işlem",
+          "sq": "çështja, dosja",
+          "uk": "справа (в офісі)",
+          "ar": "المعاملة، الملف",
+          "fa": "پرونده، کار اداری"
+        },
+        {
+          "de": "die Versuchung",
+          "en": "temptation",
+          "tr": "ayartma, cazibe",
+          "sq": "tundimi",
+          "uk": "спокуса",
+          "ar": "الإغراء",
+          "fa": "وسوسه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie entwickelte sich der Anteil der Erreichbaren zuletzt?",
+          "o": [
+            "Er stieg wieder deutlich an.",
+            "Er veränderte sich kaum noch.",
+            "Er halbierte sich innerhalb eines Jahres."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was machte Murat sein Verhalten bewusst?",
+          "o": [
+            "Eine Frage seiner Tochter",
+            "Ein Gespräch mit dem Chef",
+            "Ein juristischer Ratgeber"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was tat Murat am zweiten Feiertag?",
+          "o": [
+            "Er rief Anna im Büro an.",
+            "Er beantwortete eine Kundenfrage.",
+            "Er legte das ausgeschaltete Handy zurück."
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

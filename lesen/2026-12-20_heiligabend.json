@@ -1,0 +1,431 @@
+{
+  "id": "heiligabend",
+  "kurz": "Heiligabend-Essen",
+  "untertitel": "Warum an Heiligabend so oft Kartoffelsalat mit Würstchen auf den Tisch kommt",
+  "datum": "2026-12-20",
+  "artikel": "Freizeit",
+  "bereich": "Feste und Bräuche",
+  "texte": {
+    "A1": {
+      "titel": "Kartoffelsalat an Heiligabend",
+      "absaetze": [
+        "Am 24. Dezember ist *Heiligabend*. Im Dezember 2026 fragen viele Familien in Deutschland: Was essen wir an diesem Abend? Bei Familie Becker in Kassel ist die Antwort klar. Es gibt Kartoffelsalat mit *Würstchen*.",
+        "Das ist ein einfaches *Gericht*. Es kostet nicht viel Geld. Anna Becker *bereitet* den Salat schon am Morgen vor. Am Abend hat sie dann Zeit für ihre Kinder und die Geschenke.",
+        "Viele Menschen in Deutschland essen an Heiligabend Kartoffelsalat. Andere Familien essen Fisch, eine *Gans* oder Raclette. Am 25. Dezember kocht Anna dann einen großen Braten. Das dauert lange, aber am Feiertag hat sie Zeit."
+      ],
+      "woerter": [
+        {
+          "de": "der Heiligabend",
+          "en": "Christmas Eve",
+          "tr": "Noel arifesi",
+          "sq": "nata e Krishtlindjes",
+          "uk": "Святвечір",
+          "ar": "ليلة عيد الميلاد",
+          "fa": "شب کریسمس"
+        },
+        {
+          "de": "das Würstchen",
+          "en": "sausage (frankfurter)",
+          "tr": "sosis",
+          "sq": "salsiçja",
+          "uk": "сосиска",
+          "ar": "النقانق",
+          "fa": "سوسیس"
+        },
+        {
+          "de": "das Gericht",
+          "en": "dish, meal",
+          "tr": "yemek",
+          "sq": "gjella",
+          "uk": "страва",
+          "ar": "الطبق",
+          "fa": "غذا، خوراک"
+        },
+        {
+          "de": "vorbereiten (bereitet … vor)",
+          "en": "to prepare",
+          "tr": "hazırlamak",
+          "sq": "përgatis",
+          "uk": "готувати заздалегідь",
+          "ar": "يُحضِّر مسبقًا",
+          "fa": "از قبل آماده کردن"
+        },
+        {
+          "de": "die Gans",
+          "en": "goose",
+          "tr": "kaz",
+          "sq": "pata",
+          "uk": "гуска",
+          "ar": "الإوزة",
+          "fa": "غاز"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was isst Familie Becker an Heiligabend?",
+          "o": [
+            "Fisch mit Reis",
+            "Kartoffelsalat mit Würstchen",
+            "Eine Gans"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wann bereitet Anna den Salat vor?",
+          "o": [
+            "Am Morgen",
+            "Am Abend",
+            "Am 25. Dezember"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was kocht Anna am 25. Dezember?",
+          "o": [
+            "Eine Suppe",
+            "Kartoffelsalat",
+            "Einen großen Braten"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Was gab es an Heiligabend?",
+      "absaetze": [
+        "Im Dezember 2026, am vierten Advent, hatte Familie Becker in Kassel nur noch eine Frage: Was essen wir an Heiligabend? Die Antwort kam schnell. Wie jedes Jahr wollte die Familie Kartoffelsalat mit Würstchen essen, weil das einfach ist und nicht viel Arbeit macht. Den großen *Braten* gab es erst am ersten Feiertag.",
+        "Die Beckers waren damit nicht allein. Eine *Umfrage* mit rund 2.000 Menschen zeigte, dass 31 Prozent an Heiligabend Kartoffelsalat mit Würstchen essen. Bei 23 Prozent gab es Gans, *Ente* oder einen anderen Braten. Fisch und Raclette wählten jeweils 9 Prozent.",
+        "Vater Tom erzählte, dass er dieses Essen schon aus seiner *Kindheit* kannte. Seine Mutter machte den Salat immer am Vormittag, wenn die Kinder noch den Baum schmückten. Nur über eine Sache *stritten* die Beckers jedes Jahr: Gehört Mayonnaise in den Salat oder Essig und Öl?"
+      ],
+      "woerter": [
+        {
+          "de": "der Braten",
+          "en": "roast",
+          "tr": "kızartma (fırında et)",
+          "sq": "mishi i pjekur",
+          "uk": "печеня",
+          "ar": "اللحم المشوي",
+          "fa": "کباب، گوشت بریان"
+        },
+        {
+          "de": "die Umfrage",
+          "en": "survey, poll",
+          "tr": "anket",
+          "sq": "sondazhi",
+          "uk": "опитування",
+          "ar": "الاستطلاع",
+          "fa": "نظرسنجی"
+        },
+        {
+          "de": "die Ente",
+          "en": "duck",
+          "tr": "ördek",
+          "sq": "rosa",
+          "uk": "качка",
+          "ar": "البطة",
+          "fa": "اردک"
+        },
+        {
+          "de": "die Kindheit",
+          "en": "childhood",
+          "tr": "çocukluk",
+          "sq": "fëmijëria",
+          "uk": "дитинство",
+          "ar": "الطفولة",
+          "fa": "کودکی"
+        },
+        {
+          "de": "streiten (stritt)",
+          "en": "to argue",
+          "tr": "tartışmak",
+          "sq": "grindem, debatoj",
+          "uk": "сперечатися",
+          "ar": "يتجادل",
+          "fa": "دعوا کردن، بحث کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum isst die Familie Kartoffelsalat?",
+          "o": [
+            "Weil er einfach ist und nicht viel Arbeit macht.",
+            "Weil die Kinder keinen Fisch mögen.",
+            "Weil der Braten zu teuer ist."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie viele Menschen in der Umfrage essen Gans, Ente oder einen anderen Braten?",
+          "o": [
+            "9 Prozent",
+            "31 Prozent",
+            "23 Prozent"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Worüber stritten die Beckers jedes Jahr?",
+          "o": [
+            "Über die Geschenke",
+            "Über Mayonnaise oder Essig und Öl im Salat",
+            "Über den Weihnachtsbaum"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Ein Klassiker auf dem Weihnachtstisch",
+      "absaetze": [
+        "Als am 20. Dezember 2026 der vierte Advent gefeiert wurde, war in vielen deutschen Küchen die wichtigste Frage längst entschieden. Auch Anna Becker aus Kassel wusste schon, was sie an Heiligabend auf den Tisch stellen würde: Kartoffelsalat mit Würstchen. Das Gericht, das einfach und günstig ist, lässt sich gut am Vormittag vorbereiten. So blieb am Abend mehr Zeit für die Familie. Den *aufwendigen* Braten gab es bei den Beckers, wie in vielen anderen Familien, erst am ersten Feiertag.",
+        "Wie beliebt der *Klassiker* ist, zeigte eine Umfrage des Prospekt-Portals kaufDA unter rund 2.000 Nutzerinnen und Nutzern. 31 Prozent gaben an, an Heiligabend Kartoffelsalat mit Würstchen zu essen, 23 Prozent einen Braten. Fisch und Raclette kamen auf jeweils 9 Prozent, Fondue auf 4 Prozent und vegetarische oder vegane Gerichte nur auf 3,5 Prozent. Allerdings war die Umfrage nicht *repräsentativ*, denn zwei Drittel der Teilnehmenden waren Frauen, und fast drei Viertel waren 50 Jahre oder älter.",
+        "Viele Menschen *verbinden* das Essen mit ihrer Kindheit, so auch Annas Mann Tom. Gestritten wurde bei den Beckers trotzdem, nämlich über die Frage, ob in den Salat Mayonnaise gehört oder *Essig* und Öl."
+      ],
+      "woerter": [
+        {
+          "de": "aufwendig",
+          "en": "elaborate, time-consuming",
+          "tr": "zahmetli, emek isteyen",
+          "sq": "i mundimshëm",
+          "uk": "трудомісткий",
+          "ar": "يتطلّب جهدًا كبيرًا",
+          "fa": "پرزحمت، وقت‌گیر"
+        },
+        {
+          "de": "der Klassiker",
+          "en": "classic",
+          "tr": "klasik",
+          "sq": "klasiku",
+          "uk": "класика",
+          "ar": "الطبق الكلاسيكي",
+          "fa": "غذای کلاسیک، کلاسیک"
+        },
+        {
+          "de": "repräsentativ",
+          "en": "representative",
+          "tr": "temsil edici",
+          "sq": "përfaqësues",
+          "uk": "репрезентативний",
+          "ar": "تمثيلي",
+          "fa": "نماینده (معرف کل جامعه)"
+        },
+        {
+          "de": "verbinden (mit)",
+          "en": "to associate (with)",
+          "tr": "ilişkilendirmek",
+          "sq": "lidh (me)",
+          "uk": "асоціювати (з)",
+          "ar": "يربط (بـ)",
+          "fa": "ربط دادن (با)"
+        },
+        {
+          "de": "der Essig",
+          "en": "vinegar",
+          "tr": "sirke",
+          "sq": "uthulla",
+          "uk": "оцет",
+          "ar": "الخل",
+          "fa": "سرکه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann gab es bei den Beckers den Braten?",
+          "o": [
+            "An Heiligabend",
+            "Am ersten Feiertag",
+            "Am vierten Advent"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum war die Umfrage nicht repräsentativ?",
+          "o": [
+            "Weil nur Kinder gefragt wurden.",
+            "Weil nur 200 Menschen mitmachten.",
+            "Weil vor allem Frauen und ältere Menschen teilnahmen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Worüber wurde bei den Beckers gestritten?",
+          "o": [
+            "Ob Mayonnaise oder Essig und Öl in den Salat gehört",
+            "Wer den Braten kocht",
+            "Wann die Geschenke kommen"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Warum der Kartoffelsalat beliebt bleibt",
+      "absaetze": [
+        "Am vierten Advent 2026, vier Tage vor Heiligabend, war in vielen deutschen Haushalten die Menüplanung längst abgeschlossen. Bei Familie Becker in Kassel sollte es, wie in jedem Jahr, Kartoffelsalat mit Würstchen geben – ein Gericht, das mit geringem Aufwand vorbereitet werden kann und den Abend für die Bescherung freihält. Die Zubereitung des Festtagsbratens wurde, wie in vielen Familien üblich, auf den ersten Feiertag verschoben.",
+        "Dass die Beckers damit keine Ausnahme sind, legte eine Umfrage des Prospekt-Portals kaufDA unter rund 2.000 Nutzerinnen und Nutzern nahe. 31 Prozent der *Befragten* gaben Kartoffelsalat mit Würstchen an, 23 Prozent Gans, Ente oder einen anderen Braten. Auf Fisch und Raclette entfielen jeweils 9 Prozent, auf Fondue 4 Prozent; vegetarisch oder vegan aßen lediglich 3,5 Prozent.",
+        "Als repräsentativ kann das Ergebnis allerdings nicht gelten: Zwei Drittel der Teilnehmenden waren Frauen, fast drei Viertel 50 Jahre oder älter. Gerade das Alter wirkt sich stark aus. In der *Altersgruppe* über 65 Jahre wurde der Kartoffelsalat von 38 Prozent genannt, bei den unter 35-Jährigen nur von 16 Prozent. Eine Umfrage von YouGov aus dem Vorjahr war auf 26 Prozent gekommen.",
+        "Dass sich die Tradition so *hartnäckig* hält, wird häufig mit Erinnerungen an die eigene Kindheit erklärt. Ein *Streitpunkt* bleibt dennoch bestehen: ob Mayonnaise in den Salat gehört oder Essig und Öl. In vielen Familien ist das eine echte *Glaubensfrage*. Gerade an einem Abend, an dem vieles anders ist als sonst, scheinen viele Menschen das Vertraute besonders zu schätzen."
+      ],
+      "woerter": [
+        {
+          "de": "der/die Befragte",
+          "en": "respondent",
+          "tr": "ankete katılan kişi",
+          "sq": "i anketuari",
+          "uk": "респондент",
+          "ar": "المستطلَع رأيه",
+          "fa": "پاسخ‌دهنده"
+        },
+        {
+          "de": "die Altersgruppe",
+          "en": "age group",
+          "tr": "yaş grubu",
+          "sq": "grupmosha",
+          "uk": "вікова група",
+          "ar": "الفئة العمرية",
+          "fa": "گروه سنی"
+        },
+        {
+          "de": "hartnäckig",
+          "en": "stubborn, persistent",
+          "tr": "inatçı, ısrarlı",
+          "sq": "këmbëngulës",
+          "uk": "уперто, стійко",
+          "ar": "بعناد، بإصرار",
+          "fa": "سرسختانه"
+        },
+        {
+          "de": "der Streitpunkt",
+          "en": "point of contention",
+          "tr": "tartışma konusu",
+          "sq": "pika e mosmarrëveshjes",
+          "uk": "предмет суперечки",
+          "ar": "نقطة الخلاف",
+          "fa": "موضوع اختلاف"
+        },
+        {
+          "de": "die Glaubensfrage",
+          "en": "matter of faith, deeply held conviction",
+          "tr": "inanç meselesi",
+          "sq": "çështje besimi",
+          "uk": "питання віри, принципу",
+          "ar": "مسألة عقائدية",
+          "fa": "مسئله‌ی اعتقادی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum wurde der Festtagsbraten auf den ersten Feiertag verschoben?",
+          "o": [
+            "Weil die Gans an Heiligabend ausverkauft war.",
+            "Weil Heiligabend für die Bescherung freibleiben sollte.",
+            "Weil die Kinder keinen Braten mögen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie oft wurde der Kartoffelsalat bei den unter 35-Jährigen genannt?",
+          "o": [
+            "16 Prozent",
+            "26 Prozent",
+            "38 Prozent"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Womit wird die Beliebtheit der Tradition häufig erklärt?",
+          "o": [
+            "Mit niedrigen Preisen für Würstchen",
+            "Mit Werbung im Fernsehen",
+            "Mit Erinnerungen an die eigene Kindheit"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Bescheidenheit mit Methode",
+      "absaetze": [
+        "Man könnte meinen, ausgerechnet am wichtigsten Abend des Jahres käme in Deutschland das Aufwendigste auf den Tisch. Doch bei Familie Becker in Kassel stand am vierten Advent 2026 längst fest, was es an Heiligabend geben würde: Kartoffelsalat mit Würstchen – ein *schlichtes* Gericht, das sich bereits am Vormittag zubereiten lässt und den Abend für Familie und Bescherung freihält. Der Gänsebraten musste, wie vielerorts, bis zum ersten Feiertag warten. Was nach einer Verlegenheitslösung klingen mag, folgt durchaus einer eigenen Logik.",
+        "Welchen *Stellenwert* der Klassiker genießt, ließ eine Umfrage des Prospekt-Portals kaufDA unter rund 2.000 Nutzerinnen und Nutzern erkennen: 31 Prozent nannten Kartoffelsalat mit Würstchen, 23 Prozent Gans, Ente oder einen anderen Braten; Fisch und Raclette kamen auf je 9, Fondue auf 4 Prozent, fleischlose Gerichte auf magere 3,5 Prozent. Wer daraus jedoch auf ganz Deutschland schlösse, ginge zu weit, denn die Stichprobe war *verzerrt*: Zwei Drittel der Teilnehmenden waren Frauen, knapp drei Viertel mindestens 50 Jahre alt. Wie sehr das ins Gewicht fällt, verdeutlicht der Altersvergleich – 38 Prozent bei den über 65-Jährigen, lediglich 16 Prozent bei den unter 35-Jährigen. Eine YouGov-Erhebung aus dem Vorjahr war auf 26 Prozent gekommen.",
+        "Dass sich der Brauch dennoch behauptet, obwohl Jüngere ihn seltener pflegen, führen viele auf Kindheitserinnerungen zurück. Mitunter wird zudem auf eine ältere Tradition verwiesen, nach der Heiligabend als letzter Tag einer *Fastenzeit* galt, in der man bescheiden aß. Hinzu kommt eine regionale Note: Im Norden wird der Salat eher mit Mayonnaise angemacht, im Süden häufiger mit Brühe, Essig und Öl – eine Faustregel freilich, von der es zahllose Ausnahmen gibt. Einigkeit herrscht gleichwohl nicht: Ob Mayonnaise hineingehöre oder Essig und Öl, ist in manchen Familien ein regelrechter *Zankapfel* – als hinge der Weihnachtsfrieden allein von der Soße ab."
+      ],
+      "woerter": [
+        {
+          "de": "schlicht",
+          "en": "plain, simple",
+          "tr": "sade",
+          "sq": "i thjeshtë",
+          "uk": "простий, скромний",
+          "ar": "بسيط",
+          "fa": "ساده"
+        },
+        {
+          "de": "der Stellenwert",
+          "en": "standing, importance",
+          "tr": "önem, yer",
+          "sq": "rëndësia, vendi",
+          "uk": "значення, місце",
+          "ar": "المكانة",
+          "fa": "جایگاه، اهمیت"
+        },
+        {
+          "de": "verzerren (verzerrt)",
+          "en": "to distort, to skew (skewed)",
+          "tr": "çarpıtmak (çarpık)",
+          "sq": "shtrembëroj (i shtrembëruar)",
+          "uk": "спотворювати (спотворений)",
+          "ar": "يُشوِّه (مُنحاز)",
+          "fa": "تحریف کردن (نامتوازن)"
+        },
+        {
+          "de": "die Fastenzeit",
+          "en": "period of fasting",
+          "tr": "oruç dönemi",
+          "sq": "periudha e agjërimit",
+          "uk": "піст",
+          "ar": "فترة الصوم",
+          "fa": "دوره‌ی روزه"
+        },
+        {
+          "de": "der Zankapfel",
+          "en": "bone of contention",
+          "tr": "anlaşmazlık konusu",
+          "sq": "molla e sherrit",
+          "uk": "яблуко розбрату",
+          "ar": "تفاحة الخلاف",
+          "fa": "مایه‌ی دعوا"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum lässt die Umfrage keine Schlüsse auf ganz Deutschland zu?",
+          "o": [
+            "Weil Frauen und Ältere stark überrepräsentiert waren.",
+            "Weil nur in Kassel gefragt wurde.",
+            "Weil sie mehr als zehn Jahre alt ist."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche ältere Tradition wird mitunter als Erklärung genannt?",
+          "o": [
+            "Heiligabend galt als Tag des großen Festessens.",
+            "Heiligabend galt als letzter Tag einer Fastenzeit.",
+            "An Heiligabend durfte nicht gekocht werden."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Worauf spielt der letzte Satz ironisch an?",
+          "o": [
+            "Dass die Soße der teuerste Teil des Essens ist",
+            "Dass viele Familien ganz auf Soße verzichten",
+            "Dass der Streit um die Zubereitung übertrieben ernst genommen wird"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

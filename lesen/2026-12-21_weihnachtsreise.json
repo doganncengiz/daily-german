@@ -1,0 +1,113 @@
+{
+  "id": "weihnachtsreise",
+  "kurz": "Weihnachtsreise",
+  "untertitel": "Wann Züge, Straßen und Flughäfen vor Weihnachten 2026 am vollsten waren",
+  "datum": "2026-12-21",
+  "bereich": "Unterwegs",
+  "texte": {
+    "A1": {
+      "titel": "Zu Weihnachten nach Hause",
+      "absaetze": [
+        "Lena wohnt in München. Ihre Eltern wohnen in Berlin. Im Dezember 2026 fährt Lena zu Weihnachten nach Hause. Sie nimmt den Zug. Das dauert ein paar Stunden.",
+        "Aber im Dezember reisen sehr viele Menschen. Die Kinder haben *Ferien*, und alle wollen zu ihrer Familie. Die Züge sind sehr voll, besonders am 22. und 23. Dezember. Auch auf der Autobahn gibt es viele Autos und oft einen *Stau*.",
+        "Lena *bucht* ihre Fahrkarte früh. Sie fährt am Morgen, denn dann ist der Zug nicht so voll. Ihr Bruder fliegt nach Berlin. Auch der *Flughafen* ist voll. Am 24. Dezember ist Heiligabend. An diesem Tag sind die Straßen oft *leer*. Dann sitzt die ganze Familie zusammen am Tisch."
+      ],
+      "woerter": [
+        {"de": "die Ferien (Pl.)", "en": "school holidays", "tr": "okul tatili", "sq": "pushimet shkollore", "uk": "канікули", "ar": "العطلة المدرسية", "fa": "تعطیلات مدرسه"},
+        {"de": "der Stau", "en": "traffic jam", "tr": "trafik sıkışıklığı", "sq": "bllokimi i trafikut", "uk": "затор", "ar": "الازدحام المروري", "fa": "ترافیک سنگین"},
+        {"de": "buchen", "en": "to book", "tr": "rezervasyon yapmak, satın almak", "sq": "rezervoj", "uk": "бронювати, купувати (квиток)", "ar": "يحجز", "fa": "رزرو کردن"},
+        {"de": "der Flughafen", "en": "airport", "tr": "havalimanı", "sq": "aeroporti", "uk": "аеропорт", "ar": "المطار", "fa": "فرودگاه"},
+        {"de": "leer", "en": "empty", "tr": "boş", "sq": "bosh", "uk": "порожній", "ar": "فارغ", "fa": "خالی"}
+      ],
+      "fragen": [
+        {"q": "Wo wohnen Lenas Eltern?", "o": ["In München", "In Berlin", "In Köln"], "c": 1},
+        {"q": "Wann fährt Lena?", "o": ["Am Morgen", "Am Abend", "In der Nacht"], "c": 0},
+        {"q": "Wie sind die Straßen an Heiligabend oft?", "o": ["Sehr voll", "Gesperrt", "Leer"], "c": 2}
+      ]
+    },
+    "A2": {
+      "titel": "Lenas Reise zu den Eltern",
+      "absaetze": [
+        "Im Dezember 2026 wollte Lena wieder Weihnachten bei ihren Eltern in Berlin feiern. Sie wohnt in München und fährt immer mit dem ICE. Aber sie wusste, dass die Züge vor den *Feiertagen* sehr voll sind.",
+        "In fünf Bundesländern, zum Beispiel in Hamburg und im Saarland, war der letzte *Schultag* schon am 18. Dezember. In den anderen Ländern begannen die Ferien am 23. Dezember. Die Bahn erwartete die meisten Fahrgäste am 22., 23. und 27. Dezember.",
+        "Lena kaufte ihre Fahrkarte früh, weil sie nicht im Gang stehen wollte. Sie *reservierte* auch einen Sitzplatz. Die Bahn gab außerdem einen Tipp: Wenn man *flexibel* ist, kann man früh am Morgen oder spät am Abend fahren. Dann sind die Züge leerer.",
+        "Auch an den Flughäfen war viel los. Der Flughafen München erwartete in den bayerischen Ferien 1,8 Millionen *Passagiere*. Der stärkste Tag war dort der 3. Januar, kurz vor dem Ende der Ferien."
+      ],
+      "woerter": [
+        {"de": "der Feiertag", "en": "public holiday", "tr": "resmi tatil, bayram günü", "sq": "dita e festës", "uk": "свято, святковий день", "ar": "يوم العطلة الرسمية", "fa": "روز تعطیل رسمی"},
+        {"de": "der Schultag", "en": "school day", "tr": "okul günü", "sq": "dita e shkollës", "uk": "навчальний день", "ar": "اليوم الدراسي", "fa": "روز مدرسه"},
+        {"de": "reservieren", "en": "to reserve", "tr": "ayırtmak, rezerve etmek", "sq": "rezervoj", "uk": "резервувати", "ar": "يحجز (مقعدًا)", "fa": "رزرو کردن (جا)"},
+        {"de": "flexibel", "en": "flexible", "tr": "esnek", "sq": "fleksibël", "uk": "гнучкий", "ar": "مرن", "fa": "انعطاف‌پذیر"},
+        {"de": "der Passagier", "en": "passenger", "tr": "yolcu", "sq": "pasagjeri", "uk": "пасажир", "ar": "الراكب", "fa": "مسافر"}
+      ],
+      "fragen": [
+        {"q": "Wann war in Hamburg der letzte Schultag?", "o": ["Am 23. Dezember", "Am 3. Januar", "Am 18. Dezember"], "c": 2},
+        {"q": "Warum kaufte Lena ihre Fahrkarte früh?", "o": ["Weil sie nicht im Gang stehen wollte.", "Weil die Fahrkarte später teurer war.", "Weil ihr Bruder es wollte."], "c": 0},
+        {"q": "Wie viele Passagiere erwartete der Flughafen München in den Ferien?", "o": ["180.000", "1,8 Millionen", "18 Millionen"], "c": 1}
+      ]
+    },
+    "B1": {
+      "titel": "Volle Züge vor Weihnachten",
+      "absaetze": [
+        "Kurz vor Weihnachten 2026 machten sich Millionen Menschen in Deutschland auf den Weg zu Familie und Freunden. Auch Lena, die in München arbeitet, wollte die Feiertage bei ihren Eltern in Berlin verbringen. Da in Hamburg, Schleswig-Holstein, Mecklenburg-Vorpommern, Sachsen-Anhalt und im Saarland die Schule schon am 18. Dezember endete und in den übrigen Bundesländern die Ferien am 23. Dezember begannen, war der *Reiseverkehr* in diesen Tagen besonders stark.",
+        "Weil Heiligabend auf einen Donnerstag fiel, konnten die Reisenden auf mehrere Tage verteilt fahren, was die Lage etwas entspannte. Trotzdem erwartete die Deutsche Bahn die meisten Fahrgäste am 22., 23. und 27. Dezember. Besonders voll waren die ICE- und Intercity-Züge, die von München nach Berlin, Frankfurt und Köln fuhren. Die Bahn riet deshalb, früh zu buchen und einen *Zeitpuffer* einzuplanen.",
+        "Lena reservierte einen Platz und prüfte in der App DB Navigator, wie hoch die *Auslastung* ihres Zuges *voraussichtlich* sein würde. Weil der Zug am Nachmittag fast ausgebucht war, *wich* sie auf einen Zug am frühen Morgen aus.",
+        "Auch Autofahrer brauchten Geduld: Der ADAC rechnete am 22. und 23. Dezember mit Staus. An Heiligabend selbst waren die Straßen dagegen meist deutlich leerer."
+      ],
+      "woerter": [
+        {"de": "der Reiseverkehr", "en": "holiday traffic", "tr": "tatil trafiği", "sq": "trafiku i udhëtimeve", "uk": "рух подорожніх, туристичний потік", "ar": "حركة السفر", "fa": "ترافیک سفر"},
+        {"de": "der Zeitpuffer", "en": "time buffer", "tr": "yedek zaman, zaman payı", "sq": "rezerva kohore", "uk": "запас часу", "ar": "هامش زمني", "fa": "زمان ذخیره، حاشیه زمانی"},
+        {"de": "die Auslastung", "en": "occupancy, how full something is", "tr": "doluluk oranı", "sq": "shkalla e mbushjes", "uk": "завантаженість", "ar": "نسبة الإشغال", "fa": "میزان پر بودن، ظرفیت اشغال‌شده"},
+        {"de": "voraussichtlich", "en": "probably, expected", "tr": "muhtemelen, tahminen", "sq": "me sa duket, sipas parashikimit", "uk": "імовірно, очікувано", "ar": "على الأرجح، من المتوقع", "fa": "احتمالاً، طبق پیش‌بینی"},
+        {"de": "ausweichen (wich … aus)", "en": "to switch to an alternative", "tr": "başka seçeneğe yönelmek", "sq": "kaloj në një alternativë", "uk": "переходити на інший варіант", "ar": "يلجأ إلى بديل", "fa": "به گزینه دیگری روی آوردن"}
+      ],
+      "fragen": [
+        {"q": "Warum verteilten sich die Reisen auf mehrere Tage?", "o": ["Weil die Bahn mehr Züge fahren ließ.", "Weil alle Ferien am selben Tag begannen.", "Weil Heiligabend auf einen Donnerstag fiel."], "c": 2},
+        {"q": "Was sah Lena in der App DB Navigator?", "o": ["Wie voll ihr Zug voraussichtlich sein würde", "Wie das Wetter in Berlin war", "Wo es Staus gab"], "c": 0},
+        {"q": "Wie waren die Straßen an Heiligabend selbst?", "o": ["Voller als sonst", "Meist deutlich leerer", "Wegen Schnee gesperrt"], "c": 1}
+      ]
+    },
+    "B2": {
+      "titel": "Wann die Weihnachtsreise am stressigsten war",
+      "absaetze": [
+        "Als Lena im Dezember 2026 ihre Fahrt von München zu den Eltern nach Berlin plante, wusste sie, dass sie nicht die Einzige war. Kurz vor Weihnachten wurden Millionen Reisende auf Schiene, Straße und in der Luft erwartet. In fünf Bundesländern war der letzte Schultag bereits der 18. Dezember, in den übrigen begannen die Weihnachtsferien am 23. Dezember.",
+        "Da Heiligabend auf einen Donnerstag fiel, *verteilten* sich die Reisen auf mehrere Tage, was nach Angaben der Deutschen Bahn für etwas Entspannung sorgte. Am stärksten gefragt waren dennoch der 22., der 23. und der 27. Dezember, vor allem auf den ICE- und Intercity-Verbindungen ab München nach Berlin, Frankfurt und Köln. Empfohlen wurde, früh zu buchen, einen Sitzplatz zu reservieren und auf *Randzeiten* auszuweichen, also sehr früh am Morgen oder spät am Abend zu fahren.",
+        "Auf den Autobahnen sah der ADAC ein hohes *Staurisiko* am 22. und 23. Dezember, am Sonntag nach Weihnachten sowie am Ende der Ferien, am 2. und 3. Januar. Wer zeitlich flexibel war, sollte weniger stark *frequentierte* Reisezeiten wählen. An Heiligabend selbst waren die Straßen dagegen meist deutlich leerer.",
+        "Auch die Flughäfen rechneten mit großem Andrang. München erwartete in den bayerischen Ferien 1,8 Millionen Passagiere, der Hauptstadtflughafen BER rund 840.000 über die Feiertage und den *Jahreswechsel*. An beiden Standorten galt der 3. Januar als stärkster Tag, mit etwa 113.000 Reisenden in München und rund 76.000 am BER."
+      ],
+      "woerter": [
+        {"de": "sich verteilen", "en": "to be spread out", "tr": "dağılmak, yayılmak", "sq": "shpërndahem", "uk": "розподілятися", "ar": "يتوزّع", "fa": "پخش شدن، تقسیم شدن"},
+        {"de": "die Randzeit", "en": "off-peak time (early or late)", "tr": "yoğun olmayan saat (erken veya geç)", "sq": "ora jashtë pikut (herët ose vonë)", "uk": "непіковий час (рано або пізно)", "ar": "وقت خارج الذروة (باكرًا أو متأخرًا)", "fa": "ساعات غیر اوج (صبح زود یا دیروقت)"},
+        {"de": "das Staurisiko", "en": "risk of traffic jams", "tr": "trafik sıkışıklığı riski", "sq": "rreziku i bllokimeve të trafikut", "uk": "ризик заторів", "ar": "خطر الازدحام المروري", "fa": "خطر ترافیک"},
+        {"de": "frequentiert", "en": "busy, frequented", "tr": "yoğun kullanılan", "sq": "i frekuentuar", "uk": "завантажений, відвідуваний", "ar": "مزدحم، كثير الارتياد", "fa": "پرتردد"},
+        {"de": "der Jahreswechsel", "en": "turn of the year, New Year", "tr": "yılbaşı, yıl dönümü geçişi", "sq": "ndërrimi i vitit", "uk": "зміна року, Новий рік", "ar": "رأس السنة، انتقال العام", "fa": "تحویل سال"}
+      ],
+      "fragen": [
+        {"q": "Was wurde Bahnreisenden empfohlen?", "o": ["Erst am Bahnhof eine Fahrkarte zu kaufen", "Früh zu buchen und auf Randzeiten auszuweichen", "Nur am 23. Dezember zu fahren"], "c": 1},
+        {"q": "Wann sah der ADAC kein besonders hohes Staurisiko?", "o": ["An Heiligabend", "Am Sonntag nach Weihnachten", "Am 2. und 3. Januar"], "c": 0},
+        {"q": "Welcher Tag war an den Flughäfen München und BER der stärkste?", "o": ["Der 23. Dezember", "Der 27. Dezember", "Der 3. Januar"], "c": 2}
+      ]
+    },
+    "C1": {
+      "titel": "Millionen unterwegs: das Nadelöhr Weihnachten",
+      "absaetze": [
+        "Wer im Dezember 2026, wie Lena, von München zu den Eltern nach Berlin wollte, musste sich auf einen der verkehrsreichsten Abschnitte des Jahres einstellen. Millionen Menschen machten sich kurz vor Weihnachten auf den Weg; in Hamburg, Schleswig-Holstein, Mecklenburg-Vorpommern, Sachsen-Anhalt und im Saarland hatte der Unterricht bereits am 18. Dezember geendet, während die übrigen Bundesländer erst am 23. Dezember in die Ferien starteten.",
+        "Dass Heiligabend auf einen Donnerstag fiel, trug dazu bei, den *Andrang* zu *entzerren*: Die Bahn sprach von „etwas Entspannung“, da sich die Reisen auf mehrere Tage verteilten. Am 22., 23. und 27. Dezember rechnete sie gleichwohl mit den meisten Fahrgästen, wobei sich die Strecken von München nach Berlin, Frankfurt und Köln als *Nadelöhr* erweisen dürften. Wer sicher sitzen wolle, solle früh buchen und reservieren, hieß es; die erwartete Auslastung lasse sich zudem schon vorab in der App ablesen. Wer zeitlich ungebunden sei, könne auf Züge am frühen Morgen oder am späten Abend ausweichen.",
+        "Auf den Straßen *zeichnete* sich ein ähnliches Bild ab. Der ADAC erwartete Staus vor allem kurz vor dem Fest, am Sonntag danach und zum Ferienende am 2. und 3. Januar, während Heiligabend selbst meist erstaunlich ruhig verlief. Der Rat des Automobilclubs lautete, man solle, sofern es die Pläne erlaubten, auf weniger belastete Zeiten ausweichen.",
+        "An den Flughäfen wurde es ebenfalls eng. München rechnete in den bayerischen Ferien mit 1,8 Millionen Passagieren, der BER mit rund 840.000; Spitzentag war jeweils der 3. Januar. Düsseldorf hatte allein am Wochenende vor dem Fest rund 157.000 Reisende erwartet. Selbst an Heiligabend war man nicht zwingend an den Boden gebunden: In München starteten die letzten Flüge erst gegen 22:15 Uhr. Wer all das bedachte, früh plante und etwas *Gelassenheit* mitbrachte, kam vermutlich entspannter an als jemand, der glaubte, Weihnachten ließe sich spontan erreichen."
+      ],
+      "woerter": [
+        {"de": "der Andrang", "en": "crush, rush (of people)", "tr": "izdiham, kalabalık", "sq": "dyndja, turma", "uk": "наплив, натовп", "ar": "الازدحام، التدافع", "fa": "هجوم جمعیت، ازدحام"},
+        {"de": "entzerren", "en": "to spread out, to ease", "tr": "yaymak, yoğunluğu azaltmak", "sq": "shpërndaj, lehtësoj", "uk": "розвантажувати, розосереджувати", "ar": "يخفّف التكدّس، يوزّع", "fa": "پخش کردن، از تراکم کاستن"},
+        {"de": "das Nadelöhr", "en": "bottleneck", "tr": "darboğaz", "sq": "gryka e ngushtë", "uk": "вузьке місце", "ar": "عنق الزجاجة", "fa": "گلوگاه"},
+        {"de": "sich abzeichnen (zeichnete sich … ab)", "en": "to emerge, to become apparent", "tr": "belirginleşmek, ortaya çıkmak", "sq": "duket qartë, shfaqet", "uk": "вимальовуватися", "ar": "يتّضح، يلوح", "fa": "نمایان شدن"},
+        {"de": "die Gelassenheit", "en": "composure, calm", "tr": "sakinlik, soğukkanlılık", "sq": "qetësia", "uk": "спокій, незворушність", "ar": "رباطة الجأش، الهدوء", "fa": "آرامش، خونسردی"}
+      ],
+      "fragen": [
+        {"q": "Wodurch wurde der Andrang etwas entzerrt?", "o": ["Durch zusätzliche Züge nach Berlin", "Dadurch, dass Heiligabend auf einen Donnerstag fiel", "Durch kürzere Ferien in allen Bundesländern"], "c": 1},
+        {"q": "Was riet der ADAC?", "o": ["Auf weniger belastete Zeiten auszuweichen, wenn möglich", "Nur an Heiligabend zu fahren", "Lieber zu fliegen als Auto zu fahren"], "c": 0},
+        {"q": "Wer kam vermutlich entspannter an?", "o": ["Wer spontan losfuhr", "Wer am 3. Januar flog", "Wer früh plante und gelassen blieb"], "c": 2}
+      ]
+    }
+  }
+}

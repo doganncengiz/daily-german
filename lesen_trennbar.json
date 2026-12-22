@@ -16150,5 +16150,436 @@
     "fa": "تعیین کردن"
    }
   ]
+ },
+ "weihnachtspost": {
+  "A1": [
+   {
+    "p": 1,
+    "s": 6,
+    "verb": "kommt",
+    "particle": "an",
+    "lemma": "ankommen",
+    "en": "arrive",
+    "tr": "varmak, ulaşmak",
+    "sq": "arrij, mbërrij",
+    "uk": "прибувати",
+    "ar": "وصل",
+    "fa": "رسیدن"
+   },
+   {
+    "p": 2,
+    "s": 5,
+    "verb": "kommt",
+    "particle": "an",
+    "lemma": "ankommen",
+    "en": "arrive",
+    "tr": "varmak, ulaşmak",
+    "sq": "arrij, mbërrij",
+    "uk": "прибувати",
+    "ar": "وصل",
+    "fa": "رسیدن"
+   }
+  ],
+  "A2": [
+   {
+    "p": 1,
+    "s": 6,
+    "verb": "gab",
+    "particle": "ab",
+    "lemma": "abgeben",
+    "en": "hand in, drop off",
+    "tr": "teslim etmek",
+    "sq": "dorëzoj",
+    "uk": "здавати",
+    "ar": "سلّم",
+    "fa": "تحویل دادن"
+   },
+   {
+    "p": 2,
+    "s": 4,
+    "verb": "kommt",
+    "particle": "an",
+    "lemma": "ankommen",
+    "en": "arrive",
+    "tr": "varmak, ulaşmak",
+    "sq": "arrij, mbërrij",
+    "uk": "прибувати",
+    "ar": "وصل",
+    "fa": "رسیدن"
+   }
+  ],
+  "B1": [
+   {
+    "p": 1,
+    "s": 3,
+    "verb": "setzte",
+    "particle": "ein",
+    "lemma": "einsetzen",
+    "en": "deploy, use",
+    "tr": "görevlendirmek, kullanmak",
+    "sq": "angazhoj, përdor",
+    "uk": "залучати, задіювати",
+    "ar": "استعان بـ، شغّل",
+    "fa": "به کار گرفتن"
+   }
+  ],
+  "B2": [
+   {
+    "p": 0,
+    "s": 6,
+    "verb": "nahmen",
+    "particle": "an",
+    "lemma": "annehmen",
+    "en": "accept",
+    "tr": "kabul etmek",
+    "sq": "pranoj",
+    "uk": "приймати",
+    "ar": "قبل",
+    "fa": "پذیرفتن"
+   },
+   {
+    "p": 3,
+    "s": 1,
+    "verb": "liefen",
+    "particle": "ab",
+    "lemma": "ablaufen",
+    "en": "expire, run out",
+    "tr": "süresi dolmak",
+    "sq": "skadoj",
+    "uk": "закінчуватися",
+    "ar": "انتهت المهلة",
+    "fa": "منقضی شدن"
+   },
+   {
+    "p": 3,
+    "s": 2,
+    "verb": "griff",
+    "particle": "zurück",
+    "lemma": "zurückgreifen",
+    "en": "fall back on, use",
+    "tr": "başvurmak, yararlanmak",
+    "sq": "i drejtohem, përdor",
+    "uk": "вдаватися до, використовувати",
+    "ar": "لجأ إلى، استعان بـ",
+    "fa": "متوسل شدن، استفاده کردن"
+   }
+  ],
+  "C1": [
+   {
+    "p": 0,
+    "s": 3,
+    "verb": "setzte",
+    "particle": "ein",
+    "lemma": "einsetzen",
+    "en": "deploy, use",
+    "tr": "görevlendirmek, kullanmak",
+    "sq": "angazhoj, përdor",
+    "uk": "залучати, задіювати",
+    "ar": "استعان بـ، شغّل",
+    "fa": "به کار گرفتن"
+   },
+   {
+    "p": 1,
+    "s": 4,
+    "verb": "nahm",
+    "particle": "an",
+    "particleS": 5,
+    "lemma": "annehmen",
+    "en": "accept",
+    "tr": "kabul etmek",
+    "sq": "pranoj",
+    "uk": "приймати",
+    "ar": "قبل",
+    "fa": "پذیرفتن"
+   },
+   {
+    "p": 2,
+    "s": 2,
+    "verb": "ging",
+    "particle": "ein",
+    "particleIndex": 1,
+    "lemma": "eingehen",
+    "en": "take (a risk)",
+    "tr": "(risk) almak",
+    "sq": "marr (rrezik)",
+    "uk": "йти на (ризик)",
+    "ar": "خاطر، تحمّل (مخاطرة)",
+    "fa": "(ریسک) کردن"
+   },
+   {
+    "p": 3,
+    "s": 1,
+    "verb": "wich",
+    "particle": "aus",
+    "lemma": "ausweichen",
+    "en": "switch to (an alternative)",
+    "tr": "başka seçeneğe yönelmek",
+    "sq": "kaloj në një alternativë",
+    "uk": "переходити на інший варіант",
+    "ar": "لجأ إلى بديل",
+    "fa": "به گزینه دیگری روی آوردن"
+   }
+  ]
+ },
+ "heiligabend": {
+  "A1": [
+   {
+    "p": 1,
+    "s": 2,
+    "verb": "bereitet",
+    "particle": "vor",
+    "lemma": "vorbereiten",
+    "en": "prepare",
+    "tr": "hazırlamak",
+    "sq": "përgatit",
+    "uk": "готувати",
+    "ar": "حضّر، أعدّ",
+    "fa": "آماده کردن"
+   }
+  ],
+  "B1": [
+   {
+    "p": 1,
+    "s": 1,
+    "verb": "gaben",
+    "particle": "an",
+    "particleIndex": 0,
+    "lemma": "angeben",
+    "en": "state, give",
+    "tr": "belirtmek",
+    "sq": "jap, tregoj",
+    "uk": "вказувати",
+    "ar": "ذكر، أدلى",
+    "fa": "ذکر کردن"
+   }
+  ],
+  "B2": [
+   {
+    "p": 1,
+    "s": 0,
+    "verb": "legte",
+    "particle": "nahe",
+    "lemma": "nahelegen",
+    "en": "suggest",
+    "tr": "akla getirmek, işaret etmek",
+    "sq": "sugjeroj",
+    "uk": "наводити на думку",
+    "ar": "أوحى، أشار إلى",
+    "fa": "نشان دادن، القا کردن"
+   },
+   {
+    "p": 1,
+    "s": 1,
+    "verb": "gaben",
+    "particle": "an",
+    "lemma": "angeben",
+    "en": "state, give",
+    "tr": "belirtmek",
+    "sq": "jap, tregoj",
+    "uk": "вказувати",
+    "ar": "ذكر، أدلى",
+    "fa": "ذکر کردن"
+   },
+   {
+    "p": 2,
+    "s": 2,
+    "verb": "wirkt",
+    "particle": "aus",
+    "lemma": "sich auswirken",
+    "en": "have an effect",
+    "tr": "etkilemek",
+    "sq": "ndikoj",
+    "uk": "впливати",
+    "ar": "أثّر",
+    "fa": "تأثیر گذاشتن"
+   }
+  ],
+  "C1": [
+   {
+    "p": 0,
+    "s": 1,
+    "verb": "stand",
+    "particle": "fest",
+    "lemma": "feststehen",
+    "en": "be fixed, be certain",
+    "tr": "kesinleşmek",
+    "sq": "jam i përcaktuar",
+    "uk": "бути визначеним",
+    "ar": "تقرّر، ثبت",
+    "fa": "قطعی شدن"
+   },
+   {
+    "p": 2,
+    "s": 0,
+    "verb": "führen",
+    "particle": "zurück",
+    "lemma": "zurückführen",
+    "en": "attribute to, trace back to",
+    "tr": "bağlamak, -e dayandırmak",
+    "sq": "ia atribuoj",
+    "uk": "пояснювати (чимось), пов'язувати з",
+    "ar": "عزا إلى",
+    "fa": "نسبت دادن به"
+   },
+   {
+    "p": 2,
+    "s": 2,
+    "verb": "kommt",
+    "particle": "Hinzu",
+    "lemma": "hinzukommen",
+    "en": "be added, come on top",
+    "tr": "eklenmek",
+    "sq": "shtohem",
+    "uk": "додаватися",
+    "ar": "أُضيف",
+    "fa": "اضافه شدن"
+   },
+   {
+    "p": 2,
+    "s": 5,
+    "verb": "hinge",
+    "particle": "ab",
+    "lemma": "abhängen",
+    "en": "depend on",
+    "tr": "bağlı olmak",
+    "sq": "varem",
+    "uk": "залежати",
+    "ar": "توقّف على",
+    "fa": "بستگی داشتن"
+   }
+  ]
+ },
+ "weihnachtsreise": {
+  "A1": [
+   {
+    "p": 2,
+    "s": 7,
+    "verb": "sitzt",
+    "particle": "zusammen",
+    "lemma": "zusammensitzen",
+    "en": "sit together",
+    "tr": "birlikte oturmak",
+    "sq": "rri ulur me të tjerët",
+    "uk": "сидіти разом",
+    "ar": "يجلس مع الآخرين",
+    "fa": "با هم نشستن"
+   }
+  ],
+  "B1": [
+   {
+    "p": 2,
+    "s": 1,
+    "verb": "wich",
+    "particle": "aus",
+    "lemma": "ausweichen",
+    "en": "switch to (an alternative)",
+    "tr": "başka seçeneğe yönelmek",
+    "sq": "kaloj në një alternativë",
+    "uk": "переходити на інший варіант",
+    "ar": "لجأ إلى بديل",
+    "fa": "به گزینه دیگری روی آوردن"
+   }
+  ],
+  "C1": [
+   {
+    "p": 1,
+    "s": 0,
+    "verb": "trug",
+    "particle": "bei",
+    "lemma": "beitragen",
+    "en": "contribute",
+    "tr": "katkıda bulunmak",
+    "sq": "kontribuoj",
+    "uk": "сприяти",
+    "ar": "ساهم",
+    "fa": "کمک کردن، سهم داشتن"
+   },
+   {
+    "p": 2,
+    "s": 0,
+    "verb": "zeichnete",
+    "particle": "ab",
+    "lemma": "sich abzeichnen",
+    "en": "become apparent",
+    "tr": "belli olmaya başlamak",
+    "sq": "bëhem i dukshëm",
+    "uk": "вимальовуватися",
+    "ar": "اتّضح تدريجيًا",
+    "fa": "آشکار شدن"
+   },
+   {
+    "p": 3,
+    "s": 6,
+    "verb": "kam",
+    "particle": "an",
+    "lemma": "ankommen",
+    "en": "arrive",
+    "tr": "varmak, ulaşmak",
+    "sq": "arrij, mbërrij",
+    "uk": "прибувати",
+    "ar": "وصل",
+    "fa": "رسیدن"
+   }
+  ]
+ },
+ "erreichbar": {
+  "A1": [
+   {
+    "p": 2,
+    "s": 3,
+    "verb": "macht",
+    "particle": "aus",
+    "lemma": "ausmachen",
+    "en": "switch off",
+    "tr": "kapatmak",
+    "sq": "fik",
+    "uk": "вимикати",
+    "ar": "أطفأ",
+    "fa": "خاموش کردن"
+   }
+  ],
+  "A2": [
+   {
+    "p": 2,
+    "s": 6,
+    "verb": "machte",
+    "particle": "aus",
+    "lemma": "ausmachen",
+    "en": "switch off",
+    "tr": "kapatmak",
+    "sq": "fik",
+    "uk": "вимикати",
+    "ar": "أطفأ",
+    "fa": "خاموش کردن"
+   },
+   {
+    "p": 2,
+    "s": 7,
+    "verb": "rief",
+    "particle": "an",
+    "lemma": "anrufen",
+    "en": "call, phone",
+    "tr": "telefon etmek, aramak",
+    "sq": "telefonoj",
+    "uk": "телефонувати",
+    "ar": "اتصل هاتفيًا",
+    "fa": "تلفن زدن"
+   }
+  ],
+  "B1": [
+   {
+    "p": 2,
+    "s": 0,
+    "verb": "bereitete",
+    "particle": "vor",
+    "lemma": "sich vorbereiten",
+    "en": "prepare",
+    "tr": "hazırlanmak",
+    "sq": "përgatitem",
+    "uk": "готуватися",
+    "ar": "استعدّ",
+    "fa": "آماده شدن"
+   }
+  ]
  }
 }

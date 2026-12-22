@@ -1,0 +1,432 @@
+{
+  "id": "weihnachtspost",
+  "kurz": "Weihnachtspost",
+  "untertitel": "Bis wann Pakete vor Heiligabend auf den Weg müssen",
+  "datum": "2026-12-19",
+  "artikel": "Freizeit",
+  "bereich": "Feste und Bräuche",
+  "texte": {
+    "A1": {
+      "titel": "Ein Paket für Oma",
+      "absaetze": [
+        "Es ist Dezember 2026. Lena wohnt in Leipzig. Ihre Oma wohnt in Hamburg. Lena hat ein *Geschenk* für Oma: einen warmen Schal. Sie will das Geschenk mit der Post *schicken*.",
+        "Aber die Zeit ist knapp. *Heiligabend* ist am Donnerstag, dem 24. Dezember. Lena packt den Schal in ein *Paket*. Bei DHL kann sie das Paket bis Montag, den 21. Dezember, abgeben. Dann kommt es wahrscheinlich bis Heiligabend an. Lena geht lieber schon am Samstag zur Post.",
+        "Lenas Freund Tom ist spät dran. Er will ein Paket nach Spanien schicken. Für die meisten Länder in Europa ist es schon zu spät. Lena sagt: Schick doch einen *Gutschein* per E-Mail! Der kommt sofort an."
+      ],
+      "woerter": [
+        {
+          "de": "das Geschenk",
+          "en": "gift, present",
+          "tr": "hediye",
+          "sq": "dhurata",
+          "uk": "подарунок",
+          "ar": "الهدية",
+          "fa": "هدیه"
+        },
+        {
+          "de": "schicken",
+          "en": "to send",
+          "tr": "göndermek",
+          "sq": "dërgoj",
+          "uk": "надсилати",
+          "ar": "يرسل",
+          "fa": "فرستادن"
+        },
+        {
+          "de": "der Heiligabend",
+          "en": "Christmas Eve",
+          "tr": "Noel arifesi",
+          "sq": "nata e Krishtlindjes",
+          "uk": "Святвечір",
+          "ar": "ليلة عيد الميلاد",
+          "fa": "شب کریسمس"
+        },
+        {
+          "de": "das Paket",
+          "en": "parcel, package",
+          "tr": "koli, paket",
+          "sq": "pakoja",
+          "uk": "посилка",
+          "ar": "الطرد",
+          "fa": "بسته"
+        },
+        {
+          "de": "der Gutschein",
+          "en": "gift voucher",
+          "tr": "hediye çeki",
+          "sq": "kuponi dhuratë",
+          "uk": "подарунковий сертифікат",
+          "ar": "قسيمة الهدية",
+          "fa": "کارت هدیه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was will Lena ihrer Oma schicken?",
+          "o": [
+            "Einen Brief",
+            "Einen Schal",
+            "Ein Buch"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Bis wann kann Lena das Paket bei DHL abgeben?",
+          "o": [
+            "Bis Montag, den 21. Dezember",
+            "Bis Donnerstag, den 24. Dezember",
+            "Bis Freitag, den 18. Dezember"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was rät Lena ihrem Freund Tom?",
+          "o": [
+            "Er soll nach Spanien fahren.",
+            "Er soll das Paket am Dienstag schicken.",
+            "Er soll einen Gutschein per E-Mail schicken."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Kurz vor Weihnachten zur Post",
+      "absaetze": [
+        "Im Dezember 2026 wollte Lena aus Leipzig ein Geschenk an ihre Oma in Hamburg schicken. Heiligabend war an einem Donnerstag, und die Paketdienste hatten feste *Fristen*. Lena wusste, dass sie sich *beeilen* musste.",
+        "Bei Hermes war Samstag, der 19. Dezember, der letzte Tag. Bei DHL hatte man noch bis Montag, den 21. Dezember, Zeit. Bei DPD und GLS ging es am Montag nur bis 12 Uhr. Lena wollte aber kein Risiko eingehen. Sie *gab* ihr Paket schon am Samstag in einem PaketShop ab, weil die Termine keine Garantie waren. So konnte sie mit einer *Zustellung* bis Heiligabend rechnen.",
+        "Ihr Freund Tom hatte ein anderes Problem. Er wollte ein Paket ins *Ausland* schicken, nach Spanien. Für die meisten Länder in Europa war es schon zu spät. Deshalb kaufte er einen Gutschein und schickte ihn per E-Mail. Wenn man etwas per E-Mail schickt, kommt es garantiert pünktlich an."
+      ],
+      "woerter": [
+        {
+          "de": "die Frist",
+          "en": "deadline",
+          "tr": "son tarih, süre",
+          "sq": "afati",
+          "uk": "термін, кінцевий строк",
+          "ar": "المهلة",
+          "fa": "مهلت"
+        },
+        {
+          "de": "sich beeilen",
+          "en": "to hurry",
+          "tr": "acele etmek",
+          "sq": "nxitoj",
+          "uk": "поспішати",
+          "ar": "يستعجل",
+          "fa": "عجله کردن"
+        },
+        {
+          "de": "abgeben (gab … ab)",
+          "en": "to hand in, to drop off",
+          "tr": "teslim etmek",
+          "sq": "dorëzoj",
+          "uk": "здавати, віддавати",
+          "ar": "يسلّم",
+          "fa": "تحویل دادن"
+        },
+        {
+          "de": "die Zustellung",
+          "en": "delivery",
+          "tr": "teslimat",
+          "sq": "dorëzimi, shpërndarja",
+          "uk": "доставка",
+          "ar": "التوصيل",
+          "fa": "تحویل مرسوله"
+        },
+        {
+          "de": "das Ausland",
+          "en": "abroad, foreign countries",
+          "tr": "yurt dışı",
+          "sq": "jashtë vendit",
+          "uk": "закордон",
+          "ar": "الخارج",
+          "fa": "خارج از کشور"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum musste Lena sich beeilen?",
+          "o": [
+            "Weil die Post im Dezember geschlossen war.",
+            "Weil die Paketdienste feste Fristen hatten.",
+            "Weil ihre Oma umziehen wollte."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum gab Lena ihr Paket schon am Samstag ab?",
+          "o": [
+            "Weil DHL am Montag geschlossen war.",
+            "Weil sie am Montag arbeiten musste.",
+            "Weil die Termine keine Garantie waren."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was war Toms Problem?",
+          "o": [
+            "Für Spanien war es schon zu spät.",
+            "Er hatte kein Geld für ein Geschenk.",
+            "Er fand keinen PaketShop."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Die stressigste Zeit des Jahres",
+      "absaetze": [
+        "Für die Paketdienste in Deutschland sind die Wochen vor Weihnachten die stressigste Zeit des Jahres. Das merkte auch Lena aus Leipzig, die im Dezember 2026 ihrer Oma in Hamburg einen warmen Schal schenken wollte. Weil Heiligabend auf einen Donnerstag fiel, musste sie genau auf die Termine achten, die die Paketdienste genannt hatten.",
+        "Schon Anfang Dezember, in der sogenannten Black Week, meldete DHL einen neuen *Rekord*: Innerhalb von 24 Stunden *sortierte* das Unternehmen in Deutschland rund 13 Millionen *Sendungen*. An einem normalen Arbeitstag sind es etwa 7,5 Millionen. Damit es diese Mengen schaffte, setzte DHL 11.000 zusätzliche *Fahrzeuge* und mehr als 10.000 *Aushilfskräfte* ein.",
+        "Lena brachte ihr Paket deshalb früh zur Post. Bei Hermes war Samstag, der 19. Dezember, der letzte Tag, bei DHL Montag, der 21. Dezember. Wer noch später dran war, konnte am Dienstag bei DHL einen teuren Expressversand buchen. Wichtig war aber: Alle Termine waren nur Empfehlungen und keine Garantie. Ihr Freund Tom, der ein Paket nach Spanien schicken wollte, hatte weniger Glück: Für die meisten Länder in Europa waren die Fristen schon vorbei. Er schickte stattdessen einen Gutschein per E-Mail, der garantiert pünktlich ankam."
+      ],
+      "woerter": [
+        {
+          "de": "der Rekord",
+          "en": "record (best result so far)",
+          "tr": "rekor",
+          "sq": "rekordi",
+          "uk": "рекорд",
+          "ar": "الرقم القياسي",
+          "fa": "رکورد"
+        },
+        {
+          "de": "sortieren",
+          "en": "to sort",
+          "tr": "ayıklamak, tasnif etmek",
+          "sq": "rendit, sortoj",
+          "uk": "сортувати",
+          "ar": "يفرز",
+          "fa": "مرتب کردن، تفکیک کردن"
+        },
+        {
+          "de": "die Sendung",
+          "en": "shipment, item of mail",
+          "tr": "gönderi",
+          "sq": "dërgesa",
+          "uk": "відправлення",
+          "ar": "الشحنة",
+          "fa": "مرسوله"
+        },
+        {
+          "de": "das Fahrzeug",
+          "en": "vehicle",
+          "tr": "araç",
+          "sq": "automjeti",
+          "uk": "транспортний засіб",
+          "ar": "المركبة",
+          "fa": "وسیله نقلیه"
+        },
+        {
+          "de": "die Aushilfskraft",
+          "en": "temporary worker",
+          "tr": "geçici işçi",
+          "sq": "punonjësi i përkohshëm",
+          "uk": "тимчасовий працівник",
+          "ar": "العامل المؤقت",
+          "fa": "نیروی کمکی موقت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welchen Rekord meldete DHL in der Black Week?",
+          "o": [
+            "Rund 13 Millionen Sendungen in 24 Stunden",
+            "Rund 7,5 Millionen Sendungen in einer Woche",
+            "Rund 10.000 Sendungen pro Stunde"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie schaffte DHL die großen Mengen?",
+          "o": [
+            "Mit längeren Öffnungszeiten der Filialen",
+            "Mit zusätzlichen Fahrzeugen und Aushilfskräften",
+            "Mit Paketen, die erst nach Weihnachten ankamen"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was konnte man am Dienstag noch tun?",
+          "o": [
+            "Ein Paket kostenlos bei Hermes abgeben",
+            "Ein Paket nach Spanien schicken",
+            "Einen teuren Expressversand bei DHL buchen"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Wettlauf gegen den Kalender",
+      "absaetze": [
+        "Wer im Dezember 2026 Geschenke per Post verschicken wollte, musste sich nach einem engen Zeitplan richten. Da Heiligabend auf einen Donnerstag fiel, nannten die *Paketdienste* unterschiedliche Fristen, bis zu denen eine Sendung abgegeben sein sollte. Bei Hermes endete die Frist bereits am Samstag, dem 19. Dezember; wer sein Paket bis dahin in einem PaketShop abgab, konnte mit einer Zustellung bis Heiligabend rechnen. Bei DHL galt Montag, der 21. Dezember, als letzter Termin, und zwar für Pakete wie für Briefe. Auch DPD und GLS nahmen am Montag noch Pakete an, allerdings nur bis 12 Uhr.",
+        "Wer es besonders eilig hatte, konnte am Dienstag bei DHL noch einen *Expressversand* buchen, der allerdings deutlich teurer war. Zu beachten war außerdem, dass alle genannten Termine lediglich Empfehlungen darstellten und nicht *verbindlich* waren. Lena aus Leipzig, die ihrer Oma in Hamburg einen Schal schenken wollte, brachte ihr Paket deshalb schon am Samstag zur Post.",
+        "Wie groß das *Aufkommen* in der Vorweihnachtszeit ist, zeigte bereits die Black Week Anfang Dezember: Damals wurden bei DHL innerhalb von 24 Stunden rund 13 Millionen Sendungen sortiert – fast doppelt so viele wie an einem normalen Arbeitstag mit etwa 7,5 Millionen. Eingesetzt wurden dafür 11.000 zusätzliche Fahrzeuge und mehr als 10.000 Aushilfskräfte.",
+        "Für Sendungen ins Ausland kamen solche Überlegungen meist zu spät: Für die meisten europäischen Länder *liefen* die Fristen schon vorher ab. Lenas Freund Tom griff daher auf einen Gutschein per E-Mail zurück, der garantiert pünktlich ankam."
+      ],
+      "woerter": [
+        {
+          "de": "der Paketdienst",
+          "en": "parcel delivery service",
+          "tr": "kargo şirketi",
+          "sq": "shërbimi i pakove",
+          "uk": "служба доставки посилок",
+          "ar": "شركة توصيل الطرود",
+          "fa": "شرکت پست و ارسال بسته"
+        },
+        {
+          "de": "der Expressversand",
+          "en": "express shipping",
+          "tr": "ekspres gönderim",
+          "sq": "dërgesa ekspres",
+          "uk": "експрес-доставка",
+          "ar": "الشحن السريع",
+          "fa": "ارسال سریع (اکسپرس)"
+        },
+        {
+          "de": "verbindlich",
+          "en": "binding",
+          "tr": "bağlayıcı",
+          "sq": "detyrues",
+          "uk": "обов'язковий",
+          "ar": "مُلزِم",
+          "fa": "الزام‌آور"
+        },
+        {
+          "de": "das Aufkommen",
+          "en": "volume (of shipments)",
+          "tr": "hacim, yoğunluk",
+          "sq": "vëllimi",
+          "uk": "обсяг",
+          "ar": "الحجم (حجم الشحنات)",
+          "fa": "حجم (مرسولات)"
+        },
+        {
+          "de": "ablaufen (lief … ab)",
+          "en": "to expire, to run out",
+          "tr": "süresi dolmak",
+          "sq": "skadoj",
+          "uk": "спливати, закінчуватися",
+          "ar": "ينتهي (موعد)",
+          "fa": "منقضی شدن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welche Bedeutung hatten die Termine der Paketdienste?",
+          "o": [
+            "Sie garantierten die Zustellung bis Heiligabend.",
+            "Sie galten nur für Briefe.",
+            "Sie waren unverbindliche Empfehlungen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was unterschied DPD und GLS von DHL am Montag?",
+          "o": [
+            "Sie nahmen Pakete nur bis 12 Uhr an.",
+            "Sie nahmen gar keine Pakete mehr an.",
+            "Sie boten einen kostenlosen Expressversand an."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was zeigt der Vergleich aus der Black Week?",
+          "o": [
+            "DHL sortierte weniger Sendungen als üblich.",
+            "An einem Rekordtag wurden fast doppelt so viele Sendungen sortiert wie an einem normalen Arbeitstag.",
+            "An normalen Tagen werden 13 Millionen Sendungen sortiert."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Wenn der Kalender die Geschenke diktiert",
+      "absaetze": [
+        "Alle Jahre wieder wird die Vorweihnachtszeit zur *Hochsaison* der Paketdienste, und 2026 bildete keine Ausnahme. Schon in der Black Week Anfang Dezember meldete DHL einen Rekord: Binnen 24 Stunden seien in Deutschland rund 13 Millionen Sendungen sortiert worden, während an einem gewöhnlichen Arbeitstag etwa 7,5 Millionen anfielen. Um diese Mengen zu *bewältigen*, setzte das Unternehmen 11.000 zusätzliche Fahrzeuge und mehr als 10.000 Aushilfskräfte ein. Dass ein System, das das Jahr über kaum auffällt, gerade dann unter Druck gerät, wenn alle zugleich etwas verschicken wollen, liegt in der Natur der Sache.",
+        "Entsprechend knapp bemessen waren die Fristen, zumal Heiligabend auf einen Donnerstag fiel. Als *Stichtag* nannte Hermes bereits Samstag, den 19. Dezember: Wer sein Paket bis dahin in einem PaketShop abgebe, könne mit einer Zustellung bis Heiligabend rechnen. DHL nahm Pakete und Briefe noch bis Montag, den 21. Dezember, an, DPD und GLS am selben Tag immerhin bis 12 Uhr. Wem selbst das nicht genügte, dem blieb am Dienstag noch der kostspielige Expressversand von DHL.",
+        "Bei alledem handelte es sich freilich um Empfehlungen, nicht um Garantien. Wer *auf Nummer sicher gehen* wollte, hätte sein Paket also lieber früher als später aufgeben sollen – so wie Lena aus Leipzig, die den Schal für ihre Oma in Hamburg schon am Samstag zur Post brachte, statt bis zum letzten Termin zu warten. Wer sich hingegen auf den letzten Termin verließ, ging ein Risiko ein, das sich kaum hätte kalkulieren lassen.",
+        "Für Sendungen ins Ausland war die Frage ohnehin meist entschieden, denn für die meisten europäischen Länder waren die Fristen längst *verstrichen*. Lenas Freund Tom, der ein Paket nach Spanien hatte schicken wollen, wich deshalb auf eine Lösung aus, die ganz ohne Zustellung auskommt: einen Gutschein per E-Mail, der garantiert pünktlich ankommt."
+      ],
+      "woerter": [
+        {
+          "de": "die Hochsaison",
+          "en": "peak season",
+          "tr": "yoğun sezon",
+          "sq": "sezoni i pikut",
+          "uk": "пік сезону",
+          "ar": "موسم الذروة",
+          "fa": "فصل اوج"
+        },
+        {
+          "de": "bewältigen",
+          "en": "to cope with, to handle",
+          "tr": "üstesinden gelmek",
+          "sq": "përballoj",
+          "uk": "впоратися",
+          "ar": "يتعامل مع، ينجز",
+          "fa": "از پس چیزی برآمدن"
+        },
+        {
+          "de": "der Stichtag",
+          "en": "cut-off date",
+          "tr": "son gün, kesin tarih",
+          "sq": "data përfundimtare",
+          "uk": "кінцева дата",
+          "ar": "الموعد النهائي",
+          "fa": "روز موعد مقرر"
+        },
+        {
+          "de": "auf Nummer sicher gehen",
+          "en": "to play it safe",
+          "tr": "işi sağlama almak",
+          "sq": "luaj pa rrezik, sigurohem",
+          "uk": "діяти напевно",
+          "ar": "يتوخّى الحذر",
+          "fa": "جانب احتیاط را گرفتن"
+        },
+        {
+          "de": "verstreichen",
+          "en": "to elapse, to pass (of time)",
+          "tr": "geçip gitmek",
+          "sq": "kalon (koha)",
+          "uk": "минати, спливати",
+          "ar": "ينقضي",
+          "fa": "سپری شدن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie wird die Vorweihnachtszeit für die Paketdienste beschrieben?",
+          "o": [
+            "Als ruhige Zeit vor dem Jahresende",
+            "Als Hochsaison mit Rekordmengen",
+            "Als Zeit, in der weniger Personal gebraucht wird"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was hätte jemand tun sollen, der auf Nummer sicher gehen wollte?",
+          "o": [
+            "Das Paket früher als zum letzten Termin aufgeben",
+            "Bis Dienstag warten und Expressversand buchen",
+            "Das Paket direkt ins Ausland schicken"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum wich Tom auf einen Gutschein per E-Mail aus?",
+          "o": [
+            "Weil seine Freundin keinen Schal wollte",
+            "Weil DHL keine Pakete nach Spanien annimmt",
+            "Weil die Fristen für die meisten europäischen Länder verstrichen waren"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

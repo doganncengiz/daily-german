@@ -16962,5 +16962,184 @@
     "fa": "داشتن، نشان دادن"
    }
   ]
+ },
+ "zwischendenjahren": {
+  "A1": [
+   {
+    "p": 3,
+    "s": 2,
+    "verb": "hängen",
+    "particle": "auf",
+    "lemma": "aufhängen",
+    "en": "hang up (washing)",
+    "tr": "asmak",
+    "sq": "var, shtrij (rrobat)",
+    "uk": "вішати",
+    "ar": "علّق، نشر (الغسيل)",
+    "fa": "آویزان کردن، پهن کردن (لباس)"
+   }
+  ],
+  "B1": [
+   {
+    "p": 0,
+    "s": 4,
+    "verb": "zählen",
+    "particle": "dazu",
+    "particleS": 5,
+    "lemma": "dazuzählen",
+    "en": "count in, include",
+    "tr": "dahil etmek, saymak",
+    "sq": "përfshij, numëroj edhe",
+    "uk": "зараховувати, додавати",
+    "ar": "أضاف إلى العدّ، احتسب",
+    "fa": "به حساب آوردن، اضافه کردن"
+   }
+  ],
+  "B2": [
+   {
+    "p": 1,
+    "s": 2,
+    "verb": "bleiben",
+    "particle": "übrig",
+    "lemma": "übrigbleiben",
+    "en": "be left over",
+    "tr": "geriye kalmak",
+    "sq": "mbetem",
+    "uk": "залишатися",
+    "ar": "يتبقّى",
+    "fa": "باقی ماندن"
+   },
+   {
+    "p": 1,
+    "s": 3,
+    "verb": "zogen",
+    "particle": "umher",
+    "lemma": "umherziehen",
+    "en": "roam about, wander around",
+    "tr": "dolaşıp durmak",
+    "sq": "endem përreth",
+    "uk": "блукати, бродити",
+    "ar": "تجوّل، هام",
+    "fa": "پرسه زدن، سرگردان گشتن"
+   }
+  ],
+  "C1": [
+   {
+    "p": 0,
+    "s": 0,
+    "verb": "fängt",
+    "particle": "ein",
+    "lemma": "einfangen",
+    "en": "capture (a mood)",
+    "tr": "yakalamak, yansıtmak (havayı)",
+    "sq": "kap, përcjell (atmosferën)",
+    "uk": "вловлювати, передавати (настрій)",
+    "ar": "التقط، جسّد (الأجواء)",
+    "fa": "به تصویر کشیدن (حال‌وهوا)"
+   },
+   {
+    "p": 1,
+    "s": 3,
+    "verb": "räucherte",
+    "particle": "aus",
+    "particleIndex": 0,
+    "lemma": "ausräuchern",
+    "en": "fumigate, smoke out",
+    "tr": "tütsüyle arındırmak",
+    "sq": "tymos, pastroj me tym",
+    "uk": "обкурювати",
+    "ar": "طهّر بالدخان، بخّر",
+    "fa": "با دود پاک کردن، بخور دادن"
+   },
+   {
+    "p": 1,
+    "s": 3,
+    "verb": "las",
+    "particle": "ab",
+    "lemma": "ablesen",
+    "en": "read off, tell from",
+    "tr": "okumak, anlamak",
+    "sq": "lexoj, kuptoj",
+    "uk": "зчитувати, бачити з",
+    "ar": "قرأ، استنتج من",
+    "fa": "خواندن، فهمیدن از"
+   },
+   {
+    "p": 2,
+    "s": 2,
+    "verb": "kam",
+    "particle": "hinzu",
+    "lemma": "hinzukommen",
+    "en": "be added, come on top",
+    "tr": "eklenmek",
+    "sq": "shtohem",
+    "uk": "додаватися",
+    "ar": "أُضيف",
+    "fa": "اضافه شدن"
+   }
+  ]
+ },
+ "silvester": {
+  "A1": [
+   {
+    "p": 0,
+    "s": 1,
+    "verb": "sehen",
+    "particle": "fern",
+    "lemma": "fernsehen",
+    "en": "watch TV",
+    "tr": "televizyon izlemek",
+    "sq": "shoh televizor",
+    "uk": "дивитися телевізор",
+    "ar": "شاهد التلفاز",
+    "fa": "تلویزیون تماشا کردن"
+   }
+  ],
+  "A2": [
+   {
+    "p": 2,
+    "s": 2,
+    "verb": "sahen",
+    "particle": "an",
+    "lemma": "ansehen",
+    "en": "look at",
+    "tr": "bakmak",
+    "sq": "shikoj",
+    "uk": "дивитися",
+    "ar": "نظر إلى",
+    "fa": "نگاه کردن"
+   }
+  ],
+  "B2": [
+   {
+    "p": 1,
+    "s": 4,
+    "verb": "greifen",
+    "particle": "zurück",
+    "lemma": "zurückgreifen",
+    "en": "fall back on, use",
+    "tr": "başvurmak, yararlanmak",
+    "sq": "i drejtohem, përdor",
+    "uk": "вдаватися до, використовувати",
+    "ar": "لجأ إلى، استعان بـ",
+    "fa": "متوسل شدن، استفاده کردن"
+   }
+  ],
+  "C1": [
+   {
+    "p": 0,
+    "s": 2,
+    "verb": "strahlen",
+    "particle": "aus",
+    "particleIndex": 1,
+    "lemma": "ausstrahlen",
+    "en": "broadcast",
+    "tr": "yayınlamak",
+    "sq": "transmetoj",
+    "uk": "транслювати",
+    "ar": "بثّ",
+    "fa": "پخش کردن"
+   }
+  ]
  }
 }

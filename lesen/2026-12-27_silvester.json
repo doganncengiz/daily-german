@@ -1,0 +1,433 @@
+{
+  "id": "silvester",
+  "kurz": "Silvester",
+  "untertitel": "Dinner for One, Wachsgießen und Glücksbringer – so feiert Deutschland den Jahreswechsel",
+  "datum": "2026-12-27",
+  "artikel": "Freizeit",
+  "bereich": "Feste und Bräuche",
+  "texte": {
+    "A1": {
+      "titel": "Silvester bei Paul",
+      "absaetze": [
+        "Paul und seine Familie feiern Silvester zu Hause. Am Abend sehen sie zusammen fern. Im *Fernsehen* läuft „Dinner for One“. Der Film ist kurz und sehr alt. Alle lachen.",
+        "Dann gießen sie Wachs. Paul macht das Wachs über einer *Kerze* warm. Dann gießt er es in kaltes Wasser. Er sieht eine Kugel. „Eine Kugel bedeutet *Glück*“, sagt seine Oma.",
+        "Um Mitternacht gibt es Feuerwerk. Paul schenkt seiner Schwester ein kleines *Schwein* aus Schokolade. Es soll Glück bringen. Vor Mitternacht sagt man „Guten Rutsch!“, nach Mitternacht sagt man „Frohes neues Jahr!“. Dann essen alle zusammen *Berliner* mit Marmelade."
+      ],
+      "woerter": [
+        {
+          "de": "das Fernsehen",
+          "en": "television, TV",
+          "tr": "televizyon",
+          "sq": "televizioni",
+          "uk": "телебачення",
+          "ar": "التلفزيون",
+          "fa": "تلویزیون"
+        },
+        {
+          "de": "die Kerze",
+          "en": "candle",
+          "tr": "mum",
+          "sq": "qiriu",
+          "uk": "свічка",
+          "ar": "الشمعة",
+          "fa": "شمع"
+        },
+        {
+          "de": "das Glück",
+          "en": "luck",
+          "tr": "şans",
+          "sq": "fati",
+          "uk": "щастя, удача",
+          "ar": "الحظ",
+          "fa": "شانس"
+        },
+        {
+          "de": "das Schwein",
+          "en": "pig",
+          "tr": "domuz",
+          "sq": "derri",
+          "uk": "свиня",
+          "ar": "الخنزير",
+          "fa": "خوک"
+        },
+        {
+          "de": "der Berliner",
+          "en": "doughnut (jam-filled)",
+          "tr": "reçelli pişi (Berliner)",
+          "sq": "petulla me marmelatë",
+          "uk": "пончик з джемом",
+          "ar": "كعكة محشوة بالمربى",
+          "fa": "دونات مربایی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was sieht die Familie im Fernsehen?",
+          "o": [
+            "Einen Film über Skispringen",
+            "„Dinner for One“",
+            "Die Nachrichten"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was bedeutet eine Kugel?",
+          "o": [
+            "Glück",
+            "Geld",
+            "Regen"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was schenkt Paul seiner Schwester?",
+          "o": [
+            "Eine Kerze",
+            "Einen Berliner",
+            "Ein Schwein aus Schokolade"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Wachs statt Blei",
+      "absaetze": [
+        "Elif wohnt seit zwei Jahren in Leipzig. An Silvester war sie bei ihrer Kollegin Clara eingeladen. Clara erzählte ihr von den deutschen *Bräuchen*.",
+        "Zuerst sahen alle den Sketch „Dinner for One“ im Fernsehen. Elif verstand nicht alles, aber sie lachte trotzdem, weil der Butler immer betrunkener wurde.",
+        "Danach gossen sie Wachs. Clara *schmolz* ein Stück Wachs über einer Kerze und goss es schnell in kaltes Wasser. Dann sahen alle die *Form* genau an. „Früher hat man Blei genommen“, erklärte Clara. Aber Blei ist *gefährlich* für die Gesundheit. Deshalb kann man es seit 2018 in der EU nicht mehr kaufen.",
+        "Am Ende gab es Berliner. Einer war zum Spaß mit *Senf* gefüllt – und Elif bekam ihn! Clara lachte: „Keine Sorge, dafür hast du im neuen Jahr Glück.“ Elif fand, dass das ein guter Tausch war."
+      ],
+      "woerter": [
+        {
+          "de": "der Brauch",
+          "en": "custom, tradition",
+          "tr": "gelenek, âdet",
+          "sq": "zakoni, tradita",
+          "uk": "звичай",
+          "ar": "العادة، التقليد",
+          "fa": "رسم، سنت"
+        },
+        {
+          "de": "schmelzen (schmolz)",
+          "en": "to melt",
+          "tr": "eritmek",
+          "sq": "shkrij",
+          "uk": "розтоплювати",
+          "ar": "يُذيب",
+          "fa": "ذوب کردن"
+        },
+        {
+          "de": "die Form",
+          "en": "shape",
+          "tr": "şekil",
+          "sq": "forma",
+          "uk": "форма",
+          "ar": "الشكل",
+          "fa": "شکل"
+        },
+        {
+          "de": "gefährlich",
+          "en": "dangerous",
+          "tr": "tehlikeli",
+          "sq": "i rrezikshëm",
+          "uk": "небезпечний",
+          "ar": "خطير",
+          "fa": "خطرناک"
+        },
+        {
+          "de": "der Senf",
+          "en": "mustard",
+          "tr": "hardal",
+          "sq": "mustarda",
+          "uk": "гірчиця",
+          "ar": "الخردل",
+          "fa": "خردل"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum lachte Elif bei „Dinner for One“?",
+          "o": [
+            "Weil Clara einen Witz erzählte.",
+            "Weil der Butler immer betrunkener wurde.",
+            "Weil sie alles verstand."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum kann man Blei für Silvester nicht mehr kaufen?",
+          "o": [
+            "Weil es zu teuer ist.",
+            "Weil es in Leipzig verboten ist.",
+            "Weil es gefährlich für die Gesundheit ist."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was war in Elifs Berliner?",
+          "o": [
+            "Senf",
+            "Marmelade",
+            "Schokolade"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Ein alter Sketch und kleine Glücksbringer",
+      "absaetze": [
+        "Wie feiern die Deutschen den *Jahreswechsel*? Wer das wissen will, sollte an Silvester den Fernseher einschalten. Dort läuft jedes Jahr „Dinner for One“, ein kurzer englischer Sketch aus dem Jahr 1963. Er zeigt die alte Miss Sophie, die ihren 90. Geburtstag feiert, und ihren Butler James, der für alle fehlenden Gäste trinken muss. Kaum eine Sendung wurde im Fernsehen so oft wiederholt.",
+        "Ein anderer Brauch ist das Wachsgießen. Man macht Wachs über einer Kerze flüssig, gießt es in kaltes Wasser und *deutet* dann die Form, die dabei entsteht. Eine Kugel zum Beispiel soll Glück bedeuten. Früher verwendete man dafür Blei, das aber schon in kleinen Mengen der Gesundheit schadet. Deshalb darf man die Bleisets seit 2018 in der EU nicht mehr verkaufen.",
+        "Außerdem verschenken viele Menschen kleine *Glücksbringer*: ein Schwein, ein vierblättriges Kleeblatt oder einen *Schornsteinfeger* aus Schokolade. Der Schornsteinfeger gilt als Glückssymbol, weil er früher mit seiner Arbeit die Häuser vor Bränden *schützte*. Auf vielen Partys gibt es außerdem Berliner. Manchmal ist einer zum Spaß mit Senf gefüllt, und wer ihn bekommt, soll im neuen Jahr besonders viel Glück haben. Um Mitternacht wünscht man sich dann ein frohes neues Jahr."
+      ],
+      "woerter": [
+        {
+          "de": "der Jahreswechsel",
+          "en": "turn of the year, New Year",
+          "tr": "yılbaşı, yeni yıla geçiş",
+          "sq": "ndërrimi i vitit",
+          "uk": "зміна року, Новий рік",
+          "ar": "رأس السنة",
+          "fa": "تحویل سال"
+        },
+        {
+          "de": "deuten",
+          "en": "to interpret",
+          "tr": "yorumlamak",
+          "sq": "interpretoj",
+          "uk": "тлумачити",
+          "ar": "يفسّر",
+          "fa": "تعبیر کردن"
+        },
+        {
+          "de": "der Glücksbringer",
+          "en": "lucky charm",
+          "tr": "uğur getiren şey",
+          "sq": "hajmali, sjellës fati",
+          "uk": "талісман на щастя",
+          "ar": "تميمة الحظ",
+          "fa": "طلسم خوش‌شانسی"
+        },
+        {
+          "de": "der Schornsteinfeger",
+          "en": "chimney sweep",
+          "tr": "baca temizleyicisi",
+          "sq": "oxhakpastruesi",
+          "uk": "сажотрус",
+          "ar": "منظّف المداخن",
+          "fa": "دودکش‌پاک‌کن"
+        },
+        {
+          "de": "schützen (schützte)",
+          "en": "to protect",
+          "tr": "korumak",
+          "sq": "mbroj",
+          "uk": "захищати",
+          "ar": "يحمي",
+          "fa": "محافظت کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wer ist James in „Dinner for One“?",
+          "o": [
+            "Der Butler von Miss Sophie",
+            "Ein Gast, der zu spät kommt",
+            "Der Sohn von Miss Sophie"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum darf man die Bleisets nicht mehr verkaufen?",
+          "o": [
+            "Weil Wachsgießen schöner aussieht.",
+            "Weil Blei schon in kleinen Mengen der Gesundheit schadet.",
+            "Weil Blei zu schwer schmilzt."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum gilt der Schornsteinfeger als Glückssymbol?",
+          "o": [
+            "Weil er an Silvester Schokolade verschenkt.",
+            "Weil er um Mitternacht an die Tür klopft.",
+            "Weil er früher die Häuser vor Bränden schützte."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Zwischen Aberglaube und Unterhaltung",
+      "absaetze": [
+        "Kaum ein Abend im Jahr ist in Deutschland so stark von *Ritualen* geprägt wie Silvester. Ein Teil davon wird vor dem Fernseher erlebt: Der englische Sketch „Dinner for One“ aus dem Jahr 1963, in dem Butler James beim 90. Geburtstag von Miss Sophie für vier längst verstorbene Gäste trinken muss, wird an Silvester von mehreren Sendern ausgestrahlt – oft mehrmals am selben Tag. Kaum eine Sendung ist im Fernsehen häufiger wiederholt worden.",
+        "Andere Bräuche haben mit *Aberglauben* zu tun. Beim Gießen wird ein Stück Metall oder Wachs geschmolzen, in kaltes Wasser gegossen und anschließend gedeutet. Jahrzehntelang wurde dafür Blei verwendet. Da es sich dabei um ein *Schwermetall* handelt, das schon in geringen Mengen gesundheitsschädlich ist, dürfen die Bleisets seit 2018 in der EU nicht mehr verkauft werden. Inzwischen greifen viele Familien auf Wachs oder Zinn zurück.",
+        "Auch die beliebtesten Glückssymbole haben eine Geschichte. Das Schwein steht seit rund 2.000 Jahren wegen seiner *Fruchtbarkeit* für Glück, der Schornsteinfeger, weil er Häuser früher vor Bränden bewahrte. Traditionell zog er am 1. Januar von Tür zu Tür, um Glück zu wünschen und dafür ein Trinkgeld zu erhalten. Ein vierblättriges Kleeblatt soll dagegen nur Glück bringen, wenn man es zufällig findet.",
+        "Mit Humor wird schließlich ein weiterer Brauch gepflegt: Auf manchen Partys wird ein Berliner mit Senf statt Marmelade gefüllt. Wer ihn *erwischt*, hat zunächst Pech – im neuen Jahr soll sich das allerdings ändern."
+      ],
+      "woerter": [
+        {
+          "de": "das Ritual",
+          "en": "ritual",
+          "tr": "ritüel",
+          "sq": "rituali",
+          "uk": "ритуал",
+          "ar": "الطقس",
+          "fa": "آیین"
+        },
+        {
+          "de": "der Aberglaube",
+          "en": "superstition",
+          "tr": "batıl inanç",
+          "sq": "besëtytnia",
+          "uk": "забобони",
+          "ar": "الخرافة",
+          "fa": "خرافه"
+        },
+        {
+          "de": "das Schwermetall",
+          "en": "heavy metal (chemistry)",
+          "tr": "ağır metal",
+          "sq": "metali i rëndë",
+          "uk": "важкий метал",
+          "ar": "المعدن الثقيل",
+          "fa": "فلز سنگین"
+        },
+        {
+          "de": "die Fruchtbarkeit",
+          "en": "fertility",
+          "tr": "doğurganlık, bereket",
+          "sq": "pjellshmëria",
+          "uk": "родючість, плодючість",
+          "ar": "الخصوبة",
+          "fa": "باروری"
+        },
+        {
+          "de": "erwischen",
+          "en": "to get, to end up with (by chance)",
+          "tr": "denk gelmek, eline geçmek",
+          "sq": "më bie (rastësisht)",
+          "uk": "натрапити, дістатися",
+          "ar": "يقع من نصيبه",
+          "fa": "به دست آوردن (اتفاقی)"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie oft läuft „Dinner for One“ an Silvester?",
+          "o": [
+            "Nur einmal, kurz vor Mitternacht",
+            "Auf mehreren Sendern, oft mehrmals am selben Tag",
+            "Nur noch im Internet"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wann soll ein vierblättriges Kleeblatt Glück bringen?",
+          "o": [
+            "Wenn man es verschenkt",
+            "Wenn man es an Silvester kauft",
+            "Wenn man es zufällig findet"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wofür steht das Schwein als Glückssymbol?",
+          "o": [
+            "Für Fruchtbarkeit",
+            "Für Schutz vor Bränden",
+            "Für eine lange Reise"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Die Kunst der Wiederholung",
+      "absaetze": [
+        "Man könnte meinen, ein Land, das so viel Wert auf Neuerungen legt, würde seine Silvesterabende abwechslungsreich gestalten. Tatsächlich aber ist der Jahreswechsel in Deutschland der *Inbegriff* der Wiederholung. Jahr für Jahr strahlen mehrere Sender den englischen Sketch „Dinner for One“ aus dem Jahr 1963 aus, in dem der Butler James beim 90. Geburtstag von Miss Sophie für vier längst verstorbene Gäste trinkt, bis er kaum noch stehen kann. Der berühmte Satz „The same procedure as every year“ wirkt dabei wie eine *ironische* Beschreibung des Abends selbst: Man weiß genau, was kommt, und gerade darin liegt der Reiz.",
+        "Ähnlich verhält es sich mit den Orakeln. Beim Gießen wird geschmolzenes Metall oder Wachs in kaltes Wasser gegossen; aus der entstandenen Form, so heißt es, lasse sich das kommende Jahr ablesen. Dass kaum jemand ernsthaft daran glaubt, tut dem Vergnügen keinen Abbruch. Das traditionelle Blei allerdings wurde von Wachs und Zinn *verdrängt*, seit die Bleisets 2018 in der EU vom Markt verschwunden sind – Blei gilt schon in kleinen Mengen als gesundheitsschädlich.",
+        "Auch die Glücksbringer, die man einander schenkt, verweisen auf vergangene Zeiten. Das Schwein stand schon vor rund zwei Jahrtausenden für Fruchtbarkeit, der Schornsteinfeger dafür, dass ein Haus vor Feuer sicher war. Wer heute einen Schornsteinfeger aus Schokolade überreicht, denkt kaum an Kaminbrände; man wünscht schlicht, das neue Jahr möge gut werden.",
+        "Selbst der Streich mit dem Senf-Berliner folgt einer eigenen Logik: Wer zunächst Pech habe, so die augenzwinkernde *Begründung*, dem sei im neuen Jahr das Glück umso sicherer. Vielleicht ist es genau diese *Verlässlichkeit*, die viele Menschen an Silvester suchen. Ob man darin Nostalgie oder bloße Gewohnheit erkennen möchte, bleibt jedem selbst überlassen – der Butler jedenfalls wird auch beim nächsten Jahreswechsel wieder über den Tigerkopf stolpern."
+      ],
+      "woerter": [
+        {
+          "de": "der Inbegriff",
+          "en": "epitome, embodiment",
+          "tr": "simgesi, en tipik örneği",
+          "sq": "mishërimi, shembulli tipik",
+          "uk": "втілення, уособлення",
+          "ar": "التجسيد، المثال الأبرز",
+          "fa": "نماد کامل"
+        },
+        {
+          "de": "ironisch",
+          "en": "ironic",
+          "tr": "ironik",
+          "sq": "ironik",
+          "uk": "іронічний",
+          "ar": "ساخر",
+          "fa": "طعنه‌آمیز"
+        },
+        {
+          "de": "verdrängen",
+          "en": "to displace, to replace",
+          "tr": "yerini almak, dışarı itmek",
+          "sq": "zëvendësoj, nxjerr jashtë",
+          "uk": "витісняти",
+          "ar": "يُزيح، يحلّ محلّ",
+          "fa": "جایگزین کردن، کنار زدن"
+        },
+        {
+          "de": "die Begründung",
+          "en": "justification, reasoning",
+          "tr": "gerekçe",
+          "sq": "arsyetimi",
+          "uk": "обґрунтування, пояснення",
+          "ar": "التبرير",
+          "fa": "توجیه، دلیل"
+        },
+        {
+          "de": "die Verlässlichkeit",
+          "en": "reliability, dependability",
+          "tr": "güvenilirlik",
+          "sq": "besueshmëria",
+          "uk": "надійність",
+          "ar": "الموثوقية",
+          "fa": "اطمینان‌پذیری"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum wirkt der Satz „The same procedure as every year“ wie eine Beschreibung des Abends?",
+          "o": [
+            "Weil an Silvester jedes Jahr fast dasselbe passiert",
+            "Weil der Sketch jedes Jahr neu gedreht wird",
+            "Weil Miss Sophie jedes Jahr andere Gäste einlädt"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was sagt der Text über das Gießen an Silvester?",
+          "o": [
+            "Viele Menschen glauben fest an die Formen.",
+            "Nur noch Profis dürfen es machen.",
+            "Kaum jemand glaubt ernsthaft daran, aber es macht trotzdem Spaß."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was soll der Senf-Berliner bedeuten?",
+          "o": [
+            "Wer ihn isst, wird im neuen Jahr krank.",
+            "Wer zuerst Pech hat, hat im neuen Jahr umso mehr Glück.",
+            "Wer ihn findet, muss das nächste Fest organisieren."
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

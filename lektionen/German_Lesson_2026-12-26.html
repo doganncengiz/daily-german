@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 26. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:22px;
+  }
+  .badge{
+    display:inline-block;
+    padding:8px 16px;
+    border-radius:999px;
+    font-size:0.85rem;
+    font-weight:600;
+  }
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-bottom:28px;
+  }
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{
+    font-size:1.5rem;
+    font-weight:700;
+    color:var(--heading);
+    margin:0 0 20px 0;
+  }
+
+  .card{
+    position:relative;
+    background:var(--card-bg);
+    border-radius:20px;
+    padding:32px 34px;
+  }
+  .card p{
+    font-size:1.02rem;
+    line-height:1.75;
+    margin:0 0 20px 0;
+  }
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;
+    right:24px;
+    bottom:-20px;
+    width:44px;
+    height:44px;
+    border-radius:50%;
+    background:#ffffff;
+    border:1px solid var(--border-soft);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    color:#8c8778;
+    font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{
+    color:var(--label-grey);
+    font-size:0.72rem;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    font-weight:700;
+  }
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{
+    padding:14px 0;
+    border-bottom:1px solid #e9e3d2;
+  }
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    color:var(--label-grey);
+    font-weight:700;
+    margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{
+    margin-top:34px;
+    font-size:0.8rem;
+    color:#a39d8c;
+    font-style:italic;
+  }
+
+  .art-kicker{
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    font-size:0.72rem;
+    color:var(--label-grey);
+    font-weight:700;
+    margin:0 0 6px 0;
+  }
+  .art-title{
+    font-size:1.12rem;
+    font-weight:700;
+    color:var(--heading);
+    margin:0 0 14px 0;
+    line-height:1.4;
+  }
+  .card + .card{margin-top:30px;}
+  th.group{padding-top:20px;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Samstag, 26. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+
+<section id="lese" class="panel active"><div class="label">Wochenend-Ausgabe</div><h2 class="heading">Gute Vorsätze für 2027, stille Tage zwischen den Jahren, drei Deutsche im Ally Pally</h2>
+<div class="card"><h3 class="art-kicker">Wirtschaft</h3><h4 class="art-title">Gute Vorsätze für 2027: Gesundheit vorn, beim Sparen zählt die Altersvorsorge</h4><p>In sechs Tagen beginnt das neue Jahr – für viele die Zeit, gute <b>Vorsätze</b> zu fassen. Was sich die Menschen in Deutschland für 2027 vornehmen, zeigt das Anlegerbarometer von Union Investment. Das Institut Forsa hat dafür im November 1.008 Personen befragt, die in ihrem Haushalt über das Geld entscheiden.</p><p>Auf Platz eins liegt ein Klassiker: 46 Prozent wollen im neuen Jahr mehr auf ihre Gesundheit achten, 41 Prozent möchten mehr Sport treiben. Mehr Zeit für die Familie oder für Hobbys nehmen sich jeweils 31 Prozent vor. Geld spielt bei den Vorsätzen eine kleinere Rolle: Nur 23 Prozent wollen ihre Geldanlagen zum Jahresstart besser regeln. Immerhin <b>befasst sich</b> jeder Dritte zum Jahresende genauer <b>mit</b> den eigenen Finanzen – Männer mit 40 Prozent deutlich häufiger als Frauen mit 27 Prozent.</p><p>Fragt man nach Sparzielen, steht die <b>Altersvorsorge</b> an erster Stelle: 85 Prozent nennen sie als wichtiges Ziel. Fast genauso viele wollen unabhängig und flexibel sein (84 Prozent) oder eine <b>Rücklage</b> für Notfälle haben (83 Prozent). Eine Rücklage für Energiekosten nennen 20 Prozent – so viele wie noch nie.</p><p>Drei Viertel der Befragten halten es für notwendig, privat für das Alter vorzusorgen. 53 Prozent finden Investmentfonds geeignet, um ihre <b>Ersparnisse</b> dafür anzulegen – sieben Prozentpunkte mehr als Ende 2025. Die Herausforderung sei nun, so Union Investment, dass die Menschen dem Wissen auch Taten folgen lassen.</p></div>
+<div class="card"><h3 class="art-kicker">Freizeit</h3><h4 class="art-title">Zwischen den Jahren: Die Tage, die zu keinem Jahr richtig gehören</h4><p>Heute ist der zweite Weihnachtsfeiertag, und morgen beginnt eine besondere Zeit: die Tage „zwischen den Jahren“. Gemeint sind meistens die Tage vom 27. bis zum 31. Dezember, manche zählen sie sogar bis zum 6. Januar. Die <b>Redewendung</b> ist alt – man benutzt sie schon seit dem 14. Jahrhundert.</p><p>Woher kommt sie? Früher begann das neue Jahr nicht überall am gleichen Tag. Bei den Römern lag der <b>Jahresanfang</b> auf dem 1. Januar, in christlichen Gegenden begann das Jahr dagegen zeitweise am 25. Dezember oder am 6. Januar. Die Tage dazwischen gehörten also nicht eindeutig zum alten oder zum neuen Jahr.</p><p>In diese Zeit fallen auch die zwölf <b>Raunächte</b>. Eine mögliche Erklärung: Ein Mondjahr hat nur 354 Tage, ein Sonnenjahr 365 – die übrigen elf Tage und zwölf Nächte galten als Zeit außerhalb des Kalenders. Nach altem <b>Aberglauben</b> zogen dann Geister umher. Ein bekannter Brauch: In diesen Nächten hängt man keine Wäsche auf, damit sich kein Geist darin verfängt.</p><p>Heute sind die Tage vor allem ruhig. Nach einer Bitkom-Umfrage haben zwei Drittel der Berufstätigen rund um Weihnachten und Neujahr frei. Viele Büros bleiben geschlossen, die meisten Geschäfte haben an den Werktagen dagegen geöffnet. Wer die <b>Brückentage</b> vom 28. bis zum 31. Dezember nimmt, braucht in diesem Jahr nur vier Urlaubstage und hat zehn Tage am Stück frei – genug Zeit, um die Seele baumeln zu lassen.</p></div>
+<div class="card"><h3 class="art-kicker">Sport</h3><h4 class="art-title">Darts-WM: Drei Deutsche überwintern im Ally Pally</h4><p>Im Alexandra Palace in London, von den Fans „Ally Pally“ genannt, ist es gerade still: Die Darts-WM macht vom 24. bis zum 26. Dezember <b>Weihnachtspause</b>. Morgen geht es mit der dritten Runde weiter, dann sind noch 32 Spieler im Turnier. Das Finale findet am Sonntag, dem 3. Januar, statt.</p><p>Aus deutscher Sicht ist die Bilanz gut, denn drei Deutsche sind noch dabei. Martin Schindler, der Ende November als erster Deutscher ein Major-Turnier gewonnen hat, schlug den Tschechen Karel Sedlacek 3:0. Nach Weihnachten wartet Krzysztof Ratajski aus Polen. Niko Springer gewann 3:1 gegen Ryuta Arihara aus Japan und steht zum ersten Mal in Runde drei. Am Montag spielt er gegen den Schotten Alan Soutar.</p><p>Die größte Überraschung gelang Max Hopp. Er besiegte den an Nummer elf <b>gesetzten</b> Niederländer Wessel Nijman mit 3:0 und warf im <b>Durchschnitt</b> 100,64 Punkte – sein bester Wert bei einer WM. Über die Feiertage ist er zu Hause bei seiner Familie, heute will er nach London zurückkommen. Danach, so Hopp, „gibt's <b>Vollgas</b>“. Am Dienstag trifft er auf den Engländer Dave Chisnall.</p><p>Für andere ist das Turnier schon vorbei. Ricardo Pietreczko schied mit 0:3 gegen Rob Cross aus. Gabriel Clemens verlor gegen die dreimalige Frauen-Weltmeisterin Beau Greaves noch 2:3, nachdem er schon 2:0 geführt hatte.</p><div class="next-btn" onclick="goNext()">↓</div></div>
+</section>
+<section id="vokabular" class="panel"><div class="label">Vokabular</div><h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card"><table><tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+<tr><th class="group" colspan="4">Wirtschaft</th></tr>
+<tr><td>der Vorsatz</td><td>resolution, intention</td><td>Etwas, das man sich fest vornimmt – oft für das neue Jahr.</td><td>Der beliebteste Vorsatz für 2027 ist, mehr auf die Gesundheit zu achten.</td></tr>
+<tr><td>sich befassen (mit)</td><td>to deal with, to look into</td><td>Sich mit einem Thema beschäftigen und genauer darüber nachdenken.</td><td>Jeder Dritte befasst sich zum Jahresende mit den eigenen Finanzen.</td></tr>
+<tr><td>die Altersvorsorge</td><td>retirement provision, saving for old age</td><td>Geld, das man spart, damit man im Alter genug zum Leben hat.</td><td>Beim Sparen steht die Altersvorsorge an erster Stelle.</td></tr>
+<tr><td>die Rücklage</td><td>reserve, savings put aside</td><td>Geld, das man für später oder für einen Notfall zur Seite legt.</td><td>83 Prozent möchten eine Rücklage für Notfälle haben.</td></tr>
+<tr><td>die Ersparnisse <span class="rep">(Wiederholung)</span></td><td>savings</td><td>Geld, das man gespart und noch nicht ausgegeben hat (meist im Plural).</td><td>53 Prozent wollen ihre Ersparnisse in Investmentfonds anlegen.</td></tr>
+<tr><th class="group" colspan="4">Freizeit</th></tr>
+<tr><td>der Brückentag <span class="rep">(Wiederholung)</span></td><td>bridge day (day off between holiday and weekend)</td><td>Ein Arbeitstag zwischen einem Feiertag und dem Wochenende, den viele als Urlaubstag nehmen.</td><td>Wer die Brückentage vom 28. bis zum 31. Dezember nimmt, hat zehn Tage am Stück frei.</td></tr>
+<tr><td>die Redewendung</td><td>saying, idiom</td><td>Eine feste Gruppe von Wörtern, die man so immer wieder benutzt.</td><td>„Zwischen den Jahren“ ist eine Redewendung aus dem 14. Jahrhundert.</td></tr>
+<tr><td>der Jahresanfang</td><td>beginning of the year</td><td>Der erste Tag oder die ersten Tage eines neuen Jahres.</td><td>Bei den Römern lag der Jahresanfang auf dem 1. Januar.</td></tr>
+<tr><td>die Raunacht</td><td>one of the twelve nights after Christmas (folk tradition)</td><td>Eine der zwölf Nächte nach Weihnachten, in denen es nach altem Glauben Geister gab.</td><td>In den Raunächten zogen nach altem Glauben Geister umher.</td></tr>
+<tr><td>der Aberglaube</td><td>superstition</td><td>Der Glaube an Dinge wie Geister oder Glück und Unglück, die man nicht beweisen kann.</td><td>Nach altem Aberglauben bringt Wäsche auf der Leine in diesen Nächten Unglück.</td></tr>
+<tr><th class="group" colspan="4">Sport</th></tr>
+<tr><td>der Durchschnitt <span class="rep">(Wiederholung)</span></td><td>average</td><td>Ein Wert, den man aus vielen Zahlen berechnet.</td><td>Max Hopp warf im Durchschnitt 100,64 Punkte pro Aufnahme.</td></tr>
+<tr><td>die Weihnachtspause</td><td>Christmas break</td><td>Die freien Tage über Weihnachten, an denen nicht gespielt oder gearbeitet wird.</td><td>Die Darts-WM macht vom 24. bis zum 26. Dezember Weihnachtspause.</td></tr>
+<tr><td>gesetzt sein</td><td>to be seeded</td><td>In einem Turnier vorher einen Platz in der Rangliste bekommen, weil man sehr gut ist.</td><td>Wessel Nijman war an Nummer elf gesetzt – trotzdem verlor er 0:3.</td></tr>
+<tr><td>Vollgas geben</td><td>to go full throttle, to give it everything</td><td>Mit aller Kraft und voller Energie etwas tun (umgangssprachlich).</td><td>Nach der Weihnachtspause will Max Hopp Vollgas geben.</td></tr>
+</table><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="ausdruecke" class="panel"><div class="label">Ausdrücke</div><h2 class="heading">Nützliche Ausdrücke</h2><div class="card"><ul class="expr"><li><b>„gute Vorsätze fassen“</b> — Sich fest vornehmen, im neuen Jahr etwas anders oder besser zu machen.<br><i>Viele fassen gute Vorsätze, aber nicht alle halten sie bis Februar.</i></li><li><b>„an erster Stelle stehen“</b> — Am wichtigsten sein, auf Platz eins sein.<br><i>Beim Sparen steht die Altersvorsorge an erster Stelle.</i></li><li><b>„Taten folgen lassen“</b> — Nicht nur reden oder planen, sondern wirklich handeln.<br><i>Alle wissen, dass Vorsorge wichtig ist – jetzt müssen sie Taten folgen lassen.</i></li><li><b>„zwischen den Jahren“</b> — Die Tage zwischen Weihnachten und Neujahr, manchmal bis zum 6. Januar.<br><i>Zwischen den Jahren ist unser Büro geschlossen.</i></li><li><b>„die Seele baumeln lassen“</b> — Sich ganz entspannen, nichts tun müssen und an nichts Anstrengendes denken.<br><i>Zwischen den Jahren lasse ich einfach die Seele baumeln.</i></li><li><b>„aus deutscher Sicht“</b> — Wenn man es aus der Perspektive von Deutschland oder der Deutschen betrachtet.<br><i>Aus deutscher Sicht ist die Bilanz der Darts-WM bisher gut.</i></li></ul><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="grammatik" class="panel"><div class="label">Grammatik</div><h2 class="heading">Grammatikbewusstsein</h2><div class="card"><div class="grammar-block"><p><b>„zwischen den Jahren“ – zwischen + Dativ</b> <i>Zwischen</i> ist eine Wechselpräposition. Fragt man <i>wo?</i> oder <i>wann?</i>, steht danach der Dativ: „zwischen den Jahren“, „zwischen Weihnachten und Neujahr“, „zwischen dem 27. und dem 31. Dezember“. Nur bei einer Richtung (<i>wohin?</i>) steht der Akkusativ: „Ich stelle die Kerze zwischen die Teller.“ Im Dativ Plural bekommt auch das Nomen ein <i>-n</i>: <i>den Jahren, den Feiertagen, den Spielen</i> (außer bei Plural auf <i>-s</i>: <i>den Büros</i>). Typischer Fehler: „zwischen die Jahre“ oder „zwischen den Jahre“ – richtig ist <i>zwischen den Jahren</i>.</p></div><div class="grammar-block"><p><b>„…, nachdem er schon 2:0 geführt hatte.“ – nachdem + Plusquamperfekt</b> Ein <i>nachdem</i>-Satz beschreibt, was zuerst passiert ist. Deshalb steht er eine Zeitstufe früher als der Hauptsatz. Hauptsatz im Präteritum oder Perfekt → <i>nachdem</i>-Satz im Plusquamperfekt (<i>hatte/war</i> + Partizip II): „Clemens verlor, nachdem er 2:0 geführt hatte.“ Hauptsatz im Präsens → <i>nachdem</i>-Satz im Perfekt: „Nachdem Hopp Weihnachten zu Hause gefeiert hat, fliegt er zurück nach London.“ Das konjugierte Verb steht im Nebensatz am Ende. Typischer Fehler: „Nachdem er 2:0 führte, verlor er“ – beide Sätze in derselben Zeit; richtig ist „nachdem er 2:0 geführt hatte“.</p></div><div class="next-btn" onclick="goNext()">↓</div></div></section>
+<section id="uebung" class="panel"><div class="label">Übung</div><h2 class="heading">Mini-Übung</h2><div class="card"><div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Welcher Vorsatz für 2027 ist laut Umfrage am beliebtesten?</li><li>Wofür sparen 20 Prozent der Befragten – so viele wie noch nie?</li><li>Woher kommt die Redewendung „zwischen den Jahren“?</li><li>Wie viele Urlaubstage braucht man in diesem Jahr für zehn freie Tage am Stück?</li><li>Warum ist der Sieg von Max Hopp eine Überraschung?</li><li>Was passierte im Spiel von Gabriel Clemens?</li></ol></div><div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Welche Vorsätze hast du für 2027? Schreibe zwei Sätze mit „der Vorsatz“ und „sich befassen mit“.</li><li>„zwischen“ + Dativ: Schreibe drei Sätze mit „zwischen den Jahren“, „zwischen Weihnachten und Neujahr“ und „zwischen dem 27. und dem 31. Dezember“.</li><li>Verbinde mit „nachdem“: „Clemens führte 2:0. – Er verlor noch 2:3.“ und „Ich habe gegessen. – Ich gehe spazieren.“ Achte auf die Zeitform.</li><li>Beschreibe einen Brauch zum Jahresanfang aus deinem Herkunftsland. Benutze „der Aberglaube“ und „der Jahresanfang“.</li></ol></div><div class="uebung-block"><h3>Sprechanlass</h3><p>Erzähle in fünf Sätzen: Wie verbringst du die Tage zwischen den Jahren – arbeitest du, oder hast du frei? Was machst du gern in dieser Zeit, und welche guten Vorsätze hast du für 2027? Benutze „zwischen den Jahren“, „die Seele baumeln lassen“ und „gute Vorsätze fassen“.</p></div><div class="next-btn" onclick="goNext()">↓</div></div></section>
+
+<p class="source">Quellen, Stand 24. Dezember 2026: <a href="https://www.presseportal.de/pm/76432/6414992">Union Investment / Forsa: Anlegerbarometer, 22. Dezember</a>; <a href="https://monrose.de/2026/12/14/zwischen-den-jahren-2026/">Monrose: Zwischen den Jahren 2026, 14. Dezember</a>; <a href="https://web.de/magazine/wissen/geschichte/brauch-raunaechte-43078836">web.de: Die Raunächte, 23. Dezember</a>; <a href="https://cash-online.de/a/abschalten-zwischen-den-jahren-nur-eine-knappe-mehrheit-laesst-den-job-ruhen-733884">Cash.Online / Bitkom: Abschalten zwischen den Jahren, 20. Dezember</a>; <a href="https://www.skysports.com/news/13618783/world-darts-championship-2027-schedule-and-dates-for-luke-littler-michael-van-gerwen-beau-greaves-matches-confirmed">Sky Sports: WM-Spielplan, 10. Dezember</a>; <a href="https://www.zdfheute.de/sport/darts-wm-ricardo-pietreczko-martin-schindler-100.html">ZDFheute: Starker Schindler, Aus für Pietreczko, 21. Dezember</a>; <a href="https://www.t-online.de/sport/mehr-sport/darts/id_101586648/darts-wm-gabriel-clemens-fuehrt-2-0-und-fliegt-trotzdem-raus.html">t-online / dpa: Clemens führt 2:0 und fliegt raus, 20. Dezember</a>; <a href="https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-ueberragend-starker-hopp-deklassiert-nijman">Sport1: Hopp deklassiert Nijman, 23. Dezember</a>; <a href="https://zdfheute.de/sport/darts-wm-london-springer-100.html">ZDFheute: Springer und Hopp folgen Schindler, 23. Dezember</a>; <a href="https://sport.sky.de/mehr-sportarten/artikel/darts-wm-drei-deutsche-in-runde-drei-hopp-macht-ankuendigung/13627202/34130">Sky Sport: Drei Deutsche in Runde drei, 24. Dezember</a>. Für B1/B2 vereinfacht. Darts-Ergebnisse bis 23. Dezember; die Herkunft der Raunächte ist nicht sicher belegt.</p></div>
+
+
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

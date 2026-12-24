@@ -1,0 +1,80 @@
+{
+  "mc": [
+    {
+      "q": "Welcher Vorsatz für 2027 ist laut Umfrage am beliebtesten?",
+      "o": [
+        "Mehr Sport treiben.",
+        "Die eigenen Geldanlagen besser regeln.",
+        "Mehr auf die Gesundheit achten."
+      ],
+      "c": 2,
+      "why": "<b>46 Prozent wollen mehr auf ihre Gesundheit achten</b> – das ist Platz eins. Mehr Sport kommt mit 41 Prozent auf Platz zwei, und die Geldanlagen wollen nur 23 Prozent besser regeln."
+    },
+    {
+      "q": "Wofür sparen 20 Prozent der Befragten – so viele wie noch nie?",
+      "o": [
+        "Für Energiekosten.",
+        "Für Notfälle.",
+        "Für die Altersvorsorge."
+      ],
+      "c": 0,
+      "why": "Eine <b>Rücklage für Energiekosten</b> nennen 20 Prozent, ein Höchstwert. Die Rücklage für Notfälle (83 Prozent) und die Altersvorsorge (85 Prozent) sind zwar wichtiger, aber das sind keine neuen Rekorde."
+    },
+    {
+      "q": "Woher kommt die Redewendung „zwischen den Jahren“?",
+      "o": [
+        "Früher waren alle Büros vom 27. bis zum 31. Dezember geschlossen.",
+        "Früher begann das neue Jahr nicht überall am gleichen Tag.",
+        "Die Römer feierten zwölf Nächte lang den Jahreswechsel."
+      ],
+      "c": 1,
+      "why": "<b>Das neue Jahr begann früher nicht überall am gleichen Tag</b> – mal am 25. Dezember, mal am 1. oder am 6. Januar. Die Römer feierten am 1. Januar, und die zwölf Nächte sind die Raunächte, kein römisches Fest."
+    },
+    {
+      "q": "Wie viele Urlaubstage braucht man in diesem Jahr für zehn freie Tage am Stück?",
+      "o": [
+        "Vier – vom 28. bis zum 31. Dezember.",
+        "Zwei – nur am 24. und am 31. Dezember.",
+        "Zehn – jeden Tag bis zum 3. Januar."
+      ],
+      "c": 0,
+      "why": "Mit <b>vier Urlaubstagen vom 28. bis zum 31. Dezember</b> hat man vom 25. Dezember bis zum 3. Januar frei, weil Feiertage und Wochenenden dazukommen."
+    },
+    {
+      "q": "Warum ist der Sieg von Max Hopp eine Überraschung?",
+      "o": [
+        "Weil er Martin Schindler geschlagen hat.",
+        "Weil er gegen Dave Chisnall gewonnen hat.",
+        "Weil er den an Nummer elf gesetzten Wessel Nijman klar mit 3:0 besiegt hat."
+      ],
+      "c": 2,
+      "why": "Hopp schlug den <b>an Nummer elf gesetzten Wessel Nijman mit 3:0</b> und warf im Schnitt 100,64 Punkte. Gegen Dave Chisnall spielt er erst am Dienstag, und gegen Schindler hat er nicht gespielt."
+    },
+    {
+      "q": "Was passierte im Spiel von Gabriel Clemens?",
+      "o": [
+        "Er gewann 3:1 gegen Ryuta Arihara.",
+        "Er führte schon 2:0 und verlor trotzdem 2:3 gegen Beau Greaves.",
+        "Er schied mit 0:3 gegen Rob Cross aus."
+      ],
+      "c": 1,
+      "why": "Clemens <b>verlor noch 2:3, nachdem er schon 2:0 geführt hatte</b>. Gegen Arihara gewann Niko Springer, und gegen Rob Cross schied Ricardo Pietreczko aus."
+    }
+  ],
+  "schreib": [
+    "Mein wichtigster <b>Vorsatz</b> für 2027 ist, jeden Tag eine halbe Stunde spazieren zu gehen. Außerdem will ich <b>mich</b> endlich genauer <b>mit</b> meinen Finanzen <b>befassen</b>. <span class=\"hint\">„sich befassen mit“ + Dativ: Das Reflexivpronomen steht direkt nach dem Verb, „mit“ + Dativ folgt später: „mit meinen Finanzen“.</span>",
+    "<b>Zwischen den Jahren</b> arbeite ich nur zwei Tage. <b>Zwischen Weihnachten und Neujahr</b> besuchen wir meine Schwester. Das Büro ist <b>zwischen dem 27. und dem 31. Dezember</b> geschlossen. <span class=\"hint\">„zwischen“ + Dativ bei „wann?“ und „wo?“; im Dativ Plural bekommt das Nomen ein -n: „den Jahren“.</span>",
+    "Clemens verlor noch 2:3, <b>nachdem</b> er schon 2:0 <b>geführt hatte</b>. <b>Nachdem</b> ich <b>gegessen habe</b>, gehe ich spazieren. <span class=\"hint\">Hauptsatz Präteritum → nachdem-Satz Plusquamperfekt; Hauptsatz Präsens → nachdem-Satz Perfekt.</span>",
+    "In meiner Heimat ist es ein Brauch, kurz vor dem <b>Jahresanfang</b> das ganze Haus zu putzen. Nach altem <b>Aberglauben</b> nimmt man sonst das Pech aus dem alten Jahr mit. <span class=\"hint\">„nach altem Aberglauben“ ist Dativ: „der Aberglaube“ wird zu „dem Aberglauben“ – das Nomen bekommt ein -n.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Zwischen den Jahren arbeite ich … / habe ich frei, weil …",
+      "In dieser Zeit lasse ich gern die Seele baumeln und …",
+      "Nachdem ich Weihnachten gefeiert habe, …",
+      "Für 2027 habe ich mir vorgenommen, …",
+      "Ob ich meine guten Vorsätze halte, …"
+    ],
+    "modell": "<b>Zwischen den Jahren</b> habe ich dieses Mal frei, weil mein Büro bis zum 3. Januar geschlossen ist. <b>Nachdem</b> ich Weihnachten mit meiner Familie <b>gefeiert habe</b>, möchte ich vor allem <b>die Seele baumeln lassen</b>: lange schlafen, lesen und spazieren gehen. Einen alten <b>Brauch</b> wie in den Raunächten habe ich nicht, aber ich schaue gern auf das Jahr zurück. Für 2027 habe ich <b>gute Vorsätze gefasst</b>: Ich will mehr Sport treiben und mich endlich <b>mit</b> meiner <b>Altersvorsorge befassen</b>. Ob ich den Plänen auch <b>Taten folgen lasse</b>, sehen wir im Februar."
+  }
+}

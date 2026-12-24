@@ -1,0 +1,80 @@
+{
+  "mc": [
+    {
+      "q": "An welchen Tagen dürfen Geschäfte in diesem Jahr Silvesterfeuerwerk verkaufen?",
+      "o": [
+        "Vom 28. bis 31. Dezember.",
+        "Vom 29. bis 31. Dezember.",
+        "Nur am 31. Dezember und am 1. Januar."
+      ],
+      "c": 1,
+      "why": "Der Verkauf ist nur <b>vom 29. bis 31. Dezember</b> erlaubt. Am 28. Dezember beginnt er nur, wenn einer dieser Tage ein Sonntag ist – das ist dieses Jahr nicht so. Am 31. Dezember und 1. Januar darf man Feuerwerk abbrennen, nicht nur kaufen."
+    },
+    {
+      "q": "Wie hoch war der Umsatz mit Feuerwerk zum letzten Jahreswechsel?",
+      "o": [
+        "192 Millionen Euro – etwas weniger als im Rekordjahr davor.",
+        "197 Millionen Euro – so viel wie nie zuvor.",
+        "1.081 Millionen Euro."
+      ],
+      "c": 0,
+      "why": "Nach Angaben des Verbands lag der Umsatz bei <b>192 Millionen Euro</b>. 197 Millionen war der Rekord ein Jahr zuvor, und 1.081 ist die Zahl der Straftaten mit Pyrotechnik an den Grenzen im Jahr 2025."
+    },
+    {
+      "q": "Warum kann man heute keine Bleisets mehr kaufen?",
+      "o": [
+        "Weil Wachs billiger ist als Blei.",
+        "Weil Bleigießen nur noch in Berlin erlaubt ist.",
+        "Weil Blei schon in kleinen Mengen schädlich für die Gesundheit ist."
+      ],
+      "c": 2,
+      "why": "Seit 2018 gibt es die Bleisets in der EU nicht mehr, denn <b>Blei ist schon in kleinen Mengen schädlich für die Gesundheit</b>. Über den Preis von Wachs sagt der Text nichts, und Berlin kommt nur beim Wort „Pfannkuchen“ vor."
+    },
+    {
+      "q": "Warum gilt der Schornsteinfeger als Glücksbringer?",
+      "o": [
+        "Weil er früher mit seiner Arbeit die Häuser vor Bränden schützte.",
+        "Weil er an Silvester Berliner mit Senf verteilt.",
+        "Weil er im Sketch „Dinner for One“ vorkommt."
+      ],
+      "c": 0,
+      "why": "Der Schornsteinfeger <b>schützte früher die Häuser vor Bränden</b>. Die Berliner mit Senf sind ein anderer Brauch, und in „Dinner for One“ spielen Miss Sophie und ihr Butler James."
+    },
+    {
+      "q": "Was ist bei der Vierschanzentournee 2026/27 neu?",
+      "o": [
+        "Sie findet nur noch in Deutschland statt.",
+        "Zum ersten Mal gibt es auch eine Tournee der Frauen.",
+        "Es gibt keine Qualifikation mehr."
+      ],
+      "c": 1,
+      "why": "Bei der 75. Tournee gibt es <b>zum ersten Mal auch eine Tournee der Frauen</b>. Gesprungen wird weiter in Deutschland und Österreich (Innsbruck, Bischofshofen), und die 50 Besten der Qualifikation springen bei den Männern im ersten Durchgang."
+    },
+    {
+      "q": "Wer gewinnt bei der Vierschanzentournee die Gesamtwertung?",
+      "o": [
+        "Wer die meisten Duelle gewinnt.",
+        "Wer das erste Springen in Oberstdorf gewinnt.",
+        "Wer nach allen vier Schanzen die meisten Punkte hat."
+      ],
+      "c": 2,
+      "why": "Den Gesamtsieg holt <b>nicht, wer die meisten Duelle gewinnt, sondern wer nach allen vier Schanzen die meisten Punkte hat</b>. Oberstdorf ist nur die erste von vier Stationen."
+    }
+  ],
+  "schreib": [
+    "<b>Wer</b> Feuerwerk kaufen <b>will</b>, <b>muss</b> volljährig sein. <b>Wer</b> in der Innenstadt <b>feiert</b>, <b>darf</b> dort oft keine Böller anzünden. <b>Wer</b> zu spät nach Hause <b>kommt</b>, <b>verpasst</b> „Dinner for One“. <span class=\"hint\">Im „wer“-Satz steht das Verb am Ende; nach dem Komma folgt sofort das Verb des Hauptsatzes – ohne „er“ dazwischen.</span>",
+    "Ich habe dieses Jahr <b>weder</b> Raketen <b>noch</b> Böller gekauft. In einer Verbotszone darf man <b>weder</b> Raketen <b>noch</b> Böller anzünden. <span class=\"hint\">„weder … noch“ ersetzt „nicht“ und „kein“ – also keine doppelte Verneinung.</span>",
+    "In meiner Familie <b>gehört</b> ein großes Essen mit allen Verwandten zum Jahreswechsel <b>dazu</b>. Ein roter Granatapfel <b>gilt</b> bei uns <b>als</b> Glückssymbol, deshalb liegt er an Silvester immer auf dem Tisch. <span class=\"hint\">„dazugehören“ ist trennbar: „Das gehört dazu.“ Nach „gelten als“ steht der Nominativ: „Er gilt als guter Glücksbringer.“</span>",
+    "Im ersten Durchgang gibt es 25 <b>Duelle</b>: Immer zwei Springer treten gegeneinander an, und wer verliert, scheidet meistens aus. Am Ende gewinnt <b>nicht</b> der Springer mit den meisten Duellen, <b>sondern</b> der mit den meisten Punkten. <span class=\"hint\">„nicht A, sondern B“: Nach „nicht“ kommt die falsche Information, nach „sondern“ die richtige. Vor „sondern“ steht immer ein Komma.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Bei uns gehört zum Jahreswechsel … dazu.",
+      "Ein typischer Brauch in meiner Familie ist …",
+      "… gilt bei uns als Glücksbringer, weil …",
+      "Von Feuerwerk halte ich viel / wenig, weil …",
+      "Verbotszonen in der Innenstadt finde ich …, denn …"
+    ],
+    "modell": "Bei uns <b>gehört</b> zum Jahreswechsel vor allem ein langes Abendessen mit der ganzen Familie <b>dazu</b>. Ein typischer <b>Brauch</b> ist, dass wir um Mitternacht alle Fenster öffnen, damit das alte Jahr hinausgehen kann. Kleine Schweine aus Marzipan <b>gelten</b> bei uns <b>als Glücksbringer</b>, deshalb bekommt jedes Kind eins. Feuerwerk schaue ich gern an, aber ich kaufe selbst weder Raketen noch Böller, weil es teuer und laut ist. Verbotszonen in der Innenstadt finde ich sinnvoll, denn dort sind an Silvester sehr viele Menschen unterwegs."
+  }
+}

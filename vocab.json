@@ -9455,7 +9455,8 @@
     "erk": "Ein Arbeitstag zwischen einem Feiertag und dem Wochenende, den viele als Urlaubstag nehmen.",
     "bsp": "Dieses Jahr gibt es weniger Brückentage, weil viele Feiertage auf ein Wochenende fallen.",
     "dates": [
-      "2026-10-10"
+      "2026-10-10",
+      "2026-12-26"
     ],
     "sq": "ditë ura (pushim mes festës dhe fundjavës)",
     "tr": "köprü günü (tatil ile hafta sonu arasındaki izin günü)",
@@ -11319,7 +11320,8 @@
     "dates": [
       "2026-10-25",
       "2026-11-22",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-26"
     ],
     "tr": "ortalama",
     "sq": "mesatarja",
@@ -11373,7 +11375,8 @@
       "2026-10-25",
       "2026-11-06",
       "2026-11-10",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-12-27"
     ],
     "tr": "ciro",
     "sq": "xhiroja",
@@ -11850,7 +11853,8 @@
     "erk": "Ein Spiel oder Kampf zwischen zwei starken Gegnern.",
     "bsp": "Das Duell zwischen Köln und Union war spannend.",
     "dates": [
-      "2026-10-28"
+      "2026-10-28",
+      "2026-12-27"
     ],
     "sq": "dueli, ndeshja ballë për ballë",
     "tr": "düello, karşılaşma",
@@ -16222,7 +16226,8 @@
     "erk": "Geld, das man gespart und noch nicht ausgegeben hat (meist im Plural).",
     "bsp": "Viele Haushalte haben ihre Ersparnisse schon aufgebraucht.",
     "dates": [
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-26"
     ],
     "sq": "kursimet",
     "tr": "birikimler, tasarruflar",
@@ -18146,7 +18151,8 @@
     "erk": "Etwas, das es schon lange gibt und das immer noch sehr beliebt ist.",
     "bsp": "Kartoffelsalat mit Würstchen ist der Klassiker an Heiligabend.",
     "dates": [
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-27"
     ],
     "sq": "klasiku",
     "tr": "klasik",
@@ -18785,5 +18791,362 @@
     "es": "usado, de segunda mano",
     "fr": "d'occasion",
     "it": "usato"
+  },
+  {
+    "de": "der Vorsatz",
+    "en": "resolution, intention",
+    "erk": "Etwas, das man sich fest vornimmt – oft für das neue Jahr.",
+    "bsp": "Der beliebteste Vorsatz für 2027 ist, mehr auf die Gesundheit zu achten.",
+    "dates": [
+      "2026-12-26"
+    ],
+    "sq": "qëllimi, vendimi (për vitin e ri)",
+    "tr": "karar, niyet (yeni yıl kararı)",
+    "uk": "намір, обіцянка собі",
+    "ar": "عزم، قرار (للعام الجديد)",
+    "fa": "تصمیم، عهد (برای سال نو)",
+    "es": "el propósito",
+    "fr": "la bonne résolution",
+    "it": "il proposito"
+  },
+  {
+    "de": "sich befassen (mit)",
+    "en": "to deal with, to look into",
+    "erk": "Sich mit einem Thema beschäftigen und genauer darüber nachdenken.",
+    "bsp": "Jeder Dritte befasst sich zum Jahresende mit den eigenen Finanzen.",
+    "dates": [
+      "2026-12-26"
+    ],
+    "sq": "merrem me",
+    "tr": "ilgilenmek, uğraşmak",
+    "uk": "займатися (чимось), розбиратися",
+    "ar": "يهتم بـ، ينشغل بـ",
+    "fa": "پرداختن به، سر و کار داشتن با",
+    "es": "ocuparse (de)",
+    "fr": "s'occuper (de), se pencher (sur)",
+    "it": "occuparsi (di)"
+  },
+  {
+    "de": "die Altersvorsorge",
+    "en": "retirement provision, saving for old age",
+    "erk": "Geld, das man spart, damit man im Alter genug zum Leben hat.",
+    "bsp": "Beim Sparen steht die Altersvorsorge an erster Stelle.",
+    "dates": [
+      "2026-12-26"
+    ],
+    "sq": "sigurimi për pleqëri, kursimi për pension",
+    "tr": "emeklilik için birikim, yaşlılık güvencesi",
+    "uk": "пенсійні заощадження, забезпечення на старість",
+    "ar": "الادخار للتقاعد",
+    "fa": "پس‌انداز برای دوران بازنشستگی",
+    "es": "la previsión para la jubilación",
+    "fr": "la prévoyance retraite",
+    "it": "la previdenza per la vecchiaia"
+  },
+  {
+    "de": "die Rücklage",
+    "en": "reserve, savings put aside",
+    "erk": "Geld, das man für später oder für einen Notfall zur Seite legt.",
+    "bsp": "83 Prozent möchten eine Rücklage für Notfälle haben.",
+    "dates": [
+      "2026-12-26"
+    ],
+    "sq": "rezerva, para të kursyera",
+    "tr": "yedek para, ihtiyat",
+    "uk": "резерв, відкладені гроші",
+    "ar": "احتياطي مالي",
+    "fa": "اندوخته، ذخیره مالی",
+    "es": "la reserva (de dinero)",
+    "fr": "la réserve (d'argent)",
+    "it": "la riserva (di denaro)"
+  },
+  {
+    "de": "die Redewendung",
+    "en": "saying, idiom",
+    "erk": "Eine feste Gruppe von Wörtern, die man so immer wieder benutzt.",
+    "bsp": "„Zwischen den Jahren“ ist eine Redewendung aus dem 14. Jahrhundert.",
+    "dates": [
+      "2026-12-26"
+    ],
+    "sq": "shprehja frazeologjike",
+    "tr": "deyim",
+    "uk": "фразеологізм, стійкий вислів",
+    "ar": "تعبير اصطلاحي",
+    "fa": "اصطلاح، عبارت رایج",
+    "es": "el modismo, la expresión",
+    "fr": "l'expression (idiomatique)",
+    "it": "il modo di dire"
+  },
+  {
+    "de": "der Jahresanfang",
+    "en": "beginning of the year",
+    "erk": "Der erste Tag oder die ersten Tage eines neuen Jahres.",
+    "bsp": "Bei den Römern lag der Jahresanfang auf dem 1. Januar.",
+    "dates": [
+      "2026-12-26"
+    ],
+    "sq": "fillimi i vitit",
+    "tr": "yılın başlangıcı, yılbaşı",
+    "uk": "початок року",
+    "ar": "بداية العام",
+    "fa": "آغاز سال",
+    "es": "el comienzo del año",
+    "fr": "le début de l'année",
+    "it": "l'inizio dell'anno"
+  },
+  {
+    "de": "die Raunacht",
+    "en": "one of the twelve nights after Christmas (folk tradition)",
+    "erk": "Eine der zwölf Nächte nach Weihnachten, in denen es nach altem Glauben Geister gab.",
+    "bsp": "In den Raunächten zogen nach altem Glauben Geister umher.",
+    "dates": [
+      "2026-12-26"
+    ],
+    "sq": "një nga dymbëdhjetë netët pas Krishtlindjeve",
+    "tr": "Noel'den sonraki on iki gizemli geceden biri",
+    "uk": "одна з дванадцяти ночей після Різдва",
+    "ar": "إحدى الليالي الاثنتي عشرة بعد عيد الميلاد",
+    "fa": "یکی از دوازده شب پس از کریسمس",
+    "es": "una de las doce noches tras Navidad",
+    "fr": "l'une des douze nuits après Noël",
+    "it": "una delle dodici notti dopo Natale"
+  },
+  {
+    "de": "der Aberglaube",
+    "en": "superstition",
+    "erk": "Der Glaube an Dinge wie Geister oder Glück und Unglück, die man nicht beweisen kann.",
+    "bsp": "Nach altem Aberglauben bringt Wäsche auf der Leine in diesen Nächten Unglück.",
+    "dates": [
+      "2026-12-26"
+    ],
+    "sq": "besëtytnia",
+    "tr": "batıl inanç",
+    "uk": "забобон",
+    "ar": "خرافة",
+    "fa": "خرافه",
+    "es": "la superstición",
+    "fr": "la superstition",
+    "it": "la superstizione"
+  },
+  {
+    "de": "die Weihnachtspause",
+    "en": "Christmas break",
+    "erk": "Die freien Tage über Weihnachten, an denen nicht gespielt oder gearbeitet wird.",
+    "bsp": "Die Darts-WM macht vom 24. bis zum 26. Dezember Weihnachtspause.",
+    "dates": [
+      "2026-12-26"
+    ],
+    "sq": "pushimi i Krishtlindjeve",
+    "tr": "Noel arası",
+    "uk": "різдвяна перерва",
+    "ar": "عطلة عيد الميلاد",
+    "fa": "تعطیلات کریسمس",
+    "es": "la pausa navideña",
+    "fr": "la trêve de Noël",
+    "it": "la pausa natalizia"
+  },
+  {
+    "de": "gesetzt sein",
+    "en": "to be seeded",
+    "erk": "In einem Turnier vorher einen Platz in der Rangliste bekommen, weil man sehr gut ist.",
+    "bsp": "Wessel Nijman war an Nummer elf gesetzt – trotzdem verlor er 0:3.",
+    "dates": [
+      "2026-12-26"
+    ],
+    "sq": "të jesh renditur (si favorit në turne)",
+    "tr": "seri başı olmak",
+    "uk": "бути посіяним (у турнірі)",
+    "ar": "أن يكون مصنّفاً (في البطولة)",
+    "fa": "سید بودن، رده‌بندی‌شده بودن (در مسابقات)",
+    "es": "ser cabeza de serie",
+    "fr": "être tête de série",
+    "it": "essere testa di serie"
+  },
+  {
+    "de": "Vollgas geben",
+    "en": "to go full throttle, to give it everything",
+    "erk": "Mit aller Kraft und voller Energie etwas tun (umgangssprachlich).",
+    "bsp": "Nach der Weihnachtspause will Max Hopp Vollgas geben.",
+    "dates": [
+      "2026-12-26"
+    ],
+    "sq": "jap gjithçka, me të gjitha forcat",
+    "tr": "tam gaz gitmek, var gücüyle çalışmak",
+    "uk": "викладатися на повну",
+    "ar": "يبذل أقصى جهده",
+    "fa": "با تمام قدرت رفتن، همه توان را گذاشتن",
+    "es": "dar el máximo, ir a tope",
+    "fr": "mettre les gaz, donner tout",
+    "it": "dare il massimo, andare a tutto gas"
+  },
+  {
+    "de": "der Böller",
+    "en": "firecracker, banger",
+    "erk": "Ein kleiner Feuerwerkskörper, der nur laut knallt und nicht leuchtet.",
+    "bsp": "Raketen und Böller gibt es nur für Erwachsene.",
+    "dates": [
+      "2026-12-27"
+    ],
+    "sq": "petarda",
+    "tr": "kestane fişeği, torpil",
+    "uk": "петарда",
+    "ar": "مفرقعة نارية",
+    "fa": "ترقه",
+    "es": "el petardo",
+    "fr": "le pétard",
+    "it": "il petardo"
+  },
+  {
+    "de": "volljährig",
+    "en": "of age, adult (18 or older)",
+    "erk": "Mindestens 18 Jahre alt sein und damit als erwachsen gelten.",
+    "bsp": "Wer nicht volljährig ist, darf kein Silvesterfeuerwerk kaufen.",
+    "dates": [
+      "2026-12-27"
+    ],
+    "sq": "madhor, në moshë madhore",
+    "tr": "reşit",
+    "uk": "повнолітній",
+    "ar": "بالغ سن الرشد",
+    "fa": "به سن قانونی رسیده",
+    "es": "mayor de edad",
+    "fr": "majeur",
+    "it": "maggiorenne"
+  },
+  {
+    "de": "die Verbotszone",
+    "en": "ban zone, prohibited area",
+    "erk": "Ein Gebiet, in dem etwas nicht erlaubt ist, zum Beispiel Feuerwerk.",
+    "bsp": "In der Kölner Innenstadt gibt es an Silvester eine Verbotszone.",
+    "dates": [
+      "2026-12-27"
+    ],
+    "sq": "zona e ndalimit",
+    "tr": "yasak bölge",
+    "uk": "зона заборони",
+    "ar": "منطقة حظر",
+    "fa": "منطقه ممنوعه",
+    "es": "la zona de prohibición",
+    "fr": "la zone d’interdiction",
+    "it": "la zona di divieto"
+  },
+  {
+    "de": "schmuggeln",
+    "en": "to smuggle",
+    "erk": "Waren heimlich und illegal über eine Grenze bringen.",
+    "bsp": "Illegales Feuerwerk wird oft aus dem Ausland ins Land geschmuggelt.",
+    "dates": [
+      "2026-12-27"
+    ],
+    "sq": "kontrabandoj",
+    "tr": "kaçakçılık yapmak, kaçırmak",
+    "uk": "провозити контрабандою",
+    "ar": "يهرّب",
+    "fa": "قاچاق کردن",
+    "es": "contrabandear",
+    "fr": "faire passer en contrebande",
+    "it": "contrabbandare"
+  },
+  {
+    "de": "deuten",
+    "en": "to interpret, to read (a sign)",
+    "erk": "Sagen, was etwas bedeuten soll – zum Beispiel eine Form oder ein Zeichen.",
+    "bsp": "Wir gießen Wachs ins Wasser und deuten dann die Form.",
+    "dates": [
+      "2026-12-27"
+    ],
+    "sq": "interpretoj",
+    "tr": "yorumlamak",
+    "uk": "тлумачити",
+    "ar": "يفسّر",
+    "fa": "تعبیر کردن",
+    "es": "interpretar",
+    "fr": "interpréter",
+    "it": "interpretare"
+  },
+  {
+    "de": "schmelzen",
+    "en": "to melt",
+    "erk": "Etwas Festes durch Wärme flüssig machen oder flüssig werden.",
+    "bsp": "Früher schmolz man an Silvester ein Stück Blei über einer Kerze.",
+    "dates": [
+      "2026-12-27"
+    ],
+    "sq": "shkrij",
+    "tr": "eritmek",
+    "uk": "топити, розтоплювати",
+    "ar": "يُذيب",
+    "fa": "ذوب کردن",
+    "es": "fundir, derretir",
+    "fr": "faire fondre",
+    "it": "fondere, sciogliere"
+  },
+  {
+    "de": "der Glücksbringer",
+    "en": "lucky charm",
+    "erk": "Ein kleiner Gegenstand oder ein Symbol, das Glück bringen soll.",
+    "bsp": "Der Schornsteinfeger ist ein typischer Glücksbringer.",
+    "dates": [
+      "2026-12-27"
+    ],
+    "sq": "hajmali, sjellës fati",
+    "tr": "uğur getiren şey",
+    "uk": "талісман на щастя",
+    "ar": "تميمة الحظ",
+    "fa": "طلسم خوش‌شانسی",
+    "es": "el amuleto de la suerte",
+    "fr": "le porte-bonheur",
+    "it": "il portafortuna"
+  },
+  {
+    "de": "die Schanze",
+    "en": "ski jump (hill)",
+    "erk": "Eine steile Anlage, von der Skispringer herunterfahren und dann weit durch die Luft springen.",
+    "bsp": "Die Tournee führt über vier Schanzen in Deutschland und Österreich.",
+    "dates": [
+      "2026-12-27"
+    ],
+    "sq": "trampolina e kërcimit me ski",
+    "tr": "kayakla atlama rampası",
+    "uk": "трамплін",
+    "ar": "منصة القفز بالتزلج",
+    "fa": "سکوی پرش اسکی",
+    "es": "el trampolín de saltos",
+    "fr": "le tremplin",
+    "it": "il trampolino"
+  },
+  {
+    "de": "der Gesamtsieg",
+    "en": "overall victory",
+    "erk": "Der Sieg in der Wertung, in der alle Wettkämpfe zusammengezählt werden.",
+    "bsp": "Den Gesamtsieg holt, wer nach vier Springen die meisten Punkte hat.",
+    "dates": [
+      "2026-12-27"
+    ],
+    "sq": "fitorja e përgjithshme",
+    "tr": "genel klasman zaferi",
+    "uk": "перемога в загальному заліку",
+    "ar": "الفوز بالترتيب العام",
+    "fa": "پیروزی در رده‌بندی کلی",
+    "es": "la victoria en la general",
+    "fr": "la victoire au classement général",
+    "it": "la vittoria nella classifica generale"
+  },
+  {
+    "de": "der Hoffnungsträger",
+    "en": "great hope (person on whom hopes rest)",
+    "erk": "Eine Person, von der viele Menschen einen Erfolg erwarten.",
+    "bsp": "Philipp Raimund gilt als deutscher Hoffnungsträger.",
+    "dates": [
+      "2026-12-27"
+    ],
+    "sq": "shpresa kryesore",
+    "tr": "umut vadeden isim",
+    "uk": "головна надія",
+    "ar": "الأمل المعقود عليه",
+    "fa": "امید اصلی",
+    "es": "la gran esperanza",
+    "fr": "le grand espoir",
+    "it": "la grande speranza"
   }
 ]

@@ -1,0 +1,431 @@
+{
+ "id": "zwischendenjahren",
+ "kurz": "Zwischen den Jahren",
+ "untertitel": "Woher der Ausdruck kommt, was es mit den Raunächten auf sich hat und wie die Tage nach Weihnachten genutzt werden",
+ "datum": "2026-12-26",
+ "artikel": "Freizeit",
+ "bereich": "Feste und Bräuche",
+ "texte": {
+  "A1": {
+   "titel": "Zwischen den Jahren",
+   "absaetze": [
+    "Es ist Ende Dezember 2026. Weihnachten ist vorbei. Der 25. und der 26. Dezember sind *Feiertage*. Jetzt kommen die Tage „zwischen den Jahren“. Das sind die Tage vom 27. bis zum 31. Dezember. Dann ist Silvester, und das neue Jahr beginnt.",
+    "Viele Menschen in Deutschland haben jetzt frei. Die Kinder haben keine Schule. Viele *Büros* sind zu. Die Geschäfte sind aber offen. Die Tage sind *ruhig*.",
+    "Katrin wohnt in Leipzig. Sie arbeitet in einem Büro und hat jetzt zehn Tage frei. Sie schläft lange, liest Bücher und geht mit ihrem Hund spazieren.",
+    "Es gibt auch einen alten Glauben: In diesen Nächten kommen *Geister*. Darum hängen manche Menschen keine *Wäsche* auf."
+   ],
+   "woerter": [
+    {
+     "de": "der Feiertag",
+     "en": "public holiday",
+     "tr": "resmi tatil",
+     "sq": "dita e festës",
+     "uk": "святковий день",
+     "ar": "يوم عطلة رسمية",
+     "fa": "روز تعطیل رسمی"
+    },
+    {
+     "de": "das Büro",
+     "en": "office",
+     "tr": "ofis, büro",
+     "sq": "zyra",
+     "uk": "офіс",
+     "ar": "المكتب",
+     "fa": "دفتر کار"
+    },
+    {
+     "de": "ruhig",
+     "en": "quiet, calm",
+     "tr": "sakin, sessiz",
+     "sq": "i qetë",
+     "uk": "спокійний, тихий",
+     "ar": "هادئ",
+     "fa": "آرام"
+    },
+    {
+     "de": "der Geist",
+     "en": "ghost, spirit",
+     "tr": "hayalet, ruh",
+     "sq": "fantazma, shpirti",
+     "uk": "привид, дух",
+     "ar": "شبح، روح",
+     "fa": "روح، شبح"
+    },
+    {
+     "de": "die Wäsche",
+     "en": "laundry",
+     "tr": "çamaşır",
+     "sq": "rrobat e larjes",
+     "uk": "білизна, прання",
+     "ar": "الغسيل",
+     "fa": "لباس‌های شسته‌شده"
+    }
+   ],
+   "fragen": [
+    {
+     "q": "Welche Tage sind „zwischen den Jahren“?",
+     "o": [
+      "Vom 20. bis zum 24. Dezember",
+      "Vom 27. bis zum 31. Dezember",
+      "Vom 1. bis zum 6. Januar"
+     ],
+     "c": 1
+    },
+    {
+     "q": "Was macht Katrin in ihren freien Tagen?",
+     "o": [
+      "Sie schläft lange und liest Bücher.",
+      "Sie arbeitet viel im Büro.",
+      "Sie kauft viele Geschenke."
+     ],
+     "c": 0
+    },
+    {
+     "q": "Was machen manche Menschen wegen der Geister?",
+     "o": [
+      "Sie gehen nicht spazieren.",
+      "Sie machen kein Licht an.",
+      "Sie hängen keine Wäsche auf."
+     ],
+     "c": 2
+    }
+   ]
+  },
+  "A2": {
+   "titel": "Die Tage zwischen den Jahren",
+   "absaetze": [
+    "Ende Dezember 2026 hatten viele Menschen in Deutschland frei. Eine Umfrage zeigte, dass zwei Drittel der Berufstätigen rund um Weihnachten und Neujahr nicht arbeiten mussten. Viele Büros waren *geschlossen*, aber die Geschäfte waren offen.",
+    "Die Tage vom 27. bis zum 31. Dezember nennt man „zwischen den Jahren“. Diesen *Ausdruck* gibt es schon sehr lange. Früher begann das neue Jahr nicht überall am gleichen Tag. Darum wusste man nicht genau, zu welchem Jahr diese Tage gehörten.",
+    "Ende 2026 war der *Kalender* günstig: Wer vier *Urlaubstage* vom 28. bis zum 31. Dezember nahm, hatte zehn Tage am Stück frei. Katrin aus Leipzig machte das, weil sie sich nach einem langen Jahr *ausruhen* wollte. Sie schlief lange, traf Freunde und ging viel spazieren. „Wenn ich im Januar wieder ins Büro gehe, habe ich neue Energie“, sagte sie."
+   ],
+   "woerter": [
+    {
+     "de": "geschlossen",
+     "en": "closed",
+     "tr": "kapalı",
+     "sq": "i mbyllur",
+     "uk": "зачинений",
+     "ar": "مغلق",
+     "fa": "بسته"
+    },
+    {
+     "de": "der Ausdruck",
+     "en": "expression",
+     "tr": "ifade, deyim",
+     "sq": "shprehja",
+     "uk": "вислів, вираз",
+     "ar": "التعبير",
+     "fa": "عبارت، اصطلاح"
+    },
+    {
+     "de": "der Kalender",
+     "en": "calendar",
+     "tr": "takvim",
+     "sq": "kalendari",
+     "uk": "календар",
+     "ar": "التقويم",
+     "fa": "تقویم"
+    },
+    {
+     "de": "der Urlaubstag",
+     "en": "day of leave, vacation day",
+     "tr": "izin günü",
+     "sq": "dita e pushimit",
+     "uk": "день відпустки",
+     "ar": "يوم إجازة",
+     "fa": "روز مرخصی"
+    },
+    {
+     "de": "sich ausruhen",
+     "en": "to rest",
+     "tr": "dinlenmek",
+     "sq": "pushoj",
+     "uk": "відпочивати",
+     "ar": "يستريح",
+     "fa": "استراحت کردن"
+    }
+   ],
+   "fragen": [
+    {
+     "q": "Wie viele Berufstätige hatten rund um Weihnachten und Neujahr frei?",
+     "o": [
+      "Ein Drittel",
+      "Die Hälfte",
+      "Zwei Drittel"
+     ],
+     "c": 2
+    },
+    {
+     "q": "Warum sagt man „zwischen den Jahren“?",
+     "o": [
+      "Weil das neue Jahr früher nicht überall am gleichen Tag begann.",
+      "Weil die Geschäfte in diesen Tagen geschlossen sind.",
+      "Weil die Kinder in diesen Tagen keine Schule haben."
+     ],
+     "c": 0
+    },
+    {
+     "q": "Warum nahm Katrin vier Urlaubstage?",
+     "o": [
+      "Weil sie eine Reise machen wollte.",
+      "Weil sie sich nach einem langen Jahr ausruhen wollte.",
+      "Weil ihr Büro im Januar geschlossen war."
+     ],
+     "c": 1
+    }
+   ]
+  },
+  "B1": {
+   "titel": "Warum man „zwischen den Jahren“ sagt",
+   "absaetze": [
+    "Die Tage zwischen Weihnachten und Silvester haben in Deutschland einen eigenen Namen: Man nennt sie die Tage „zwischen den Jahren“. Gemeint ist meistens die Zeit vom 27. bis zum 31. Dezember, manche Menschen zählen sogar die Tage bis zum 6. Januar dazu. Die *Redewendung*, die man schon seit dem 14. Jahrhundert kennt, hat eine interessante Geschichte.",
+    "Früher begann das neue Jahr nämlich nicht überall am gleichen Tag. Die Römer feierten den *Jahreswechsel* am 1. Januar. In christlichen Gegenden begann das Jahr dagegen zeitweise am 25. Dezember oder am 6. Januar. Die Tage dazwischen gehörten deshalb nicht *eindeutig* zum alten oder zum neuen Jahr.",
+    "Ende 2026 waren diese Tage für viele Menschen vor allem ruhig. Laut einer Umfrage hatten zwei Drittel der Berufstätigen rund um die Feiertage frei. Wer vier Urlaubstage nahm, konnte sogar zehn Tage am Stück zu Hause bleiben. Viele *verbringen* die freie Zeit mit der Familie, machen lange Spaziergänge oder erledigen Dinge, die das ganze Jahr liegen geblieben sind. Ein alter *Brauch*, den manche noch kennen, sagt außerdem: In diesen Nächten soll man keine Wäsche aufhängen, weil sich sonst Geister darin verfangen könnten."
+   ],
+   "woerter": [
+    {
+     "de": "die Redewendung",
+     "en": "saying, idiom",
+     "tr": "deyim",
+     "sq": "shprehja frazeologjike",
+     "uk": "фразеологізм, стійкий вислів",
+     "ar": "تعبير اصطلاحي",
+     "fa": "اصطلاح"
+    },
+    {
+     "de": "der Jahreswechsel",
+     "en": "turn of the year",
+     "tr": "yılbaşı, yılın değişmesi",
+     "sq": "ndërrimi i vitit",
+     "uk": "зміна року, Новий рік",
+     "ar": "رأس السنة، تبدّل العام",
+     "fa": "تحویل سال"
+    },
+    {
+     "de": "eindeutig",
+     "en": "clearly, unambiguously",
+     "tr": "açıkça, kesin olarak",
+     "sq": "qartë, pa dyshim",
+     "uk": "однозначно",
+     "ar": "بشكل واضح، بلا لبس",
+     "fa": "به‌طور روشن، بی‌ابهام"
+    },
+    {
+     "de": "verbringen",
+     "en": "to spend (time)",
+     "tr": "(zaman) geçirmek",
+     "sq": "kaloj (kohën)",
+     "uk": "проводити (час)",
+     "ar": "يقضي (الوقت)",
+     "fa": "(وقت) گذراندن"
+    },
+    {
+     "de": "der Brauch",
+     "en": "custom, tradition",
+     "tr": "gelenek, âdet",
+     "sq": "zakon, traditë",
+     "uk": "звичай",
+     "ar": "عادة، تقليد",
+     "fa": "رسم، سنت"
+    }
+   ],
+   "fragen": [
+    {
+     "q": "Seit wann kennt man die Redewendung „zwischen den Jahren“?",
+     "o": [
+      "Seit dem Jahr 2026",
+      "Seit dem 14. Jahrhundert",
+      "Seit der Zeit der Römer"
+     ],
+     "c": 1
+    },
+    {
+     "q": "Wann begann das Jahr früher in christlichen Gegenden?",
+     "o": [
+      "Zeitweise am 25. Dezember oder am 6. Januar",
+      "Immer am 1. Januar",
+      "Am 31. Dezember"
+     ],
+     "c": 0
+    },
+    {
+     "q": "Warum soll man nach dem alten Brauch keine Wäsche aufhängen?",
+     "o": [
+      "Weil die Wäsche im Winter nicht trocken wird.",
+      "Weil die Geschäfte geschlossen sind.",
+      "Weil sich sonst Geister darin verfangen könnten."
+     ],
+     "c": 2
+    }
+   ]
+  },
+  "B2": {
+   "titel": "Kalenderlücke und Raunächte",
+   "absaetze": [
+    "Als „zwischen den Jahren“ werden in Deutschland die Tage nach Weihnachten bezeichnet – im engeren Sinn die Zeit vom 27. bis zum 31. Dezember, nach älterem Verständnis sogar bis zum Dreikönigstag am 6. Januar. Belegt ist der Ausdruck seit dem 14. Jahrhundert. Seine Entstehung wird meist mit dem uneinheitlichen Jahresbeginn erklärt: Während im Römischen Reich der 1. Januar galt, wurde der *Jahresanfang* in christlichen Regionen zeitweise auf den 25. Dezember oder den 6. Januar gelegt.",
+    "In diese Zeit fallen auch die zwölf *Raunächte*. Eine verbreitete, allerdings nicht gesicherte Erklärung verweist auf den Unterschied zwischen Mond- und Sonnenjahr: Da ein Mondjahr nur 354 Tage umfasst, bleiben rund elf Tage beziehungsweise zwölf Nächte übrig, die als Zeit außerhalb des gewöhnlichen Kalenders galten. Nach altem *Aberglauben* zogen dann Geister umher, weshalb Häuser und Ställe mit Kräutern ausgeräuchert wurden, um Menschen und Tiere zu schützen. Jede Nacht stand zudem für einen Monat des kommenden Jahres, sodass Bauern aus dem Wetter eine *Vorhersage* für ihre Ernte ableiteten.",
+    "Im Dezember 2026 hatten laut einer Umfrage zwei Drittel der *Berufstätigen* rund um Weihnachten und Neujahr frei. Da der erste Weihnachtstag und Neujahr auf einen Freitag fielen, genügten vier Urlaubstage, um zehn Tage am Stück freizuhaben. Für viele ist die Zeit zwischen den Jahren daher vor allem eine Phase der Ruhe und Erholung, in der auch die Raunächte als Anlass für Rückblick und Besinnung wiederentdeckt werden."
+   ],
+   "woerter": [
+    {
+     "de": "der Jahresanfang",
+     "en": "beginning of the year",
+     "tr": "yılbaşı, yılın başlangıcı",
+     "sq": "fillimi i vitit",
+     "uk": "початок року",
+     "ar": "بداية العام",
+     "fa": "آغاز سال"
+    },
+    {
+     "de": "die Raunacht",
+     "en": "one of the twelve nights after Christmas (folk tradition)",
+     "tr": "Noel'den sonraki on iki gizemli geceden biri",
+     "sq": "një nga dymbëdhjetë netët pas Krishtlindjeve",
+     "uk": "одна з дванадцяти ночей після Різдва",
+     "ar": "إحدى الليالي الاثنتي عشرة بعد عيد الميلاد",
+     "fa": "یکی از دوازده شب پس از کریسمس"
+    },
+    {
+     "de": "der Aberglaube",
+     "en": "superstition",
+     "tr": "batıl inanç",
+     "sq": "besëtytnia",
+     "uk": "забобон",
+     "ar": "خرافة",
+     "fa": "خرافه"
+    },
+    {
+     "de": "die Vorhersage",
+     "en": "forecast, prediction",
+     "tr": "tahmin",
+     "sq": "parashikimi",
+     "uk": "прогноз, передбачення",
+     "ar": "التنبؤ، التوقع",
+     "fa": "پیش‌بینی"
+    },
+    {
+     "de": "der/die Berufstätige",
+     "en": "working person, employee",
+     "tr": "çalışan",
+     "sq": "i/e punësuari",
+     "uk": "працівник, працююча людина",
+     "ar": "العامل، الموظف",
+     "fa": "شاغل"
+    }
+   ],
+   "fragen": [
+    {
+     "q": "Womit wird die Entstehung des Ausdrucks meist erklärt?",
+     "o": [
+      "Mit dem uneinheitlichen Jahresbeginn",
+      "Mit den zwölf Monaten des Jahres",
+      "Mit einer Umfrage aus dem 14. Jahrhundert"
+     ],
+     "c": 0
+    },
+    {
+     "q": "Was sagt die verbreitete Erklärung über die Raunächte?",
+     "o": [
+      "Sie entsprechen den zwölf Monaten des Römischen Reiches.",
+      "Sie sind die Tage, die einem Mondjahr im Vergleich zum Sonnenjahr fehlen.",
+      "Sie wurden von Bauern für ihre Ernte erfunden."
+     ],
+     "c": 1
+    },
+    {
+     "q": "Warum genügten Ende 2026 vier Urlaubstage für zehn freie Tage?",
+     "o": [
+      "Weil Silvester ein gesetzlicher Feiertag war.",
+      "Weil viele Büros bis Mitte Januar geschlossen blieben.",
+      "Weil der erste Weihnachtstag und Neujahr auf einen Freitag fielen."
+     ],
+     "c": 2
+    }
+   ]
+  },
+  "C1": {
+   "titel": "Die Zeit, die keinem Jahr gehört",
+   "absaetze": [
+    "Kaum eine Redewendung fängt die eigentümliche Stimmung nach den Feiertagen so treffend ein wie die Rede von den Tagen „zwischen den Jahren“. Gemeint ist im engeren Sinn die Spanne vom 27. bis zum 31. Dezember; nach älterer Auffassung reicht sie bis zum Dreikönigstag. Dass der Ausdruck bereits im 14. Jahrhundert belegt ist, verweist auf eine Epoche, in der die *Zeitrechnung* keineswegs einheitlich war: Während man im Römischen Reich den 1. Januar als Jahresbeginn ansah, legte man ihn in christlich geprägten Gegenden zeitweise auf den 25. Dezember oder den 6. Januar. Wer wollte, hätte also mit gutem Grund behaupten können, diese Tage gehörten weder zum alten noch zum neuen Jahr, sondern bildeten eine Art Zwischenraum.",
+    "Eng damit verknüpft sind die zwölf Raunächte. Häufig wird angeführt, sie entsprächen der Differenz zwischen einem Mondjahr von 354 und einem Sonnenjahr von 365 Tagen; nachweisen lässt sich diese Deutung freilich nicht. Fest im *Volksglauben* verankert war jedenfalls die Vorstellung, in der dunkelsten Zeit des Jahres trieben Geister ihr Unwesen. Man *räucherte* Haus und Stall mit Kräutern aus, verzichtete darauf, Wäsche aufzuhängen, und las aus dem Wetter jeder Nacht ab, wie der entsprechende Monat des kommenden Jahres ausfallen werde. Für Bauern, deren Ernte vom Wetter abhing, war dies keineswegs eine Nebensache.",
+    "Inzwischen erleben die Raunächte als spiritueller Brauch eine erstaunliche *Renaissance*: Statt Geister zu vertreiben, suchen viele Ruhe und *Besinnung*, etwa mit dem Ritual der 13 Wünsche, bei dem man in jeder Nacht einen ungelesenen Zettel verbrennt. Im Dezember 2026 kam hinzu, dass laut einer Umfrage zwei Drittel der Berufstätigen rund um die Feiertage frei hatten – Zeit genug, um die Seele baumeln zu lassen, bevor der Alltag im Januar wieder seinen Lauf nimmt."
+   ],
+   "woerter": [
+    {
+     "de": "die Zeitrechnung",
+     "en": "calendar system, reckoning of time",
+     "tr": "takvim sistemi, zaman hesabı",
+     "sq": "llogaritja e kohës, sistemi kalendarik",
+     "uk": "літочислення",
+     "ar": "التقويم، حساب الزمن",
+     "fa": "گاه‌شماری"
+    },
+    {
+     "de": "der Volksglaube",
+     "en": "folk belief",
+     "tr": "halk inancı",
+     "sq": "besimi popullor",
+     "uk": "народне повір'я",
+     "ar": "المعتقد الشعبي",
+     "fa": "باور عامیانه"
+    },
+    {
+     "de": "ausräuchern (räucherte … aus)",
+     "en": "to smoke out, to purify with smoke",
+     "tr": "tütsülemek, dumanla arındırmak",
+     "sq": "tymos, pastroj me tym",
+     "uk": "обкурювати (димом)",
+     "ar": "يبخّر، يطهّر بالدخان",
+     "fa": "دود دادن، با دود پاک کردن"
+    },
+    {
+     "de": "die Renaissance",
+     "en": "revival, comeback",
+     "tr": "yeniden canlanma",
+     "sq": "rilindja, rikthimi",
+     "uk": "відродження",
+     "ar": "إحياء، نهضة جديدة",
+     "fa": "احیا، بازگشت دوباره"
+    },
+    {
+     "de": "die Besinnung",
+     "en": "reflection, contemplation",
+     "tr": "iç gözlem, tefekkür",
+     "sq": "reflektimi, meditimi",
+     "uk": "роздуми, самозаглиблення",
+     "ar": "التأمل",
+     "fa": "تأمل، اندیشیدن"
+    }
+   ],
+   "fragen": [
+    {
+     "q": "Worauf verweist laut Text das Alter des Ausdrucks?",
+     "o": [
+      "Auf eine Zeit, in der die Zeitrechnung nicht einheitlich war",
+      "Auf die Gründung des Römischen Reiches",
+      "Auf die Erfindung des Mondkalenders"
+     ],
+     "c": 0
+    },
+    {
+     "q": "Wie wird die Erklärung mit Mond- und Sonnenjahr bewertet?",
+     "o": [
+      "Sie gilt als wissenschaftlich bewiesen.",
+      "Sie wird oft genannt, lässt sich aber nicht nachweisen.",
+      "Sie wurde im 14. Jahrhundert widerlegt."
+     ],
+     "c": 1
+    },
+    {
+     "q": "Worum geht es vielen Menschen heute in den Raunächten?",
+     "o": [
+      "Um die Vorhersage des Wetters für die Ernte",
+      "Um das Vertreiben von Geistern aus dem Stall",
+      "Um Ruhe und Besinnung, etwa mit dem Ritual der 13 Wünsche"
+     ],
+     "c": 2
+    }
+   ]
+  }
+ }
+}

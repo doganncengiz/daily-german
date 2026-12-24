@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Wie viel Geld will SAP in den nächsten vier Jahren in Prior Labs investieren?",
+      "o": [
+        "Über eine Milliarde Euro.",
+        "Neun Millionen Euro.",
+        "Eine Milliarde Euro pro Jahr."
+      ],
+      "c": 0,
+      "why": "Die Milliarde bezieht sich auf vier Jahre zusammen. Neun Millionen brachte die frühere Finanzierungsrunde."
+    },
+    {
+      "q": "Worauf hat sich Prior Labs im Unterschied zu Modellen wie ChatGPT spezialisiert?",
+      "o": [
+        "Auf Modelle für Fließtexte.",
+        "Auf das Schreiben von Personalplänen als Text.",
+        "Auf Modelle für Tabellen."
+      ],
+      "c": 2,
+      "why": "Die Modelle verarbeiten strukturierte Daten direkt. Personalpläne sind mögliche Eingaben, Fließtext ist eher die Stärke von ChatGPT."
+    },
+    {
+      "q": "Warum gilt der Aufstieg von Prior Labs als bemerkenswert?",
+      "o": [
+        "Nach nur einer Finanzierungsrunde folgten binnen zwei Jahren Milliardenpläne.",
+        "Das Team sammelte schon bei der Gründung eine Milliarde ein.",
+        "Das Labor gehörte seit Jahrzehnten zu SAP."
+      ],
+      "c": 0,
+      "why": "2024 startete die Firma mit neun Millionen Euro. Erst zwei Jahre später folgte die Übernahme mit großen Investitionsplänen."
+    }
+  ],
+  "schreib": [
+    "Die Forschung könnte <b>sich auszahlen</b>.",
+    "Das Team arbeitet <b>eigenständig</b>.",
+    "SAP will <b>nicht länger nur</b> Software anbieten, <b>sondern auch</b> Grundlagenforschung betreiben."
+  ],
+  "sprech": {
+    "phrases": [
+      "Eine Übernahme wäre für mich …",
+      "Dafür spricht vor allem …",
+      "Entscheidend finde ich …"
+    ],
+    "modell": "Ich finde eine <b>Übernahme</b> sinnvoll, wenn das kleine Team weiter <b>eigenständig</b> arbeiten darf. Mir gefällt zum Beispiel, dass Prior Labs den eigenen Namen behält. Wer eine gute Idee hat, braucht manchmal viel Zeit, um sie zu testen. Mit dem Geld eines großen Konzerns könnte das leichter sein. Außerdem könnte das Team direkt von den Firmen erfahren, welche Probleme sie mit ihren Tabellen haben. Wenn aber jede kleine Entscheidung erst durch mehrere Abteilungen gehen müsste, würde ich mir als Gründer den Verkauf noch einmal überlegen."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Wie viele Beschäftigte in Deutschland arbeiten zumindest teilweise von zu Hause — und wie hat sich diese Zahl seit 2022 entwickelt?",
+      "o": [
+        "Neun von zehn, mit starkem Anstieg.",
+        "Fast die Hälfte, mit starkem Rückgang.",
+        "Etwa ein Viertel, seit 2022 recht konstant."
+      ],
+      "c": 2,
+      "why": "Ein Viertel arbeitet tatsächlich zu Hause. Neun von zehn wünschen es sich und für fast die Hälfte beeinflusst es die Arbeitgeberwahl."
+    },
+    {
+      "q": "Warum sinkt die Zufriedenheit, obwohl die Flexibilität gewachsen ist?",
+      "o": [
+        "Unter anderem fehlen klare Absprachen zu Bürotagen.",
+        "Alle müssen wieder täglich ins Büro.",
+        "Die Möglichkeit zum Homeoffice ist fast verschwunden."
+      ],
+      "c": 0,
+      "why": "Der Anteil bleibt stabil und es gibt keine allgemeine Rückkehr. Unklar ist oft, wer wann vor Ort sein soll."
+    },
+    {
+      "q": "Welchen konkreten Tipp gibt der Text für die Kommunikation im hybriden Team?",
+      "o": [
+        "Für jedes Thema eine zusätzliche Videokonferenz planen.",
+        "Die Termine der anderen als bekannt voraussetzen.",
+        "Einen konkreten Bürotag nennen und ein Gespräch vorschlagen."
+      ],
+      "c": 2,
+      "why": "Das Beispiel nennt den Dienstag und fragt nach einem Treffen. So vermeidet man falsche Annahmen und zusätzliche Videokonferenzen."
+    }
+  ],
+  "schreib": [
+    "Ich möchte nicht <b>darauf verzichten</b>, zu Hause zu arbeiten.",
+    "<b>Wer</b> später kommt, gibt kurz Bescheid.",
+    "Hallo Lara, <b>könnten wir uns nächsten Dienstag im Büro treffen</b>, um die Aufgaben zu verteilen?"
+  ],
+  "sprech": {
+    "phrases": [
+      "Mein idealer Tag beginnt mit …",
+      "Zu Hause gelingt mir …",
+      "Auf keinen Fall verzichten möchte ich auf …"
+    ],
+    "modell": "Ich arbeite am liebsten hybrid. Mein idealer Tag beginnt zu Hause mit einer Tasse Kaffee und einer Stunde ohne Telefon. Dann schaffe ich den schwierigen Teil meines Berichts oft schon vor neun Uhr. Gegen Mittag fahre ich ins Büro und esse mit meinen Kollegen. Auf diese Gespräche möchte ich auf keinen Fall <b>verzichten</b>. Zu Hause fehlt mir manchmal die schnelle Antwort auf eine kleine Frage. Deshalb ist eine klare <b>Absprache</b> für mich so wichtig. Ich möchte vorher wissen, wen ich am Nachmittag im Büro antreffe."
+  }
+}

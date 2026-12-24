@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Welches Pünktlichkeitsziel hat die Bahn für 2026 ausgegeben, und welches gilt bis 2029?",
+      "o": [
+        "70 Prozent für 2026 und 60 Prozent bis 2029.",
+        "Mindestens 60 Prozent für 2026 und 70 Prozent bis Ende 2029.",
+        "40 Prozent für 2026 und 50 Prozent bis 2029."
+      ],
+      "c": 1,
+      "why": "Die Ziele steigen von 60 auf 70 Prozent. Vier von zehn bezeichnet den möglichen Anteil verspäteter Züge, die Hälfte die jüngsten Verspätungen."
+    },
+    {
+      "q": "Welche zwei Hauptursachen nennt die Bahn für die vielen Verspätungen?",
+      "o": [
+        "Zu kurze Haltezeiten und zu viele Geschäftsreisende.",
+        "Ein marodes Netz und überlastete Knotenpunkte.",
+        "Vor allem Baustellen und verpasste Anschlüsse."
+      ],
+      "c": 1,
+      "why": "Das Netz braucht Sanierung und an wichtigen Bahnhöfen drängen sich die Züge. Baustellen kommen hinzu, verpasste Anschlüsse sind eine Folge. Haltezeiten und Geschäftsreisende nennt die Bahn nicht als Ursachen."
+    },
+    {
+      "q": "Warum finden Kritiker die Pünktlichkeitsstatistik zu freundlich?",
+      "o": [
+        "Jede Minute Verspätung zählt doppelt.",
+        "Verpasste Anschlüsse verschlechtern die Quote besonders stark.",
+        "Kleine Verspätungen zählen als pünktlich und verpasste Anschlüsse fehlen."
+      ],
+      "c": 2,
+      "why": "Unter sechs Minuten gilt ein Zug noch als pünktlich. Verpasste Anschlüsse werden gar nicht erfasst, also auch nicht stärker gewichtet."
+    }
+  ],
+  "schreib": [
+    "Unser Team ist im Moment <b>überlastet</b>.",
+    "<b>Hinzu kommt, dass</b> zwei Kollegen fehlen.",
+    "Der neue Fahrplan <b>gilt als</b> erster Schritt."
+  ],
+  "sprech": {
+    "phrases": [
+      "Am schlimmsten war für mich …",
+      "Als ich den Anschluss verpasst hatte, …",
+      "Heute würde ich …"
+    ],
+    "modell": "Am schlimmsten war für mich die Fahrt zu einem Vorstellungsgespräch. Mein Zug hatte nur fünf Minuten <b>Verspätung</b>. In Frankfurt sah ich aber gerade noch, wie mein <b>Anschluss</b> abfuhr. Ich stand mit meiner Mappe auf dem Bahnsteig und wusste im ersten Moment überhaupt nicht, was ich tun sollte. Dann habe ich die Firma angerufen und gefragt, ob ich später kommen darf. Zum Glück war das möglich. Heute würde ich für so einen Termin mindestens einen Zug früher nehmen und die Telefonnummer gleich im Handy speichern."
+  }
+}

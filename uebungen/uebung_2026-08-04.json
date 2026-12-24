@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Wann startet die neue Bundesliga-Saison 2026/27, und wer eröffnet sie?",
+      "o": [
+        "Am 22. August mit Dortmund gegen Bayern.",
+        "Am 31. August mit Bayern gegen Stuttgart.",
+        "Am 28. August mit Bayern gegen Stuttgart."
+      ],
+      "c": 2,
+      "why": "Am 22. findet der Supercup statt. Bayern und Stuttgart eröffnen am 28. die Liga, am 31. endet die Transferzeit."
+    },
+    {
+      "q": "Welche Strategie verfolgen Borussia Dortmund, Bayer Leverkusen und RB Leipzig bei ihren Transfers?",
+      "o": [
+        "Sie kaufen vor allem bekannte Stars.",
+        "Sie investieren in junge Talente.",
+        "Sie verzichten auf teure Einkäufe jeder Art."
+      ],
+      "c": 1,
+      "why": "Die drei Clubs geben viel Geld aus, setzen dabei aber auf junge Spieler mit Zukunft."
+    },
+    {
+      "q": "Bis wann bleibt das Sommertransferfenster in diesem Jahr geöffnet?",
+      "o": [
+        "Bis zum 31. August.",
+        "Bis zum 22. August.",
+        "Bis zum 28. August."
+      ],
+      "c": 0,
+      "why": "Das Fenster bleibt über den Supercup am 22. und den Ligastart am 28. hinaus noch bis Monatsende offen."
+    }
+  ],
+  "schreib": [
+    "Die Fans <b>freuen sich auf</b> den Saisonstart.",
+    "Dortmund investiert <b>auffällig</b> viel Geld in junge Spieler.",
+    "Der Sommer ist <b>alles andere als</b> langweilig."
+  ],
+  "sprech": {
+    "phrases": [
+      "Als Vereinschef würde ich …",
+      "Auf lange Sicht …",
+      "Erfahrung wäre mir wichtig bei …"
+    ],
+    "modell": "Ich würde als Vereinschef zuerst die jungen Spieler ins <b>Trainingslager</b> einladen. Dort könnte ich sehen, wer sich gut mit der Mannschaft versteht und wer auch nach einem Fehler noch mutig spielt. Bei einem bekannten Star wäre ich vielleicht zu sehr vom Namen beeindruckt. Außerdem gefällt mir die Idee, dass mehrere junge Spieler zusammen lernen und über Jahre ein Team bilden. Für eine Position würde ich aber gezielt eine erfahrene <b>Verstärkung</b> suchen. Gerade in einem engen Spiel wünsche ich mir jemanden, der den anderen Ruhe gibt."
+  }
+}

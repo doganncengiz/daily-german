@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Warum steigen die Energiepreise in Deutschland gerade wieder?",
+      "o": [
+        "Wegen einer stark wachsenden Nachfrage.",
+        "Wegen schnellerer Baugenehmigungen.",
+        "Wegen des Konflikts im Nahen Osten."
+      ],
+      "c": 2,
+      "why": "Der Konflikt verteuert Energie. Die Nachfrage sinkt sogar und schnellere Genehmigungen sollen Firmen entlasten."
+    },
+    {
+      "q": "Was zeigt die Umfrage des ifo Instituts über die Industrie?",
+      "o": [
+        "Weniger als jede zwölfte meldet Engpässe.",
+        "Jede sechste Firma stellt neues Personal ein.",
+        "Fast jede sechste Firma meldet Engpässe."
+      ],
+      "c": 2,
+      "why": "Der Anteil im Januar lag unter einem Zwölftel. Jetzt fehlt fast jedem sechsten Betrieb Material. Die Umfrage zählt keine Neueinstellungen."
+    },
+    {
+      "q": "Was tut die Bundesregierung, um Unternehmen zu entlasten?",
+      "o": [
+        "Sie erhöht die Forschungszulage und beschleunigt Genehmigungen.",
+        "Sie kürzt die Forschungszulage zugunsten des Wohnungsbaus.",
+        "Sie verschiebt Investitionen aller Betriebe."
+      ],
+      "c": 0,
+      "why": "Die Zulage steigt und Verfahren werden schneller. Über spätere Investitionen denken einzelne Betriebe selbst nach."
+    }
+  ],
+  "schreib": [
+    "<b>Der Lieferengpass</b> verzögert unseren Auftrag.",
+    "Wir <b>könnten</b> die Bestellung vorziehen.",
+    "Eine zusätzliche Kraft würde unser Team <b>entlasten</b>."
+  ],
+  "sprech": {
+    "phrases": [
+      "Bei uns im Betrieb …",
+      "Sorgen macht mir …",
+      "Für die nächsten Monate rechne ich mit …"
+    ],
+    "modell": "Mir fällt beim Einkaufen auf, dass ich inzwischen öfter auf den Preis schaue. Auch bei uns in der Firma ist die Stimmung vorsichtiger geworden. Wenn ein <b>Rohstoff</b> fehlt, wissen wir oft lange nicht, wann wir den nächsten Auftrag fertig bekommen. Dann muss ich Kunden anrufen und Termine <b>verschieben</b>. Das sind keine einfachen Gespräche. Ich rechne damit, dass wir in den nächsten Monaten erst einmal mit unserem kleinen Team auskommen müssen. Ich hoffe aber, dass wir die Zeit nutzen, um unsere Abläufe zu verbessern."
+  }
+}

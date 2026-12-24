@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Auf wie viele Punkte ist der ifo Geschäftsklimaindex im Juli gestiegen?",
+      "o": [
+        "Auf 86,6 Punkte.",
+        "Auf 85,7 Punkte.",
+        "Auf 0,9 Punkte."
+      ],
+      "c": 0,
+      "why": "85,7 war der Juniwert. Dazu kommen 0,9 Punkte, damit erreicht der Juli 86,6."
+    },
+    {
+      "q": "Welcher Wirtschaftsbereich zeigte laut Text die deutlichste Verbesserung bei den Erwartungen?",
+      "o": [
+        "Die Reiseveranstalter.",
+        "Das verarbeitende Gewerbe.",
+        "Das Bauhauptgewerbe."
+      ],
+      "c": 1,
+      "why": "Für die Industrie betont der Text den deutlichen Schub bei den Erwartungen. Bei Reisen und Bau erwähnt er lediglich eine Verbesserung."
+    },
+    {
+      "q": "Warum bleibt die Stimmung trotz der Verbesserung nicht uneingeschränkt positiv?",
+      "o": [
+        "In allen Branchen fehlen mehr Aufträge.",
+        "Die Erwartungen für die kommenden Monate sind gesunken.",
+        "Die aktuelle Lage wird etwas schlechter bewertet und Unsicherheit bleibt."
+      ],
+      "c": 2,
+      "why": "Die Erwartungen steigen und am Bau fehlen seltener Aufträge. Die aktuelle Lage insgesamt und die Situation am Golf bremsen die Freude."
+    }
+  ],
+  "schreib": [
+    "<b>Trotz des Anstiegs</b> bleibe ich vorsichtig.",
+    "Die Stimmung <b>hellt sich auf</b>.",
+    "<b>Sowohl</b> der Handel <b>als auch</b> die Industrie melden bessere Zahlen."
+  ],
+  "sprech": {
+    "phrases": [
+      "Der Index zeigt mir …",
+      "Ich unterscheide zwischen …",
+      "Aus meiner Heimat kenne ich …"
+    ],
+    "modell": "Für mich ist der <b>Geschäftsklimaindex</b> ein guter erster Hinweis. Wenn rund neuntausend Firmen ihre Meinung sagen, erfahre ich mehr als beim Gespräch mit einem einzigen Kollegen. Aber eine positive <b>Erwartung</b> ist noch kein unterschriebener <b>Auftrag</b>. Genau das sieht man im Juli. Die Firmen blicken zuversichtlicher nach vorn, obwohl sie mit der aktuellen Lage insgesamt etwas weniger zufrieden sind. Aus meiner Heimat kenne ich ähnliche Umfragen aus den Nachrichten. Den genauen Namen weiß ich leider nicht mehr. Ich würde immer auch fragen, wie viel tatsächlich verkauft wurde."
+  }
+}

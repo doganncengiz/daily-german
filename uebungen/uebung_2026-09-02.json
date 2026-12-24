@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Was ist das Motto der IFA 2026?",
+      "o": [
+        "The future is smart.",
+        "The future is now.",
+        "The future is connected."
+      ],
+      "c": 1,
+      "why": "Das Motto sagt, dass die Zukunft schon jetzt da ist. Smarte und vernetzte Geräte sind Beispiele aus den Hallen."
+    },
+    {
+      "q": "Welches Thema zieht sich laut Text durch fast alle Hallen der Messe?",
+      "o": [
+        "Künstliche Intelligenz.",
+        "Ausschließlich schärfere Fernsehbilder.",
+        "Die Berliner Hotelwirtschaft."
+      ],
+      "c": 0,
+      "why": "KI verbindet Kopfhörer, Kühlschränke und Roboter. Fernseher sind nur ein Beispiel und Hotels profitieren außerhalb der Messe."
+    },
+    {
+      "q": "Was kritisieren manche Menschen an den Neuheiten der IFA?",
+      "o": [
+        "Es gibt zu wenige Aussteller.",
+        "Die Hersteller verzichten auf vernetzte Geräte.",
+        "Manche Geräte bieten wenig praktischen Nutzen."
+      ],
+      "c": 2,
+      "why": "Kritisiert werden Spielereien ohne echten Mehrwert. Über 1.900 Aussteller sind dabei und die Vernetzung ist ein wichtiger Trend."
+    }
+  ],
+  "schreib": [
+    "Die Hotels sind <b>ausgebucht</b>.",
+    "Die Geräte können <b>sich vernetzen</b>.",
+    "Die Hersteller <b>stehen unter Druck</b>, nützliche Geräte <b>zu entwickeln</b>."
+  ],
+  "sprech": {
+    "phrases": [
+      "In meiner Wohnung …",
+      "Wirklich praktisch fände ich …",
+      "Gut verzichten könnte ich auf …"
+    ],
+    "modell": "Bei mir kommt es sehr auf das Gerät an. In meiner Wohnung steht ein kleiner Saugroboter. Wenn ich nach der Arbeit nach Hause komme und der Boden schon sauber ist, hat das für mich einen echten <b>Mehrwert</b>. Einen Kühlschrank mit automatischer Einkaufsliste brauche ich dagegen kaum. Ich entscheide oft erst auf dem Markt, was ich kochen möchte. Auf der Messe würde ich einen <b>Aussteller</b> lieber fragen, ob ich die Kopfhörer mit Übersetzung ausprobieren darf. Die könnten mir beim Gespräch mit der Familie meiner Freundin helfen."
+  }
+}

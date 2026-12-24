@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Welches Team hat sein Auswärtsspiel beim VfL Bochum gewonnen?",
+      "o": [
+        "Eintracht Braunschweig.",
+        "Der 1. FC Heidenheim.",
+        "Hertha BSC."
+      ],
+      "c": 2,
+      "why": "Hertha gewann in Bochum 1:0. Braunschweig spielte in Magdeburg und Heidenheim gegen Osnabrück."
+    },
+    {
+      "q": "Wie endete das Spiel zwischen dem 1. FC Magdeburg und Eintracht Braunschweig?",
+      "o": [
+        "6:1 für Magdeburg.",
+        "1:6 aus Magdeburger Sicht.",
+        "4:3 für Magdeburg."
+      ],
+      "c": 1,
+      "why": "Die Gäste aus Braunschweig schossen sechs Tore und Magdeburg nur eines. Das 4:3 gehört zu Heidenheim."
+    },
+    {
+      "q": "Warum wirkt die 2. Bundesliga in dieser Saison besonders ausgeglichen?",
+      "o": [
+        "Mehrere Absteiger mit viel Geld treffen aufeinander.",
+        "Alle Spiele endeten mit nur einem Tor Unterschied.",
+        "Die Absteiger spielten alle unentschieden."
+      ],
+      "c": 0,
+      "why": "Mehrere starke Clubs konkurrieren um den Aufstieg. Das 6:1 zeigt große Torabstände und Hertha gewann ihr Spiel."
+    }
+  ],
+  "schreib": [
+    "Heidenheim <b>setzte sich</b> knapp <b>durch</b>.",
+    "Wolfsburg <b>kam nicht über ein 0:0 hinaus</b>.",
+    "Hertha <b>ist</b> gut in die Saison <b>gestartet</b>."
+  ],
+  "sprech": {
+    "phrases": [
+      "Für die Fans ist …",
+      "Ein kleiner Verein könnte …",
+      "Am ersten Spieltag hat mich … überrascht."
+    ],
+    "modell": "Für mich als Fan wird das <b>Aufstiegsrennen</b> spannender. Wenn mehrere starke Mannschaften oben mitspielen wollen, kann ich vor der Saison kaum sagen, wer am Ende vorne steht. Außerdem finde ich es interessant, wie kleinere Vereine gegen einen reichen <b>Absteiger</b> spielen. Das Unentschieden von Kaiserslautern gegen Wolfsburg zeigt doch, dass man auch einem solchen Gegner Punkte abnehmen kann. Für einen kleinen Verein ist es natürlich schwer, wenn er weniger Geld für neue Spieler hat. Gerade deshalb freue ich mich besonders über jede Überraschung."
+  }
+}

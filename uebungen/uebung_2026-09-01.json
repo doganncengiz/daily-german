@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Warum fällt der Deadline Day in diesem Jahr ungewöhnlicherweise mitten in den ersten Spieltag?",
+      "o": [
+        "Die ersten Spiele laufen schon, während Wechsel noch möglich sind.",
+        "Der Spieltag beginnt erst nach Transferschluss.",
+        "Die Vereine dürfen erst nach dem ersten Spiel neue Spieler holen."
+      ],
+      "c": 0,
+      "why": "Die verlängerte Frist überschneidet sich mit dem Spielbetrieb. Sie endet also weder vor dem Auftakt noch beginnt sie erst danach."
+    },
+    {
+      "q": "Warum wurde der Termin für das Transferfenster in diesem Jahr auf den 1. September statt den 31. August gelegt?",
+      "o": [
+        "Wegen eines Feiertags in England.",
+        "Wegen des Hamburger Pokalspiels.",
+        "Wegen eines Feiertags in Deutschland."
+      ],
+      "c": 0,
+      "why": "Der englische Feiertag am 31. August führte zur gemeinsamen Entscheidung. Das Pokalspiel fällt nur auf denselben Tag."
+    },
+    {
+      "q": "Wie versuchen kleinere Vereine laut Text, sich einen Vorsprung zu verschaffen?",
+      "o": [
+        "Durch besonders hohe Ablösesummen.",
+        "Durch geschickte Leihgeschäfte.",
+        "Durch den Verzicht auf den Medizincheck."
+      ],
+      "c": 1,
+      "why": "Leihen sollen das Budget schonen. Teure Käufe passen dazu kaum und die Untersuchungen finden auch kurzfristig statt."
+    }
+  ],
+  "schreib": [
+    "Wir wollen den Wechsel heute <b>unter Dach und Fach bringen</b>.",
+    "Die Ligen <b>einigen sich auf</b> einen Termin.",
+    "<b>Ob</b> der Spieler zum Verein passt, <b>zeigt sich erst später</b>."
+  ],
+  "sprech": {
+    "phrases": [
+      "Mich stört vor allem …",
+      "Für eine Grenze spricht …",
+      "Eine Alternative wäre …"
+    ],
+    "modell": "Mich stört vor allem der Zeitdruck kurz vor Schluss. Wenn ständig das Telefon klingelt und der Trainer dringend einen Stürmer braucht, zahlt ein Verein vielleicht eine viel zu hohe <b>Ablösesumme</b>. Ich würde deshalb eine Grenze setzen, die zum Budget des Vereins passt. So bliebe noch Geld für die anderen Spieler. Außerdem fände ich es fairer, wenn kleinere Vereine bei einem Angebot eine echte Chance hätten. Manchmal wäre auch ein <b>Leihgeschäft</b> sinnvoll. Dann könnte der Trainer erst einmal sehen, ob der Spieler zur Mannschaft passt."
+  }
+}

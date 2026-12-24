@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Wie hoch ist das erwartete Wirtschaftswachstum Deutschlands für 2026?",
+      "o": [
+        "Etwa zwei Prozent.",
+        "Etwa ein Prozent.",
+        "Ein weiterer Rückgang."
+      ],
+      "c": 1,
+      "why": "Nach zwei Jahren mit Rückgang wird für 2026 ein Plus von rund einem Prozent erwartet. Die Zwei zählt die Krisenjahre."
+    },
+    {
+      "q": "Welche zwei außenwirtschaftlichen Probleme belasten laut Text die deutschen Exportunternehmen?",
+      "o": [
+        "Sinkende US-Zölle und weniger Wettbewerb in Asien.",
+        "Höhere US-Zölle und stärkere Konkurrenz aus Asien.",
+        "Steigende Inflation im Inland und sinkende Löhne."
+      ],
+      "c": 1,
+      "why": "Zölle und Konkurrenz nehmen zu. Im Inland sinkt dagegen die Inflation und die Löhne werden stabiler."
+    },
+    {
+      "q": "Was versteht man unter „Binnennachfrage“?",
+      "o": [
+        "Bestellungen ausländischer Kunden.",
+        "Konsum und Investitionen im eigenen Land.",
+        "Nur die Ausgaben des Staates."
+      ],
+      "c": 1,
+      "why": "Es geht um die Nachfrage innerhalb Deutschlands. Sie umfasst auch private Käufe und grenzt sich von Aufträgen aus dem Ausland ab."
+    }
+  ],
+  "schreib": [
+    "Die Wirtschaft <b>erholt sich</b> langsam.",
+    "Wie bleiben wir <b>konkurrenzfähig</b>?",
+    "<b>Hinzu kommt, dass</b> Energie teurer wird."
+  ],
+  "sprech": {
+    "phrases": [
+      "Ich würde mehr Gewicht auf … legen.",
+      "Ein Grund dafür ist …",
+      "Ganz verzichten würde ich auf … nicht."
+    ],
+    "modell": "Ich würde die <b>Binnennachfrage</b> stärker fördern. Wenn ein Betrieb seine Maschinen fast nur in die USA verkauft, können höhere Zölle schnell zum Problem werden. Mit mehr Kunden in Deutschland hätte er eine zweite Möglichkeit, seine Produkte zu verkaufen. Außerdem könnten Investitionen in die Infrastruktur gleich zweimal helfen. Firmen bekämen Aufträge und wir alle könnten die neuen Wege später nutzen. Den Export würde ich trotzdem nicht aufgeben. Gerade wenn die Nachfrage hier einmal schwächer wird, könnten Bestellungen aus dem Ausland einen <b>Rückgang</b> bei uns ausgleichen."
+  }
+}

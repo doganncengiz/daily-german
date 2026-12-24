@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Wie hat sich die Forderung nach Büropräsenz seit 2023 verändert?",
+      "o": [
+        "Der Anteil blieb bei gut einem Viertel.",
+        "Mehr Firmen fordern mindestens drei Bürotage.",
+        "Weniger Firmen fordern mindestens drei Tage."
+      ],
+      "c": 1,
+      "why": "Aus gut einem Viertel wurde deutlich mehr als ein Drittel. Stabil blieb der Anteil der Menschen im Homeoffice, nicht diese Forderung."
+    },
+    {
+      "q": "Was wünschen sich viele Arbeitnehmer laut Umfragen ganz besonders?",
+      "o": [
+        "Vier feste Bürotage.",
+        "Eine Vier-Tage-Woche.",
+        "Ein höheres Gehalt vor allem anderen."
+      ],
+      "c": 1,
+      "why": "Ganz oben steht eine Woche mit vier Arbeitstagen. Vier Tage im Büro sind eine Vorgabe mancher Firmen und Geld allein ist vielen weniger wichtig."
+    },
+    {
+      "q": "Warum sind manche Führungskräfte gegenüber der Vier-Tage-Woche skeptisch?",
+      "o": [
+        "Sie rechnen mit höheren Gehältern.",
+        "Sie erwarten mehr Tage im Büro.",
+        "Sie befürchten eine geringere Produktivität."
+      ],
+      "c": 2,
+      "why": "Die Sorge betrifft die Arbeitsleistung bei weniger Arbeitstagen. Gehalt und Anwesenheit sind andere Themen der Debatte."
+    }
+  ],
+  "schreib": [
+    "Flexible Zeiten erleichtern <b>die Vereinbarkeit</b> von Beruf und Familie.",
+    "<b>Je</b> länger mein Arbeitsweg ist, <b>desto</b> lieber arbeite ich zu Hause.",
+    "Unsere Chefin <b>äußert sich</b> morgen <b>zu</b> den neuen Bürotagen."
+  ],
+  "sprech": {
+    "phrases": [
+      "Mir ist wichtig, dass …",
+      "Ein fester Tag wäre für mich …",
+      "Am liebsten würde ich …"
+    ],
+    "modell": "Mir ist Flexibilität wichtiger als ein fester Wochenplan. Ich würde aber gern einen Tag mit dem ganzen Team im Büro verbringen. Am Dienstag zum Beispiel könnten wir gemeinsam die Woche planen und neue Kollegen kennenlernen. Für die übrigen Tage wünsche ich mir ein <b>hybrides</b> Modell. Wenn ich in Ruhe einen Bericht schreiben möchte, bleibe ich zu Hause. Für ein schwieriges Gespräch komme ich gern ins Büro. So eine Regelung würde mir die <b>Vereinbarkeit</b> von Beruf und Familie erleichtern. Welcher Tag würde dir denn passen?"
+  }
+}

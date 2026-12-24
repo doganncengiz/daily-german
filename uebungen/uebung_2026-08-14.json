@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Seit wann gilt in Deutschland das neue Recht auf Reparatur?",
+      "o": [
+        "Seit dem 31. Juli 2026.",
+        "Seit dem 1. Juli 2026.",
+        "Seit dem 31. August 2026."
+      ],
+      "c": 0,
+      "why": "Der erste Satz nennt den letzten Tag im Juli, also weder den Monatsanfang noch Ende August."
+    },
+    {
+      "q": "Was passiert mit der Gewährleistung, wenn man sich für eine Reparatur statt für ein neues Gerät entscheidet?",
+      "o": [
+        "Sie verlängert sich um ein Jahr, also auf drei Jahre.",
+        "Sie beginnt nach der Reparatur mit drei Jahren neu.",
+        "Sie endet sofort mit der Reparatur."
+      ],
+      "c": 0,
+      "why": "Der Text spricht von einem zusätzlichen Jahr. Die Frist endet also weder sofort noch kommen drei volle Jahre hinzu."
+    },
+    {
+      "q": "Welche Kritik äußern Verbraucherschützer an dem neuen Gesetz?",
+      "o": [
+        "Hersteller müssen keine Ersatzteile anbieten.",
+        "Reparaturen sind ausnahmslos kostenlos.",
+        "Es fehlen Geräte und manche Reparaturen sind zu teuer."
+      ],
+      "c": 2,
+      "why": "Ersatzteile sind laut Text vorgesehen, die Kosten bleiben aber ein Problem. Außerdem gilt die Regel nur für bestimmte Geräte."
+    }
+  ],
+  "schreib": [
+    "Ich <b>wende mich an</b> den Hersteller.",
+    "Die Reparatur könnte <b>sich lohnen</b>.",
+    "Ich lasse den Staubsauger reparieren, <b>es sei denn</b>, ein neuer kostet weniger."
+  ],
+  "sprech": {
+    "phrases": [
+      "Als mein Gerät kaputtging, …",
+      "Für eine Reparatur spricht …",
+      "Neu kaufen würde ich nur, wenn …"
+    ],
+    "modell": "Mein Staubsauger hat vor ein paar Monaten plötzlich sehr laut geklungen. Ich wollte ihn schon wegwerfen, aber dann habe ich beim <b>Hersteller</b> angerufen. Zum Glück konnte ich das passende <b>Ersatzteil</b> bestellen. Ein Freund hat mir beim Einbau geholfen und jetzt läuft der Staubsauger wieder ganz leise. Ich würde das wieder so machen. Zum einen habe ich viel weniger bezahlt als für ein neues Gerät. Zum anderen wollte ich wegen eines kleinen Teils nicht gleich den ganzen Staubsauger wegwerfen. Beim nächsten Mal würde ich gleich anrufen."
+  }
+}

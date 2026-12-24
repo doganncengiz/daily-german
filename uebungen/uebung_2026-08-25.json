@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Warum beginnt die Bundesliga-Saison 2026/27 später als sonst?",
+      "o": [
+        "Die zweite Liga wurde bis Ende August verschoben.",
+        "Nach der WM sollten sich die Spieler erholen können.",
+        "Die Winterpause wurde verlängert."
+      ],
+      "c": 1,
+      "why": "Die Erholung nach dem Sommerturnier erklärt den späteren Beginn. Liga zwei läuft bereits und die Winterpause steht erst bevor."
+    },
+    {
+      "q": "Wer spielt im Eröffnungsspiel der neuen Saison gegeneinander?",
+      "o": [
+        "FC Bayern München und VfB Stuttgart.",
+        "Der Sieger der zweiten Liga und der Pokalsieger.",
+        "Zwei Amateurclubs aus dem DFB-Pokal."
+      ],
+      "c": 0,
+      "why": "Bayern empfängt als Titelverteidiger Stuttgart. Die zweite Liga und die Pokalrunde sind getrennte Wettbewerbe."
+    },
+    {
+      "q": "Wie viele Mannschaften kämpfen in dieser Saison um die Meisterschaft?",
+      "o": [
+        "18 Mannschaften.",
+        "14 Mannschaften.",
+        "20 Mannschaften."
+      ],
+      "c": 0,
+      "why": "18 Teams spielen um den Titel. Die 14 zählt Spieltage vor der Pause, die 20 gehört zur Uhrzeit des Anstoßes."
+    }
+  ],
+  "schreib": [
+    "Die Spieler müssen <b>sich</b> nach der WM <b>erholen</b>.",
+    "Der Verband musste den Start <b>verschieben</b>.",
+    "Die Liga beginnt später. <b>Grund dafür ist</b> die WM."
+  ],
+  "sprech": {
+    "phrases": [
+      "Unter der Woche verfolge ich …",
+      "Am ersten Spieltag …",
+      "Besonders gespannt bin ich auf …"
+    ],
+    "modell": "Ich verfolge die Bundesliga regelmäßig, meistens im Radio. Zum ersten Spiel der Saison lade ich aber gern Freunde ein und wir schauen zusammen fern. Schon vor dem <b>Anstoß</b> schreibt jeder auf einen Zettel, wer seiner Meinung nach die <b>Meisterschaft</b> gewinnt. Die Zettel kommen in eine Schachtel und wir öffnen sie erst im Mai. Am schönsten finde ich die Gespräche beim Essen. Da hat noch jede Mannschaft eine Chance und selbst mein sonst so vorsichtiger Nachbar traut seinem Verein plötzlich den Titel zu."
+  }
+}

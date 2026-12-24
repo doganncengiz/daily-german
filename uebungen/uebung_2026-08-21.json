@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Wie viel Photovoltaik-Leistung ist in Deutschland inzwischen installiert, und wann sollte dieses Ziel ursprünglich erreicht werden?",
+      "o": [
+        "87 Gigawatt, ursprünglich für 2030 geplant.",
+        "Über 128 Gigawatt Peak, ursprünglich für 2028 geplant.",
+        "Über 128 Gigawatt Peak, genau wie für 2026 geplant."
+      ],
+      "c": 1,
+      "why": "Zwei Jahre nach 2026 ist 2028. Die 87 Gigawatt sollen bis 2030 zusätzlich dazukommen."
+    },
+    {
+      "q": "Welche Gründe nennt der Text für den schnellen Ausbau der Solarenergie?",
+      "o": [
+        "Teurere Module und weniger private Anlagen.",
+        "Günstigere Module, einfachere Verfahren und privates Interesse.",
+        "Strengere Genehmigungen und der Verzicht auf Balkonanlagen."
+      ],
+      "c": 1,
+      "why": "Die Preise sinken und Genehmigungen werden einfacher. Gerade Balkonanlagen tragen zum Wachstum bei."
+    },
+    {
+      "q": "Wovor warnen die Branchenverbände trotz der guten Nachrichten?",
+      "o": [
+        "Vor nachlassendem Tempo durch unsichere Förderung.",
+        "Vor zu vielen privaten Anlagen.",
+        "Vor einem bereits vollständig gedeckten Bedarf bis 2030."
+      ],
+      "c": 0,
+      "why": "Die Verbände sehen weiteren Bedarf und wollen das Tempo halten. Änderungen der Förderung könnten den Ausbau bremsen."
+    }
+  ],
+  "schreib": [
+    "Eine eigene Anlage kann <b>sich auszahlen</b>.",
+    "Lange Verfahren <b>bremsen</b> den Ausbau.",
+    "Solarenergie <b>ist längst kein Nischenthema mehr, sondern</b> Teil unseres Alltags."
+  ],
+  "sprech": {
+    "phrases": [
+      "Ich würde besonders … unterstützen.",
+      "Für einen Zuschuss spricht …",
+      "Wichtig wäre mir dabei …"
+    ],
+    "modell": "Ich würde vor allem Haushalte unterstützen, die wenig Geld für eine eigene Anlage übrig haben. Wer auf dem Balkon Strom erzeugt, kann auf Dauer vielleicht Geld sparen. Doch zuerst muss man die Anlage kaufen und <b>installieren</b>. Ein Zuschuss könnte genau an dieser Stelle helfen. Außerdem brauchen wir bis 2030 noch deutlich mehr Solarstrom. Da wäre es schade, wenn viele geeignete Balkone leer blieben. Die Förderung sollte aber <b>verlässlich</b> sein. Ich möchte vor dem Kauf wissen, welchen Teil ich am Ende selbst bezahlen muss."
+  }
+}

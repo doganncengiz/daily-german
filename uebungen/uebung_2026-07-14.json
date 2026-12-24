@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Was versteht man unter einem „Wüstentag\" und einer „tropischen Nacht\"?",
+      "o": [
+        "Tagsüber über 30 Grad, nachts kaum unter 15.",
+        "Tagsüber über 35 Grad, nachts kaum unter 20.",
+        "Tagsüber über 35 Grad, nachts unter 10."
+      ],
+      "c": 1,
+      "why": "Die Höchsttemperatur muss über 35 Grad liegen. In einer tropischen Nacht bleibt es mit rund 20 Grad oder mehr viel wärmer als bei beiden anderen Angaben."
+    },
+    {
+      "q": "Welche Maßnahmen ergreifen deutsche Städte gegen die Hitze?",
+      "o": [
+        "Sie öffnen Bäder länger und stellen Trinkbrunnen auf.",
+        "Sie verkürzen die Badezeiten.",
+        "Sie schreiben allen Büros Klimaanlagen vor."
+      ],
+      "c": 0,
+      "why": "Die Bäder bleiben länger offen. Brunnen helfen im Freien, eine Pflicht zur Klimaanlage gehört nicht zum Plan."
+    },
+    {
+      "q": "Warum ist die Hitze am Arbeitsplatz derzeit ein Diskussionsthema?",
+      "o": [
+        "Eine neue Regel verpflichtet alle zum frühen Feierabend.",
+        "Viele Büros haben keine Kühlung und einheitliche Regeln fehlen.",
+        "Alle Büros müssen ihre Klimaanlagen abschalten."
+      ],
+      "c": 1,
+      "why": "Oft fehlt schon die Anlage. Über feste Regeln zum Feierabend wird noch diskutiert, eine Abschaltung wird nicht verlangt."
+    }
+  ],
+  "schreib": [
+    "Ich nehme <b>ausreichend</b> Wasser mit.",
+    "Wir <b>bereiten uns auf</b> die Hitze <b>vor</b>.",
+    "Bei uns schließt <b>man</b> morgens die Rollläden."
+  ],
+  "sprech": {
+    "phrases": [
+      "Bei großer Hitze …",
+      "Am besten hilft mir …",
+      "Im Büro haben wir vereinbart, dass …"
+    ],
+    "modell": "Wenn ich morgens aufstehe, öffne ich zuerst alle Fenster. Sobald die Sonne ins Zimmer scheint, mache ich sie wieder zu und lasse die Rollläden herunter. Im Büro haben wir leider keine <b>Klimaanlage</b>. Bei einer <b>Hitzewelle</b> stellen wir morgens gleich eine große Kanne Wasser auf den Tisch. So denke ich daran, genug zu trinken. Eine feste Regel für einen früheren Feierabend haben wir bei uns nicht. Nach der Arbeit gehe ich gern ins Freibad. Komm doch heute Abend mit, wenn du Zeit hast!"
+  }
+}

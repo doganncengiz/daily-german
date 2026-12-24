@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Warum baut Allianz Partners Stellen ab, und wie viele Arbeitsplätze sind in Deutschland betroffen?",
+      "o": [
+        "KI beantwortet einfache Anfragen, rund 80 bis 100 Stellen fallen weg.",
+        "KI übernimmt Anfragen, 1.500 bis 1.800 Stellen fallen in Deutschland weg.",
+        "Wegen fehlender Programmierer fallen 288 Stellen weg."
+      ],
+      "c": 0,
+      "why": "80 bis 100 Stellen betreffen Deutschland. Die Zahlen über 1.000 gelten europaweit und 288 zählt neue Berufsbezeichnungen bei Indeed."
+    },
+    {
+      "q": "Was zeigt die Auswertung von Indeed über neue KI-Berufsbilder?",
+      "o": [
+        "Von rund 288 neuen Titeln entstehen 64 Prozent außerhalb der Tech-Branche.",
+        "64 Prozent entstehen in Softwarefirmen.",
+        "Alle 288 Stellen verlangen Programmierkenntnisse."
+      ],
+      "c": 0,
+      "why": "Die Mehrheit entsteht außerhalb der Technikbranche. Dort sucht man auch Menschen, die KI ohne Programmierkenntnisse einsetzen."
+    },
+    {
+      "q": "Warum ist der deutsche Arbeitsmarkt laut Text trotz des KI-Umbaus noch relativ robust?",
+      "o": [
+        "Kein Unternehmen streicht mehr Stellen.",
+        "Alle offenen Stellen sind neue KI-Berufe.",
+        "Im Juni gab es noch rund 200.000 offene Stellen."
+      ],
+      "c": 2,
+      "why": "Die vielen freien Stellen betreffen den gesamten Markt. Gleichzeitig baut etwa Allianz Partners Stellen ab."
+    }
+  ],
+  "schreib": [
+    "Ich möchte <b>mich</b> im Bereich KI <b>weiterbilden</b>.",
+    "<b>Es geht nicht um</b> Tempo, <b>sondern um</b> Qualität.",
+    "Auch unsere Branche <b>ist von</b> diesem Wandel <b>betroffen</b>."
+  ],
+  "sprech": {
+    "phrases": [
+      "Schon heute hilft mir …",
+      "Ich mache mir Gedanken über …",
+      "Lernen möchte ich vor allem …"
+    ],
+    "modell": "Bei uns im Kundenservice verändert sich gerade einiges. Früher habe ich morgens zuerst die einfachen Fragen beantwortet. Jetzt übernimmt das manchmal schon ein Programm. Ich frage mich natürlich, ob meine Stelle irgendwann <b>überflüssig</b> wird. Gleichzeitig habe ich jetzt mehr Zeit für Menschen, die mit einer kurzen Antwort wenig anfangen können. Deshalb möchte ich <b>mich weiterbilden</b> und einen Kurs besuchen. Mich interessiert zum Beispiel, wie ich erkennen kann, wann das Programm eine Frage falsch versteht. Vielleicht könnten wir in der nächsten Teamsitzung gemeinsam ein paar Antworten vergleichen."
+  }
+}

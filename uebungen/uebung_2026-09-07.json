@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Wie groß war die Fachkräftelücke im vergangenen Jahr, und wie groß könnte sie 2029 sein?",
+      "o": [
+        "Rund 723.000 im Vorjahr und 370.000 im Jahr 2029.",
+        "Etwa 370.000 im Vorjahr und rund 723.000 im Jahr 2029.",
+        "39.100 im Vorjahr und knapp 30.000 im Jahr 2029."
+      ],
+      "c": 1,
+      "why": "Die bundesweite Lücke könnte sich fast verdoppeln. Die kleineren Werte betreffen Verkauf und Erziehung im selben Prognosejahr."
+    },
+    {
+      "q": "Welche drei Gründe nennt der Text für die erwartete Entwicklung?",
+      "o": [
+        "Mehr Junge kommen nach, weniger gehen in Rente und die Zuwanderung steigt.",
+        "Weniger Aufträge, mehr Automatisierung und sinkende Nachfrage nach Personal.",
+        "Viele gehen in Rente, wenige Junge folgen und weniger Fachkräfte kommen aus dem Ausland."
+      ],
+      "c": 2,
+      "why": "Die Studie nennt fehlenden Nachwuchs, viele Renteneintritte und Schwierigkeiten bei der Anwerbung im Ausland. Gerade schwer automatisierbare Berufe sind betroffen."
+    },
+    {
+      "q": "Was ändert sich laut Text für Arbeitgeber — und was für gut qualifizierte Beschäftigte?",
+      "o": [
+        "Firmen müssen aktiv werben, Fachkräfte können besser verhandeln.",
+        "Bewerbungen kommen von selbst und Beschäftigte haben weniger Spielraum.",
+        "Firmen können länger warten und Weiterbildungen werden unwichtig."
+      ],
+      "c": 0,
+      "why": "Firmen sollen schneller reagieren und etwa Weiterbildung bieten. Wer qualifiziert ist, kann bei den Bedingungen selbstbewusster auftreten."
+    }
+  ],
+  "schreib": [
+    "Der Plan <b>lässt sich</b> leicht ändern.",
+    "Unser Projekt <b>dürfte</b> im Oktober fertig sein.",
+    "Ein Betrieb kann nicht <b>davon ausgehen, dass</b> sich genug Leute melden. Deshalb muss er gute Bedingungen bieten."
+  ],
+  "sprech": {
+    "phrases": [
+      "In unserer Branche fehlen …",
+      "Ich vermute, das liegt an …",
+      "Ich würde mich bewerben, wenn …"
+    ],
+    "modell": "Ich arbeite in einer Kita und bei uns ist der <b>Fachkräftemangel</b> deutlich zu spüren. Besonders schwierig ist es, jemanden für die frühe Schicht zu finden. Zwei erfahrene Kolleginnen werden bald <b>in Rente gehen</b>. Ich habe den Eindruck, dass zu wenige junge Leute nachkommen. Für mich wäre bei einer Bewerbung wichtig, dass ich meine Arbeitszeiten rechtzeitig kenne und bei der Planung mitreden kann. Außerdem möchte ich regelmäßig eine Weiterbildung besuchen. Wenn eine Kita mir das anbietet und schnell auf meine Fragen antwortet, würde ich mich dort gern vorstellen."
+  }
+}

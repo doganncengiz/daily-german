@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Um wie viel ist der KI-Einsatz in deutschen Unternehmen innerhalb eines Jahres gestiegen?",
+      "o": [
+        "Von 17 auf 41 Prozent, also um 24 Prozentpunkte.",
+        "Von 7 auf 13 Prozent, also um 6 Prozentpunkte.",
+        "Von 52 auf 66 Prozent, also um 14 Prozentpunkte."
+      ],
+      "c": 0,
+      "why": "41 minus 17 ergibt 24. Die Werte 7 und 13 betreffen Existenzsorgen, 52 und 66 den messbaren Erfolg und die Ausbaupläne."
+    },
+    {
+      "q": "Welche zwei negativen Folgen des KI-Einsatzes werden im Text genannt?",
+      "o": [
+        "Weniger Wettbewerb und fallende Kosten.",
+        "Langsamere Abläufe und schlechtere Produkte.",
+        "Höhere Kosten als geplant und Stellenabbau."
+      ],
+      "c": 2,
+      "why": "Ein Drittel meldet Mehrkosten und fast ein Fünftel Stellenabbau. Viele verbessern dagegen Produkte und beschleunigen Abläufe."
+    },
+    {
+      "q": "Warum sehen sich viele Unternehmen trotz eigener KI-Nutzung als Nachzügler?",
+      "o": [
+        "Sie nutzen selbst noch gar keine KI.",
+        "Sie wollen den Einsatz mehrheitlich beenden.",
+        "Andere Firmen haben früher begonnen und liegen vorn."
+      ],
+      "c": 2,
+      "why": "Auch aktive Nutzer sehen den Vorsprung früher gestarteter Firmen. 66 Prozent wollen ihren Einsatz sogar ausbauen."
+    }
+  ],
+  "schreib": [
+    "Der Anteil hat <b>sich mehr als verdoppelt</b>.",
+    "Viele Firmen <b>stehen unter Druck</b>.",
+    "<b>Obwohl</b> die Kosten steigen, investieren wir weiter."
+  ],
+  "sprech": {
+    "phrases": [
+      "Für KI spricht aus meiner Sicht …",
+      "Die Kehrseite ist …",
+      "Ich würde nur zustimmen, wenn …"
+    ],
+    "modell": "Ich verstehe beide Seiten. Für KI spricht, dass wir langweilige Aufgaben schneller erledigen könnten. Außerdem ließen sich vielleicht unsere Produkte verbessern und damit auch unsere <b>Wettbewerbsposition</b>. Aber was sage ich meiner Kollegin, wenn genau ihre Arbeit wegfällt? Ich finde es schwer, einen Vorteil für die Firma zu feiern, wenn wir dafür <b>Stellen abbauen</b>. Dazu kommt ein zweites Problem. Wenn das Programm am Ende viel teurer ist als geplant, sparen wir womöglich gar nichts. Ich würde zuerst prüfen, welche neuen Aufgaben die betroffenen Kollegen übernehmen könnten."
+  }
+}

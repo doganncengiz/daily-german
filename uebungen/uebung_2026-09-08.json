@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Wann und gegen wen bestreitet Klopp sein erstes Pflichtspiel als Bundestrainer — und wo?",
+      "o": [
+        "Am 17. September gegen Griechenland in Augsburg.",
+        "Am 24. September gegen Serbien in München.",
+        "Am 24. September gegen die Niederlande in Amsterdam."
+      ],
+      "c": 2,
+      "why": "Am 17. wird der Kader genannt. Das erste Spiel folgt am 24. in Amsterdam, die Spiele gegen Griechenland und Serbien kommen später."
+    },
+    {
+      "q": "Warum wurde der Vertrag mit Julian Nagelsmann aufgelöst?",
+      "o": [
+        "Deutschland verlor in Amsterdam gegen die Niederlande.",
+        "Nagelsmann gab keinen Kader bekannt.",
+        "Deutschland schied im WM-Achtelfinale gegen Paraguay aus."
+      ],
+      "c": 2,
+      "why": "Der Auslöser war das frühe WM-Aus. Die Partie in Amsterdam und die Kaderbekanntgabe stehen erst unter Klopp an."
+    },
+    {
+      "q": "Welche zwei Termine im September sind für den Kader wichtig, und was passiert an ihnen?",
+      "o": [
+        "Am 17. beginnt das Training, am 24. wird der Kader genannt.",
+        "Am 21. wird der Kader genannt, am 24. trifft sich das Team erstmals.",
+        "Am 17. wird der Kader genannt, am 21. trifft sich das Team."
+      ],
+      "c": 2,
+      "why": "Vier Tage nach der Bekanntgabe am 17. ist der 21. September. Am 24. steht schon das erste Spiel an."
+    }
+  ],
+  "schreib": [
+    "Wir <b>hätten</b> früher um Hilfe <b>bitten sollen</b>.",
+    "Nächste Woche <b>steht</b> eine Sitzung <b>an</b>. Dort <b>gibt</b> unsere Chefin den Zeitplan <b>bekannt</b>.",
+    "Ich darf das Projekt leiten. <b>Damit hatte ich nicht gerechnet.</b>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Wenn jemand neu anfängt, …",
+      "In den ersten hundert Tagen …",
+      "Ein echter Härtetest wäre für mich …"
+    ],
+    "modell": "Wenn eine neue Chefin anfängt, bin ich meistens optimistisch. Vielleicht sieht sie ja eine Lösung für ein Problem, über das wir seit Monaten diskutieren. In den ersten hundert Tagen sollte sie mit jedem von uns einmal in Ruhe sprechen und dann ihre Ziele <b>bekannt geben</b>. Ein echter <b>Härtetest</b> wäre für mich der erste große Fehler im Team. Sucht sie sofort einen Schuldigen oder fragt sie erst einmal nach dem Grund? Wenn sie auch unter Druck zuhören kann, würde ich ihr gern mehr Verantwortung für unser Projekt überlassen."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Um wie viele Punkte stieg der Einkaufsmanagerindex von Juni auf Juli?",
+      "o": [
+        "Um 3,1 Punkte.",
+        "Um 1,7 Punkte.",
+        "Um 1,2 Punkte."
+      ],
+      "c": 1,
+      "why": "51,2 minus 49,5 ergibt 1,7. Die 3,1 sind der Anstieg der Produktion und 1,2 ist der Abstand zur Wachstumsgrenze."
+    },
+    {
+      "q": "Welcher Wirtschaftsbereich hat sich besonders stark erholt?",
+      "o": [
+        "Der Dienstleistungssektor.",
+        "Beide Bereiche gleich stark.",
+        "Das verarbeitende Gewerbe."
+      ],
+      "c": 2,
+      "why": "Die Industrie erreicht bei der Produktion ein Vierjahreshoch. Dienstleistungen erholen sich deutlich langsamer."
+    },
+    {
+      "q": "Was war der Hauptgrund für die vorherige Schwächephase der deutschen Wirtschaft?",
+      "o": [
+        "Stark sinkende Energiepreise.",
+        "Ein Rückgang der Exportaufträge im Juli.",
+        "Der Nahost-Konflikt verteuerte Energie und störte Lieferketten."
+      ],
+      "c": 2,
+      "why": "Die Krise ließ die Energiepreise steigen. Die Exportaufträge nahmen im Juli kräftig zu und erklären den früheren Einbruch nicht."
+    }
+  ],
+  "schreib": [
+    "Die Wirtschaft könnte wieder <b>schrumpfen</b>.",
+    "Die Produktion liegt <b>so</b> hoch <b>wie seit</b> vier Jahren <b>nicht mehr</b>.",
+    "Die Wirtschaft wächst, <b>obwohl die Lage angespannt bleibt</b>."
+  ],
+  "sprech": {
+    "phrases": [
+      "Wie eng alles zusammenhängt, merke ich an …",
+      "Ein Beispiel aus meinem Alltag ist …",
+      "Im Betrieb spüren wir …"
+    ],
+    "modell": "Ich glaube, dass die deutsche Wirtschaft sehr stark von Ereignissen im Ausland abhängt. Beim Tanken merke ich das sofort am eigenen Geldbeutel. Als der Kraftstoff teurer wurde, habe ich mich mit einer Kollegin für den Weg zur Arbeit verabredet. Ein zweites Beispiel kenne ich aus unserem Betrieb. Wenn es in der <b>Lieferkette</b> ein Problem gibt, fehlt uns manchmal nur ein einziges Teil. Dann können wir trotzdem den Auftrag nicht abschließen. Ich verstehe deshalb gut, warum die Stimmung trotz der besseren Zahlen noch <b>angespannt</b> ist."
+  }
+}

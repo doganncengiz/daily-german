@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Wie oft hat Tadej Pogačar die Tour de France jetzt insgesamt gewonnen?",
+      "o": [
+        "Dreimal.",
+        "Fünfmal.",
+        "Zum 113. Mal."
+      ],
+      "c": 1,
+      "why": "Mit fünf Gesamtsiegen zieht er mit vier anderen Fahrern gleich. Drei Wochen dauert die Tour, 113 zählt die Austragungen."
+    },
+    {
+      "q": "Welchen Platz erreichte der deutsche Sprinter Max Kanter, und wie hat er darauf reagiert?",
+      "o": [
+        "Er wurde Dritter und freute sich über das Podium.",
+        "Er wurde auf einer Etappe Vierter und war enttäuscht.",
+        "Er wurde Vierter der Gesamtwertung und wollte aufhören."
+      ],
+      "c": 1,
+      "why": "Platz vier galt für einen Tag. Kanter verfehlte das Podium und will weitertrainieren."
+    },
+    {
+      "q": "Wer holte bei den Etappensiegen die meisten Tagessiege nach Pogačar?",
+      "o": [
+        "Remco Evenepoel.",
+        "Tim Merlier.",
+        "Richard Carapaz."
+      ],
+      "c": 1,
+      "why": "Merlier gewann drei Etappen. Evenepoel und Carapaz kamen jeweils auf zwei."
+    }
+  ],
+  "schreib": [
+    "Kanter hat das Podium <b>knapp verpasst</b>.",
+    "Kann Pogačar den Rekord <b>übertreffen</b>?",
+    "Er gewinnt die Tour <b>zum fünften Mal</b>."
+  ],
+  "sprech": {
+    "phrases": [
+      "Beim Blick auf die Gesamtwertung …",
+      "Spannend bleibt für mich …",
+      "Ich fiebere besonders mit … mit."
+    ],
+    "modell": "Wenn einer so klar vorne liegt, verliere ich ein bisschen das Interesse an der Gesamtwertung. Bei einem <b>Rückstand</b> von über sechs Minuten habe ich kaum noch mit einem Wechsel an der Spitze gerechnet. Trotzdem würde ich die nächste <b>Etappe</b> wieder einschalten. Erstens kann jeden Tag ein anderer Fahrer gewinnen. Merlier hat das gleich dreimal geschafft. Zweitens fiebere ich besonders mit den Fahrern mit, die es fast aufs Podium schaffen. Als Kanter Vierter wurde, hätte ich ihm am liebsten gleich eine zweite Chance gegeben."
+  }
+}

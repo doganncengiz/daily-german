@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Warum will Oliver Blume bei Volkswagen Kosten sparen?",
+      "o": [
+        "VW hat einen Kostenvorteil von 20 Prozent.",
+        "Die US-Zölle sind weggefallen.",
+        "Zölle, neue Konkurrenz und höhere Kosten belasten VW."
+      ],
+      "c": 2,
+      "why": "Blume nennt hohe Zölle und Konkurrenz. Die 20 Prozent sind ein Nachteil gegenüber anderen Firmen, kein Vorteil."
+    },
+    {
+      "q": "Wie reagierte die Belegschaft auf der Betriebsversammlung in Wolfsburg?",
+      "o": [
+        "Alle stimmten den Plänen zu.",
+        "Die Beschäftigten hörten schweigend zu.",
+        "Viele pfiffen den Chef aus."
+      ],
+      "c": 2,
+      "why": "Die Pfiffe drückten offen Ärger aus. Sie zeigen weder Zustimmung noch Schweigen."
+    },
+    {
+      "q": "Wie viele Stellen könnten laut Blume theoretisch weltweit wegfallen?",
+      "o": [
+        "Rund 50.000 weltweit als Rechenbeispiel.",
+        "Genau 50.000 bereits beschlossene Kündigungen.",
+        "20.000 allein in Wolfsburg."
+      ],
+      "c": 0,
+      "why": "Die Rechnung betrifft weltweit rund 50.000 Stellen. Blume gab keine konkreten Kündigungen bekannt. Die 20 ist eine Prozentangabe zu Kosten."
+    }
+  ],
+  "schreib": [
+    "VW <b>steht unter Druck</b>.",
+    "Der Umbau könnte <b>sich auszahlen</b>.",
+    "Es <b>muss sich erst zeigen, ob</b> der Plan funktioniert."
+  ],
+  "sprech": {
+    "phrases": [
+      "Für Einsparungen spricht …",
+      "Auf der anderen Seite …",
+      "Bevor Stellen wegfallen, …"
+    ],
+    "modell": "Manchmal halte ich einen <b>Sparkurs</b> für nötig. Wenn eine Firma günstiger produzieren kann, hat sie bessere Chancen gegen die Konkurrenz. Vielleicht rettet sie damit auch viele der übrigen Arbeitsplätze. Gegen Kündigungen spricht für mich aber, dass die betroffenen Familien plötzlich ohne ein wichtiges Einkommen dastehen könnten. Außerdem kann schon die Angst vor dem Verlust der eigenen <b>Stelle</b> das Vertrauen in die Leitung zerstören. Ich würde deshalb zuerst mit den Beschäftigten überlegen, wo wir sonst noch Geld sparen können. Vielleicht haben gerade sie gute Vorschläge."
+  }
+}

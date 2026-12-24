@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Seit wann gilt die neue Kennzeichnungspflicht für KI-Inhalte in der EU?",
+      "o": [
+        "Seit dem 2. Juli 2026.",
+        "Seit dem Vorjahr.",
+        "Seit dem 2. August 2026."
+      ],
+      "c": 2,
+      "why": "Der Text nennt den 2. August, nicht Juli. Im Vorjahr ging es um besonders riskante Anwendungen."
+    },
+    {
+      "q": "Welche Behörde ist in Deutschland für die Umsetzung der Regel zuständig?",
+      "o": [
+        "Die Bundesnetzagentur.",
+        "Das KI-Reallabor.",
+        "Die Kundenservice-Abteilung."
+      ],
+      "c": 0,
+      "why": "Die Bundesnetzagentur überwacht laut Text die Regeln. Das Labor ist ein Testraum und der Kundenservice ein Anwendungsbereich."
+    },
+    {
+      "q": "Wie viel Prozent der deutschen Unternehmen setzen laut Text bereits KI ein?",
+      "o": [
+        "54 Prozent.",
+        "63 Prozent.",
+        "Weniger als die Hälfte."
+      ],
+      "c": 1,
+      "why": "63 Prozent gilt für Deutschland, 54 für die EU. Nur die besonders weitgehende Nutzung bleibt einer Minderheit vorbehalten."
+    }
+  ],
+  "schreib": [
+    "Ein Chatbot sollte <b>offenlegen</b>, dass er eine KI ist.",
+    "Wir <b>machen</b> künstliche Bilder <b>kenntlich</b>.",
+    "<b>Ob</b> das Vertrauen wächst, <b>muss sich erst noch zeigen</b>."
+  ],
+  "sprech": {
+    "phrases": [
+      "Ein Hinweis würde mir helfen, …",
+      "Gerade bei Fotos …",
+      "Vertrauen hätte ich eher, wenn …"
+    ],
+    "modell": "Ich finde die <b>Kennzeichnungspflicht</b> gut. Wenn ich im Internet eine Tasche kaufen möchte, will ich wissen, ob ich auf dem Foto die echte Tasche sehe. Ein Bild aus dem Computer kann ja <b>täuschend echt</b> aussehen. Auch wenn ich im Kundenservice eine Frage stelle, möchte ich wissen, mit wem ich spreche. Bei einem schwierigen Problem würde ich dann vielleicht gleich nach einem Menschen fragen. Ein klarer Hinweis würde mein Vertrauen in den Anbieter stärken. Ob seine Angaben stimmen, würde ich bei einem teuren Kauf trotzdem noch einmal prüfen."
+  }
+}

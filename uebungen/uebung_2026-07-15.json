@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Warum halten sich viele Bundesliga-Vereine in diesem Sommer mit Transfers zurück?",
+      "o": [
+        "Sie wollen erst die Leistungen bei der WM sehen.",
+        "Das Transferfenster öffnet erst Ende August.",
+        "Sie warten auf den ersten Einkauf der Bayern."
+      ],
+      "c": 0,
+      "why": "Seit dem 1. Juli sind Wechsel möglich und Bayern hat Saibari schon verpflichtet. Viele Clubs warten wegen der späten WM."
+    },
+    {
+      "q": "Welcher Spieler hat beim 1. FC Köln seine Wechselpläne offenbar auf Eis gelegt?",
+      "o": [
+        "Johan Manzambi.",
+        "Said El Mala.",
+        "Ismael Saibari."
+      ],
+      "c": 1,
+      "why": "El Mala bleibt wohl in Köln. Manzambi spielt in Freiburg, Saibari wechselt zu Bayern."
+    },
+    {
+      "q": "Was plant Schalke 04 mit Robin Gosens?",
+      "o": [
+        "Er soll als Trainer beginnen.",
+        "Der Verein spricht mit ihm über einen möglichen Wechsel.",
+        "Schalke will ihn an Newcastle verkaufen."
+      ],
+      "c": 1,
+      "why": "Schalke möchte seine Erfahrung als Spieler nutzen. Ein Trainerposten ist kein Thema und bei Newcastle geht es um Manzambi."
+    }
+  ],
+  "schreib": [
+    "Wir <b>legen</b> den Umzug vorerst <b>auf Eis</b>.",
+    "<b>Medienberichten zufolge</b> spricht Schalke mit Gosens.",
+    "El Mala <b>soll</b> seine Pläne <b>geändert haben</b>."
+  ],
+  "sprech": {
+    "phrases": [
+      "In der Sommerpause …",
+      "Bei solchen Summen frage ich mich …",
+      "An der Stelle des Vereins …"
+    ],
+    "modell": "Ich schaue im Sommer immer mal nach, wer zu meinem Verein kommt. Besonders spannend finde ich die Frage, ob Freiburg seinen <b>Jungstar</b> wirklich nach England verkauft. Bei einer Rekordsumme würde ich als Spieler wohl ziemlich nervös werden. Stell dir vor, du bist ganz neu im Team und alle erwarten gleich im ersten Spiel ein Tor von dir. Ich würde als Verein lieber zwei oder drei Spieler <b>verpflichten</b> und ihnen Zeit geben. Man weiß ja vorher nie, wie gut jemand in die Mannschaft passt."
+  }
+}

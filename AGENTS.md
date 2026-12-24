@@ -271,7 +271,7 @@ lektionen/                      all source lesson files, see below
 vocab.json                      master dictionary: vocab from all 142 lessons
 praepositionsverben.json        154 verb/preposition entries imported from the teacher workbook
 uebungen/                       dated exercise data, kept out of the project root
-  uebung_YYYY-MM-DD.json        exercise content for one lesson (90 exist so far)
+  uebung_YYYY-MM-DD.json        exercise content for one lesson (one per lesson since W1, 2026-12-24)
 build_site.py                   orchestrator: builds website/index.html + copies lessons, then calls the five scripts below
 lesson_theme.css                editorial CSS overrides inlined into every copied lesson by build_site.py (not a file in website/)
 build_dict.py                   generates website/woerterbuch.html from vocab.json
@@ -648,9 +648,8 @@ Design prompt; keep both in sync if either changes.)
 
 Roughly in priority order for reaching the "read + do an exercise" goal:
 
-1. **53 of 141 lessons have no exercise.** Only 2026-09-10 through 2026-12-09
-   have an `uebungen/uebung_*.json`. Backfilling older lessons (or accepting that
-   exercises start from Sep 10 onward) is an open decision, not made yet.
+1. ~~Older lessons without exercises~~ — done 2026-12-24 (W1): every lesson
+   from 2026-07-09 on has an `uebungen/uebung_*.json`.
 2. **887 existing vocab translations are unreviewed machine output.**
    `PROMPTS.md`'s ChatGPT prompt does a first pass in batches of 30-50; real
    reliability needs a native speaker per language, which hasn't happened yet.

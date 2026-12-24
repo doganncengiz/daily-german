@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Was ist der große Unterschied zwischen der Preisfindung früher und ab 2027?",
+      "o": [
+        "Ein Kostenindex ersetzt die Verhandlungen von Bund und Ländern.",
+        "Ein fester Preis gilt für alle kommenden Jahre.",
+        "Die Länder verhandeln künftig jedes Jahr ohne den Bund."
+      ],
+      "c": 0,
+      "why": "Früher verhandelten beide Seiten. Nun bestimmen veränderliche Betriebskosten den Preis, also weder ein Festbetrag noch die Länder allein."
+    },
+    {
+      "q": "Welcher Einzelposten treibt die Erhöhung am stärksten nach oben — und welcher wirkt dagegen?",
+      "o": [
+        "Teurerer Diesel treibt den Preis, günstigerer Strom bremst ihn.",
+        "Teurerer Strom treibt den Preis, Diesel bremst ihn.",
+        "Personal treibt ihn am stärksten, Strom bleibt gleich."
+      ],
+      "c": 0,
+      "why": "Diesel stieg um über 13 Prozent und Strom wurde etwas billiger. Personal hat das größte Gewicht im Index, aber nicht den stärksten Einzelanstieg."
+    },
+    {
+      "q": "Warum sollten Studierende und Arbeitnehmer mit Jobticket den neuen Preis besonders im Blick haben?",
+      "o": [
+        "Beide Preise bleiben vom Grundpreis unabhängig.",
+        "Nur das Jobticket ist an den Grundpreis gebunden.",
+        "Semester- und Jobticket steigen mit dem Grundpreis."
+      ],
+      "c": 2,
+      "why": "Die Kopplung gilt für beide Angebote. Deshalb betrifft eine Erhöhung auch Studierende mit Semesterticket."
+    }
+  ],
+  "schreib": [
+    "Die Post <b>wird geöffnet</b>. Die Rechnungen <b>werden geprüft</b>. Danach <b>werden</b> die Beträge <b>überwiesen</b>.",
+    "Wir besprechen die Frage direkt, <b>anstatt</b> lange E-Mails <b>zu schreiben</b>.",
+    "Der Preis meines Jobtickets <b>ist an</b> den Grundpreis <b>gekoppelt</b>. Bei einer Erhöhung muss ich <b>nachrechnen</b>."
+  ],
+  "sprech": {
+    "phrases": [
+      "Ich verstehe deinen Ärger über …",
+      "Verglichen mit … finde ich …",
+      "Im Monat gebe ich … aus."
+    ],
+    "modell": "Ich verstehe deinen Ärger. Ich fahre jeden Morgen mit Bus und Bahn zur Arbeit und zahle für mein <b>Abo</b> im Moment 63 Euro im Monat. Verglichen mit den 49 Euro am Anfang ist das schon ein großer Sprung. Verglichen mit dem Preis einer Monatskarte nur für meine Stadt finde ich das Ticket aber immer noch günstig. Ich nutze es ja auch am Wochenende für Ausflüge. Wenn der Preis tatsächlich auf über 66 Euro steigt, werde ich trotzdem noch einmal <b>nachrechnen</b>. Wie oft fährst du denn ins Büro?"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Wie viele Prozent der Vollzeitbeschäftigten wünschen sich laut Umfrage eine Vier-Tage-Woche?",
+      "o": [
+        "Sieben von zehn.",
+        "Fast drei Viertel.",
+        "Rund 81 Prozent."
+      ],
+      "c": 2,
+      "why": "81 Prozent wünschen sich eine kürzere Woche. Fast drei Viertel davon wollen den vollen Lohn. Sieben von zehn bezieht sich auf Firmen im Versuch."
+    },
+    {
+      "q": "Was hat das Pilotprojekt mit den 45 Unternehmen gezeigt?",
+      "o": [
+        "Der Gewinn sank stark und alle kehrten zum alten Modell zurück.",
+        "Der Umsatz stieg stark, das Wohlbefinden blieb gleich.",
+        "Die Belegschaft fühlte sich besser und die Geschäftszahlen blieben weitgehend stabil."
+      ],
+      "c": 2,
+      "why": "Umsatz und Gewinn änderten sich kaum. Den Beschäftigten ging es besser und sieben von zehn Firmen wollten weitermachen."
+    },
+    {
+      "q": "Warum ist die Vier-Tage-Woche in Branchen wie der Industrie oder dem Gesundheitswesen schwer umzusetzen?",
+      "o": [
+        "Dort gibt es keine Schichten.",
+        "Schichtarbeit und fehlendes Personal erschweren die Planung.",
+        "Alle Betriebe dieser Branchen haben den Versuch abgebrochen."
+      ],
+      "c": 1,
+      "why": "Gerade die Besetzung der Schichten ist schwierig. Der Text nennt Personalmangel und berichtet von keinem allgemeinen Abbruch."
+    }
+  ],
+  "schreib": [
+    "Die kürzere Woche bleibt <b>umstritten</b>.",
+    "Flexible Arbeitszeiten könnten dem Fachkräftemangel <b>entgegenwirken</b>.",
+    "<b>Ob</b> wir den Freitag freibekommen, <b>bleibt offen</b>."
+  ],
+  "sprech": {
+    "phrases": [
+      "Ich würde es versuchen, wenn …",
+      "Zeit sparen könnte ich bei …",
+      "An vollen Tagen …"
+    ],
+    "modell": "Ich würde es gern versuchen, aber vorher müssten wir unsere Woche anders planen. In meinem Büro haben wir jeden Morgen eine lange Besprechung. Wenn wir die kürzen, könnte ich meine Berichte vielleicht in vier Tagen schaffen. Einen freien Tag für mich zu haben, fände ich wunderbar. Am Telefon kann ich allerdings schlecht Zeit sparen. Ich will ja den Kunden in Ruhe zuhören. Deshalb würde ich in einem <b>Pilotprojekt</b> die ganze <b>Belegschaft</b> regelmäßig fragen, ob die Arbeit noch zu schaffen ist oder ob der Stress zunimmt."
+  }
+}

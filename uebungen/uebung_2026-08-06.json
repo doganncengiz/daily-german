@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Warum ist der Rhein für die deutsche Wirtschaft so wichtig?",
+      "o": [
+        "Er dient vor allem als Lagerplatz für Rohstoffe.",
+        "Er wird hauptsächlich für den Weg der Beschäftigten zur Arbeit genutzt.",
+        "Er ist ein wichtiger Transportweg für Rohstoffe."
+      ],
+      "c": 2,
+      "why": "Schiffe bringen große Mengen Material zu den Werken. Entscheidend ist der Warentransport, nicht die Lagerung oder der Arbeitsweg."
+    },
+    {
+      "q": "Welche Branche ist laut Text besonders vom Niedrigwasser betroffen, und warum?",
+      "o": [
+        "Die Chemieindustrie, weil viele Rohstoffe per Schiff kommen.",
+        "Die Chemieindustrie, weil ihre Werke weit vom Fluss liegen.",
+        "Der Personenverkehr, weil Pendler nur per Schiff fahren können."
+      ],
+      "c": 0,
+      "why": "Die Chemiewerke liegen direkt am Rhein und brauchen Schiffslieferungen. Die Warnung betrifft Güter, keine Pendler."
+    },
+    {
+      "q": "Wie hoch könnte laut Prognose der wirtschaftliche Schaden im dritten Quartal sein?",
+      "o": [
+        "Ein bis zwei Milliarden Euro weniger Wertschöpfung.",
+        "Ein bis zwei Millionen Euro weniger Wertschöpfung.",
+        "Ein Rückgang des BIP um ein bis zwei Prozent."
+      ],
+      "c": 0,
+      "why": "Die Prognose nennt Milliarden, keine Millionen. Beim BIP geht es um deutlich kleinere 0,1 bis 0,2 Prozent."
+    }
+  ],
+  "schreib": [
+    "Die Lieferketten <b>geraten unter Druck</b>.",
+    "Wir <b>stellen uns auf</b> längere Wartezeiten <b>ein</b>.",
+    "<b>Zwar</b> gibt es Notfallpläne, <b>doch</b> die Kosten steigen."
+  ],
+  "sprech": {
+    "phrases": [
+      "Ich halte Investitionen für …",
+      "Bei niedrigem Wasserstand …",
+      "An der Stelle der Firmen würde ich …"
+    ],
+    "modell": "Ja, ich würde mehr Geld für Häfen und Wasserstraßen ausgeben. Viele Betriebe brauchen denselben Fluss. Wenn der <b>Pegel</b> sinkt und die Schiffe weniger laden können, trifft das gleich mehrere Werke. Ein guter Hafen wäre deshalb für viele Firmen nützlich. Außerdem mache ich mir Sorgen um die Arbeitsplätze, wenn die Produktion immer wieder ausfallen muss. Die Unternehmen selbst könnten vor einer langen <b>Trockenheit</b> prüfen, welche Rohstoffe sie besonders dringend brauchen. Für diese würde ich frühzeitig einen zweiten Transportweg suchen und die Kosten vergleichen."
+  }
+}

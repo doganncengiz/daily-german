@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Wo findet der Supercup 2026 statt, und warum ist das für die Dortmunder Fans besonders?",
+      "o": [
+        "Im Signal Iduna Park, Dortmund spielt vor eigenem Publikum.",
+        "In München, Dortmund spielt auswärts.",
+        "In Stuttgart, beide Mannschaften reisen an."
+      ],
+      "c": 0,
+      "why": "Dortmund hat Heimvorteil. München ist diesmal nicht Gastgeber und Stuttgart ist Bayerns Gegner beim Ligastart."
+    },
+    {
+      "q": "Warum beginnt die Bundesliga-Saison 2026/27 später als sonst üblich?",
+      "o": [
+        "Wegen einer Verlegung des Supercups.",
+        "Weil der Meister noch nicht feststeht.",
+        "Wegen der WM im Sommer."
+      ],
+      "c": 2,
+      "why": "Die WM verzögert den Start. Bayern steht schon als Meister fest und der Supercup dient als Test vor der Liga."
+    },
+    {
+      "q": "Welche Wirkung hat ein Sieg im Supercup auf die Tabelle der neuen Saison?",
+      "o": [
+        "Der Sieger startet mit drei Punkten.",
+        "Keine direkte Wirkung.",
+        "Der Sieger übernimmt automatisch die Tabellenführung."
+      ],
+      "c": 1,
+      "why": "Der Erfolg gibt Selbstvertrauen. Er bringt weder Ligapunkte noch einen festen Tabellenplatz."
+    }
+  ],
+  "schreib": [
+    "Ein Sieg <b>wirkt sich</b> positiv <b>auf</b> die Stimmung <b>aus</b>.",
+    "<b>Der Rekordmeister</b> spielt in Dortmund.",
+    "Der Supercup <b>gilt als</b> letzter großer Test."
+  ],
+  "sprech": {
+    "phrases": [
+      "Am meisten freue ich mich auf …",
+      "Für mich gehört dazu …",
+      "Ich hoffe besonders, dass …"
+    ],
+    "modell": "Ich freue mich in diesem Jahr besonders auf den Supercup in Dortmund. Mein bester Freund ist Bayernfan und ich halte zum <b>Vizemeister</b>. Wenn unsere Mannschaften <b>aufeinandertreffen</b>, kochen wir zusammen und schauen uns das Spiel bei mir an. Wer verliert, muss hinterher den Abwasch machen. Diesmal hoffe ich natürlich auf einen Dortmunder Sieg vor den eigenen Fans. Ich möchte sehen, ob Dortmund den Bayern auch in der neuen Saison gefährlich werden kann. Und ehrlich gesagt würde ich nach dem Essen gern einmal auf dem Sofa sitzen bleiben."
+  }
+}

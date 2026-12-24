@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Wie hoch war der Verlust von Biontech im ersten Halbjahr 2026, und wie hat er sich im Vergleich zum Vorjahr verändert?",
+      "o": [
+        "802 Millionen Euro, weniger als im Vorjahr.",
+        "1,35 Milliarden Euro, mehr als im Vorjahr.",
+        "105,6 Millionen Euro, mehr als im Vorjahr."
+      ],
+      "c": 1,
+      "why": "Das Minus stieg von 802 Millionen auf 1,35 Milliarden. 105,6 Millionen war der Umsatz im zweiten Quartal."
+    },
+    {
+      "q": "Warum bestellen viele Kunden in Deutschland aktuell keinen neuen Corona-Impfstoff?",
+      "o": [
+        "Es gibt noch genug Dosen aus früheren Bestellungen.",
+        "Alle vorhandenen Dosen sind bereits verbraucht.",
+        "Der Konzern bietet nur noch Krebsmedikamente an."
+      ],
+      "c": 0,
+      "why": "Die Lager sind ausreichend gefüllt. Mehr Forschung an Krebs bedeutet keinen vollständigen Abschied vom Impfstoffgeschäft."
+    },
+    {
+      "q": "Auf welchen Bereich setzt Biontech, um sich für die Zukunft breiter aufzustellen?",
+      "o": [
+        "Ausschließlich auf Corona-Impfstoffe.",
+        "Auf den Ausbau der Impfstofflager.",
+        "Auf Krebsforschung."
+      ],
+      "c": 2,
+      "why": "Die Forschung an Pumitamig soll ein weiteres Standbein schaffen. Die vollen Lager erklären die geringe Nachfrage."
+    }
+  ],
+  "schreib": [
+    "Der Konzern will <b>sich breiter aufstellen</b>.",
+    "Biontech musste <b>die Prognose nach unten korrigieren</b>.",
+    "Die Firma will <b>nicht länger nur</b> für Impfstoffe bekannt sein, <b>sondern</b> auch für Krebsforschung."
+  ],
+  "sprech": {
+    "phrases": [
+      "Riskant wird es, wenn …",
+      "Solange die Geschäfte gut laufen, …",
+      "Ich würde einen Teil des Geldes …"
+    ],
+    "modell": "Ich finde es riskant, wenn der <b>Großteil</b> der Einnahmen von einem Produkt kommt. Selbst zufriedene Kunden bestellen irgendwann nichts mehr, wenn ihre Lager voll sind. Dann fehlt der Firma vielleicht gerade das Geld, das sie für neue Ideen braucht. Außerdem dauert es oft lange, bis aus einer Idee ein fertiges Produkt wird. Ich würde deshalb schon in guten Jahren ein kleines Team an einer zweiten Idee arbeiten lassen. Auch die Kunden würde ich regelmäßig nach ihrem <b>Lagerbestand</b> fragen. Dann könnte ich die nächsten Monate besser planen."
+  }
+}

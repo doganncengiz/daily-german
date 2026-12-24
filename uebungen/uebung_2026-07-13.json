@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Warum ruhen in diesem Sommer besondere Hoffnungen auf Florian Lipowitz?",
+      "o": [
+        "Er wurde im Vorjahr Dritter.",
+        "Er hat die Tour schon gewonnen.",
+        "Er ist der einzige deutsche Teilnehmer."
+      ],
+      "c": 0,
+      "why": "Der dritte Platz machte ihn zur Hoffnung auf den Sieg. Gewonnen hat er damals nicht und zwölf Deutsche starten."
+    },
+    {
+      "q": "Welche Rolle spielt Nils Politt bei der Tour de France 2026?",
+      "o": [
+        "Er fährt für Lipowitz.",
+        "Er unterstützt Pogačar.",
+        "Er kämpft vor allem um eigene Etappensiege."
+      ],
+      "c": 1,
+      "why": "Politt stellt seine Kräfte ganz in den Dienst von Pogačar, dem Konkurrenten von Lipowitz. Eigene Siege stehen zurück."
+    },
+    {
+      "q": "Was müssen Lipowitz und andere Fahrer laut Experten in den Bergetappen schaffen, um Chancen aufs Podium zu behalten?",
+      "o": [
+        "Sie dürfen wenig Zeit verlieren.",
+        "Sie müssen jede Bergetappe gewinnen.",
+        "Sie müssen schon in den Alpen führen."
+      ],
+      "c": 0,
+      "why": "Ein kleiner Abstand lässt Chancen für Paris. Dafür braucht man weder die Führung noch Siege auf jeder Etappe."
+    }
+  ],
+  "schreib": [
+    "<b>Der Rückstand</b> auf die Spitze ist gering.",
+    "Politt, <b>der aus Köln kommt</b>, unterstützt Pogačar.",
+    "<b>Seit dem Frühjahr</b> fahre ich mit dem Rad zur Arbeit."
+  ],
+  "sprech": {
+    "phrases": [
+      "An der Tour gefällt mir …",
+      "Ich traue … viel zu.",
+      "Entscheidend wird wohl …"
+    ],
+    "modell": "Ich fahre selbst gern Rad, aber schon an dem kleinen Berg vor meiner Wohnung komme ich aus der Puste. Vielleicht sehe ich mir deshalb so gern die <b>Bergetappen</b> der Tour an. Diesmal traue ich Lipowitz einen Platz auf dem Podium zu. Er war ja schon einmal Dritter und sein <b>Rückstand</b> ist noch klein. Besonders interessant finde ich auch Politt. Stell dir vor, du fährst den ganzen Tag für den Sieg eines anderen! Ich würde gern einmal hören, wie Politt und Pogačar ihre Aufgaben unterwegs absprechen."
+  }
+}

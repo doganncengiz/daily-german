@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Was müssen Unternehmen tun, wenn sie Hochrisiko-KI-Systeme einsetzen?",
+      "o": [
+        "Nur die Beschäftigten schulen.",
+        "Nach der Registrierung alle Entscheidungen der KI überlassen.",
+        "Das System registrieren, seine Funktion erklären und menschliche Kontrolle sichern."
+      ],
+      "c": 2,
+      "why": "Schulungen allein reichen laut Text nicht. Auch nach der Registrierung müssen Menschen die Kontrolle behalten und Firmen die Funktion erklären."
+    },
+    {
+      "q": "Welche zwei Praktiken sind laut Text schon seit Februar 2025 verboten?",
+      "o": [
+        "Schulungen und automatische Routinearbeiten.",
+        "Emotionserkennung bei Beschäftigten und Social Scoring.",
+        "Registrierung und menschliche Kontrolle."
+      ],
+      "c": 1,
+      "why": "Der Text verbietet die Bewertung von Gefühlen und persönlichen Merkmalen. Schulungen und Routinehilfen bleiben möglich, Registrierung und Kontrolle sind sogar vorgesehen."
+    },
+    {
+      "q": "Wie hat sich der Anteil der Betriebe verändert, die ihre Mitarbeiter im Umgang mit KI schulen?",
+      "o": [
+        "Von gut jedem achten auf mehr als jeden vierten Betrieb.",
+        "Von jedem vierten auf jeden achten Betrieb.",
+        "Er blieb bei gut jedem achten Betrieb."
+      ],
+      "c": 0,
+      "why": "Vor zwei Jahren bot gut ein Achtel Schulungen an, jetzt über ein Viertel. Der Anteil ist also gestiegen."
+    }
+  ],
+  "schreib": [
+    "Firmen sollen die Funktionsweise <b>offenlegen</b>.",
+    "Menschen sollen <b>die Kontrolle behalten</b>.",
+    "<b>Wer</b> KI einsetzt, <b>muss</b> die Regeln prüfen."
+  ],
+  "sprech": {
+    "phrases": [
+      "Bei der Arbeit möchte ich …",
+      "Gegen ständige Kontrolle spricht …",
+      "Ich würde zusätzlich verlangen, dass …"
+    ],
+    "modell": "Ich möchte nicht, dass bei jedem Kundengespräch ein Programm meine Stimmung bewertet. Schon der Gedanke daran würde mich nervös machen. Außerdem kann ich nach einem schwierigen Gespräch kurz müde aussehen und trotzdem gute Arbeit leisten. Deshalb finde ich die Regeln gegen solche Bewertungen sinnvoll. Bei Entscheidungen über eine Beförderung sollte unbedingt ein Mensch <b>die Kontrolle behalten</b>. Ich würde sogar noch weiter gehen. Die Firma sollte uns vor dem ersten Einsatz <b>schulen</b> und erklären, an wen wir uns wenden können, wenn wir eine Entscheidung für falsch halten."
+  }
+}

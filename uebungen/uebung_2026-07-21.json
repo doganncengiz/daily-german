@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Warum war die deutsche Konjunktur im Frühjahr 2026 besonders belastet?",
+      "o": [
+        "Günstige Energie führte zu weniger Aufträgen.",
+        "Der Sentix-Index fiel im Juli stark.",
+        "Der Konflikt verteuerte Energie und es gab Lieferprobleme."
+      ],
+      "c": 2,
+      "why": "Im Frühjahr stiegen die Energiekosten und Lieferketten waren gestört. Der spätere Sentix-Wert stieg ebenfalls."
+    },
+    {
+      "q": "Was zeigt der Anstieg des Sentix-Index über die Stimmung der Finanzinvestoren?",
+      "o": [
+        "Ihre Erwartungen sind gleich geblieben.",
+        "Sie erwarten eine deutliche Verschlechterung.",
+        "Ihre Erwartungen haben sich verbessert."
+      ],
+      "c": 2,
+      "why": "Von 8 auf 13,3 Punkte bedeutet mehr Zuversicht. Weder Stillstand noch ein Rückgang passen dazu."
+    },
+    {
+      "q": "Warum bleiben viele Ökonomen trotz positiver Signale weiterhin vorsichtig?",
+      "o": [
+        "Die Zahl der Firmeninsolvenzen bleibt hoch.",
+        "Der Einkaufsmanagerindex zeigt einen Einbruch.",
+        "Alle Dienstleister sind pessimistischer geworden."
+      ],
+      "c": 0,
+      "why": "Fast 18.400 Insolvenzen machen Sorgen. Die 52 Punkte zeigen leichtes Wachstum und viele Dienstleister sind optimistischer."
+    }
+  ],
+  "schreib": [
+    "<b>Trotz des Zeitdrucks</b> habe ich den Auftrag geschafft.",
+    "Es <b>wurde gemeldet</b>, dass die Zahl der Insolvenzen gestiegen ist.",
+    "<b>Im Vergleich zum Vorjahr</b> arbeite ich öfter zu Hause."
+  ],
+  "sprech": {
+    "phrases": [
+      "In meiner Branche sehe ich …",
+      "Viel hängt davon ab, ob …",
+      "Hoffnung macht mir …"
+    ],
+    "modell": "Ich arbeite im Einzelhandel und erlebe die Lage noch als ziemlich <b>angespannt</b>. An manchen Tagen kommen viele Kunden ins Geschäft, aber sie schauen sich nur um. Ich kann deshalb schlecht einschätzen, wie viel Ware wir für den Herbst bestellen sollten. Viel hängt für uns davon ab, ob die Menschen wieder mehr Geld ausgeben möchten. Auch die <b>Lieferkette</b> spielt eine Rolle. Wenn die Ware erst nach der Saison kommt, hilft uns die schönste Bestellung wenig. Dass viele Dienstleister wieder mehr Hoffnung haben, macht mir aber Mut."
+  }
+}

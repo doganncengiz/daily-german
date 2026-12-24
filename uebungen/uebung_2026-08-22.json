@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Wann beginnt die neue Bundesliga-Saison 2026/27, und wer spielt im Eröffnungsspiel?",
+      "o": [
+        "Am 21. August spielt Bayern gegen Stuttgart.",
+        "Am 28. August spielt Bayern gegen Stuttgart.",
+        "Am 28. August spielt Schalke gegen Dortmund."
+      ],
+      "c": 1,
+      "why": "Der Start verschiebt sich um eine Woche auf den 28. Schalke träumt vom Duell mit Dortmund, den Auftakt bestreiten aber Bayern und Stuttgart."
+    },
+    {
+      "q": "Warum gilt der Aufstieg von Schalke 04 als besonders emotional für die Fans?",
+      "o": [
+        "Nach Jahren in Liga zwei spielt Schalke wieder ganz oben.",
+        "Schalke spielt erstmals überhaupt in der Bundesliga.",
+        "Schalke eröffnet die Saison gegen Bayern."
+      ],
+      "c": 0,
+      "why": "Schalke kehrt nach langer Pause zurück, kennt die Liga also schon. Bayern eröffnet gegen Stuttgart."
+    },
+    {
+      "q": "Was macht den Aufstieg von SV Elversberg historisch bemerkenswert?",
+      "o": [
+        "Noch nie kam ein Bundesligist aus einem so kleinen Ort.",
+        "Der Club bekommt als erster Verein TV-Gelder.",
+        "Elversberg war länger als Schalke in der zweiten Liga."
+      ],
+      "c": 0,
+      "why": "Der Rekord betrifft die Ortsgröße mit knapp 5.000 Einwohnern. TV-Gelder dienen der Absicherung und die lange Rückkehrgeschichte gehört zu Schalke."
+    }
+  ],
+  "schreib": [
+    "Geduld kann <b>sich auszahlen</b>.",
+    "Elversberg <b>schreibt Geschichte</b>.",
+    "<b>Kaum jemand hätte gedacht, dass</b> der kleine Verein aufsteigt."
+  ],
+  "sprech": {
+    "phrases": [
+      "Sportlich gesehen …",
+      "Beim Geld wünsche ich mir …",
+      "Für die Fans wäre es schön, wenn …"
+    ],
+    "modell": "Ich finde es fair, dass Elversberg gegen Bayern spielt. Wer den Aufstieg schafft, hat sich das Spiel gegen die besten Mannschaften verdient. Ich stelle mir die <b>Vorfreude</b> in dem kleinen Ort riesig vor. Beim Geld wünsche ich mir aber mehr Gerechtigkeit. Ein <b>Aufsteiger</b> sollte mit den Einnahmen aus dem Fernsehen auch für die nächsten Jahre planen können. Außerdem würde ich attraktive Anstoßzeiten besser verteilen. Ich möchte auch einmal am Samstagnachmittag mit meiner Familie ein kleines Team sehen und gemeinsam auf eine Überraschung hoffen."
+  }
+}

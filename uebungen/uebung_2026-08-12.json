@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Gegen welchen Bundesligisten spielt der VfL Osnabrück in der ersten Pokalrunde?",
+      "o": [
+        "Gegen Bayern München.",
+        "Gegen Borussia Dortmund.",
+        "Gegen den HEBC."
+      ],
+      "c": 0,
+      "why": "Osnabrück empfängt den Titelverteidiger Bayern. Dortmund und der Hamburger HEBC spielen gegeneinander."
+    },
+    {
+      "q": "Wo und wann findet das Spiel zwischen Osnabrück und Bayern statt?",
+      "o": [
+        "Am 2. August an der Bremer Brücke.",
+        "Am 2. September in Hamburg.",
+        "Am 2. September an der Bremer Brücke."
+      ],
+      "c": 2,
+      "why": "Die Runde beginnt zwar im August, diese Partie folgt aber im September in Osnabrück. Hamburg ist Gastgeber der anderen Partie."
+    },
+    {
+      "q": "Warum ist der DFB-Pokal bei den Fans in Deutschland so beliebt?",
+      "o": [
+        "Die Favoriten kommen automatisch weiter.",
+        "Auch kleine Teams können Favoriten ausschalten.",
+        "Es spielen nur ähnlich starke Teams gegeneinander."
+      ],
+      "c": 1,
+      "why": "Die Überraschungen machen den Reiz aus. Unterschiedlich starke Teams treffen aufeinander und auch der Favorit kann ausscheiden."
+    }
+  ],
+  "schreib": [
+    "Beim Kartenverkauf bin ich <b>leer ausgegangen</b>.",
+    "Die Spieler könnten <b>über sich hinauswachsen</b>.",
+    "<b>Ob</b> Osnabrück gewinnt, <b>bleibt abzuwarten</b>."
+  ],
+  "sprech": {
+    "phrases": [
+      "Ich würde die Auslosung …",
+      "Für einen Amateur ist es …",
+      "Mich reizt besonders …"
+    ],
+    "modell": "Ich würde die kleinen Vereine weiter gegen die großen spielen lassen. Stell dir vor, du stehst am Montag noch mit deinen Kollegen in der Werkstatt und spielst am Mittwoch gegen den <b>Titelverteidiger</b>. So ein Erlebnis ist für viele Spieler <b>einmalig</b>. Außerdem gefällt mir am Pokal, dass ein einziger guter Abend reichen kann. Wenn der Favorit einen Fehler macht und der kleine Verein seine Chance nutzt, reden wir noch Wochen darüber. Bei lauter Spielen zwischen gleich starken Teams würde mir genau diese Überraschung fehlen."
+  }
+}

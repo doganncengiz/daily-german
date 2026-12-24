@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Wann beginnt die neue Bundesliga-Saison und welche zwei Mannschaften spielen im Eröffnungsspiel?",
+      "o": [
+        "Am 31. August spielen Bayern und Stuttgart.",
+        "Am 28. August spielen Bayern und Stuttgart.",
+        "Am 28. August spielen Dortmund und Freiburg."
+      ],
+      "c": 1,
+      "why": "Meister Bayern spielt zum Auftakt am 28. August gegen Stuttgart. Der 31. ist der letzte Transfertag. Dortmund und Freiburg dienen als Beispiele für die Vorbereitung."
+    },
+    {
+      "q": "Was bedeutet es, wenn ein Verein einen Spieler „verpflichtet“?",
+      "o": [
+        "Er nimmt ihn unter Vertrag.",
+        "Er verkauft ihn an einen anderen Verein.",
+        "Er lädt ihn nur zum Leistungstest ein."
+      ],
+      "c": 0,
+      "why": "Saibari kommt als neuer Spieler zu Bayern. Damit ist mehr als ein Test gemeint und der aufnehmende Verein kauft ein."
+    },
+    {
+      "q": "Warum sorgt der Wechsel von Johan Manzambi für viel Gesprächsstoff?",
+      "o": [
+        "Freiburg erhält die Rekordsumme von 70 Millionen Euro.",
+        "Freiburg zahlt für ihn 70 Millionen Euro.",
+        "Aston Villa bekommt ihn für 15 Millionen Euro."
+      ],
+      "c": 0,
+      "why": "Freiburg verkauft Manzambi an Aston Villa. Die 15 Millionen gibt Freiburg für den Ersatz aus."
+    }
+  ],
+  "schreib": [
+    "Die Bayern <b>verpflichten</b> Saibari.",
+    "<b>Im Gegenzug</b> holt Freiburg einen jungen Spieler.",
+    "Die Vorbereitung wird <b>sich auszahlen</b>."
+  ],
+  "sprech": {
+    "phrases": [
+      "Ich würde mehr Geld für …",
+      "Ein Vorteil eigener Talente ist …",
+      "Eine Ausnahme würde ich machen, wenn …"
+    ],
+    "modell": "Ich würde mehr Geld in die eigene Jugend stecken. Wenn ich als junger Spieler sehe, dass jemand aus meiner Mannschaft bei den Profis mittrainiert, macht mir das Mut. Dann würde ich auch selbst im Training noch mehr geben. Außerdem kennt der Verein die Stärken seiner eigenen Spieler schon lange und spart vielleicht eine hohe <b>Ablösesumme</b>. Trotzdem würde ich manchmal jemanden von außen <b>verpflichten</b>. Wenn kurz vor dem ersten Spiel der beste Stürmer geht, kann man von einem Jugendlichen kaum verlangen, dass er sofort dessen Rolle übernimmt."
+  }
+}

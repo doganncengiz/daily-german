@@ -190,7 +190,7 @@ Yeni istekler (13 Aralık, kararlar alındı)
 
 Codex yapar, Claude inceler. Ayrıntılar `CODEX_WEBSITE.md` içinde, sırayla:
 
-- [ ] W1. Eski 53 dersin alıştırmaları (9 Temmuz – 9 Eylül): çoktan seçmeli
+- [x] W1. Eski 53 dersin alıştırmaları (9 Temmuz – 9 Eylül): çoktan seçmeli
       sorular, açıklamalar, örnek cevaplar, Lösungen sekmesi
 - [x] W2. Okuma sayfasında (`lesen.html`) konu fotoğrafları ve fotoğrafçı adı
       (24 Aralık, Claude ile birlikte; açılır liste kaldı, fotoğraf metnin üstünde)
@@ -222,7 +222,7 @@ Codex yapar, Claude inceler. Ayrıntılar `CODEX_WEBSITE.md` içinde, sırayla:
 | Uygulama 6 | Claude'un adımlarının incelemesi ve TestFlight öncesi cila (kelime silme, sağdan sola, kilit ekranında ses) | bitti, Claude inceledi (13 Aralık): 10 bulgu düzeltildi, expo-doctor 20/20; Claude açılış hızını düzeltti (her açılışta 103 dosya okunmuyor). iPhone: çalışıyor |
 | Uygulama 7 | Sorular metin bitince (düğme), puan ve günlük seri, sesle cümle takibi (duraklamalardan zamanlama) | bitti, Claude inceledi ve zamanlamayı düzeltti; iPhone: çalışıyor (14 Aralık) |
 | Uygulama 8 | Liste ve okuma ekranında konu fotoğrafları, Unsplash kaynakları, önbellek | bitti (15 Aralık), Claude onayladı; iPhone: fotoğraflar ve kaynaklar görünüyor |
-| Web 1 | Eski 53 dersin alıştırmaları (`CODEX_WEBSITE.md`) | başlamadı |
+| Web 1 | Eski 53 dersin alıştırmaları (`CODEX_WEBSITE.md`) | bitti (24 Aralık), Claude inceledi: 3 soruda küçük düzeltme; artık 158 dersin hepsinde alıştırma var |
 | Web 2 | Okuma sayfasında konu fotoğrafları | bitti (24 Aralık), Claude yaptı; masaüstü ve dar ekranda denendi |
 | Web 3 | Ana sayfada arama ve filtreler | başlamadı |
 | Web 4 | Okundu işareti, kelime kaydetme, tekrar sayfası | başlamadı |

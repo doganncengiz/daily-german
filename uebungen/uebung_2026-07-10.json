@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Warum ist der Sommer 2026 für deutsche Fußballfans besonders aufregend?",
+      "o": [
+        "Die Bundesliga beginnt schon während der WM.",
+        "Die WM findet in deutschen Bundesligastadien statt.",
+        "Die WM geht zu Ende und die Vereine bereiten die Saison vor."
+      ],
+      "c": 2,
+      "why": "Der Ligastart ist erst am 28. August. Die WM läuft in Nordamerika, während die Vereine schon trainieren und Spieler verpflichten."
+    },
+    {
+      "q": "Was ist mit Alexander Nübel passiert?",
+      "o": [
+        "Er kommt aus Istanbul nach München.",
+        "Er wechselt von Bayern zu Besiktas.",
+        "Er wechselt vom FC Bayern nach Köln."
+      ],
+      "c": 1,
+      "why": "Nübel verlässt München in Richtung Istanbul. Er kommt also nicht aus Istanbul. In Köln geht es um El Mala."
+    },
+    {
+      "q": "Warum ist die Situation bei Said El Mala und dem 1. FC Köln eine gute Nachricht für den Trainer?",
+      "o": [
+        "Sein Verkauf bringt Köln hohe Boni.",
+        "Er kommt als neuer Torwart nach Köln.",
+        "El Mala bleibt wohl für eine wichtige Rolle im Team."
+      ],
+      "c": 2,
+      "why": "Der Trainer plant fest mit El Mala, der schon in Köln spielt. Der Torwart und die Boni gehören zum Wechsel von Nübel."
+    }
+  ],
+  "schreib": [
+    "<b>Die Ablösesumme</b> für Nübel beträgt 6,5 Millionen Euro.",
+    "Ich trainiere diese Woche täglich, <b>um</b> beim Testspiel fit <b>zu sein</b>.",
+    "Beim Deutschlernen <b>konzentriere ich mich auf</b> die Aussprache."
+  ],
+  "sprech": {
+    "phrases": [
+      "Normalerweise verfolge ich …",
+      "Überrascht hat mich …",
+      "An seiner Stelle würde ich …"
+    ],
+    "modell": "Große Turniere sehe ich mir gern mit Freunden an. Wer in der Sommerpause wohin wechselt, erfahre ich meistens erst von dir in der Mittagspause. Diesmal hat mich die Nachricht aus München wirklich überrascht. Ich hätte nicht gedacht, dass Nübel nach Istanbul <b>wechselt</b>. Aber wenn ich lange die Nummer zwei wäre, würde ich auch eine neue Chance suchen. Spannend finde ich die <b>Ablösesumme</b>. Zu den 6,5 Millionen Euro können noch bis zu fünf Millionen dazukommen. Was meinst du, wie schnell gewöhnt er sich an sein neues Team?"
+  }
+}

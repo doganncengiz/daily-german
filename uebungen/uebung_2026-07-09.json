@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Warum setzen viele deutsche Unternehmen mittlerweile auf Künstliche Intelligenz?",
+      "o": [
+        "Um kreative Arbeit vollständig abzugeben.",
+        "Um Schulungen einzusparen.",
+        "Um Routineaufgaben schneller zu erledigen."
+      ],
+      "c": 2,
+      "why": "KI spart etwa beim Schreiben von Protokollen Zeit. Kreative Aufgaben bleiben beim Team und Weiterbildung wird ausdrücklich empfohlen."
+    },
+    {
+      "q": "Wie hat sich die Einstellung der Kollegen bei TechNova im Laufe der Zeit verändert?",
+      "o": [
+        "Die anfängliche Begeisterung ließ nach.",
+        "Die Zweifel blieben unverändert.",
+        "Aus Skepsis wurde Zustimmung."
+      ],
+      "c": 2,
+      "why": "Zuerst hatten viele Zweifel. Jetzt möchte niemand mehr auf den Assistenten verzichten. Die Zustimmung ist also gestiegen."
+    },
+    {
+      "q": "Was empfehlen Experten, wenn Unternehmen neue KI-Tools einführen?",
+      "o": [
+        "Erst nach der Einführung Fragen zulassen.",
+        "Früh mit dem Team sprechen und es schulen.",
+        "Nur die Teamleitung schulen."
+      ],
+      "c": 1,
+      "why": "Alle Beschäftigten sollen früh einbezogen werden. Wer erst später informiert oder nur die Leitung schult, erreicht dieses Ziel nicht."
+    }
+  ],
+  "schreib": [
+    "<b>Die Weiterbildung</b> zum Thema KI beginnt morgen.",
+    "Diese Woche <b>konzentriere ich mich auf</b> die Auswertung der Daten.",
+    "<b>Wer</b> gute Fragen stellt, <b>kann</b> viel lernen."
+  ],
+  "sprech": {
+    "phrases": [
+      "Für meine Arbeit nutze ich …",
+      "Zeit spare ich vor allem bei …",
+      "Skeptisch bin ich, wenn …"
+    ],
+    "modell": "Benutzt du eigentlich schon KI für deine E-Mails? Ich probiere das gerade aus. Wenn ich nach einer Besprechung wenig Zeit habe, lasse ich mir einen ersten Entwurf schreiben. Dann kann ich mich auf die wichtigsten Punkte konzentrieren. Bei der Verteilung der Aufgaben bin ich aber noch <b>skeptisch</b>. Was passiert zum Beispiel, wenn zwei Kollegen denselben Vornamen haben? Ich würde die Liste lieber noch einmal mit dem Team durchgehen. Auf die Hilfe beim Schreiben möchte ich inzwischen aber wirklich nicht mehr <b>verzichten</b>."
+  }
+}

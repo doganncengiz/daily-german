@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Warum beginnt die Bundesliga-Saison 2026/27 später als sonst?",
+      "o": [
+        "Die zweite Liga brauchte eine zusätzliche Woche.",
+        "Das Pokalfinale wurde in den August verlegt.",
+        "Die WM verschob den Beginn um eine Woche."
+      ],
+      "c": 2,
+      "why": "Die Verzögerung liegt an der WM. Die zweite Liga spielt schon und das erwähnte Finale gehört zur Vorsaison."
+    },
+    {
+      "q": "Welche zwei Mannschaften eröffnen die neue Saison, und warum passt dieses Duell besonders gut?",
+      "o": [
+        "Bayern und Dortmund wiederholen das Pokalfinale.",
+        "Bayern und Stuttgart spielen erneut nach ihrem Pokalfinale gegeneinander.",
+        "Stuttgart und Dortmund treffen als Meister und Pokalsieger aufeinander."
+      ],
+      "c": 1,
+      "why": "Bayern gewann beide Titel und besiegte Stuttgart im Finale. Dortmund spielt als Zweiter im Supercup."
+    },
+    {
+      "q": "Was bedeutet der Saisonstart für viele Fans neben dem reinen Fußball?",
+      "o": [
+        "Die Fans trainieren wieder mit der Mannschaft.",
+        "Gemeinsame Kneipenbesuche fallen weg.",
+        "Vertraute Rituale mit Freunden und am Wochenende kehren zurück."
+      ],
+      "c": 2,
+      "why": "Die Fans treffen sich wieder in der Kneipe oder gehen ins Stadion. Am Training arbeiten die Teams selbst."
+    }
+  ],
+  "schreib": [
+    "Die Fans müssen <b>sich</b> noch <b>gedulden</b>.",
+    "Ein Überraschungssieg <b>sorgt für Gesprächsstoff</b>.",
+    "<b>Ob</b> sich das Training lohnt, <b>wird sich erst noch zeigen</b>."
+  ],
+  "sprech": {
+    "phrases": [
+      "Sobald die Saison beginnt, …",
+      "Seit Jahren gehört … dazu.",
+      "Ohne dieses Ritual würde mir … fehlen."
+    ],
+    "modell": "Sobald die Liga wieder beginnt, gehe ich samstags zu meinem Vater. Vor dem <b>Anpfiff</b> machen wir Kaffee und legen unsere Tipps auf den Küchentisch. Dann hören wir zusammen die Konferenz im Radio. Mein Vater kennt die Stimmen der Reporter und weiß oft schon vor mir, wo gerade ein Tor gefallen ist. Besonders der <b>Auftakt</b> im August ist mir wichtig, weil wir uns im Sommer seltener sehen. Ohne dieses Ritual würde mir vor allem die Zeit mit ihm fehlen. Die Ergebnisse könnte ich ja auch später nachlesen."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Was war das Ergebnis des Pilotprojekts der Universität Münster für die Beschäftigten?",
+      "o": [
+        "Sie berichteten von weniger Stress und mehr Energie.",
+        "Sie fühlten sich stärker belastet.",
+        "Sie bemerkten gesundheitlich keine Veränderung."
+      ],
+      "c": 0,
+      "why": "Die Beschäftigten fühlten sich gesünder und weniger gestresst. Weitgehend gleich blieb die Leistung der Firmen, nicht das Wohlbefinden."
+    },
+    {
+      "q": "Warum sind viele Unternehmen laut IW Köln gegen eine verpflichtende Vier-Tage-Woche?",
+      "o": [
+        "Im Versuch brach die Leistung ein.",
+        "Sie befürchten Verluste bei der Wertschöpfung.",
+        "Die Beschäftigten lehnten kürzere Wochen ab."
+      ],
+      "c": 1,
+      "why": "94 Prozent erwarten wirtschaftliche Nachteile bei einer Pflicht. Im Versuch blieb die Leistung stabil und die Beschäftigten berichteten von Vorteilen."
+    },
+    {
+      "q": "Was zeigt die Erhebung der Bertelsmann Stiftung über Stellenanzeigen?",
+      "o": [
+        "Fast alle Anzeigen versprechen vier Tage.",
+        "Nur wenige Anzeigen nennen das Modell als Vorteil.",
+        "45 Prozent der Anzeigen bieten das Modell an."
+      ],
+      "c": 1,
+      "why": "Nur ein kleiner Teil wirbt damit. Die 45 bezieht sich auf die Zahl der Testbetriebe, nicht auf einen Prozentsatz."
+    }
+  ],
+  "schreib": [
+    "Wie verändert sich <b>die Wertschöpfung</b> bei kürzeren Arbeitszeiten?",
+    "Ich <b>gehe davon aus, dass</b> wir das Modell testen.",
+    "Wir <b>werben mit</b> flexiblen Arbeitszeiten."
+  ],
+  "sprech": {
+    "phrases": [
+      "Ein freier Tag würde mir …",
+      "Schwierig wäre bei uns …",
+      "Wir könnten zunächst …"
+    ],
+    "modell": "Ich würde eine Woche mit vier Arbeitstagen gern ausprobieren. Einen freien Mittwoch fände ich besonders schön. Dann könnte ich in Ruhe einkaufen und hätte am Wochenende mehr Zeit für meine Familie. Bei uns im Büro sehe ich allerdings ein Problem. Wer geht ans Telefon, wenn alle gleichzeitig frei haben? Bei <b>Personalmangel</b> ist es jetzt schon schwierig, eine Vertretung zu finden. Ich wäre deshalb für ein kleines <b>Pilotprojekt</b>. Wir könnten uns mit den freien Tagen abwechseln und nach drei Monaten besprechen, wie gut das klappt."
+  }
+}

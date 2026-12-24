@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Was ändert sich beim Agenturmodell für den Kunden im Vergleich zum klassischen Autokauf?",
+      "o": [
+        "Die Preise sind fest und man verhandelt keinen Rabatt.",
+        "Jeder Händler legt eigene Rabatte fest.",
+        "Kunden müssen direkt im Werk ohne Beratung kaufen."
+      ],
+      "c": 0,
+      "why": "Der Konzern bestimmt einheitliche Preise. Händler können nicht über Rabatte konkurrieren, beraten aber weiterhin."
+    },
+    {
+      "q": "Welche Rolle spielt München in Xiaomis Strategie?",
+      "o": [
+        "Dort werden alle Autos für China gebaut.",
+        "Dort gibt es ein Zentrum für Forschung und Design.",
+        "Dort befindet sich das einzige geplante Autohaus."
+      ],
+      "c": 1,
+      "why": "Das Münchner Zentrum arbeitet an Forschung und Gestaltung. Die Fertigung beschreibt der Text für China, geplant sind rund 15 Verkaufsstellen."
+    },
+    {
+      "q": "Warum kommt die neue Konkurrenz für die deutschen Hersteller zu einem ungünstigen Zeitpunkt?",
+      "o": [
+        "Sie dürfen ihre Preise nicht mehr selbst festlegen.",
+        "Sie müssen Lager für Xiaomi aufbauen.",
+        "Sie müssen schon sparen und Stellen abbauen."
+      ],
+      "c": 2,
+      "why": "Die deutschen Firmen haben bereits Kostendruck. Die Preisregeln betreffen Xiaomis Partner und selbst diese brauchen keine eigenen Lager."
+    }
+  ],
+  "schreib": [
+    "Xiaomi <b>meint es ernst mit</b> dem Verkauf in Deutschland.",
+    "<b>Wann</b> der Verkauf beginnt, <b>ist noch offen</b>.",
+    "<b>Dass die Nachfrage steigt</b>, zeigen die Zahlen."
+  ],
+  "sprech": {
+    "phrases": [
+      "Beim Autokauf zählt für mich …",
+      "Ich würde dem Hersteller zutrauen, …",
+      "Vor dem Kauf würde ich …"
+    ],
+    "modell": "Ich würde ein Auto von Xiaomi zumindest einmal Probe fahren. Nach so vielen ausgelieferten Autos in China würde ich dem Unternehmen schon <b>zutrauen</b>, ein gutes Auto zu bauen. Außerdem gefallen mir die <b>einheitlichen</b> Preise. Ich verhandle ungern und frage mich nach einem Kauf oft, ob mein Nachbar weniger bezahlt hätte. Am wichtigsten wäre mir aber der Service. Wenn das Auto morgens nicht fährt, muss ich trotzdem zur Arbeit kommen. Vor dem Kauf würde ich deshalb nachsehen, wie weit die nächste Werkstatt von meiner Wohnung entfernt ist."
+  }
+}

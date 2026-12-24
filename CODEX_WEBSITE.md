@@ -27,7 +27,9 @@ Shared `localStorage` rules for all tasks:
 
 ## Task W1: exercises for the 53 older lessons
 
-**Status:** open
+**Status:** done 2026-12-24 by Codex (`REPORT_WEB1.md`), reviewed by Claude:
+approved after small fixes (giveaway "laut Text" in two correct options on
+2026-08-14, one length-unbalanced question on 2026-07-16).
 
 The 53 lessons from `2026-07-09` to `2026-09-09` have no
 `uebungen/uebung_<date>.json`, so they get no multiple choice and no

@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Warum sprechen manche Fachleute scherzhaft von einer „Kater-Ernte\"?",
+      "o": [
+        "Die Ernte fiel wegen des Festes aus.",
+        "Das Fest begann erst nach der Ernte.",
+        "Die Ernte begann direkt nach dem Weinfest."
+      ],
+      "c": 2,
+      "why": "Vom Fest ging es ohne Pause in den Weinberg. Die Ernte fand also statt und folgte auf das Fest."
+    },
+    {
+      "q": "Wie hat sich der Zeitpunkt der Weinlese in den letzten 15 Jahren verändert?",
+      "o": [
+        "Von August auf Ende September.",
+        "Von Mitte oder Ende September auf Mitte August.",
+        "Nur um wenige Tage innerhalb des Septembers."
+      ],
+      "c": 1,
+      "why": "Die Lese beginnt fast einen Monat früher. Sie liegt jetzt im August, also weder später noch im selben Monat."
+    },
+    {
+      "q": "Welches Problem entsteht durch die frühere Ernte, und wie lösen manche Weingüter es?",
+      "o": [
+        "Es fehlen Trauben, deshalb fällt die Lese aus.",
+        "Zu viele Helfer kommen früh und arbeiten in der Küche.",
+        "Helfer fehlen, deshalb helfen andere Abteilungen mit."
+      ],
+      "c": 2,
+      "why": "Die gebuchten Helfer kommen zu spät für die reifen Trauben. Darum geht auch Küchenpersonal in den Weinberg, nicht umgekehrt."
+    }
+  ],
+  "schreib": [
+    "Der Grund <b>liegt auf der Hand</b>.",
+    "Die Mühe könnte <b>sich auszahlen</b>.",
+    "In der Champagne begann die Lese <b>so</b> früh <b>wie noch nie</b> seit Beginn der Aufzeichnungen."
+  ],
+  "sprech": {
+    "phrases": [
+      "Als Winzer würde ich …",
+      "Kurzfristig könnte man …",
+      "Bevor ich eine neue Sorte pflanze, …"
+    ],
+    "modell": "Als <b>Winzer</b> würde ich zuerst die Arbeit anders planen. Wenn die <b>Weinlese</b> plötzlich einen Monat früher beginnt, brauche ich schnell Leute, die mit der Schere umgehen können. Ich würde deshalb schon im Frühjahr mit den Kollegen aus der Küche und dem Büro einen Tag im Weinberg verbringen. Neue Sorten würde ich erst auf einer kleinen Fläche testen. Die kleinen Trauben können ja besonders viel Aroma haben. Es wäre schade, eine gute Sorte aufzugeben, bevor ich den Wein aus diesem heißen Sommer überhaupt probiert habe."
+  }
+}

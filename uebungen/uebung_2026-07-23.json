@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Wie viele Stellen mit Homeoffice-Option gab es laut Text Mitte Juli 2026?",
+      "o": [
+        "Über 24.000.",
+        "Rund 20.000.",
+        "Rund 175.000."
+      ],
+      "c": 2,
+      "why": "175.000 ist der Wert für Mitte Juli. Die anderen Zahlen betreffen einzelne Kategorien bei der Arbeitsagentur Anfang Juli."
+    },
+    {
+      "q": "Warum wächst für Unternehmen die Komplexität durch Homeoffice?",
+      "o": [
+        "Sensible Daten sind von vielen Orten aus erreichbar.",
+        "Bewerbungen sind nur noch vor Ort möglich.",
+        "Alle Beschäftigten müssen dasselbe Gehalt bekommen."
+      ],
+      "c": 0,
+      "why": "Der Schutz der Daten wird schwieriger. Bewerbungen sind überregional möglich und Gehälter unterscheiden sich deutlich."
+    },
+    {
+      "q": "Was bedeutet „Zero-Trust-Prinzip\" im Text?",
+      "o": [
+        "Nur private Geräte werden geprüft.",
+        "Jeder Zugriff wird geprüft.",
+        "Im Büro entfällt die Prüfung."
+      ],
+      "c": 1,
+      "why": "Die Kontrolle gilt unabhängig von Gerät und Ort, also auch für Firmenrechner und im Büro."
+    }
+  ],
+  "schreib": [
+    "Ich kann <b>ortsunabhängig</b> arbeiten.",
+    "Nach der IT <b>zieht</b> nun der Vertrieb <b>nach</b>.",
+    "<b>Je nach</b> Aufgabe arbeite ich zu Hause oder im Büro."
+  ],
+  "sprech": {
+    "phrases": [
+      "Für mich käme … infrage.",
+      "Ein Vorteil wäre …",
+      "Dagegen spricht allerdings …"
+    ],
+    "modell": "Ich würde am liebsten drei Tage zu Hause und zwei Tage im Büro arbeiten. Wenn ich <b>ortsunabhängig</b> arbeite, spare ich mir morgens den langen Weg und kann in Ruhe schwierige Texte lesen. Allerdings fehlt mir zu Hause der kurze Austausch mit den Kollegen. Außerdem kann die Grenze zwischen Arbeit und Freizeit leicht <b>verschwimmen</b>. Ich erwische mich manchmal dabei, dass ich abends noch einmal die Mails öffne. Deshalb würde ich für die Tage zu Hause einen festen Feierabend vereinbaren und die Bürotage für gemeinsame Aufgaben nutzen."
+  }
+}

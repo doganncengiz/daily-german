@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Wie viel Prozent der Beschäftigten arbeiten laut Statistischem Bundesamt noch regelmäßig im Homeoffice?",
+      "o": [
+        "43 Prozent.",
+        "24 Prozent.",
+        "54 Prozent."
+      ],
+      "c": 1,
+      "why": "24 Prozent arbeiten regelmäßig zu Hause. 43 Prozent nennt der Text für reine Büroarbeit und 54 Prozent für das hybride Modell."
+    },
+    {
+      "q": "Warum ist die Homeoffice-Quote in manchen ostdeutschen Regionen so niedrig?",
+      "o": [
+        "Dort gibt es viel Industrie und Produktion.",
+        "Dort arbeiten mehr als 30 Prozent zu Hause.",
+        "Dort sind hybride Modelle generell verboten."
+      ],
+      "c": 0,
+      "why": "Viele Arbeiten in der Produktion erfordern Anwesenheit. Die höhere Quote gilt für Hamburg und Berlin. Ein regionales Verbot nennt der Text nicht."
+    },
+    {
+      "q": "Welchen Hauptgrund nennen Unternehmen für die Rückkehr ins Büro?",
+      "o": [
+        "Die bessere Organisation des Familienlebens.",
+        "Den persönlichen Austausch im Team.",
+        "Einheitliche Quoten in allen Regionen."
+      ],
+      "c": 1,
+      "why": "Firmen wünschen sich spontane Gespräche. Familien haben sich oft ans Homeoffice gewöhnt und regionale Quoten sind kein genanntes Ziel."
+    }
+  ],
+  "schreib": [
+    "Die Regel <b>stößt auf Widerstand</b>.",
+    "Unser neuer Tagesablauf hat <b>sich eingespielt</b>.",
+    "<b>Während</b> ich zu Hause arbeite, fährt meine Frau ins Büro."
+  ],
+  "sprech": {
+    "phrases": [
+      "Ich möchte selbst entscheiden, wann …",
+      "Für gemeinsame Tage spricht …",
+      "Mein Vorschlag wäre …"
+    ],
+    "modell": "Ich möchte möglichst oft selbst entscheiden, wo ich arbeite. Für eine lange Rechnung brauche ich Ruhe und die habe ich zu Hause eher als im großen Büro. Außerdem kann ich meine Tochter nach der Arbeit direkt abholen. Eine tägliche <b>Präsenzpflicht</b> würde bei uns zu Hause einiges durcheinanderbringen. Trotzdem fehlt mir manchmal das Gespräch in der Kaffeepause. Da erfahre ich oft, woran die anderen gerade arbeiten. Mein <b>Kompromiss</b> wäre ein gemeinsamer Tag pro Woche. Welcher Tag das ist, sollte das Team zusammen entscheiden."
+  }
+}

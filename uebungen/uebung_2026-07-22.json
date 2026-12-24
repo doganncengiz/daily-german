@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Warum hat die Deutsche Bahn das Alkoholverbot eingeführt?",
+      "o": [
+        "Nach einem Angriff will sie Personal und Reisende schützen.",
+        "Sie will den Verkauf in Restaurants beenden.",
+        "Sie will den Transport von Flaschen verhindern."
+      ],
+      "c": 0,
+      "why": "Auslöser war ein Angriff auf einen Mitarbeiter. Gastronomie und der Transport geschlossener Flaschen bleiben erlaubt."
+    },
+    {
+      "q": "Welche Bahnhöfe sind schon heute alkoholfrei?",
+      "o": [
+        "Unter anderem die Hauptbahnhöfe in Köln, München und Hamburg.",
+        "Kiel und Braunschweig.",
+        "Berlin Hauptbahnhof und Berlin Gesundbrunnen."
+      ],
+      "c": 0,
+      "why": "Die drei Hauptbahnhöfe gehören zu den rund 30 Vorreitern. Beide Berliner Bahnhöfe sowie Kiel und Braunschweig folgen erst im September."
+    },
+    {
+      "q": "Was passiert, wenn jemand wiederholt gegen das Verbot verstößt?",
+      "o": [
+        "Die Bahn kann ein Hausverbot erteilen.",
+        "Es bleibt immer bei einer mündlichen Warnung.",
+        "Die Bahn muss sofort ein dauerhaftes Verbot erteilen."
+      ],
+      "c": 0,
+      "why": "Schon ein Platzverweis ist möglich. Bei Wiederholung kann die Bahn weitergehen, muss aber kein dauerhaftes Verbot verhängen."
+    }
+  ],
+  "schreib": [
+    "Die Bahn will bei Gewalt <b>durchgreifen</b>.",
+    "Restaurants <b>sind</b> vom Verbot <b>ausgenommen</b>.",
+    "<b>Wer</b> am Bahnsteig Bier trinkt, <b>muss mit</b> einem Platzverweis <b>rechnen</b>."
+  ],
+  "sprech": {
+    "phrases": [
+      "Für die Regel spricht …",
+      "Bedenken habe ich bei …",
+      "Wie würdest du …?"
+    ],
+    "modell": "Wenn ich spät am Bahnsteig warte, möchte ich mich sicher fühlen. Deshalb kann ich die <b>Maßnahme</b> gut verstehen. In Köln und anderen Städten hat die Bahn ja schon gute Erfahrungen gemacht. Weniger Müll wäre für mich auch ein Vorteil. Aber wer soll an einem kleinen Bahnhof abends einen <b>Platzverweis</b> aussprechen, wenn niemand da ist? Außerdem darf man im Restaurant weiter trinken. Ich würde deshalb an den Ausgängen der Restaurants gut sichtbare Schilder aufstellen. Dann weiß jeder, wo die Regel gilt. Was meinst du dazu?"
+  }
+}

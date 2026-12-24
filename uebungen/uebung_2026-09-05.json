@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Wann beginnt das Oktoberfest 2026, und wie lange dauert es?",
+      "o": [
+        "Vom 19. September bis 4. Oktober, also 16 Tage.",
+        "Vom 19. September bis Ende September.",
+        "Vom 4. bis 19. Oktober."
+      ],
+      "c": 0,
+      "why": "Der Anstich ist schon im September. Mit zwölf Septembertagen und vier Oktobertagen dauert das Fest 16 Tage."
+    },
+    {
+      "q": "Wer legt die Bierpreise fest — und welche Rolle spielt die Stadt München dabei?",
+      "o": [
+        "Wirte und Brauereien bestimmen sie, die Stadt prüft sie.",
+        "Die Stadt bestimmt sie und die Wirte prüfen sie.",
+        "Die Stadt setzt in allen Zelten denselben Preis fest."
+      ],
+      "c": 0,
+      "why": "München prüft nur die Angemessenheit. Die Anbieter legen unterschiedliche Preise zwischen 14,80 und 15,90 Euro fest."
+    },
+    {
+      "q": "Welche zwei gegensätzlichen Meinungen über die Wiesn werden im Text genannt?",
+      "o": [
+        "Zu teuer und touristisch für die einen, wirtschaftlich wertvoll für die anderen.",
+        "Alle finden die Preise niedrig, nur die Musik stört.",
+        "Die einen erwarten leere Hotels, die anderen weniger Umsatz."
+      ],
+      "c": 0,
+      "why": "Der Kritik an Preisen und Tourismus stehen hohe Umsätze gegenüber. Gerade Hotels und Taxifahrer profitieren."
+    }
+  ],
+  "schreib": [
+    "Der Bierpreis <b>sorgt für Gesprächsstoff</b>.",
+    "Für ein Mittagessen finde ich den Preis <b>angemessen</b>.",
+    "Mein Kollege sagt, er <b>gehe</b> am Montag auf die Wiesn."
+  ],
+  "sprech": {
+    "phrases": [
+      "Bei uns gibt es jedes Jahr …",
+      "Am liebsten treffe ich dort …",
+      "Was mich manchmal stört, ist …"
+    ],
+    "modell": "Ich komme aus München, deshalb ist die Wiesn für mich tatsächlich das Fest, das ich am besten kenne. Im September beginnt für mich die schönste Zeit schon beim <b>Aufbau</b>. Auf dem Weg zur Arbeit sehe ich jeden Tag, wie die Zelte wachsen. Zum <b>Anstich</b> bleibe ich lieber zu Hause. Mit meinen alten Schulfreunden treffe ich mich unter der Woche am Vormittag. Wir tragen unsere Tracht und erzählen uns, was im letzten Jahr passiert ist. Das gefällt mir am besten. Nur die hohen Preise stören mich inzwischen."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Wie hat Spanien das Finale gegen Argentinien gewonnen?",
+      "o": [
+        "Mit 1:0 nach 90 Minuten.",
+        "Im Elfmeterschießen.",
+        "Mit 1:0 nach Verlängerung."
+      ],
+      "c": 2,
+      "why": "Nach 90 Minuten fehlte noch das Tor. Es fiel in der Verlängerung, sodass kein Elfmeterschießen nötig war."
+    },
+    {
+      "q": "Warum war die Statistik zu den Torschüssen so bemerkenswert?",
+      "o": [
+        "Erstmals seit Beginn der Erfassung blieb ein Finalist ohne Torschuss.",
+        "Beide Teams blieben ohne Torschuss.",
+        "Spanien hatte trotz Ballbesitz keinen Torschuss."
+      ],
+      "c": 0,
+      "why": "Seit 1966 gab es das im Finale noch nie. Nur Argentinien blieb ohne Torschuss, Spanien traf sogar."
+    },
+    {
+      "q": "Wer hat das entscheidende Tor geschossen, und in welcher Situation?",
+      "o": [
+        "Der eingewechselte Torres in der 106. Minute.",
+        "Fernández kurz vor Ende der regulären Spielzeit.",
+        "Torres als Startspieler vor der Pause."
+      ],
+      "c": 0,
+      "why": "Fernández sah Gelb-Rot. Torres kam erst als Joker und nutzte in der Verlängerung seine erste echte Chance."
+    }
+  ],
+  "schreib": [
+    "Spanien <b>setzte sich gegen</b> Argentinien <b>durch</b>.",
+    "Als das Spiel anfing, <b>hatte</b> ich schon alle Freunde <b>angerufen</b>.",
+    "Unter der Woche <b>komme</b> ich <b>kaum zum</b> Sport."
+  ],
+  "sprech": {
+    "phrases": [
+      "Ich weiß noch genau, wie …",
+      "Damit hatte ich …",
+      "Der schönste Moment war für mich …"
+    ],
+    "modell": "Ich erinnere mich besonders an das Finale zwischen Spanien und Argentinien. Ich habe es mit Freunden gesehen und wir hatten schon fast aufgehört, über Fußball zu reden. Spanien hatte so oft den Ball und trotzdem passierte lange kaum etwas vor dem Tor. In der <b>Verlängerung</b> saßen wir dann plötzlich alle ganz vorn auf dem Sofa. Ausgerechnet der <b>Joker</b> Torres traf gleich bei seiner ersten richtigen Chance. Wir sind alle aufgesprungen. Das hat mich so bewegt, weil ich selbst beim Sport oft lange auf der Bank sitzen musste."
+  }
+}

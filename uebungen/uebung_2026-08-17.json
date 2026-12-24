@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Seit wann gelten die neuen EU-Transparenzregeln für Künstliche Intelligenz?",
+      "o": [
+        "Seit dem 2. August 2026.",
+        "Seit dem 17. August 2026.",
+        "Seit dem 2. Juli 2026."
+      ],
+      "c": 0,
+      "why": "Sie gelten seit Anfang August. Der 17. ist das Datum der Lektion, im Juli lag der Beginn noch in der Zukunft."
+    },
+    {
+      "q": "Was müssen Anbieter von Chatbots laut Text sicherstellen?",
+      "o": [
+        "Nutzer müssen erkennen, dass eine KI antwortet.",
+        "Ein versteckter technischer Hinweis genügt immer.",
+        "Jede Antwort muss ein Mensch schreiben."
+      ],
+      "c": 0,
+      "why": "Der Chatbot darf selbst antworten, muss sich aber klar als KI zu erkennen geben. Ein unsichtbarer Vermerk hilft den Nutzern dabei nicht."
+    },
+    {
+      "q": "Muss ein normaler, mit KI unterstützter LinkedIn-Beitrag gekennzeichnet werden? Warum oder warum nicht?",
+      "o": [
+        "Ja, schon eine kleine Formulierungshilfe reicht aus.",
+        "Nein, weil die Regeln nie für Texte gelten.",
+        "Meist nicht, denn die Regeln betreffen nur bestimmte Fälle."
+      ],
+      "c": 2,
+      "why": "Bloße Unterstützung löst laut Text normalerweise keine Pflicht aus. Bestimmte Texte zu wichtigen öffentlichen Themen können aber betroffen sein."
+    }
+  ],
+  "schreib": [
+    "Die Regeln <b>betreffen</b> auch Chatbots.",
+    "Ein falsches Video kann uns <b>täuschen</b>.",
+    "<b>Wer</b> einen Deepfake veröffentlicht, <b>muss</b> ihn deutlich kennzeichnen."
+  ],
+  "sprech": {
+    "phrases": [
+      "Für mich reicht es, wenn …",
+      "Bei Videos wünsche ich mir …",
+      "Vertrauen entsteht für mich durch …"
+    ],
+    "modell": "Ich finde die Regeln für normale Beiträge ausreichend. Wenn mir ein Programm hilft, einen Satz freundlicher zu formulieren, brauche ich dafür keinen besonderen <b>Hinweis</b>. Im Gespräch mit meiner Bank möchte ich dagegen sofort wissen, ob ein Mensch antwortet. Bei Videos wünsche ich mir sogar eine strengere Regel. Die Kennzeichnung sollte während des ganzen Videos sichtbar bleiben. Wenn mir jemand nur die letzten Sekunden zeigt, verpasse ich sonst vielleicht den Anfang. Ein technisches <b>Wasserzeichen</b> allein würde mir als Zuschauer in diesem Moment wenig helfen."
+  }
+}

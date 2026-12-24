@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Warum bezahlen viele Deutsche kleinere Beträge lieber bar?",
+      "o": [
+        "Kleine Beträge dürfen nur bar bezahlt werden.",
+        "So behalten sie ihre Ausgaben im Blick.",
+        "Bargeld ist für Bezahl-Apps nötig."
+      ],
+      "c": 1,
+      "why": "Die Scheine im Portemonnaie setzen eine Grenze. Auch Kioske akzeptieren zunehmend digitale Zahlungen und Apps ersetzen dabei das Bargeld."
+    },
+    {
+      "q": "Welche Personengruppen profitieren laut Kritikern besonders vom Bargeld?",
+      "o": [
+        "Vor allem junge Menschen, die gern mit Apps wie Apple Pay bezahlen.",
+        "Ältere Menschen, Menschen mit wenig Geld und alle, denen Datenschutz wichtig ist.",
+        "Vor allem Gäste in Restaurants, die kein Bargeld mehr annehmen."
+      ],
+      "c": 1,
+      "why": "Wer anonym und ohne Technik zahlen will, profitiert besonders. Junge App-Nutzer zahlen oft digital und manche Restaurants lehnen Bargeld ab."
+    },
+    {
+      "q": "Was diskutieren Banken und Politik zurzeit in Bezug auf das Bezahlen?",
+      "o": [
+        "Wann alle Geschäfte Bargeld ablehnen müssen.",
+        "Wie beim Übergang alle weiter bezahlen können.",
+        "Welche einzige App künftig erlaubt sein soll."
+      ],
+      "c": 1,
+      "why": "Ziel ist ein fairer Übergang für alle. Ein Verbot oder die Pflicht zu einer bestimmten App würde Menschen ausschließen."
+    }
+  ],
+  "schreib": [
+    "<b>Immer mehr</b> Cafés akzeptieren Karten.",
+    "Auf dem Markt <b>wird</b> oft bar <b>bezahlt</b>.",
+    "Ich bezahle, <b>ohne dass</b> ich mein Handy brauche."
+  ],
+  "sprech": {
+    "phrases": [
+      "Beim Einkaufen greife ich zu …",
+      "Aus meiner Heimat kenne ich …",
+      "Hier fällt mir auf, dass …"
+    ],
+    "modell": "Beim Bäcker zahle ich am liebsten bar. Am Montag stecke ich mir etwas <b>Bargeld</b> für die ganze Woche ein. Wenn am Donnerstag nur noch zwei Euro übrig sind, nehme ich am Freitag ein Brot von zu Hause mit. So habe ich meine <b>Ausgaben</b> gut im Blick. In meiner Heimat habe ich selbst kleine Beträge meistens mit dem Handy bezahlt. Hier in Deutschland sehe ich auf dem Wochenmarkt oft Leute mit Münzen in der Hand. Im Supermarkt nehme ich aber auch hier lieber die Karte."
+  }
+}

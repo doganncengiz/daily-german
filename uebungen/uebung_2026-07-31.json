@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Zu welchem Verein wechselt Karim Adeyemi, und wie hoch soll die Ablöse sein?",
+      "o": [
+        "Zu Real Madrid für über 100 Millionen Euro.",
+        "Zum HSV ohne Ablöse.",
+        "Zum FC Barcelona für rund 22 Millionen Euro plus Boni."
+      ],
+      "c": 2,
+      "why": "Adeyemi geht nach Barcelona. Dortmund soll rund 22 Millionen Euro plus Boni erhalten. Real Madrid interessiert sich für Diomande, der HSV holt Daka."
+    },
+    {
+      "q": "Warum wollte RB Leipzig Yan Diomande eigentlich nicht verkaufen?",
+      "o": [
+        "Der Verein hatte Liverpool schon zugesagt.",
+        "Der Verein wollte ihn noch mindestens eine Saison behalten.",
+        "Der Verein wollte ihn ablösefrei gehen lassen."
+      ],
+      "c": 1,
+      "why": "Leipzig wollte weiter mit ihm spielen. Das hohe Angebot aus Liverpool wurde abgelehnt und Madrid bietet ebenfalls viel Geld."
+    },
+    {
+      "q": "Wie hat der Hamburger SV seinen neuen Stürmer Patson Daka verpflichtet — mit oder ohne Ablöse?",
+      "o": [
+        "Für 22 Millionen Euro.",
+        "Ohne Ablöse.",
+        "Für über 100 Millionen Euro."
+      ],
+      "c": 1,
+      "why": "Daka kommt ablösefrei. Die Millionenbeträge gehören zu Adeyemi und Diomande."
+    }
+  ],
+  "schreib": [
+    "Die Ablöse soll <b>sich auf</b> rund 22 Millionen Euro <b>belaufen</b>.",
+    "Daka kommt <b>ablösefrei</b>.",
+    "Karetsas <b>ist als Ersatz für</b> Adeyemi <b>vorgesehen</b>."
+  ],
+  "sprech": {
+    "phrases": [
+      "Hundert Millionen finde ich …",
+      "Man muss auch bedenken, dass …",
+      "Ich würde eine Grenze …"
+    ],
+    "modell": "Hundert Millionen Euro für einen einzigen Spieler finde ich schwer zu rechtfertigen. Ich würde trotzdem keine feste Grenze setzen. Wenn Leipzig seinen Spieler noch ein Jahr behalten möchte, sollte der Verein eine hohe <b>Offerte</b> ablehnen dürfen. Vielleicht findet er so kurz vor der Saison keinen passenden <b>Ersatz</b>. Außerdem zeigt das Beispiel aus Hamburg, dass man auch ohne großes Geld einen erfahrenen Stürmer holen kann. Als Fan würde ich mir wünschen, dass mein Verein zuerst überlegt, wer zur Mannschaft passt. Der Preis allein sagt mir zu wenig."
+  }
+}

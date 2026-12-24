@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Wann und wo findet das Eröffnungsspiel der 2. Bundesliga statt?",
+      "o": [
+        "Am 7. August um 20:30 Uhr im Ruhrstadion.",
+        "Am 28. August um 20:30 Uhr im Ruhrstadion.",
+        "Am 7. August um 20:30 Uhr in Berlin."
+      ],
+      "c": 0,
+      "why": "Bochum spielt am Tag der Ausgabe zu Hause gegen den Berliner Club. Am 28. startet erst die erste Liga."
+    },
+    {
+      "q": "Warum beginnt die 1. Bundesliga in diesem Jahr später als sonst?",
+      "o": [
+        "Wegen eines längeren Trainingslagers von Bochum.",
+        "Wegen der Weltmeisterschaft.",
+        "Weil die zweite Liga mehr Spieltage bekommt."
+      ],
+      "c": 1,
+      "why": "Die WM verschiebt den Kalender um eine Woche. Weder Bochums Vorbereitung noch zusätzliche Spieltage werden als Grund genannt."
+    },
+    {
+      "q": "Wie viele Spieltage umfasst die Saison bis zum Mai 2027?",
+      "o": [
+        "28 Spieltage.",
+        "20 Spieltage.",
+        "34 Spieltage."
+      ],
+      "c": 2,
+      "why": "34 Spieltage sind geplant. Die 28 steht beim Startdatum der ersten Liga und die 20 bei der Uhrzeit des Auftakts."
+    }
+  ],
+  "schreib": [
+    "Die Fans <b>müssen sich</b> noch <b>gedulden</b>.",
+    "Die vorderen Plätze sind hart <b>umkämpft</b>.",
+    "<b>Während</b> Bochum schon spielt, wartet Bayern noch auf den Ligastart."
+  ],
+  "sprech": {
+    "phrases": [
+      "Ich drücke … die Daumen.",
+      "Vor jedem Spiel …",
+      "Das bedeutet mir viel, weil …"
+    ],
+    "modell": "Ich drücke Hertha die Daumen. Mein Bruder und ich schauen uns fast jedes Wochenende zusammen ein Spiel an, auch wenn wir inzwischen in verschiedenen Städten wohnen. Kurz vor dem <b>Anpfiff</b> rufen wir uns an und tippen das Ergebnis. In der Pause sprechen wir dann darüber, wen wir einwechseln würden. Ich wünsche mir sehr, dass wir endlich wieder <b>aufsteigen</b>. Aber selbst wenn das noch dauert, möchte ich unsere Telefonate nicht missen. Manchmal erzählen wir uns dabei mehr über unsere Woche als über Fußball."
+  }
+}

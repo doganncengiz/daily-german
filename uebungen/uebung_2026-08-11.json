@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Wann und wo findet das Eröffnungsspiel der Bundesliga-Saison 2026/27 statt?",
+      "o": [
+        "Am 28. August in der Allianz Arena.",
+        "Am 28. August in Stuttgart.",
+        "Am 28. Juli in der Allianz Arena."
+      ],
+      "c": 0,
+      "why": "Bayern spielt Ende August zu Hause. Stuttgart ist der Gegner und im Juli hat die Saison noch nicht begonnen."
+    },
+    {
+      "q": "Welche zwei neuen Spieler hat der FC Bayern München im Sommer verpflichtet?",
+      "o": [
+        "Harry Kane und Michael Olise.",
+        "Ismael Saibari und Nathaniel Brown.",
+        "Nathaniel Brown und Harry Kane."
+      ],
+      "c": 1,
+      "why": "Saibari kommt aus Eindhoven und Brown aus Frankfurt. Kane und Olise zählen schon zu den etablierten Stars."
+    },
+    {
+      "q": "Warum kritisieren manche Fans die finanzielle Situation in der Bundesliga?",
+      "o": [
+        "Alle Vereine können gleich viel ausgeben.",
+        "Bayern investiert zu wenig in den Kader.",
+        "Bayerns Vorsprung beim Geld verringert die Spannung."
+      ],
+      "c": 2,
+      "why": "Bayern investiert kräftig. Laut Kritik können die anderen finanziell nicht mithalten und die Spitze wird vorhersehbar."
+    }
+  ],
+  "schreib": [
+    "Dortmund muss <b>sich etwas einfallen lassen</b>.",
+    "<b>Die Vorfreude</b> auf das Spiel wächst.",
+    "<b>Ob sich</b> an der Spitze etwas <b>ändert, bleibt abzuwarten</b>."
+  ],
+  "sprech": {
+    "phrases": [
+      "Für die Liga finde ich …",
+      "Als Fan möchte ich …",
+      "Eine Chance sehe ich für …"
+    ],
+    "modell": "Für die Liga finde ich die finanzielle <b>Übermacht</b> eines Vereins eher schlecht. Ich möchte im Frühjahr mit meinen Freunden noch darüber streiten können, wer Meister wird. Wenn wir schon im August alle denselben Tipp abgeben, fehlt mir ein Teil der Spannung. Außerdem stelle ich mir das für die Spieler der anderen Teams schwierig vor. Sie trainieren das ganze Jahr und können trotzdem kaum <b>mithalten</b>. Umso mehr würde ich mich freuen, wenn eine gut eingespielte Mannschaft die Bayern gleich am Anfang der Saison überrascht."
+  }
+}

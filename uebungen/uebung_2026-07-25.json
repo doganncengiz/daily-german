@@ -1,0 +1,47 @@
+{
+  "mc": [
+    {
+      "q": "Wie lange dauert das Transferfenster 2026?",
+      "o": [
+        "Vom 15. Juli bis zum 31. August.",
+        "Vom 15. Juni bis zum 31. Juli.",
+        "Vom 15. Juni bis zum 31. August."
+      ],
+      "c": 2,
+      "why": "Die Vereine dürfen bereits ab Mitte Juni Spieler holen und haben den ganzen August noch Zeit."
+    },
+    {
+      "q": "Warum könnte der FC Bayern beim Wechsel von Nestroy Irankunda finanziell profitieren?",
+      "o": [
+        "Leeds zahlt Bayern eine Prämie.",
+        "Eine Klausel beteiligt Bayern an einem späteren Verkauf mit Gewinn.",
+        "Bayern erhält bei jedem Tor in Lissabon Geld."
+      ],
+      "c": 1,
+      "why": "Entscheidend ist ein gewinnbringender Weiterverkauf durch Sporting. Tore spielen dabei keine Rolle und Leeds verhandelt mit Brandt."
+    },
+    {
+      "q": "Welcher deutsche Trainer arbeitet inzwischen bei Leeds United?",
+      "o": [
+        "Julian Brandt.",
+        "Daniel Farke.",
+        "Ernest Poku."
+      ],
+      "c": 1,
+      "why": "Farke hat in Leeds das Sagen. Brandt und Poku sind Spieler, die mit englischen Vereinen in Verbindung stehen."
+    }
+  ],
+  "schreib": [
+    "Junge Talente sind <b>heiß begehrt</b>.",
+    "In Leeds <b>hat</b> Daniel Farke <b>das Sagen</b>.",
+    "<b>Klar ist damit:</b> Köln nimmt das erste Angebot nicht an."
+  ],
+  "sprech": {
+    "phrases": [
+      "Ich wäre für …",
+      "Bei einem Wechsel sollte …",
+      "Für kleinere Vereine bedeutet das …"
+    ],
+    "modell": "Ich wäre für eine Obergrenze. Wenn ein Verein für einen einzigen Spieler eine riesige <b>Ablösesumme</b> bezahlt, bleibt vielleicht zu wenig Geld für den restlichen <b>Kader</b>. Was macht der Trainer dann, wenn er noch einen Torwart braucht? Außerdem finde ich es schade, wenn nur die reichsten Vereine eine Chance auf die besten Talente haben. Ich sehe aber auch das Problem für den Verein, der einen guten Spieler abgibt. Er braucht ja Geld für einen Ersatz. Darüber müsste man bei der Höhe der Grenze sprechen."
+  }
+}

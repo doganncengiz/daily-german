@@ -1,0 +1,433 @@
+{
+  "id": "feiertagsdienst",
+  "kurz": "Dienst an Heiligabend",
+  "untertitel": "Wer arbeitet, während andere Weihnachten feiern?",
+  "datum": "2026-12-24",
+  "bereich": "Arbeit und Geld",
+  "texte": {
+    "A1": {
+      "titel": "Milan fährt am 24. Dezember",
+      "absaetze": [
+        "Es ist der 24. Dezember 2026. Milan wohnt in Leipzig. Er ist *Busfahrer*. Viele Menschen haben am Nachmittag frei. Milan hat nicht frei. Er fährt bis acht Uhr am Abend.",
+        "Zuerst ist der Bus voll. Die Leute haben Taschen und *Geschenke*. Am Abend ist der Bus fast *leer*. Nur eine alte Frau sitzt vorne. Sie fährt zu ihrem Sohn. Sie gibt Milan eine Tüte *Plätzchen* und sagt: „Danke, dass Sie heute fahren!“ Milan freut sich.",
+        "Um neun Uhr ist Milan zu Hause. Seine Frau und seine Tochter Nela warten. Sie essen zusammen Suppe. Die Geschenke gibt es erst morgen. Dann *feiert* die Familie. Nela ist nicht traurig. Sie sagt: „Dann ist Weihnachten bei uns länger!“"
+      ],
+      "woerter": [
+        {
+          "de": "der Busfahrer",
+          "en": "bus driver",
+          "tr": "otobüs şoförü",
+          "sq": "shoferi i autobusit",
+          "uk": "водій автобуса",
+          "ar": "سائق الحافلة",
+          "fa": "رانندهٔ اتوبوس"
+        },
+        {
+          "de": "das Geschenk",
+          "en": "present, gift",
+          "tr": "hediye",
+          "sq": "dhurata",
+          "uk": "подарунок",
+          "ar": "الهدية",
+          "fa": "هدیه"
+        },
+        {
+          "de": "leer",
+          "en": "empty",
+          "tr": "boş",
+          "sq": "bosh",
+          "uk": "порожній",
+          "ar": "فارغ",
+          "fa": "خالی"
+        },
+        {
+          "de": "das Plätzchen",
+          "en": "(Christmas) biscuit, cookie",
+          "tr": "kurabiye",
+          "sq": "biskota",
+          "uk": "печиво",
+          "ar": "البسكويت، الكعك الصغير",
+          "fa": "شیرینی، بیسکویت"
+        },
+        {
+          "de": "feiern",
+          "en": "to celebrate",
+          "tr": "kutlamak",
+          "sq": "festoj",
+          "uk": "святкувати",
+          "ar": "يحتفل",
+          "fa": "جشن گرفتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist Milan von Beruf?",
+          "o": [
+            "Koch",
+            "Busfahrer",
+            "Lehrer"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was gibt die alte Frau Milan?",
+          "o": [
+            "Plätzchen",
+            "Suppe",
+            "Eine Tasche"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wann gibt es bei Milan die Geschenke?",
+          "o": [
+            "Am Nachmittag",
+            "Um acht Uhr",
+            "Am nächsten Tag"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Tauschen oder fahren?",
+      "absaetze": [
+        "Im November 2026 hing im Büro der neue *Dienstplan*. Milan war Busfahrer in Leipzig und sah seinen Namen neben dem 24. Dezember. Zuerst war er traurig, weil seine Tochter Nela sich schon auf den Abend freute.",
+        "Er fragte seine Kollegin Petra: „Können wir *tauschen*?“ Aber Petra hatte im letzten Jahr an Heiligabend gearbeitet. Milan verstand, dass das nicht fair war. „Dann fahre ich dieses Jahr, und du hast frei“, sagte er.",
+        "Am 24. Dezember begann seine *Schicht* um zwölf Uhr. Bis zwei Uhr waren viele Leute unterwegs, weil die Geschäfte noch offen waren. Danach wurde es *ruhig*. An einer *Haltestelle* stieg eine alte Frau ein. Sie schenkte ihm Plätzchen und sagte Danke.",
+        "Um neun Uhr kam Milan nach Hause. Die Familie hatte eine Idee: Sie feierte einfach am 25. Dezember. Nela fand das toll, weil sie nun zwei schöne Abende hatte."
+      ],
+      "woerter": [
+        {
+          "de": "der Dienstplan",
+          "en": "duty roster, work schedule",
+          "tr": "nöbet çizelgesi, çalışma planı",
+          "sq": "plani i turneve",
+          "uk": "графік змін",
+          "ar": "جدول المناوبات",
+          "fa": "برنامهٔ شیفت"
+        },
+        {
+          "de": "tauschen",
+          "en": "to swap",
+          "tr": "değiş tokuş yapmak, değiştirmek",
+          "sq": "këmbej, ndërroj",
+          "uk": "мінятися",
+          "ar": "يتبادل",
+          "fa": "عوض کردن، جابه‌جا کردن"
+        },
+        {
+          "de": "die Schicht",
+          "en": "shift",
+          "tr": "vardiya",
+          "sq": "turni",
+          "uk": "зміна (робоча)",
+          "ar": "نوبة العمل",
+          "fa": "شیفت"
+        },
+        {
+          "de": "ruhig",
+          "en": "quiet, calm",
+          "tr": "sakin",
+          "sq": "i qetë",
+          "uk": "спокійний, тихий",
+          "ar": "هادئ",
+          "fa": "آرام، ساکت"
+        },
+        {
+          "de": "die Haltestelle",
+          "en": "(bus) stop",
+          "tr": "durak",
+          "sq": "stacioni (i autobusit)",
+          "uk": "зупинка",
+          "ar": "موقف الحافلة",
+          "fa": "ایستگاه (اتوبوس)"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum tauschte Petra nicht mit Milan?",
+          "o": [
+            "Sie war krank.",
+            "Sie wohnte zu weit weg.",
+            "Sie hatte im letzten Jahr an Heiligabend gearbeitet."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wann wurde es im Bus ruhig?",
+          "o": [
+            "Nach zwei Uhr",
+            "Um zwölf Uhr",
+            "Um neun Uhr"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wann feierte die Familie?",
+          "o": [
+            "Im November",
+            "Am 25. Dezember",
+            "Am 24. Dezember um zwölf Uhr"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Wenn an Heiligabend der Bus fährt",
+      "absaetze": [
+        "Für viele Menschen beginnt Weihnachten in Deutschland am Nachmittag des 24. Dezember. Ein gesetzlicher Feiertag ist dieser Tag jedoch nicht, und nicht alle haben frei. Das wusste auch Milan, der seit sechs Jahren in Leipzig Bus fährt. Im Dezember 2026 stand sein Name im Dienstplan: Heiligabend, zwölf bis zwanzig Uhr.",
+        "Damit war er nicht allein. Eine *Umfrage* zeigte, dass in diesem Jahr etwa jeder vierte *Erwerbstätige* am Vormittag des 24. Dezember arbeitete. Nach 14 Uhr war es noch etwa jeder zehnte. Besonders viele arbeiteten am Vormittag im *Handel*, denn die Geschäfte waren noch geöffnet.",
+        "In Milans Team gibt es eine einfache Regel: Die Kollegen *wechseln* sich ab. Im Jahr davor hatte Petra an Heiligabend gearbeitet, deshalb war nun Milan an der Reihe. Wer kleine Kinder hat, bekommt wenigstens einen der beiden Weihnachtstage frei. Auch darauf nimmt das Team *Rücksicht*.",
+        "Die letzten Stunden waren ruhig. Eine ältere Frau, die zu ihrem Sohn fuhr, schenkte ihm eine Tüte Plätzchen. Als Milan um neun Uhr nach Hause kam, gab es Suppe. Die Geschenke packte seine Tochter Nela erst am nächsten Tag aus, und das störte sie überhaupt nicht."
+      ],
+      "woerter": [
+        {
+          "de": "die Umfrage",
+          "en": "survey",
+          "tr": "anket",
+          "sq": "anketa, sondazhi",
+          "uk": "опитування",
+          "ar": "الاستطلاع",
+          "fa": "نظرسنجی"
+        },
+        {
+          "de": "der/die Erwerbstätige",
+          "en": "working person",
+          "tr": "çalışan kişi",
+          "sq": "personi i punësuar",
+          "uk": "працююча (зайнята) особа",
+          "ar": "الشخص العامل",
+          "fa": "فرد شاغل"
+        },
+        {
+          "de": "der Handel",
+          "en": "retail, trade",
+          "tr": "ticaret, perakende sektörü",
+          "sq": "tregtia",
+          "uk": "торгівля",
+          "ar": "التجارة، قطاع البيع",
+          "fa": "تجارت، خرده‌فروشی"
+        },
+        {
+          "de": "sich abwechseln (wechseln … ab)",
+          "en": "to take turns",
+          "tr": "sırayla yapmak, nöbetleşmek",
+          "sq": "bëj me radhë, ndërrohem",
+          "uk": "чергуватися, робити по черзі",
+          "ar": "يتناوب",
+          "fa": "به نوبت انجام دادن"
+        },
+        {
+          "de": "Rücksicht nehmen (auf)",
+          "en": "to be considerate (of), take into account",
+          "tr": "dikkate almak, anlayış göstermek",
+          "sq": "marr parasysh, tregoj mirëkuptim",
+          "uk": "зважати (на), враховувати",
+          "ar": "يراعي",
+          "fa": "ملاحظه کردن، در نظر گرفتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie viele Erwerbstätige arbeiteten nach 14 Uhr noch?",
+          "o": [
+            "Etwa jeder zehnte",
+            "Etwa jeder vierte",
+            "Fast niemand"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche Regel gilt in Milans Team?",
+          "o": [
+            "Die Jüngsten arbeiten immer an Heiligabend.",
+            "Die Kollegen wechseln sich ab.",
+            "Der Chef fährt selbst."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was war bei Milans Familie anders als sonst üblich?",
+          "o": [
+            "Es gab keine Geschenke.",
+            "Sie feierte ohne Milan.",
+            "Die Geschenke wurden erst am nächsten Tag ausgepackt."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Dienst statt Bescherung",
+      "absaetze": [
+        "Wenn in den Wohnungen die Kerzen angezündet werden, sitzt Milan noch am Steuer. Der Leipziger Busfahrer hatte im Dezember 2026 zum zweiten Mal an Heiligabend Dienst. Rund zehn Prozent der Erwerbstätigen arbeiteten in jenem Jahr am 24. Dezember auch nach 14 Uhr. Das ergab eine Befragung von insgesamt 5.442 Personen.",
+        "Wie groß die Chance auf einen freien Tag ist, hängt stark von der Branche ab. Am Vormittag waren im Handel 46 Prozent im Einsatz, in Verkehr und Logistik 41 Prozent. An den beiden Weihnachtstagen wurde vor allem im *Gastgewerbe* und im Gesundheitswesen gearbeitet. Im öffentlichen Dienst sowie bei Banken und Versicherungen hatten dagegen rund drei Viertel den ganzen 24. Dezember bezahlt frei.",
+        "Einen gesetzlichen *Anspruch* auf einen freien Heiligabend gibt es nicht. Etwa die Hälfte der Befragten wurde am Nachmittag trotzdem *freigestellt*, ohne dafür Urlaub nehmen zu müssen. Entscheidend ist, was im Arbeits- oder Tarifvertrag vereinbart wurde und wie *großzügig* der Arbeitgeber ist.",
+        "In Milans Betrieb werden die Dienste schon im Herbst *aufgeteilt*. Wer im Vorjahr an Heiligabend gefahren ist, darf diesmal zu Hause bleiben. Milan tauschte deshalb nicht mit seiner Kollegin Petra, obwohl seine Tochter Nela darum gebeten hatte. Gefeiert wurde stattdessen am 25. Dezember. Eine ältere Frau, die als Letzte im Bus saß, überreichte ihm beim Aussteigen eine Tüte Plätzchen. Über dieses Geschenk wurde am nächsten Tag mehr gesprochen als über alle anderen."
+      ],
+      "woerter": [
+        {
+          "de": "das Gastgewerbe",
+          "en": "hospitality industry",
+          "tr": "konaklama ve yeme-içme sektörü",
+          "sq": "hoteleria dhe gastronomia",
+          "uk": "готельно-ресторанний бізнес",
+          "ar": "قطاع الفنادق والمطاعم",
+          "fa": "صنعت هتلداری و رستوران"
+        },
+        {
+          "de": "der Anspruch (auf)",
+          "en": "entitlement, right (to)",
+          "tr": "hak, talep hakkı",
+          "sq": "e drejta (për diçka)",
+          "uk": "право (на щось)",
+          "ar": "الحق (في شيء)",
+          "fa": "حق (دریافت چیزی)"
+        },
+        {
+          "de": "freistellen (von der Arbeit)",
+          "en": "to give time off, release from work",
+          "tr": "işten izinli saymak",
+          "sq": "liroj nga puna, jap pushim",
+          "uk": "звільняти від роботи (на певний час)",
+          "ar": "يعفي من العمل",
+          "fa": "از کار معاف کردن، مرخصی دادن"
+        },
+        {
+          "de": "großzügig",
+          "en": "generous",
+          "tr": "cömert",
+          "sq": "bujar",
+          "uk": "щедрий",
+          "ar": "كريم، سخي",
+          "fa": "سخاوتمند"
+        },
+        {
+          "de": "aufteilen",
+          "en": "to divide up, share out",
+          "tr": "paylaştırmak, bölüştürmek",
+          "sq": "ndaj, shpërndaj",
+          "uk": "розподіляти",
+          "ar": "يوزّع، يقسّم",
+          "fa": "تقسیم کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wer hatte am 24. Dezember besonders oft den ganzen Tag bezahlt frei?",
+          "o": [
+            "Beschäftigte im Handel",
+            "Beschäftigte im öffentlichen Dienst",
+            "Beschäftigte in der Logistik"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was entscheidet darüber, ob man bezahlt freibekommt?",
+          "o": [
+            "Ein Gesetz, das für alle gilt",
+            "Die Zahl der Urlaubstage",
+            "Der Vertrag und der Arbeitgeber"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum tauschte Milan nicht mit Petra?",
+          "o": [
+            "Weil sie im Vorjahr an Heiligabend gefahren war.",
+            "Weil seine Tochter dagegen war.",
+            "Weil der Betrieb das Tauschen verbietet."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Die Stadt der erleuchteten Fenster",
+      "absaetze": [
+        "Heiligabend gilt in Deutschland als Inbegriff der *Besinnlichkeit*, dabei ist der 24. Dezember rechtlich gesehen ein Arbeitstag wie jeder andere. Dass viele am Nachmittag dennoch freihaben, beruht teils auf Tarif- und Arbeitsverträgen, teils auf der Großzügigkeit der Arbeitgeber. Im Dezember 2026 wurde etwa die Hälfte der Erwerbstätigen für den Nachmittag freigestellt, ohne dafür Urlaub opfern zu müssen.",
+        "Anders sieht es in Bereichen aus, deren Betrieb auch an Feiertagen *aufrechterhalten* werden muss. Im Gesundheits- und Sozialwesen arbeitete an den beiden Weihnachtstagen rund ein Fünftel der Erwerbstätigen, im Gastgewerbe mehr als ein Drittel. Wer über ein geringes Haushaltseinkommen verfügt, ist der Befragung zufolge in der Regel häufiger betroffen.",
+        "Milan, der in Leipzig einen Linienbus fährt, hätte seine Schicht womöglich abgeben können. Seine Tochter Nela hatte ihn gedrängt, mit seiner Kollegin Petra zu tauschen. Petra aber war im Jahr zuvor gefahren, und ein zweites Mal wollte er ihr das nicht zumuten. Sie habe damals kein Wort darüber verloren, erzählte er zu Hause, und gerade deshalb dürfe man es nicht für eine *Selbstverständlichkeit* halten. Als *Zugeständnis* an Nela verlegte die Familie die Bescherung auf den 25. Dezember.",
+        "So fuhr er bis acht Uhr abends durch eine Stadt, die von Stunde zu Stunde leerer wurde. Er habe noch nie so viele erleuchtete Fenster gesehen, sagte er später. *Insgeheim* hatte er befürchtet, sich einsam zu fühlen. Stattdessen wünschte ihm nahezu jeder Fahrgast ein frohes Fest, und eine ältere Frau drückte ihm beim Aussteigen eine Tüte Plätzchen in die Hand. Wäre er an jenem Abend zu Hause geblieben, so meinte er, hätte er von alldem nichts erfahren. Nela wollte daraufhin wissen, ob sie im nächsten Jahr nicht einfach mitfahren könne."
+      ],
+      "woerter": [
+        {
+          "de": "die Besinnlichkeit",
+          "en": "contemplative, peaceful mood",
+          "tr": "huzurlu, dingin hava",
+          "sq": "qetësia, atmosfera meditative",
+          "uk": "атмосфера спокою й роздумів",
+          "ar": "أجواء السكينة والتأمل",
+          "fa": "آرامش و حال‌وهوای تأمل"
+        },
+        {
+          "de": "aufrechterhalten",
+          "en": "to maintain, keep going",
+          "tr": "sürdürmek",
+          "sq": "mbaj në funksion, ruaj",
+          "uk": "підтримувати, забезпечувати безперервність",
+          "ar": "يحافظ على استمرار",
+          "fa": "حفظ کردن، برقرار نگه داشتن"
+        },
+        {
+          "de": "die Selbstverständlichkeit",
+          "en": "matter of course, something taken for granted",
+          "tr": "olağan, kendiliğinden beklenen şey",
+          "sq": "diçka e vetëkuptueshme",
+          "uk": "щось само собою зрозуміле",
+          "ar": "أمر بديهي",
+          "fa": "امر بدیهی"
+        },
+        {
+          "de": "das Zugeständnis",
+          "en": "concession",
+          "tr": "taviz, ödün",
+          "sq": "lëshimi, koncesioni",
+          "uk": "поступка",
+          "ar": "التنازل",
+          "fa": "امتیاز، کوتاه آمدن"
+        },
+        {
+          "de": "insgeheim",
+          "en": "secretly, inwardly",
+          "tr": "içten içe, gizlice",
+          "sq": "fshehurazi, përbrenda",
+          "uk": "потай, у глибині душі",
+          "ar": "سرًّا، في قرارة نفسه",
+          "fa": "در دل، پنهانی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Worauf beruht es, dass viele am Nachmittag freihaben?",
+          "o": [
+            "Auf einem bundesweiten Gesetz",
+            "Auf einer Empfehlung der Krankenkassen",
+            "Auf Verträgen und der Großzügigkeit der Arbeitgeber"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum wollte Milan nicht mit Petra tauschen?",
+          "o": [
+            "Weil er ihr den Dienst nicht zweimal hintereinander zumuten wollte.",
+            "Weil sie sich über ihn beschwert hatte.",
+            "Weil er an Heiligabend lieber allein ist."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie erlebte Milan den Abend im Bus?",
+          "o": [
+            "Einsamer, als er befürchtet hatte",
+            "Freundlicher, als er erwartet hatte",
+            "So hektisch wie an jedem anderen Tag"
+          ],
+          "c": 1
+        }
+      ]
+    }
+  }
+}

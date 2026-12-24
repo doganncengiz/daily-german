@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "Was gilt in Deutschland für den 24. Dezember?",
+      "o": [
+        "Er ist in allen Bundesländern ein gesetzlicher Feiertag.",
+        "Er ist ein normaler Arbeitstag und kein gesetzlicher Feiertag.",
+        "Ab 14 Uhr darf niemand mehr arbeiten."
+      ],
+      "c": 1,
+      "why": "Der Text sagt direkt: Der 24. Dezember ist <b>kein gesetzlicher Feiertag, sondern ein normaler Arbeitstag</b>. Um 14 Uhr schließen nur die meisten <i>Geschäfte</i>; rund 10 Prozent der Erwerbstätigen arbeiten auch danach."
+    },
+    {
+      "q": "In welcher Branche arbeiten am Vormittag anteilig die meisten?",
+      "o": [
+        "Im Handel.",
+        "In Verkehr und Logistik.",
+        "Im Gastgewerbe."
+      ],
+      "c": 0,
+      "why": "Im <b>Handel sind es 46 Prozent</b>. Verkehr und Logistik liegen mit 41 Prozent knapp dahinter. Das Gastgewerbe kommt am Vormittag auf 36 Prozent; dort arbeiten viele vor allem auch an den beiden Weihnachtstagen."
+    },
+    {
+      "q": "Wovon hängt es ab, ob man an Heiligabend bezahlt frei bekommt?",
+      "o": [
+        "Vom Gesetz: Es garantiert allen einen freien Nachmittag.",
+        "Davon, ob man noch genug Urlaubstage hat.",
+        "Vom Arbeits- oder Tarifvertrag oder vom Chef."
+      ],
+      "c": 2,
+      "why": "Es kommt darauf an, <b>was im Arbeits- oder Tarifvertrag steht oder wie großzügig der Chef ist</b>. Einen gesetzlichen Anspruch gibt es laut Text nicht, und wer freigestellt wird, muss gerade <i>keinen</i> Urlaub nehmen."
+    }
+  ],
+  "schreib": [
+    "Ich weiß nicht, <b>ob</b> ich morgen frei <b>habe</b>. Können Sie mir sagen, <b>wann</b> der Supermarkt <b>schließt</b>? Es kommt darauf an, <b>wer</b> Dienst <b>hat</b>. <span class=\"hint\">Das Verb steht am Ende. Ohne Fragewort nimmt man „ob“, nicht „wenn“.</span>",
+    "<b>Heute Vormittag</b> kaufe ich noch schnell Brot. <b>Am Nachmittag</b> besuchen wir meine Schwester. <b>An Heiligabend</b> essen wir immer zusammen. <span class=\"hint\">„heute Vormittag“ ohne „am“. Steht die Zeit am Anfang, kommt danach sofort das Verb.</span>",
+    "Hallo Jana, ich <b>habe</b> an Neujahr <b>Dienst</b>, aber meine Eltern kommen zu Besuch. Könntest du mit mir tauschen? Dafür arbeite ich an Ostern für dich. <b>Wir können uns</b> ja jedes Jahr <b>abwechseln</b>. Viele Grüße, Ali <span class=\"hint\">„sich abwechseln“ ist trennbar: „Wir wechseln uns ab“, aber „Wir können uns abwechseln“.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Ich musste einmal an … arbeiten.",
+      "Am Anfang fand ich das …, aber …",
+      "Es kommt darauf an, ob / wie / wer …",
+      "Fair ist es, wenn …",
+      "Man könnte sich abwechseln: …"
+    ],
+    "modell": "Ja, ich <b>hatte</b> vor zwei Jahren an Heiligabend <b>Dienst</b>. Damals habe ich in einem Hotel gearbeitet, und im <b>Gastgewerbe</b> ist das ganz normal. Am Anfang war ich ein bisschen traurig, aber die Stimmung im Team war schön. Wir haben den Eingang <b>geschmückt</b> und in der Pause zusammen gegessen. Meine Familie hat einfach einen Tag später gefeiert. Ich finde, ein Team sollte <b>sich abwechseln</b>: Wer dieses Jahr arbeitet, hat nächstes Jahr frei. <b>Es kommt</b> aber auch <b>darauf an</b>, wer kleine Kinder hat oder weit reisen muss."
+  }
+}

@@ -3732,7 +3732,8 @@
     "dates": [
       "2026-08-14",
       "2026-09-14",
-      "2026-09-21"
+      "2026-09-21",
+      "2026-12-23"
     ],
     "sq": "t'ia vlejë",
     "tr": "değmek, kârlı olmak",
@@ -4134,13 +4135,17 @@
     "erk": "Jemandem absichtlich einen falschen Eindruck geben.",
     "bsp": "Kundinnen und Kunden dürfen durch KI-Inhalte nicht getäuscht werden.",
     "dates": [
-      "2026-08-17"
+      "2026-08-17",
+      "2026-12-23"
     ],
     "sq": "të mashtrojë",
     "tr": "yanıltmak, aldatmak",
     "uk": "обманювати",
     "ar": "يخدع، يضلّل",
-    "fa": "فریب دادن"
+    "fa": "فریب دادن",
+    "es": "engañar",
+    "fr": "tromper",
+    "it": "ingannare"
   },
   {
     "de": "täuschend echt",
@@ -11861,7 +11866,8 @@
     "erk": "Ein Vertrag zwischen Gewerkschaft und Arbeitgebern über Lohn und Arbeitszeit.",
     "bsp": "Der neue Tarifvertrag soll für 3,7 Millionen Beschäftigte gelten.",
     "dates": [
-      "2026-10-29"
+      "2026-10-29",
+      "2026-12-24"
     ],
     "sq": "marrëveshja kolektive e punës",
     "tr": "toplu iş sözleşmesi",
@@ -17032,7 +17038,8 @@
     "erk": "Alle Hotels, Restaurants, Cafés und Kneipen zusammen.",
     "bsp": "Im Gastgewerbe arbeiten viele Menschen am Wochenende und abends.",
     "dates": [
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-24"
     ],
     "sq": "sektori i hoteleve dhe restoranteve",
     "tr": "otelcilik ve yeme-içme sektörü",
@@ -18436,5 +18443,243 @@
     "es": "el deshielo",
     "fr": "le redoux, le dégel",
     "it": "il disgelo"
+  },
+  {
+    "de": "der Vollmond",
+    "en": "full moon",
+    "erk": "Der Mond ist als ganzer, runder Kreis zu sehen.",
+    "bsp": "In der Nacht zu Heiligabend ist Vollmond.",
+    "dates": [
+      "2026-12-23"
+    ],
+    "sq": "hëna e plotë",
+    "tr": "dolunay",
+    "uk": "повний місяць",
+    "ar": "القمر المكتمل، البدر",
+    "fa": "ماه کامل",
+    "es": "la luna llena",
+    "fr": "la pleine lune",
+    "it": "la luna piena"
+  },
+  {
+    "de": "die Umlaufbahn",
+    "en": "orbit",
+    "erk": "Der Weg, auf dem sich zum Beispiel der Mond um die Erde bewegt.",
+    "bsp": "Die Umlaufbahn des Mondes ist kein perfekter Kreis.",
+    "dates": [
+      "2026-12-23"
+    ],
+    "sq": "orbita",
+    "tr": "yörünge",
+    "uk": "орбіта",
+    "ar": "المدار",
+    "fa": "مدار",
+    "es": "la órbita",
+    "fr": "l’orbite",
+    "it": "l’orbita"
+  },
+  {
+    "de": "die Entfernung",
+    "en": "distance",
+    "erk": "Wie weit zwei Orte oder Dinge voneinander weg sind.",
+    "bsp": "Die Entfernung zwischen Erde und Mond ändert sich ständig.",
+    "dates": [
+      "2026-12-23"
+    ],
+    "sq": "largësia, distanca",
+    "tr": "uzaklık, mesafe",
+    "uk": "відстань",
+    "ar": "المسافة، البعد",
+    "fa": "فاصله",
+    "es": "la distancia",
+    "fr": "la distance",
+    "it": "la distanza"
+  },
+  {
+    "de": "mit bloßem Auge",
+    "en": "with the naked eye",
+    "erk": "Nur mit den Augen, ohne Fernglas oder Teleskop.",
+    "bsp": "Den Supermond kann man gut mit bloßem Auge sehen.",
+    "dates": [
+      "2026-12-23"
+    ],
+    "sq": "me sy të lirë",
+    "tr": "çıplak gözle",
+    "uk": "неозброєним оком",
+    "ar": "بالعين المجردة",
+    "fa": "با چشم غیرمسلح",
+    "es": "a simple vista",
+    "fr": "à l’œil nu",
+    "it": "a occhio nudo"
+  },
+  {
+    "de": "aufgehen (ist aufgegangen)",
+    "en": "to rise (sun, moon)",
+    "erk": "Sonne oder Mond werden am Himmel sichtbar. Das Gegenteil ist „untergehen“.",
+    "bsp": "Der Mond geht morgen in Berlin um 16:03 Uhr auf.",
+    "dates": [
+      "2026-12-23"
+    ],
+    "sq": "lind (dielli, hëna)",
+    "tr": "doğmak (güneş, ay)",
+    "uk": "сходити (про сонце, місяць)",
+    "ar": "يطلع، يشرق (القمر، الشمس)",
+    "fa": "طلوع کردن (ماه، خورشید)",
+    "es": "salir (el sol, la luna)",
+    "fr": "se lever (soleil, lune)",
+    "it": "sorgere (sole, luna)"
+  },
+  {
+    "de": "der Horizont",
+    "en": "horizon",
+    "erk": "Die Linie, an der sich Himmel und Erde scheinbar treffen.",
+    "bsp": "Der Mond steht noch tief über dem Horizont.",
+    "dates": [
+      "2026-12-23"
+    ],
+    "sq": "horizonti",
+    "tr": "ufuk",
+    "uk": "горизонт, обрій",
+    "ar": "الأفق",
+    "fa": "افق",
+    "es": "el horizonte",
+    "fr": "l’horizon",
+    "it": "l’orizzonte"
+  },
+  {
+    "de": "bewölkt",
+    "en": "cloudy, overcast",
+    "erk": "Am Himmel sind viele Wolken.",
+    "bsp": "An Heiligabend ist der Himmel fast überall stark bewölkt.",
+    "dates": [
+      "2026-12-23"
+    ],
+    "sq": "i vranët, me re",
+    "tr": "bulutlu",
+    "uk": "хмарний",
+    "ar": "غائم",
+    "fa": "ابری",
+    "es": "nublado",
+    "fr": "nuageux, couvert",
+    "it": "nuvoloso"
+  },
+  {
+    "de": "der/die Erwerbstätige",
+    "en": "working person, person in employment",
+    "erk": "Eine Person, die arbeitet und damit Geld verdient – angestellt oder selbstständig.",
+    "bsp": "Rund zehn Prozent der Erwerbstätigen arbeiten an Heiligabend nach 14 Uhr.",
+    "dates": [
+      "2026-12-24"
+    ],
+    "sq": "personi i punësuar",
+    "tr": "çalışan kişi, gelir getiren bir işte çalışan",
+    "uk": "працююча (зайнята) особа",
+    "ar": "شخص عامل، صاحب عمل مأجور أو حر",
+    "fa": "فرد شاغل",
+    "es": "la persona que trabaja, el/la trabajador/a en activo",
+    "fr": "la personne qui exerce une activité professionnelle",
+    "it": "la persona occupata, chi lavora"
+  },
+  {
+    "de": "schmücken",
+    "en": "to decorate",
+    "erk": "Etwas schöner machen, zum Beispiel mit Kerzen, Kugeln oder Blumen.",
+    "bsp": "Wir schmücken den Baum immer erst am 24. Dezember.",
+    "dates": [
+      "2026-12-24"
+    ],
+    "sq": "zbukuroj",
+    "tr": "süslemek",
+    "uk": "прикрашати",
+    "ar": "يزيّن",
+    "fa": "تزئین کردن",
+    "es": "decorar, adornar",
+    "fr": "décorer",
+    "it": "decorare, addobbare"
+  },
+  {
+    "de": "Dienst haben",
+    "en": "to be on duty",
+    "erk": "Zu einer bestimmten Zeit arbeiten müssen, zum Beispiel im Krankenhaus oder bei der Bahn.",
+    "bsp": "Meine Schwester hat heute bis 22 Uhr Dienst.",
+    "dates": [
+      "2026-12-24"
+    ],
+    "sq": "jam në shërbim, kam turn",
+    "tr": "görevde olmak, nöbetçi olmak",
+    "uk": "чергувати, бути на зміні",
+    "ar": "يكون في نوبة عمل، يكون مناوبًا",
+    "fa": "سر شیفت بودن، کشیک داشتن",
+    "es": "estar de servicio, estar de guardia",
+    "fr": "être de service, être de garde",
+    "it": "essere di turno, essere in servizio"
+  },
+  {
+    "de": "freistellen (von der Arbeit)",
+    "en": "to release from work, to give time off",
+    "erk": "Der Arbeitgeber erlaubt jemandem, nicht zu arbeiten. Oft geht der Lohn weiter.",
+    "bsp": "Die Firma stellt uns am Nachmittag frei, ohne dass wir Urlaub nehmen müssen.",
+    "dates": [
+      "2026-12-24"
+    ],
+    "sq": "liroj nga puna, jap pushim",
+    "tr": "işten izinli saymak, izin vermek",
+    "uk": "звільняти від роботи (на певний час), давати вихідний",
+    "ar": "يعفي من العمل، يمنح إجازة",
+    "fa": "از کار معاف کردن، مرخصی دادن",
+    "es": "dar libre, dispensar del trabajo",
+    "fr": "dispenser de travail, donner congé",
+    "it": "esonerare dal lavoro, dare un permesso"
+  },
+  {
+    "de": "der öffentliche Dienst",
+    "en": "public sector, civil service",
+    "erk": "Alle Stellen beim Staat, zum Beispiel in Ämtern, Schulen oder bei der Stadt.",
+    "bsp": "Im öffentlichen Dienst haben die meisten heute den ganzen Tag frei.",
+    "dates": [
+      "2026-12-24"
+    ],
+    "sq": "shërbimi publik, sektori publik",
+    "tr": "kamu sektörü, kamu hizmeti",
+    "uk": "державна служба, державний сектор",
+    "ar": "القطاع العام، الوظيفة العامة",
+    "fa": "بخش دولتی، خدمات دولتی",
+    "es": "el sector público, la función pública",
+    "fr": "la fonction publique",
+    "it": "il settore pubblico, il pubblico impiego"
+  },
+  {
+    "de": "der Anspruch (auf + Akk.)",
+    "en": "entitlement, right (to)",
+    "erk": "Das Recht, etwas zu bekommen.",
+    "bsp": "Auf einen freien Heiligabend gibt es keinen gesetzlichen Anspruch.",
+    "dates": [
+      "2026-12-24"
+    ],
+    "sq": "e drejta (për diçka)",
+    "tr": "hak, talep hakkı",
+    "uk": "право (на щось)",
+    "ar": "الحق (في شيء)",
+    "fa": "حق (دریافت چیزی)",
+    "es": "el derecho (a algo)",
+    "fr": "le droit (à quelque chose)",
+    "it": "il diritto (a qualcosa)"
+  },
+  {
+    "de": "sich abwechseln",
+    "en": "to take turns",
+    "erk": "Zuerst macht es die eine Person, beim nächsten Mal die andere.",
+    "bsp": "Wir wechseln uns ab: Dieses Jahr arbeite ich, nächstes Jahr meine Kollegin.",
+    "dates": [
+      "2026-12-24"
+    ],
+    "sq": "bëj me radhë, ndërrohem",
+    "tr": "sırayla yapmak, nöbetleşmek",
+    "uk": "чергуватися, робити по черзі",
+    "ar": "يتناوب",
+    "fa": "به نوبت انجام دادن",
+    "es": "turnarse, alternarse",
+    "fr": "se relayer, alterner",
+    "it": "alternarsi, fare a turno"
   }
 ]

@@ -16581,5 +16581,220 @@
     "fa": "آماده شدن"
    }
   ]
+ },
+ "supermond": {
+  "A2": [
+   {
+    "p": 2,
+    "s": 0,
+    "verb": "zogen",
+    "particle": "an",
+    "lemma": "anziehen",
+    "en": "put on",
+    "tr": "giymek",
+    "sq": "vesh",
+    "uk": "одягати",
+    "ar": "ارتدى",
+    "fa": "پوشیدن"
+   },
+   {
+    "p": 1,
+    "s": 2,
+    "verb": "sieht",
+    "particle": "aus",
+    "lemma": "aussehen",
+    "en": "look, appear",
+    "tr": "görünmek",
+    "sq": "dukem",
+    "uk": "виглядати",
+    "ar": "بدا",
+    "fa": "به نظر رسیدن"
+   },
+   {
+    "p": 2,
+    "s": 1,
+    "verb": "ging",
+    "particle": "auf",
+    "lemma": "aufgehen",
+    "en": "rise (moon)",
+    "tr": "doğmak (ay)",
+    "sq": "lind (hëna)",
+    "uk": "сходити (про місяць)",
+    "ar": "طلع (القمر)",
+    "fa": "طلوع کردن (ماه)"
+   }
+  ],
+  "B1": [
+   {
+    "p": 3,
+    "s": 1,
+    "verb": "kündigte",
+    "particle": "an",
+    "lemma": "ankündigen",
+    "en": "announce, forecast",
+    "tr": "duyurmak, bildirmek",
+    "sq": "njoftoj, paralajmëroj",
+    "uk": "сповіщати, провіщати",
+    "ar": "أعلن، توقّع",
+    "fa": "اعلام کردن، خبر دادن"
+   }
+  ],
+  "B2": [
+   {
+    "p": 0,
+    "s": 4,
+    "verb": "kommt",
+    "particle": "vor",
+    "lemma": "vorkommen",
+    "en": "happen, occur",
+    "tr": "meydana gelmek, olmak",
+    "sq": "ndodh",
+    "uk": "траплятися",
+    "ar": "حدث",
+    "fa": "رخ دادن"
+   },
+   {
+    "p": 1,
+    "s": 3,
+    "verb": "nimmt",
+    "particle": "zu",
+    "lemma": "zunehmen",
+    "en": "increase",
+    "tr": "artmak",
+    "sq": "rritem, shtohem",
+    "uk": "збільшуватися",
+    "ar": "ازداد",
+    "fa": "افزایش یافتن"
+   },
+   {
+    "p": 2,
+    "s": 0,
+    "verb": "fällt",
+    "particle": "auf",
+    "lemma": "auffallen",
+    "en": "be noticeable",
+    "tr": "göze çarpmak, dikkat çekmek",
+    "sq": "bie në sy",
+    "uk": "впадати в око",
+    "ar": "لفت النظر",
+    "fa": "به چشم آمدن"
+   },
+   {
+    "p": 2,
+    "s": 3,
+    "verb": "schlug",
+    "particle": "vor",
+    "lemma": "vorschlagen",
+    "en": "suggest",
+    "tr": "önermek",
+    "sq": "propozoj",
+    "uk": "пропонувати",
+    "ar": "اقترح",
+    "fa": "پیشنهاد دادن"
+   },
+   {
+    "p": 2,
+    "s": 4,
+    "verb": "stellt",
+    "particle": "fest",
+    "lemma": "feststellen",
+    "en": "notice, find out",
+    "tr": "fark etmek, saptamak",
+    "sq": "konstatoj, vërej",
+    "uk": "з’ясовувати, помічати",
+    "ar": "لاحظ، تبيّن",
+    "fa": "متوجه شدن، دریافتن"
+   }
+  ],
+  "C1": [
+   {
+    "p": 3,
+    "s": 2,
+    "verb": "rechnete",
+    "particle": "vor",
+    "lemma": "vorrechnen",
+    "en": "work out (for sb), calculate aloud",
+    "tr": "hesaplayıp göstermek",
+    "sq": "ia llogaris (dikujt)",
+    "uk": "підраховувати (комусь)",
+    "ar": "حسب أمامه",
+    "fa": "برای کسی حساب کردن"
+   }
+  ]
+ },
+ "feiertagsdienst": {
+  "A2": [
+   {
+    "p": 2,
+    "s": 4,
+    "verb": "stieg",
+    "particle": "ein",
+    "lemma": "einsteigen",
+    "en": "get on (a bus, train)",
+    "tr": "binmek",
+    "sq": "hipi (në autobus)",
+    "uk": "сідати (в автобус)",
+    "ar": "صعد (إلى الحافلة)",
+    "fa": "سوار شدن"
+   }
+  ],
+  "B1": [
+   {
+    "p": 2,
+    "s": 1,
+    "verb": "wechseln",
+    "particle": "ab",
+    "lemma": "sich abwechseln",
+    "en": "take turns",
+    "tr": "sırayla yapmak, nöbetleşmek",
+    "sq": "bëj me radhë, ndërrohem",
+    "uk": "чергуватися",
+    "ar": "تناوب",
+    "fa": "به نوبت انجام دادن"
+   },
+   {
+    "p": 3,
+    "s": 3,
+    "verb": "packte",
+    "particle": "aus",
+    "lemma": "auspacken",
+    "en": "unwrap, unpack",
+    "tr": "(paketi) açmak",
+    "sq": "hap (dhuratën)",
+    "uk": "розпаковувати",
+    "ar": "فتح (الهدية)",
+    "fa": "باز کردن (بسته)"
+   }
+  ],
+  "B2": [
+   {
+    "p": 1,
+    "s": 0,
+    "verb": "hängt",
+    "particle": "ab",
+    "lemma": "abhängen (von)",
+    "en": "depend (on)",
+    "tr": "bağlı olmak",
+    "sq": "varem (nga)",
+    "uk": "залежати (від)",
+    "ar": "توقّف (على)",
+    "fa": "بستگی داشتن (به)"
+   }
+  ],
+  "C1": [
+   {
+    "p": 1,
+    "s": 0,
+    "verb": "sieht",
+    "particle": "aus",
+    "lemma": "aussehen",
+    "en": "look, appear (here: the situation is)",
+    "tr": "görünmek; (durum) olmak",
+    "sq": "dukem; (këtu) qëndron",
+    "uk": "виглядати; (тут) бути (про ситуацію)",
+    "ar": "بدا، كان (الوضع)",
+    "fa": "به نظر رسیدن؛ (وضعیت) بودن"
+   }
+  ]
  }
 }

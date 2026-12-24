@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 24. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;}
+  .badge{display:inline-block;padding:8px 16px;border-radius:999px;font-size:0.85rem;font-weight:600;}
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;}
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{font-size:1.5rem;font-weight:700;color:var(--heading);margin:0 0 20px 0;}
+
+  .card{position:relative;background:var(--card-bg);border-radius:20px;padding:32px 34px;}
+  .card p{font-size:1.02rem;line-height:1.75;margin:0 0 20px 0;}
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;right:24px;bottom:-20px;width:44px;height:44px;
+    border-radius:50%;background:#ffffff;border:1px solid var(--border-soft);
+    display:flex;align-items:center;justify-content:center;
+    cursor:pointer;color:#8c8778;font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{color:var(--label-grey);font-size:0.72rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;}
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{padding:14px 0;border-bottom:1px solid #e9e3d2;}
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;text-transform:uppercase;letter-spacing:.1em;
+    color:var(--label-grey);font-weight:700;margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{margin-top:34px;font-size:0.8rem;color:#a39d8c;font-style:italic;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Donnerstag, 24. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+  <section id="lese" class="panel active">
+    <div class="label">Lesetext · Vorbereitet am 24. Dezember</div>
+    <h2 class="heading">Heiligabend im Dienst: Jeder Vierte arbeitet heute Vormittag, jeder Zehnte auch nach 14 Uhr</h2>
+    <div class="card">
+      <p>In vielen Wohnungen wird heute gekocht und der Baum <b>geschmückt</b>. Ein gesetzlicher Feiertag ist der 24. Dezember aber nicht, sondern ein normaler Arbeitstag. Deshalb arbeitet heute Vormittag fast jeder Vierte: 24 Prozent der <b>Erwerbstätigen</b>. Nach 14 Uhr <b>haben</b> immer noch rund 10 Prozent <b>Dienst</b>. Das zeigt eine Umfrage des WSI, eines Instituts der Hans-Böckler-Stiftung, unter 5.442 Erwerbstätigen.</p><p>Wer arbeiten muss, hängt stark von der Branche ab. Im Handel sind es am Vormittag 46 Prozent, in Verkehr und Logistik 41 Prozent und im <b>Gastgewerbe</b> 36 Prozent. Die meisten Geschäfte schließen heute spätestens um 14 Uhr. In Hotels, Restaurants und Krankenhäusern geht es dagegen auch morgen weiter: An den beiden Weihnachtstagen arbeitet im Gastgewerbe mehr als jeder Dritte, im Gesundheits- und Sozialwesen etwa jeder Fünfte.</p><p>Viele andere haben mehr Glück. Etwa die Hälfte wird am Nachmittag bezahlt <b>freigestellt</b>, muss also keinen Urlaub nehmen. Im <b>öffentlichen Dienst</b> sowie bei Banken und Versicherungen haben sogar rund drei Viertel den ganzen Tag frei. Einen gesetzlichen <b>Anspruch</b> darauf gibt es aber nicht. Es kommt darauf an, was im Arbeitsvertrag oder im <b>Tarifvertrag</b> steht – oder wie großzügig der Chef ist. „Tarifverträge stellen eine wichtige Grundlage solcher bezahlten Freistellungen dar“, sagt Bettina Kohlrausch vom WSI.</p><p>Und wenn im Team alle freihaben wollen? Dann hilft oft eine einfache Regel: Man <b>wechselt sich ab</b>. Wer dieses Jahr an Heiligabend arbeitet, hat dafür nächstes Jahr frei. Und wer heute noch Bus fährt, einkauft oder jemanden im Krankenhaus besucht, kann mit einem Satz Freude machen: „Danke, dass Sie heute da sind – und frohe Weihnachten!“</p>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="vokabular" class="panel">
+    <div class="label">Vokabular</div>
+    <h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card">
+      <table>
+        <tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+        <tr><td>das Gastgewerbe <span class="rep">(Wiederholung)</span></td><td>hospitality industry</td><td>Hotels, Restaurants, Cafés und Kneipen zusammen.</td><td>Im Gastgewerbe ist an den Feiertagen besonders viel los.</td></tr><tr><td>der Tarifvertrag <span class="rep">(Wiederholung)</span></td><td>collective agreement</td><td>Ein Vertrag zwischen Gewerkschaft und Arbeitgebern, zum Beispiel über Lohn, Urlaub und Arbeitszeit.</td><td>In unserem Tarifvertrag steht, dass wir an Heiligabend frei haben.</td></tr><tr><td>der/die Erwerbstätige</td><td>working person, person in employment</td><td>Eine Person, die arbeitet und damit Geld verdient – angestellt oder selbstständig.</td><td>Rund zehn Prozent der Erwerbstätigen arbeiten an Heiligabend nach 14 Uhr.</td></tr><tr><td>schmücken</td><td>to decorate</td><td>Etwas schöner machen, zum Beispiel mit Kerzen, Kugeln oder Blumen.</td><td>Wir schmücken den Baum immer erst am 24. Dezember.</td></tr><tr><td>Dienst haben</td><td>to be on duty</td><td>Zu einer bestimmten Zeit arbeiten müssen, zum Beispiel im Krankenhaus oder bei der Bahn.</td><td>Meine Schwester hat heute bis 22 Uhr Dienst.</td></tr><tr><td>freistellen (von der Arbeit)</td><td>to release from work, to give time off</td><td>Der Arbeitgeber erlaubt jemandem, nicht zu arbeiten. Oft geht der Lohn weiter.</td><td>Die Firma stellt uns am Nachmittag frei, ohne dass wir Urlaub nehmen müssen.</td></tr><tr><td>der öffentliche Dienst</td><td>public sector, civil service</td><td>Alle Stellen beim Staat, zum Beispiel in Ämtern, Schulen oder bei der Stadt.</td><td>Im öffentlichen Dienst haben die meisten heute den ganzen Tag frei.</td></tr><tr><td>der Anspruch (auf + Akk.)</td><td>entitlement, right (to)</td><td>Das Recht, etwas zu bekommen.</td><td>Auf einen freien Heiligabend gibt es keinen gesetzlichen Anspruch.</td></tr><tr><td>sich abwechseln</td><td>to take turns</td><td>Zuerst macht es die eine Person, beim nächsten Mal die andere.</td><td>Wir wechseln uns ab: Dieses Jahr arbeite ich, nächstes Jahr meine Kollegin.</td></tr>
+      </table>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="ausdruecke" class="panel">
+    <div class="label">Ausdrücke</div>
+    <h2 class="heading">Nützliche Ausdrücke</h2>
+    <div class="card">
+      <ul class="expr"><li><b>„Es kommt darauf an, …“</b> — Die Antwort ist nicht immer gleich. Danach folgt oft „was“, „wie“, „ob“ oder „wer“.<br><i>Hast du an Silvester frei? – Es kommt darauf an, wie der Dienstplan aussieht.</i></li><li><b>„von etwas abhängen“</b> — Etwas anderes entscheidet darüber. Immer mit „von“ + Dativ.<br><i>Mein Dienstplan hängt von der Größe des Teams ab.</i></li><li><b>„jeder Vierte / jeder Dritte / jeder Fünfte“</b> — So sagt man 25, 33 oder 20 Prozent im Alltag. Das Verb steht im Singular.<br><i>Fast jeder Vierte arbeitet an Heiligabend.</i></li><li><b>„freihaben“</b> — An diesem Tag nicht arbeiten müssen. Man sagt nicht „ich bin frei“, wenn man das meint.<br><i>Ich habe morgen frei, aber am Sonntag muss ich wieder arbeiten.</i></li><li><b>„Danke, dass Sie heute da sind!“</b> — Ein freundlicher Satz für Menschen, die arbeiten, während andere feiern.<br><i>Danke, dass Sie heute da sind – und einen ruhigen Dienst!</i></li></ul>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="grammatik" class="panel">
+    <div class="label">Grammatik</div>
+    <h2 class="heading">Grammatikbewusstsein</h2>
+    <div class="card">
+      <div class="grammar-block"><p><b>„Es kommt darauf an, was im Vertrag steht.“ – Fragen im Satz verstecken</b> Nach <i>es kommt darauf an</i>, <i>ich weiß nicht</i> oder <i>können Sie mir sagen</i> folgt oft eine indirekte Frage. Das Verb steht dann am Ende: „Was steht im Vertrag?“ → „…, was im Vertrag <i>steht</i>.“ Gibt es kein Fragewort, nimmt man <i>ob</i>: „Habe ich frei?“ → „Ich weiß nicht, <i>ob</i> ich frei <i>habe</i>.“ Typischer Fehler: „Es kommt darauf an, was steht im Vertrag.“ Auch „wenn“ statt „ob“ ist hier falsch.</p></div><div class="grammar-block"><p><b>„heute Vormittag“, „am Vormittag“, „nach 14 Uhr“ – Zeit richtig angeben</b> Tageszeiten stehen mit <i>am</i>: am Vormittag, am Nachmittag, am Abend (aber: <i>in der</i> Nacht). Nach <i>heute</i>, <i>morgen</i> und <i>gestern</i> fällt „am“ weg: „<i>heute Vormittag</i>“, „<i>morgen Abend</i>“. Bei Festen sagt man „<i>an</i> Heiligabend“ und „<i>an</i> Weihnachten“, im Norden auch „<i>zu</i> Weihnachten“. Typischer Fehler: „heute am Nachmittag“ oder „in Heiligabend“. Und Uhrzeiten brauchen <i>um</i>: „um 14 Uhr“.</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="uebung" class="panel">
+    <div class="label">Übung</div>
+    <h2 class="heading">Mini-Übung</h2>
+    <div class="card">
+      <div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Was gilt in Deutschland für den 24. Dezember?</li><li>In welcher Branche arbeiten am Vormittag anteilig die meisten?</li><li>Wovon hängt es ab, ob man an Heiligabend bezahlt frei bekommt?</li></ol></div>
+      <div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Mache aus den Fragen indirekte Fragen: „Habe ich morgen frei?“ (Ich weiß nicht, …) – „Wann schließt der Supermarkt?“ (Können Sie mir sagen, …?) – „Wer hat Dienst?“ (Es kommt darauf an, …).</li><li>Schreibe drei Sätze über dich mit Zeitangaben: „heute Vormittag“, „am Nachmittag“, „an Heiligabend“.</li><li>Du musst an einem Feiertag arbeiten und möchtest tauschen. Schreibe einer Kollegin eine kurze Nachricht (3–4 Sätze) mit „Dienst haben“ und „sich abwechseln“.</li></ol></div>
+      <div class="uebung-block"><h3>Sprechanlass</h3><p>Erzähle in fünf Sätzen: Musstest du schon einmal an einem Feiertag arbeiten – oder kennst du jemanden, der das oft muss? Wie war das? Wie könnte ein Team die Dienste fair verteilen? Benutze „Dienst haben“, „sich abwechseln“ und „Es kommt darauf an, …“.</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+
+  <p class="source">Quellen (Stand: 24. Dezember 2026): <a href="https://www.onvista.de/news/2026/12-21-wsi-institut-jeder-zehnte-erwerbstaetige-arbeitet-an-heiligabend-nach-14-00-uhr-0-20-26595286">Reuters/onvista: WSI-Umfrage zur Arbeit an Heiligabend, 21.12.2026</a>; <a href="https://www.aerzteblatt.de/news/wer-uber-die-feiertage-arbeiten-muss-e17992a3-d6b0-4622-86c4-a4f7b7db35c7">Deutsches Ärzteblatt/dpa: Wer über die Feiertage arbeiten muss, 23.12.2026</a>; <a href="https://www.evangelisch.de/inhalte/262177/21-12-2026/jeder-zehnte-beschaeftigte-deutschland-muss-feiertags-arbeiten">evangelisch.de/epd: Arbeit an den Feiertagen, 21.12.2026</a>; <a href="https://news.kununu.com/heiligabend-feiertag/">kununu: Heiligabend im Arbeitsrecht, 14.12.2026</a>. Für B1/B2 vereinfacht. Die Befragung lief von Ende November bis 14. Dezember 2026. Ladenschlusszeiten unterscheiden sich je nach Bundesland und Geschäft.</p>
+</div>
+
+
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

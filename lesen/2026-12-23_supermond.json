@@ -1,0 +1,433 @@
+{
+  "id": "supermond",
+  "kurz": "Supermond",
+  "untertitel": "Warum der Vollmond an Heiligabend 2026 besonders groß war",
+  "datum": "2026-12-23",
+  "bereich": "Natur und Wissen",
+  "texte": {
+    "A1": {
+      "titel": "Sara und der große Mond",
+      "absaetze": [
+        "Es ist Dezember 2026. Jonas wohnt mit seiner Tochter Sara in Hamburg. Sara ist acht Jahre alt. Sie mag den *Mond*. Am 24. Dezember ist Vollmond. Der Mond ist rund wie ein Ball und sehr *hell*.",
+        "Sara fragt: „Warum ist der Mond heute so groß?“ Jonas sagt: „Der Mond ist jetzt nah an der *Erde*. Er ist nicht immer gleich weit weg.“ Das findet Sara interessant.",
+        "Am Nachmittag gehen sie nach draußen. Sie sehen zum *Himmel*. Im Dezember gibt es in Hamburg oft viele *Wolken*. Dann sieht man den Mond nicht. Aber Sara ist nicht traurig. Sie malt zu Hause einen großen Mond. Das Bild hängt jetzt am Fenster. Morgen wollen sie noch einmal schauen."
+      ],
+      "woerter": [
+        {
+          "de": "der Mond",
+          "en": "moon",
+          "tr": "ay",
+          "sq": "hëna",
+          "uk": "місяць",
+          "ar": "القمر",
+          "fa": "ماه"
+        },
+        {
+          "de": "hell",
+          "en": "bright",
+          "tr": "parlak",
+          "sq": "i ndritshëm",
+          "uk": "яскравий, світлий",
+          "ar": "ساطع، منير",
+          "fa": "روشن"
+        },
+        {
+          "de": "die Erde",
+          "en": "earth",
+          "tr": "dünya",
+          "sq": "Toka",
+          "uk": "Земля",
+          "ar": "الأرض",
+          "fa": "زمین"
+        },
+        {
+          "de": "der Himmel",
+          "en": "sky",
+          "tr": "gökyüzü",
+          "sq": "qielli",
+          "uk": "небо",
+          "ar": "السماء",
+          "fa": "آسمان"
+        },
+        {
+          "de": "die Wolke",
+          "en": "cloud",
+          "tr": "bulut",
+          "sq": "reja",
+          "uk": "хмара",
+          "ar": "السحابة",
+          "fa": "ابر"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo wohnt Sara?",
+          "o": [
+            "In Hamburg",
+            "In München",
+            "In Berlin"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum ist der Mond so groß?",
+          "o": [
+            "Er ist neu.",
+            "Es ist Sommer.",
+            "Er ist nah an der Erde."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was macht Sara zu Hause?",
+          "o": [
+            "Sie kocht.",
+            "Sie malt den Mond.",
+            "Sie schläft."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Vollmond an Heiligabend",
+      "absaetze": [
+        "Im Dezember 2026 wartete Sara nicht nur auf die Geschenke. Sie wartete auch auf den *Vollmond*. Ihr Vater Jonas erzählte ihr, dass er in diesem Jahr genau auf den 24. Dezember fiel. Das passiert selten. Das letzte Mal war es 2007.",
+        "„Und dieser Mond ist besonders groß“, sagte Jonas. „Man nennt ihn *Supermond*.“ Der Mond ist manchmal näher an der Erde und manchmal weiter weg. Wenn er nah ist, sieht er größer und heller aus.",
+        "Am Nachmittag zogen sie warme Jacken an und gingen in den Park. In Hamburg ging der Mond kurz nach vier Uhr auf. Man braucht für den Mond kein *Teleskop*. Aber man braucht gutes Wetter, weil man ihn hinter *dicken* Wolken nicht sehen kann.",
+        "Zu Hause malte Sara ein Bild für ihre Oma: einen riesigen Mond über einem kleinen Weihnachtsbaum. „Wenn es heute *bewölkt* bleibt, schauen wir morgen noch einmal“, sagte Jonas."
+      ],
+      "woerter": [
+        {
+          "de": "der Vollmond",
+          "en": "full moon",
+          "tr": "dolunay",
+          "sq": "hëna e plotë",
+          "uk": "повний місяць",
+          "ar": "القمر المكتمل، البدر",
+          "fa": "ماه کامل"
+        },
+        {
+          "de": "der Supermond",
+          "en": "supermoon (an especially close full moon)",
+          "tr": "süper ay",
+          "sq": "superhëna",
+          "uk": "супермісяць",
+          "ar": "القمر العملاق",
+          "fa": "ابرماه"
+        },
+        {
+          "de": "das Teleskop",
+          "en": "telescope",
+          "tr": "teleskop",
+          "sq": "teleskopi",
+          "uk": "телескоп",
+          "ar": "التلسكوب",
+          "fa": "تلسکوپ"
+        },
+        {
+          "de": "dick",
+          "en": "thick",
+          "tr": "kalın",
+          "sq": "i trashë",
+          "uk": "товстий, щільний",
+          "ar": "سميك، كثيف",
+          "fa": "ضخیم"
+        },
+        {
+          "de": "bewölkt",
+          "en": "cloudy",
+          "tr": "bulutlu",
+          "sq": "i vranët, me re",
+          "uk": "хмарний",
+          "ar": "غائم",
+          "fa": "ابری"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wann war das letzte Mal Vollmond am 24. Dezember?",
+          "o": [
+            "2016",
+            "2007",
+            "2025"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wann sieht der Mond größer aus?",
+          "o": [
+            "Wenn er nah an der Erde ist.",
+            "Wenn es regnet.",
+            "Wenn man im Park ist."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Für wen malte Sara das Bild?",
+          "o": [
+            "Für ihren Vater",
+            "Für die Schule",
+            "Für ihre Oma"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Ein Supermond zu Weihnachten",
+      "absaetze": [
+        "Kurz vor Weihnachten 2026 las Jonas in der Zeitung, dass der Vollmond in diesem Jahr auf Heiligabend fiel. Das hatte es zuletzt 2007 gegeben, und bis zum nächsten Mal muss man bis 2045 warten. Seine Tochter Sara, die acht Jahre alt ist, wollte sofort wissen, warum die Zeitung von einem Supermond schrieb.",
+        "Jonas erklärte es ihr mit einem Ball und einer Lampe. Der Mond bewegt sich um die Erde, aber seine *Umlaufbahn* ist kein perfekter Kreis. Deshalb ändert sich die *Entfernung* ständig. Im Durchschnitt sind es etwa 384.400 Kilometer, an diesem Heiligabend waren es nur rund 356.740. Ein Vollmond, der so nah ist, wirkt ein bisschen größer und heller als sonst.",
+        "Am besten beobachtet man ihn, wenn er gerade *aufgeht* und noch tief über dem *Horizont* steht. In Hamburg war das um 16:10 Uhr. Ein Teleskop war nicht nötig, denn der Mond ist mit *bloßem* Auge gut zu sehen.",
+        "Nur das Wetter machte Jonas Sorgen. Der Wetterbericht kündigte viele Wolken und Regen an. „Dann warten wir auf den nächsten Supermond“, sagte er zu Sara. Der sollte schon am 22. Januar 2027 kommen."
+      ],
+      "woerter": [
+        {
+          "de": "die Umlaufbahn",
+          "en": "orbit",
+          "tr": "yörünge",
+          "sq": "orbita",
+          "uk": "орбіта",
+          "ar": "المدار",
+          "fa": "مدار"
+        },
+        {
+          "de": "die Entfernung",
+          "en": "distance",
+          "tr": "uzaklık, mesafe",
+          "sq": "largësia, distanca",
+          "uk": "відстань",
+          "ar": "المسافة، البعد",
+          "fa": "فاصله"
+        },
+        {
+          "de": "aufgehen (geht … auf)",
+          "en": "to rise (moon, sun)",
+          "tr": "doğmak (ay, güneş)",
+          "sq": "lind (hëna, dielli)",
+          "uk": "сходити (про місяць, сонце)",
+          "ar": "يطلع، يشرق (القمر، الشمس)",
+          "fa": "طلوع کردن (ماه، خورشید)"
+        },
+        {
+          "de": "der Horizont",
+          "en": "horizon",
+          "tr": "ufuk",
+          "sq": "horizonti",
+          "uk": "горизонт, обрій",
+          "ar": "الأفق",
+          "fa": "افق"
+        },
+        {
+          "de": "mit bloßem Auge",
+          "en": "with the naked eye",
+          "tr": "çıplak gözle",
+          "sq": "me sy të lirë",
+          "uk": "неозброєним оком",
+          "ar": "بالعين المجردة",
+          "fa": "با چشم غیرمسلح"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum ändert sich die Entfernung zwischen Erde und Mond?",
+          "o": [
+            "Weil der Mond im Winter kleiner wird.",
+            "Weil sich das Wetter ändert.",
+            "Weil die Umlaufbahn kein perfekter Kreis ist."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wann beobachtet man den Mond am besten?",
+          "o": [
+            "Wenn er gerade aufgeht.",
+            "Wenn er ganz hoch am Himmel steht.",
+            "Wenn es regnet."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was machte Jonas Sorgen?",
+          "o": [
+            "Dass er kein Teleskop hatte.",
+            "Dass viele Wolken und Regen erwartet wurden.",
+            "Dass Sara müde war."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Warum der Mond manchmal riesig wirkt",
+      "absaetze": [
+        "Als Jonas im Dezember 2026 den Heiligabend plante, stand neben Baum und Kartoffelsalat noch ein dritter Punkt auf der Liste: der Mond. In der Nacht zum 24. Dezember war der größte Vollmond des Jahres zu erwarten. Dass ein Vollmond auf Heiligabend fällt, kommt selten vor; zuletzt war das 2007 der Fall.",
+        "Als Supermond wird ein Vollmond bezeichnet, der der Erde besonders nahe kommt. Eine *verbindliche* Definition gibt es allerdings nicht. Im Vergleich zu einem *durchschnittlichen* Vollmond erscheint er etwa 7 bis 8 Prozent größer, verglichen mit dem kleinsten Vollmond sind es bis zu 14 Prozent. Auch die *Helligkeit* nimmt zu: Er leuchtet dann rund 30 Prozent heller als der kleinste.",
+        "Trotzdem fällt der Unterschied den meisten Menschen kaum auf, weil am Himmel der direkte Vergleich fehlt. Viel stärker wirkt eine *optische* Täuschung: Steht der Mond tief über Häusern und Bäumen, hält ihn unser Gehirn für riesig. Saras Vater schlug seiner Tochter deshalb einen Trick vor: Wer den Mond mit gestrecktem Arm hinter dem kleinen Finger versteckt, stellt fest, dass der Finger am Abend und in der Nacht gleich gut passt.",
+        "Für Heiligabend waren vom Wetterdienst verbreitet dichte Wolken und Regen vorhergesagt. Enttäuscht war Sara trotzdem nicht, denn der nächste Supermond wurde bereits für den 22. Januar 2027 erwartet. Bis dahin konnte der Trick bei jedem gewöhnlichen *Mondaufgang* geübt werden, auch ganz ohne Feiertag und Geschenke."
+      ],
+      "woerter": [
+        {
+          "de": "verbindlich",
+          "en": "binding, official",
+          "tr": "bağlayıcı",
+          "sq": "i detyrueshëm, zyrtar",
+          "uk": "обов’язковий, загальноприйнятий",
+          "ar": "مُلزِم، رسمي",
+          "fa": "الزام‌آور، رسمی"
+        },
+        {
+          "de": "durchschnittlich",
+          "en": "average",
+          "tr": "ortalama",
+          "sq": "mesatar",
+          "uk": "середній",
+          "ar": "متوسط",
+          "fa": "متوسط، میانگین"
+        },
+        {
+          "de": "die Helligkeit",
+          "en": "brightness",
+          "tr": "parlaklık",
+          "sq": "shkëlqimi, ndriçimi",
+          "uk": "яскравість",
+          "ar": "السطوع",
+          "fa": "روشنایی"
+        },
+        {
+          "de": "optisch",
+          "en": "optical",
+          "tr": "optik",
+          "sq": "optik",
+          "uk": "оптичний",
+          "ar": "بصري",
+          "fa": "نوری، بصری"
+        },
+        {
+          "de": "der Mondaufgang",
+          "en": "moonrise",
+          "tr": "ayın doğuşu",
+          "sq": "lindja e hënës",
+          "uk": "схід місяця",
+          "ar": "طلوع القمر",
+          "fa": "طلوع ماه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Womit verglichen erscheint der Supermond bis zu 14 Prozent größer?",
+          "o": [
+            "Mit einem durchschnittlichen Vollmond",
+            "Mit dem kleinsten Vollmond",
+            "Mit dem Mond am Horizont"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum bemerken viele Menschen den Unterschied kaum?",
+          "o": [
+            "Weil am Himmel der direkte Vergleich fehlt.",
+            "Weil der Supermond weniger hell leuchtet.",
+            "Weil er nur mit einem Teleskop zu sehen ist."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was zeigt der Trick mit dem Finger?",
+          "o": [
+            "Dass der Mond nachts schrumpft.",
+            "Dass der Supermond größer ist als die Erde.",
+            "Dass der Mond am Abend und in der Nacht gleich groß ist."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Alle neunzehn Jahre: der Mond und Heiligabend",
+      "absaetze": [
+        "Dass der Vollmond ausgerechnet auf Heiligabend fällt, erleben die meisten Menschen nur wenige Male in ihrem Leben. 2007 war es zuletzt so weit, 2026 wieder, und danach heißt es warten bis 2045. Dass zwischen diesen Jahren jeweils genau neunzehn liegen, ist kein Zufall: Nach dieser *Zeitspanne* fallen die Mondphasen wieder auf nahezu dieselben Kalendertage. Schon in der Antike war dieser *Zyklus* bekannt.",
+        "Jonas, der seiner achtjährigen Tochter Sara davon erzählte, musste jedoch zunächst eine Erwartung korrigieren. Weil überall von einem Supermond die Rede war, hatte sie sich eine gewaltige Scheibe vorgestellt, die den halben Himmel füllen würde. Tatsächlich war der Mond mit rund 356.740 Kilometern zwar deutlich näher als im Durchschnitt, der bei etwa 384.400 Kilometern liegt. Sein Durchmesser erschien dadurch aber lediglich um 7 bis 8 Prozent größer, was sich mit bloßem Auge kaum *wahrnehmen* lässt.",
+        "Der Begriff selbst stammt nicht aus der Astronomie, sondern wurde 1979 von einem amerikanischen Astrologen *geprägt*. Eine einheitliche Definition fehlt bis heute, weshalb je nach Zählweise unterschiedlich viele Supermonde pro Jahr vorkommen. Wer behaupte, der Mond wirke am Horizont riesig, habe dennoch recht, erklärte Jonas. Das liege jedoch nicht an der Entfernung, sondern am Gehirn, das ihn neben Häusern und Bäumen für größer halte, als er sei.",
+        "Ob sich die Wolken, die der Wetterdienst für Heiligabend angekündigt hatte, rechtzeitig verziehen würden, war *ungewiss*. Sara nahm es gelassen. Sollte es nicht klappen, so rechnete sie ihrem Vater vor, wäre sie beim nächsten Vollmond an Heiligabend siebenundzwanzig Jahre alt. Dann könne sie ihn mit dem eigenen Auto abholen und an einen Ort fahren, an dem der Himmel frei sei. Jonas versprach, sich den Abend schon einmal freizuhalten."
+      ],
+      "woerter": [
+        {
+          "de": "die Zeitspanne",
+          "en": "period, span of time",
+          "tr": "zaman aralığı",
+          "sq": "periudha kohore",
+          "uk": "проміжок часу",
+          "ar": "الفترة الزمنية",
+          "fa": "بازهٔ زمانی"
+        },
+        {
+          "de": "der Zyklus",
+          "en": "cycle",
+          "tr": "döngü",
+          "sq": "cikli",
+          "uk": "цикл",
+          "ar": "الدورة",
+          "fa": "چرخه"
+        },
+        {
+          "de": "wahrnehmen",
+          "en": "to perceive, to notice",
+          "tr": "algılamak, fark etmek",
+          "sq": "perceptoj, vërej",
+          "uk": "сприймати, помічати",
+          "ar": "يدرك، يلاحظ",
+          "fa": "درک کردن، متوجه شدن"
+        },
+        {
+          "de": "prägen (einen Begriff)",
+          "en": "to coin (a term)",
+          "tr": "(terim) ortaya atmak",
+          "sq": "krijoj (një term)",
+          "uk": "запроваджувати (термін)",
+          "ar": "يصوغ (مصطلحًا)",
+          "fa": "ابداع کردن (اصطلاح)"
+        },
+        {
+          "de": "ungewiss",
+          "en": "uncertain",
+          "tr": "belirsiz",
+          "sq": "i pasigurt",
+          "uk": "невідомий, непевний",
+          "ar": "غير مؤكد",
+          "fa": "نامعلوم، نامشخص"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum liegen zwischen den genannten Jahren jeweils neunzehn Jahre?",
+          "o": [
+            "Weil die Mondphasen dann wieder auf fast dieselben Tage fallen.",
+            "Weil der Mond nur alle neunzehn Jahre der Erde nahe kommt.",
+            "Weil der Kalender 1979 geändert wurde."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Welche Erwartung musste Jonas korrigieren?",
+          "o": [
+            "Dass der Vollmond an Heiligabend selten sei.",
+            "Dass der Mond den halben Himmel füllen werde.",
+            "Dass man für den Mond ein Teleskop brauche."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Woher stammt der Begriff Supermond?",
+          "o": [
+            "Aus der Antike",
+            "Aus der Astronomie",
+            "Von einem amerikanischen Astrologen"
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

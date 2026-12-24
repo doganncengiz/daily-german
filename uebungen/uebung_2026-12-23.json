@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "Warum ist der Vollmond diesmal besonders groß?",
+      "o": [
+        "Weil der Winterhimmel dunkler ist als im Sommer.",
+        "Weil er näher an der Erde ist als im Durchschnitt.",
+        "Weil die Umlaufbahn des Mondes ein perfekter Kreis ist."
+      ],
+      "c": 1,
+      "why": "Der Mond ist <b>nur rund 356.740 Kilometer entfernt statt durchschnittlich etwa 384.400</b>. Das ist möglich, weil seine Umlaufbahn gerade <i>kein</i> perfekter Kreis ist. Von einem dunkleren Winterhimmel steht nichts im Text."
+    },
+    {
+      "q": "Wann wirkt der Mond besonders riesig?",
+      "o": [
+        "Kurz nach dem Aufgehen, wenn er tief über dem Horizont steht.",
+        "Um 2:28 Uhr, weil dann genau Vollmond ist.",
+        "Nur, wenn man ihn durch ein Teleskop anschaut."
+      ],
+      "c": 0,
+      "why": "Riesig wirkt der Mond, <b>wenn er gerade aufgeht und noch tief über dem Horizont steht</b> – eine Täuschung des Gehirns. 2:28 Uhr ist nur der genaue Zeitpunkt des Vollmonds, und ein Teleskop braucht man laut Text nicht."
+    },
+    {
+      "q": "Wann fällt der nächste Vollmond auf Heiligabend?",
+      "o": [
+        "Am 22. Januar 2027.",
+        "2007.",
+        "2045."
+      ],
+      "c": 2,
+      "why": "<b>Erst 2045</b> ist es wieder so weit. 2007 war das <i>letzte</i> Mal vor diesem Jahr, und am 22. Januar 2027 kommt zwar der nächste Supermond, aber nicht an Heiligabend."
+    }
+  ],
+  "schreib": [
+    "Der Supermond ist <b>größer als</b> ein normaler Vollmond. Im Winter sind die Tage <b>kürzer als</b> im Sommer. Mein Wohnort ist nicht <b>so groß wie</b> meine Heimatstadt. <span class=\"hint\">Unterschied: Komparativ + „als“. Gleich (oder „nicht gleich“): „so … wie“. Nie „größer wie“.</span>",
+    "Der Himmel ist bewölkt. <b>Deshalb sieht</b> man den Mond nicht. Der Mond ist näher an der Erde. <b>Dadurch wirkt</b> er größer. Es regnet. <b>Deshalb bleiben</b> wir zu Hause. <span class=\"hint\">Nach „deshalb“ und „dadurch“ kommt sofort das Verb, dann das Subjekt.</span>",
+    "Morgen Abend feiern wir mit der Familie. <b>Wenn das Wetter mitspielt</b>, gehen wir vorher eine halbe Stunde spazieren. Ich glaube, das <b>lohnt sich</b>, denn so einen Vollmond gibt es nicht jedes Jahr. <span class=\"hint\">„sich lohnen“ hat eine Sache als Subjekt: „Das lohnt sich“ – nicht „Ich lohne mich“.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Ich schaue mir gern … an, am liebsten …",
+      "Bei Vollmond …",
+      "Das kann man auch mit bloßem Auge sehen.",
+      "In meiner Heimat sagt man, dass …",
+      "Es lohnt sich, … zu …"
+    ],
+    "modell": "Ich schaue mir gern den Himmel an, am liebsten im Sommer auf dem Balkon. In der Stadt sieht man zwar nicht viele Sterne, aber den <b>Vollmond</b> erkennt man immer <b>mit bloßem Auge</b>. Als Kind war ich oft bei meinen Großeltern auf dem Land. Dort haben wir gewartet, bis der Mond über dem <b>Horizont</b> <b>aufgegangen</b> ist, und mein Großvater hat Geschichten erzählt. Morgen Abend gehe ich kurz raus, <b>wenn das Wetter mitspielt</b>. Auch wenn der Himmel <b>bewölkt</b> ist: Ein Spaziergang <b>lohnt sich</b> immer."
+  }
+}

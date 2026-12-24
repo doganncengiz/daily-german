@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 23. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;}
+  .badge{display:inline-block;padding:8px 16px;border-radius:999px;font-size:0.85rem;font-weight:600;}
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;}
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{font-size:1.5rem;font-weight:700;color:var(--heading);margin:0 0 20px 0;}
+
+  .card{position:relative;background:var(--card-bg);border-radius:20px;padding:32px 34px;}
+  .card p{font-size:1.02rem;line-height:1.75;margin:0 0 20px 0;}
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;right:24px;bottom:-20px;width:44px;height:44px;
+    border-radius:50%;background:#ffffff;border:1px solid var(--border-soft);
+    display:flex;align-items:center;justify-content:center;
+    cursor:pointer;color:#8c8778;font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{color:var(--label-grey);font-size:0.72rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;}
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{padding:14px 0;border-bottom:1px solid #e9e3d2;}
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;text-transform:uppercase;letter-spacing:.1em;
+    color:var(--label-grey);font-weight:700;margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{margin-top:34px;font-size:0.8rem;color:#a39d8c;font-style:italic;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Mittwoch, 23. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+  <section id="lese" class="panel active">
+    <div class="label">Lesetext · Vorbereitet am 23. Dezember</div>
+    <h2 class="heading">Der größte Vollmond des Jahres: Zu Heiligabend leuchtet ein Supermond</h2>
+    <div class="card">
+      <p>Wer heute Nacht oder morgen Abend zum Himmel schaut, kann etwas Seltenes sehen – wenn das Wetter mitspielt. In der Nacht zu Donnerstag, am 24. Dezember um 2:28 Uhr, ist <b>Vollmond</b>. Es ist nicht irgendein Vollmond, sondern der größte des Jahres: ein sogenannter Supermond. Zuletzt fiel ein Vollmond 2007 auf Heiligabend. Das nächste Mal ist es erst 2045 wieder so weit.</p><p>Warum „super“? Die <b>Umlaufbahn</b> des Mondes ist kein perfekter Kreis. Deshalb ist er uns mal näher und mal weiter weg. Im Durchschnitt beträgt die <b>Entfernung</b> zur Erde etwa 384.400 Kilometer, diesmal sind es bei Vollmond nur rund 356.740. Dadurch erscheint der Mond etwa 7 bis 8 Prozent größer als ein durchschnittlicher Vollmond. Im Vergleich zum kleinsten Vollmond sind es bis zu 14 Prozent, und er leuchtet rund 30 Prozent heller.</p><p><b>Mit bloßem Auge</b> erkennt man den Unterschied trotzdem kaum, denn am Himmel fehlt der Vergleich. Riesig wirkt der Mond vor allem dann, wenn er gerade <b>aufgeht</b> und noch tief über dem <b>Horizont</b> steht. Hier <b>täuscht</b> uns aber das Gehirn: In Wirklichkeit ist er dort nicht größer als später in der Nacht. Trotzdem <b>lohnt sich</b> der Blick genau zu dieser Zeit. Morgen geht der Mond in Berlin um 16:03 Uhr auf, in Hamburg um 16:10 Uhr, in München um 16:39 Uhr und in Köln um 16:41 Uhr. Das passt vielerorts noch vor die Bescherung, und ein Teleskop braucht man nicht.</p><p>Bleibt das Problem mit dem Wetter. Der Deutsche Wetterdienst erwartet an Heiligabend verbreitet einen stark <b>bewölkten</b> Himmel, Regen und 7 bis 12 Grad. „Die Aussichten sind schlecht – sogar in den höheren Lagen“, sagt der Meteorologe Thomas Schuster. Nur von Norden her sind einzelne Wolkenlücken möglich. Wer Pech hat, muss aber nicht bis 2045 warten: Der nächste Supermond kommt schon am 22. Januar 2027 – nur eben ohne Weihnachtsbaum.</p>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="vokabular" class="panel">
+    <div class="label">Vokabular</div>
+    <h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card">
+      <table>
+        <tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+        <tr><td>täuschen <span class="rep">(Wiederholung)</span></td><td>to deceive, to mislead</td><td>Einen falschen Eindruck geben – absichtlich oder, wie hier das Gehirn, ohne Absicht.</td><td>Am Horizont täuscht uns das Gehirn: Der Mond ist dort gar nicht größer.</td></tr><tr><td>sich lohnen <span class="rep">(Wiederholung)</span></td><td>to be worth it, pay off</td><td>Etwas ist die Zeit, die Mühe oder das Geld wert.</td><td>Ein Blick zum Himmel lohnt sich kurz nach Sonnenuntergang.</td></tr><tr><td>der Vollmond</td><td>full moon</td><td>Der Mond ist als ganzer, runder Kreis zu sehen.</td><td>In der Nacht zu Heiligabend ist Vollmond.</td></tr><tr><td>die Umlaufbahn</td><td>orbit</td><td>Der Weg, auf dem sich zum Beispiel der Mond um die Erde bewegt.</td><td>Die Umlaufbahn des Mondes ist kein perfekter Kreis.</td></tr><tr><td>die Entfernung</td><td>distance</td><td>Wie weit zwei Orte oder Dinge voneinander weg sind.</td><td>Die Entfernung zwischen Erde und Mond ändert sich ständig.</td></tr><tr><td>mit bloßem Auge</td><td>with the naked eye</td><td>Nur mit den Augen, ohne Fernglas oder Teleskop.</td><td>Den Supermond kann man gut mit bloßem Auge sehen.</td></tr><tr><td>aufgehen (ist aufgegangen)</td><td>to rise (sun, moon)</td><td>Sonne oder Mond werden am Himmel sichtbar. Das Gegenteil ist „untergehen“.</td><td>Der Mond geht morgen in Berlin um 16:03 Uhr auf.</td></tr><tr><td>der Horizont</td><td>horizon</td><td>Die Linie, an der sich Himmel und Erde scheinbar treffen.</td><td>Der Mond steht noch tief über dem Horizont.</td></tr><tr><td>bewölkt</td><td>cloudy, overcast</td><td>Am Himmel sind viele Wolken.</td><td>An Heiligabend ist der Himmel fast überall stark bewölkt.</td></tr>
+      </table>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="ausdruecke" class="panel">
+    <div class="label">Ausdrücke</div>
+    <h2 class="heading">Nützliche Ausdrücke</h2>
+    <div class="card">
+      <ul class="expr"><li><b>„wenn das Wetter mitspielt“</b> — Wenn das Wetter gut genug ist für das, was man vorhat.<br><i>Wenn das Wetter mitspielt, gehen wir morgen Nachmittag spazieren.</i></li><li><b>„nicht irgendein …, sondern …“</b> — So betont man, dass etwas besonders ist.<br><i>Das ist nicht irgendein Vollmond, sondern der größte des Jahres.</i></li><li><b>„Es ist so weit.“</b> — Der erwartete Moment ist da.<br><i>Morgen ist es endlich so weit: Es ist Heiligabend!</i></li><li><b>„mal …, mal …“</b> — Es wechselt: manchmal so, manchmal anders.<br><i>Der Mond ist uns mal näher, mal weiter weg.</i></li><li><b>„Pech haben“</b> — Etwas klappt nicht, und man kann nichts dafür. Das Gegenteil ist „Glück haben“.<br><i>Wer Pech hat, sieht an Heiligabend nur Wolken.</i></li></ul>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="grammatik" class="panel">
+    <div class="label">Grammatik</div>
+    <h2 class="heading">Grammatikbewusstsein</h2>
+    <div class="card">
+      <div class="grammar-block"><p><b>„größer als“, nicht „größer wie“ – richtig vergleichen</b> Wenn zwei Dinge verschieden sind, nimmt man den Komparativ mit <i>als</i>: „Der Mond ist <i>größer als</i> sonst.“ Wenn sie gleich sind, nimmt man <i>so … wie</i>: „Er ist am Horizont genau <i>so</i> groß <i>wie</i> später.“ Die Zahl steht direkt vor dem Komparativ: „30 Prozent <i>heller</i>“, „8 Prozent <i>größer</i>“. Typischer Fehler: „größer wie“. Das hört man in manchen Regionen auch von Deutschen, in einer Prüfung oder E-Mail gilt es aber als falsch. Auch „mehr groß“ gibt es nicht.</p></div><div class="grammar-block"><p><b>„Deshalb ist er …“, „Dadurch erscheint er …“ – Folgen nennen</b> <i>Deshalb</i> und <i>dadurch</i> verbinden zwei Hauptsätze. Stehen sie am Anfang, kommt sofort das Verb, dann erst das Subjekt: „Die Bahn ist kein Kreis. <i>Deshalb ist</i> der Mond mal näher.“ <i>Dadurch</i> passt, wenn man das Mittel oder die Ursache meint („durch diese Sache“), <i>deshalb</i> passt fast immer. Typischer Fehler: „Deshalb der Mond ist näher.“ Anders ist es bei <i>weil</i>: Da steht das Verb am Ende: „…, weil die Bahn kein Kreis <i>ist</i>.“</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="uebung" class="panel">
+    <div class="label">Übung</div>
+    <h2 class="heading">Mini-Übung</h2>
+    <div class="card">
+      <div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Warum ist der Vollmond diesmal besonders groß?</li><li>Wann wirkt der Mond besonders riesig?</li><li>Wann fällt der nächste Vollmond auf Heiligabend?</li></ol></div>
+      <div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Vergleiche mit Komparativ + „als“ oder mit „so … wie“: Supermond / normaler Vollmond – Winter / Sommer – dein Wohnort / deine Heimatstadt.</li><li>Verbinde die Sätze mit „deshalb“ oder „dadurch“: „Der Himmel ist bewölkt. Man sieht den Mond nicht.“ – „Der Mond ist näher an der Erde. Er wirkt größer.“ – „Es regnet. Wir bleiben zu Hause.“</li><li>Was machst du morgen Abend? Schreibe 3–4 Sätze und benutze „wenn das Wetter mitspielt“ und „sich lohnen“.</li></ol></div>
+      <div class="uebung-block"><h3>Sprechanlass</h3><p>Erzähle in fünf Sätzen: Schaust du dir gern den Himmel an, zum Beispiel den Mond, die Sterne oder einen Sonnenuntergang? Wo und mit wem? Gibt es in deiner Heimat eine Geschichte oder einen Brauch zum Mond? Benutze „der Vollmond“, „mit bloßem Auge“ und „sich lohnen“.</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+
+  <p class="source">Quellen (Stand: 23. Dezember 2026): <a href="https://www.hersfelder-zeitung.de/panorama/supermond-an-heiligabend-wann-der-vollmond-zu-sehen-ist-zr-94650253.html">Hersfelder Zeitung: Supermond an Heiligabend, 22.12.2026</a>; <a href="https://www.watson.ch/wissen/astronomie/103664683-vollmond-am-24-dezember-2026-seltener-supermond-an-heiligabend">watson: Seltener Supermond an Heiligabend, 21.12.2026</a>; <a href="https://www.drohnen.de/112766/supermond-heiligabend-2026/">drohnen.de: Uhrzeit und Mondaufgang, 22.12.2026</a>; <a href="https://www.wettergefahren.de/wetter/deutschland/aussichten.html">Deutscher Wetterdienst: Weitere Aussichten, 21.12.2026</a>. Für B1/B2 vereinfacht. Je nach Berechnung nennen die Quellen leicht unterschiedliche Prozentzahlen; das Wetter ist eine Vorhersage.</p>
+</div>
+
+
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

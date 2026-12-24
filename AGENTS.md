@@ -689,6 +689,12 @@ Roughly in priority order for reaching the "read + do an exercise" goal:
   add the forms that `python3 lesen_woerter.py --tsv-all <level>` lists,
   and add detached separable verbs of the topic to `lesen_trennbar.json`
   (check with `python3 check_trennbar.py`).
+- **Scheduled cloud runs (noted 2026-12-24).** Their shell on the user's Mac
+  cannot delete files or reach Azure. `build_feed.py` then crashes while
+  removing its temporary folder, before it updates `lesen_ids.json`: run
+  `build_site.py` in a copy outside the connected folder and copy `website/`
+  and `lesen_ids.json` back. `generate_audio.py` has to be run on the Mac
+  itself, followed by `build_site.py`.
 - If you're about to do something structural (restructure folders, change the
   hosting target, rewrite a build script's approach), check with the user
   first — this file documents current state, it doesn't pre-authorize

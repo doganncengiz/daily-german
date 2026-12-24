@@ -285,7 +285,7 @@ lesen_timings.py                derives reader sentence starts from MP3 pauses (
 audio/timings.json             fingerprint-matched sentence starts + estimate counts, exported as optional feed audio marks
 lesen_bilder.py                Unsplash photo search (`search`) and recording of hand-picked photos (`apply`); key from .env
 lesen_bilder_suche.json        English Unsplash search term per topic
-lesen_bilder.json              chosen photo per topic (hotlink URL, colour, credit), exported as optional feed `image`
+lesen_bilder.json              chosen photo per topic (hotlink URL, colour, credit), exported as optional feed `image` and shown above the open text on lesen.html
 lesen_audio.py                  address of the reader-audio site; publish_lesen_audio.py copies MP3s there
 build_feed.py                   app content feed website/feed/v1/ (index + one file per topic), run by build_site.py with --strict; spec in app/FEED.md
 lesen_trennbar.json             separable-verb pairs per topic/level for the feed (check with check_trennbar.py)
@@ -299,6 +299,7 @@ audio/                          generated MP3 narration, one file per Lesetext c
 audio/manifest.json             generated fingerprints that keep MP3 narration in sync with lesson text and voice settings — COMMITTED
 convert_md_lessons.py           one-off/rerunnable: turns a lektionen/German_Lesson_*.md into the standard *.html format (see below)
 website/                        GENERATED OUTPUT — this is what would be uploaded to a static host
+CODEX_WEBSITE.md                Codex specs for the website update (W1-W4: old exercises, reader photos, search, progress)
 PROMPTS.md                      ready-to-paste prompts: ChatGPT translation/text QA, Claude Design visual-design prompt
 README.md                       short project/build/publishing overview for GitHub
 .github/workflows/pages.yml     builds the site and deploys website/ to GitHub Pages
@@ -656,7 +657,11 @@ Roughly in priority order for reaching the "read + do an exercise" goal:
 3. **No automated verification.** Testing is manual: open the generated file
    in a browser. If you add JS logic (new exercise types etc.), sanity-check
    it in a real browser before calling it done.
-4. **`material/` (coursebook photos + teacher's notes) isn't connected to
+4. **Website update planned (2026-12-24, user-approved):** exercises for
+   the 53 older lessons, topic photos on `lesen.html`, search and filters
+   on the index, and personal progress (done lessons, saved words, a
+   flashcard review page). Specs for Codex: `CODEX_WEBSITE.md`, tasks W1–W4.
+5. **`material/` (coursebook photos + teacher's notes) isn't connected to
    the site at all.** It's unsorted (screenshots aren't labeled by page
    number) and untranscribed. Whether/how it should feed into `vocab.json`
    or become its own lesson track is an open question, not a plan yet.

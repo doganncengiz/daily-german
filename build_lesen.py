@@ -82,6 +82,26 @@ _published = lesen_audio.published(Path(__file__).resolve().parent)
 audio = [f'{t["id"]}|{n}' for t in data["themen"] for n in data["niveaus"]
          if f'lesen-{t["id"]}-{n}.mp3' in _published]
 
+# Optional hand-picked Unsplash photo per topic (lesen_bilder.json, same
+# records and validation as the app feed). Unsplash's API terms require the
+# hotlinked URL and a credit linking the photographer and the photo page.
+from build_feed import image_metadata
+UTM = "utm_source=lexicon_atlas&utm_medium=referral"
+def with_utm(link):
+    return link if "utm_source=" in link else link + ("&" if "?" in link else "?") + UTM
+_bilder_path = GEN / "lesen_bilder.json"
+_bilder = json.loads(_bilder_path.read_text(encoding="utf-8")) if _bilder_path.exists() else {}
+_photo_warnings = []
+for thema in themen:
+    bild = image_metadata(_bilder.get(thema["id"]), thema["id"], _photo_warnings)
+    if bild:
+        bild["authorLink"] = with_utm(bild["authorLink"])
+        bild["photoLink"] = with_utm(bild["photoLink"])
+        thema["bild"] = bild
+for warning in _photo_warnings:
+    print("Warnung:", warning, file=sys.stderr)
+photo_count = sum(1 for t in themen if "bild" in t)
+
 for thema in themen:
     del thema["_file"]
 payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
@@ -156,6 +176,12 @@ template = r'''<!DOCTYPE html>
   h2{font-family:var(--serif);font-weight:700;font-size:1.75rem;letter-spacing:-.005em;
     color:var(--heading);margin:0 0 12px;line-height:1.2;}
   h3{font-family:var(--serif);font-weight:700;font-size:1.25rem;color:var(--heading);margin:0 0 4px;}
+  .photo-wrap{margin:0 0 18px;}
+  .photo{margin:0;height:260px;border-radius:4px;overflow:hidden;}
+  .photo img{display:block;width:100%;height:100%;object-fit:cover;}
+  .credit{font-size:.75rem;color:var(--muted);margin:6px 0 0;}
+  .credit a{color:inherit;text-decoration:underline;text-decoration-color:var(--border);text-underline-offset:2px;}
+  .credit a:hover{color:var(--ink);text-decoration-color:var(--ink);}
   .text p{font-family:var(--serif);font-size:1.2rem;line-height:1.75;color:#1f1f1f;margin:0 0 16px;}
   .text p:last-child{margin-bottom:0;}
   .hint{font-size:.84rem;color:var(--muted);line-height:1.6;margin:0 0 12px;}
@@ -219,6 +245,7 @@ template = r'''<!DOCTYPE html>
     h1{font-size:1.85rem;}
     h2{font-size:1.4rem;}
     .text p{font-size:1.12rem;line-height:1.7;}
+    .photo{height:200px;}
     dl.vocab{grid-template-columns:1fr;}
     .levels{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;}
     .levels .chip{min-width:0;padding:8px 4px;}
@@ -374,6 +401,30 @@ function nextStep(){
   return {topic: t.id, level: DATA.niveaus[0], label: `Nächstes Thema: ${t.kurz} →`};
 }
 
+// Topic photo: hotlinked from Unsplash with size parameters (2x for retina,
+// width capped at 1600); the box shows the photo's colour while it loads.
+const PHOTO_WIDTHS = [480, 760, 1140, 1520];
+function photoUrl(url, w){
+  w = Math.min(w, 1600);
+  return url + (url.includes("?") ? "&" : "?") + "w=" + w + "&h=" + Math.round(w * 0.4) + "&fit=crop&auto=format&q=70";
+}
+function safeLink(url){return /^https:\/\/unsplash\.com\//.test(url) ? url : "";}
+function photoHtml(t){
+  const b = t.bild;
+  if(!b || !/^https:\/\/images\.unsplash\.com\//.test(b.url)) return "";
+  const color = /^#[0-9a-fA-F]{6}$/.test(b.color) ? b.color : "#ebeae5";
+  const srcset = PHOTO_WIDTHS.map(w => esc(photoUrl(b.url, w)) + " " + w + "w").join(", ");
+  const author = safeLink(b.authorLink), page = safeLink(b.photoLink);
+  const name = author ? `<a href="${esc(author)}" target="_blank" rel="noopener">${esc(b.author)}</a>` : esc(b.author);
+  const site = page ? `<a href="${esc(page)}" target="_blank" rel="noopener">Unsplash</a>` : "Unsplash";
+  return `<div class="photo-wrap"><figure class="photo" style="background:${color}"><img src="${esc(photoUrl(b.url, 760))}" srcset="${srcset}" sizes="(max-width:720px) 100vw, 760px" width="760" height="304" alt="${esc(b.alt || "")}" decoding="async"></figure><p class="credit">Foto: ${name} / ${site}</p></div>`;
+}
+// A photo that fails to load leaves no empty box behind.
+document.addEventListener("error", e => {
+  const img = e.target;
+  if(img && img.tagName === "IMG" && img.closest(".photo-wrap")) img.closest(".photo-wrap").remove();
+}, true);
+
 function renderText(){
   const t = thema(), text = current();
   const total = text.fragen.length;
@@ -388,7 +439,7 @@ function renderText(){
   }
   const next = nextStep();
   $("box").innerHTML =
-    `<div class="card"><span class="label">${esc(t.kurz)} · ${level} · ${wordCount(text)} Wörter</span><h2>${esc(text.titel)}</h2>${t.lektion?`<p class="src">Thema aus der <a href="${esc(t.lektion)}">Lektion vom ${esc(t.tag)}</a>${t.artikel?" ("+esc(t.artikel)+")":""}</p>`:""}${playerHtml()}<div class="text" id="text">${paragraphs(text)}</div></div>`
+    `<div class="card">${photoHtml(t)}<span class="label">${esc(t.kurz)} · ${level} · ${wordCount(text)} Wörter</span><h2>${esc(text.titel)}</h2>${t.lektion?`<p class="src">Thema aus der <a href="${esc(t.lektion)}">Lektion vom ${esc(t.tag)}</a>${t.artikel?" ("+esc(t.artikel)+")":""}</p>`:""}${playerHtml()}<div class="text" id="text">${paragraphs(text)}</div></div>`
     + `<div class="card"><h3>Wörter aus dem Text</h3><p class="hint">In der Reihenfolge, in der sie im Text vorkommen.</p><dl class="vocab">${text.woerter.map(w => `<div><dt>${esc(w.de)}</dt><dd${txDir()}>${esc(tx(w))}</dd></div>`).join("")}</dl></div>`
     + `<div class="card" id="fragen"><h3>Hast du alles verstanden?</h3><p class="hint">Drei Fragen zum Text. Du siehst sofort, ob deine Antwort stimmt.</p>${questionHtml(text)}${result}`
     + `<div class="actions">${answered?'<button type="button" class="btn ghost" id="retry">Noch einmal</button>':""}<button type="button" class="btn" id="next">${esc(next.label)}</button></div></div>`;
@@ -458,4 +509,4 @@ loadAudio(); renderChips(); renderText();
 
 html = template.replace("__DATA__", payload).replace("__AUDIO__", json.dumps(audio)).replace("__AUDIO_BASE__", json.dumps(lesen_audio.BASE))
 (OUT / "lesen.html").write_text(html, encoding="utf-8")
-print(f"lesen.html -> {OUT}  ({len(data['themen'])} topics, {text_count} texts, {len(audio)} with audio)")
+print(f"lesen.html -> {OUT}  ({len(data['themen'])} topics, {text_count} texts, {len(audio)} with audio, {photo_count} with photo)")

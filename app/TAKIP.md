@@ -1,6 +1,6 @@
 # Takip listesi: okuma uygulaması
 
-Son güncelleme: 13 Aralık 2026. Bu dosya senin için; her iş bittiğinde Claude
+Son güncelleme: 24 Aralık 2026. Bu dosya senin için; her iş bittiğinde Claude
 günceller. Ayrıntılı plan `PLAN.md` içinde (İngilizce, ajanlar için).
 
 İşaretler: `[x]` bitti · `[~]` sürüyor · `[ ]` başlamadı · **SEN** = senden
@@ -186,6 +186,20 @@ Yeni istekler (13 Aralık, kararlar alındı)
       bulundu (11 Aralık). Codex: `CODEX_SPIEL.md` Görev 1 (4 deneme testi
       ve kontrol script'i)
 
+## Web sitesi güncellemesi (planlandı 24 Aralık)
+
+Codex yapar, Claude inceler. Ayrıntılar `CODEX_WEBSITE.md` içinde, sırayla:
+
+- [ ] W1. Eski 53 dersin alıştırmaları (9 Temmuz – 9 Eylül): çoktan seçmeli
+      sorular, açıklamalar, örnek cevaplar, Lösungen sekmesi
+- [x] W2. Okuma sayfasında (`lesen.html`) konu fotoğrafları ve fotoğrafçı adı
+      (24 Aralık, Claude ile birlikte; açılır liste kaldı, fotoğraf metnin üstünde)
+- [ ] W3. Ana sayfada arama ve filtreler: başlık, kelime, dil bilgisi konusu,
+      hafta içi / hafta sonu, alıştırması olanlar
+- [ ] W4. Kişisel ilerleme: "okundu" işareti, kelime kaydetme, kelime kartları
+      ile tekrar sayfası (`wiederholen.html`), verileri dışa ve içe aktarma.
+      Her şey ziyaretçinin kendi tarayıcısında kalır, hesap yok
+
 ## Codex görevleri
 
 | Görev | Ne | Durum |
@@ -207,7 +221,11 @@ Yeni istekler (13 Aralık, kararlar alındı)
 | Uygulama 5 | İçeriği indirme, saklama, çevrimdışı (Claude yaptı; Codex kredisi yoktu) | bitti; iPhone: 103 konu yüklendi |
 | Uygulama 6 | Claude'un adımlarının incelemesi ve TestFlight öncesi cila (kelime silme, sağdan sola, kilit ekranında ses) | bitti, Claude inceledi (13 Aralık): 10 bulgu düzeltildi, expo-doctor 20/20; Claude açılış hızını düzeltti (her açılışta 103 dosya okunmuyor). iPhone: çalışıyor |
 | Uygulama 7 | Sorular metin bitince (düğme), puan ve günlük seri, sesle cümle takibi (duraklamalardan zamanlama) | bitti, Claude inceledi ve zamanlamayı düzeltti; iPhone: çalışıyor (14 Aralık) |
-| Uygulama 8 | Liste ve okuma ekranında konu fotoğrafları, Unsplash kaynakları, önbellek | Codex uyguladı (15 Aralık); testler ve iOS paketleme geçti; Claude/telefon kontrolü bekliyor. `REPORT_TASK8.md` |
+| Uygulama 8 | Liste ve okuma ekranında konu fotoğrafları, Unsplash kaynakları, önbellek | bitti (15 Aralık), Claude onayladı; iPhone: fotoğraflar ve kaynaklar görünüyor |
+| Web 1 | Eski 53 dersin alıştırmaları (`CODEX_WEBSITE.md`) | başlamadı |
+| Web 2 | Okuma sayfasında konu fotoğrafları | bitti (24 Aralık), Claude yaptı; masaüstü ve dar ekranda denendi |
+| Web 3 | Ana sayfada arama ve filtreler | başlamadı |
+| Web 4 | Okundu işareti, kelime kaydetme, tekrar sayfası | başlamadı |
 | Spiel 1 | 4 deneme testi (A1, A2, B1, B2) ve `check_spiel.py` (`CODEX_SPIEL.md`) | bitti, Claude onayladı (11 Aralık) |
 | Spiel 2 | Kalan 44 test, A2 düzeltmeleri | bitti, Claude onayladı (48 test, 480 soru) |
 | Spiel 3 | Tahmin edilebilir soruların çeşitlendirilmesi | bitti, Claude onayladı (15 testte 73 soru değişti) |

@@ -7185,7 +7185,8 @@
       "2026-09-21",
       "2026-11-02",
       "2026-12-01",
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-25"
     ],
     "sq": "afati",
     "tr": "süre, ihbar süresi",
@@ -16766,7 +16767,8 @@
     "erk": "Das Recht, einen Kauf – zum Beispiel im Internet – innerhalb einer Frist rückgängig zu machen.",
     "bsp": "Ich habe die Jacke zurückgeschickt, weil ich noch ein Widerrufsrecht hatte.",
     "dates": [
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-25"
     ],
     "sq": "e drejta e tërheqjes nga blerja",
     "tr": "cayma hakkı",
@@ -18681,5 +18683,107 @@
     "es": "turnarse, alternarse",
     "fr": "se relayer, alterner",
     "it": "alternarsi, fare a turno"
+  },
+  {
+    "de": "umtauschen",
+    "en": "to exchange (goods)",
+    "erk": "Man bringt eine Ware zurück und bekommt etwas anderes dafür.",
+    "bsp": "Der Pullover ist zu klein, ich möchte ihn umtauschen.",
+    "dates": [
+      "2026-12-25"
+    ],
+    "sq": "këmbej (një mall)",
+    "tr": "(ürünü) değiştirmek",
+    "uk": "обміняти (товар)",
+    "ar": "يستبدل (سلعة)",
+    "fa": "تعویض کردن (کالا)",
+    "es": "cambiar (un producto)",
+    "fr": "échanger",
+    "it": "cambiare (un articolo)"
+  },
+  {
+    "de": "die Kulanz",
+    "en": "goodwill (of a shop)",
+    "erk": "Ein Geschäft hilft freiwillig, obwohl es das nicht muss.",
+    "bsp": "Ob man ein Geschenk zurückgeben kann, hängt von der Kulanz des Geschäfts ab.",
+    "dates": [
+      "2026-12-25"
+    ],
+    "sq": "vullneti i mirë i tregtarit",
+    "tr": "satıcının iyi niyet jesti",
+    "uk": "добра воля продавця",
+    "ar": "حسن نية البائع",
+    "fa": "حسن نیت فروشنده",
+    "es": "la cortesía comercial",
+    "fr": "le geste commercial",
+    "it": "la cortesia commerciale"
+  },
+  {
+    "de": "der Kassenbon",
+    "en": "receipt",
+    "erk": "Ein kleiner Zettel von der Kasse, auf dem steht, was man gekauft hat.",
+    "bsp": "Ohne Kassenbon nehmen viele Läden nichts zurück.",
+    "dates": [
+      "2026-12-25"
+    ],
+    "sq": "kuponi i blerjes",
+    "tr": "kasa fişi",
+    "uk": "касовий чек",
+    "ar": "إيصال الشراء",
+    "fa": "رسید خرید",
+    "es": "el tique de compra",
+    "fr": "le ticket de caisse",
+    "it": "lo scontrino"
+  },
+  {
+    "de": "weiterverkaufen",
+    "en": "to resell",
+    "erk": "Etwas, das man bekommen oder gekauft hat, an eine andere Person verkaufen.",
+    "bsp": "Viele würden ein unpassendes Geschenk im Internet weiterverkaufen.",
+    "dates": [
+      "2026-12-25"
+    ],
+    "sq": "rishes",
+    "tr": "yeniden satmak",
+    "uk": "перепродати",
+    "ar": "يعيد البيع",
+    "fa": "دوباره فروختن",
+    "es": "revender",
+    "fr": "revendre",
+    "it": "rivendere"
+  },
+  {
+    "de": "der Mangel",
+    "en": "defect, fault",
+    "erk": "Ein Fehler an einer Ware, zum Beispiel ist etwas kaputt.",
+    "bsp": "Hat eine neue Ware einen Mangel, kann man ihn zwei Jahre lang reklamieren.",
+    "dates": [
+      "2026-12-25"
+    ],
+    "sq": "defekti",
+    "tr": "kusur, ayıp",
+    "uk": "дефект, недолік",
+    "ar": "عيب",
+    "fa": "عیب، نقص",
+    "es": "el defecto",
+    "fr": "le défaut",
+    "it": "il difetto"
+  },
+  {
+    "de": "gebraucht",
+    "en": "used, second-hand",
+    "erk": "Nicht neu; eine andere Person hat es schon benutzt.",
+    "bsp": "Viele freuen sich auch über ein gebrauchtes Buch.",
+    "dates": [
+      "2026-12-25"
+    ],
+    "sq": "i përdorur",
+    "tr": "kullanılmış, ikinci el",
+    "uk": "вживаний",
+    "ar": "مستعمل",
+    "fa": "دست‌دوم",
+    "es": "usado, de segunda mano",
+    "fr": "d'occasion",
+    "it": "usato"
   }
 ]

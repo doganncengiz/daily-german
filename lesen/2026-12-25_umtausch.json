@@ -1,0 +1,431 @@
+{
+  "id": "umtausch",
+  "kurz": "Geschenke umtauschen",
+  "untertitel": "Weiterverkaufen, umtauschen oder reklamieren – was nach Weihnachten gilt",
+  "datum": "2026-12-25",
+  "bereich": "Gesundheit und Alltag",
+  "texte": {
+    "A1": {
+      "titel": "Der Pullover ist zu klein",
+      "absaetze": [
+        "Es ist Weihnachten 2026. Ines wohnt in Kassel. Sie bekommt von ihrem Bruder einen *Pullover*. Aber der Pullover ist zu klein. Er *passt* nicht. Von ihrer Tante bekommt Ines ein Buch. Das Buch hat sie schon gelesen.",
+        "Nach Weihnachten geht Ines in den Laden. Sie *tauscht* den Pullover dort um. Der Laden muss das nicht machen. Aber viele Läden machen es nach Weihnachten. Oft braucht man den *Kassenbon*. Ines hat ihn von ihrem Bruder. Sie bekommt kein Geld zurück. Sie bekommt einen *Gutschein*. Jetzt kann sie einen neuen Pullover kaufen.",
+        "Und das Buch? Ines verkauft es im Internet. Viele Menschen machen das mit Geschenken. Die meisten finden das nicht schlimm."
+      ],
+      "woerter": [
+        {
+          "de": "der Pullover",
+          "en": "sweater, jumper",
+          "tr": "kazak",
+          "sq": "pulovri",
+          "uk": "светр",
+          "ar": "الكنزة",
+          "fa": "پلیور"
+        },
+        {
+          "de": "passen",
+          "en": "fit",
+          "tr": "uymak, olmak (beden)",
+          "sq": "më rri mirë, më bën",
+          "uk": "підходити (за розміром)",
+          "ar": "يناسب (المقاس)",
+          "fa": "اندازه بودن"
+        },
+        {
+          "de": "umtauschen (tauscht … um)",
+          "en": "exchange (goods)",
+          "tr": "değiştirmek (mal)",
+          "sq": "e ndërroj (mallin)",
+          "uk": "обмінювати (товар)",
+          "ar": "يستبدل (البضاعة)",
+          "fa": "تعویض کردن (کالا)"
+        },
+        {
+          "de": "der Kassenbon",
+          "en": "receipt",
+          "tr": "kasa fişi",
+          "sq": "kuponi i arkës",
+          "uk": "касовий чек",
+          "ar": "إيصال الدفع",
+          "fa": "رسید خرید"
+        },
+        {
+          "de": "der Gutschein",
+          "en": "voucher, gift card",
+          "tr": "hediye çeki",
+          "sq": "kuponi, voucher-i",
+          "uk": "подарунковий сертифікат",
+          "ar": "القسيمة",
+          "fa": "کارت هدیه، بُن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist das Problem mit dem Pullover?",
+          "o": [
+            "Er ist zu groß.",
+            "Er ist zu klein.",
+            "Er ist kaputt."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was bekommt Ines im Laden?",
+          "o": [
+            "Einen Gutschein",
+            "Ihr Geld zurück",
+            "Ein neues Buch"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was macht Ines mit dem Buch?",
+          "o": [
+            "Sie liest es noch einmal.",
+            "Sie bringt es zur Tante zurück.",
+            "Sie verkauft es im Internet."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Darf man Geschenke weiterverkaufen?",
+      "absaetze": [
+        "Zu Weihnachten 2026 bekam Ines aus Kassel ein Buch von ihrer Tante. Leider kannte sie das Buch schon. Ines wollte es nicht einfach in den Schrank stellen. Aber sie fragte sich, ob man ein Geschenk wirklich weitergeben darf.",
+        "Das Unternehmen momox kauft und verkauft *gebrauchte* Sachen, zum Beispiel Bücher. Es machte eine *Umfrage* unter 2.809 Kundinnen und Kunden. 55 Prozent sagten, dass sie ein Geschenk *weiterverkaufen* würden, wenn es nicht passt oder nicht gefällt. 30 Prozent würden es weiterverschenken oder *spenden*. Nur 15 Prozent fanden das Weiterverkaufen *unhöflich*.",
+        "Ines las auch, dass sich 88 Prozent der Befragten über ein gebrauchtes Geschenk freuen würden. Die Zahlen gelten aber nicht für alle Menschen, weil nur Kunden von Second-Hand-Plattformen mitmachten. Trotzdem hatte Ines kein Problem mehr damit. Sie verkaufte das Buch im Internet und kaufte von dem Geld ein neues."
+      ],
+      "woerter": [
+        {
+          "de": "gebraucht",
+          "en": "used, second-hand",
+          "tr": "kullanılmış, ikinci el",
+          "sq": "i përdorur",
+          "uk": "вживаний",
+          "ar": "مستعمل",
+          "fa": "دست‌دوم"
+        },
+        {
+          "de": "die Umfrage",
+          "en": "survey",
+          "tr": "anket",
+          "sq": "sondazhi",
+          "uk": "опитування",
+          "ar": "الاستطلاع",
+          "fa": "نظرسنجی"
+        },
+        {
+          "de": "weiterverkaufen",
+          "en": "resell",
+          "tr": "yeniden satmak",
+          "sq": "e rishes",
+          "uk": "перепродавати",
+          "ar": "يعيد البيع",
+          "fa": "دوباره فروختن"
+        },
+        {
+          "de": "spenden",
+          "en": "donate",
+          "tr": "bağışlamak",
+          "sq": "dhuroj (për bamirësi)",
+          "uk": "жертвувати",
+          "ar": "يتبرّع",
+          "fa": "اهدا کردن"
+        },
+        {
+          "de": "unhöflich",
+          "en": "rude, impolite",
+          "tr": "kaba, nezaketsiz",
+          "sq": "i pasjellshëm",
+          "uk": "неввічливий",
+          "ar": "غير مهذّب",
+          "fa": "بی‌ادبانه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum wollte Ines das Buch nicht behalten?",
+          "o": [
+            "Sie kannte es schon.",
+            "Es war kaputt.",
+            "Es war zu teuer."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie viele Befragte würden ein Geschenk weiterverkaufen?",
+          "o": [
+            "15 Prozent",
+            "30 Prozent",
+            "55 Prozent"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum gelten die Zahlen nicht für alle Menschen?",
+          "o": [
+            "Weil nur 15 Menschen mitmachten.",
+            "Weil nur Kunden von Second-Hand-Plattformen mitmachten.",
+            "Weil die Umfrage nur in Kassel war."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Umtauschen nach Weihnachten: Was gilt?",
+      "absaetze": [
+        "Nach Weihnachten 2026 wollte Ines aus Kassel einen Pullover umtauschen, der ihr zu klein war. Ihr Bruder hatte ihn in einem Geschäft gekauft. Viele Menschen glauben, dass man Waren immer zurückgeben darf. Das stimmt aber nicht: Für Dinge, die im Laden gekauft wurden, gibt es kein gesetzliches Recht auf Umtausch.",
+        "Ob ein Geschäft ein Geschenk zurücknimmt, hängt von seiner *Kulanz* ab. Viele Händler nehmen Waren nach Weihnachten trotzdem zurück, oft aber nur mit Kassenbon. Statt Geld bekommt man dann häufig einen Gutschein. So war es auch bei Ines.",
+        "Bei Online-Bestellungen gilt dagegen das *Widerrufsrecht*: Fast jeden Kauf im Internet kann man innerhalb von 14 Tagen widerrufen. Die *Frist* beginnt meistens mit der *Lieferung*. Wer schon im November bestellt hatte, war an Weihnachten deshalb oft zu spät dran. Außerdem hat dieses Recht nur die Person, die bestellt hat, also die Person, die schenkt, und nicht die Person, die das Geschenk bekommt.",
+        "Das merkte Ines bei den Kopfhörern, die ihr Vater im Internet gekauft hatte. Zurückschicken konnte nur er sie. Zum Glück bot der Shop *freiwillig* eine längere Rückgabezeit bis Ende Januar an. Das machen viele Online-Shops."
+      ],
+      "woerter": [
+        {
+          "de": "die Kulanz",
+          "en": "goodwill (of a shop)",
+          "tr": "müşteri jesti, iyi niyet",
+          "sq": "vullneti i mirë (i dyqanit)",
+          "uk": "добра воля (продавця)",
+          "ar": "حسن النية (من المتجر)",
+          "fa": "حسن نیت (فروشنده)"
+        },
+        {
+          "de": "das Widerrufsrecht",
+          "en": "right of withdrawal",
+          "tr": "cayma hakkı",
+          "sq": "e drejta e tërheqjes",
+          "uk": "право на відмову від покупки",
+          "ar": "حق الانسحاب من الشراء",
+          "fa": "حق انصراف از خرید"
+        },
+        {
+          "de": "die Frist",
+          "en": "deadline, time limit",
+          "tr": "süre",
+          "sq": "afati",
+          "uk": "строк",
+          "ar": "المهلة",
+          "fa": "مهلت"
+        },
+        {
+          "de": "die Lieferung",
+          "en": "delivery",
+          "tr": "teslimat",
+          "sq": "dorëzimi",
+          "uk": "доставка",
+          "ar": "التسليم",
+          "fa": "تحویل"
+        },
+        {
+          "de": "freiwillig",
+          "en": "voluntarily",
+          "tr": "gönüllü olarak, isteğe bağlı",
+          "sq": "vullnetarisht",
+          "uk": "добровільно",
+          "ar": "طوعًا",
+          "fa": "داوطلبانه"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was gilt für Dinge, die im Laden gekauft wurden?",
+          "o": [
+            "Man darf sie immer 14 Tage lang zurückgeben.",
+            "Es gibt kein gesetzliches Recht auf Umtausch.",
+            "Man bekommt immer sein Geld zurück."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wann beginnt die Frist für den Widerruf meistens?",
+          "o": [
+            "Mit der Bestellung",
+            "An Heiligabend",
+            "Mit der Lieferung"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wer durfte die Kopfhörer zurückschicken?",
+          "o": [
+            "Nur der Vater",
+            "Nur Ines",
+            "Ines und ihr Bruder"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Zu klein, schon gelesen, kaputt: Rechte bei ungeliebten Geschenken",
+      "absaetze": [
+        "Unter vielen Weihnachtsbäumen lagen Ende Dezember 2026 Geschenke, die nicht ganz passten. Auch Ines aus Kassel bekam einen zu kleinen Pullover, ein Buch, das sie schon gelesen hatte, und Kopfhörer, deren linke Seite stumm blieb. Was mit solchen Geschenken geschieht, wurde in einer Umfrage des Unternehmens momox untersucht: Von 2.809 befragten Kundinnen und Kunden gaben 55 Prozent an, sie würden ein unpassendes Geschenk weiterverkaufen, 30 Prozent würden es weiterverschenken oder spenden. Nur 15 Prozent hielten den Weiterverkauf für unhöflich, allerdings wurden ausschließlich Kunden von Second-Hand-Plattformen befragt.",
+        "Wer lieber umtauschen möchte, hat im Geschäft keinen gesetzlichen Anspruch darauf. Waren werden nur aus Kulanz zurückgenommen, meist gegen Vorlage des Kassenbons und nur in *einwandfreiem* Zustand. Für ihren Pullover erhielt Ines statt des Geldes einen Gutschein. Bei Online-Käufen gilt zwar ein Widerrufsrecht von 14 Tagen, doch es steht nur der Person zu, die bestellt hat. Viele Online-Shops bieten jedoch freiwillig längere Rückgabezeiten an, oft bis Ende Januar.",
+        "Ganz anders ist die Lage, wenn ein Geschenk einen *Mangel* hat. Neue Ware kann zwei Jahre lang *reklamiert* werden, unabhängig davon, ob sie im Laden oder online gekauft wurde. Diese gesetzliche *Gewährleistung* gilt also auch für Kopfhörer, die schon Wochen vor dem Fest bestellt wurden. In den ersten zwölf Monaten muss außerdem der Händler *beweisen*, dass die Ware beim Kauf in Ordnung war. Ines' Vater, der die Kopfhörer bestellt hatte, meldete den Schaden deshalb ohne Sorge beim Online-Shop."
+      ],
+      "woerter": [
+        {
+          "de": "einwandfrei",
+          "en": "flawless, in perfect condition",
+          "tr": "kusursuz",
+          "sq": "i patëmetë",
+          "uk": "бездоганний",
+          "ar": "سليم تمامًا",
+          "fa": "بی‌عیب"
+        },
+        {
+          "de": "der Mangel",
+          "en": "defect",
+          "tr": "kusur, ayıp",
+          "sq": "defekti, e meta",
+          "uk": "дефект, вада",
+          "ar": "العيب",
+          "fa": "عیب، نقص"
+        },
+        {
+          "de": "reklamieren",
+          "en": "make a complaint about, return as faulty",
+          "tr": "şikâyet etmek, iade için başvurmak",
+          "sq": "bëj reklamim",
+          "uk": "подавати рекламацію",
+          "ar": "يقدّم شكوى (بخصوص عيب)",
+          "fa": "شکایت کردن (از عیب کالا)"
+        },
+        {
+          "de": "die Gewährleistung",
+          "en": "statutory warranty",
+          "tr": "yasal garanti",
+          "sq": "garancia ligjore",
+          "uk": "гарантійне зобов'язання (за законом)",
+          "ar": "الضمان القانوني",
+          "fa": "ضمانت قانونی"
+        },
+        {
+          "de": "beweisen",
+          "en": "prove",
+          "tr": "kanıtlamak",
+          "sq": "provoj",
+          "uk": "доводити",
+          "ar": "يُثبت",
+          "fa": "ثابت کردن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welches Problem hatten die Kopfhörer von Ines?",
+          "o": [
+            "Sie waren zu teuer.",
+            "Sie kamen zu spät an.",
+            "Eine Seite blieb stumm."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Unter welchen Bedingungen nehmen Geschäfte Waren meist aus Kulanz zurück?",
+          "o": [
+            "Mit Kassenbon und in einwandfreiem Zustand",
+            "Nur innerhalb von zwei Jahren",
+            "Nur wenn die Ware online bestellt wurde"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wer muss in den ersten zwölf Monaten beweisen, dass die Ware beim Kauf in Ordnung war?",
+          "o": [
+            "Die Person, die das Geschenk bekommen hat",
+            "Der Händler",
+            "Die Person, die das Geschenk bestellt hat"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Weiterverkaufen, umtauschen, reklamieren: Was mit Fehlgriffen unterm Weihnachtsbaum geschieht",
+      "absaetze": [
+        "Ob es *verpönt* ist, ein ungeliebtes Geschenk zu Geld zu machen, darüber gehen die Meinungen auseinander. Eine Umfrage des Unternehmens momox unter 2.809 Kundinnen und Kunden zeichnet jedenfalls ein gelassenes Bild: 55 Prozent gaben an, ein Geschenk, das nicht passt oder nicht gefällt, weiterverkaufen zu wollen, weitere 30 Prozent würden es weiterverschenken oder spenden. Lediglich 15 Prozent hielten den Weiterverkauf für unhöflich. *Repräsentativ* ist die Erhebung allerdings nicht, denn befragt wurden ausschließlich Kunden von Second-Hand-Plattformen.",
+        "Ines aus Kassel, die zu Weihnachten 2026 einen zu kleinen Pullover bekommen hatte, entschied sich für den klassischen Weg des Umtauschs. Einen Rechtsanspruch darauf hatte sie nicht, denn bei Käufen im Geschäft ist man allein auf das *Entgegenkommen* des Händlers angewiesen. Viele Läden zeigen sich nach den Feiertagen zwar kulant, verlangen aber in der Regel den Kassenbon und stellen statt einer Erstattung oft nur einen Gutschein aus.",
+        "Komplizierter verhielt es sich mit den Kopfhörern, die ihr Vater bereits im November online bestellt hatte. Hätte er sich allein auf das gesetzliche Widerrufsrecht verlassen, wäre die Frist von 14 Tagen, die meist mit der Lieferung beginnt, an Heiligabend längst abgelaufen gewesen. Zudem hätte nur er selbst, nicht aber die Beschenkte, widerrufen dürfen. Dass viele Online-Shops freiwillig eine Rückgabe bis Ende Januar einräumen, verschafft Schenkenden hier einen gewissen Spielraum.",
+        "Weist eine neue Ware hingegen einen Mangel auf, kann sie zwei Jahre lang reklamiert werden, gleichgültig, ob sie im Laden oder online gekauft wurde. In den ersten zwölf Monaten liegt die *Beweislast* beim Händler: Nicht der Käufer muss belegen, dass der Defekt schon beim Kauf bestand, sondern der Händler, dass die Ware damals in Ordnung war. Und wer ein Geschenk lieber weitergibt, darf das offenbar *unbedenklich* tun: 88 Prozent der Befragten würden sich auch über ein gebrauchtes Geschenk freuen."
+      ],
+      "woerter": [
+        {
+          "de": "verpönt",
+          "en": "frowned upon",
+          "tr": "hoş karşılanmayan, ayıp sayılan",
+          "sq": "i përbuzur, i papranueshëm shoqërisht",
+          "uk": "засуджуваний, не прийнятий",
+          "ar": "مستهجَن",
+          "fa": "ناپسند"
+        },
+        {
+          "de": "repräsentativ",
+          "en": "representative",
+          "tr": "temsili",
+          "sq": "përfaqësues",
+          "uk": "репрезентативний",
+          "ar": "تمثيلي",
+          "fa": "نماینده، معرف (آماری)"
+        },
+        {
+          "de": "das Entgegenkommen",
+          "en": "goodwill, accommodation",
+          "tr": "anlayış, müşteriye kolaylık",
+          "sq": "mirëkuptimi, gatishmëria për të ndihmuar",
+          "uk": "поступливість, люб'язність",
+          "ar": "المجاملة، التساهل",
+          "fa": "مساعدت، همراهی"
+        },
+        {
+          "de": "die Beweislast",
+          "en": "burden of proof",
+          "tr": "ispat yükü",
+          "sq": "barra e provës",
+          "uk": "тягар доведення",
+          "ar": "عبء الإثبات",
+          "fa": "بار اثبات"
+        },
+        {
+          "de": "unbedenklich",
+          "en": "without hesitation, safely",
+          "tr": "gönül rahatlığıyla",
+          "sq": "pa hezitim, pa problem",
+          "uk": "без побоювань",
+          "ar": "دون تردد",
+          "fa": "بدون نگرانی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum ist die Umfrage von momox nicht repräsentativ?",
+          "o": [
+            "Es wurden nur Händler befragt.",
+            "Es wurden nur Kunden von Second-Hand-Plattformen befragt.",
+            "Es wurden nur 15 Personen befragt."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was hätte für die Kopfhörer gegolten, wenn der Vater sich nur auf das Widerrufsrecht verlassen hätte?",
+          "o": [
+            "Die Frist wäre an Heiligabend schon abgelaufen gewesen.",
+            "Ines hätte die Kopfhörer selbst widerrufen dürfen.",
+            "Die Frist hätte erst an Heiligabend begonnen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was gilt, wenn eine neue Ware einen Mangel hat?",
+          "o": [
+            "Man kann sie nur im Laden reklamieren.",
+            "Die Beweislast liegt immer bei den Kunden.",
+            "Man kann sie zwei Jahre lang reklamieren."
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

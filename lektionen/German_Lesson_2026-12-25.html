@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 25. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;}
+  .badge{display:inline-block;padding:8px 16px;border-radius:999px;font-size:0.85rem;font-weight:600;}
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;}
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{font-size:1.5rem;font-weight:700;color:var(--heading);margin:0 0 20px 0;}
+
+  .card{position:relative;background:var(--card-bg);border-radius:20px;padding:32px 34px;}
+  .card p{font-size:1.02rem;line-height:1.75;margin:0 0 20px 0;}
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;right:24px;bottom:-20px;width:44px;height:44px;
+    border-radius:50%;background:#ffffff;border:1px solid var(--border-soft);
+    display:flex;align-items:center;justify-content:center;
+    cursor:pointer;color:#8c8778;font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{color:var(--label-grey);font-size:0.72rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;}
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{padding:14px 0;border-bottom:1px solid #e9e3d2;}
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;text-transform:uppercase;letter-spacing:.1em;
+    color:var(--label-grey);font-weight:700;margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{margin-top:34px;font-size:0.8rem;color:#a39d8c;font-style:italic;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Freitag, 25. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+  <section id="lese" class="panel active">
+    <div class="label">Lesetext · Vorbereitet am 24. Dezember</div>
+    <h2 class="heading">Pullover zu klein, Buch schon gelesen: Was man mit ungeliebten Geschenken machen kann</h2>
+    <div class="card">
+      <p>Heute ist der erste Weihnachtsfeiertag, und unter vielen Bäumen liegen Geschenke, die nicht ganz passen: Der Pullover ist zu klein, das Buch hat man schon gelesen. Was tun? Viele Menschen sehen darin kein großes Problem. In einer Umfrage des Unternehmens momox unter 2.809 Kundinnen und Kunden sagten 55 Prozent, sie würden ein Geschenk, das nicht passt oder nicht gefällt, <b>weiterverkaufen</b>. 30 Prozent würden es weiterverschenken oder spenden. Nur 15 Prozent finden das Weiterverkaufen unhöflich. Repräsentativ ist die Umfrage allerdings nicht, denn befragt wurden Kunden von Second-Hand-Plattformen.</p><p>Wer ein Geschenk lieber <b>umtauschen</b> möchte, sollte die Regeln kennen. Für Dinge, die im Laden gekauft wurden, gibt es kein gesetzliches Recht auf Umtausch. Ob ein Geschenk zurückgegeben werden kann, hängt von der <b>Kulanz</b> des Geschäfts ab. Viele Händler nehmen Waren nach Weihnachten trotzdem zurück, oft aber nur mit <b>Kassenbon</b> und in einwandfreiem Zustand. Statt Geld bekommt man dann häufig einen Gutschein.</p><p>Bei Online-Bestellungen gilt das <b>Widerrufsrecht</b>: Fast jeder Kauf im Internet kann innerhalb von 14 Tagen widerrufen werden. Die <b>Frist</b> beginnt meist mit der Lieferung. Wer schon im November bestellt hat, ist deshalb an Weihnachten oft zu spät dran. Außerdem hat dieses Recht nur die Person, die bestellt hat, also die Schenkende und nicht der Beschenkte. Viele Online-Shops bieten aber freiwillig längere Rückgabezeiten an, oft bis Ende Januar.</p><p>Anders ist es, wenn ein Geschenk kaputt ist. Hat eine neue Ware einen <b>Mangel</b>, kann man ihn zwei Jahre lang reklamieren – egal, ob sie im Laden oder online gekauft wurde. In den ersten zwölf Monaten muss der Händler beweisen, dass die Ware beim Kauf in Ordnung war. Und wer ein Geschenk einfach weitergeben will, kann das ohne schlechtes Gewissen tun: 88 Prozent der Befragten würden sich auch über ein <b>gebrauchtes</b> Geschenk freuen.</p>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="vokabular" class="panel">
+    <div class="label">Vokabular</div>
+    <h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card">
+      <table>
+        <tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+        <tr><td>die Frist <span class="rep">(Wiederholung)</span></td><td>deadline, notice period</td><td>Eine feste Zeit, in der etwas passieren muss.</td><td>Man kann in der Regel mit zwei Monaten Frist wechseln.</td></tr><tr><td>das Widerrufsrecht <span class="rep">(Wiederholung)</span></td><td>right of withdrawal (right to cancel a purchase)</td><td>Das Recht, einen Kauf – zum Beispiel im Internet – innerhalb einer Frist rückgängig zu machen.</td><td>Ich habe die Jacke zurückgeschickt, weil ich noch ein Widerrufsrecht hatte.</td></tr><tr><td>umtauschen</td><td>to exchange (goods)</td><td>Man bringt eine Ware zurück und bekommt etwas anderes dafür.</td><td>Der Pullover ist zu klein, ich möchte ihn umtauschen.</td></tr><tr><td>die Kulanz</td><td>goodwill (of a shop)</td><td>Ein Geschäft hilft freiwillig, obwohl es das nicht muss.</td><td>Ob man ein Geschenk zurückgeben kann, hängt von der Kulanz des Geschäfts ab.</td></tr><tr><td>der Kassenbon</td><td>receipt</td><td>Ein kleiner Zettel von der Kasse, auf dem steht, was man gekauft hat.</td><td>Ohne Kassenbon nehmen viele Läden nichts zurück.</td></tr><tr><td>weiterverkaufen</td><td>to resell</td><td>Etwas, das man bekommen oder gekauft hat, an eine andere Person verkaufen.</td><td>Viele würden ein unpassendes Geschenk im Internet weiterverkaufen.</td></tr><tr><td>der Mangel</td><td>defect, fault</td><td>Ein Fehler an einer Ware, zum Beispiel ist etwas kaputt.</td><td>Hat eine neue Ware einen Mangel, kann man ihn zwei Jahre lang reklamieren.</td></tr><tr><td>gebraucht</td><td>used, second-hand</td><td>Nicht neu; eine andere Person hat es schon benutzt.</td><td>Viele freuen sich auch über ein gebrauchtes Buch.</td></tr>
+      </table>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="ausdruecke" class="panel">
+    <div class="label">Ausdrücke</div>
+    <h2 class="heading">Nützliche Ausdrücke</h2>
+    <div class="card">
+      <ul class="expr"><li><b>„Was tun?“</b> — Kurze Frage: Was soll man jetzt machen?<br><i>Das Geschenk gefällt mir nicht. Was tun?</i></li><li><b>„von etwas abhängen“</b> — Etwas ist nicht sicher; es kommt auf etwas anderes an.<br><i>Ob ich das Geschenk umtauschen kann, hängt vom Geschäft ab.</i></li><li><b>„in einwandfreiem Zustand“</b> — Ohne Fehler, wie neu.<br><i>Die Ware muss in einwandfreiem Zustand sein.</i></li><li><b>„zu spät dran sein“</b> — Zu spät kommen oder etwas zu spät machen (umgangssprachlich).<br><i>Wer im November bestellt hat, ist an Weihnachten oft zu spät dran.</i></li><li><b>„ohne schlechtes Gewissen“</b> — Ohne das Gefühl, etwas falsch zu machen.<br><i>Du kannst das Buch ohne schlechtes Gewissen weiterverschenken.</i></li></ul>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="grammatik" class="panel">
+    <div class="label">Grammatik</div>
+    <h2 class="heading">Grammatikbewusstsein</h2>
+    <div class="card">
+      <div class="grammar-block"><p><b>„Der Kauf kann widerrufen werden.“ – Passiv mit Modalverb</b> Im Passiv ist wichtig, <i>was</i> passiert, nicht <i>wer</i> es tut. Mit einem Modalverb (<i>können, müssen, dürfen, sollen</i>) steht das Modalverb auf Position 2, am Ende stehen Partizip II + <i>werden</i>: „Fast jeder Kauf <i>kann</i> innerhalb von 14 Tagen widerrufen <i>werden</i>.“ – „Die Ware <i>muss</i> in einwandfreiem Zustand zurückgegeben <i>werden</i>.“ Im Nebensatz rückt das Modalverb ganz ans Ende: „…, ob ein Geschenk zurückgegeben werden <i>kann</i>.“ Typischer Fehler: „Der Kauf kann widerrufen.“ (das <i>werden</i> fehlt) oder „kann werden widerrufen“.</p></div><div class="grammar-block"><p><b>„Ich schenke meiner Schwester ein Buch.“ – Dativ und Akkusativ im Satz</b> Verben wie <i>schenken, geben, zurückgeben, verkaufen</i> haben oft zwei Objekte: eine Person im Dativ und eine Sache im Akkusativ. Sind beide Nomen, steht meist der Dativ zuerst: „Ich gebe <i>dem Verkäufer</i> <i>den Kassenbon</i>.“ Ist die Sache ein Pronomen, kommt sie nach vorne: „Ich gebe <i>ihn</i> <i>dem Verkäufer</i>.“ Zwei Pronomen: Akkusativ vor Dativ – „Ich gebe <i>ihn ihm</i>.“ Typischer Fehler: „Ich gebe ihm ihn.“</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="uebung" class="panel">
+    <div class="label">Übung</div>
+    <h2 class="heading">Mini-Übung</h2>
+    <div class="card">
+      <div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Was würde laut der momox-Umfrage die Mehrheit mit einem unpassenden Geschenk machen?</li><li>Muss ein Geschäft ein fehlerfreies Geschenk aus dem Laden zurücknehmen?</li><li>Wann beginnt die 14-Tage-Frist bei einer Online-Bestellung meistens?</li></ol></div>
+      <div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Schreibe zwei Regeln für den Umtausch im Passiv mit Modalverb: „… kann … werden“ und „… muss … werden“.</li><li>Wem schenkst du was? Schreibe einen Satz mit zwei Nomen und denselben Satz mit Pronomen (z. B. „Ich schenke meiner Mutter eine Kerze.“ – „Ich schenke sie ihr.“).</li><li>Was machst du mit einem Geschenk, das dir nicht gefällt? Schreibe 3–4 Sätze mit „umtauschen“, „weiterverkaufen“ und „von etwas abhängen“.</li></ol></div>
+      <div class="uebung-block"><h3>Sprechanlass</h3><p>Erzähle in fünf Sätzen: Was machst du mit einem Geschenk, das dir nicht gefällt? Ist es in deinem Heimatland höflich, ein Geschenk weiterzuverkaufen oder weiterzuverschenken? Würdest du dich über ein gebrauchtes Geschenk freuen? Benutze „umtauschen“, „gebraucht“ und „der Kassenbon“.</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+
+  <p class="source">Quellen (Stand: 24. Dezember 2026): <a href="https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/geschenke-umtauschen-das-sind-ihre-rechte-10498">Verbraucherzentrale: Geschenke umtauschen – Das sind Ihre Rechte, Stand 02.12.2026</a>; <a href="https://www.wochenblatt-reporter.de/c-ratgeber/umfrage-viele-freuen-sich-ueber-second-hand-geschenke_a937358">Wochenblatt-Reporter: Umfrage – Viele freuen sich über Second-Hand-Geschenke (momox), 11.11.2026</a>; <a href="https://www.zdfheute.de/ratgeber/weihnachten-geschenke-umtausch-retoure-rechte-100.html">ZDFheute: Weihnachtsgeschenke umtauschen – Welche Rechte für Kunden gelten</a>. Für B1/B2 vereinfacht. Die momox-Umfrage (2.809 Befragte, Kundinnen und Kunden von medimops und momox fashion) ist nicht repräsentativ. Die Hinweise zum Umtausch sind allgemeine Informationen, keine Rechtsberatung.</p>
+</div>
+
+
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

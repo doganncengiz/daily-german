@@ -16796,5 +16796,171 @@
     "fa": "به نظر رسیدن؛ (وضعیت) بودن"
    }
   ]
+ },
+ "umtausch": {
+  "A1": [
+   {
+    "p": 1,
+    "s": 1,
+    "verb": "tauscht",
+    "particle": "um",
+    "lemma": "umtauschen",
+    "en": "exchange (goods)",
+    "tr": "değiştirmek (mal)",
+    "sq": "ndërroj (mallin)",
+    "uk": "обмінювати (товар)",
+    "ar": "استبدل (البضاعة)",
+    "fa": "تعویض کردن (کالا)"
+   },
+   {
+    "p": 1,
+    "s": 6,
+    "verb": "bekommt",
+    "particle": "zurück",
+    "lemma": "zurückbekommen",
+    "en": "get back",
+    "tr": "geri almak",
+    "sq": "marr mbrapsht",
+    "uk": "отримати назад",
+    "ar": "استرجع، استردّ",
+    "fa": "پس گرفتن"
+   }
+  ],
+  "B1": [
+   {
+    "p": 1,
+    "s": 0,
+    "verb": "hängt",
+    "particle": "ab",
+    "lemma": "abhängen (von)",
+    "en": "depend (on)",
+    "tr": "bağlı olmak",
+    "sq": "varem (nga)",
+    "uk": "залежати (від)",
+    "ar": "توقّف (على)",
+    "fa": "بستگی داشتن (به)"
+   },
+   {
+    "p": 1,
+    "s": 1,
+    "verb": "nehmen",
+    "particle": "zurück",
+    "lemma": "zurücknehmen",
+    "en": "take back",
+    "tr": "geri almak",
+    "sq": "marr mbrapsht",
+    "uk": "приймати назад",
+    "ar": "استرد، استرجع",
+    "fa": "پس گرفتن"
+   },
+   {
+    "p": 3,
+    "s": 2,
+    "verb": "bot",
+    "particle": "an",
+    "lemma": "anbieten",
+    "en": "offer",
+    "tr": "sunmak",
+    "sq": "ofroj",
+    "uk": "пропонувати",
+    "ar": "عرض، قدّم",
+    "fa": "ارائه دادن"
+   }
+  ],
+  "B2": [
+   {
+    "p": 0,
+    "s": 3,
+    "verb": "gaben",
+    "particle": "an",
+    "lemma": "angeben",
+    "en": "state, give",
+    "tr": "belirtmek",
+    "sq": "jap, tregoj",
+    "uk": "вказувати",
+    "ar": "ذكر، أدلى",
+    "fa": "ذکر کردن"
+   },
+   {
+    "p": 1,
+    "s": 3,
+    "verb": "steht",
+    "particle": "zu",
+    "lemma": "zustehen",
+    "en": "be entitled to, be due to",
+    "tr": "hakkı olmak",
+    "sq": "i takon, i përket",
+    "uk": "належати (по праву)",
+    "ar": "يحقّ لـ",
+    "fa": "حق کسی بودن"
+   },
+   {
+    "p": 1,
+    "s": 4,
+    "verb": "bieten",
+    "particle": "an",
+    "lemma": "anbieten",
+    "en": "offer",
+    "tr": "sunmak",
+    "sq": "ofroj",
+    "uk": "пропонувати",
+    "ar": "عرض، قدّم",
+    "fa": "ارائه دادن"
+   }
+  ],
+  "C1": [
+   {
+    "p": 0,
+    "s": 0,
+    "verb": "gehen",
+    "particle": "auseinander",
+    "lemma": "auseinandergehen",
+    "en": "differ, diverge",
+    "tr": "ayrışmak",
+    "sq": "ndryshoj, ndahem",
+    "uk": "розходитися",
+    "ar": "يتباين",
+    "fa": "متفاوت بودن"
+   },
+   {
+    "p": 0,
+    "s": 2,
+    "verb": "gaben",
+    "particle": "an",
+    "lemma": "angeben",
+    "en": "state, give",
+    "tr": "belirtmek",
+    "sq": "jap, tregoj",
+    "uk": "вказувати",
+    "ar": "ذكر، أدلى",
+    "fa": "ذکر کردن"
+   },
+   {
+    "p": 1,
+    "s": 2,
+    "verb": "stellen",
+    "particle": "aus",
+    "lemma": "ausstellen",
+    "en": "issue",
+    "tr": "düzenlemek, vermek",
+    "sq": "lëshoj",
+    "uk": "видавати",
+    "ar": "أصدر",
+    "fa": "صادر کردن"
+   },
+   {
+    "p": 3,
+    "s": 0,
+    "verb": "Weist",
+    "particle": "auf",
+    "lemma": "aufweisen",
+    "en": "have, show (a feature)",
+    "tr": "sahip olmak, göstermek",
+    "sq": "paraqes, ka",
+    "uk": "мати, виявляти",
+    "ar": "أظهر، كان فيه",
+    "fa": "داشتن، نشان دادن"
+   }
+  ]
  }
 }

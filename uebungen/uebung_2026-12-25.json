@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "Was würde laut der momox-Umfrage die Mehrheit mit einem unpassenden Geschenk machen?",
+      "o": [
+        "Es behalten und in den Schrank legen.",
+        "Es weiterverkaufen.",
+        "Es in den Müll werfen."
+      ],
+      "c": 1,
+      "why": "<b>55 Prozent</b> würden es <b>weiterverkaufen</b>, 30 Prozent weiterverschenken oder spenden. Vom Behalten oder Wegwerfen steht nichts im Text."
+    },
+    {
+      "q": "Muss ein Geschäft ein fehlerfreies Geschenk aus dem Laden zurücknehmen?",
+      "o": [
+        "Ja, immer innerhalb von 14 Tagen.",
+        "Ja, aber nur bis Ende Januar.",
+        "Nein, das hängt von der Kulanz des Geschäfts ab."
+      ],
+      "c": 2,
+      "why": "Für Käufe im Laden gibt es <b>kein gesetzliches Recht auf Umtausch</b>; es hängt von der <b>Kulanz</b> ab. Die 14 Tage gelten nur für Online-Käufe, und „bis Ende Januar“ ist ein freiwilliges Angebot vieler Online-Shops."
+    },
+    {
+      "q": "Wann beginnt die 14-Tage-Frist bei einer Online-Bestellung meistens?",
+      "o": [
+        "Mit der Lieferung.",
+        "An Heiligabend.",
+        "Wenn der Beschenkte das Geschenk auspackt."
+      ],
+      "c": 0,
+      "why": "Die Frist beginnt meist <b>mit der Lieferung</b>. Deshalb ist man bei einer Bestellung im November an Weihnachten oft schon zu spät dran."
+    }
+  ],
+  "schreib": [
+    "Der Pullover <b>kann</b> im Laden <b>umgetauscht werden</b>. Die Ware <b>muss</b> mit Kassenbon <b>zurückgegeben werden</b>. <span class=\"hint\">Modalverb auf Position 2, am Ende Partizip II + „werden“.</span>",
+    "Ich schenke <b>meinem Bruder</b> <b>einen Schal</b>. Ich schenke <b>ihn</b> <b>meinem Bruder</b>. Ich schenke <b>ihn ihm</b>. <span class=\"hint\">Zwei Nomen: Dativ vor Akkusativ. Akkusativ-Pronomen: kommt nach vorne. Zwei Pronomen: Akkusativ vor Dativ.</span>",
+    "Ob ich das Geschenk umtauschen kann, <b>hängt von</b> der Kulanz des Geschäfts <b>ab</b>. <span class=\"hint\">„abhängen von“ + Dativ; im Hauptsatz steht „ab“ am Ende.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Wenn mir ein Geschenk nicht gefällt, …",
+      "Ich würde es (nicht) weiterverkaufen, weil …",
+      "Bei uns ist es (un)höflich, …",
+      "Ein gebrauchtes Geschenk finde ich …",
+      "Einmal habe ich etwas umgetauscht: …"
+    ],
+    "modell": "„Wenn mir ein Geschenk nicht gefällt, sage ich das meistens nicht. Ich würde es nicht sofort <b>weiterverkaufen</b>, weil ich die Person nicht traurig machen möchte. Lieber schenke ich es später einer Freundin, die sich darüber freut. Einmal habe ich einen Pullover <b>umgetauscht</b>, aber nur mit dem <b>Kassenbon</b>. Ein <b>gebrauchtes</b> Buch als Geschenk finde ich völlig in Ordnung.“"
+  }
+}

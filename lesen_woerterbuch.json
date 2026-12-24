@@ -6515,6 +6515,15 @@
 "tr": "belge, onay belgesi",
 "uk": "довідка, посвідчення"
 },
+"Beschenkte": {
+"ar": "متلقّي الهدية",
+"en": "recipient (of a gift)",
+"fa": "گیرنده هدیه",
+"lemma": "der/die Beschenkte",
+"sq": "marrësi i dhuratës",
+"tr": "hediye alan kişi",
+"uk": "той, хто отримує подарунок"
+},
 "Bescherung": {
 "ar": "توزيع الهدايا",
 "en": "giving of presents",
@@ -7135,6 +7144,15 @@
 "sq": "provë",
 "tr": "kanıt",
 "uk": "доказ"
+},
+"Beweislast": {
+"ar": "عبء الإثبات",
+"en": "burden of proof",
+"fa": "بار اثبات",
+"lemma": "die Beweislast",
+"sq": "barrë e provës",
+"tr": "ispat yükü",
+"uk": "тягар доведення"
 },
 "Bewerber": {
 "ar": "متقدّم",
@@ -12509,6 +12527,15 @@
 "tr": "teslim alma",
 "uk": "отримання"
 },
+"Erhebung": {
+"ar": "استطلاع، دراسة",
+"en": "survey",
+"fa": "نظرسنجی، بررسی",
+"lemma": "die Erhebung",
+"sq": "anketë, studim",
+"tr": "anket, araştırma",
+"uk": "опитування, дослідження"
+},
 "Erholung": {
 "ar": "راحة، استجمام",
 "en": "rest, recovery",
@@ -13993,6 +14020,15 @@
 "sq": "burim i gabimit",
 "tr": "hata kaynağı",
 "uk": "джерело помилки"
+},
+"Fehlgriffen": {
+"ar": "اختيار خاطئ",
+"en": "bad choice, mistake",
+"fa": "انتخاب نادرست",
+"lemma": "der Fehlgriff",
+"sq": "zgjedhje e gabuar",
+"tr": "yanlış seçim",
+"uk": "невдалий вибір"
 },
 "Fehlschluss": {
 "ar": "استنتاج خاطئ",
@@ -16775,6 +16811,15 @@
 "tr": "cüzdan",
 "uk": "гаманець"
 },
+"Geldes": {
+"ar": "مال",
+"en": "money",
+"fa": "پول",
+"lemma": "das Geld",
+"sq": "para",
+"tr": "para",
+"uk": "гроші"
+},
 "Geldgeber": {
 "ar": "مموّل",
 "en": "funder, backer",
@@ -17827,6 +17872,15 @@
 "sq": "zakon",
 "tr": "alışkanlık",
 "uk": "звичка"
+},
+"Gewährleistung": {
+"ar": "الضمان القانوني",
+"en": "statutory warranty",
+"fa": "ضمانت قانونی",
+"lemma": "die Gewährleistung",
+"sq": "garanci ligjore",
+"tr": "yasal garanti",
+"uk": "гарантія (за законом)"
 },
 "Gewässern": {
 "ar": "مياه، مسطح مائي",
@@ -20465,6 +20519,15 @@
 "tr": "satıcı, tüccar",
 "uk": "продавець, торговець"
 },
+"Händlers": {
+"ar": "التاجر",
+"en": "dealer, retailer",
+"fa": "فروشنده",
+"lemma": "der Händler",
+"sq": "tregtar",
+"tr": "satıcı",
+"uk": "продавець"
+},
 "Härter": {
 "ar": "أشدّ",
 "en": "harder",
@@ -20833,6 +20896,15 @@
 "sq": "ndërmarrje industriale",
 "tr": "sanayi işletmesi",
 "uk": "промислове підприємство"
+},
+"Ines": {
+"ar": "إينِس",
+"en": "Ines",
+"fa": "اینس",
+"lemma": "Ines",
+"sq": "Ines",
+"tr": "Ines",
+"uk": "Інес"
 },
 "Infineon": {
 "ar": "إنفينيون",
@@ -22173,6 +22245,15 @@
 "lemma": "der Kassenbon",
 "sq": "kupon arke, faturë",
 "tr": "fiş",
+"uk": "касовий чек"
+},
+"Kassenbons": {
+"ar": "إيصال الدفع",
+"en": "receipt",
+"fa": "رسید خرید",
+"lemma": "der Kassenbon",
+"sq": "kupon arke",
+"tr": "kasa fişi",
 "uk": "касовий чек"
 },
 "Kassenleistung": {
@@ -23570,6 +23651,24 @@
 "tr": "baş, kafa",
 "uk": "голова"
 },
+"Kopfhörer": {
+"ar": "سمّاعة الرأس",
+"en": "headphones",
+"fa": "هدفون",
+"lemma": "der Kopfhörer",
+"sq": "kufje",
+"tr": "kulaklık",
+"uk": "навушники"
+},
+"Kopfhörern": {
+"ar": "سمّاعة الرأس",
+"en": "headphones",
+"fa": "هدفون",
+"lemma": "der Kopfhörer",
+"sq": "kufje",
+"tr": "kulaklık",
+"uk": "навушники"
+},
 "Kopfschmerzen": {
 "ar": "صداع",
 "en": "headache",
@@ -24218,6 +24317,15 @@
 "tr": "süs topu, küre",
 "uk": "кулька"
 },
+"Kulanz": {
+"ar": "حسن النية (من المتجر)",
+"en": "goodwill (of a shop)",
+"fa": "حسن نیت (فروشنده)",
+"lemma": "die Kulanz",
+"sq": "vullnet i mirë (i dyqanit)",
+"tr": "müşteri jesti, iyi niyet",
+"uk": "добра воля (продавця)"
+},
 "Kulisse": {
 "ar": "خلفية، ديكور",
 "en": "backdrop, setting",
@@ -24532,6 +24640,15 @@
 "sq": "djathë",
 "tr": "peynir",
 "uk": "сир"
+},
+"Käufen": {
+"ar": "شراء",
+"en": "purchase",
+"fa": "خرید",
+"lemma": "der Kauf",
+"sq": "blerje",
+"tr": "satın alma",
+"uk": "покупка"
 },
 "Käufer": {
 "ar": "مشترٍ",
@@ -30842,6 +30959,15 @@
 "tr": "online satıcı",
 "uk": "інтернет-магазин"
 },
+"Online-Käufen": {
+"ar": "شراء عبر الإنترنت",
+"en": "online purchase",
+"fa": "خرید اینترنتی",
+"lemma": "der Online-Kauf",
+"sq": "blerje online",
+"tr": "online alışveriş",
+"uk": "онлайн-покупка"
+},
 "Online-Portal": {
 "ar": "بوابة إلكترونية",
 "en": "online portal",
@@ -30859,6 +30985,24 @@
 "sq": "regjistri online",
 "tr": "çevrimiçi kayıt sistemi",
 "uk": "онлайн-реєстр"
+},
+"Online-Shop": {
+"ar": "متجر إلكتروني",
+"en": "online shop",
+"fa": "فروشگاه اینترنتی",
+"lemma": "der Online-Shop",
+"sq": "dyqan online",
+"tr": "online mağaza",
+"uk": "інтернет-магазин"
+},
+"Online-Shops": {
+"ar": "متجر إلكتروني",
+"en": "online shop",
+"fa": "فروشگاه اینترنتی",
+"lemma": "der Online-Shop",
+"sq": "dyqan online",
+"tr": "online mağaza",
+"uk": "інтернет-магазин"
 },
 "Online-Umfrage": {
 "ar": "استطلاع عبر الإنترنت",
@@ -33542,6 +33686,15 @@
 "tr": "tampon, pay",
 "uk": "запас (часу)"
 },
+"Pullover": {
+"ar": "كنزة",
+"en": "sweater, jumper",
+"fa": "پلیور",
+"lemma": "der Pullover",
+"sq": "pulovër",
+"tr": "kazak",
+"uk": "светр"
+},
 "Punkt": {
 "ar": "نقطة",
 "en": "point",
@@ -35387,6 +35540,24 @@
 "tr": "iade tarihi",
 "uk": "дата повернення"
 },
+"Rückgabezeit": {
+"ar": "مدة الإرجاع",
+"en": "return period",
+"fa": "مهلت بازگرداندن",
+"lemma": "die Rückgabezeit",
+"sq": "afat kthimi",
+"tr": "iade süresi",
+"uk": "строк повернення"
+},
+"Rückgabezeiten": {
+"ar": "مدة الإرجاع",
+"en": "return period",
+"fa": "مهلت بازگرداندن",
+"lemma": "die Rückgabezeit",
+"sq": "afat kthimi",
+"tr": "iade süresi",
+"uk": "строк повернення"
+},
 "Rückgang": {
 "ar": "تراجع",
 "en": "decline, drop",
@@ -36142,6 +36313,15 @@
 "sq": "dritë e përparme",
 "tr": "far",
 "uk": "фара"
+},
+"Schenkenden": {
+"ar": "مُهدي الهدية",
+"en": "gift-giver",
+"fa": "هدیه‌دهنده",
+"lemma": "der/die Schenkende",
+"sq": "dhuruesi",
+"tr": "hediye veren",
+"uk": "дарувальник"
 },
 "Schere": {
 "ar": "مقصّ",
@@ -37448,6 +37628,15 @@
 "tr": "altmışlı yıllar",
 "uk": "шістдесяті роки"
 },
+"Second-Hand-Plattformen": {
+"ar": "منصة للسلع المستعملة",
+"en": "second-hand platform",
+"fa": "پلتفرم کالای دست‌دوم",
+"lemma": "die Second-Hand-Plattform",
+"sq": "platformë për sende të përdorura",
+"tr": "ikinci el platformu",
+"uk": "платформа вживаних речей"
+},
 "See": {
 "ar": "بحيرة",
 "en": "lake",
@@ -37771,6 +37960,15 @@
 "sq": "fillimi i sezonit të karnavalit",
 "tr": "karnaval sezonu açılışı",
 "uk": "початок карнавального сезону"
+},
+"Shop": {
+"ar": "متجر",
+"en": "shop",
+"fa": "فروشگاه",
+"lemma": "der Shop",
+"sq": "dyqan",
+"tr": "mağaza",
+"uk": "магазин"
 },
 "Showmaster": {
 "ar": "مقدم برامج",
@@ -40868,6 +41066,15 @@
 "tr": "köknar",
 "uk": "ялиця"
 },
+"Tante": {
+"ar": "عمّة، خالة",
+"en": "aunt",
+"fa": "خاله، عمه",
+"lemma": "die Tante",
+"sq": "teze, hallë",
+"tr": "teyze, hala",
+"uk": "тітка"
+},
 "Tanzbär": {
 "ar": "دب راقص",
 "en": "dancing bear",
@@ -42937,6 +43144,24 @@
 "sq": "xhiro",
 "tr": "ciro",
 "uk": "виручка, оборот"
+},
+"Umtausch": {
+"ar": "استبدال (البضاعة)",
+"en": "exchange (of goods)",
+"fa": "تعویض (کالا)",
+"lemma": "der Umtausch",
+"sq": "ndërrim (i mallit)",
+"tr": "değişim (mal)",
+"uk": "обмін (товару)"
+},
+"Umtauschs": {
+"ar": "استبدال (البضاعة)",
+"en": "exchange (of goods)",
+"fa": "تعویض (کالا)",
+"lemma": "der Umtausch",
+"sq": "ndërrim (i mallit)",
+"tr": "değişim (mal)",
+"uk": "обмін (товару)"
 },
 "Umzug": {
 "ar": "انتقال (سكن)",
@@ -46718,6 +46943,15 @@
 "tr": "Noel ağacı",
 "uk": "ялинка"
 },
+"Weihnachtsbäumen": {
+"ar": "شجرة عيد الميلاد",
+"en": "Christmas tree",
+"fa": "درخت کریسمس",
+"lemma": "der Weihnachtsbaum",
+"sq": "pemë e Krishtlindjes",
+"tr": "Noel ağacı",
+"uk": "різдвяна ялинка"
+},
 "Weihnachtsfeiern": {
 "ar": "حفلة عيد الميلاد",
 "en": "Christmas party",
@@ -46978,6 +47212,15 @@
 "sq": "ridërgim",
 "tr": "yönlendirme",
 "uk": "переадресація"
+},
+"Weiterverkauf": {
+"ar": "إعادة البيع",
+"en": "resale",
+"fa": "فروش دوباره",
+"lemma": "der Weiterverkauf",
+"sq": "rishitje",
+"tr": "yeniden satış",
+"uk": "перепродаж"
 },
 "Weißbier": {
 "ar": "بيرة القمح",
@@ -47347,6 +47590,24 @@
 "sq": "garë",
 "tr": "yarış",
 "uk": "перегони"
+},
+"Widerruf": {
+"ar": "الانسحاب (من الشراء)",
+"en": "withdrawal, cancellation (of a purchase)",
+"fa": "انصراف (از خرید)",
+"lemma": "der Widerruf",
+"sq": "tërheqje (nga blerja)",
+"tr": "cayma",
+"uk": "відмова (від покупки)"
+},
+"Widerrufsrecht": {
+"ar": "حق الانسحاب من الشراء",
+"en": "right of withdrawal",
+"fa": "حق انصراف از خرید",
+"lemma": "das Widerrufsrecht",
+"sq": "e drejta e tërheqjes",
+"tr": "cayma hakkı",
+"uk": "право на відмову від покупки"
 },
 "Widerspruch": {
 "ar": "اعتراض",
@@ -63764,6 +64025,15 @@
 "tr": "razı, hemfikir",
 "uk": "згодний"
 },
+"einwandfreiem": {
+"ar": "سليم تمامًا",
+"en": "flawless, in perfect condition",
+"fa": "بی‌عیب",
+"lemma": "einwandfrei",
+"sq": "i patëmetë",
+"tr": "kusursuz",
+"uk": "бездоганний"
+},
 "einwirft": {
 "ar": "رمى، ألقى",
 "en": "throw in, post",
@@ -69389,6 +69659,15 @@
 "tr": "ikinci el, kullanılmış",
 "uk": "вживаний"
 },
+"gebrauchte": {
+"ar": "مستعمل",
+"en": "used, second-hand",
+"fa": "دست‌دوم",
+"lemma": "gebraucht",
+"sq": "i përdorur",
+"tr": "kullanılmış, ikinci el",
+"uk": "вживаний"
+},
 "gebrauchtes": {
 "ar": "مستعمَل",
 "en": "used, second-hand",
@@ -70279,6 +70558,15 @@
 "sq": "lë",
 "tr": "bırakmak",
 "uk": "залишати"
+},
+"gelassenes": {
+"ar": "هادئ",
+"en": "calm, relaxed",
+"fa": "آرام",
+"lemma": "gelassen",
+"sq": "i qetë",
+"tr": "sakin, rahat",
+"uk": "спокійний"
 },
 "gelaufen": {
 "ar": "سار، جرى",
@@ -72359,6 +72647,15 @@
 "tr": "kesinlikle",
 "uk": "напевно"
 },
+"gewissen": {
+"ar": "معيّن",
+"en": "certain (some)",
+"fa": "معین، خاصی",
+"lemma": "gewiss",
+"sq": "i caktuar",
+"tr": "belli, bir miktar",
+"uk": "певний"
+},
 "gewohnt": {
 "ar": "سكن",
 "en": "live",
@@ -72827,6 +73124,15 @@
 "tr": "gitmek; (verloren gehen) kaybolmak",
 "uk": "іти; (verloren gehen) губитися"
 },
+"glauben": {
+"ar": "اعتقد، ظنّ",
+"en": "believe, think",
+"fa": "باور داشتن، فکر کردن",
+"lemma": "glauben",
+"sq": "besoj, mendoj",
+"tr": "inanmak, sanmak",
+"uk": "вірити, вважати"
+},
 "glaubte": {
 "ar": "اعتقد",
 "en": "believe",
@@ -72898,6 +73204,15 @@
 "sq": "barazoj",
 "tr": "eşit saymak",
 "uk": "прирівнювати"
+},
+"gleichgültig": {
+"ar": "بغضّ النظر",
+"en": "irrespective, no matter",
+"fa": "صرف‌نظر از اینکه",
+"lemma": "gleichgültig",
+"sq": "pavarësisht",
+"tr": "fark etmeksizin",
+"uk": "незалежно від того"
 },
 "gleichmäßig": {
 "ar": "متساوٍ، بالتساوي",
@@ -76688,6 +77003,15 @@
 "tr": "klasik",
 "uk": "класичний"
 },
+"klassischen": {
+"ar": "تقليدي",
+"en": "classic, traditional",
+"fa": "سنتی، کلاسیک",
+"lemma": "klassisch",
+"sq": "klasik",
+"tr": "klasik",
+"uk": "класичний"
+},
 "klebt": {
 "ar": "لصق",
 "en": "stick, glue",
@@ -77083,6 +77407,15 @@
 "sq": "kompleks",
 "tr": "karmaşık",
 "uk": "складний"
+},
+"komplizierter": {
+"ar": "معقّد (هنا: أكثر تعقيدًا)",
+"en": "complicated (here: more complicated)",
+"fa": "پیچیده (اینجا: پیچیده‌تر)",
+"lemma": "kompliziert",
+"sq": "i ndërlikuar (këtu: më i ndërlikuar)",
+"tr": "karmaşık (burada: daha karmaşık)",
+"uk": "складний (тут: складніше)"
 },
 "konfessionellen": {
 "ar": "طائفي، مذهبي",
@@ -77515,6 +77848,15 @@
 "sq": "më i fortë",
 "tr": "daha kuvvetli",
 "uk": "сильніше"
+},
+"kulant": {
+"ar": "متساهل (مع الزبائن)",
+"en": "accommodating, generous (to customers)",
+"fa": "باگذشت (با مشتری)",
+"lemma": "kulant",
+"sq": "mirëkuptues (ndaj klientëve)",
+"tr": "müşteriye karşı anlayışlı",
+"uk": "поступливий (до клієнтів)"
 },
 "kupferhaltigen": {
 "ar": "يحتوي على النحاس",
@@ -78965,6 +79307,15 @@
 "tr": "bırakmak; (sich lassen) -ebilmek",
 "uk": "дозволяти; (sich lassen) можна"
 },
+"linke": {
+"ar": "أيسر",
+"en": "left",
+"fa": "چپ",
+"lemma": "link",
+"sq": "i majtë",
+"tr": "sol",
+"uk": "лівий"
+},
 "links": {
 "ar": "يسار",
 "en": "left",
@@ -80350,6 +80701,15 @@
 "sq": "më modern",
 "tr": "daha modern",
 "uk": "сучасніший"
+},
+"momox": {
+"ar": "موموكس (شركة لشراء وبيع المستعمل)",
+"en": "momox (second-hand buying and selling company)",
+"fa": "موموکس (شرکت خرید و فروش کالای دست‌دوم)",
+"lemma": "momox",
+"sq": "momox (kompani për blerjen dhe shitjen e sendeve të përdorura)",
+"tr": "momox (ikinci el alım satım şirketi)",
+"uk": "momox (компанія з купівлі та продажу вживаних речей)"
 },
 "monatelang": {
 "ar": "لشهور",
@@ -83888,6 +84248,24 @@
 "tr": "parçalamak",
 "uk": "задирати, рвати"
 },
+"reklamieren": {
+"ar": "قدّم شكوى (بخصوص عيب)",
+"en": "make a complaint about, return as faulty",
+"fa": "شکایت کردن (از عیب کالا)",
+"lemma": "reklamieren",
+"sq": "bëj reklamim",
+"tr": "şikâyet etmek, ayıplı malı bildirmek",
+"uk": "подавати рекламацію"
+},
+"reklamiert": {
+"ar": "قدّم شكوى (بخصوص عيب)",
+"en": "make a complaint about, return as faulty",
+"fa": "شکایت کردن (از عیب کالا)",
+"lemma": "reklamieren",
+"sq": "bëj reklamim",
+"tr": "şikâyet etmek, ayıplı malı bildirmek",
+"uk": "подавати рекламацію"
+},
 "rekonstruieren": {
 "ar": "أعاد بناء",
 "en": "reconstruct",
@@ -85300,6 +85678,15 @@
 "sq": "mbyll; (Lücke schließen) mbush",
 "tr": "kapatmak; (Lücke schließen) doldurmak",
 "uk": "закривати; (Lücke schließen) заповнювати"
+},
+"schlimm": {
+"ar": "سيّئ",
+"en": "bad",
+"fa": "بد",
+"lemma": "schlimm",
+"sq": "i keq",
+"tr": "kötü",
+"uk": "поганий, страшний"
 },
 "schloss": {
 "ar": "أغلق",
@@ -87119,6 +87506,15 @@
 "tr": "spekülasyon yapmak, tahmin yürütmek",
 "uk": "спекулювати, гадати"
 },
+"spenden": {
+"ar": "تبرّع",
+"en": "donate",
+"fa": "اهدا کردن",
+"lemma": "spenden",
+"sq": "dhuroj (për bamirësi)",
+"tr": "bağışlamak",
+"uk": "жертвувати"
+},
 "spezialisiert": {
 "ar": "تخصّص",
 "en": "specialize",
@@ -88199,6 +88595,15 @@
 "tr": "kademelendirmek; (einstufen) sınıflandırmak",
 "uk": "градуювати; (einstufen) класифікувати"
 },
+"stumm": {
+"ar": "صامت",
+"en": "silent, mute",
+"fa": "بی‌صدا",
+"lemma": "stumm",
+"sq": "i heshtur",
+"tr": "sessiz",
+"uk": "німий, беззвучний"
+},
 "stutzig": {
 "ar": "مرتاب",
 "en": "suspicious, puzzled",
@@ -88639,6 +89044,15 @@
 "sq": "ndërroj, këmbej",
 "tr": "değiştirmek",
 "uk": "міняти"
+},
+"tauscht": {
+"ar": "بادل؛ (umtauschen) استبدل (البضاعة)",
+"en": "swap, exchange; (umtauschen) exchange (goods)",
+"fa": "عوض کردن؛ (umtauschen) تعویض کردن (کالا)",
+"lemma": "tauschen",
+"sq": "ndërroj, këmbej; (umtauschen) ndërroj (mallin)",
+"tr": "değiştirmek; (umtauschen) değiştirmek (mal)",
+"uk": "міняти; (umtauschen) обмінювати (товар)"
 },
 "tauschte": {
 "ar": "تبادل",
@@ -89945,6 +90359,15 @@
 "tr": "cevapsız",
 "uk": "без відповіді"
 },
+"unbedenklich": {
+"ar": "دون تردد",
+"en": "without hesitation, safely",
+"fa": "بدون نگرانی",
+"lemma": "unbedenklich",
+"sq": "pa hezitim, pa problem",
+"tr": "gönül rahatlığıyla",
+"uk": "без побоювань"
+},
 "unbedingt": {
 "ar": "بالضرورة",
 "en": "necessarily, absolutely",
@@ -90350,6 +90773,24 @@
 "tr": "okunmamış",
 "uk": "непрочитаний"
 },
+"ungeliebten": {
+"ar": "غير محبوب",
+"en": "unloved, unwanted",
+"fa": "ناخواسته",
+"lemma": "ungeliebt",
+"sq": "i padashur",
+"tr": "sevilmeyen, istenmeyen",
+"uk": "небажаний, нелюбий"
+},
+"ungeliebtes": {
+"ar": "غير محبوب",
+"en": "unloved, unwanted",
+"fa": "ناخواسته",
+"lemma": "ungeliebt",
+"sq": "i padashur",
+"tr": "sevilmeyen, istenmeyen",
+"uk": "небажаний, нелюбий"
+},
 "ungelöste": {
 "ar": "غير محلول",
 "en": "unsolved",
@@ -90574,6 +91015,15 @@
 "sq": "i papërshtatshëm",
 "tr": "uygunsuz",
 "uk": "недоречний"
+},
+"unpassendes": {
+"ar": "غير مناسب",
+"en": "unsuitable",
+"fa": "نامناسب",
+"lemma": "unpassend",
+"sq": "i papërshtatshëm",
+"tr": "uygunsuz",
+"uk": "невідповідний"
 },
 "unpraktisch": {
 "ar": "غير عملي",
@@ -90844,6 +91294,15 @@
 "sq": "ndodh (gabim)",
 "tr": "yanlışlıkla olmak",
 "uk": "траплятися (помилка)"
+},
+"unterm": {
+"ar": "تحت",
+"en": "under the",
+"fa": "زیرِ",
+"lemma": "unter + dem",
+"sq": "nën",
+"tr": "altında",
+"uk": "під"
 },
 "untermauern": {
 "ar": "دعّم",
@@ -92312,6 +92771,15 @@
 "tr": "pazarlık yaptı, görüştü",
 "uk": "вів переговори"
 },
+"verhielt": {
+"ar": "تصرّف؛ (es verhält sich) كان الأمر",
+"en": "behave; (es verhält sich) be the case",
+"fa": "رفتار کردن؛ (es verhält sich) وضع بودن",
+"lemma": "sich verhalten",
+"sq": "sillem; (es verhält sich) qëndron puna",
+"tr": "davranmak; (es verhält sich) durum olmak",
+"uk": "поводитися; (es verhält sich) справа стоїть"
+},
 "verhindern": {
 "ar": "منع",
 "en": "prevent",
@@ -93113,6 +93581,15 @@
 "tr": "yükümlü",
 "uk": "зобов'язаний"
 },
+"verpönt": {
+"ar": "مستهجَن",
+"en": "frowned upon",
+"fa": "ناپسند",
+"lemma": "verpönt",
+"sq": "i papranueshëm shoqërisht",
+"tr": "hoş karşılanmayan",
+"uk": "засуджуваний"
+},
 "verraten": {
 "ar": "فضح، خان",
 "en": "betray, give away",
@@ -93247,6 +93724,15 @@
 "sq": "siguroj, fitoj",
 "tr": "edinmek, sağlamak",
 "uk": "здобувати"
+},
+"verschafft": {
+"ar": "وفّر",
+"en": "provide, give",
+"fa": "فراهم کردن",
+"lemma": "verschaffen",
+"sq": "siguroj",
+"tr": "sağlamak",
+"uk": "забезпечувати, давати"
 },
 "verschaffte": {
 "ar": "حصل على",
@@ -96479,6 +96965,15 @@
 "tr": "ortaöğretim, devam eden",
 "uk": "середній (школа)"
 },
+"weitergeben": {
+"ar": "مرّر، أعطى لغيره",
+"en": "pass on",
+"fa": "به دیگری دادن",
+"lemma": "weitergeben",
+"sq": "ia jap dikujt tjetër",
+"tr": "başkasına vermek",
+"uk": "передавати далі"
+},
 "weitergegeben": {
 "ar": "نقل، مرّر",
 "en": "pass on",
@@ -96551,6 +97046,15 @@
 "tr": "ileriye ayarlamak",
 "uk": "пересувати вперед позначку"
 },
+"weitergibt": {
+"ar": "مرّر، أعطى لغيره",
+"en": "pass on",
+"fa": "به دیگری دادن",
+"lemma": "weitergeben",
+"sq": "ia jap dikujt tjetër",
+"tr": "başkasına vermek",
+"uk": "передавати далі"
+},
 "weiterhin": {
 "ar": "مواصلةً، لا يزال",
 "en": "still, further",
@@ -96604,6 +97108,24 @@
 "sq": "vazhdoj të notoj",
 "tr": "yüzmeye devam etmek",
 "uk": "пливти далі"
+},
+"weiterverkaufen": {
+"ar": "أعاد البيع",
+"en": "resell",
+"fa": "دوباره فروختن",
+"lemma": "weiterverkaufen",
+"sq": "rishes",
+"tr": "yeniden satmak",
+"uk": "перепродавати"
+},
+"weiterverschenken": {
+"ar": "أهدى لشخص آخر",
+"en": "re-gift, give away to someone else",
+"fa": "به دیگری هدیه دادن",
+"lemma": "weiterverschenken",
+"sq": "ia dhuroj dikujt tjetër",
+"tr": "başkasına hediye etmek",
+"uk": "передаровувати"
 },
 "weiterzuentwickeln": {
 "ar": "تطوّر",
@@ -97027,6 +97549,15 @@
 "sq": "hedh poshtë",
 "tr": "çürütmek",
 "uk": "спростовувати"
+},
+"widerrufen": {
+"ar": "انسحب (من الشراء)",
+"en": "withdraw from, cancel (a purchase)",
+"fa": "انصراف دادن (از خرید)",
+"lemma": "widerrufen",
+"sq": "tërhiqem (nga blerja)",
+"tr": "cayma hakkını kullanmak",
+"uk": "відмовлятися (від покупки)"
 },
 "widersprach": {
 "ar": "اعترض، عارض",
@@ -99080,6 +99611,15 @@
 "tr": "kat edilen",
 "uk": "пройдений, подоланий"
 },
+"zurückgenommen": {
+"ar": "استرجع، قبل الإرجاع",
+"en": "take back",
+"fa": "پس گرفتن",
+"lemma": "zurücknehmen",
+"sq": "marr mbrapsht",
+"tr": "geri almak",
+"uk": "приймати назад"
+},
 "zurückgeschickt": {
 "ar": "أرجع، أعاد إرسال",
 "en": "send back",
@@ -99224,6 +99764,15 @@
 "tr": "geri almak",
 "uk": "приймати назад"
 },
+"zurücknimmt": {
+"ar": "استرجع، قبل الإرجاع",
+"en": "take back",
+"fa": "پس گرفتن",
+"lemma": "zurücknehmen",
+"sq": "marr mbrapsht",
+"tr": "geri almak",
+"uk": "приймати назад"
+},
 "zurückreicht": {
 "ar": "يعود تاريخه إلى",
 "en": "go back, date back",
@@ -99232,6 +99781,15 @@
 "sq": "shtrihem prapa në kohë",
 "tr": "geriye uzanmak",
 "uk": "сягати (в минуле)"
+},
+"zurückschicken": {
+"ar": "أعاد الإرسال",
+"en": "send back",
+"fa": "پس فرستادن",
+"lemma": "zurückschicken",
+"sq": "kthej me postë",
+"tr": "geri göndermek",
+"uk": "відсилати назад"
 },
 "zurückspielte": {
 "ar": "أعاد (الكرة)",

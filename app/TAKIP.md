@@ -194,9 +194,9 @@ Codex yapar, Claude inceler. Ayrıntılar `CODEX_WEBSITE.md` içinde, sırayla:
       sorular, açıklamalar, örnek cevaplar, Lösungen sekmesi
 - [x] W2. Okuma sayfasında (`lesen.html`) konu fotoğrafları ve fotoğrafçı adı
       (24 Aralık, Claude ile birlikte; açılır liste kaldı, fotoğraf metnin üstünde)
-- [ ] W3. Ana sayfada arama ve filtreler: başlık, kelime, dil bilgisi konusu,
+- [x] W3. Ana sayfada arama ve filtreler: başlık, kelime, dil bilgisi konusu,
       hafta içi / hafta sonu, alıştırması olanlar
-- [ ] W4. Kişisel ilerleme: "okundu" işareti, kelime kaydetme, kelime kartları
+- [x] W4. Kişisel ilerleme: "okundu" işareti, kelime kaydetme, kelime kartları
       ile tekrar sayfası (`wiederholen.html`), verileri dışa ve içe aktarma.
       Her şey ziyaretçinin kendi tarayıcısında kalır, hesap yok
 
@@ -224,8 +224,8 @@ Codex yapar, Claude inceler. Ayrıntılar `CODEX_WEBSITE.md` içinde, sırayla:
 | Uygulama 8 | Liste ve okuma ekranında konu fotoğrafları, Unsplash kaynakları, önbellek | bitti (15 Aralık), Claude onayladı; iPhone: fotoğraflar ve kaynaklar görünüyor |
 | Web 1 | Eski 53 dersin alıştırmaları (`CODEX_WEBSITE.md`) | bitti (24 Aralık), Claude inceledi: 3 soruda küçük düzeltme; artık 158 dersin hepsinde alıştırma var |
 | Web 2 | Okuma sayfasında konu fotoğrafları | bitti (24 Aralık), Claude yaptı; masaüstü ve dar ekranda denendi |
-| Web 3 | Ana sayfada arama ve filtreler | başlamadı |
-| Web 4 | Okundu işareti, kelime kaydetme, tekrar sayfası | başlamadı |
+| Web 3 | Ana sayfada arama ve filtreler | bitti (24 Aralık), Codex yaptı, Claude inceledi; dil bilgisi listesi 18 konuya toplandı |
+| Web 4 | Okundu işareti, kelime kaydetme, tekrar sayfası | bitti (24 Aralık), Claude yaptı; tarayıcıda denendi |
 | Spiel 1 | 4 deneme testi (A1, A2, B1, B2) ve `check_spiel.py` (`CODEX_SPIEL.md`) | bitti, Claude onayladı (11 Aralık) |
 | Spiel 2 | Kalan 44 test, A2 düzeltmeleri | bitti, Claude onayladı (48 test, 480 soru) |
 | Spiel 3 | Tahmin edilebilir soruların çeşitlendirilmesi | bitti, Claude onayladı (15 testte 73 soru değişti) |

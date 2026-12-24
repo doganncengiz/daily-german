@@ -255,7 +255,7 @@ template = r'''<!DOCTYPE html>
 <body>
 <main class="wrap">
   <div class="top">
-    <p class="back"><a href="index.html">&larr; Alle Lektionen</a><span>&middot;</span><a href="woerterbuch.html">Wörterbuch</a><span>&middot;</span><a href="verben-mit-praepositionen.html">Verben + Präpositionen</a><span>&middot;</span><a href="sprechen-b2.html">Sprechen B2</a></p>
+    <p class="back"><a href="index.html">&larr; Alle Lektionen</a><span>&middot;</span><a href="woerterbuch.html">Wörterbuch</a><span>&middot;</span><a href="verben-mit-praepositionen.html">Verben + Präpositionen</a><span>&middot;</span><a href="sprechen-b2.html">Sprechen B2</a><span>&middot;</span><a href="wiederholen.html">Wiederholen</a></p>
     <label class="lang">Übersetzung
       <select id="langSelect">
         <option value="en" selected>English</option>

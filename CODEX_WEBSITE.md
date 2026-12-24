@@ -98,7 +98,10 @@ website's `lesen.html` (built by `build_lesen.py`) does not. Add them.
 
 ## Task W3: search and filters on the index page
 
-**Status:** open
+**Status:** done 2026-12-24 by Codex (`REPORT_WEB3.md`), reviewed by Claude: approved.
+Claude changed the grammar dropdown: raw headings almost never repeat (only 7
+appeared twice), so it now lists 18 broad topics (`GRAMMAR_TOPICS` in
+`lesson_index.py`, keyword rules, every lesson has at least one).
 
 The index (`website/index.html`, built in `build_site.py`) lists 158+
 lessons by month. Add search and filters so an older lesson is easy to
@@ -137,7 +140,11 @@ weekend lesson).
 
 ## Task W4: personal progress (done lessons, saved words, flashcards)
 
-**Status:** open. Do this after W3, because it builds on the index data.
+**Status:** done 2026-12-24 by Claude (not Codex): `progress_ui.py`,
+`patch_progress.py`, `build_review.py`, changes in `build_dict.py`,
+`archive.js` and `build_site.py`. Import merges instead of replacing, and the
+export also carries the reader's `dg-lesen-done`. The spec below is kept for
+reference.
 
 All data stays in the visitor's own browser. No accounts, no server.
 

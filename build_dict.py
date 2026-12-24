@@ -3,6 +3,8 @@
 import json, sys
 from pathlib import Path
 
+from progress_ui import BOOKMARK_SVG, CORE_JS, SAVE_CSS
+
 GEN = Path(__file__).parent
 OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else GEN
 vocab = json.loads((GEN / "vocab.json").read_text(encoding="utf-8"))
@@ -24,7 +26,7 @@ rows = []
 for e in vocab:
     tr = {c: e.get(c, "") for c, _, _, _ in LANGS}
     rows.append({"de": e["de"], "erk": e["erk"], "bsp": e["bsp"],
-                 "n": len(e["dates"]), "t": tr})
+                 "n": len(e["dates"]), "t": tr, "d": max(e["dates"]) if e["dates"] else ""})
 
 payload = json.dumps(rows, ensure_ascii=False, separators=(",", ":"))
 opts = "\n".join(
@@ -111,11 +113,12 @@ html = f"""<!DOCTYPE html>
     td.tr{{color:var(--ink);font-weight:600;}}
     td.erk,td.bsp{{font-size:.9rem;}}
   }}
+__DG_CSS__
 </style>
 </head>
 <body>
 <div class="wrap">
-  <p class="back"><a href="index.html">&larr; Alle Lektionen</a><span>&middot;</span><a href="verben-mit-praepositionen.html">Verben + Präpositionen</a><span>&middot;</span><a href="sprechen-b2.html">Sprechen B2</a><span>&middot;</span><a href="lesen.html">Lesen A1–C1</a></p>
+  <p class="back"><a href="index.html">&larr; Alle Lektionen</a><span>&middot;</span><a href="verben-mit-praepositionen.html">Verben + Präpositionen</a><span>&middot;</span><a href="sprechen-b2.html">Sprechen B2</a><span>&middot;</span><a href="lesen.html">Lesen A1–C1</a><span>&middot;</span><a href="wiederholen.html">Wiederholen</a></p>
 
   <div class="meta-row">
     <span class="badge badge-date">{len(rows)} Wörter</span>
@@ -159,6 +162,8 @@ html = f"""<!DOCTYPE html>
 </div>
 
 <script>
+__DG_JS__
+const SAVE_ICON = __DG_ICON__;
 const DATA = {payload};
 const RTL = {json.dumps(rtl)};
 const LABEL = {json.dumps({c: native for c, native, _, _ in LANGS})};
@@ -190,12 +195,13 @@ function render(){{
       ? ` <span class="reps">${{e.n}}&times;</span>` : "";
     const tr = esc(e.t[lang] || "—");
     return `<tr>
-      <td class="de">${{esc(e.de)}}${{reps}}</td>
+      <td class="de">${{esc(e.de)}}${{reps}} <button type="button" class="dg-save" data-de="${{esc(e.de)}}" data-date="${{e.d}}" aria-pressed="false" aria-label="Wort speichern">${{SAVE_ICON}}</button></td>
       <td class="tr"${{isRtl ? ' dir="rtl" lang="' + lang + '"' : ""}}>${{tr}}</td>
       <td class="erk">${{esc(e.erk)}}</td>
       <td class="bsp">${{esc(e.bsp)}}</td>
     </tr>`;
   }}).join("") : `<tr><td colspan="4" class="empty">Keine Treffer.</td></tr>`;
+  dgProgress.syncButtons(body);
 
   count.textContent = term
     ? `${{hits.length}} von ${{DATA.length}} Wörtern`
@@ -217,5 +223,7 @@ render();
 </body>
 </html>
 """
+html = (html.replace("__DG_CSS__", SAVE_CSS).replace("__DG_JS__", CORE_JS)
+        .replace("__DG_ICON__", json.dumps(BOOKMARK_SVG)))
 (OUT / "woerterbuch.html").write_text(html, encoding="utf-8")
 print(f"woerterbuch.html -> {OUT}  ({len(rows)} entries)")

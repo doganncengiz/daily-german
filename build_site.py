@@ -11,6 +11,8 @@ Re-run any time after new lessons are added.
 import re, shutil, sys
 from pathlib import Path
 from datetime import date
+from html import escape
+from lesson_index import lesson_data, lesson_json
 
 BASE = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 LESSON_DIR = BASE / "lektionen" if (BASE / "lektionen").is_dir() else BASE
@@ -28,9 +30,9 @@ for f in sorted(LESSON_DIR.glob("German_Lesson_*.html")):
         continue
     y, mo, d = (int(x) for x in m.groups())
     html = f.read_text(encoding="utf-8", errors="replace")
-    t = re.search(r'<h2 class="heading">(.*?)</h2>', html, re.S)
-    title = re.sub(r"<[^>]+>", "", t.group(1)).strip() if t else f.stem
-    lessons.append({"file": f, "date": date(y, mo, d), "title": title})
+    day = date(y, mo, d)
+    data = lesson_data(html, day, Path(__file__).parent / "uebungen", BASE / "audio")
+    lessons.append({"file": f, "date": day, "title": escape(data["title"]), "data": data})
 
 lessons.sort(key=lambda x: x["date"], reverse=True)
 
@@ -40,7 +42,8 @@ BACK_LINK = (
     '<a href="woerterbuch.html">Wörterbuch</a><span>&middot;</span>'
     '<a href="verben-mit-praepositionen.html">Verben + Präpositionen</a><span>&middot;</span>'
     '<a href="sprechen-b2.html">Sprechen B2</a><span>&middot;</span>'
-    '<a href="lesen.html">Lesen A1–C1</a></p>'
+    '<a href="lesen.html">Lesen A1–C1</a><span>&middot;</span>'
+    '<a href="wiederholen.html">Wiederholen</a></p>'
 )
 VIEWPORT = '<meta name="viewport" content="width=device-width, initial-scale=1">'
 FONT_LINKS = (
@@ -128,6 +131,7 @@ if newest:
         f'</a>'
     )
 
+archive_js = (Path(__file__).parent / "archive.js").read_text(encoding="utf-8")
 index = f"""<!DOCTYPE html>
 <html lang="de">
 <head>
@@ -149,7 +153,7 @@ index = f"""<!DOCTYPE html>
   body{{font-family:var(--sans);background:var(--page-bg);-webkit-font-smoothing:antialiased;
     color:var(--body-text);margin:0;padding:26px 24px 80px;}}
   .wrap{{max-width:760px;margin:0 auto;}}
-  a:focus-visible{{outline:2px solid var(--accent);outline-offset:2px;}}
+  :focus-visible{{outline:2px solid var(--accent);outline-offset:2px;}}
   .meta-row{{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:14px;}}
   .badge{{display:inline-block;font-size:.72rem;font-weight:700;text-transform:uppercase;
     letter-spacing:.12em;}}
@@ -198,6 +202,29 @@ index = f"""<!DOCTYPE html>
   a.latest:hover .lt{{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;}}
 
   .wrap > .label{{margin:0;padding-top:16px;border-top:3px solid var(--rule);}}
+  #filters{{margin:14px 0 22px;}}
+  #filters input,#filters select,#filters button,#reset{{font:inherit;color:var(--ink);
+    background:white;border:1px solid var(--border);border-radius:4px;min-height:44px;}}
+  #filters input{{width:100%;font-size:16px;padding:10px 12px;border-color:var(--muted);}}
+  .filter-row,.chips{{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}}
+  .filter-row{{margin-top:10px;}}
+  #filters select{{flex:1;min-width:0;padding:0 10px;cursor:pointer;text-overflow:ellipsis;}}
+  #filters button,#reset{{padding:8px 14px;cursor:pointer;font-size:.88rem;font-weight:600;}}
+  #filters button{{border-radius:24px;}}
+  #filters button:hover,#filters select:hover,#reset:hover{{border-color:var(--ink);background:var(--accent-bg);}}
+  #filters [aria-pressed="true"],#filters [aria-pressed="true"]:hover,#reset{{background:var(--ink);color:white;}}
+  #reset:hover{{color:var(--ink);}}
+  #reset{{margin-top:14px;}}
+  .tools a.review{{grid-column:1/-1;}}
+  .progress-line{{margin:12px 0 0;font-size:.9rem;font-weight:600;color:var(--good,#2f6b3a);}}
+  .done-mark{{margin-left:8px;color:#2f6b3a;font-weight:700;}}
+  .sr-only{{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}}
+  .match{{display:block;font-size:.88rem;line-height:1.5;color:var(--muted);margin-top:4px;overflow-wrap:anywhere;}}
+  @media (max-width:760px){{
+    #filters select{{flex-basis:100%;width:100%;font-size:16px;}}
+    .chips{{width:100%;gap:5px;}}
+    #filters button{{flex:auto;padding:7px 8px;font-size:.84rem;}}
+  }}
   .month{{font-family:var(--serif);font-size:1.25rem;font-weight:700;color:var(--heading);
     margin:22px 0 4px;padding-bottom:8px;border-bottom:1px solid var(--rule);}}
   .archive-label{{margin:44px 0 0;padding-top:16px;border-top:3px solid var(--rule);color:var(--accent);
@@ -285,16 +312,46 @@ index = f"""<!DOCTYPE html>
     <span class="rd">Kurze Texte von A1 bis C1 &middot; markierte Wörter antippen
     &middot; drei Fragen mit sofortigem Feedback</span>
   </a>
+
+  <a class="lesen review" href="wiederholen.html">
+    <span class="label">Wiederholen</span>
+    <span class="rt">Gespeicherte Wörter mit Karteikarten üben</span>
+    <span class="rd" id="review-info">Wörter in den Lektionen mit dem Lesezeichen speichern
+    &middot; was du weißt, kommt später wieder</span>
+  </a>
   </div>
 
   {latest_block}
 
   <span class="label">Archiv</span>
-  {listing}
+  <p id="progress-line" class="progress-line" hidden></p>
+  <div id="filters" role="search" aria-label="Lektionen" hidden>
+    <input type="search" id="query" aria-label="Titel, Vokabel oder Grammatik suchen"
+           placeholder="Titel, Vokabel oder Grammatik suchen" autocomplete="off">
+    <div class="filter-row">
+      <div class="chips" role="group" aria-label="Lektionen filtern">
+        <button data-filter="">Alle</button>
+        <button data-filter="tag">Wochentag</button>
+        <button data-filter="wochenende">Wochenende</button>
+        <button data-filter="exercise">Mit Übung</button>
+        <button data-filter="read">Gelesen</button>
+        <button data-filter="unread">Ungelesen</button>
+      </div>
+      <select id="grammar" aria-label="Grammatikthema"><option value="">Grammatikthema</option></select>
+    </div>
+  </div>
+  <div id="months">{listing}</div>
+  <div id="result-count" role="status" aria-atomic="true"></div>
+  <ul id="results" class="lessons" hidden></ul>
+  <button id="reset" hidden>Filter zurücksetzen</button>
 
   <p class="foot">Die Lesetexte sind eigene Zusammenfassungen aktueller
   Nachrichtenmeldungen; die jeweilige Quelle steht am Ende jeder Lektion.</p>
 </div>
+<script type="application/json" id="lesson-data">{lesson_json([L["data"] for L in lessons])}</script>
+<script>
+{archive_js}
+</script>
 </body>
 </html>
 """
@@ -304,7 +361,7 @@ index = f"""<!DOCTYPE html>
 # regenerate the dictionary too, if its generator sits alongside this script
 import subprocess
 _here = Path(__file__).parent
-for _helper in ("build_dict.py", "build_prep_verbs.py", "build_sprechen.py", "build_lesen.py", "patch_vocab_lang.py", "patch_uebung.py", "patch_audio.py"):
+for _helper in ("build_dict.py", "build_prep_verbs.py", "build_sprechen.py", "build_lesen.py", "build_review.py", "patch_vocab_lang.py", "patch_uebung.py", "patch_audio.py", "patch_progress.py"):
     _p = _here / _helper
     if _p.exists():
         subprocess.run([sys.executable, str(_p), str(OUT)], check=True)

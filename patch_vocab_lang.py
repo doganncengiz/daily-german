@@ -7,7 +7,7 @@ so picking a language once applies everywhere.
 """
 import json, re, sys
 from pathlib import Path
-from html import unescape
+from lesson_index import german_word
 
 GEN = Path(__file__).parent
 vocab = {e["de"].lower(): e
@@ -45,13 +45,6 @@ SELECT_CSS = """
   td.meaning[dir="rtl"]{text-align:right;font-size:1rem;}
 """
 
-def clean(cell_html):
-    s = re.sub(r'<span class="rep">.*?</span>', '', cell_html, flags=re.S)
-    # Cross-reference/repetition notes are display annotations, not part of
-    # the dictionary headword. Keep useful forms such as plurals in <i> tags.
-    s = re.sub(r'<i>\((?:Wiederholung|verwandt:).*?</i>', '', s, flags=re.S)
-    return unescape(re.sub(r"<[^>]+>", "", s)).strip()
-
 def patch(path: Path):
     h = path.read_text(encoding="utf-8")
     if 'class="langbar"' in h:
@@ -81,7 +74,7 @@ def patch(path: Path):
         cells = re.findall(r"<td>(.*?)</td>", row, re.S)
         if len(cells) != 4:
             continue
-        de = clean(cells[0])
+        de = german_word(cells[0])
         entry = vocab.get(de.lower())
         if entry:
             row_data = {c: entry.get(c, "") for c, _, _ in langs}
@@ -92,9 +85,12 @@ def patch(path: Path):
         else:
             misses.append(de)
             data.append({c: (cells[1] if c == "en" else "") for c, _, _ in langs})
-        # tag the meaning cell
-        new_row = row.replace(f"<td>{cells[1]}</td>",
-                              f'<td class="meaning" data-i="{idx}">{cells[1]}</td>', 1)
+        # tag the meaning cell: the second <td>, never the German one (they
+        # can be identical, e.g. "hybrid" on 2026-07-12)
+        tds = list(re.finditer(r"<td>(.*?)</td>", row, re.S))
+        second = tds[1]
+        new_row = (row[:second.start()] + f'<td class="meaning" data-i="{idx}">{cells[1]}</td>'
+                   + row[second.end():])
         new_inner = new_inner.replace(row, new_row, 1)
         idx += 1
 

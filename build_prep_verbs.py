@@ -205,7 +205,7 @@ __PREP_CSS__
 </head>
 <body>
 <main class="wrap">
-  <p class="back"><a href="index.html">&larr; Alle Lektionen</a><span>&middot;</span><a href="woerterbuch.html">Wörterbuch</a><span>&middot;</span><a href="sprechen-b2.html">Sprechen B2</a><span>&middot;</span><a href="lesen.html">Lesen A1–C1</a></p>
+  <p class="back"><a href="index.html">&larr; Alle Lektionen</a><span>&middot;</span><a href="woerterbuch.html">Wörterbuch</a><span>&middot;</span><a href="sprechen-b2.html">Sprechen B2</a><span>&middot;</span><a href="lesen.html">Lesen A1–C1</a><span>&middot;</span><a href="wiederholen.html">Wiederholen</a></p>
   <div class="meta-row"><span class="badge">__COUNT__ Verbindungen</span><span class="badge">__PREP_COUNT__ Präpositionen</span></div>
   <h1>Verben mit Präpositionen</h1>
   <p class="intro">Schlage feste Verbindungen nach, vergleiche Präteritum und Perfekt und öffne zu jedem Verb drei Beispiele. Im 10er-Spiel wählst du die passende Präposition und den richtigen Kasus.</p>

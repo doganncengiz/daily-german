@@ -300,6 +300,11 @@ audio/manifest.json             generated fingerprints that keep MP3 narration i
 convert_md_lessons.py           one-off/rerunnable: turns a lektionen/German_Lesson_*.md into the standard *.html format (see below)
 website/                        GENERATED OUTPUT — this is what would be uploaded to a static host
 CODEX_WEBSITE.md                Codex specs for the website update (W1-W4: old exercises, reader photos, search, progress)
+lesson_index.py                 lesson metadata for the index search (title, words, grammar headings, GRAMMAR_TOPICS) and the shared headword cleanup
+archive.js                      index search/filter script, inlined into index.html by build_site.py
+progress_ui.py                  shared localStorage helpers for personal progress (dg-done, dg-saved), bookmark button
+patch_progress.py               adds the "Als gelesen markieren" toggle and a bookmark per vocab row to every lesson (mutates website/*.html)
+build_review.py                 generates website/wiederholen.html (flashcards for saved words, export/import)
 PROMPTS.md                      ready-to-paste prompts: ChatGPT translation/text QA, Claude Design visual-design prompt
 README.md                       short project/build/publishing overview for GitHub
 .github/workflows/pages.yml     builds the site and deploys website/ to GitHub Pages
@@ -623,7 +628,9 @@ Design prompt; keep both in sync if either changes.)
   `dir="rtl"` and stay right-aligned.
 - **Language selection is shared via `localStorage["dg-lang"]`** across the
   dictionary page and every lesson's vocab table. Don't change this key or
-  the mechanism. Lessons before 2026-09-17 expose the six fully backfilled
+  the mechanism. Personal progress uses `dg-done` (read lesson dates) and
+  `dg-saved` (saved words `{de, date, added, box, due}`, Leitner boxes 1–5);
+  see `progress_ui.py`. The index remembers its filter in `dg-index-filter`. Lessons before 2026-09-17 expose the six fully backfilled
   languages; lessons from that date onward also expose Spanish, French, and
   Italian.
 - **Tabs swap a CSS `active` class**, no page reload, no routing. Tab order
@@ -656,10 +663,9 @@ Roughly in priority order for reaching the "read + do an exercise" goal:
 3. **No automated verification.** Testing is manual: open the generated file
    in a browser. If you add JS logic (new exercise types etc.), sanity-check
    it in a real browser before calling it done.
-4. **Website update planned (2026-12-24, user-approved):** exercises for
-   the 53 older lessons, topic photos on `lesen.html`, search and filters
-   on the index, and personal progress (done lessons, saved words, a
-   flashcard review page). Specs for Codex: `CODEX_WEBSITE.md`, tasks W1–W4.
+4. ~~Website update W1–W4~~ — done 2026-12-24 (`CODEX_WEBSITE.md`): older
+   exercises, reader photos, index search and grammar-topic filter, personal
+   progress (done lessons, saved words, `wiederholen.html`).
 5. **`material/` (coursebook photos + teacher's notes) isn't connected to
    the site at all.** It's unsorted (screenshots aren't labeled by page
    number) and untranscribed. Whether/how it should feed into `vocab.json`

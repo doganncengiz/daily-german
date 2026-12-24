@@ -15325,7 +15325,8 @@
     "erk": "Eine Tanne mit weichen Nadeln, der beliebteste Weihnachtsbaum in Deutschland.",
     "bsp": "Die Nordmanntanne hat einen Marktanteil von knapp 80 Prozent.",
     "dates": [
-      "2026-11-28"
+      "2026-11-28",
+      "2026-12-27"
     ],
     "sq": "bredhi Nordmann",
     "tr": "Nordmann köknarı",
@@ -19148,5 +19149,56 @@
     "es": "la gran esperanza",
     "fr": "le grand espoir",
     "it": "la grande speranza"
+  },
+  {
+    "de": "entsorgen",
+    "en": "to dispose of",
+    "erk": "Etwas, das man nicht mehr braucht, richtig wegwerfen oder abgeben.",
+    "bsp": "Im Januar kann man den Weihnachtsbaum in vielen Städten kostenlos entsorgen.",
+    "dates": [
+      "2026-12-27"
+    ],
+    "sq": "hedh si mbeturinë, asgjësoj",
+    "tr": "(atığı) bertaraf etmek",
+    "uk": "утилізувати",
+    "ar": "يتخلّص من",
+    "fa": "دور انداختن، دفع کردن",
+    "es": "desechar, deshacerse de",
+    "fr": "se débarrasser de",
+    "it": "smaltire"
+  },
+  {
+    "de": "abschmücken",
+    "en": "to take the decorations off",
+    "erk": "Den Schmuck, zum Beispiel vom Weihnachtsbaum, wieder abnehmen.",
+    "bsp": "Vor der Abholung muss man den Baum vollständig abschmücken.",
+    "dates": [
+      "2026-12-27"
+    ],
+    "sq": "heq zbukurimet",
+    "tr": "süsleri çıkarmak",
+    "uk": "знімати прикраси",
+    "ar": "يزيل الزينة",
+    "fa": "تزئینات را برداشتن",
+    "es": "quitar los adornos",
+    "fr": "enlever les décorations",
+    "it": "togliere le decorazioni"
+  },
+  {
+    "de": "der Straßenrand",
+    "en": "roadside, curb",
+    "erk": "Der Platz direkt neben der Straße.",
+    "bsp": "Der Baum kommt am Abend vorher an den Straßenrand.",
+    "dates": [
+      "2026-12-27"
+    ],
+    "sq": "buza e rrugës",
+    "tr": "yol kenarı",
+    "uk": "узбіччя, край дороги",
+    "ar": "جانب الطريق",
+    "fa": "کنار خیابان",
+    "es": "el borde de la calle",
+    "fr": "le bord de la route",
+    "it": "il bordo della strada"
   }
 ]

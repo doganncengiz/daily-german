@@ -59,6 +59,26 @@
       ],
       "c": 2,
       "why": "Den Gesamtsieg holt <b>nicht, wer die meisten Duelle gewinnt, sondern wer nach allen vier Schanzen die meisten Punkte hat</b>. Oberstdorf ist nur die erste von vier Stationen."
+    },
+    {
+      "q": "Ab wann holt die Stadtreinigung in Hamburg die Weihnachtsbäume ab?",
+      "o": [
+        "Ab dem 9. Januar.",
+        "Ab dem 4. Januar.",
+        "Ab dem 7. Januar."
+      ],
+      "c": 1,
+      "why": "In Hamburg beginnt die Abholung <b>am 4. Januar</b>. Der 9. Januar ist der Start in Berlin, und ab dem 7. Januar gibt es in München die Sammelplätze."
+    },
+    {
+      "q": "Was muss man tun, bevor man den Baum an den Straßenrand legt?",
+      "o": [
+        "Ihn in einen Plastiksack packen.",
+        "Ihn in kleine Stücke schneiden.",
+        "Ihn vollständig abschmücken."
+      ],
+      "c": 2,
+      "why": "Der Baum muss <b>vollständig abgeschmückt</b> sein: Kugeln, Lichterketten und Lametta müssen ab. Einen Plastiksack soll man gerade nicht benutzen, und vom Zerschneiden steht nichts im Text."
     }
   ],
   "schreib": [

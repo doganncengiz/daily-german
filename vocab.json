@@ -17744,7 +17744,8 @@
     "erk": "Ein Papier oder eine Karte, mit der man in einem Geschäft für einen bestimmten Betrag einkaufen kann.",
     "bsp": "Gutscheine sind als Geschenk sehr beliebt.",
     "dates": [
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-26"
     ],
     "sq": "kuponi, karta dhuratë",
     "tr": "hediye çeki",
@@ -19200,5 +19201,73 @@
     "es": "el borde de la calle",
     "fr": "le bord de la route",
     "it": "il bordo della strada"
+  },
+  {
+    "de": "die Verjährung",
+    "en": "limitation period, expiry of a claim",
+    "erk": "Nach einer bestimmten Zeit hat man kein Recht mehr, etwas zu verlangen.",
+    "bsp": "Wegen der Verjährung gilt ein Gutschein meist drei Jahre lang.",
+    "dates": [
+      "2026-12-26"
+    ],
+    "sq": "parashkrimi",
+    "tr": "zamanaşımı",
+    "uk": "строк давності",
+    "ar": "التقادم",
+    "fa": "مرور زمان (قانونی)",
+    "es": "la prescripción",
+    "fr": "la prescription",
+    "it": "la prescrizione"
+  },
+  {
+    "de": "einlösen",
+    "en": "to redeem (a voucher)",
+    "erk": "Einen Gutschein benutzen und dafür eine Ware oder Leistung bekommen.",
+    "bsp": "Eine Gutscheinkarte von 2023 kann man noch bis Ende 2026 einlösen.",
+    "dates": [
+      "2026-12-26"
+    ],
+    "sq": "shfrytëzoj (një kupon)",
+    "tr": "(kuponu) kullanmak",
+    "uk": "використати (ваучер)",
+    "ar": "يستخدم (قسيمة)",
+    "fa": "استفاده کردن از (کارت هدیه)",
+    "es": "canjear",
+    "fr": "utiliser (un bon d'achat)",
+    "it": "utilizzare (un buono)"
+  },
+  {
+    "de": "das Kleingedruckte",
+    "en": "the small print",
+    "erk": "Die Regeln eines Vertrags, oft in sehr kleiner Schrift.",
+    "bsp": "Lies vor dem Kauf auch das Kleingedruckte.",
+    "dates": [
+      "2026-12-26"
+    ],
+    "sq": "shkrimi i vogël (kushtet e kontratës)",
+    "tr": "küçük puntolu şartlar",
+    "uk": "дрібний шрифт (умови договору)",
+    "ar": "الشروط المكتوبة بخط صغير",
+    "fa": "ریزنویس‌های قرارداد",
+    "es": "la letra pequeña",
+    "fr": "les petits caractères",
+    "it": "le clausole in piccolo"
+  },
+  {
+    "de": "unwirksam",
+    "en": "invalid, legally ineffective",
+    "erk": "Eine Regel gilt rechtlich nicht.",
+    "bsp": "Eine Frist von nur einem Jahr ist oft unwirksam.",
+    "dates": [
+      "2026-12-26"
+    ],
+    "sq": "i pavlefshëm",
+    "tr": "geçersiz",
+    "uk": "недійсний",
+    "ar": "باطل",
+    "fa": "بی‌اعتبار",
+    "es": "nulo, sin efecto",
+    "fr": "nul, sans effet",
+    "it": "nullo, inefficace"
   }
 ]

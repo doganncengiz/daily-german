@@ -59,6 +59,26 @@
       ],
       "c": 1,
       "why": "Clemens <b>verlor noch 2:3, nachdem er schon 2:0 geführt hatte</b>. Gegen Arihara gewann Niko Springer, und gegen Rob Cross schied Ricardo Pietreczko aus."
+    },
+    {
+      "q": "Bis wann kann man einen Gutschein aus dem Jahr 2023 in der Regel einlösen?",
+      "o": [
+        "Bis Ende 2026.",
+        "Bis Ende 2025.",
+        "Genau drei Jahre nach dem Kaufdatum."
+      ],
+      "c": 0,
+      "why": "Die Frist von drei Jahren beginnt <b>erst am Ende des Kaufjahres</b>. Ein Gutschein von 2023 gilt deshalb bis <b>Ende 2026</b>, nicht genau drei Jahre ab dem Kauftag."
+    },
+    {
+      "q": "Was gilt, wenn ein Geschäft bei einem Geldwert-Gutschein nur ein Jahr Frist ins Kleingedruckte schreibt?",
+      "o": [
+        "Man muss den Gutschein dann innerhalb eines Jahres einlösen.",
+        "Die Frist ist nach Ansicht der Verbraucherzentralen unwirksam; es gelten drei Jahre.",
+        "Der Gutschein ist sofort ungültig."
+      ],
+      "c": 1,
+      "why": "Eine Frist von nur einem Jahr ist bei einem reinen Geldwert-Gutschein laut Verbraucherzentralen <b>unwirksam</b>. Dann gelten wieder <b>die drei Jahre</b>."
     }
   ],
   "schreib": [

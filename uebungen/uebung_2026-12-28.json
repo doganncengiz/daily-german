@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "Wie viel kostet eine Postkarte innerhalb Deutschlands ab dem 1. Januar?",
+      "o": [
+        "0,95 Euro, denn nur Briefe werden teurer.",
+        "2,35 Euro, so viel wie ein Großbrief.",
+        "1,15 Euro, so viel wie ein Standardbrief."
+      ],
+      "c": 2,
+      "why": "Für eine Postkarte zahlt man <b>genauso viel wie für einen Standardbrief</b>, also 1,15 Euro. 0,95 Euro ist der alte Preis, und 2,35 Euro kostet in Zukunft der Großbrief."
+    },
+    {
+      "q": "Warum wird das Porto laut Text teurer?",
+      "o": [
+        "Weil die Post viel mehr Briefe transportieren muss als früher.",
+        "Weil es immer weniger Briefe gibt, die Arbeit aber bleibt.",
+        "Weil die alten Briefmarken nicht mehr gültig sind."
+      ],
+      "c": 1,
+      "why": "Die Zahl der Briefe ist <b>von rund 16,9 auf etwa 9,4 Milliarden gesunken</b>, aber die Briefkästen müssen trotzdem geleert werden. „Mehr Briefe“ ist also genau das Gegenteil. Und die alten Marken bleiben laut Text gültig."
+    },
+    {
+      "q": "Was soll man mit einer alten 95-Cent-Marke machen, wenn man im Januar einen Standardbrief verschickt?",
+      "o": [
+        "Eine Ergänzungsmarke für 20 Cent dazukleben.",
+        "Sie bis Silvester in der Filiale umtauschen.",
+        "Sie allein benutzen, weil sie 2027 automatisch 1,15 Euro wert ist."
+      ],
+      "c": 0,
+      "why": "Man klebt <b>die Differenz von 20 Cent</b> dazu. Von einem Umtausch steht nichts im Text, denn die Marken bleiben gültig. Sie sind aber auch 2027 <i>genau 95 Cent</i> wert, allein reicht eine Marke also nicht."
+    }
+  ],
+  "schreib": [
+    "Der Standardbrief wird <b>um 20 Cent</b> teurer. Der Preis für den Großbrief steigt <b>von 1,80 auf 2,35 Euro</b>. Mein Handyvertrag ist <b>um fünf Euro</b> billiger geworden. <span class=\"hint\">„um“ = Unterschied, „auf“ = neuer Preis. „steigt auf 20 Cent“ wäre falsch.</span>",
+    "<b>Je früher</b> man bestellt, <b>desto günstiger ist</b> es. <b>Je schwerer</b> das Paket ist, <b>desto höher ist</b> das Porto. <b>Je mehr</b> ich übe, <b>desto sicherer spreche</b> ich. <span class=\"hint\">Im „je“-Satz steht das Verb am Ende, nach „desto“ + Komparativ kommt es sofort. Achtung: hoch → höher, viel → mehr.</span>",
+    "Hallo Mia, kauf bitte nicht so viele Marken, <b>das bringt nichts</b>! Sie bleiben zwar <b>gültig</b>, sind aber auch im Januar nur 95 Cent wert. Du musst dann trotzdem 20 Cent dazukleben. Schick deine Karten lieber noch vor Silvester ab. <span class=\"hint\">„gültig sein“ oder „gültig bleiben“, nicht „gültig haben“.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Zuletzt habe ich … einen Brief / eine Karte verschickt.",
+      "Mit der Post schicke ich nur noch …, alles andere …",
+      "In meinem Heimatland ist es üblich, … zu …",
+      "Ich finde das Porto (zu) teuer / in Ordnung, weil …",
+      "Je …, desto …"
+    ],
+    "modell": "Zuletzt habe ich im Dezember eine Karte verschickt, und zwar an meine Tante. Sie freut sich immer sehr, wenn etwas Persönliches im Briefkasten liegt. <b>Briefmarken</b> kaufe ich in der <b>Filiale</b> bei mir um die Ecke, meistens einen kleinen <b>Vorrat</b>. Rechnungen und Kündigungen schicke ich aber lieber per E-Mail, das geht schneller. In meinem Heimatland schreibt fast niemand mehr Briefe, dort läuft alles über das Handy. Das neue <b>Porto</b> finde ich ziemlich hoch, aber für zwei oder drei Karten im Jahr ist es in Ordnung."
+  }
+}

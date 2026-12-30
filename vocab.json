@@ -5228,13 +5228,17 @@
     "erk": "Daten genau prüfen und Ergebnisse daraus ziehen.",
     "bsp": "Das Team wertet die Verkaufszahlen jede Woche aus.",
     "dates": [
-      "2026-07-09"
+      "2026-07-09",
+      "2026-12-29"
     ],
     "sq": "të analizosh, të vlerësosh",
     "tr": "analiz etmek, değerlendirmek",
     "uk": "аналізувати, оцінювати",
     "ar": "يُحلّل، يُقيّم",
-    "fa": "تحلیل و ارزیابی کردن"
+    "fa": "تحلیل و ارزیابی کردن",
+    "es": "analizar, evaluar",
+    "fr": "analyser, évaluer",
+    "it": "analizzare, valutare"
   },
   {
     "de": "der Wandel",
@@ -9923,7 +9927,9 @@
     "erk": "Noch nicht endgültig; die Zahlen können sich noch ändern.",
     "bsp": "Das vorläufige Ergebnis wird später noch geprüft.",
     "dates": [
-      "2026-10-13"
+      "2026-10-13",
+      "2026-12-28",
+      "2026-12-30"
     ],
     "sq": "i përkohshëm, paraprak",
     "tr": "geçici, ön",
@@ -17370,7 +17376,8 @@
     "erk": "Etwas darf man offiziell noch benutzen.",
     "bsp": "Die alten Euro-Scheine bleiben gültig.",
     "dates": [
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-28"
     ],
     "sq": "i vlefshëm",
     "tr": "geçerli",
@@ -18171,7 +18178,8 @@
     "erk": "Etwas bleibt sehr lange und geht nicht leicht weg.",
     "bsp": "Die Tradition hält sich hartnäckig.",
     "dates": [
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-29"
     ],
     "sq": "këmbëngulës, i qëndrueshëm",
     "tr": "inatçı, kalıcı",
@@ -18409,7 +18417,8 @@
     "erk": "Wasser, das vom Himmel fällt: Regen, Schnee oder Hagel.",
     "bsp": "In Berlin rechnet man mit gelegentlichem Niederschlag.",
     "dates": [
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-30"
     ],
     "sq": "reshjet",
     "tr": "yağış",
@@ -19269,5 +19278,345 @@
     "es": "nulo, sin efecto",
     "fr": "nul, sans effet",
     "it": "nullo, inefficace"
+  },
+  {
+    "de": "das Porto",
+    "en": "postage",
+    "erk": "Das Geld, das man für das Verschicken von Briefen und Paketen bezahlt.",
+    "bsp": "Das Porto für einen Standardbrief steigt auf 1,15 Euro.",
+    "dates": [
+      "2026-12-28"
+    ],
+    "sq": "tarifa postare",
+    "tr": "posta ücreti",
+    "uk": "поштовий тариф, вартість пересилання",
+    "ar": "أجرة البريد",
+    "fa": "هزینه پست",
+    "es": "el franqueo",
+    "fr": "les frais de port, l'affranchissement",
+    "it": "l'affrancatura, le spese postali"
+  },
+  {
+    "de": "die Briefmarke",
+    "en": "(postage) stamp",
+    "erk": "Ein kleines Stück Papier, das man auf den Brief klebt, um das Verschicken zu bezahlen.",
+    "bsp": "Hast du noch eine Briefmarke für mich?",
+    "dates": [
+      "2026-12-28"
+    ],
+    "sq": "pulla postare",
+    "tr": "posta pulu",
+    "uk": "поштова марка",
+    "ar": "طابع بريدي",
+    "fa": "تمبر",
+    "es": "el sello",
+    "fr": "le timbre",
+    "it": "il francobollo"
+  },
+  {
+    "de": "frankieren",
+    "en": "to put postage on (a letter or parcel)",
+    "erk": "Das Porto für einen Brief oder ein Paket bezahlen, zum Beispiel mit einer Marke.",
+    "bsp": "Päckchen kann man bequem online frankieren.",
+    "dates": [
+      "2026-12-28"
+    ],
+    "sq": "paguaj tarifën postare (me pullë)",
+    "tr": "(mektuba) pul yapıştırmak, posta ücretini ödemek",
+    "uk": "оплачувати пересилання, наклеювати марку",
+    "ar": "يدفع أجرة البريد (بطابع)",
+    "fa": "تمبر زدن، پرداختن هزینه پست",
+    "es": "franquear",
+    "fr": "affranchir",
+    "it": "affrancare"
+  },
+  {
+    "de": "die Filiale",
+    "en": "branch (of a shop, bank or post office)",
+    "erk": "Eines von mehreren Geschäften oder Büros derselben Firma.",
+    "bsp": "Die nächste Filiale der Post ist im Supermarkt.",
+    "dates": [
+      "2026-12-28"
+    ],
+    "sq": "dega (e një firme)",
+    "tr": "şube",
+    "uk": "філія, відділення",
+    "ar": "الفرع",
+    "fa": "شعبه",
+    "es": "la sucursal",
+    "fr": "la succursale, l'agence",
+    "it": "la filiale, l'ufficio"
+  },
+  {
+    "de": "die Ergänzungsmarke",
+    "en": "additional stamp (to make up the difference)",
+    "erk": "Eine Briefmarke mit kleinem Wert, die man zu einer alten Marke dazuklebt.",
+    "bsp": "Zu der alten Marke brauchst du eine Ergänzungsmarke für 20 Cent.",
+    "dates": [
+      "2026-12-28"
+    ],
+    "sq": "pulla shtesë",
+    "tr": "tamamlayıcı pul",
+    "uk": "додаткова марка",
+    "ar": "طابع إضافي (لإكمال السعر)",
+    "fa": "تمبر تکمیلی",
+    "es": "el sello complementario",
+    "fr": "le timbre complémentaire",
+    "it": "il francobollo integrativo"
+  },
+  {
+    "de": "der Vorrat",
+    "en": "stock, supply",
+    "erk": "Eine größere Menge, die man für später zu Hause hat.",
+    "bsp": "Im Keller haben wir einen Vorrat an Nudeln und Reis.",
+    "dates": [
+      "2026-12-28"
+    ],
+    "sq": "rezerva, furnizimi",
+    "tr": "stok, yedek",
+    "uk": "запас",
+    "ar": "المخزون، المؤونة",
+    "fa": "ذخیره",
+    "es": "la reserva, las provisiones",
+    "fr": "la réserve, la provision",
+    "it": "la scorta"
+  },
+  {
+    "de": "endgültig",
+    "en": "final, definitive",
+    "erk": "So, dass sich nichts mehr ändert.",
+    "bsp": "Die endgültige Entscheidung fällt erst im Frühjahr.",
+    "dates": [
+      "2026-12-28"
+    ],
+    "sq": "përfundimtar",
+    "tr": "kesin, nihai",
+    "uk": "остаточний",
+    "ar": "نهائي",
+    "fa": "نهایی، قطعی",
+    "es": "definitivo",
+    "fr": "définitif",
+    "it": "definitivo"
+  },
+  {
+    "de": "der Vorname",
+    "en": "first name, given name",
+    "erk": "Der persönliche Name, zum Beispiel „Anna“ in „Anna Schmidt“.",
+    "bsp": "Bitte schreiben Sie Vornamen und Nachnamen in das Formular.",
+    "dates": [
+      "2026-12-29"
+    ],
+    "sq": "emri",
+    "tr": "ad, ön ad",
+    "uk": "ім’я",
+    "ar": "الاسم الأول",
+    "fa": "نام کوچک",
+    "es": "el nombre (de pila)",
+    "fr": "le prénom",
+    "it": "il nome (di battesimo)"
+  },
+  {
+    "de": "die Rangliste",
+    "en": "ranking",
+    "erk": "Eine Liste, die zeigt, wer oder was auf Platz 1, 2, 3 usw. steht.",
+    "bsp": "In der Rangliste steht Sophia auf Platz eins.",
+    "dates": [
+      "2026-12-29"
+    ],
+    "sq": "renditja",
+    "tr": "sıralama",
+    "uk": "рейтинг",
+    "ar": "قائمة الترتيب",
+    "fa": "رتبه‌بندی",
+    "es": "la clasificación, el ranking",
+    "fr": "le classement",
+    "it": "la classifica"
+  },
+  {
+    "de": "das Standesamt",
+    "en": "registry office",
+    "erk": "Das Amt, bei dem man eine Geburt meldet oder heiratet.",
+    "bsp": "Die Eltern melden den Namen des Kindes beim Standesamt.",
+    "dates": [
+      "2026-12-29"
+    ],
+    "sq": "zyra e gjendjes civile",
+    "tr": "nüfus ve evlendirme dairesi",
+    "uk": "відділ РАЦС (реєстрація народжень і шлюбів)",
+    "ar": "مكتب الأحوال المدنية",
+    "fa": "ادارهٔ ثبت احوال",
+    "es": "el registro civil",
+    "fr": "le bureau de l’état civil",
+    "it": "l’ufficio di stato civile"
+  },
+  {
+    "de": "die Schreibweise",
+    "en": "spelling, way of writing",
+    "erk": "Wie man ein Wort oder einen Namen schreibt.",
+    "bsp": "Von meinem Namen gibt es drei verschiedene Schreibweisen.",
+    "dates": [
+      "2026-12-29"
+    ],
+    "sq": "mënyra e të shkruarit",
+    "tr": "yazılış, yazım biçimi",
+    "uk": "варіант написання",
+    "ar": "طريقة الكتابة",
+    "fa": "شیوهٔ نوشتن، املا",
+    "es": "la grafía, la forma de escribirlo",
+    "fr": "la graphie, l’orthographe",
+    "it": "la grafia"
+  },
+  {
+    "de": "zäh",
+    "en": "slow to change; tough",
+    "erk": "Etwas ändert sich nur sehr langsam. Auch Fleisch kann zäh sein: Dann ist es schwer zu kauen.",
+    "bsp": "Die Verhandlungen waren zäh und dauerten Monate.",
+    "dates": [
+      "2026-12-29"
+    ],
+    "sq": "që ndryshon ngadalë; i fortë",
+    "tr": "ağır ilerleyen; sert",
+    "uk": "що змінюється повільно; жорсткий",
+    "ar": "بطيء التغيّر؛ قاسٍ",
+    "fa": "کُند و دیرتغییر؛ سفت",
+    "es": "lento, que cambia despacio; duro",
+    "fr": "lent à évoluer ; coriace",
+    "it": "lento a cambiare; duro"
+  },
+  {
+    "de": "einfallslos",
+    "en": "unimaginative",
+    "erk": "Ohne neue oder eigene Ideen.",
+    "bsp": "Schon wieder Socken zum Geburtstag? Das ist aber einfallslos!",
+    "dates": [
+      "2026-12-29"
+    ],
+    "sq": "pa fantazi, pa ide",
+    "tr": "yaratıcı olmayan, hayal gücünden yoksun",
+    "uk": "без фантазії, позбавлений вигадки",
+    "ar": "بلا أفكار مبتكرة",
+    "fa": "بی‌ابتکار، بدون خلاقیت",
+    "es": "poco original, sin imaginación",
+    "fr": "sans imagination",
+    "it": "privo di fantasia"
+  },
+  {
+    "de": "der Zweitname",
+    "en": "middle name, second given name",
+    "erk": "Ein zweiter Vorname, den man im Alltag oft nicht benutzt.",
+    "bsp": "Ihr Zweitname ist Marie, aber das weiß kaum jemand.",
+    "dates": [
+      "2026-12-29"
+    ],
+    "sq": "emri i dytë",
+    "tr": "ikinci ad, göbek adı",
+    "uk": "друге ім’я",
+    "ar": "الاسم الثاني",
+    "fa": "نام دوم",
+    "es": "el segundo nombre",
+    "fr": "le deuxième prénom",
+    "it": "il secondo nome"
+  },
+  {
+    "de": "die Bilanz",
+    "en": "review, (final) balance",
+    "erk": "Ein Rückblick mit den wichtigsten Ergebnissen und Zahlen.",
+    "bsp": "Kurz vor Silvester zieht der Wetterdienst Bilanz.",
+    "dates": [
+      "2026-12-30"
+    ],
+    "sq": "bilanci",
+    "tr": "bilanço, değerlendirme",
+    "uk": "підсумок",
+    "ar": "الحصيلة",
+    "fa": "ترازنامه، جمع‌بندی",
+    "es": "el balance",
+    "fr": "le bilan",
+    "it": "il bilancio"
+  },
+  {
+    "de": "die Messung",
+    "en": "measurement",
+    "erk": "Man stellt mit einem Gerät fest, wie warm, groß oder schwer etwas ist.",
+    "bsp": "Seit Beginn der Messungen im Jahr 1881 war es selten so warm.",
+    "dates": [
+      "2026-12-30"
+    ],
+    "sq": "matja",
+    "tr": "ölçüm",
+    "uk": "вимірювання",
+    "ar": "القياس",
+    "fa": "اندازه‌گیری",
+    "es": "la medición",
+    "fr": "la mesure",
+    "it": "la misurazione"
+  },
+  {
+    "de": "überdurchschnittlich",
+    "en": "above average",
+    "erk": "Mehr oder stärker als normal.",
+    "bsp": "Die Sonne schien 2026 überdurchschnittlich oft.",
+    "dates": [
+      "2026-12-30"
+    ],
+    "sq": "mbi mesataren",
+    "tr": "ortalamanın üstünde",
+    "uk": "вище середнього",
+    "ar": "فوق المتوسط",
+    "fa": "بالاتر از میانگین",
+    "es": "por encima de la media",
+    "fr": "supérieur à la moyenne",
+    "it": "sopra la media"
+  },
+  {
+    "de": "die Sonnenscheindauer",
+    "en": "hours of sunshine",
+    "erk": "Wie viele Stunden die Sonne in einer bestimmten Zeit scheint.",
+    "bsp": "Bei der Sonnenscheindauer gehört 2026 zu den fünf sonnigsten Jahren.",
+    "dates": [
+      "2026-12-30"
+    ],
+    "sq": "kohëzgjatja e diellit",
+    "tr": "güneşlenme süresi",
+    "uk": "тривалість сонячного сяйва",
+    "ar": "مدة سطوع الشمس",
+    "fa": "مدت تابش آفتاب",
+    "es": "las horas de sol",
+    "fr": "la durée d'ensoleillement",
+    "it": "le ore di sole"
+  },
+  {
+    "de": "die Abweichung",
+    "en": "deviation, difference",
+    "erk": "Der Unterschied zu einem normalen oder erwarteten Wert.",
+    "bsp": "Die Abweichung vom langjährigen Mittel lag bei 3,3 Grad.",
+    "dates": [
+      "2026-12-30"
+    ],
+    "sq": "devijimi, ndryshimi",
+    "tr": "sapma",
+    "uk": "відхилення",
+    "ar": "الانحراف",
+    "fa": "انحراف، اختلاف",
+    "es": "la desviación",
+    "fr": "l'écart",
+    "it": "lo scostamento"
+  },
+  {
+    "de": "der Waldbrand",
+    "en": "forest fire, wildfire",
+    "erk": "Ein großes Feuer in einem Wald.",
+    "bsp": "Wegen der Trockenheit gab es im Sommer viele Waldbrände.",
+    "dates": [
+      "2026-12-30"
+    ],
+    "sq": "zjarri në pyll",
+    "tr": "orman yangını",
+    "uk": "лісова пожежа",
+    "ar": "حريق الغابات",
+    "fa": "آتش‌سوزی جنگل",
+    "es": "el incendio forestal",
+    "fr": "le feu de forêt",
+    "it": "l'incendio boschivo"
   }
 ]

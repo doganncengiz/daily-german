@@ -1,0 +1,434 @@
+{
+  "id": "vornamen",
+  "kurz": "Vornamen",
+  "untertitel": "Sophia, Noah und Ida – wie Eltern einen Namen finden",
+  "datum": "2026-12-29",
+  "bereich": "Familie und Lernen",
+  "texte": {
+    "A1": {
+      "titel": "Ein Name für das Baby",
+      "absaetze": [
+        "Elena und Marek bekommen bald ein Baby. Es ist ein Mädchen. Aber das Baby hat noch keinen Namen. Elena sitzt auf dem Sofa und liest ein Buch. In dem Buch stehen viele *Vornamen*.",
+        "Marek mag den Namen Sophia. „Sophia ist schön“, sagt er. Elena sagt: „Ja, aber viele Mädchen heißen Sophia. Im *Kindergarten* gibt es dann vielleicht drei!“ Marek lacht.",
+        "Am Sonntag besuchen sie Elenas Oma. Die Oma ist 85 Jahre alt und heißt Ida. „Ida!“, sagt Elena. „Der Name ist *kurz* und schön.“ Marek findet das auch.",
+        "Im Februar ist das Baby da. Es heißt Ida. Die Oma sieht das Baby und *weint* ein bisschen. Sie ist nicht traurig. Sie ist sehr *glücklich*."
+      ],
+      "woerter": [
+        {
+          "de": "der Vorname",
+          "en": "first name",
+          "tr": "ad, ön ad",
+          "sq": "emri",
+          "uk": "ім’я",
+          "ar": "الاسم الأول",
+          "fa": "نام کوچک"
+        },
+        {
+          "de": "der Kindergarten",
+          "en": "kindergarten, nursery school",
+          "tr": "anaokulu",
+          "sq": "kopshti",
+          "uk": "дитячий садок",
+          "ar": "روضة الأطفال",
+          "fa": "مهدکودک"
+        },
+        {
+          "de": "kurz",
+          "en": "short",
+          "tr": "kısa",
+          "sq": "i shkurtër",
+          "uk": "короткий",
+          "ar": "قصير",
+          "fa": "کوتاه"
+        },
+        {
+          "de": "weinen",
+          "en": "to cry",
+          "tr": "ağlamak",
+          "sq": "qaj",
+          "uk": "плакати",
+          "ar": "يبكي",
+          "fa": "گریه کردن"
+        },
+        {
+          "de": "glücklich",
+          "en": "happy",
+          "tr": "mutlu",
+          "sq": "i lumtur",
+          "uk": "щасливий",
+          "ar": "سعيد",
+          "fa": "خوشحال"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welchen Namen mag Marek zuerst?",
+          "o": [
+            "Ida",
+            "Elena",
+            "Sophia"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie alt ist die Oma?",
+          "o": [
+            "85 Jahre",
+            "58 Jahre",
+            "80 Jahre"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum weint die Oma?",
+          "o": [
+            "Sie ist traurig.",
+            "Sie ist glücklich.",
+            "Sie ist krank."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Zwei Listen am Kühlschrank",
+      "absaetze": [
+        "Elena war *schwanger*, und sie suchte mit Marek einen Namen für ihre Tochter. Das war nicht leicht, weil beide andere Namen mochten. Deshalb schrieb jeder eine Liste. Die zwei Listen hingen am *Kühlschrank*.",
+        "Auf Mareks Liste stand Sophia ganz oben. „Das ist gerade der *beliebteste* Name in Deutschland“, sagte Elena. „Ich möchte nicht, dass in ihrer Klasse drei Kinder so heißen.“ Sie selbst wollte einen *seltenen* Namen, zum Beispiel Philomena. „Das kann doch niemand schreiben!“, sagte Marek.",
+        "Am Sonntag erzählten sie Elenas Oma davon. Die Oma lachte. „Ich heiße Ida“, sagte sie. „Mein Name war lange *altmodisch*. Aber jetzt bekommen wieder viele Babys diesen Namen.“",
+        "Auf dem Weg nach Hause sprachen sie zuerst nicht viel. Dann sagten beide zur gleichen Zeit: „Ida!“ Zu Hause nahm Marek die Listen und warf sie weg. Sie brauchten sie nicht mehr."
+      ],
+      "woerter": [
+        {
+          "de": "schwanger",
+          "en": "pregnant",
+          "tr": "hamile",
+          "sq": "shtatzënë",
+          "uk": "вагітна",
+          "ar": "حامل",
+          "fa": "باردار"
+        },
+        {
+          "de": "der Kühlschrank",
+          "en": "fridge",
+          "tr": "buzdolabı",
+          "sq": "frigoriferi",
+          "uk": "холодильник",
+          "ar": "الثلاجة",
+          "fa": "یخچال"
+        },
+        {
+          "de": "beliebt",
+          "en": "popular",
+          "tr": "sevilen, popüler",
+          "sq": "i pëlqyer, popullor",
+          "uk": "популярний",
+          "ar": "محبوب، شائع",
+          "fa": "محبوب"
+        },
+        {
+          "de": "selten",
+          "en": "rare",
+          "tr": "nadir",
+          "sq": "i rrallë",
+          "uk": "рідкісний",
+          "ar": "نادر",
+          "fa": "کمیاب، نادر"
+        },
+        {
+          "de": "altmodisch",
+          "en": "old-fashioned",
+          "tr": "modası geçmiş",
+          "sq": "i modës së vjetër",
+          "uk": "старомодний",
+          "ar": "قديم الطراز",
+          "fa": "قدیمی، از مد افتاده"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum schrieb jeder eine Liste?",
+          "o": [
+            "Weil beide andere Namen mochten.",
+            "Weil die Oma das wollte.",
+            "Weil sie zwei Kinder bekamen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was sagte Marek über den Namen Philomena?",
+          "o": [
+            "Er ist zu kurz.",
+            "Niemand kann ihn schreiben.",
+            "Viele Kinder heißen so."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was machte Marek am Ende mit den Listen?",
+          "o": [
+            "Er zeigte sie der Oma.",
+            "Er schrieb neue Namen dazu.",
+            "Er warf sie weg."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Alte Namen, neue Babys",
+      "absaetze": [
+        "Als Elena und Marek im Dezember 2026 einen Namen für ihre Tochter suchten, lasen sie im Internet eine neue *Rangliste*. Sie zeigte, welche Vornamen Eltern in Deutschland am häufigsten gewählt hatten. Ganz oben standen Sophia bei den Mädchen und Noah bei den Jungen.",
+        "Elena wunderte sich, denn auch Ida war unter den ersten zehn. So hieß ihre Großmutter. Der Name hatte lange als altmodisch *gegolten*. Doch manche Namen, die früher beliebt waren, kommen nach vielen Jahren zurück. Auch Emma, Clara und Emil sind solche Beispiele. Andere Namen werden dagegen seltener: Tim war seit 1966 immer unter den ersten hundert gewesen, 2026 zum ersten Mal nicht mehr.",
+        "Die Zahlen hatte der Namensforscher Knud Bielefeld gesammelt, weil es keine offizielle Statistik für das ganze Land gibt. Er bekommt sie vor allem von den *Standesämtern*. Das sind die Ämter, die jede Geburt in ein Register *eintragen*.",
+        "Im Februar kam das Mädchen auf die Welt, und seine Eltern nannten es Ida. Dass der Name wieder modern war, *störte* sie nicht. Für sie war er kein Trend, sondern ein Geschenk an die Großmutter, die ihre kleine Urenkelin stolz im Arm hielt."
+      ],
+      "woerter": [
+        {
+          "de": "die Rangliste",
+          "en": "ranking",
+          "tr": "sıralama",
+          "sq": "renditja",
+          "uk": "рейтинг",
+          "ar": "قائمة الترتيب",
+          "fa": "رتبه‌بندی"
+        },
+        {
+          "de": "gelten als (hat gegolten)",
+          "en": "to be considered (as)",
+          "tr": "… sayılmak",
+          "sq": "konsiderohem si",
+          "uk": "вважатися",
+          "ar": "يُعتبر",
+          "fa": "به‌شمار آمدن"
+        },
+        {
+          "de": "das Standesamt",
+          "en": "registry office",
+          "tr": "nüfus ve evlendirme dairesi",
+          "sq": "zyra e gjendjes civile",
+          "uk": "відділ реєстрації народжень і шлюбів",
+          "ar": "مكتب الأحوال المدنية",
+          "fa": "ادارهٔ ثبت احوال"
+        },
+        {
+          "de": "eintragen",
+          "en": "to enter, to register",
+          "tr": "kaydetmek",
+          "sq": "regjistroj",
+          "uk": "записувати, вносити",
+          "ar": "يُسجّل",
+          "fa": "ثبت کردن"
+        },
+        {
+          "de": "stören",
+          "en": "to bother, to disturb",
+          "tr": "rahatsız etmek",
+          "sq": "shqetësoj",
+          "uk": "заважати, турбувати",
+          "ar": "يزعج",
+          "fa": "آزار دادن، مزاحم شدن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum wunderte sich Elena?",
+          "o": [
+            "Der Name Sophia fehlte in der Liste.",
+            "Der Name ihrer Großmutter war wieder beliebt.",
+            "Der Name Tim stand ganz oben."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Woher bekommt Knud Bielefeld die meisten Zahlen?",
+          "o": [
+            "Von den Eltern",
+            "Aus einer offiziellen Statistik",
+            "Von den Standesämtern"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum nannten die Eltern ihre Tochter Ida?",
+          "o": [
+            "Sie wollten der Großmutter eine Freude machen.",
+            "Sie wollten einen modernen Namen.",
+            "Sie kannten keinen anderen Namen."
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Die langsame Mode der Vornamen",
+      "absaetze": [
+        "Wer im Dezember 2026 auf die Liste der beliebtesten Vornamen in Deutschland blickte, erlebte kaum Überraschungen. Bei den Jungen lag Noah wie schon seit 2022 vorn, bei den Mädchen *verteidigte* Sophia den ersten Platz, den sie 2025 zum ersten Mal erreicht hatte. Dahinter folgten Emilia und Emma sowie Matteo und Elias.",
+        "Zusammengestellt wird die Liste von dem Namensforscher Knud Bielefeld. Da es keine offizielle bundesweite Statistik gibt, wertet er seit 2005 Geburtsmeldungen aus. Für 2026 waren es rund 230.000 aus 376 Städten, also mehr als ein Drittel aller Geburten. Namen, die gleich *klingen*, aber unterschiedlich geschrieben werden, zum Beispiel Sofia und Sophia, werden dabei *zusammengefasst*.",
+        "Moden ändern sich bei Vornamen nur langsam. Nach Bielefelds Einschätzung dauert es zehn oder zwanzig Jahre, bis ein Wandel wirklich sichtbar wird. Figuren aus Spielen oder prominente Personen haben dagegen oft weniger *Einfluss*, als man vermutet. So wurden die Namen Jason und Lucia nicht plötzlich häufiger vergeben, obwohl die Hauptfiguren eines bekannten Computerspiels so heißen.",
+        "Trotzdem gibt es Bewegung. Mit Ida und Mathilda schafften es 2026 zwei alte Namen erstmals unter die ersten zehn. Tim hingegen, der seit 1966 zu den hundert häufigsten Namen gehört hatte, *rutschte* auf Platz 124. Für einfallslos hält Bielefeld die Eltern nicht. Auch 2026 tauchten wieder Namen auf, die in seiner Sammlung bis dahin gefehlt hatten. Die meisten Kinder tragen allerdings weiterhin einen bekannten Namen."
+      ],
+      "woerter": [
+        {
+          "de": "verteidigen",
+          "en": "to defend",
+          "tr": "savunmak, korumak",
+          "sq": "mbroj",
+          "uk": "захищати, утримувати",
+          "ar": "يدافع عن، يحافظ على",
+          "fa": "دفاع کردن، حفظ کردن"
+        },
+        {
+          "de": "klingen",
+          "en": "to sound",
+          "tr": "kulağa gelmek, ses vermek",
+          "sq": "tingëlloj",
+          "uk": "звучати",
+          "ar": "يبدو (صوتيًا)",
+          "fa": "به گوش رسیدن"
+        },
+        {
+          "de": "zusammenfassen",
+          "en": "to group together, to combine",
+          "tr": "bir araya toplamak, birleştirmek",
+          "sq": "bashkoj, përmbledh",
+          "uk": "об’єднувати",
+          "ar": "يجمع معًا",
+          "fa": "یک‌جا جمع کردن"
+        },
+        {
+          "de": "der Einfluss",
+          "en": "influence",
+          "tr": "etki",
+          "sq": "ndikimi",
+          "uk": "вплив",
+          "ar": "التأثير",
+          "fa": "تأثیر"
+        },
+        {
+          "de": "rutschen",
+          "en": "to slip, to slide",
+          "tr": "kaymak, gerilemek",
+          "sq": "rrëshqas, bie",
+          "uk": "сповзати, опускатися",
+          "ar": "ينزلق، يتراجع",
+          "fa": "سُر خوردن، پایین رفتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie geht Bielefeld mit Sofia und Sophia um?",
+          "o": [
+            "Er lässt die seltenere Form weg.",
+            "Er führt sie auf zwei Plätzen.",
+            "Er zählt sie als einen Namen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was zeigt das Beispiel Jason und Lucia?",
+          "o": [
+            "Bekannte Figuren verändern die Namenswahl oft kaum.",
+            "Computerspiele bestimmen die Namensmode.",
+            "Eltern vermeiden Namen aus Spielen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was geschah 2026 mit dem Namen Tim?",
+          "o": [
+            "Er kam unter die ersten zehn.",
+            "Er fiel aus den ersten hundert.",
+            "Er verschwand ganz aus der Sammlung."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Von Ursula zu Sophia",
+      "absaetze": [
+        "So persönlich die Wahl eines Vornamens auch sein mag, sie fällt erstaunlich oft ähnlich aus wie die der Nachbarn. Manche Eltern sind überzeugt, etwas Besonderes gefunden zu haben, und stellen auf dem Spielplatz *verblüfft* fest, dass sich auf ihren Ruf hin gleich zwei Kinder umdrehen.",
+        "Wie stark Namen Moden unterliegen, zeigt der Vergleich über ein Jahrhundert. 1926 führten Ursula, Helga und Gerda die Liste der Mädchennamen an, bei den Jungen waren es Hans, Günther und Karl. Hundert Jahre später standen Sophia, Emilia und Emma sowie Noah, Matteo und Elias an der Spitze. Bevorzugt werden inzwischen kurze Namen mit vielen Vokalen; bei den Mädchen enden fast alle vorderen Namen auf a. Dass es Ausnahmen gibt, beweist Paul, der sich in dieser Zeit von Platz 24 auf Platz 10 verbesserte.",
+        "Solche Moden sind allerdings, wie es der Namensforscher Knud Bielefeld ausdrückt, „sehr zäh“. Es könne zehn oder zwanzig Jahre dauern, bis sich tatsächlich etwas verschiebe. Umso bemerkenswerter ist, dass Ida und Mathilda 2026 erstmals unter die ersten zehn *vorstießen*. Beide Namen galten lange als *verstaubt*, ehe Eltern sie wiederentdeckten. Das Gegenstück bildet Tim: Sechs Jahrzehnte lang war er aus den ersten hundert nicht *wegzudenken*, nun fand er sich auf Platz 124 wieder.",
+        "Einheitlich ist das Bild dennoch nicht. In Ostdeutschland haben traditionelle Namen einen höheren *Stellenwert* als in anderen Regionen, und wer unter den seltenen Namen sucht, stößt auf Ungewohntes wie Lioran oder Zivon. Den Vorwurf, Eltern seien einfallslos, weist Bielefeld denn auch zurück. Die große Mehrheit greift gleichwohl zu Bewährtem. Besonders beständig zeigt sich das bei den Zweitnamen, die im Alltag kaum jemand zu hören bekommt: Dort liegen seit 2005 Sophie und Marie sowie Alexander und Maximilian vorn."
+      ],
+      "woerter": [
+        {
+          "de": "verblüfft",
+          "en": "astonished, taken aback",
+          "tr": "şaşkın, hayretle",
+          "sq": "i habitur",
+          "uk": "вражений, здивований",
+          "ar": "مندهش",
+          "fa": "حیرت‌زده"
+        },
+        {
+          "de": "vorstoßen (stieß vor)",
+          "en": "to advance, to push forward",
+          "tr": "ilerlemek, yükselmek",
+          "sq": "depërtoj, avancoj",
+          "uk": "прориватися, просуватися",
+          "ar": "يتقدّم، يقتحم",
+          "fa": "پیشروی کردن، راه یافتن"
+        },
+        {
+          "de": "verstaubt",
+          "en": "dusty; outdated",
+          "tr": "tozlu; modası geçmiş",
+          "sq": "i pluhurosur; i vjetruar",
+          "uk": "запилений; застарілий",
+          "ar": "مغبرّ؛ عفا عليه الزمن",
+          "fa": "خاک‌گرفته؛ کهنه"
+        },
+        {
+          "de": "nicht wegzudenken sein",
+          "en": "to be an inseparable part of something",
+          "tr": "onsuz düşünülemez olmak",
+          "sq": "nuk mund të mendohet pa të",
+          "uk": "бути невід’ємною частиною",
+          "ar": "لا يمكن تصوّر الأمر من دونه",
+          "fa": "جدایی‌ناپذیر بودن"
+        },
+        {
+          "de": "der Stellenwert",
+          "en": "importance, status",
+          "tr": "önem, değer",
+          "sq": "rëndësia, vlera",
+          "uk": "значення, вага",
+          "ar": "المكانة، الأهمية",
+          "fa": "جایگاه، اهمیت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was erleben manche Eltern auf dem Spielplatz?",
+          "o": [
+            "Ihr Kind hört nicht auf seinen Namen.",
+            "Ein anderes Kind hat denselben Namen.",
+            "Andere Eltern kritisieren den Namen."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was wird über Ida und Mathilda gesagt?",
+          "o": [
+            "Sie wurden nach langer Zeit wiederentdeckt.",
+            "Sie standen schon 1926 an der Spitze.",
+            "Sie sind vor allem als Zweitnamen beliebt."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was gilt für die Zweitnamen?",
+          "o": [
+            "Sie sind meist ungewöhnlicher als die ersten Namen.",
+            "Sie werden im Alltag häufiger benutzt.",
+            "An der Spitze ändert sich seit Jahren nichts."
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

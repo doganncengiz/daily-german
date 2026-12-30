@@ -296,6 +296,15 @@
 "tr": "ayrıntılı muayene",
 "uk": "обстеження"
 },
+"Abkühlung": {
+"ar": "انخفاض الحرارة",
+"en": "cooling, relief from the heat",
+"fa": "خنک شدن هوا",
+"lemma": "die Abkühlung",
+"sq": "freskim",
+"tr": "serinleme",
+"uk": "прохолода, охолодження"
+},
 "Abkürzung": {
 "ar": "اختصار",
 "en": "abbreviation; shortcut",
@@ -1097,6 +1106,15 @@
 "tr": "Arnavutluk",
 "uk": "Албанія"
 },
+"Alexander": {
+"ar": "ألكسندر",
+"en": "Alexander",
+"fa": "الکساندر",
+"lemma": "Alexander",
+"sq": "Alexander",
+"tr": "Alexander",
+"uk": "Александр"
+},
 "Alfred": {
 "ar": "ألفرد نوبل",
 "en": "Alfred Nobel",
@@ -1213,6 +1231,15 @@
 "sq": "jeta e përditshme",
 "tr": "günlük hayat",
 "uk": "повсякдення"
+},
+"Alltagsbrief": {
+"ar": "الرسالة اليومية",
+"en": "everyday letter",
+"fa": "نامه روزمره",
+"lemma": "der Alltagsbrief",
+"sq": "letra e përditshme",
+"tr": "gündelik mektup",
+"uk": "повсякденний лист"
 },
 "Alltägliches": {
 "ar": "الأمور اليومية",
@@ -7424,6 +7451,15 @@
 "tr": "bilinç",
 "uk": "свідомість"
 },
+"Bewährtem": {
+"ar": "ما ثبتت جدارته",
+"en": "what has proved itself",
+"fa": "چیز آزموده‌شده",
+"lemma": "das Bewährte",
+"sq": "ajo që është provuar",
+"tr": "denenmiş, bilinen şey",
+"uk": "перевірене"
+},
 "Bezahlung": {
 "ar": "دفع",
 "en": "payment",
@@ -7540,6 +7576,24 @@
 "sq": "hyrje biblioteke",
 "tr": "kütüphane girişi",
 "uk": "вхід до бібліотеки"
+},
+"Bielefeld": {
+"ar": "بيليفيلد",
+"en": "Bielefeld",
+"fa": "بیله‌فلد",
+"lemma": "Bielefeld",
+"sq": "Bielefeld",
+"tr": "Bielefeld",
+"uk": "Білефельд"
+},
+"Bielefelds": {
+"ar": "بيليفيلد (ملكية)",
+"en": "Bielefeld's",
+"fa": "مالِ بیله‌فلد",
+"lemma": "Bielefeld",
+"sq": "i Bielefeldit",
+"tr": "Bielefeld'in",
+"uk": "Білефельда"
 },
 "Bier": {
 "ar": "بيرة",
@@ -8090,6 +8144,15 @@
 "tr": "sektörlere göre",
 "uk": "за галузями"
 },
+"Brand": {
+"ar": "حريق",
+"en": "fire",
+"fa": "آتش‌سوزی",
+"lemma": "der Brand",
+"sq": "zjarr",
+"tr": "yangın",
+"uk": "пожежа"
+},
 "Brandenburg": {
 "ar": "براندنبورغ",
 "en": "Brandenburg",
@@ -8207,6 +8270,15 @@
 "tr": "mektup",
 "uk": "лист"
 },
+"Briefdienstleistern": {
+"ar": "شركة خدمات البريد",
+"en": "letter service provider",
+"fa": "شرکت خدمات پستی",
+"lemma": "der Briefdienstleister",
+"sq": "ofruesi i shërbimit postar",
+"tr": "mektup dağıtım şirketi",
+"uk": "поштовий оператор"
+},
 "Briefe": {
 "ar": "رسالة",
 "en": "letter",
@@ -8252,6 +8324,24 @@
 "tr": "antet",
 "uk": "шапка листа"
 },
+"Briefkästen": {
+"ar": "صندوق البريد",
+"en": "letterbox, postbox",
+"fa": "صندوق پست",
+"lemma": "der Briefkasten",
+"sq": "kutia postare",
+"tr": "posta kutusu",
+"uk": "поштова скринька"
+},
+"Briefmarke": {
+"ar": "طابع بريدي",
+"en": "stamp",
+"fa": "تمبر",
+"lemma": "die Briefmarke",
+"sq": "pulla postare",
+"tr": "posta pulu",
+"uk": "поштова марка"
+},
 "Briefmarken": {
 "ar": "طابع بريدي",
 "en": "postage stamp",
@@ -8260,6 +8350,33 @@
 "sq": "pullë postare",
 "tr": "posta pulu",
 "uk": "поштова марка"
+},
+"Briefpapier": {
+"ar": "ورق الرسائل",
+"en": "writing paper",
+"fa": "کاغذ نامه",
+"lemma": "das Briefpapier",
+"sq": "letra për shkrim",
+"tr": "mektup kâğıdı",
+"uk": "папір для листів"
+},
+"Briefpreis": {
+"ar": "سعر الرسالة",
+"en": "letter price",
+"fa": "قیمت نامه",
+"lemma": "der Briefpreis",
+"sq": "çmimi i letrës",
+"tr": "mektup ücreti",
+"uk": "ціна листа"
+},
+"Briefpreise": {
+"ar": "سعر الرسالة",
+"en": "letter price",
+"fa": "قیمت نامه",
+"lemma": "der Briefpreis",
+"sq": "çmimi i letrës",
+"tr": "mektup ücreti",
+"uk": "ціна листа"
 },
 "Briefsendungen": {
 "ar": "رسالة بريدية",
@@ -9278,6 +9395,15 @@
 "tr": "sent",
 "uk": "цент"
 },
+"Cent-Marke": {
+"ar": "طابع بقيمة سنتات",
+"en": "(95-)cent stamp",
+"fa": "تمبر سنتی",
+"lemma": "die Cent-Marke",
+"sq": "pulla me vlerë në cent",
+"tr": "sentlik pul",
+"uk": "марка номіналом у центах"
+},
 "Champions": {
 "ar": "دوري أبطال أوروبا",
 "en": "Champions League",
@@ -9485,6 +9611,24 @@
 "tr": "bilgisayar",
 "uk": "комп'ютер"
 },
+"Computerspiele": {
+"ar": "لعبة الكمبيوتر",
+"en": "computer game",
+"fa": "بازی رایانه‌ای",
+"lemma": "das Computerspiel",
+"sq": "loja kompjuterike",
+"tr": "bilgisayar oyunu",
+"uk": "комп’ютерна гра"
+},
+"Computerspiels": {
+"ar": "لعبة الكمبيوتر",
+"en": "computer game",
+"fa": "بازی رایانه‌ای",
+"lemma": "das Computerspiel",
+"sq": "loja kompjuterike",
+"tr": "bilgisayar oyunu",
+"uk": "комп’ютерна гра"
+},
 "Consulting": {
 "ar": "مجموعة بوسطن الاستشارية",
 "en": "Boston Consulting Group",
@@ -9628,6 +9772,15 @@
 "sq": "provim gjermanishteje për emigrantët",
 "tr": "göçmenler için Almanca sınavı",
 "uk": "тест з німецької для іммігрантів"
+},
+"DWD": {
+"ar": "هيئة الأرصاد الجوية الألمانية DWD",
+"en": "DWD (German Weather Service)",
+"fa": "DWD (سازمان هواشناسی آلمان)",
+"lemma": "der DWD",
+"sq": "DWD (Shërbimi Meteorologjik Gjerman)",
+"tr": "DWD (Alman Meteoroloji Servisi)",
+"uk": "DWD (Німецька метеорологічна служба)"
 },
 "Daniela": {
 "ar": "دانييلا",
@@ -10259,6 +10412,15 @@
 "tr": "dijital sektör derneği",
 "uk": "цифрова галузева асоціація"
 },
+"Dilemma": {
+"ar": "المعضلة",
+"en": "dilemma",
+"fa": "دوراهی، معضل",
+"lemma": "das Dilemma",
+"sq": "dilema",
+"tr": "ikilem",
+"uk": "дилема"
+},
 "Dinge": {
 "ar": "شيء، غرض",
 "en": "thing",
@@ -10798,6 +10960,15 @@
 "sq": "fshat",
 "tr": "köy",
 "uk": "село"
+},
+"Dürre": {
+"ar": "جفاف",
+"en": "drought",
+"fa": "خشکسالی",
+"lemma": "die Dürre",
+"sq": "thatësirë",
+"tr": "kuraklık",
+"uk": "посуха"
 },
 "Düsseldorf": {
 "ar": "دوسلدورف",
@@ -11996,6 +12167,24 @@
 "tr": "Elena",
 "uk": "Олена"
 },
+"Elenas": {
+"ar": "إيلينا (ملكية)",
+"en": "Elena's",
+"fa": "مالِ النا",
+"lemma": "Elena",
+"sq": "e Elenës",
+"tr": "Elena'nın",
+"uk": "Олени"
+},
+"Elias": {
+"ar": "إلياس",
+"en": "Elias",
+"fa": "الیاس",
+"lemma": "Elias",
+"sq": "Elias",
+"tr": "Elias",
+"uk": "Еліас"
+},
 "Elif": {
 "ar": "إليف",
 "en": "Elif",
@@ -12113,6 +12302,24 @@
 "tr": "Emden",
 "uk": "Емден"
 },
+"Emil": {
+"ar": "إميل",
+"en": "Emil",
+"fa": "امیل",
+"lemma": "Emil",
+"sq": "Emil",
+"tr": "Emil",
+"uk": "Еміль"
+},
+"Emilia": {
+"ar": "إيميليا",
+"en": "Emilia",
+"fa": "امیلیا",
+"lemma": "Emilia",
+"sq": "Emilia",
+"tr": "Emilia",
+"uk": "Емілія"
+},
 "Emir": {
 "ar": "أمير",
 "en": "Emir",
@@ -12130,6 +12337,15 @@
 "sq": "Emir",
 "tr": "Emir",
 "uk": "Емір"
+},
+"Emma": {
+"ar": "إيما",
+"en": "Emma",
+"fa": "اما",
+"lemma": "Emma",
+"sq": "Emma",
+"tr": "Emma",
+"uk": "Емма"
 },
 "Empathie": {
 "ar": "تعاطف",
@@ -12670,6 +12886,24 @@
 "sq": "plotësoj",
 "tr": "tamamlamak",
 "uk": "доповнювати"
+},
+"Ergänzungsmarke": {
+"ar": "طابع إضافي",
+"en": "additional stamp",
+"fa": "تمبر تکمیلی",
+"lemma": "die Ergänzungsmarke",
+"sq": "pulla shtesë",
+"tr": "tamamlayıcı pul",
+"uk": "додаткова марка"
+},
+"Ergänzungsmarken": {
+"ar": "طابع إضافي",
+"en": "additional stamp",
+"fa": "تمبر تکمیلی",
+"lemma": "die Ergänzungsmarke",
+"sq": "pulla shtesë",
+"tr": "tamamlayıcı pul",
+"uk": "додаткова марка"
 },
 "Erhalt": {
 "ar": "استلام",
@@ -13409,6 +13643,15 @@
 "tr": "deney",
 "uk": "експеримент"
 },
+"Experten": {
+"ar": "خبير",
+"en": "expert",
+"fa": "کارشناس",
+"lemma": "der Experte",
+"sq": "ekspert",
+"tr": "uzman",
+"uk": "експерт"
+},
 "Expressversand": {
 "ar": "شحن سريع",
 "en": "express shipping",
@@ -13426,6 +13669,15 @@
 "sq": "shtesë",
 "tr": "ekstra",
 "uk": "додаткова послуга"
+},
+"Extremjahres": {
+"ar": "عام الظواهر المتطرفة",
+"en": "year of extremes",
+"fa": "سال رویدادهای حدی",
+"lemma": "das Extremjahr",
+"sq": "vit ekstremesh",
+"tr": "aşırılıklar yılı",
+"uk": "рік екстремальних явищ"
 },
 "Fabrik": {
 "ar": "مصنع",
@@ -15137,6 +15389,15 @@
 "tr": "uçuş",
 "uk": "рейс, політ"
 },
+"Flüsse": {
+"ar": "نهر",
+"en": "river",
+"fa": "رودخانه",
+"lemma": "der Fluss",
+"sq": "lumë",
+"tr": "nehir",
+"uk": "річка"
+},
 "Flüssigkeit": {
 "ar": "سائل",
 "en": "liquid",
@@ -16424,6 +16685,15 @@
 "tr": "doğum",
 "uk": "народження"
 },
+"Geburten": {
+"ar": "الولادة",
+"en": "birth",
+"fa": "تولد",
+"lemma": "die Geburt",
+"sq": "lindja",
+"tr": "doğum",
+"uk": "народження"
+},
 "Geburts": {
 "ar": "متعلق بالولادة، (Geburtsjahr) سنة الميلاد",
 "en": "birth-; (Geburtsjahr) year of birth",
@@ -16441,6 +16711,15 @@
 "sq": "data e lindjes",
 "tr": "doğum tarihi",
 "uk": "дата народження"
+},
+"Geburtsmeldungen": {
+"ar": "إشعار الولادة",
+"en": "birth notification",
+"fa": "اعلام تولد",
+"lemma": "die Geburtsmeldung",
+"sq": "njoftimi i lindjes",
+"tr": "doğum bildirimi",
+"uk": "повідомлення про народження"
 },
 "Geburtsmonat": {
 "ar": "شهر الولادة",
@@ -16747,6 +17026,15 @@
 "sq": "send",
 "tr": "eşya, nesne",
 "uk": "предмет"
+},
+"Gegenstück": {
+"ar": "النظير، المقابل",
+"en": "counterpart, opposite",
+"fa": "نقطهٔ مقابل، همتا",
+"lemma": "das Gegenstück",
+"sq": "e kundërta, homologu",
+"tr": "karşıtı, diğer örnek",
+"uk": "протилежність, відповідник"
 },
 "Gegenverkehr": {
 "ar": "حركة المرور المعاكسة",
@@ -17315,6 +17603,15 @@
 "tr": "bagaj parçası",
 "uk": "місце багажу"
 },
+"Gerda": {
+"ar": "غيردا",
+"en": "Gerda",
+"fa": "گردا",
+"lemma": "Gerda",
+"sq": "Gerda",
+"tr": "Gerda",
+"uk": "Герда"
+},
 "Gericht": {
 "ar": "طبق، وجبة، محكمة",
 "en": "dish, meal; court",
@@ -17746,6 +18043,15 @@
 "sq": "fytyrë",
 "tr": "yüz",
 "uk": "обличчя"
+},
+"Gespart": {
+"ar": "وفّر",
+"en": "save (money)",
+"fa": "پس‌انداز کردن، صرفه‌جویی کردن",
+"lemma": "sparen",
+"sq": "kursej",
+"tr": "tasarruf etmek",
+"uk": "заощаджувати"
 },
 "Gespräch": {
 "ar": "مقابلة، محادثة",
@@ -18539,6 +18845,15 @@
 "tr": "Boston Consulting Group",
 "uk": "Boston Consulting Group"
 },
+"Großbrief": {
+"ar": "رسالة كبيرة",
+"en": "large letter",
+"fa": "نامه بزرگ",
+"lemma": "der Großbrief",
+"sq": "letra e madhe",
+"tr": "büyük boy mektup",
+"uk": "великий лист"
+},
 "Großereignis": {
 "ar": "حدث كبير",
 "en": "major event",
@@ -18556,6 +18871,15 @@
 "sq": "klienti i madh",
 "tr": "büyük müşteri",
 "uk": "великий клієнт"
+},
+"Großmutter": {
+"ar": "الجدّة",
+"en": "grandmother",
+"fa": "مادربزرگ",
+"lemma": "die Großmutter",
+"sq": "gjyshja",
+"tr": "büyükanne",
+"uk": "бабуся"
 },
 "GroßstadtEngel": {
 "ar": "غروسشتات إنغل",
@@ -19034,6 +19358,15 @@
 "tr": "geçerlilik",
 "uk": "чинність, дійсність"
 },
+"Günther": {
+"ar": "غونتر",
+"en": "Günther",
+"fa": "گونتر",
+"lemma": "Günther",
+"sq": "Günther",
+"tr": "Günther",
+"uk": "Гюнтер"
+},
 "HDE": {
 "ar": "HDE (اتحاد تجارة التجزئة الألماني)",
 "en": "HDE (German Retail Federation)",
@@ -19295,6 +19628,15 @@
 "tr": "Hamburg'daki",
 "uk": "гамбурзький"
 },
+"Hamsterkauf": {
+"ar": "الشراء بغرض التخزين",
+"en": "panic buying, stockpiling",
+"fa": "خرید انبوه برای ذخیره",
+"lemma": "der Hamsterkauf",
+"sq": "blerja me shumicë nga frika",
+"tr": "stok amaçlı aşırı alım",
+"uk": "закупівля про запас"
+},
 "Hand": {
 "ar": "يد",
 "en": "hand",
@@ -19537,6 +19879,15 @@
 "sq": "stacion qendror",
 "tr": "ana tren garı",
 "uk": "головний вокзал"
+},
+"Hauptfiguren": {
+"ar": "الشخصية الرئيسية",
+"en": "main character",
+"fa": "شخصیت اصلی",
+"lemma": "die Hauptfigur",
+"sq": "personazhi kryesor",
+"tr": "ana karakter",
+"uk": "головний герой"
 },
 "Hauptgeschäftsführer": {
 "ar": "المدير التنفيذي",
@@ -19934,6 +20285,15 @@
 "tr": "defter",
 "uk": "книжечка, зошит"
 },
+"Heftchen": {
+"ar": "كتيّب صغير",
+"en": "small booklet",
+"fa": "دفترچه کوچک",
+"lemma": "das Heftchen",
+"sq": "fletushka, libërthi",
+"tr": "küçük defter, kitapçık",
+"uk": "маленький буклет"
+},
 "Hefte": {
 "ar": "دفتر",
 "en": "booklet, exercise book",
@@ -20113,6 +20473,15 @@
 "sq": "ndihmës",
 "tr": "yardımcı",
 "uk": "помічник"
+},
+"Helga": {
+"ar": "هيلغا",
+"en": "Helga",
+"fa": "هلگا",
+"lemma": "Helga",
+"sq": "Helga",
+"tr": "Helga",
+"uk": "Гельга"
 },
 "Helligkeit": {
 "ar": "السطوع",
@@ -20509,6 +20878,24 @@
 "sq": "historikisht",
 "tr": "tarihsel olarak",
 "uk": "історично"
+},
+"Hitze": {
+"ar": "حرّ",
+"en": "heat",
+"fa": "گرما",
+"lemma": "die Hitze",
+"sq": "vapë",
+"tr": "sıcak, kavurucu sıcak",
+"uk": "спека"
+},
+"Hitzerekord": {
+"ar": "رقم قياسي للحرارة",
+"en": "heat record",
+"fa": "رکورد گرما",
+"lemma": "der Hitzerekord",
+"sq": "rekord i nxehtësisë",
+"tr": "sıcaklık rekoru",
+"uk": "температурний рекорд спеки"
 },
 "Hobbys": {
 "ar": "هواية",
@@ -21004,6 +21391,15 @@
 "sq": "kompani IT",
 "tr": "bilişim şirketi",
 "uk": "IT-компанія"
+},
+"Ida": {
+"ar": "إيدا",
+"en": "Ida",
+"fa": "آیدا",
+"lemma": "Ida",
+"sq": "Ida",
+"tr": "Ida",
+"uk": "Іда"
 },
 "Idee": {
 "ar": "فكرة",
@@ -21914,6 +22310,15 @@
 "tr": "Japonca",
 "uk": "японська мова"
 },
+"Jason": {
+"ar": "جيسون",
+"en": "Jason",
+"fa": "جیسون",
+"lemma": "Jason",
+"sq": "Jason",
+"tr": "Jason",
+"uk": "Джейсон"
+},
 "Jecken": {
 "ar": "محتفل بالكرنفال",
 "en": "carnival reveller",
@@ -22048,6 +22453,15 @@
 "sq": "këlysh",
 "tr": "yavru hayvan",
 "uk": "молодняк"
+},
+"Juni": {
+"ar": "يونيو",
+"en": "June",
+"fa": "ژوئن",
+"lemma": "der Juni",
+"sq": "qershor",
+"tr": "haziran",
+"uk": "червень"
 },
 "Justiz": {
 "ar": "القضاء",
@@ -22922,6 +23336,15 @@
 "tr": "solungaç",
 "uk": "зябра"
 },
+"Kilogramm": {
+"ar": "الكيلوغرام",
+"en": "kilogram",
+"fa": "کیلوگرم",
+"lemma": "das Kilogramm",
+"sq": "kilogrami",
+"tr": "kilogram",
+"uk": "кілограм"
+},
 "Kilometer": {
 "ar": "كيلومتر",
 "en": "kilometre",
@@ -23345,6 +23768,15 @@
 "tr": "küçük kasaba",
 "uk": "містечко"
 },
+"Klima": {
+"ar": "مناخ",
+"en": "climate",
+"fa": "اقلیم",
+"lemma": "das Klima",
+"sq": "klimë",
+"tr": "iklim",
+"uk": "клімат"
+},
 "Klingel": {
 "ar": "جرس",
 "en": "doorbell",
@@ -23462,6 +23894,15 @@
 "tr": "kavşak, merkez",
 "uk": "вузол"
 },
+"Knud": {
+"ar": "كنود",
+"en": "Knud",
+"fa": "کنود",
+"lemma": "Knud",
+"sq": "Knud",
+"tr": "Knud",
+"uk": "Кнуд"
+},
 "Knödeln": {
 "ar": "كرة عجين",
 "en": "dumpling",
@@ -23479,6 +23920,24 @@
 "sq": "kuzhinier",
 "tr": "aşçı",
 "uk": "кухар"
+},
+"Koch-Institut": {
+"ar": "معهد روبرت كوخ (المعهد الاتحادي للصحة العامة)",
+"en": "Robert Koch Institute (federal public health institute)",
+"fa": "مؤسسه رابرت کخ (مؤسسه فدرال بهداشت عمومی)",
+"lemma": "das Robert Koch-Institut",
+"sq": "Instituti Robert Koch (instituti federal i shëndetit publik)",
+"tr": "Robert Koch Enstitüsü (federal halk sağlığı kurumu)",
+"uk": "Інститут Роберта Коха (федеральний інститут охорони здоров'я)"
+},
+"Koch-Instituts": {
+"ar": "معهد روبرت كوخ (المعهد الاتحادي للصحة العامة)",
+"en": "Robert Koch Institute (federal public health institute)",
+"fa": "مؤسسه رابرت کخ (مؤسسه فدرال بهداشت عمومی)",
+"lemma": "das Robert Koch-Institut",
+"sq": "Instituti Robert Koch (instituti federal i shëndetit publik)",
+"tr": "Robert Koch Enstitüsü (federal halk sağlığı kurumu)",
+"uk": "Інститут Роберта Коха (федеральний інститут охорони здоров'я)"
 },
 "Koffer": {
 "ar": "حقيبة سفر",
@@ -23596,6 +24055,15 @@
 "sq": "komunë, bashki",
 "tr": "belediye",
 "uk": "громада, муніципалітет"
+},
+"Kompaktbrief": {
+"ar": "رسالة مدمجة",
+"en": "compact letter",
+"fa": "نامه فشرده (متوسط)",
+"lemma": "der Kompaktbrief",
+"sq": "letra kompakte",
+"tr": "kompakt mektup",
+"uk": "компактний лист"
 },
 "Kompromiss": {
 "ar": "حلّ وسط",
@@ -24596,6 +25064,15 @@
 "tr": "bitki, ot",
 "uk": "трава, зілля"
 },
+"Krüger": {
+"ar": "كروغر (اسم)",
+"en": "Krüger (name)",
+"fa": "کروگر (نام)",
+"lemma": "Krüger",
+"sq": "Krüger (emër)",
+"tr": "Krüger (isim)",
+"uk": "Крюґер (прізвище)"
+},
 "Kubikmeter": {
 "ar": "متر مكعب",
 "en": "cubic metre",
@@ -24604,6 +25081,15 @@
 "sq": "metër kub",
 "tr": "metreküp",
 "uk": "кубометр"
+},
+"Kubschütz": {
+"ar": "كوبشوتس (قرية في ساكسونيا)",
+"en": "Kubschütz (village in Saxony)",
+"fa": "کوبشوتس (روستایی در زاکسن)",
+"lemma": "Kubschütz",
+"sq": "Kubschütz (fshat në Saksoni)",
+"tr": "Kubschütz (Saksonya'da bir köy)",
+"uk": "Кубшюц (село в Саксонії)"
 },
 "Kuchen": {
 "ar": "كعكة",
@@ -24974,6 +25460,15 @@
 "tr": "soğuk",
 "uk": "холод"
 },
+"Kältephasen": {
+"ar": "موجة برد",
+"en": "cold spell",
+"fa": "دوره سرما",
+"lemma": "die Kältephase",
+"sq": "periudhë e ftohtë",
+"tr": "soğuk dönem",
+"uk": "період холоду"
+},
 "Käse": {
 "ar": "جبن",
 "en": "cheese",
@@ -25099,6 +25594,15 @@
 "sq": "personel i kuzhinës",
 "tr": "mutfak personeli",
 "uk": "кухонний персонал"
+},
+"Küchenschublade": {
+"ar": "دُرج المطبخ",
+"en": "kitchen drawer",
+"fa": "کشوی آشپزخانه",
+"lemma": "die Küchenschublade",
+"sq": "sirtari i kuzhinës",
+"tr": "mutfak çekmecesi",
+"uk": "кухонна шухляда"
 },
 "Küchentisch": {
 "ar": "طاولة المطبخ",
@@ -25838,6 +26342,15 @@
 "tr": "ödünç süresi",
 "uk": "термін позики"
 },
+"Leila": {
+"ar": "ليلى (اسم)",
+"en": "Leila (name)",
+"fa": "لیلا (نام)",
+"lemma": "Leila",
+"sq": "Leila (emër)",
+"tr": "Leila (isim)",
+"uk": "Лейла (ім'я)"
+},
 "Leipzig": {
 "ar": "لايبزيغ",
 "en": "Leipzig",
@@ -26549,6 +27062,15 @@
 "tr": "belediye otobüsü, tarifeli otobüs",
 "uk": "рейсовий автобус"
 },
+"Lioran": {
+"ar": "ليوران",
+"en": "Lioran",
+"fa": "لیوران",
+"lemma": "Lioran",
+"sq": "Lioran",
+"tr": "Lioran",
+"uk": "Ліоран"
+},
 "Liste": {
 "ar": "قائمة",
 "en": "list",
@@ -26809,6 +27331,15 @@
 "sq": "Luan",
 "tr": "Luan",
 "uk": "Луан"
+},
+"Lucia": {
+"ar": "لوسيا",
+"en": "Lucia",
+"fa": "لوسیا",
+"lemma": "Lucia",
+"sq": "Lucia",
+"tr": "Lucia",
+"uk": "Лусія"
 },
 "Luft": {
 "ar": "هواء",
@@ -27197,6 +27728,24 @@
 "tr": "dosya",
 "uk": "папка"
 },
+"Marek": {
+"ar": "ماريك",
+"en": "Marek",
+"fa": "مارک",
+"lemma": "Marek",
+"sq": "Marek",
+"tr": "Marek",
+"uk": "Марек"
+},
+"Mareks": {
+"ar": "ماريك (ملكية)",
+"en": "Marek's",
+"fa": "مالِ مارک",
+"lemma": "Marek",
+"sq": "i Marekut",
+"tr": "Marek'in",
+"uk": "Марека"
+},
 "Marge": {
 "ar": "هامش الربح",
 "en": "margin",
@@ -27205,6 +27754,15 @@
 "sq": "marzh",
 "tr": "kâr marjı",
 "uk": "маржа"
+},
+"Marie": {
+"ar": "ماري",
+"en": "Marie",
+"fa": "ماری",
+"lemma": "Marie",
+"sq": "Marie",
+"tr": "Marie",
+"uk": "Марі"
 },
 "Marienplatz": {
 "ar": "مارينبلاتس",
@@ -27216,13 +27774,22 @@
 "uk": "Марієнплац"
 },
 "Marke": {
-"ar": "حدّ، علامة تجارية",
-"en": "mark, threshold, brand",
-"fa": "حد، برند",
+"ar": "طابع؛ علامة تجارية؛ حدّ",
+"en": "stamp; brand; mark, threshold",
+"fa": "تمبر؛ برند؛ حد",
 "lemma": "die Marke",
-"sq": "prag, markë",
-"tr": "eşik, marka",
-"uk": "позначка, бренд"
+"sq": "pullë; markë; prag",
+"tr": "pul; marka; eşik",
+"uk": "марка; бренд; позначка"
+},
+"Marken": {
+"ar": "طابع؛ علامة تجارية",
+"en": "stamp; brand",
+"fa": "تمبر؛ برند",
+"lemma": "die Marke",
+"sq": "pullë; markë",
+"tr": "pul; marka",
+"uk": "марка; бренд"
 },
 "Markt": {
 "ar": "سوق",
@@ -27512,6 +28079,24 @@
 "tr": "malzeme masrafları",
 "uk": "витрати на матеріали"
 },
+"Mathilda": {
+"ar": "ماتيلدا",
+"en": "Mathilda",
+"fa": "ماتیلدا",
+"lemma": "Mathilda",
+"sq": "Mathilda",
+"tr": "Mathilda",
+"uk": "Матильда"
+},
+"Matteo": {
+"ar": "ماتيو",
+"en": "Matteo",
+"fa": "متئو",
+"lemma": "Matteo",
+"sq": "Matteo",
+"tr": "Matteo",
+"uk": "Маттео"
+},
 "Mattes": {
 "ar": "ماتيس",
 "en": "Mattes",
@@ -27529,6 +28114,24 @@
 "sq": "gojë (kafshe)",
 "tr": "ağız (hayvan)",
 "uk": "паща"
+},
+"Maxibrief": {
+"ar": "رسالة كبيرة جدًا",
+"en": "maxi letter (very large letter)",
+"fa": "نامه خیلی بزرگ",
+"lemma": "der Maxibrief",
+"sq": "letra maksi",
+"tr": "maksi mektup",
+"uk": "максі-лист"
+},
+"Maximilian": {
+"ar": "ماكسيميليان",
+"en": "Maximilian",
+"fa": "ماکسیمیلیان",
+"lemma": "Maximilian",
+"sq": "Maximilian",
+"tr": "Maximilian",
+"uk": "Максиміліан"
 },
 "Mayonnaise": {
 "ar": "مايونيز",
@@ -27988,6 +28591,33 @@
 "sq": "rregull matjeje",
 "tr": "ölçüm kuralı",
 "uk": "правило вимірювання"
+},
+"Messreihe": {
+"ar": "سلسلة القياسات",
+"en": "series of measurements, records",
+"fa": "سری اندازه‌گیری‌ها",
+"lemma": "die Messreihe",
+"sq": "seri matjesh",
+"tr": "ölçüm serisi",
+"uk": "ряд вимірювань"
+},
+"Messreihen": {
+"ar": "سلسلة القياسات",
+"en": "series of measurements, records",
+"fa": "سری اندازه‌گیری‌ها",
+"lemma": "die Messreihe",
+"sq": "seri matjesh",
+"tr": "ölçüm serisi",
+"uk": "ряд вимірювань"
+},
+"Messungen": {
+"ar": "قياس",
+"en": "measurement",
+"fa": "اندازه‌گیری",
+"lemma": "die Messung",
+"sq": "matje",
+"tr": "ölçüm",
+"uk": "вимірювання"
 },
 "Metall": {
 "ar": "معدن",
@@ -28871,6 +29501,15 @@
 "tr": "koşullar",
 "uk": "умови, порядок"
 },
+"Mode": {
+"ar": "الموضة",
+"en": "fashion",
+"fa": "مد",
+"lemma": "die Mode",
+"sq": "moda",
+"tr": "moda",
+"uk": "мода"
+},
 "Modell": {
 "ar": "نموذج",
 "en": "model",
@@ -28879,6 +29518,15 @@
 "sq": "model",
 "tr": "model",
 "uk": "модель"
+},
+"Moden": {
+"ar": "الموضة",
+"en": "fashion",
+"fa": "مد",
+"lemma": "die Mode",
+"sq": "moda",
+"tr": "moda",
+"uk": "мода"
 },
 "Modul": {
 "ar": "وحدة",
@@ -29330,6 +29978,15 @@
 "tr": "kız",
 "uk": "дівчинка"
 },
+"Mädchennamen": {
+"ar": "اسم البنت",
+"en": "girl's name",
+"fa": "نام دخترانه",
+"lemma": "der Mädchenname",
+"sq": "emri i vajzës",
+"tr": "kız ismi",
+"uk": "жіноче ім’я"
+},
 "Männchen": {
 "ar": "ذكر الحيوان",
 "en": "male animal",
@@ -29437,6 +30094,15 @@
 "sq": "dëshiroj",
 "tr": "istemek",
 "uk": "хотіти"
+},
+"Möckern-Drewitz": {
+"ar": "موكرن-دريفيتس (قرية في ساكسونيا أنهالت)",
+"en": "Möckern-Drewitz (village in Saxony-Anhalt)",
+"fa": "موکرن-درویتس (روستایی در زاکسن-آنهالت)",
+"lemma": "Möckern-Drewitz",
+"sq": "Möckern-Drewitz (fshat në Saksoni-Anhalt)",
+"tr": "Möckern-Drewitz (Saksonya-Anhalt'ta bir köy)",
+"uk": "Меккерн-Древіц (село в Саксонії-Ангальт)"
 },
 "Möglichkeit": {
 "ar": "فرصة، إمكانية",
@@ -30050,6 +30716,15 @@
 "tr": "ad, isim",
 "uk": "ім'я"
 },
+"Namensforscher": {
+"ar": "باحث في الأسماء",
+"en": "name researcher",
+"fa": "پژوهشگر نام‌ها",
+"lemma": "der Namensforscher",
+"sq": "studiuesi i emrave",
+"tr": "isim araştırmacısı",
+"uk": "дослідник імен"
+},
 "Namensgeber": {
 "ar": "من سُمّي باسمه",
 "en": "namesake",
@@ -30059,6 +30734,15 @@
 "tr": "adını veren kişi",
 "uk": "той, на чию честь названо"
 },
+"Namensmode": {
+"ar": "موضة الأسماء",
+"en": "fashion in names",
+"fa": "مد نام‌ها",
+"lemma": "die Namensmode",
+"sq": "moda e emrave",
+"tr": "isim modası",
+"uk": "мода на імена"
+},
 "Namensschilder": {
 "ar": "لافتة الاسم",
 "en": "name plate",
@@ -30067,6 +30751,15 @@
 "sq": "tabelë emri",
 "tr": "isim levhası",
 "uk": "табличка з ім'ям"
+},
+"Namenswahl": {
+"ar": "اختيار الاسم",
+"en": "choice of name",
+"fa": "انتخاب نام",
+"lemma": "die Namenswahl",
+"sq": "zgjedhja e emrit",
+"tr": "isim seçimi",
+"uk": "вибір імені"
 },
 "Narrenfigur": {
 "ar": "شخصية المهرج",
@@ -30320,6 +31013,15 @@
 "tr": "şebeke işletmecisi",
 "uk": "оператор мережі"
 },
+"Netzes": {
+"ar": "الشبكة",
+"en": "network",
+"fa": "شبکه",
+"lemma": "das Netz",
+"sq": "rrjeti",
+"tr": "ağ",
+"uk": "мережа"
+},
 "Neuankömmlinge": {
 "ar": "وافد جديد",
 "en": "newcomer",
@@ -30464,6 +31166,24 @@
 "tr": "Aşağı Saksonya",
 "uk": "Нижня Саксонія"
 },
+"Niederschlag": {
+"ar": "هطول",
+"en": "precipitation, rainfall",
+"fa": "بارش",
+"lemma": "der Niederschlag",
+"sq": "reshje",
+"tr": "yağış",
+"uk": "опади"
+},
+"Niederschlags": {
+"ar": "هطول",
+"en": "precipitation, rainfall",
+"fa": "بارش",
+"lemma": "der Niederschlag",
+"sq": "reshje",
+"tr": "yağış",
+"uk": "опади"
+},
 "Niederschrift": {
 "ar": "محضر مكتوب",
 "en": "written record",
@@ -30472,6 +31192,15 @@
 "sq": "procesverbal",
 "tr": "tutanak",
 "uk": "протокол"
+},
+"Niedrigwasser": {
+"ar": "انخفاض منسوب المياه",
+"en": "low water (level)",
+"fa": "کم‌آبی",
+"lemma": "das Niedrigwasser",
+"sq": "nivel i ulët i ujit",
+"tr": "düşük su seviyesi",
+"uk": "маловоддя"
 },
 "Niere": {
 "ar": "الكلية",
@@ -30536,6 +31265,15 @@
 "tr": "Nilufar",
 "uk": "Нілуфар"
 },
+"Nina": {
+"ar": "نينا (اسم)",
+"en": "Nina (name)",
+"fa": "نینا (نام)",
+"lemma": "Nina",
+"sq": "Nina (emër)",
+"tr": "Nina (isim)",
+"uk": "Ніна (ім'я)"
+},
 "Niveau": {
 "ar": "مستوى",
 "en": "level",
@@ -30553,6 +31291,15 @@
 "sq": "nivel",
 "tr": "seviye",
 "uk": "рівень"
+},
+"Noah": {
+"ar": "نوح",
+"en": "Noah",
+"fa": "نوآ",
+"lemma": "Noah",
+"sq": "Noah",
+"tr": "Noah",
+"uk": "Ноа"
 },
 "Nobel": {
 "ar": "نوبل",
@@ -31796,6 +32543,15 @@
 "tr": "ortopedi uzmanı",
 "uk": "ортопед"
 },
+"Ostdeutschland": {
+"ar": "شرق ألمانيا",
+"en": "eastern Germany",
+"fa": "شرق آلمان",
+"lemma": "Ostdeutschland",
+"sq": "Gjermania Lindore",
+"tr": "Doğu Almanya",
+"uk": "Східна Німеччина"
+},
 "Osten": {
 "ar": "الشرق",
 "en": "east",
@@ -32507,6 +33263,15 @@
 "tr": "şanssızlık",
 "uk": "невдача"
 },
+"Pegel": {
+"ar": "منسوب المياه",
+"en": "water level",
+"fa": "سطح آب",
+"lemma": "der Pegel",
+"sq": "nivel i ujit",
+"tr": "su seviyesi",
+"uk": "рівень води"
+},
 "Pendler": {
 "ar": "متنقّل يومي",
 "en": "commuter",
@@ -32911,6 +33676,15 @@
 "sq": "Filipsburg",
 "tr": "Philippsburg",
 "uk": "Філіппсбург"
+},
+"Philomena": {
+"ar": "فيلومينا",
+"en": "Philomena",
+"fa": "فیلومنا",
+"lemma": "Philomena",
+"sq": "Philomena",
+"tr": "Philomena",
+"uk": "Філомена"
 },
 "Physikalisch-Technische": {
 "ar": "المعهد الألماني الوطني للقياس",
@@ -33326,6 +34100,15 @@
 "tr": "posta şubesi",
 "uk": "поштове відділення"
 },
+"Postkarte": {
+"ar": "بطاقة بريدية",
+"en": "postcard",
+"fa": "کارت‌پستال",
+"lemma": "die Postkarte",
+"sq": "kartolina",
+"tr": "kartpostal",
+"uk": "листівка"
+},
 "Postweg": {
 "ar": "البريد",
 "en": "post, mail",
@@ -33442,6 +34225,15 @@
 "sq": "rritje çmimi",
 "tr": "fiyat artışı",
 "uk": "підвищення ціни"
+},
+"Preiserhöhungen": {
+"ar": "رفع الأسعار",
+"en": "price increase",
+"fa": "افزایش قیمت",
+"lemma": "die Preiserhöhung",
+"sq": "rritja e çmimit",
+"tr": "zam, fiyat artışı",
+"uk": "підвищення цін"
 },
 "Preises": {
 "ar": "سعر، جائزة",
@@ -34226,6 +35018,15 @@
 "tr": "dakiklik oranı",
 "uk": "рівень пунктуальності"
 },
+"Quadratmeter": {
+"ar": "متر مربع",
+"en": "square metre",
+"fa": "متر مربع",
+"lemma": "der Quadratmeter",
+"sq": "metër katror",
+"tr": "metrekare",
+"uk": "квадратний метр"
+},
 "Qualifikation": {
 "ar": "مؤهل",
 "en": "qualification",
@@ -34468,6 +35269,15 @@
 "sq": "orë jashtë pikut",
 "tr": "yoğun olmayan saat",
 "uk": "непіковий час"
+},
+"Rangliste": {
+"ar": "قائمة الترتيب",
+"en": "ranking",
+"fa": "رتبه‌بندی",
+"lemma": "die Rangliste",
+"sq": "renditja",
+"tr": "sıralama",
+"uk": "рейтинг"
 },
 "Ranzen": {
 "ar": "حقيبة مدرسية",
@@ -35252,6 +36062,15 @@
 "tr": "rekor çeyrek",
 "uk": "рекордний квартал"
 },
+"Rekordsommer": {
+"ar": "صيف قياسي",
+"en": "record summer",
+"fa": "تابستان رکوردشکن",
+"lemma": "der Rekordsommer",
+"sq": "verë rekord",
+"tr": "rekor yaz",
+"uk": "рекордне літо"
+},
 "Rekordtag": {
 "ar": "يوم قياسي",
 "en": "record day",
@@ -35710,6 +36529,15 @@
 "sq": "ritual",
 "tr": "ritüel",
 "uk": "ритуал"
+},
+"Robert": {
+"ar": "روبرت (معهد روبرت كوخ)",
+"en": "Robert (Robert Koch Institute)",
+"fa": "رابرت (مؤسسه رابرت کخ)",
+"lemma": "Robert",
+"sq": "Robert (Instituti Robert Koch)",
+"tr": "Robert (Robert Koch Enstitüsü)",
+"uk": "Роберт (Інститут Роберта Коха)"
 },
 "Rohstoff": {
 "ar": "مادة خام",
@@ -36430,6 +37258,15 @@
 "sq": "pomadë",
 "tr": "merhem",
 "uk": "мазь"
+},
+"Samir": {
+"ar": "سمير (اسم)",
+"en": "Samir (name)",
+"fa": "سمیر (نام)",
+"lemma": "Samir",
+"sq": "Samir (emër)",
+"tr": "Samir (isim)",
+"uk": "Самір (ім'я)"
 },
 "Sammelbesichtigung": {
 "ar": "معاينة جماعية",
@@ -39140,6 +39977,24 @@
 "tr": "güneş yılı",
 "uk": "сонячний рік"
 },
+"Sonnenscheindauer": {
+"ar": "مدة سطوع الشمس",
+"en": "hours of sunshine",
+"fa": "مدت تابش آفتاب",
+"lemma": "die Sonnenscheindauer",
+"sq": "kohëzgjatje e rrezatimit diellor",
+"tr": "güneşlenme süresi",
+"uk": "тривалість сонячного сяйва"
+},
+"Sonnenstunden": {
+"ar": "ساعة مشمسة",
+"en": "hour of sunshine",
+"fa": "ساعت آفتابی",
+"lemma": "die Sonnenstunde",
+"sq": "orë me diell",
+"tr": "güneşli saat",
+"uk": "сонячна година"
+},
 "Sonntag": {
 "ar": "الأحد",
 "en": "Sunday",
@@ -39211,6 +40066,15 @@
 "sq": "qetësia e së dielës",
 "tr": "pazar sessizliği kuralı",
 "uk": "недільна тиша"
+},
+"Sophia": {
+"ar": "صوفيا",
+"en": "Sophia",
+"fa": "سوفیا",
+"lemma": "Sophia",
+"sq": "Sophia",
+"tr": "Sophia",
+"uk": "Софія"
 },
 "Sophie": {
 "ar": "صوفي",
@@ -39481,6 +40345,15 @@
 "sq": "rregullore loje",
 "tr": "oyun yönetmeliği",
 "uk": "регламент змагань"
+},
+"Spielplatz": {
+"ar": "ملعب الأطفال",
+"en": "playground",
+"fa": "زمین بازی",
+"lemma": "der Spielplatz",
+"sq": "këndi i lojërave",
+"tr": "oyun parkı",
+"uk": "дитячий майданчик"
 },
 "Spielraum": {
 "ar": "هامش",
@@ -39986,6 +40859,15 @@
 "tr": "standart",
 "uk": "стандарт"
 },
+"Standardbrief": {
+"ar": "رسالة عادية",
+"en": "standard letter",
+"fa": "نامه استاندارد",
+"lemma": "der Standardbrief",
+"sq": "letra standarde",
+"tr": "standart mektup",
+"uk": "стандартний лист"
+},
 "Standardflaschen": {
 "ar": "زجاجة قياسية",
 "en": "standard bottle",
@@ -40003,6 +40885,15 @@
 "sq": "zyrë e gjendjes civile",
 "tr": "nüfus müdürlüğü, evlendirme dairesi",
 "uk": "РАЦС, відділ реєстрації актів"
+},
+"Standesämtern": {
+"ar": "مكتب الأحوال المدنية",
+"en": "registry office",
+"fa": "ادارهٔ ثبت احوال",
+"lemma": "das Standesamt",
+"sq": "zyra e gjendjes civile",
+"tr": "nüfus ve evlendirme dairesi",
+"uk": "відділ реєстрації народжень і шлюбів"
 },
 "Standgebühr": {
 "ar": "رسوم الكشك",
@@ -41435,6 +42326,15 @@
 "tr": "tutar, toplam",
 "uk": "сума"
 },
+"Superlativen": {
+"ar": "صيغة التفضيل، أرقام قياسية",
+"en": "superlative",
+"fa": "صفت عالی، رکورد",
+"lemma": "der Superlativ",
+"sq": "superlativ",
+"tr": "üstünlük, rekor ifade",
+"uk": "найвища ступінь, рекорд"
+},
 "Supermarkt": {
 "ar": "سوبرماركت",
 "en": "supermarket",
@@ -42317,6 +43217,15 @@
 "tr": "tabak",
 "uk": "тарілка"
 },
+"Temperatur": {
+"ar": "درجة الحرارة",
+"en": "temperature",
+"fa": "دما",
+"lemma": "die Temperatur",
+"sq": "temperaturë",
+"tr": "sıcaklık",
+"uk": "температура"
+},
 "Temperaturen": {
 "ar": "درجة الحرارة",
 "en": "temperature",
@@ -42641,6 +43550,15 @@
 "tr": "tedavi, terapi",
 "uk": "терапія"
 },
+"Thermometer": {
+"ar": "مقياس الحرارة",
+"en": "thermometer",
+"fa": "دماسنج",
+"lemma": "das Thermometer",
+"sq": "termometër",
+"tr": "termometre",
+"uk": "термометр"
+},
 "Thermopapier": {
 "ar": "ورق حراري",
 "en": "thermal paper",
@@ -42785,6 +43703,15 @@
 "tr": "kaplan başı (kaplan postunda)",
 "uk": "голова тигра (тигрової шкури)"
 },
+"Tim": {
+"ar": "تيم",
+"en": "Tim",
+"fa": "تیم",
+"lemma": "Tim",
+"sq": "Tim",
+"tr": "Tim",
+"uk": "Тім"
+},
 "Tinte": {
 "ar": "حبر",
 "en": "ink",
@@ -42920,6 +43847,15 @@
 "tr": "ölüm",
 "uk": "смерть"
 },
+"Todesfälle": {
+"ar": "حالة وفاة",
+"en": "death",
+"fa": "مورد مرگ",
+"lemma": "der Todesfall",
+"sq": "rast vdekjeje",
+"tr": "ölüm vakası",
+"uk": "смерть, летальний випадок"
+},
 "Todesjahr": {
 "ar": "سنة الوفاة",
 "en": "year of death",
@@ -42928,6 +43864,15 @@
 "sq": "viti i vdekjes",
 "tr": "ölüm yılı",
 "uk": "рік смерті"
+},
+"Todesopfer": {
+"ar": "ضحية، قتيل",
+"en": "fatality, death",
+"fa": "قربانی، کشته",
+"lemma": "das Todesopfer",
+"sq": "viktimë",
+"tr": "ölü, can kaybı",
+"uk": "загиблий"
 },
 "Todestag": {
 "ar": "ذكرى الوفاة",
@@ -43244,6 +44189,15 @@
 "tr": "itici güç, sürücü",
 "uk": "рушійна сила"
 },
+"Trend": {
+"ar": "الاتجاه، الموضة",
+"en": "trend",
+"fa": "روند، مد",
+"lemma": "der Trend",
+"sq": "trendi, prirja",
+"tr": "trend, eğilim",
+"uk": "тренд, тенденція"
+},
 "Trennblatt": {
 "ar": "ورقة فاصلة",
 "en": "divider",
@@ -43387,6 +44341,15 @@
 "sq": "gotë",
 "tr": "su bardağı",
 "uk": "склянка"
+},
+"Trockenheit": {
+"ar": "جفاف",
+"en": "dryness, drought",
+"fa": "خشکی",
+"lemma": "die Trockenheit",
+"sq": "thatësi",
+"tr": "kuraklık",
+"uk": "посуха, сухість"
 },
 "Trocknen": {
 "ar": "التجفيف",
@@ -43702,6 +44665,15 @@
 "sq": "Ultranet",
 "tr": "Ultranet",
 "uk": "Ультранет"
+},
+"Umbau": {
+"ar": "إعادة الهيكلة",
+"en": "restructuring, conversion",
+"fa": "بازسازی، تغییر ساختار",
+"lemma": "der Umbau",
+"sq": "ristrukturimi",
+"tr": "yeniden yapılanma, dönüşüm",
+"uk": "перебудова"
 },
 "Umfang": {
 "ar": "نطاق، مدى",
@@ -44081,6 +45053,15 @@
 "tr": "sabırsızlık",
 "uk": "нетерпіння"
 },
+"Ungewohntes": {
+"ar": "شيء غير مألوف",
+"en": "something unfamiliar",
+"fa": "چیز ناآشنا",
+"lemma": "das Ungewohnte",
+"sq": "diçka e pazakontë",
+"tr": "alışılmadık şey",
+"uk": "щось незвичне"
+},
 "Union": {
 "ar": "اتحاد",
 "en": "union",
@@ -44423,6 +45404,15 @@
 "tr": "belirsizlik",
 "uk": "непередбачуваність"
 },
+"Urenkelin": {
+"ar": "ابنة الحفيد",
+"en": "great-granddaughter",
+"fa": "نتیجه (دختر)",
+"lemma": "die Urenkelin",
+"sq": "stërmbesa",
+"tr": "torunun kızı",
+"uk": "правнучка"
+},
 "Urkunde": {
 "ar": "شهادة، وثيقة",
 "en": "certificate",
@@ -44548,6 +45538,15 @@
 "sq": "origjinë",
 "tr": "köken",
 "uk": "походження"
+},
+"Ursula": {
+"ar": "أورسولا",
+"en": "Ursula",
+"fa": "اورزولا",
+"lemma": "Ursula",
+"sq": "Ursula",
+"tr": "Ursula",
+"uk": "Урсула"
 },
 "Urteil": {
 "ar": "حكم",
@@ -45142,6 +46141,15 @@
 "sq": "marrëdhënie, raport",
 "tr": "ilişki, oran",
 "uk": "стосунки, співвідношення"
+},
+"Verhältnisse": {
+"ar": "ظروف",
+"en": "conditions",
+"fa": "شرایط",
+"lemma": "die Verhältnisse",
+"sq": "kushte",
+"tr": "koşullar",
+"uk": "умови"
 },
 "Verhängnis": {
 "ar": "هلاك، نكبة",
@@ -46493,6 +47501,15 @@
 "tr": "kuş türleri",
 "uk": "види птахів"
 },
+"Vokalen": {
+"ar": "حرف العلة",
+"en": "vowel",
+"fa": "مصوت، واکه",
+"lemma": "der Vokal",
+"sq": "zanorja",
+"tr": "ünlü harf",
+"uk": "голосний звук"
+},
 "Volksfest": {
 "ar": "مهرجان شعبي",
 "en": "funfair, folk festival",
@@ -46880,6 +47897,15 @@
 "tr": "işlem, dosya; süreç",
 "uk": "справа; процес"
 },
+"Vorgänger": {
+"ar": "السلف",
+"en": "predecessor",
+"fa": "پیشین",
+"lemma": "der Vorgänger",
+"sq": "paraardhës",
+"tr": "selef, öncül",
+"uk": "попередник"
+},
 "Vorhaben": {
 "ar": "خطة، مشروع",
 "en": "plan, project",
@@ -47033,6 +48059,24 @@
 "tr": "önceki ay",
 "uk": "попередній місяць"
 },
+"Vornamen": {
+"ar": "الاسم الأول",
+"en": "first name",
+"fa": "نام کوچک",
+"lemma": "der Vorname",
+"sq": "emri",
+"tr": "ad, ön ad",
+"uk": "ім’я"
+},
+"Vornamens": {
+"ar": "الاسم الأول",
+"en": "first name",
+"fa": "نام کوچک",
+"lemma": "der Vorname",
+"sq": "emri",
+"tr": "ad, ön ad",
+"uk": "ім’я"
+},
 "Vorquartal": {
 "ar": "الربع السابق",
 "en": "previous quarter",
@@ -47041,6 +48085,15 @@
 "sq": "tremujori i mëparshëm",
 "tr": "önceki çeyrek",
 "uk": "попередній квартал"
+},
+"Vorrat": {
+"ar": "المخزون",
+"en": "stock, supply",
+"fa": "ذخیره",
+"lemma": "der Vorrat",
+"sq": "rezerva",
+"tr": "stok, yedek",
+"uk": "запас"
 },
 "Vorräte": {
 "ar": "مؤونة، مخزون",
@@ -47357,6 +48410,33 @@
 "tr": "orman",
 "uk": "ліс"
 },
+"Waldbrand": {
+"ar": "حريق غابات",
+"en": "forest fire",
+"fa": "آتش‌سوزی جنگل",
+"lemma": "der Waldbrand",
+"sq": "zjarr në pyll",
+"tr": "orman yangını",
+"uk": "лісова пожежа"
+},
+"Waldbrände": {
+"ar": "حريق غابات",
+"en": "forest fire",
+"fa": "آتش‌سوزی جنگل",
+"lemma": "der Waldbrand",
+"sq": "zjarr në pyll",
+"tr": "orman yangını",
+"uk": "лісова пожежа"
+},
+"Waldbränden": {
+"ar": "حريق غابات",
+"en": "forest fire",
+"fa": "آتش‌سوزی جنگل",
+"lemma": "der Waldbrand",
+"sq": "zjarr në pyll",
+"tr": "orman yangını",
+"uk": "лісова пожежа"
+},
 "Wallstadt": {
 "ar": "فالشتات",
 "en": "Wallstadt",
@@ -47374,6 +48454,15 @@
 "sq": "mur",
 "tr": "duvar",
 "uk": "стіна"
+},
+"Wandel": {
+"ar": "التغيّر",
+"en": "change",
+"fa": "دگرگونی، تغییر",
+"lemma": "der Wandel",
+"sq": "ndryshimi",
+"tr": "değişim",
+"uk": "зміна"
 },
 "Wanderregionen": {
 "ar": "منطقة للمشي",
@@ -48374,6 +49463,24 @@
 "tr": "meteoroloji kurumu",
 "uk": "метеорологічна служба"
 },
+"Wetterjahr": {
+"ar": "العام من حيث الطقس",
+"en": "weather year",
+"fa": "سال آب‌وهوایی",
+"lemma": "das Wetterjahr",
+"sq": "vit meteorologjik",
+"tr": "hava durumu yılı",
+"uk": "погодний рік"
+},
+"Wetterjahres": {
+"ar": "العام من حيث الطقس",
+"en": "weather year",
+"fa": "سال آب‌وهوایی",
+"lemma": "das Wetterjahr",
+"sq": "vit meteorologjik",
+"tr": "hava durumu yılı",
+"uk": "погодний рік"
+},
 "Wetters": {
 "ar": "الطقس",
 "en": "weather",
@@ -49328,6 +50435,24 @@
 "tr": "para birimi",
 "uk": "валюта"
 },
+"Wälder": {
+"ar": "غابة",
+"en": "forest",
+"fa": "جنگل",
+"lemma": "der Wald",
+"sq": "pyll",
+"tr": "orman",
+"uk": "ліс"
+},
+"Wäldern": {
+"ar": "غابة",
+"en": "forest",
+"fa": "جنگل",
+"lemma": "der Wald",
+"sq": "pyll",
+"tr": "orman",
+"uk": "ліс"
+},
 "Wärme": {
 "ar": "حرارة، دفء",
 "en": "heat, warmth",
@@ -49444,6 +50569,15 @@
 "sq": "Yasmin",
 "tr": "Yasmin",
 "uk": "Ясмін"
+},
+"Yilmaz": {
+"ar": "يلماز (اسم)",
+"en": "Yilmaz (name)",
+"fa": "ییلماز (نام)",
+"lemma": "Yilmaz",
+"sq": "Yilmaz (emër)",
+"tr": "Yılmaz (isim)",
+"uk": "Їлмаз (прізвище)"
 },
 "YouGov": {
 "ar": "يوغوف (مؤسسة استطلاعات)",
@@ -50327,6 +51461,15 @@
 "tr": "limonlu kek",
 "uk": "лимонний пиріг"
 },
+"Zivon": {
+"ar": "زيفون",
+"en": "Zivon",
+"fa": "زیوون",
+"lemma": "Zivon",
+"sq": "Zivon",
+"tr": "Zivon",
+"uk": "Зівон"
+},
 "Zoo": {
 "ar": "حديقة حيوانات",
 "en": "zoo",
@@ -51038,6 +52181,15 @@
 "tr": "ikinci olarak",
 "uk": "по-друге"
 },
+"Zweitnamen": {
+"ar": "الاسم الثاني",
+"en": "middle name",
+"fa": "نام دوم",
+"lemma": "der Zweitname",
+"sq": "emri i dytë",
+"tr": "ikinci ad",
+"uk": "друге ім’я"
+},
 "Zweitwohnung": {
 "ar": "سكن ثانٍ",
 "en": "second home",
@@ -51262,6 +52414,15 @@
 "sq": "tren",
 "tr": "tren",
 "uk": "поїзд"
+},
+"a": {
+"ar": "(حرف) a",
+"en": "(the letter) a",
+"fa": "(حرف) a",
+"lemma": "das A",
+"sq": "(shkronja) a",
+"tr": "a (harfi)",
+"uk": "(літера) a"
 },
 "ab": {
 "ar": "من، ابتداءً من",
@@ -52072,6 +53233,15 @@
 "sq": "shes; heq",
 "tr": "satmak; çıkarmak",
 "uk": "продавати; знімати"
+},
+"absichern": {
+"ar": "أمّن، حمى",
+"en": "protect, safeguard",
+"fa": "تضمین کردن، ایمن کردن",
+"lemma": "absichern",
+"sq": "siguroj, mbroj",
+"tr": "güvenceye almak",
+"uk": "убезпечувати"
 },
 "absichtlich": {
 "ar": "عمدًا",
@@ -52955,6 +54125,15 @@
 "tr": "alternatif",
 "uk": "альтернативний"
 },
+"altmodisch": {
+"ar": "قديم الطراز",
+"en": "old-fashioned",
+"fa": "قدیمی، از مد افتاده",
+"lemma": "altmodisch",
+"sq": "i modës së vjetër",
+"tr": "modası geçmiş",
+"uk": "старомодний"
+},
 "am": {
 "ar": "في",
 "en": "on (the), at (the)",
@@ -53728,6 +54907,15 @@
 "sq": "në bazë të",
 "tr": "-e göre, yardımıyla",
 "uk": "на основі"
+},
+"anheben": {
+"ar": "رفع",
+"en": "raise, increase",
+"fa": "افزایش دادن",
+"lemma": "anheben",
+"sq": "rrit, ngre",
+"tr": "yükseltmek, artırmak",
+"uk": "підвищувати"
 },
 "anhielten": {
 "ar": "استمرّ",
@@ -54935,6 +56123,15 @@
 "tr": "telefonu kapatmak",
 "uk": "класти слухавку"
 },
+"auflösen": {
+"ar": "حلّ",
+"en": "resolve; dissolve",
+"fa": "حل کردن؛ منحل کردن",
+"lemma": "auflösen",
+"sq": "zgjidh; shpërndaj",
+"tr": "çözmek; feshetmek",
+"uk": "розв'язувати; розпускати"
+},
 "aufmerksam": {
 "ar": "منتبه، (aufmerksam machen) لفت الانتباه",
 "en": "attentive; (aufmerksam machen) point out",
@@ -55259,6 +56456,15 @@
 "tr": "gelmeyen, geciken",
 "uk": "який не надходить"
 },
+"ausdauernd": {
+"ar": "بإصرار، دون انقطاع",
+"en": "persistently, tirelessly",
+"fa": "پیوسته، بی‌وقفه",
+"lemma": "ausdauernd",
+"sq": "pa pushim",
+"tr": "durmaksızın, ısrarla",
+"uk": "невтомно, наполегливо"
+},
 "ausdrucken": {
 "ar": "طبع",
 "en": "print out",
@@ -55285,6 +56491,15 @@
 "sq": "i shprehur, i qartë",
 "tr": "açık, kesin",
 "uk": "прямий, чіткий"
+},
+"ausdrückt": {
+"ar": "عبّر عن",
+"en": "express, put (into words)",
+"fa": "بیان کردن",
+"lemma": "ausdrücken",
+"sq": "shpreh",
+"tr": "ifade etmek",
+"uk": "висловлювати"
 },
 "auseinander": {
 "ar": "متباعد",
@@ -57536,6 +58751,15 @@
 "tr": "süreli",
 "uk": "тимчасовий"
 },
+"befördert": {
+"ar": "نقل",
+"en": "transport, carry",
+"fa": "حمل کردن",
+"lemma": "befördern",
+"sq": "transportoj",
+"tr": "taşımak",
+"uk": "перевозити"
+},
 "befüllt": {
 "ar": "ملأ",
 "en": "fill",
@@ -57706,6 +58930,15 @@
 "sq": "shoqëroj",
 "tr": "eşlik etmek",
 "uk": "супроводжувати"
+},
+"beglichen": {
+"ar": "سدّد",
+"en": "pay, settle",
+"fa": "پرداختن، تسویه کردن",
+"lemma": "begleichen",
+"sq": "shlyej, paguaj",
+"tr": "ödemek",
+"uk": "сплачувати"
 },
 "beglückwünschte": {
 "ar": "هنّأ",
@@ -58480,6 +59713,15 @@
 "sq": "më i pëlqyer",
 "tr": "daha popüler",
 "uk": "популярніший"
+},
+"beliebteste": {
+"ar": "محبوب، شائع",
+"en": "popular",
+"fa": "محبوب",
+"lemma": "beliebt",
+"sq": "i pëlqyer, popullor",
+"tr": "sevilen, popüler",
+"uk": "популярний"
 },
 "beliebtesten": {
 "ar": "الأكثر شعبية",
@@ -60074,6 +61316,15 @@
 "tr": "karşılamak, inkâr etmek",
 "uk": "оплачувати, заперечувати"
 },
+"beständig": {
+"ar": "ثابت، مستقر",
+"en": "constant, stable",
+"fa": "پایدار، ثابت",
+"lemma": "beständig",
+"sq": "i qëndrueshëm",
+"tr": "kalıcı, istikrarlı",
+"uk": "сталий, незмінний"
+},
 "bestätigen": {
 "ar": "أكّد",
 "en": "confirm",
@@ -60593,6 +61844,15 @@
 "fa": "ثابت کردن",
 "lemma": "beweisen",
 "sq": "provoj, vërtetoj",
+"tr": "kanıtlamak",
+"uk": "доводити"
+},
+"beweist": {
+"ar": "أثبت",
+"en": "prove",
+"fa": "ثابت کردن",
+"lemma": "beweisen",
+"sq": "dëshmoj, provoj",
 "tr": "kanıtlamak",
 "uk": "доводити"
 },
@@ -61217,6 +62477,15 @@
 "tr": "bakmak",
 "uk": "дивитися"
 },
+"blickte": {
+"ar": "نظر",
+"en": "look",
+"fa": "نگاه کردن",
+"lemma": "blicken",
+"sq": "shikoj",
+"tr": "bakmak",
+"uk": "дивитися"
+},
 "blieb": {
 "ar": "بقي",
 "en": "stay",
@@ -61568,6 +62837,15 @@
 "tr": "ülke çapında",
 "uk": "по всій країні"
 },
+"bundesweite": {
+"ar": "على مستوى البلاد",
+"en": "nationwide",
+"fa": "سراسری",
+"lemma": "bundesweit",
+"sq": "në gjithë vendin",
+"tr": "ülke çapında",
+"uk": "загальнонаціональний"
+},
 "bundesweiten": {
 "ar": "على مستوى البلاد",
 "en": "nationwide",
@@ -61900,6 +63178,15 @@
 "sq": "mbi të",
 "tr": "üzerine",
 "uk": "на ньому, на цьому"
+},
+"darauffolgenden": {
+"ar": "التالي",
+"en": "following, next",
+"fa": "بعدی",
+"lemma": "darauffolgend",
+"sq": "i mëpasshëm",
+"tr": "ertesi, bir sonraki",
+"uk": "наступний"
 },
 "daraufhin": {
 "ar": "على إثر ذلك",
@@ -62450,6 +63737,15 @@
 "tr": "ki onun, -ın",
 "uk": "чий, якого"
 },
+"desto": {
+"ar": "(je … desto) كلما … كلما",
+"en": "(je … desto) the … the …",
+"fa": "(je … desto) هرچه … همان‌قدر",
+"lemma": "desto",
+"sq": "(je … desto) sa më … aq më",
+"tr": "(je … desto) ne kadar … o kadar",
+"uk": "(je … desto) чим … тим"
+},
 "deuten": {
 "ar": "أشار، فسّر",
 "en": "point, interpret",
@@ -62523,6 +63819,15 @@
 "uk": "німецький"
 },
 "deutschen": {
+"ar": "ألماني",
+"en": "German",
+"fa": "آلمانی",
+"lemma": "deutsch",
+"sq": "gjerman",
+"tr": "Alman",
+"uk": "німецький"
+},
+"deutscher": {
 "ar": "ألماني",
 "en": "German",
 "fa": "آلمانی",
@@ -63728,6 +65033,15 @@
 "tr": "gerçek",
 "uk": "справжній"
 },
+"ehe": {
+"ar": "قبل أن",
+"en": "before",
+"fa": "پیش از آنکه",
+"lemma": "ehe",
+"sq": "para se",
+"tr": "-meden önce",
+"uk": "перш ніж"
+},
 "eher": {
 "ar": "بالأحرى",
 "en": "rather, more likely",
@@ -64141,6 +65455,15 @@
 "sq": "më i thjeshti",
 "tr": "en basit",
 "uk": "найпростіший"
+},
+"einfallslos": {
+"ar": "بلا أفكار مبتكرة",
+"en": "unimaginative",
+"fa": "بدون خلاقیت",
+"lemma": "einfallslos",
+"sq": "pa fantazi",
+"tr": "yaratıcı olmayan",
+"uk": "без фантазії"
 },
 "einfließen": {
 "ar": "دخل في الحساب، تدفّق",
@@ -67301,6 +68624,15 @@
 "tr": "ışıklı, aydınlatılmış",
 "uk": "освітлений"
 },
+"erläge": {
+"ar": "وقع ضحية لـ",
+"en": "fall prey to, succumb to",
+"fa": "دچار شدن",
+"lemma": "erliegen",
+"sq": "bie pre e",
+"tr": "kapılmak, yenik düşmek",
+"uk": "піддаватися"
+},
 "erläutere": {
 "ar": "شرح",
 "en": "explain",
@@ -70154,6 +71486,15 @@
 "tr": "erken; (am frühesten) en erken",
 "uk": "рано; (am frühesten) найраніше"
 },
+"frühestens": {
+"ar": "في أقرب وقت",
+"en": "at the earliest",
+"fa": "زودترین زمان",
+"lemma": "frühestens",
+"sq": "më së shpejti",
+"tr": "en erken",
+"uk": "щонайраніше"
+},
 "frühzeitig": {
 "ar": "مبكّرًا",
 "en": "early, in good time",
@@ -70324,6 +71665,15 @@
 "sq": "federal",
 "tr": "federal",
 "uk": "федеративний"
+},
+"fördert": {
+"ar": "دعم",
+"en": "support, subsidise",
+"fa": "حمایت کردن",
+"lemma": "fördern",
+"sq": "mbështet, subvencionoj",
+"tr": "desteklemek",
+"uk": "підтримувати, субсидувати"
 },
 "förmliche": {
 "ar": "رسمي",
@@ -71683,6 +73033,15 @@
 "sq": "vij",
 "tr": "gelmek",
 "uk": "приходити, надходити"
+},
+"gekostet": {
+"ar": "كلّف",
+"en": "cost",
+"fa": "قیمت داشتن",
+"lemma": "kosten",
+"sq": "kushtoj",
+"tr": "(fiyatı) olmak, tutmak",
+"uk": "коштувати"
 },
 "gekümmert": {
 "ar": "اهتمّ",
@@ -73574,6 +74933,15 @@
 "tr": "tartışmak",
 "uk": "сперечатися"
 },
+"gestutzt": {
+"ar": "توقف متعجبًا",
+"en": "be taken aback",
+"fa": "جا خوردن",
+"lemma": "stutzen",
+"sq": "ndalem i habitur",
+"tr": "duraksamak, şaşırmak",
+"uk": "здивовано зупинитися"
+},
 "gestürzt": {
 "ar": "سقط",
 "en": "fall",
@@ -74519,6 +75887,15 @@
 "tr": "daha düzenli, daha eşit",
 "uk": "рівномірніше"
 },
+"gleicht": {
+"ar": "شابه؛ (ausgleichen) عوّض",
+"en": "resemble; (ausgleichen) make up for",
+"fa": "شبیه بودن؛ (ausgleichen) جبران کردن",
+"lemma": "gleichen",
+"sq": "ngjaj; (ausgleichen) kompensoj",
+"tr": "benzemek; (ausgleichen) telafi etmek",
+"uk": "бути схожим; (ausgleichen) компенсувати"
+},
 "gleichwertig": {
 "ar": "مكافئ",
 "en": "equivalent",
@@ -74581,6 +75958,15 @@
 "sq": "ndahem",
 "tr": "bölünmek",
 "uk": "поділятися"
+},
+"glücklich": {
+"ar": "سعيد",
+"en": "happy",
+"fa": "خوشحال",
+"lemma": "glücklich",
+"sq": "i lumtur",
+"tr": "mutlu",
+"uk": "щасливий"
 },
 "goss": {
 "ar": "صبّ",
@@ -75590,6 +76976,15 @@
 "tr": "sıcak",
 "uk": "гарячий"
 },
+"heißes": {
+"ar": "حارّ",
+"en": "hot",
+"fa": "داغ",
+"lemma": "heiß",
+"sq": "i nxehtë",
+"tr": "çok sıcak",
+"uk": "спекотний"
+},
 "heißt": {
 "ar": "سُمّي، اسمه",
 "en": "be called",
@@ -76498,6 +77893,15 @@
 "sq": "historik",
 "tr": "tarihi",
 "uk": "історичний"
+},
+"hitzebedingten": {
+"ar": "ناجم عن الحرّ",
+"en": "heat-related",
+"fa": "ناشی از گرما",
+"lemma": "hitzebedingt",
+"sq": "i shkaktuar nga vapa",
+"tr": "sıcağa bağlı",
+"uk": "спричинений спекою"
 },
 "hob": {
 "ar": "رفع، (aufheben) احتفظ",
@@ -79154,6 +80558,15 @@
 "tr": "eleştirel, sorgulayıcı",
 "uk": "критичний"
 },
+"kritisieren": {
+"ar": "انتقد",
+"en": "criticise",
+"fa": "انتقاد کردن",
+"lemma": "kritisieren",
+"sq": "kritikoj",
+"tr": "eleştirmek",
+"uk": "критикувати"
+},
 "kritisierten": {
 "ar": "انتقد",
 "en": "criticise",
@@ -79297,6 +80710,15 @@
 "sq": "afatshkurtër, i papritur",
 "tr": "kısa vadeli, ani",
 "uk": "короткостроковий, раптовий"
+},
+"kälter": {
+"ar": "بارد، (kälter) أبرد",
+"en": "cold; (kälter) colder",
+"fa": "سرد، (kälter) سردتر",
+"lemma": "kalt",
+"sq": "i ftohtë; (kälter) më i ftohtë",
+"tr": "soğuk; (kälter) daha soğuk",
+"uk": "холодний; (kälter) холодніший"
 },
 "käme": {
 "ar": "جاء",
@@ -79721,6 +81143,15 @@
 "tr": "uzun yıllardır olan",
 "uk": "багаторічний"
 },
+"langjährigen": {
+"ar": "طويل الأمد",
+"en": "long-term",
+"fa": "چندساله، بلندمدت",
+"lemma": "langjährig",
+"sq": "shumëvjeçar",
+"tr": "uzun yıllık",
+"uk": "багаторічний"
+},
 "langsam": {
 "ar": "ببطء، بطيء",
 "en": "slowly, slow",
@@ -79729,6 +81160,15 @@
 "sq": "ngadalë",
 "tr": "yavaş",
 "uk": "повільно"
+},
+"langsame": {
+"ar": "بطيء",
+"en": "slow",
+"fa": "آهسته، کند",
+"lemma": "langsam",
+"sq": "i ngadaltë",
+"tr": "yavaş",
+"uk": "повільний"
 },
 "langsamer": {
 "ar": "بطيء، ببطء، (langsamer) أبطأ",
@@ -81476,6 +82916,15 @@
 "tr": "fark etmek",
 "uk": "помічати"
 },
+"messe": {
+"ar": "قاس",
+"en": "measure",
+"fa": "اندازه گرفتن",
+"lemma": "messen",
+"sq": "mat",
+"tr": "ölçmek",
+"uk": "вимірювати"
+},
 "messen": {
 "ar": "قاس",
 "en": "measure",
@@ -81502,6 +82951,15 @@
 "sq": "marr me qira",
 "tr": "kiralamak",
 "uk": "орендувати"
+},
+"mild": {
+"ar": "معتدل",
+"en": "mild",
+"fa": "معتدل، ملایم",
+"lemma": "mild",
+"sq": "i butë",
+"tr": "ılık, ılıman",
+"uk": "м'який, теплий"
 },
 "milde": {
 "ar": "معتدل",
@@ -82015,6 +83473,24 @@
 "sq": "celular, i lëvizshëm",
 "tr": "mobil",
 "uk": "мобільний"
+},
+"mochten": {
+"ar": "أحبّ",
+"en": "like",
+"fa": "دوست داشتن",
+"lemma": "mögen",
+"sq": "pëlqej",
+"tr": "sevmek, hoşlanmak",
+"uk": "подобатися, любити"
+},
+"modern": {
+"ar": "حديث، عصري",
+"en": "modern",
+"fa": "مدرن، امروزی",
+"lemma": "modern",
+"sq": "modern",
+"tr": "modern",
+"uk": "сучасний, модний"
 },
 "moderne": {
 "ar": "حديث",
@@ -82933,6 +84409,24 @@
 "sq": "përmend, quaj",
 "tr": "adlandırmak, belirtmek",
 "uk": "називати"
+},
+"nass": {
+"ar": "رطب، ماطر",
+"en": "wet",
+"fa": "مرطوب، بارانی",
+"lemma": "nass",
+"sq": "i lagësht",
+"tr": "ıslak, yağışlı",
+"uk": "мокрий, дощовий"
+},
+"nasser": {
+"ar": "رطب، (nasser) أكثر رطوبة",
+"en": "wet; (nasser) wetter",
+"fa": "مرطوب، (nasser) مرطوب‌تر",
+"lemma": "nass",
+"sq": "i lagësht; (nasser) më i lagësht",
+"tr": "ıslak; (nasser) daha yağışlı",
+"uk": "мокрий; (nasser) вологіший"
 },
 "natürlich": {
 "ar": "طبعًا، طبيعي",
@@ -84806,6 +86300,15 @@
 "tr": "tahmin edilen",
 "uk": "прогнозований"
 },
+"prominente": {
+"ar": "مشهور",
+"en": "prominent, famous",
+"fa": "سرشناس، مشهور",
+"lemma": "prominent",
+"sq": "i njohur, i famshëm",
+"tr": "ünlü, tanınmış",
+"uk": "відомий, знаменитий"
+},
 "protestierte": {
 "ar": "احتجّ",
 "en": "protest",
@@ -86156,6 +87659,15 @@
 "tr": "aşağı",
 "uk": "вниз"
 },
+"rutschte": {
+"ar": "انزلق، تراجع",
+"en": "slip, slide",
+"fa": "سُر خوردن، پایین رفتن",
+"lemma": "rutschen",
+"sq": "rrëshqas, bie",
+"tr": "kaymak, gerilemek",
+"uk": "сповзати, опускатися"
+},
 "rät": {
 "ar": "نصح",
 "en": "advise",
@@ -86624,6 +88136,15 @@
 "tr": "başarmak",
 "uk": "впоратися, досягти"
 },
+"schafften": {
+"ar": "تمكّن من، أنجز",
+"en": "manage, achieve",
+"fa": "موفق شدن، از پس برآمدن",
+"lemma": "schaffen",
+"sq": "ia dal, arrij",
+"tr": "başarmak",
+"uk": "впоратися, досягти"
+},
 "schaltet": {
 "ar": "حوّل، (einschalten) شغّل",
 "en": "switch; (einschalten) activate, switch on",
@@ -86731,6 +88252,15 @@
 "sq": "dukem; shkëlqej",
 "tr": "görünmek; parlamak",
 "uk": "здаватися; світити"
+},
+"scheint": {
+"ar": "أشرق، بدا",
+"en": "shine; seem",
+"fa": "تابیدن، به نظر رسیدن",
+"lemma": "scheinen",
+"sq": "shkëlqej; dukem",
+"tr": "parlamak; görünmek",
+"uk": "світити; здаватися"
 },
 "scheitert": {
 "ar": "فشل",
@@ -87533,6 +89063,15 @@
 "tr": "yüzmek",
 "uk": "плавати"
 },
+"schwanger": {
+"ar": "حامل",
+"en": "pregnant",
+"fa": "باردار",
+"lemma": "schwanger",
+"sq": "shtatzënë",
+"tr": "hamile",
+"uk": "вагітна"
+},
 "schwankte": {
 "ar": "تردّد",
 "en": "waver, hesitate",
@@ -87748,6 +89287,15 @@
 "sq": "vlerësoj, çmoj; (abschätzen) llogaris përafërsisht",
 "tr": "tahmin etmek, değer vermek; (abschätzen) kestirmek",
 "uk": "оцінювати, цінувати; (abschätzen) прикидати"
+},
+"schätzten": {
+"ar": "قدّر",
+"en": "estimate",
+"fa": "تخمین زدن",
+"lemma": "schätzen",
+"sq": "vlerësoj",
+"tr": "tahmin etmek",
+"uk": "оцінювати"
 },
 "schön": {
 "ar": "جميل",
@@ -88082,6 +89630,15 @@
 "tr": "nadiren, seyrek",
 "uk": "рідко"
 },
+"seltenen": {
+"ar": "نادر",
+"en": "rare",
+"fa": "کمیاب، نادر",
+"lemma": "selten",
+"sq": "i rrallë",
+"tr": "nadir",
+"uk": "рідкісний"
+},
 "seltener": {
 "ar": "أقل تكرارًا",
 "en": "less often",
@@ -88090,6 +89647,15 @@
 "sq": "më rrallë",
 "tr": "daha seyrek",
 "uk": "рідше"
+},
+"seltenere": {
+"ar": "نادر",
+"en": "rare",
+"fa": "کمیاب، نادر",
+"lemma": "selten",
+"sq": "i rrallë",
+"tr": "nadir",
+"uk": "рідкісний"
 },
 "sendet": {
 "ar": "أرسل",
@@ -88360,6 +89926,15 @@
 "sq": "bie, fundosem",
 "tr": "düşmek, batmak",
 "uk": "знижуватися, тонути"
+},
+"sinkenden": {
+"ar": "انخفض",
+"en": "fall, decline",
+"fa": "کاهش یافتن",
+"lemma": "sinken",
+"sq": "bie, ulet",
+"tr": "düşmek, azalmak",
+"uk": "знижуватися"
 },
 "sinkt": {
 "ar": "انخفض، غرق",
@@ -88658,6 +90233,15 @@
 "tr": "aksine, bilakis",
 "uk": "а, але"
 },
+"sonnig": {
+"ar": "مشمس",
+"en": "sunny",
+"fa": "آفتابی",
+"lemma": "sonnig",
+"sq": "me diell",
+"tr": "güneşli",
+"uk": "сонячний"
+},
 "sonnigen": {
 "ar": "مشمس",
 "en": "sunny",
@@ -88669,6 +90253,15 @@
 },
 "sonnigste": {
 "ar": "الأكثر شمسًا",
+"en": "sunniest",
+"fa": "آفتابی‌ترین",
+"lemma": "sonnig",
+"sq": "më me diell",
+"tr": "en güneşli",
+"uk": "найсонячніший"
+},
+"sonnigsten": {
+"ar": "الأكثر إشماسًا",
 "en": "sunniest",
 "fa": "آفتابی‌ترین",
 "lemma": "sonnig",
@@ -88731,6 +90324,15 @@
 "uk": "ретельніше"
 },
 "sorgte": {
+"ar": "تسبب في، وفّر، قلق",
+"en": "cause, provide for; worry",
+"fa": "باعث شدن، فراهم کردن، نگران بودن",
+"lemma": "sorgen",
+"sq": "shkaktoj, siguroj; shqetësohem",
+"tr": "neden olmak, sağlamak; endişelenmek",
+"uk": "спричиняти, забезпечувати; турбуватися"
+},
+"sorgten": {
 "ar": "تسبب في، وفّر، قلق",
 "en": "cause, provide for; worry",
 "fa": "باعث شدن، فراهم کردن، نگران بودن",
@@ -90467,6 +92069,15 @@
 "tr": "dalmak; (auftauchen) görünmek",
 "uk": "пірнати; (auftauchen) з'являтися"
 },
+"tauchten": {
+"ar": "غاص؛ (auf-) ظهر",
+"en": "dive; (auf-) appear, turn up",
+"fa": "شیرجه زدن؛ (auf-) پدیدار شدن",
+"lemma": "tauchen",
+"sq": "zhytem; (auf-) shfaqem",
+"tr": "dalmak; (auf-) ortaya çıkmak",
+"uk": "пірнати; (auf-) з’являтися"
+},
 "tauschen": {
 "ar": "استبدل",
 "en": "replace, exchange",
@@ -91340,6 +92951,15 @@
 "tr": "etrafında; saat …'de; -mek için",
 "uk": "навколо; о (годині); щоб"
 },
+"umdrehen": {
+"ar": "استدار، أدار",
+"en": "turn round",
+"fa": "برگشتن، برگرداندن",
+"lemma": "umdrehen",
+"sq": "kthehem, rrotulloj",
+"tr": "arkasını dönmek, çevirmek",
+"uk": "обертатися, повертати"
+},
 "umfangreiche": {
 "ar": "كبير، واسع",
 "en": "large, extensive",
@@ -91528,6 +93148,15 @@
 "sq": "i rrëzuar",
 "tr": "devrilmiş",
 "uk": "перекинутий"
+},
+"umgetauscht": {
+"ar": "استبدل",
+"en": "exchange",
+"fa": "عوض کردن",
+"lemma": "umtauschen",
+"sq": "ndërroj, shkëmbej",
+"tr": "değiştirmek",
+"uk": "обмінювати"
 },
 "umgewandelt": {
 "ar": "حوّل",
@@ -92330,6 +93959,15 @@
 "tr": "olağandışı",
 "uk": "незвичайний"
 },
+"ungewöhnlicher": {
+"ar": "غير عادي",
+"en": "unusual",
+"fa": "غیرمعمول",
+"lemma": "ungewöhnlich",
+"sq": "i pazakontë",
+"tr": "alışılmadık",
+"uk": "незвичайний"
+},
 "ungezügelten": {
 "ar": "جامح",
 "en": "unrestrained",
@@ -92374,6 +94012,15 @@
 "sq": "shumë më, i pabarabartë",
 "tr": "çok daha, eşit olmayan",
 "uk": "незрівнянно, нерівний"
+},
+"ungültig": {
+"ar": "غير صالح",
+"en": "invalid",
+"fa": "نامعتبر، باطل",
+"lemma": "ungültig",
+"sq": "i pavlefshëm",
+"tr": "geçersiz",
+"uk": "недійсний"
 },
 "ungünstigsten": {
 "ar": "الأسوأ",
@@ -92762,6 +94409,15 @@
 "tr": "yanlışlıkla olmak",
 "uk": "траплятися (помилка)"
 },
+"unterliegen": {
+"ar": "خضع لـ",
+"en": "be subject to",
+"fa": "تابع چیزی بودن",
+"lemma": "unterliegen",
+"sq": "i nënshtrohem",
+"tr": "tabi olmak",
+"uk": "підлягати, залежати від"
+},
 "unterm": {
 "ar": "تحت",
 "en": "under the",
@@ -93130,6 +94786,15 @@
 "sq": "i pashitur",
 "tr": "satılmamış",
 "uk": "непроданий"
+},
+"unvermeidbar": {
+"ar": "لا مفرّ منه",
+"en": "unavoidable",
+"fa": "اجتناب‌ناپذیر",
+"lemma": "unvermeidbar",
+"sq": "i pashmangshëm",
+"tr": "kaçınılmaz",
+"uk": "неминучий"
 },
 "unversehrte": {
 "ar": "سليم",
@@ -93607,6 +95272,15 @@
 "sq": "çuditërisht",
 "tr": "şaşırtıcı derecede",
 "uk": "напрочуд"
+},
+"verblüfft": {
+"ar": "مندهش",
+"en": "astonished, taken aback",
+"fa": "حیرت‌زده",
+"lemma": "verblüfft",
+"sq": "i habitur",
+"tr": "şaşkın, hayretle",
+"uk": "вражений, здивований"
 },
 "verboten": {
 "ar": "ممنوع",
@@ -94201,6 +95875,15 @@
 "sq": "krahasues",
 "tr": "karşılaştırmalı",
 "uk": "порівняльний"
+},
+"vergleichsweise": {
+"ar": "نسبيًا",
+"en": "comparatively",
+"fa": "نسبتاً",
+"lemma": "vergleichsweise",
+"sq": "krahasimisht",
+"tr": "nispeten",
+"uk": "порівняно"
 },
 "vergleicht": {
 "ar": "قارن",
@@ -94940,6 +96623,15 @@
 "tr": "tahmin etmek, sanmak",
 "uk": "припускати"
 },
+"vermutet": {
+"ar": "ظنّ، افترض",
+"en": "suspect, assume",
+"fa": "حدس زدن، گمان کردن",
+"lemma": "vermuten",
+"sq": "supozoj",
+"tr": "tahmin etmek, sanmak",
+"uk": "припускати"
+},
 "vermutete": {
 "ar": "اشتبه، افترض",
 "en": "suspect, assume",
@@ -95318,6 +97010,15 @@
 "tr": "göndermek",
 "uk": "відправляти"
 },
+"verschiebe": {
+"ar": "حرّك، غيّر الموضع",
+"en": "shift, move",
+"fa": "جابه‌جا کردن",
+"lemma": "verschieben",
+"sq": "zhvendos",
+"tr": "kaydırmak, değiştirmek",
+"uk": "зрушувати, зміщувати"
+},
 "verschieben": {
 "ar": "أجّل",
 "en": "postpone, move",
@@ -95552,6 +97253,15 @@
 "tr": "kaybolmak",
 "uk": "зникати"
 },
+"verschärfte": {
+"ar": "تفاقم",
+"en": "worsen, intensify",
+"fa": "تشدید شدن",
+"lemma": "sich verschärfen",
+"sq": "përkeqësohet",
+"tr": "şiddetlenmek, kötüleşmek",
+"uk": "загострюватися"
+},
 "verschüttet": {
 "ar": "سكب دون قصد",
 "en": "spill",
@@ -95767,6 +97477,15 @@
 "sq": "i kuptuar",
 "tr": "anlaşılmış",
 "uk": "зрозумілий"
+},
+"verstaubt": {
+"ar": "مغبرّ؛ عفا عليه الزمن",
+"en": "dusty; outdated",
+"fa": "خاک‌گرفته؛ کهنه",
+"lemma": "verstaubt",
+"sq": "i pluhurosur; i vjetruar",
+"tr": "tozlu; modası geçmiş",
+"uk": "запилений; застарілий"
 },
 "verstauen": {
 "ar": "رتّب، خزّن",
@@ -96073,6 +97792,15 @@
 "sq": "mbroj",
 "tr": "savunmak",
 "uk": "захищати"
+},
+"verteidigte": {
+"ar": "دافع عن، حافظ على",
+"en": "defend",
+"fa": "دفاع کردن، حفظ کردن",
+"lemma": "verteidigen",
+"sq": "mbroj",
+"tr": "savunmak, korumak",
+"uk": "захищати, утримувати"
 },
 "verteilen": {
 "ar": "توزّع",
@@ -96965,6 +98693,15 @@
 "tr": "önde, ileri",
 "uk": "вперед, попереду"
 },
+"vorangegangene": {
+"ar": "سابق",
+"en": "previous, preceding",
+"fa": "قبلی",
+"lemma": "vorangegangen",
+"sq": "i mëparshëm",
+"tr": "önceki",
+"uk": "попередній"
+},
 "voraus": {
 "ar": "إلى الأمام، (voraussagen) تنبّأ",
 "en": "ahead; (voraussagen) forecast",
@@ -97170,6 +98907,15 @@
 "lemma": "vorder",
 "sq": "i përparmë",
 "tr": "ön",
+"uk": "передній"
+},
+"vorderen": {
+"ar": "الأمامي، المتقدّم",
+"en": "front, leading",
+"fa": "جلویی، صدر",
+"lemma": "vorder-",
+"sq": "i parë, i përparmë",
+"tr": "öndeki, ilk sıralardaki",
 "uk": "передній"
 },
 "voreilig": {
@@ -97721,6 +99467,15 @@
 "tr": "sunmak, tanıtmak",
 "uk": "представляти"
 },
+"vorstießen": {
+"ar": "تقدّم، اقتحم",
+"en": "advance, push forward",
+"fa": "پیشروی کردن، راه یافتن",
+"lemma": "vorstoßen",
+"sq": "depërtoj, avancoj",
+"tr": "ilerlemek, yükselmek",
+"uk": "прориватися, просуватися"
+},
 "vorwegnehmen": {
 "ar": "استبق",
 "en": "anticipate, preempt",
@@ -98260,6 +100015,15 @@
 "sq": "hedh",
 "tr": "çöpe atmak",
 "uk": "викидати"
+},
+"wegzudenken": {
+"ar": "تخيّل عدم وجود شيء",
+"en": "imagine something not there",
+"fa": "نبودِ چیزی را تصور کردن",
+"lemma": "wegdenken",
+"sq": "mendoj pa diçka",
+"tr": "yokmuş gibi düşünmek",
+"uk": "уявити без чогось"
 },
 "wegzuwerfen": {
 "ar": "رمى، تخلّص من",
@@ -98972,6 +100736,15 @@
 "tr": "değerinde",
 "uk": "вартий"
 },
+"wertet": {
+"ar": "قيّم؛ (aus-) حلّل",
+"en": "rate, judge; (aus-) analyse, evaluate",
+"fa": "ارزش‌گذاری کردن؛ (aus-) ارزیابی کردن",
+"lemma": "werten",
+"sq": "vlerësoj; (aus-) analizoj",
+"tr": "değer biçmek; (aus-) değerlendirmek, analiz etmek",
+"uk": "оцінювати; (aus-) аналізувати"
+},
 "wesentlich": {
 "ar": "جوهري، أساسي",
 "en": "essential, considerably",
@@ -99233,6 +101006,15 @@
 "tr": "yeniden keşfetmek",
 "uk": "знову відкривати"
 },
+"wiederentdeckten": {
+"ar": "أعاد اكتشاف",
+"en": "rediscover",
+"fa": "دوباره کشف کردن",
+"lemma": "wiederentdecken",
+"sq": "rizbuloj",
+"tr": "yeniden keşfetmek",
+"uk": "знову відкрити"
+},
 "wiedererkannte": {
 "ar": "تعرّف على",
 "en": "recognize",
@@ -99395,6 +101177,15 @@
 "tr": "yeniden bulmak",
 "uk": "знову знаходити"
 },
+"wiegen": {
+"ar": "وزن",
+"en": "weigh",
+"fa": "وزن داشتن",
+"lemma": "wiegen",
+"sq": "peshoj",
+"tr": "ağırlığında olmak, tartmak",
+"uk": "важити"
+},
 "wies": {
 "ar": "أشار، (hinweisen) نبّه إلى",
 "en": "point, show; (hinweisen) point out",
@@ -99457,6 +101248,15 @@
 "sq": "tund dorën; (zuwinken) i bëj me dorë",
 "tr": "el sallamak; (zuwinken) birine el sallamak",
 "uk": "махати; (zuwinken) махати комусь"
+},
+"winterliche": {
+"ar": "شتوي",
+"en": "wintry",
+"fa": "زمستانی",
+"lemma": "winterlich",
+"sq": "dimëror",
+"tr": "kış gibi, kışa özgü",
+"uk": "зимовий"
 },
 "wir": {
 "ar": "نحن",
@@ -99917,6 +101717,15 @@
 "tr": "büyümek, artmak",
 "uk": "зростати"
 },
+"wunderte": {
+"ar": "تعجّب",
+"en": "be surprised, wonder",
+"fa": "تعجب کردن",
+"lemma": "sich wundern",
+"sq": "habitem",
+"tr": "şaşırmak",
+"uk": "дивуватися"
+},
 "wurde": {
 "ar": "أصبح، (للمجهول)",
 "en": "become; be (passive)",
@@ -100087,6 +101896,24 @@
 "sq": "i ngrohtë; (wärmer) më i ngrohtë",
 "tr": "ılık; (wärmer) daha sıcak",
 "uk": "теплий; (wärmer) тепліший"
+},
+"wärmste": {
+"ar": "الأدفأ",
+"en": "warmest",
+"fa": "گرم‌ترین",
+"lemma": "warm",
+"sq": "më i ngrohti",
+"tr": "en sıcak",
+"uk": "найтепліший"
+},
+"wärmsten": {
+"ar": "الأدفأ",
+"en": "warmest",
+"fa": "گرم‌ترین",
+"lemma": "warm",
+"sq": "më i ngrohti",
+"tr": "en sıcak",
+"uk": "найтепліший"
 },
 "wärmt": {
 "ar": "تدفّأ",
@@ -101366,6 +103193,15 @@
 "tr": "geri yürümek",
 "uk": "повертатися пішки"
 },
+"zurückliegende": {
+"ar": "المنصرم",
+"en": "past, previous",
+"fa": "گذشته",
+"lemma": "zurückliegend",
+"sq": "i kaluar",
+"tr": "geride kalan",
+"uk": "минулий"
+},
 "zurücknehmen": {
 "ar": "استرد، استرجع",
 "en": "take back",
@@ -102076,6 +103912,15 @@
 "sq": "dymbëdhjetë",
 "tr": "on iki",
 "uk": "дванадцять"
+},
+"zäh": {
+"ar": "بطيء التغيّر؛ قاسٍ",
+"en": "slow to change; tough",
+"fa": "کُند و دیرتغییر؛ سفت",
+"lemma": "zäh",
+"sq": "që ndryshon ngadalë; i fortë",
+"tr": "ağır ilerleyen; sert",
+"uk": "що змінюється повільно; жорсткий"
 },
 "zähle": {
 "ar": "عُدّ من، عدّ",
@@ -102995,6 +104840,15 @@
 "tr": "yerel",
 "uk": "місцевий"
 },
+"örtlicher": {
+"ar": "محلي",
+"en": "local",
+"fa": "محلی",
+"lemma": "örtlich",
+"sq": "lokal",
+"tr": "yerel",
+"uk": "місцевий"
+},
 "üben": {
 "ar": "تمرّن",
 "en": "practise",
@@ -103075,6 +104929,15 @@
 "sq": "për më tepër",
 "tr": "üstelik",
 "uk": "крім того"
+},
+"überdurchschnittlich": {
+"ar": "فوق المتوسط",
+"en": "above average",
+"fa": "بیش از میانگین",
+"lemma": "überdurchschnittlich",
+"sq": "mbi mesataren",
+"tr": "ortalamanın üstünde",
+"uk": "вище середнього"
 },
 "überein": {
 "ar": "تطابق، اتفق",

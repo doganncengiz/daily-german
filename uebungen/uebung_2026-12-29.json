@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "Seit wann steht Noah auf Platz eins?",
+      "o": [
+        "Seit 2025, genau wie Sophia.",
+        "Seit 2005, also seit dem Beginn der Sammlung.",
+        "Seit 2022."
+      ],
+      "c": 2,
+      "why": "Noah steht <b>schon seit 2022</b> ganz oben. 2025 ist das Jahr, in dem Sophia auf Platz eins kam. Und seit 2005 sammelt Bielefeld seine Daten."
+    },
+    {
+      "q": "Woher kommen die Zahlen für die Rangliste?",
+      "o": [
+        "Vor allem von Standesämtern in vielen Städten.",
+        "Aus der offiziellen Statistik für ganz Deutschland.",
+        "Von allen Eltern, die 2026 ein Kind bekommen haben."
+      ],
+      "c": 0,
+      "why": "Die meisten Zahlen kommen <b>von den Standesämtern</b>, insgesamt aus 376 Städten. Eine offizielle Statistik gibt es laut Text gerade nicht. Und erfasst ist nur etwas mehr als ein Drittel der Geburten, nicht alle."
+    },
+    {
+      "q": "Was ist 2026 mit dem Namen Tim passiert?",
+      "o": [
+        "Er ist zum ersten Mal unter den ersten zehn.",
+        "Er gehört nicht mehr zu den 100 häufigsten Namen.",
+        "Er liegt wieder auf Platz 24, wie vor hundert Jahren."
+      ],
+      "c": 1,
+      "why": "Tim liegt nur noch <b>auf Platz 124</b> und ist damit aus den Top 100 gefallen. Neu unter den ersten zehn sind Ida, Mathilda und Henry. Platz 24 gehört zu Paul, und zwar im Jahr 1926."
+    }
+  ],
+  "schreib": [
+    "Ich <b>wohne seit</b> vier Jahren in Leipzig. <b>Seit</b> September <b>besuche</b> ich einen B2-Kurs. Ich <b>spiele seit</b> meiner Kindheit Schach. <span class=\"hint\">Es ist heute noch so, also Präsens: nicht „Ich habe seit vier Jahren gewohnt“. Nach „seit“ steht der Dativ: „seit einem Jahr“.</span>",
+    "Ich <b>heiße</b> Alejandra. Meine Freunde <b>nennen mich</b> Ale. Einen Hund <b>würde ich</b> Krümel <b>nennen</b>. <span class=\"hint\">„nennen“ braucht den Akkusativ: „nennen mich“, nicht „nennen mir“.</span>",
+    "Hallo ihr zwei, wie wäre es mit Clara? Der Name ist kurz und klingt schön. Nehmt <b>auf keinen Fall</b> einen Namen, den man immer buchstabieren muss! Und Marie passt gut als <b>Zweitname</b>. <span class=\"hint\">„auf keinen Fall“ ist schon negativ. Ein zusätzliches „nicht“ ist falsch.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Mein Vorname kommt aus … und bedeutet …",
+      "Ausgesucht hat ihn …",
+      "In meinem Heimatland ist der Name sehr häufig / eher selten.",
+      "Viele Leute schreiben ihn falsch, nämlich …",
+      "Meine Familie nennt mich …"
+    ],
+    "modell": "Mein <b>Vorname</b> ist Yusuf, und ausgesucht hat ihn mein Großvater. In der Türkei ist der Name ein Klassiker, in meiner Schulklasse waren wir zu dritt. In Deutschland gibt es verschiedene <b>Schreibweisen</b>, deshalb muss ich ihn am Telefon oft buchstabieren. Meine Kollegen <b>nennen</b> mich manchmal Yusi, das stört mich nicht. Einen <b>Zweitnamen</b> habe ich nicht. Mein eigener Sohn heißt Emil, das ist zwar nicht besonders originell, aber der Name funktioniert in beiden Sprachen."
+  }
+}

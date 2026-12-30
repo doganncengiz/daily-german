@@ -17141,5 +17141,388 @@
     "fa": "پخش کردن"
    }
   ]
+ },
+ "briefporto": {
+  "A1": [
+   {
+    "p": 2,
+    "s": 3,
+    "verb": "ruft",
+    "particle": "an",
+    "lemma": "anrufen",
+    "en": "call, phone",
+    "tr": "telefonla aramak",
+    "sq": "telefonoj",
+    "uk": "телефонувати",
+    "ar": "اتصل هاتفيًا",
+    "fa": "تلفن کردن"
+   }
+  ],
+  "A2": [
+   {
+    "p": 0,
+    "s": 0,
+    "verb": "räumte",
+    "particle": "auf",
+    "lemma": "aufräumen",
+    "en": "tidy up",
+    "tr": "toplamak, düzenlemek",
+    "sq": "rregulloj, pastroj",
+    "uk": "прибирати",
+    "ar": "رتّب",
+    "fa": "مرتب کردن"
+   }
+  ],
+  "B1": [
+   {
+    "p": 2,
+    "s": 5,
+    "verb": "kam",
+    "particle": "an",
+    "lemma": "ankommen",
+    "en": "arrive",
+    "tr": "varmak, ulaşmak",
+    "sq": "mbërrij",
+    "uk": "прибувати",
+    "ar": "وصل",
+    "fa": "رسیدن"
+   }
+  ],
+  "B2": [
+   {
+    "p": 0,
+    "s": 2,
+    "verb": "fiel",
+    "particle": "aus",
+    "lemma": "ausfallen",
+    "en": "turn out",
+    "tr": "sonuçlanmak, olmak",
+    "sq": "rezultoj",
+    "uk": "виявлятися",
+    "ar": "جاء، كانت نتيجته",
+    "fa": "از آب درآمدن، بودن"
+   },
+   {
+    "p": 3,
+    "s": 1,
+    "verb": "gibt",
+    "particle": "aus",
+    "lemma": "ausgeben",
+    "en": "spend (money)",
+    "tr": "(para) harcamak",
+    "sq": "shpenzoj",
+    "uk": "витрачати",
+    "ar": "أنفق",
+    "fa": "خرج کردن"
+   },
+   {
+    "p": 3,
+    "s": 3,
+    "verb": "gleicht",
+    "particle": "aus",
+    "lemma": "ausgleichen",
+    "en": "make up (the difference)",
+    "tr": "(farkı) tamamlamak",
+    "sq": "plotësoj (diferencën)",
+    "uk": "компенсувати",
+    "ar": "عوّض (الفرق)",
+    "fa": "جبران کردن"
+   }
+  ],
+  "C1": [
+   {
+    "p": 0,
+    "s": 4,
+    "verb": "fiel",
+    "particle": "aus",
+    "particleIndex": 1,
+    "lemma": "ausfallen",
+    "en": "turn out",
+    "tr": "sonuçlanmak, olmak",
+    "sq": "rezultoj",
+    "uk": "виявлятися",
+    "ar": "جاء، كانت نتيجته",
+    "fa": "از آب درآمدن، بودن"
+   },
+   {
+    "p": 2,
+    "s": 1,
+    "verb": "legt",
+    "particle": "fest",
+    "lemma": "festlegen",
+    "en": "set, determine",
+    "tr": "belirlemek",
+    "sq": "përcaktoj",
+    "uk": "встановлювати",
+    "ar": "حدّد",
+    "fa": "تعیین کردن"
+   }
+  ]
+ },
+ "vornamen": {
+  "A2": [
+   {
+    "p": 3,
+    "s": 2,
+    "verb": "warf",
+    "particle": "weg",
+    "lemma": "wegwerfen",
+    "en": "throw away",
+    "tr": "çöpe atmak",
+    "sq": "hedh në plehra",
+    "uk": "викидати",
+    "ar": "رمى",
+    "fa": "دور انداختن"
+   }
+  ],
+  "B1": [
+   {
+    "p": 1,
+    "s": 3,
+    "verb": "kommen",
+    "particle": "zurück",
+    "lemma": "zurückkommen",
+    "en": "come back",
+    "tr": "geri gelmek",
+    "sq": "kthehem",
+    "uk": "повертатися",
+    "ar": "عاد",
+    "fa": "بازگشتن"
+   }
+  ],
+  "B2": [
+   {
+    "p": 0,
+    "s": 1,
+    "verb": "lag",
+    "particle": "vorn",
+    "lemma": "vornliegen",
+    "en": "be in the lead",
+    "tr": "önde olmak",
+    "sq": "jam në krye",
+    "uk": "бути попереду",
+    "ar": "تصدّر",
+    "fa": "پیشتاز بودن"
+   },
+   {
+    "p": 1,
+    "s": 1,
+    "verb": "wertet",
+    "particle": "aus",
+    "lemma": "auswerten",
+    "en": "analyse, evaluate",
+    "tr": "değerlendirmek, analiz etmek",
+    "sq": "analizoj, vlerësoj",
+    "uk": "аналізувати, оцінювати",
+    "ar": "حلّل، قيّم",
+    "fa": "ارزیابی کردن"
+   },
+   {
+    "p": 3,
+    "s": 4,
+    "verb": "tauchten",
+    "particle": "auf",
+    "lemma": "auftauchen",
+    "en": "appear, turn up",
+    "tr": "ortaya çıkmak",
+    "sq": "shfaqem",
+    "uk": "з’являтися",
+    "ar": "ظهر",
+    "fa": "پدیدار شدن"
+   }
+  ],
+  "C1": [
+   {
+    "p": 0,
+    "s": 0,
+    "verb": "fällt",
+    "particle": "aus",
+    "lemma": "ausfallen",
+    "en": "turn out",
+    "tr": "sonuçlanmak, olmak",
+    "sq": "rezultoj",
+    "uk": "виявлятися",
+    "ar": "جاء، كانت نتيجته",
+    "fa": "از آب درآمدن، بودن"
+   },
+   {
+    "p": 0,
+    "s": 1,
+    "verb": "stellen",
+    "particle": "fest",
+    "lemma": "feststellen",
+    "en": "notice, find",
+    "tr": "fark etmek, saptamak",
+    "sq": "konstatoj, vërej",
+    "uk": "помічати, виявляти",
+    "ar": "لاحظ",
+    "fa": "متوجه شدن"
+   },
+   {
+    "p": 1,
+    "s": 1,
+    "verb": "führten",
+    "particle": "an",
+    "lemma": "anführen",
+    "en": "lead, head",
+    "tr": "başını çekmek",
+    "sq": "kryesoj",
+    "uk": "очолювати",
+    "ar": "تصدّر، قاد",
+    "fa": "در صدر بودن"
+   },
+   {
+    "p": 2,
+    "s": 5,
+    "verb": "fand",
+    "particle": "wieder",
+    "lemma": "wiederfinden",
+    "en": "find (oneself)",
+    "tr": "(kendini bir yerde) bulmak",
+    "sq": "gjendem",
+    "uk": "опинитися",
+    "ar": "وجد (نفسه)",
+    "fa": "(خود را در جایی) یافتن"
+   },
+   {
+    "p": 3,
+    "s": 2,
+    "verb": "weist",
+    "particle": "zurück",
+    "lemma": "zurückweisen",
+    "en": "reject",
+    "tr": "reddetmek",
+    "sq": "hedh poshtë",
+    "uk": "відкидати",
+    "ar": "رفض",
+    "fa": "رد کردن"
+   },
+   {
+    "p": 3,
+    "s": 5,
+    "verb": "liegen",
+    "particle": "vorn",
+    "lemma": "vornliegen",
+    "en": "be in the lead",
+    "tr": "önde olmak",
+    "sq": "jam në krye",
+    "uk": "бути попереду",
+    "ar": "تصدّر",
+    "fa": "پیشتاز بودن"
+   }
+  ]
+ },
+ "wetterjahr": {
+  "B1": [
+   {
+    "p": 0,
+    "s": 0,
+    "verb": "blickte",
+    "particle": "zurück",
+    "lemma": "zurückblicken",
+    "en": "look back",
+    "tr": "geriye bakmak",
+    "sq": "shikoj prapa",
+    "uk": "озиратися назад",
+    "ar": "نظر إلى الوراء",
+    "fa": "به گذشته نگاه کردن"
+   }
+  ],
+  "B2": [
+   {
+    "p": 0,
+    "s": 0,
+    "verb": "legte",
+    "particle": "vor",
+    "lemma": "vorlegen",
+    "en": "present, submit",
+    "tr": "sunmak",
+    "sq": "paraqes",
+    "uk": "подавати, представляти",
+    "ar": "قدّم",
+    "fa": "ارائه دادن",
+    "particleIndex": 1
+   },
+   {
+    "p": 2,
+    "s": 0,
+    "verb": "ging",
+    "particle": "einher",
+    "lemma": "einhergehen",
+    "en": "go along with",
+    "tr": "beraberinde gelmek",
+    "sq": "shoqërohet me",
+    "uk": "супроводжуватися",
+    "ar": "رافق، اقترن",
+    "fa": "همراه بودن"
+   },
+   {
+    "p": 3,
+    "s": 2,
+    "verb": "fiel",
+    "particle": "aus",
+    "lemma": "ausfallen",
+    "en": "turn out",
+    "tr": "sonuçlanmak",
+    "sq": "rezultoj",
+    "uk": "виявлятися, бути за результатом",
+    "ar": "تكون النتيجة",
+    "fa": "از آب درآمدن"
+   }
+  ],
+  "C1": [
+   {
+    "p": 0,
+    "s": 0,
+    "verb": "kam",
+    "particle": "vorbei",
+    "lemma": "vorbeikommen",
+    "en": "get past, drop by",
+    "tr": "geçebilmek, uğramak",
+    "sq": "kaloj, kaloj nga",
+    "uk": "проходити повз, заходити",
+    "ar": "مرّ، زار",
+    "fa": "رد شدن، سر زدن"
+   },
+   {
+    "p": 0,
+    "s": 1,
+    "verb": "ordnete",
+    "particle": "ein",
+    "lemma": "einordnen",
+    "en": "classify, rank",
+    "tr": "sınıflandırmak, yerleştirmek",
+    "sq": "rendis, klasifikoj",
+    "uk": "відносити, зараховувати",
+    "ar": "صنّف",
+    "fa": "طبقه‌بندی کردن"
+   },
+   {
+    "p": 3,
+    "s": 2,
+    "verb": "fiel",
+    "particle": "aus",
+    "lemma": "ausfallen",
+    "en": "turn out",
+    "tr": "sonuçlanmak",
+    "sq": "rezultoj",
+    "uk": "виявлятися, бути за результатом",
+    "ar": "تكون النتيجة",
+    "fa": "از آب درآمدن"
+   },
+   {
+    "p": 3,
+    "s": 3,
+    "verb": "sagen",
+    "particle": "aus",
+    "lemma": "aussagen",
+    "en": "say, state",
+    "tr": "ifade etmek, söylemek",
+    "sq": "tregoj, them",
+    "uk": "свідчити, говорити",
+    "ar": "دلّ على، قال",
+    "fa": "بیان کردن، گفتن"
+   }
+  ]
  }
 }

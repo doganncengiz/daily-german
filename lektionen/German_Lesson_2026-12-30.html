@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 30. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;}
+  .badge{display:inline-block;padding:8px 16px;border-radius:999px;font-size:0.85rem;font-weight:600;}
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;}
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{font-size:1.5rem;font-weight:700;color:var(--heading);margin:0 0 20px 0;}
+
+  .card{position:relative;background:var(--card-bg);border-radius:20px;padding:32px 34px;}
+  .card p{font-size:1.02rem;line-height:1.75;margin:0 0 20px 0;}
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;right:24px;bottom:-20px;width:44px;height:44px;
+    border-radius:50%;background:#ffffff;border:1px solid var(--border-soft);
+    display:flex;align-items:center;justify-content:center;
+    cursor:pointer;color:#8c8778;font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{color:var(--label-grey);font-size:0.72rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;}
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{padding:14px 0;border-bottom:1px solid #e9e3d2;}
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;text-transform:uppercase;letter-spacing:.1em;
+    color:var(--label-grey);font-weight:700;margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{margin-top:34px;font-size:0.8rem;color:#a39d8c;font-style:italic;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Mittwoch, 30. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+  <section id="lese" class="panel active">
+    <div class="label">Lesetext · Vorbereitet am 30. Dezember</div>
+    <h2 class="heading">Heiß, trocken, sonnig: Der Wetterdienst zieht Bilanz für 2026</h2>
+    <div class="card">
+      <p>Kurz vor Silvester blickt der Deutsche Wetterdienst (DWD) auf das Wetterjahr 2026 zurück. Seine <b>Bilanz</b> ist eindeutig: Nach <b>vorläufigen</b> Angaben gehört 2026 zu den zehn wärmsten Jahren seit Beginn der <b>Messungen</b> im Jahr 1881. Außerdem war das Jahr vergleichsweise trocken, und die Sonne schien <b>überdurchschnittlich</b> oft. Bei der <b>Sonnenscheindauer</b> zählt 2026 wohl zu den fünf sonnigsten Jahren seit mindestens 1951.</p><p>Besonders der Sommer bleibt in Erinnerung. Mit durchschnittlich 19,6 Grad war er einer der wärmsten seit 1881; nur der Sommer 2003 war mit 19,7 Grad vielleicht noch etwas wärmer. Die <b>Abweichung</b> vom langjährigen Mittel der Jahre 1961 bis 1990 lag bei 3,3 Grad. Am 27. Juni maß der DWD in Möckern-Drewitz in Sachsen-Anhalt 41,8 Grad – ein neuer deutscher Rekord. In der Nacht darauf sank die Temperatur im sächsischen Kubschütz nicht unter 29,4 Grad. So warm war es in Deutschland nachts noch nie.</p><p>Gleichzeitig fehlte Regen. Im Sommer fielen nur rund 171 Liter <b>Niederschlag</b> pro Quadratmeter, knapp 72 Prozent der üblichen Menge. Viele Flüsse führten sehr wenig Wasser, und es gab <b>Waldbrände</b>. Auch das Frühjahr war in Teilen Deutschlands sehr trocken. Nach einer Schätzung des Robert Koch-Instituts starben zwischen April und August rund 16.300 Menschen an den Folgen der Hitze.</p><p>Ganz ohne Kälte ging das Jahr aber nicht: Der Januar war mit minus 0,7 Grad etwas kälter als üblich, und Ende November gab es Frost und örtlich Schnee. Der Dezember dagegen war deutlich zu warm und nasser als normal. Die genauen Werte für das ganze Jahr veröffentlicht der DWD am 30. Dezember.</p>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="vokabular" class="panel">
+    <div class="label">Vokabular</div>
+    <h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card">
+      <table>
+        <tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+        <tr><td>der Niederschlag <span class="rep">(Wiederholung)</span></td><td>precipitation (rain, snow)</td><td>Wasser, das vom Himmel fällt: Regen, Schnee oder Hagel.</td><td>In Berlin rechnet man mit gelegentlichem Niederschlag.</td></tr><tr><td>vorläufig <span class="rep">(Wiederholung)</span></td><td>provisional, preliminary</td><td>Noch nicht endgültig; die Zahlen können sich noch ändern.</td><td>Das vorläufige Ergebnis wird später noch geprüft.</td></tr><tr><td>die Bilanz</td><td>review, (final) balance</td><td>Ein Rückblick mit den wichtigsten Ergebnissen und Zahlen.</td><td>Kurz vor Silvester zieht der Wetterdienst Bilanz.</td></tr><tr><td>die Messung</td><td>measurement</td><td>Man stellt mit einem Gerät fest, wie warm, groß oder schwer etwas ist.</td><td>Seit Beginn der Messungen im Jahr 1881 war es selten so warm.</td></tr><tr><td>überdurchschnittlich</td><td>above average</td><td>Mehr oder stärker als normal.</td><td>Die Sonne schien 2026 überdurchschnittlich oft.</td></tr><tr><td>die Sonnenscheindauer</td><td>hours of sunshine</td><td>Wie viele Stunden die Sonne in einer bestimmten Zeit scheint.</td><td>Bei der Sonnenscheindauer gehört 2026 zu den fünf sonnigsten Jahren.</td></tr><tr><td>die Abweichung</td><td>deviation, difference</td><td>Der Unterschied zu einem normalen oder erwarteten Wert.</td><td>Die Abweichung vom langjährigen Mittel lag bei 3,3 Grad.</td></tr><tr><td>der Waldbrand</td><td>forest fire, wildfire</td><td>Ein großes Feuer in einem Wald.</td><td>Wegen der Trockenheit gab es im Sommer viele Waldbrände.</td></tr>
+      </table>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="ausdruecke" class="panel">
+    <div class="label">Ausdrücke</div>
+    <h2 class="heading">Nützliche Ausdrücke</h2>
+    <div class="card">
+      <ul class="expr"><li><b>„Bilanz ziehen“</b> — Auf eine Zeit zurückblicken und die Ergebnisse zusammenfassen.<br><i>Am Jahresende zieht der Wetterdienst Bilanz.</i></li><li><b>„in Erinnerung bleiben“</b> — Man vergisst etwas nicht so schnell.<br><i>Der heiße Sommer 2026 bleibt vielen in Erinnerung.</i></li><li><b>„seit Beginn der Messungen“</b> — Seit man etwas regelmäßig misst und aufschreibt.<br><i>So warm war es seit Beginn der Messungen selten.</i></li><li><b>„vergleichsweise“</b> — Im Vergleich mit anderen Jahren oder Dingen.<br><i>Das Jahr war vergleichsweise trocken.</i></li><li><b>„So … wie noch nie.“</b> — Etwas ist stärker als jemals zuvor.<br><i>So warm war es nachts noch nie.</i></li></ul>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="grammatik" class="panel">
+    <div class="label">Grammatik</div>
+    <h2 class="heading">Grammatikbewusstsein</h2>
+    <div class="card">
+      <div class="grammar-block"><p><b>„einer der wärmsten Sommer“ – Superlativ mit „einer der …“</b> Wenn etwas zur Spitzengruppe gehört, aber nicht unbedingt auf Platz 1 steht, sagt man <i>einer / eine / eines der</i> + Superlativ + Nomen im Genitiv Plural: „Der Sommer war <i>einer der wärmsten</i> Sommer seit 1881.“ – „2026 ist <i>eines der sonnigsten</i> Jahre.“ Genauso: „zu den zehn <i>wärmsten</i> Jahren gehören“ (Dativ Plural). Typischer Fehler: „einer der wärmste Sommer“ oder „einer von wärmsten Sommer“. Merke: nach <i>einer der</i> steht der Superlativ mit <i>-en</i> und das Nomen im Plural.</p></div><div class="grammar-block"><p><b>„seit 1881“, „ab Januar“, „von April bis August“ – Zeitangaben</b> <i>seit</i> + Dativ zeigt einen Anfang in der Vergangenheit, der bis heute weitergeht: „<i>seit</i> Beginn der Messungen“, „<i>seit</i> mindestens 1951“. <i>ab</i> zeigt einen Anfang, oft in der Zukunft: „<i>ab</i> Januar wird der Brief teurer“. <i>von … bis</i> zeigt eine abgeschlossene Zeit mit Anfang und Ende: „<i>von</i> 1961 <i>bis</i> 1990“, „zwischen April und August“. Typischer Fehler: „Ich wohne für drei Jahre in Berlin“, wenn man noch dort wohnt. Richtig: „Ich wohne <i>seit</i> drei Jahren in Berlin.“ (<i>seit</i> + Dativ: drei Jahr<i>en</i>).</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="uebung" class="panel">
+    <div class="label">Übung</div>
+    <h2 class="heading">Mini-Übung</h2>
+    <div class="card">
+      <div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Was sagt der DWD nach vorläufigen Angaben über das Jahr 2026?</li><li>Wo und wann wurde der neue deutsche Hitzerekord gemessen?</li><li>Welcher Monat war 2026 etwas kälter als üblich?</li></ol></div>
+      <div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Schreibe zwei Sätze mit „einer der / eine der / eines der“ + Superlativ über dein Jahr 2026 (z. B. „Das war einer der schönsten Tage …“).</li><li>Schreibe drei Sätze mit „seit“, „ab“ und „von … bis“ über dein Leben in Deutschland.</li><li>Ziehe Bilanz: Was war für dich 2026 wichtig? Schreibe 3–4 Sätze mit „Bilanz ziehen“ und „in Erinnerung bleiben“.</li></ol></div>
+      <div class="uebung-block"><h3>Sprechanlass</h3><p>Erzähle in fünf Sätzen: Wie war das Jahr 2026 für dich? Woran erinnerst du dich beim Wetter – an Hitze, Regen oder Schnee? Wie ist das Wetter im Sommer in deinem Heimatland? Benutze „Bilanz ziehen“, „einer der …“ und „seit“.</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+
+  <p class="source">Quellen (Stand: 30. Dezember 2026): <a href="https://www.handelsblatt.com/politik/deutschland/klima-wetterdienst-2026-war-waermer-als-der-durchschnitt/100280914.html">Handelsblatt/dpa: Wetterdienst – 2026 war wärmer als der Durchschnitt, 29.12.2026</a>; <a href="https://www.ad-hoc-news.de/unterhaltung/kultur/dwd-erwartet-2026-unter-den-zehn-waermsten-jahren-seit-1881/70710422">dpa: DWD erwartet 2026 unter den zehn wärmsten Jahren seit 1881, 30.12.2026</a>; <a href="https://dwd.de/DE/presse/pressemitteilungen/DE/2026/20260831_deutschlandwetter_sommer_news.html">DWD: Deutschlandwetter im Sommer 2026, 31.08.2026</a>; <a href="https://dwd.de/DE/presse/pressemitteilungen/DE/2026/20260130_deutschlandwetter_januar.pdf">DWD: Deutschlandwetter im Januar 2026</a>. Für B1/B2 vereinfacht. Alle Werte sind vorläufig; die Jahreswerte des DWD lagen bei der Vorbereitung noch nicht vor. Die Zahl der Hitzetoten ist eine Schätzung des Robert Koch-Instituts.</p>
+</div>
+
+
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

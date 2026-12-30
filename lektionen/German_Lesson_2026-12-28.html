@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 28. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;}
+  .badge{display:inline-block;padding:8px 16px;border-radius:999px;font-size:0.85rem;font-weight:600;}
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;}
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{font-size:1.5rem;font-weight:700;color:var(--heading);margin:0 0 20px 0;}
+
+  .card{position:relative;background:var(--card-bg);border-radius:20px;padding:32px 34px;}
+  .card p{font-size:1.02rem;line-height:1.75;margin:0 0 20px 0;}
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;right:24px;bottom:-20px;width:44px;height:44px;
+    border-radius:50%;background:#ffffff;border:1px solid var(--border-soft);
+    display:flex;align-items:center;justify-content:center;
+    cursor:pointer;color:#8c8778;font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{color:var(--label-grey);font-size:0.72rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;}
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{padding:14px 0;border-bottom:1px solid #e9e3d2;}
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;text-transform:uppercase;letter-spacing:.1em;
+    color:var(--label-grey);font-weight:700;margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{margin-top:34px;font-size:0.8rem;color:#a39d8c;font-style:italic;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Montag, 28. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+  <section id="lese" class="panel active">
+    <div class="label">Lesetext · Vorbereitet am 28. Dezember</div>
+    <h2 class="heading">1,15 statt 0,95 Euro: Ab Freitag wird der Brief deutlich teurer</h2>
+    <div class="card">
+      <p>Wer noch Neujahrskarten verschicken will, sollte sich beeilen. Ab Freitag, dem 1. Januar, kostet ein Standardbrief innerhalb Deutschlands 1,15 statt bisher 0,95 Euro. Für eine Postkarte zahlt man genauso viel. Das <b>Porto</b> steigt damit um 20 Cent, also um rund 21 Prozent. Zum Vergleich: 2025 waren es 10 Cent mehr, 2022 nur 5.</p><p>Auch größere Sendungen werden teurer. Der Großbrief kostet künftig 2,35 statt 1,80 Euro. Beim Maxibrief steigt der Preis sogar von 2,90 auf 5 Euro, dafür darf er in Zukunft bis zu zwei Kilo wiegen. Für ein kleines Päckchen zahlt man in der <b>Filiale</b> 5,19 statt 4,19 Euro. Wer es online <b>frankiert</b>, kommt günstiger weg.</p><p>Warum das alles? Die Deutschen schreiben immer weniger Briefe: 2005 waren es noch rund 16,9 Milliarden, 2025 nur noch etwa 9,4 Milliarden. Die Briefkästen müssen aber trotzdem geleert werden. Je weniger Briefe es gibt, desto teurer wird jeder einzelne. „Deshalb sind Preiserhöhungen unvermeidbar“, sagt Nikola Hagleitner, die im Vorstand für Post und Paket in Deutschland zuständig ist. Die Bundesnetzagentur hat die neuen Preise am 18. Dezember <b>vorläufig</b> genehmigt. Die <b>endgültige</b> Entscheidung könnte im Frühjahr fallen.</p><p>Und was passiert mit den alten <b>Briefmarken</b> in der Schublade? Keine Sorge, sie bleiben <b>gültig</b>. Man muss nur die Differenz dazukleben: Zu einer 95-Cent-Marke kommt eine <b>Ergänzungsmarke</b> für 20 Cent. Die gibt es in den Filialen und im Onlineshop der Post. Jetzt noch schnell einen großen <b>Vorrat</b> zu kaufen, bringt dagegen nichts. Eine 95-Cent-Marke ist auch im neuen Jahr genau 95 Cent wert. Sparen kann nur, wer seine Post noch in diesem Jahr einwirft – oder doch eine E-Mail schreibt.</p>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="vokabular" class="panel">
+    <div class="label">Vokabular</div>
+    <h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card">
+      <table>
+        <tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+        <tr><td>gültig <span class="rep">(Wiederholung)</span></td><td>valid</td><td>Etwas darf man offiziell noch benutzen.</td><td>Die alten Briefmarken bleiben auch 2027 gültig.</td></tr><tr><td>vorläufig <span class="rep">(Wiederholung)</span></td><td>provisional, preliminary</td><td>Noch nicht endgültig; es kann sich noch ändern.</td><td>Die Behörde hat die neuen Preise vorläufig genehmigt.</td></tr><tr><td>das Porto</td><td>postage</td><td>Das Geld, das man für das Verschicken von Briefen und Paketen bezahlt.</td><td>Das Porto für einen Standardbrief steigt auf 1,15 Euro.</td></tr><tr><td>die Briefmarke</td><td>(postage) stamp</td><td>Ein kleines Stück Papier, das man auf den Brief klebt, um das Verschicken zu bezahlen.</td><td>Hast du noch eine Briefmarke für mich?</td></tr><tr><td>frankieren</td><td>to put postage on (a letter or parcel)</td><td>Das Porto für einen Brief oder ein Paket bezahlen, zum Beispiel mit einer Marke.</td><td>Päckchen kann man bequem online frankieren.</td></tr><tr><td>die Filiale</td><td>branch (of a shop, bank or post office)</td><td>Eines von mehreren Geschäften oder Büros derselben Firma.</td><td>Die nächste Filiale der Post ist im Supermarkt.</td></tr><tr><td>die Ergänzungsmarke</td><td>additional stamp (to make up the difference)</td><td>Eine Briefmarke mit kleinem Wert, die man zu einer alten Marke dazuklebt.</td><td>Zu der alten Marke brauchst du eine Ergänzungsmarke für 20 Cent.</td></tr><tr><td>der Vorrat</td><td>stock, supply</td><td>Eine größere Menge, die man für später zu Hause hat.</td><td>Im Keller haben wir einen Vorrat an Nudeln und Reis.</td></tr><tr><td>endgültig</td><td>final, definitive</td><td>So, dass sich nichts mehr ändert.</td><td>Die endgültige Entscheidung fällt erst im Frühjahr.</td></tr>
+      </table>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="ausdruecke" class="panel">
+    <div class="label">Ausdrücke</div>
+    <h2 class="heading">Nützliche Ausdrücke</h2>
+    <div class="card">
+      <ul class="expr"><li><b>„Zum Vergleich: …“</b> — So nennt man eine zweite Zahl, damit man die erste besser versteht.<br><i>Ein Brief kostet jetzt 1,15 Euro. Zum Vergleich: Eine Kugel Eis kostet bei uns zwei Euro.</i></li><li><b>„günstiger wegkommen“</b> — Weniger bezahlen als andere oder als auf einem anderen Weg.<br><i>Mit dem Onlineticket kommst du günstiger weg.</i></li><li><b>„Keine Sorge, …“</b> — So beruhigt man jemanden, privat und auch im Beruf.<br><i>Keine Sorge, die alten Marken kannst du weiter benutzen.</i></li><li><b>„Das bringt nichts.“</b> — Das hat keinen Nutzen, es hilft nicht. Sehr häufig in der Umgangssprache.<br><i>Jetzt noch schnell Marken zu kaufen, bringt nichts.</i></li><li><b>„…, dafür …“</b> — Nach einem Nachteil nennt man mit „dafür“ den Vorteil.<br><i>Die Wohnung ist klein, dafür liegt sie direkt am Park.</i></li></ul>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="grammatik" class="panel">
+    <div class="label">Grammatik</div>
+    <h2 class="heading">Grammatikbewusstsein</h2>
+    <div class="card">
+      <div class="grammar-block"><p><b>„um 20 Cent“, „von 0,95 auf 1,15 Euro“ – sagen, wie sich Preise ändern</b> <i>Um</i> nennt den Unterschied, <i>auf</i> nennt das Ergebnis, <i>von</i> den alten Wert: „Das Porto steigt <i>um</i> 20 Cent.“ – „Der Preis steigt <i>von</i> 2,90 <i>auf</i> 5 Euro.“ Das funktioniert genauso mit <i>sinken</i> und <i>erhöhen</i>. Typischer Fehler: „Der Preis steigt auf 20 Cent.“ Das würde bedeuten, dass ein Brief am Ende nur 20 Cent kostet – schön wär’s!</p></div><div class="grammar-block"><p><b>„Je weniger …, desto teurer …“ – zwei Dinge hängen zusammen</b> Nach <i>je</i> steht ein Komparativ, und das Verb kommt ans Ende. Nach <i>desto</i> steht auch ein Komparativ, aber dann kommt sofort das Verb: „Je weniger Briefe es <i>gibt</i>, desto teurer <i>wird</i> jeder einzelne.“ Typischer Fehler: „…, desto jeder Brief wird teurer.“ Statt <i>desto</i> kann man auch <i>umso</i> sagen. Im Alltag hört man oft die Kurzform: „Je früher, desto besser.“</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="uebung" class="panel">
+    <div class="label">Übung</div>
+    <h2 class="heading">Mini-Übung</h2>
+    <div class="card">
+      <div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Wie viel kostet eine Postkarte innerhalb Deutschlands ab dem 1. Januar?</li><li>Warum wird das Porto laut Text teurer?</li><li>Was soll man mit einer alten 95-Cent-Marke machen, wenn man im Januar einen Standardbrief verschickt?</li></ol></div>
+      <div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Beschreibe Preise mit „um“ und „von … auf“: Standardbrief (0,95 → 1,15 Euro) – Großbrief (1,80 → 2,35 Euro) – etwas, das in deinem Alltag teurer oder billiger geworden ist.</li><li>Verbinde mit „je …, desto …“: „Man bestellt früh. Es ist günstig.“ – „Das Paket ist schwer. Das Porto ist hoch.“ – „Ich übe viel. Ich spreche sicher.“</li><li>Eine Freundin will heute noch 100 Briefmarken zu 95 Cent kaufen, um Geld zu sparen. Schreibe ihr eine kurze Nachricht (3–4 Sätze) mit „Das bringt nichts“ und „gültig“.</li></ol></div>
+      <div class="uebung-block"><h3>Sprechanlass</h3><p>Erzähle in fünf Sätzen: Wann hast du zuletzt einen Brief oder eine Karte verschickt, und an wen? Was schickst du mit der Post, was lieber digital? Wie ist es in deinem Heimatland? Benutze „das Porto“, „die Briefmarke“ und „die Filiale“.</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+
+  <p class="source">Quellen (Stand: 28. Dezember 2026): <a href="https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261218_Porto.html">Bundesnetzagentur: Vorläufige Genehmigung der neuen Porti, 18.12.2026</a>; <a href="https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-passt-briefporto-und-produkte-zum-ersten-januar-2027-an.html">DHL Group: Briefporto und Produkte zum 1. Januar 2027, 20.10.2026</a>; <a href="https://www.teltarif.de/briefporto-portoerhoehung-deutsche-post-bundesnetzagentur-2027/news/106734.html">teltarif: Briefporto 2027, 21.12.2026</a>; <a href="https://www.nacionale.com/de/articles/briefporto-2027-was-kostet-ein-brief-ab-januar-1-15-euro-alte-briefmarken-gueltig">Nacionale: Alte Briefmarken bleiben gültig, 18.12.2026</a>; <a href="https://web.de/magazine/ratgeber/finanzen-verbraucher/portoerhoehung-geplant-briefmarken-vorrat-kaufen-42859504">WEB.DE: Briefmarken auf Vorrat kaufen?, 25.10.2026</a>. Für B1/B2 vereinfacht. Die Preise sind vorläufig genehmigt; die Paketpreise gelten für den Kauf in der Filiale.</p>
+</div>
+
+
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

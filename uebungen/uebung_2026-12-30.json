@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "Was sagt der DWD nach vorläufigen Angaben über das Jahr 2026?",
+      "o": [
+        "Es war das wärmste Jahr seit 1881.",
+        "Es gehört zu den zehn wärmsten Jahren seit 1881.",
+        "Es war kälter als der Durchschnitt."
+      ],
+      "c": 1,
+      "why": "2026 gehört <b>zu den zehn wärmsten Jahren</b> seit 1881. Vom wärmsten Jahr steht nichts im Text, und kälter als der Durchschnitt war nur der Januar."
+    },
+    {
+      "q": "Wo und wann wurde der neue deutsche Hitzerekord gemessen?",
+      "o": [
+        "Am 27. Juni in Möckern-Drewitz mit 41,8 Grad.",
+        "In der Nacht in Kubschütz mit 29,4 Grad.",
+        "Im Sommer 2003 mit 19,7 Grad."
+      ],
+      "c": 0,
+      "why": "Den Rekord von <b>41,8 Grad</b> gab es <b>am 27. Juni in Möckern-Drewitz</b>. Die 29,4 Grad in Kubschütz sind ein Rekord für die wärmste Nacht, und 19,7 Grad ist der Durchschnitt des Sommers 2003."
+    },
+    {
+      "q": "Welcher Monat war 2026 etwas kälter als üblich?",
+      "o": [
+        "Der Dezember.",
+        "Der Juni.",
+        "Der Januar."
+      ],
+      "c": 2,
+      "why": "Der <b>Januar</b> war mit minus 0,7 Grad etwas kälter als üblich. Der Dezember war deutlich zu warm, und der Juni gehörte zum sehr heißen Sommer."
+    }
+  ],
+  "schreib": [
+    "Der Sommer 2026 war <b>einer der wärmsten</b> Sommer seit 1881. 2026 gehört <b>zu den sonnigsten</b> Jahren. <span class=\"hint\">einer der + Superlativ auf -en + Nomen im Plural; „zu den … Jahren“ mit Dativ Plural.</span>",
+    "Der DWD misst die Temperatur <b>seit</b> 1881. <b>Von</b> April <b>bis</b> August war es sehr heiß. <b>Ab</b> Januar gibt es neue Zahlen. <span class=\"hint\">seit = Anfang in der Vergangenheit bis heute; von … bis = Anfang und Ende; ab = Anfang, oft in der Zukunft.</span>",
+    "Am Jahresende <b>ziehe</b> ich <b>Bilanz</b>: Der Sommer <b>bleibt</b> mir <b>in Erinnerung</b>, weil es <b>so heiß wie noch nie</b> war. <span class=\"hint\">„Bilanz ziehen“ und „in Erinnerung bleiben“ sind feste Ausdrücke.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Für mich war 2026 ein … Jahr.",
+      "Besonders in Erinnerung bleibt mir …",
+      "Im Sommer war es bei uns …",
+      "In meinem Heimatland ist es im Sommer …",
+      "Seit ich in Deutschland lebe, …"
+    ],
+    "modell": "„Wenn ich <b>Bilanz ziehe</b>, war 2026 für mich ein gutes Jahr. Besonders <b>in Erinnerung bleibt</b> mir der Sommer, weil es im Juni <b>so heiß wie noch nie</b> war. In meiner Wohnung konnte ich nachts kaum schlafen. In meinem Heimatland ist es im Sommer oft noch heißer, aber dort haben viele Wohnungen eine Klimaanlage. <b>Seit</b> ich in Deutschland lebe, achte ich mehr auf den Wetterbericht.“"
+  }
+}

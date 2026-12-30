@@ -1,0 +1,434 @@
+{
+  "id": "wetterjahr",
+  "kurz": "Wetterjahr 2026",
+  "untertitel": "Rekordhitze, viel Sonne und wenig Regen: die Bilanz des Wetterjahres 2026",
+  "datum": "2026-12-30",
+  "bereich": "Natur und Wissen",
+  "texte": {
+    "A1": {
+      "titel": "Ein heißes Jahr",
+      "absaetze": [
+        "Im Dezember 2026 spricht der Deutsche Wetterdienst über das Jahr 2026. Es ist eines der zehn wärmsten Jahre seit 1881. Es ist auch *trocken*, und die Sonne scheint oft.",
+        "Der Sommer ist sehr *heiß*. Am 27. Juni sind es in Möckern-Drewitz 41,8 Grad. Das ist ein neuer Rekord für Deutschland. In Kubschütz sind es in der Nacht danach noch 29,4 Grad.",
+        "Im Sommer gibt es wenig *Regen*. Viele *Flüsse* haben wenig Wasser. In manchen Wäldern brennt es. Die Hitze ist auch für Menschen gefährlich.",
+        "Im Januar ist es aber etwas kälter als normal. Ende November ist es sehr kalt, und an manchen Orten liegt *Schnee*. Der Dezember ist wieder warm und bringt viel Regen."
+      ],
+      "woerter": [
+        {
+          "de": "trocken",
+          "en": "dry",
+          "tr": "kuru",
+          "sq": "i thatë",
+          "uk": "сухий",
+          "ar": "جافّ",
+          "fa": "خشک"
+        },
+        {
+          "de": "heiß",
+          "en": "hot",
+          "tr": "çok sıcak",
+          "sq": "i nxehtë",
+          "uk": "спекотний",
+          "ar": "حارّ",
+          "fa": "داغ"
+        },
+        {
+          "de": "der Regen",
+          "en": "rain",
+          "tr": "yağmur",
+          "sq": "shiu",
+          "uk": "дощ",
+          "ar": "المطر",
+          "fa": "باران"
+        },
+        {
+          "de": "der Fluss",
+          "en": "river",
+          "tr": "nehir",
+          "sq": "lumi",
+          "uk": "річка",
+          "ar": "النهر",
+          "fa": "رودخانه"
+        },
+        {
+          "de": "der Schnee",
+          "en": "snow",
+          "tr": "kar",
+          "sq": "bora",
+          "uk": "сніг",
+          "ar": "الثلج",
+          "fa": "برف"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie ist das Jahr 2026?",
+          "o": [
+            "Kalt und nass",
+            "Warm und trocken",
+            "Kalt und sonnig"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wo sind es am 27. Juni 41,8 Grad?",
+          "o": [
+            "In Möckern-Drewitz",
+            "In Kubschütz",
+            "In Berlin"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was gibt es Ende November an manchen Orten?",
+          "o": [
+            "Waldbrände",
+            "Sehr viel Sonne",
+            "Schnee"
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Ein Jahr mit viel Sonne",
+      "absaetze": [
+        "Im Dezember 2026 sagte der Deutsche Wetterdienst (DWD), dass 2026 eines der zehn wärmsten Jahre seit 1881 war. Das Jahr war auch trocken, und die Sonne schien sehr oft. Die Zahlen waren aber noch nicht endgültig.",
+        "Besonders der Sommer war heiß. Am 27. Juni *maß* der DWD in Möckern-Drewitz in Sachsen-Anhalt 41,8 Grad. So heiß war es in Deutschland noch nie. In der Nacht danach *sank* die Temperatur in Kubschütz in Sachsen nicht unter 29,4 Grad.",
+        "Die *Hitze* war für viele Menschen gefährlich. Experten schätzten, dass zwischen April und August rund 16.300 Menschen wegen der Hitze starben. Weil es wenig regnete, hatten viele Flüsse kaum Wasser, und es gab *Waldbrände*.",
+        "Kalt war es nur manchmal. Der Januar war etwas kälter als normal, und Ende November gab es *Frost* und an manchen Orten Schnee. Der Dezember war dann wieder zu warm, und es regnete mehr als normal."
+      ],
+      "woerter": [
+        {
+          "de": "messen",
+          "en": "measure",
+          "tr": "ölçmek",
+          "sq": "mat",
+          "uk": "вимірювати",
+          "ar": "قاس",
+          "fa": "اندازه گرفتن"
+        },
+        {
+          "de": "sinken",
+          "en": "drop, fall",
+          "tr": "düşmek",
+          "sq": "bie, ulet",
+          "uk": "знижуватися",
+          "ar": "انخفض",
+          "fa": "پایین آمدن"
+        },
+        {
+          "de": "die Hitze",
+          "en": "heat",
+          "tr": "sıcak, kavurucu sıcak",
+          "sq": "vapa",
+          "uk": "спека",
+          "ar": "الحرّ",
+          "fa": "گرما"
+        },
+        {
+          "de": "der Waldbrand",
+          "en": "forest fire",
+          "tr": "orman yangını",
+          "sq": "zjarri në pyll",
+          "uk": "лісова пожежа",
+          "ar": "حريق الغابة",
+          "fa": "آتش‌سوزی جنگل"
+        },
+        {
+          "de": "der Frost",
+          "en": "frost",
+          "tr": "don, ayaz",
+          "sq": "ngrica",
+          "uk": "мороз",
+          "ar": "الصقيع",
+          "fa": "یخبندان"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was passierte am 27. Juni in Möckern-Drewitz?",
+          "o": [
+            "Es war so heiß wie noch nie in Deutschland.",
+            "Es gab einen Waldbrand.",
+            "Es regnete sehr viel."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum hatten viele Flüsse kaum Wasser?",
+          "o": [
+            "Weil es viel Schnee gab",
+            "Weil der Januar kalt war",
+            "Weil es wenig regnete"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie war der Dezember?",
+          "o": [
+            "Kalt und trocken",
+            "Zu warm und nass",
+            "Sehr sonnig und trocken"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Der Wetterdienst blickt zurück",
+      "absaetze": [
+        "Im Dezember 2026 *blickte* der Deutsche Wetterdienst (DWD) auf das Jahr 2026 zurück. Nach *vorläufigen* Angaben gehörte es zu den zehn wärmsten Jahren seit 1881, als in Deutschland die regelmäßigen Messungen begannen. Außerdem war es ein Jahr, in dem die Sonne besonders oft schien: Es zählte wohl zu den fünf sonnigsten Jahren seit mindestens 1951.",
+        "Am wärmsten war der Sommer, der im Durchschnitt 19,6 Grad erreichte. Am 27. Juni wurde in Möckern-Drewitz in Sachsen-Anhalt mit 41,8 Grad ein neuer deutscher Rekord gemessen. In der Nacht darauf blieb es im sächsischen Kubschütz bei mindestens 29,4 Grad. Es war die wärmste Nacht, die man in Deutschland je gemessen hat.",
+        "Gleichzeitig fehlte der Regen. Im Sommer fielen nur rund 171 Liter *Niederschlag* pro Quadratmeter, also knapp 72 Prozent der üblichen Menge. Viele Flüsse führten wenig Wasser, und in den Wäldern brannte es. Nach einer *Schätzung* des Robert Koch-Instituts starben zwischen April und August rund 16.300 Menschen an den Folgen der Hitze.",
+        "Ganz ohne Kälte blieb das Jahr aber nicht. Der Januar war mit durchschnittlich minus 0,7 Grad etwas kälter als üblich, und Ende November gab es Frost und örtlich Schnee. Der Dezember war dagegen deutlich zu warm und *nasser* als normal."
+      ],
+      "woerter": [
+        {
+          "de": "zurückblicken (blickte … zurück)",
+          "en": "look back",
+          "tr": "geriye bakmak",
+          "sq": "shikoj prapa",
+          "uk": "озиратися назад",
+          "ar": "نظر إلى الوراء",
+          "fa": "به گذشته نگاه کردن"
+        },
+        {
+          "de": "vorläufig",
+          "en": "preliminary",
+          "tr": "geçici, ön",
+          "sq": "paraprak",
+          "uk": "попередній",
+          "ar": "أوّليّ",
+          "fa": "مقدماتی، موقت"
+        },
+        {
+          "de": "der Niederschlag",
+          "en": "precipitation, rainfall",
+          "tr": "yağış",
+          "sq": "reshjet",
+          "uk": "опади",
+          "ar": "الهطول",
+          "fa": "بارش"
+        },
+        {
+          "de": "die Schätzung",
+          "en": "estimate",
+          "tr": "tahmin",
+          "sq": "vlerësimi",
+          "uk": "оцінка",
+          "ar": "التقدير",
+          "fa": "برآورد"
+        },
+        {
+          "de": "nass",
+          "en": "wet",
+          "tr": "ıslak, yağışlı",
+          "sq": "i lagësht",
+          "uk": "мокрий, дощовий",
+          "ar": "رطب، ماطر",
+          "fa": "مرطوب، بارانی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Seit wann gibt es in Deutschland regelmäßige Messungen?",
+          "o": [
+            "Seit 1951",
+            "Seit 1990",
+            "Seit 1881"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was war besonders an der Nacht in Kubschütz?",
+          "o": [
+            "Es war die wärmste Nacht, die man in Deutschland je gemessen hat.",
+            "Es gab dort zum ersten Mal Schnee.",
+            "Es regnete die ganze Nacht."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie viel Regen fiel im Sommer im Vergleich zu einem normalen Sommer?",
+          "o": [
+            "Etwa doppelt so viel",
+            "Knapp 72 Prozent",
+            "Fast nichts"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Ein Rekordsommer und zu wenig Regen",
+      "absaetze": [
+        "Kurz vor dem Jahreswechsel 2026 legte der Deutsche Wetterdienst (DWD) seine vorläufige Bilanz des Wetterjahres vor. Demnach zählte 2026 zu den zehn wärmsten Jahren seit Beginn der Aufzeichnungen im Jahr 1881. Zudem fiel vergleichsweise wenig Regen, während die Sonne *überdurchschnittlich* oft schien: Bei der *Sonnenscheindauer* dürfte 2026 zu den fünf sonnigsten Jahren seit mindestens 1951 gehören.",
+        "Im Mittelpunkt der Bilanz stand der Sommer. Mit durchschnittlich 19,6 Grad war er einer der wärmsten seit 1881; lediglich der Sommer 2003 könnte mit 19,7 Grad noch etwas wärmer gewesen sein. Die *Abweichung* vom langjährigen Mittel der Jahre 1961 bis 1990 betrug 3,3 Grad. Am 27. Juni wurden in Möckern-Drewitz (Sachsen-Anhalt) 41,8 Grad registriert, ein neuer deutscher Hitzerekord. In der darauffolgenden Nacht sank die Temperatur im sächsischen Kubschütz nicht unter 29,4 Grad, was einen Rekord für die wärmste Nacht in Deutschland bedeutete.",
+        "Mit der Hitze ging eine ausgeprägte Trockenheit einher. Im Sommer wurden nur rund 171 Liter Niederschlag pro Quadratmeter gemessen, knapp 72 Prozent der üblichen Menge. Viele Flüsse hatten *Niedrigwasser*, es kam zu Waldbränden, und schon das Frühjahr war regional sehr trocken gewesen. Das Robert Koch-Institut schätzte die Zahl der *hitzebedingten* Todesfälle zwischen April und August auf rund 16.300.",
+        "Kältephasen blieben die Ausnahme: Der Januar lag mit minus 0,7 Grad leicht unter dem Durchschnitt, und Ende November brachten Frost und örtlicher Schnee einen Wintereinbruch. Der Dezember fiel dagegen deutlich zu mild und nasser als üblich aus."
+      ],
+      "woerter": [
+        {
+          "de": "überdurchschnittlich",
+          "en": "above average",
+          "tr": "ortalamanın üstünde",
+          "sq": "mbi mesataren",
+          "uk": "вище середнього",
+          "ar": "فوق المتوسط",
+          "fa": "بیش از میانگین"
+        },
+        {
+          "de": "die Sonnenscheindauer",
+          "en": "hours of sunshine",
+          "tr": "güneşlenme süresi",
+          "sq": "kohëzgjatja e rrezatimit diellor",
+          "uk": "тривалість сонячного сяйва",
+          "ar": "مدة سطوع الشمس",
+          "fa": "مدت تابش آفتاب"
+        },
+        {
+          "de": "die Abweichung",
+          "en": "deviation",
+          "tr": "sapma",
+          "sq": "devijimi, shmangia",
+          "uk": "відхилення",
+          "ar": "الانحراف",
+          "fa": "انحراف"
+        },
+        {
+          "de": "das Niedrigwasser",
+          "en": "low water (level)",
+          "tr": "düşük su seviyesi",
+          "sq": "niveli i ulët i ujit",
+          "uk": "маловоддя",
+          "ar": "انخفاض منسوب المياه",
+          "fa": "کم‌آبی"
+        },
+        {
+          "de": "hitzebedingt",
+          "en": "heat-related",
+          "tr": "sıcağa bağlı",
+          "sq": "i shkaktuar nga vapa",
+          "uk": "спричинений спекою",
+          "ar": "ناجم عن الحرّ",
+          "fa": "ناشی از گرما"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Welcher Sommer könnte noch etwas wärmer gewesen sein als der Sommer 2026?",
+          "o": [
+            "Der Sommer 1990",
+            "Der Sommer 1961",
+            "Der Sommer 2003"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie groß war die Abweichung des Sommers vom Mittel der Jahre 1961 bis 1990?",
+          "o": [
+            "3,3 Grad",
+            "0,7 Grad",
+            "19,6 Grad"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was schätzte das Robert Koch-Institut?",
+          "o": [
+            "Die Zahl der Waldbrände",
+            "Die Zahl der hitzebedingten Todesfälle",
+            "Die Menge des Niederschlags"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Bilanz eines Extremjahres",
+      "absaetze": [
+        "Wer Ende 2026 auf das zurückliegende Wetterjahr schaute, kam an Superlativen kaum vorbei. Der Deutsche Wetterdienst (DWD) ordnete 2026 in seiner vorläufigen Bilanz unter die zehn wärmsten Jahre seit 1881 ein, dem Beginn der *Messreihe*. Zudem blieb es vergleichsweise trocken, und die Sonne schien so ausdauernd, dass das Jahr wohl zu den fünf sonnigsten seit mindestens 1951 gehörte.",
+        "Vor allem der Sommer *übertraf* die meisten seiner Vorgänger. Mit durchschnittlich 19,6 Grad lag er 3,3 Grad über dem langjährigen Mittel der Jahre 1961 bis 1990; wärmer sei womöglich nur der Sommer 2003 mit 19,7 Grad gewesen, hieß es beim DWD. Am 27. Juni kletterte das Thermometer in Möckern-Drewitz in Sachsen-Anhalt auf 41,8 Grad, einen neuen deutschen Rekord. Die Nacht darauf brachte kaum Abkühlung: Im sächsischen Kubschütz fiel die Temperatur nicht unter 29,4 Grad, so warm war eine Nacht in Deutschland nie zuvor gewesen.",
+        "Die *Kehrseite* der vielen Sonnenstunden war ausgeprägte Trockenheit. Im Sommer fielen nur rund 171 Liter Regen pro Quadratmeter, knapp 72 Prozent der üblichen Menge; da bereits das Frühjahr in Teilen des Landes zu trocken gewesen war, verschärfte sich die *Dürre*. Die Pegel vieler Flüsse sanken, Wälder gerieten in Brand. Nach Schätzung des Robert Koch-Instituts forderte die Hitze zwischen April und August rund 16.300 Todesopfer.",
+        "Wer daraus schlösse, der Winter habe in Deutschland ausgedient, erläge allerdings einem *Trugschluss*. Der Januar war mit minus 0,7 Grad etwas kälter als üblich, und Ende November sorgten Frost und örtlicher Schnee für winterliche Verhältnisse. Der Dezember hingegen fiel wieder deutlich zu warm und nasser als normal aus. Ein einzelnes Jahr beschreibt eben das Wetter; erst lange Messreihen über Jahrzehnte sagen etwas über das Klima aus."
+      ],
+      "woerter": [
+        {
+          "de": "die Messreihe",
+          "en": "series of measurements, records",
+          "tr": "ölçüm serisi",
+          "sq": "seria e matjeve",
+          "uk": "ряд вимірювань",
+          "ar": "سلسلة القياسات",
+          "fa": "سری اندازه‌گیری‌ها"
+        },
+        {
+          "de": "übertreffen",
+          "en": "surpass, outdo",
+          "tr": "geride bırakmak, aşmak",
+          "sq": "tejkaloj",
+          "uk": "перевершувати",
+          "ar": "تفوّق على",
+          "fa": "پشت سر گذاشتن"
+        },
+        {
+          "de": "die Kehrseite",
+          "en": "downside, flip side",
+          "tr": "madalyonun öbür yüzü",
+          "sq": "ana tjetër, e kundërta",
+          "uk": "зворотний бік",
+          "ar": "الوجه الآخر",
+          "fa": "روی دیگر سکه"
+        },
+        {
+          "de": "die Dürre",
+          "en": "drought",
+          "tr": "kuraklık",
+          "sq": "thatësira",
+          "uk": "посуха",
+          "ar": "الجفاف",
+          "fa": "خشکسالی"
+        },
+        {
+          "de": "der Trugschluss",
+          "en": "fallacy, false conclusion",
+          "tr": "yanılgı, yanlış sonuç",
+          "sq": "përfundim i gabuar",
+          "uk": "хибний висновок",
+          "ar": "استنتاج خاطئ",
+          "fa": "نتیجه‌گیری نادرست"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum verschärfte sich die Dürre im Sommer?",
+          "o": [
+            "Weil der Dezember zu nass war",
+            "Weil im Januar Schnee lag",
+            "Weil schon das Frühjahr in Teilen des Landes zu trocken gewesen war"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was meint der Text mit dem Trugschluss?",
+          "o": [
+            "Die Annahme, der Sommer 2003 sei kühler gewesen",
+            "Die Annahme, der Winter habe in Deutschland ausgedient",
+            "Die Annahme, der DWD messe falsch"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was sagt laut Text etwas über das Klima aus?",
+          "o": [
+            "Lange Messreihen",
+            "Ein einzelner heißer Sommer",
+            "Ein Rekord in einer einzigen Nacht"
+          ],
+          "c": 0
+        }
+      ]
+    }
+  }
+}

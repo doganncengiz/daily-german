@@ -1,0 +1,432 @@
+{
+  "id": "briefporto",
+  "kurz": "Briefporto",
+  "untertitel": "Alte Marken, neue Preise – warum ein Brief seit 2027 mehr kostet",
+  "datum": "2026-12-28",
+  "bereich": "Gesundheit und Alltag",
+  "texte": {
+    "A1": {
+      "titel": "Die Karte an Oma",
+      "absaetze": [
+        "Nina wohnt in Bremen. Ihre Oma wohnt in München. Nina schreibt ihr im Januar eine *Karte*. Die Karte ist schön und bunt. Nina hat noch eine alte *Briefmarke* zu Hause. Auf der Marke steht: 95 Cent.",
+        "Nina geht zur Post. Dort arbeitet Herr Yilmaz. Er sieht die Marke und sagt: „Das ist nicht *genug*. Eine Karte kostet jetzt 1,15 Euro.“ Nina ist *überrascht*. „Kann ich die alte Marke nicht mehr benutzen?“ „Doch“, sagt Herr Yilmaz. „Sie brauchen nur noch eine kleine Marke für 20 Cent.“",
+        "Nina kauft die kleine Marke. Jetzt hat die Karte zwei Marken. Nina wirft sie in den *Briefkasten*. Zwei Tage später ruft Oma an: „Danke für die schöne Karte!“"
+      ],
+      "woerter": [
+        {
+          "de": "die Karte",
+          "en": "card, postcard",
+          "tr": "kart, kartpostal",
+          "sq": "karta, kartolina",
+          "uk": "листівка",
+          "ar": "البطاقة",
+          "fa": "کارت، کارت‌پستال"
+        },
+        {
+          "de": "die Briefmarke",
+          "en": "stamp",
+          "tr": "posta pulu",
+          "sq": "pulla postare",
+          "uk": "поштова марка",
+          "ar": "طابع بريدي",
+          "fa": "تمبر"
+        },
+        {
+          "de": "genug",
+          "en": "enough",
+          "tr": "yeterli",
+          "sq": "mjaft",
+          "uk": "достатньо",
+          "ar": "كافٍ",
+          "fa": "کافی"
+        },
+        {
+          "de": "überrascht",
+          "en": "surprised",
+          "tr": "şaşırmış",
+          "sq": "i befasuar",
+          "uk": "здивований",
+          "ar": "متفاجئ",
+          "fa": "غافلگیر، متعجب"
+        },
+        {
+          "de": "der Briefkasten",
+          "en": "letterbox, postbox",
+          "tr": "posta kutusu",
+          "sq": "kutia postare",
+          "uk": "поштова скринька",
+          "ar": "صندوق البريد",
+          "fa": "صندوق پست"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo wohnt Oma?",
+          "o": [
+            "In Bremen",
+            "In München",
+            "In Berlin"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie viel kostet die Karte im Januar?",
+          "o": [
+            "20 Cent",
+            "95 Cent",
+            "1,15 Euro"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was kauft Nina bei der Post?",
+          "o": [
+            "Eine kleine Marke",
+            "Eine neue Karte",
+            "Einen Briefkasten"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Zehn alte Marken",
+      "absaetze": [
+        "Samir räumte im Januar 2027 seinen Schreibtisch auf. In einer *Schublade* fand er zehn Briefmarken zu 95 Cent. Er freute sich, weil er gerade einen Brief an seine Versicherung schicken wollte.",
+        "Aber seine Nachbarin Frau Krüger sagte: „Das reicht nicht mehr. Seit dem Jahreswechsel kostet ein normaler Brief 1,15 Euro.“ Samir ärgerte sich und wollte die alten Marken *wegwerfen*. „Nein, sie sind noch *gültig*“, erklärte Frau Krüger. „Es fehlen nur 20 Cent.“",
+        "Am Nachmittag ging Samir in die *Filiale* der Post. Dort kaufte er zehn kleine Marken zu 20 Cent. Zu Hause *klebte* er eine alte und eine neue Marke auf den Umschlag.",
+        "„Soll ich nächstes Mal viele Marken kaufen, bevor die Preise steigen?“, fragte er. Frau Krüger lachte. „Das hilft nicht. Eine Marke zu 95 Cent bleibt 95 Cent wert. Wenn der Brief teurer wird, musst du den Rest immer bezahlen.“"
+      ],
+      "woerter": [
+        {
+          "de": "die Schublade",
+          "en": "drawer",
+          "tr": "çekmece",
+          "sq": "sirtari",
+          "uk": "шухляда",
+          "ar": "الدُّرج",
+          "fa": "کشو"
+        },
+        {
+          "de": "wegwerfen",
+          "en": "to throw away",
+          "tr": "çöpe atmak",
+          "sq": "hedh në plehra",
+          "uk": "викидати",
+          "ar": "يرمي",
+          "fa": "دور انداختن"
+        },
+        {
+          "de": "gültig",
+          "en": "valid",
+          "tr": "geçerli",
+          "sq": "i vlefshëm",
+          "uk": "дійсний",
+          "ar": "صالح",
+          "fa": "معتبر"
+        },
+        {
+          "de": "die Filiale",
+          "en": "branch, local office",
+          "tr": "şube",
+          "sq": "dega",
+          "uk": "відділення",
+          "ar": "الفرع",
+          "fa": "شعبه"
+        },
+        {
+          "de": "kleben (klebte)",
+          "en": "to stick",
+          "tr": "yapıştırmak",
+          "sq": "ngjis",
+          "uk": "клеїти",
+          "ar": "يلصق",
+          "fa": "چسباندن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wo fand Samir die Briefmarken?",
+          "o": [
+            "In einer Schublade",
+            "Auf einem Umschlag",
+            "Bei Frau Krüger"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was wollte Samir zuerst mit den Marken machen?",
+          "o": [
+            "Sie verkaufen",
+            "Sie Frau Krüger schenken",
+            "Sie wegwerfen"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Warum hilft es nicht, vorher viele Marken zu kaufen?",
+          "o": [
+            "Weil man nur zehn Marken kaufen darf.",
+            "Weil man den Rest später trotzdem bezahlen muss.",
+            "Weil alte Marken nicht mehr gültig sind."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Warum die Postkarte teurer wurde",
+      "absaetze": [
+        "Als Leila im Januar 2027 eine Postkarte verschicken wollte, wunderte sie sich über den Preis. 1,15 Euro sollte sie bezahlen, im Dezember waren es noch 95 Cent gewesen. Auch größere Briefe waren teurer geworden. Für einen Großbrief, der vorher 1,80 Euro gekostet hatte, verlangte die Post nun 2,35 Euro.",
+        "Der wichtigste *Grund* dafür ist, dass die Menschen immer weniger Briefe schreiben. Im Jahr 2005 wurden in Deutschland noch rund 16,9 Milliarden Briefe verschickt, 2025 waren es nur noch etwa 9,4 Milliarden. Trotzdem muss die Post überall im Land Briefkästen *leeren* und Briefe *zustellen*. Je weniger Briefe es gibt, desto mehr kostet deshalb jeder einzelne. Außerdem sind die Kosten für Personal und Energie gestiegen.",
+        "Leila hatte zu Hause noch einen kleinen *Vorrat* an alten Marken. Zum Glück konnte sie ihn weiter benutzen, denn alte Briefmarken behalten ihren *Wert*. Wer eine Marke zu 95 Cent hat, klebt einfach eine Ergänzungsmarke zu 20 Cent daneben. Solche Marken bekommt man in den Filialen und im Internet. Leila kaufte gleich mehrere, damit sie beim nächsten Brief nicht wieder zur Post gehen musste. Ihre Karte kam zwei Tage später an."
+      ],
+      "woerter": [
+        {
+          "de": "der Grund",
+          "en": "reason",
+          "tr": "sebep, neden",
+          "sq": "arsyeja",
+          "uk": "причина",
+          "ar": "السبب",
+          "fa": "دلیل"
+        },
+        {
+          "de": "leeren",
+          "en": "to empty",
+          "tr": "boşaltmak",
+          "sq": "zbraz",
+          "uk": "спорожняти, виймати пошту",
+          "ar": "يُفرغ",
+          "fa": "خالی کردن"
+        },
+        {
+          "de": "zustellen",
+          "en": "to deliver (mail)",
+          "tr": "(postayı) teslim etmek, dağıtmak",
+          "sq": "dorëzoj (postën)",
+          "uk": "доставляти",
+          "ar": "يوصل (البريد)",
+          "fa": "تحویل دادن، رساندن"
+        },
+        {
+          "de": "der Vorrat",
+          "en": "stock, supply",
+          "tr": "stok, yedek",
+          "sq": "rezerva",
+          "uk": "запас",
+          "ar": "المخزون",
+          "fa": "ذخیره"
+        },
+        {
+          "de": "der Wert",
+          "en": "value",
+          "tr": "değer",
+          "sq": "vlera",
+          "uk": "вартість",
+          "ar": "القيمة",
+          "fa": "ارزش"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie viel kostete ein Großbrief ab Januar 2027?",
+          "o": [
+            "1,80 Euro",
+            "1,15 Euro",
+            "2,35 Euro"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Wie hat sich die Zahl der Briefe zwischen 2005 und 2025 verändert?",
+          "o": [
+            "Sie ist deutlich gesunken.",
+            "Sie ist fast gleich geblieben.",
+            "Sie ist deutlich gestiegen."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum kaufte Leila mehrere Ergänzungsmarken?",
+          "o": [
+            "Weil sie im Internet nicht zu bekommen sind.",
+            "Weil sie beim nächsten Brief nicht wieder zur Post gehen wollte.",
+            "Weil sie bald teurer werden."
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Weniger Briefe, höhere Preise",
+      "absaetze": [
+        "Seit Januar 2027 kostet ein Standardbrief innerhalb Deutschlands 1,15 Euro statt 95 Cent. Das entspricht einem *Aufschlag* von rund 21 Prozent. Noch deutlicher fiel die Erhöhung beim Maxibrief aus: Sein Preis stieg von 2,90 auf 5 Euro, allerdings darf er seitdem bis zu zwei Kilogramm wiegen.",
+        "Die Post begründet den Schritt mit der sinkenden *Nachfrage*. Während 2005 noch rund 16,9 Milliarden Briefe befördert wurden, waren es 2025 nur noch etwa 9,4 Milliarden. Das Netz aus Filialen und Briefkästen muss aber weiterhin im ganzen Land betrieben werden. Die Kosten verteilen sich also auf immer weniger Sendungen. Außerdem sind die Ausgaben für Personal, Energie und Material gestiegen.",
+        "Frei entscheiden kann das Unternehmen über seine Briefpreise nicht. Die Bundesnetzagentur bestimmt, um wie viel Prozent sie insgesamt höchstens steigen dürfen. Die neuen Preise *genehmigte* sie im Dezember 2026 zunächst nur *vorläufig*, weil ein Verband von Briefdienstleistern am Verfahren beteiligt wurde. Eine endgültige Entscheidung wurde frühestens für das Frühjahr 2027 erwartet. Bis dahin galten die neuen Preise trotzdem.",
+        "Für die meisten Privatleute hält sich die Belastung in Grenzen. Nach Angaben der Post gibt ein Haushalt im Monat durchschnittlich gut vier Euro für Briefe und Pakete aus; durch die neuen Preise werden es etwa 75 Cent mehr. Auch alte Marken müssen nicht umgetauscht werden. Wer noch welche besitzt, gleicht den fehlenden Betrag mit einer *Ergänzungsmarke* aus. Im Fall einer 95-Cent-Marke sind das 20 Cent."
+      ],
+      "woerter": [
+        {
+          "de": "der Aufschlag",
+          "en": "surcharge, increase",
+          "tr": "zam, ek ücret",
+          "sq": "shtesa, rritja",
+          "uk": "надбавка, підвищення",
+          "ar": "الزيادة",
+          "fa": "افزایش، اضافه‌بها"
+        },
+        {
+          "de": "die Nachfrage",
+          "en": "demand",
+          "tr": "talep",
+          "sq": "kërkesa",
+          "uk": "попит",
+          "ar": "الطلب",
+          "fa": "تقاضا"
+        },
+        {
+          "de": "genehmigen (genehmigte)",
+          "en": "to approve",
+          "tr": "onaylamak",
+          "sq": "miratoj",
+          "uk": "схвалювати",
+          "ar": "يوافق رسميًا على",
+          "fa": "تأیید کردن"
+        },
+        {
+          "de": "vorläufig",
+          "en": "provisionally",
+          "tr": "geçici olarak",
+          "sq": "përkohësisht",
+          "uk": "попередньо, тимчасово",
+          "ar": "مؤقتًا",
+          "fa": "به‌طور موقت"
+        },
+        {
+          "de": "die Ergänzungsmarke",
+          "en": "additional stamp",
+          "tr": "tamamlayıcı pul",
+          "sq": "pulla shtesë",
+          "uk": "додаткова марка",
+          "ar": "طابع إضافي",
+          "fa": "تمبر تکمیلی"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was hat sich beim Maxibrief außer dem Preis geändert?",
+          "o": [
+            "Er darf nur noch in Filialen abgegeben werden.",
+            "Er darf mehr wiegen.",
+            "Er wird schneller zugestellt."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum steigen laut Post die Kosten pro Sendung?",
+          "o": [
+            "Weil sich die Kosten des Netzes auf weniger Briefe verteilen.",
+            "Weil neue Filialen gebaut werden.",
+            "Weil die Briefe immer schwerer werden."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum war die Genehmigung zunächst nur vorläufig?",
+          "o": [
+            "Weil die Post ihren Antrag geändert hatte.",
+            "Weil die Preise nur für wenige Monate gelten sollten.",
+            "Weil ein Verband am Verfahren beteiligt wurde."
+          ],
+          "c": 2
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Der langsame Abschied vom Alltagsbrief",
+      "absaetze": [
+        "Früher lag in vielen Haushalten ein Heftchen mit Briefmarken griffbereit in der Küche. Heute muss mancher erst nachsehen, was ein Brief überhaupt kostet. Wer das im Januar 2027 tat, dürfte *gestutzt* haben: 1,15 Euro verlangte die Post nun für einen Standardbrief, 20 Cent mehr als zuvor. Die Erhöhung fiel damit doppelt so hoch aus wie die vorangegangene aus dem Jahr 2025; 2022 waren es sogar nur 5 Cent gewesen.",
+        "Dahinter steht ein Dilemma, das sich kaum auflösen lässt. Die Zahl der Briefe ist zwischen 2005 und 2025 von rund 16,9 auf etwa 9,4 Milliarden *geschrumpft*, das Netz aus Filialen und Briefkästen muss jedoch flächendeckend *aufrechterhalten* werden. Je seltener die Menschen zum Briefpapier greifen, desto teurer wird folglich jede einzelne Sendung. Nach Darstellung der Post seien Preiserhöhungen deshalb unvermeidbar; anders als in vielen europäischen Ländern erfolge der Umbau hierzulande ohne staatliche Unterstützung. Zudem liege der Briefpreis noch immer deutlich unter dem europäischen Durchschnitt von 1,52 Euro.",
+        "Beliebig anheben darf das Unternehmen die Preise allerdings nicht. Die Bundesnetzagentur legt eine *Obergrenze* fest, die zuletzt bei gut 20 Prozent für Briefe insgesamt lag. Wie dieser Spielraum auf die einzelnen Produkte verteilt wird, bleibt der Post überlassen. So erklärt sich, dass der Kompaktbrief lediglich um 15 Cent teurer wurde, der Maxibrief hingegen um 2,10 Euro, wobei für ihn nun auch ein höheres Gewicht zugelassen ist.",
+        "Wer glaubte, sich mit einem *Hamsterkauf* absichern zu können, hatte sich verrechnet. Eine Marke zu 95 Cent behält zwar ihre Gültigkeit, sie ist aber auch nach der Umstellung genau 95 Cent wert. Die Differenz muss mit einer Ergänzungsmarke beglichen werden. Gespart hätte man mit dem Vorrat in der Küchenschublade also nichts."
+      ],
+      "woerter": [
+        {
+          "de": "stutzen",
+          "en": "to stop short, to be taken aback",
+          "tr": "duraksamak, şaşırmak",
+          "sq": "ndalem i habitur",
+          "uk": "здивовано зупинитися",
+          "ar": "يتوقف متعجبًا",
+          "fa": "جا خوردن، از تعجب مکث کردن"
+        },
+        {
+          "de": "schrumpfen (ist geschrumpft)",
+          "en": "to shrink",
+          "tr": "küçülmek, azalmak",
+          "sq": "tkurret, pakësohet",
+          "uk": "скорочуватися",
+          "ar": "يتقلّص",
+          "fa": "کوچک شدن، کاهش یافتن"
+        },
+        {
+          "de": "aufrechterhalten",
+          "en": "to maintain, to keep up",
+          "tr": "sürdürmek, ayakta tutmak",
+          "sq": "mbaj në funksion",
+          "uk": "підтримувати, зберігати",
+          "ar": "يحافظ على",
+          "fa": "حفظ کردن، برقرار نگه داشتن"
+        },
+        {
+          "de": "die Obergrenze",
+          "en": "upper limit, cap",
+          "tr": "üst sınır",
+          "sq": "kufiri i sipërm",
+          "uk": "верхня межа",
+          "ar": "الحد الأقصى",
+          "fa": "سقف، حد بالا"
+        },
+        {
+          "de": "der Hamsterkauf",
+          "en": "panic buying, stockpiling",
+          "tr": "stok amaçlı aşırı alım",
+          "sq": "blerja me shumicë nga frika",
+          "uk": "закупівля про запас",
+          "ar": "الشراء بغرض التخزين",
+          "fa": "خرید انبوه برای ذخیره"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Worin besteht das beschriebene Dilemma?",
+          "o": [
+            "Die Kundschaft verlangt neue Produkte, die niemand bezahlen will.",
+            "Es gibt weniger Briefe, aber das Netz muss überall bestehen bleiben.",
+            "Der Staat fördert die Post, verbietet aber höhere Preise."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Was darf die Post selbst entscheiden?",
+          "o": [
+            "Wie sich die erlaubte Erhöhung auf die einzelnen Produkte verteilt.",
+            "Wie hoch die Obergrenze für alle Briefe ist.",
+            "Ob alte Briefmarken ihre Gültigkeit behalten."
+          ],
+          "c": 0
+        },
+        {
+          "q": "Warum lohnte sich ein Hamsterkauf nicht?",
+          "o": [
+            "Weil die Marken nach der Umstellung ungültig wurden.",
+            "Weil die Marken schon vorher ausverkauft waren.",
+            "Weil die Marken nur ihren alten Wert behalten."
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

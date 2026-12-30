@@ -1129,6 +1129,18 @@
       "rate": 12,
       "bytes": 542736
     },
+    "lesen-beschwerde-B2.mp3": {
+      "fingerprint": "d1e8c351814ebaa2a5e1cc88c0fcc52baccea8c86456d38c03d5f755c16b029b",
+      "voice": "azure:ralf",
+      "rate": 4,
+      "bytes": 602496
+    },
+    "lesen-beschwerde-C1.mp3": {
+      "fingerprint": "3c88652e3ff502cda351b2eb001ba73f8185869b2416aefd32430a0ad3bb04e9",
+      "voice": "azure:ralf",
+      "rate": 4,
+      "bytes": 695664
+    },
     "lesen-besichtigung-A1.mp3": {
       "fingerprint": "bb02423539d9baba4b4c74d57c3b38b54cda793e87e112f3e5ad94e0cae0fd38",
       "voice": "azure:maja",
@@ -1723,6 +1735,18 @@
       "rate": 0,
       "bytes": 555120
     },
+    "lesen-herbstferien-B2.mp3": {
+      "fingerprint": "b02021fc34603e8c840d44d9b19fd3ed65a509baa0499f70c94edd91452861a8",
+      "voice": "azure:florian",
+      "rate": -13,
+      "bytes": 726192
+    },
+    "lesen-herbstferien-C1.mp3": {
+      "fingerprint": "0e64584c5dacc0230860ec35a7d58b1a018d86eac7000e11de5e072bed96dc83",
+      "voice": "azure:kasper",
+      "rate": 4,
+      "bytes": 765360
+    },
     "lesen-herbstfeste-A1.mp3": {
       "fingerprint": "bd499dbeb5dd1436931c8ca2f26bdf4d08c0254ba0fa9bfad57041268ba36fae",
       "voice": "azure:elke",
@@ -2065,6 +2089,18 @@
       "rate": 0,
       "bytes": 540144
     },
+    "lesen-nobelpreis-B2.mp3": {
+      "fingerprint": "60025f051cd6ee65d35c426387b5b06a6e6f257c9d821f789148c392add9a1ae",
+      "voice": "azure:christoph",
+      "rate": 4,
+      "bytes": 643392
+    },
+    "lesen-nobelpreis-C1.mp3": {
+      "fingerprint": "8e5ca5522badf7bdfc2f9e5701b6ab91f83c797427cf9023ca33c076eafc0e42",
+      "voice": "azure:florian",
+      "rate": -13,
+      "bytes": 786816
+    },
     "lesen-notruf-A1.mp3": {
       "fingerprint": "5cea28f8266c06cbdde76c2b405c39d0e82f2e0cf240d1951297ea047df80343",
       "voice": "azure:klarissa",
@@ -2226,6 +2262,18 @@
       "voice": "azure:klarissa",
       "rate": 10,
       "bytes": 515664
+    },
+    "lesen-schneiderei-B2.mp3": {
+      "fingerprint": "d71e116dd3c17c7b2d84a4b09dda658af4ff88e2206a0befab5c9ce007124b28",
+      "voice": "azure:christoph",
+      "rate": 4,
+      "bytes": 574416
+    },
+    "lesen-schneiderei-C1.mp3": {
+      "fingerprint": "64819cc96a8924880b1820eb64f9c5a9354fd645fdc64fdcbe1c92bc9e3975bd",
+      "voice": "azure:conrad",
+      "rate": 4,
+      "bytes": 693360
     },
     "lesen-schufa-A1.mp3": {
       "fingerprint": "9c7bf5d4a887d3cd726929b4f42a5b809e6b6959461e902fbba78981bd086146",
@@ -2623,6 +2671,18 @@
       "rate": 2,
       "bytes": 572832
     },
+    "lesen-wiesn-B2.mp3": {
+      "fingerprint": "e27262b48ccbcb4244ea7cdfe586ca8ed88484cfeb2299e2be47b40fb787046e",
+      "voice": "azure:florian",
+      "rate": -13,
+      "bytes": 727920
+    },
+    "lesen-wiesn-C1.mp3": {
+      "fingerprint": "4a86751d5980f214fafbc3e4c58851f4bbb1dd71139f4e107d76ced4dc2de71b",
+      "voice": "azure:kasper",
+      "rate": 4,
+      "bytes": 717264
+    },
     "lesen-winterzeit-A1.mp3": {
       "fingerprint": "6c403ae74428de5c460b36ffd1a706c902773d40982bf6e808dcf55c682b1c34",
       "voice": "azure:elke",
@@ -2640,6 +2700,12 @@
       "voice": "azure:elke",
       "rate": 11,
       "bytes": 572688
+    },
+    "lesen-winterzeit-B2.mp3": {
+      "fingerprint": "26f6188a9333feadff3e8844b3dc765a972444aaaaab883e55514580a8fa98f4",
+      "voice": "azure:ralf",
+      "rate": 4,
+      "bytes": 690192
     },
     "lesen-woelfe-A1.mp3": {
       "fingerprint": "a01c9a60570776129c8d8668e5044b6554515d0c84bec3c09c3cf0b31c3eb6da",

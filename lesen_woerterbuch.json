@@ -2474,6 +2474,15 @@
 "tr": "nöbetçi eczane hizmeti",
 "uk": "чергова аптечна служба"
 },
+"Apothekenquittungen": {
+"ar": "إيصال الصيدلية",
+"en": "pharmacy receipt",
+"fa": "رسید داروخانه",
+"lemma": "die Apothekenquittung",
+"sq": "faturë e farmacisë",
+"tr": "eczane fişi",
+"uk": "аптечний чек"
+},
 "Apothekerin": {
 "ar": "صيدلانية",
 "en": "pharmacist (female)",
@@ -3085,6 +3094,15 @@
 "sq": "artikull",
 "tr": "ürün, makale",
 "uk": "товар, стаття"
+},
+"Arzneimittel": {
+"ar": "دواء",
+"en": "medicine, medication",
+"fa": "دارو",
+"lemma": "das Arzneimittel",
+"sq": "ilaç",
+"tr": "ilaç",
+"uk": "лікарський засіб"
 },
 "Arzneimitteln": {
 "ar": "دواء",
@@ -4697,6 +4715,24 @@
 "tr": "dışarıdan biri",
 "uk": "сторонній"
 },
+"Aylin": {
+"ar": "آيلين (اسم)",
+"en": "Aylin (name)",
+"fa": "آیلین (نام)",
+"lemma": "Aylin",
+"sq": "Aylin (emër)",
+"tr": "Aylin (isim)",
+"uk": "Айлін (ім'я)"
+},
+"Aylins": {
+"ar": "الخاص بآيلين",
+"en": "Aylin's",
+"fa": "مال آیلین",
+"lemma": "Aylin",
+"sq": "e Aylinit",
+"tr": "Aylin'in",
+"uk": "Айлінин"
+},
 "B": {
 "ar": "B (مستوى)",
 "en": "B (level)",
@@ -5974,6 +6010,15 @@
 "sq": "barrë",
 "tr": "yük",
 "uk": "тягар, навантаження"
+},
+"Belastungsgrenze": {
+"ar": "الحد الأقصى للمساهمة",
+"en": "co-payment cap",
+"fa": "سقف سهم پرداخت",
+"lemma": "die Belastungsgrenze",
+"sq": "kufiri i bashkëpagesave",
+"tr": "katkı payı üst sınırı",
+"uk": "ліміт доплат"
 },
 "Beleg": {
 "ar": "إيصال",
@@ -8360,6 +8405,15 @@
 "tr": "mektup kâğıdı",
 "uk": "папір для листів"
 },
+"Briefporto": {
+"ar": "أجرة بريد الرسالة",
+"en": "letter postage",
+"fa": "هزینه پست نامه",
+"lemma": "das Briefporto",
+"sq": "tarifa postare e letrës",
+"tr": "mektup posta ücreti",
+"uk": "поштовий тариф на лист"
+},
 "Briefpreis": {
 "ar": "سعر الرسالة",
 "en": "letter price",
@@ -8458,6 +8512,15 @@
 "sq": "kujdes për pasardhësit",
 "tr": "yavru bakımı",
 "uk": "турбота про потомство"
+},
+"Bruttoeinkommens": {
+"ar": "الدخل الإجمالي",
+"en": "gross income",
+"fa": "درآمد ناخالص",
+"lemma": "das Bruttoeinkommen",
+"sq": "të ardhurat bruto",
+"tr": "brüt gelir",
+"uk": "валовий дохід"
 },
 "Bruttogehalt": {
 "ar": "الراتب الإجمالي",
@@ -13256,6 +13319,15 @@
 "tr": "yedek parça",
 "uk": "запчастина"
 },
+"Ersparnis": {
+"ar": "التوفير",
+"en": "saving(s)",
+"fa": "صرفه‌جویی",
+"lemma": "die Ersparnis",
+"sq": "kursim",
+"tr": "tasarruf",
+"uk": "економія"
+},
 "Erstattung": {
 "ar": "استرداد",
 "en": "refund",
@@ -16541,6 +16613,15 @@
 "tr": "bahçe bakımı",
 "uk": "догляд за садом"
 },
+"Gas": {
+"ar": "الغاز",
+"en": "gas",
+"fa": "گاز",
+"lemma": "das Gas",
+"sq": "gaz",
+"tr": "doğalgaz, gaz",
+"uk": "газ"
+},
 "Gast": {
 "ar": "ضيف، زبون",
 "en": "guest, customer",
@@ -17269,6 +17350,15 @@
 "sq": "bankomat",
 "tr": "bankamatik",
 "uk": "банкомат"
+},
+"Geldbeutel": {
+"ar": "محفظة النقود",
+"en": "wallet, purse",
+"fa": "کیف پول",
+"lemma": "der Geldbeutel",
+"sq": "portofol",
+"tr": "cüzdan",
+"uk": "гаманець"
 },
 "Geldbuße": {
 "ar": "غرامة",
@@ -21194,6 +21284,15 @@
 "tr": "ev",
 "uk": "будинок"
 },
+"Höchstbetrag": {
+"ar": "المبلغ الأقصى",
+"en": "maximum amount",
+"fa": "حداکثر مبلغ",
+"lemma": "der Höchstbetrag",
+"sq": "shuma maksimale",
+"tr": "azami tutar",
+"uk": "максимальна сума"
+},
 "Höchstmaß": {
 "ar": "الحد الأقصى",
 "en": "maximum",
@@ -22129,6 +22228,15 @@
 "sq": "pushim vjetor",
 "tr": "yıllık izin",
 "uk": "щорічна відпустка"
+},
+"Jahresverbrauch": {
+"ar": "الاستهلاك السنوي",
+"en": "annual consumption",
+"fa": "مصرف سالانه",
+"lemma": "der Jahresverbrauch",
+"sq": "konsumi vjetor",
+"tr": "yıllık tüketim",
+"uk": "річне споживання"
 },
 "Jahreswechsel": {
 "ar": "رأس السنة",
@@ -24712,6 +24820,15 @@
 "sq": "spital",
 "tr": "hastane",
 "uk": "лікарня"
+},
+"Krankenhausaufenthalte": {
+"ar": "الإقامة في المستشفى",
+"en": "hospital stay",
+"fa": "بستری در بیمارستان",
+"lemma": "der Krankenhausaufenthalt",
+"sq": "qëndrim në spital",
+"tr": "hastanede kalış",
+"uk": "перебування в лікарні"
 },
 "Krankenhauses": {
 "ar": "مستشفى",
@@ -28340,6 +28457,15 @@
 "tr": "çoğunluk",
 "uk": "більшість"
 },
+"Mehrkosten": {
+"ar": "تكاليف إضافية",
+"en": "extra costs",
+"fa": "هزینه‌های اضافی",
+"lemma": "die Mehrkosten",
+"sq": "kosto shtesë",
+"tr": "ek maliyet",
+"uk": "додаткові витрати"
+},
 "Mehrweg": {
 "ar": "عبوات قابلة لإعادة الاستخدام",
 "en": "reusable (containers)",
@@ -28961,6 +29087,15 @@
 "tr": "asgari yaş",
 "uk": "мінімальний вік"
 },
+"Mindestbetrag": {
+"ar": "المبلغ الأدنى",
+"en": "minimum amount",
+"fa": "حداقل مبلغ",
+"lemma": "der Mindestbetrag",
+"sq": "shuma minimale",
+"tr": "asgari tutar",
+"uk": "мінімальна сума"
+},
 "Mindestlaufzeit": {
 "ar": "الحد الأدنى لمدة العقد",
 "en": "minimum contract term",
@@ -28969,6 +29104,15 @@
 "sq": "kohëzgjatja minimale e kontratës",
 "tr": "asgari sözleşme süresi",
 "uk": "мінімальний строк договору"
+},
+"Mindestlohn": {
+"ar": "الحد الأدنى للأجور",
+"en": "minimum wage",
+"fa": "حداقل دستمزد",
+"lemma": "der Mindestlohn",
+"sq": "paga minimale",
+"tr": "asgari ücret",
+"uk": "мінімальна зарплата"
 },
 "Mindestpfand": {
 "ar": "الحد الأدنى للوديعة القابلة للاسترداد على العبوة",
@@ -31012,6 +31156,15 @@
 "sq": "operator rrjeti",
 "tr": "şebeke işletmecisi",
 "uk": "оператор мережі"
+},
+"Netzentgelte": {
+"ar": "رسوم الشبكة",
+"en": "grid fee",
+"fa": "هزینه شبکه",
+"lemma": "das Netzentgelt",
+"sq": "tarifë e rrjetit",
+"tr": "şebeke ücreti",
+"uk": "плата за мережу"
 },
 "Netzes": {
 "ar": "الشبكة",
@@ -34739,6 +34892,15 @@
 "tr": "prim, ödül",
 "uk": "премія"
 },
+"Präparate": {
+"ar": "مستحضر دوائي",
+"en": "medicine, preparation",
+"fa": "دارو، فرآورده",
+"lemma": "das Präparat",
+"sq": "preparat",
+"tr": "ilaç, müstahzar",
+"uk": "препарат"
+},
 "Prüfbericht": {
 "ar": "تقرير الفحص",
 "en": "inspection report",
@@ -35071,6 +35233,24 @@
 "sq": "rrugë tërthore",
 "tr": "ara sokak",
 "uk": "поперечна вулиця"
+},
+"Quittung": {
+"ar": "إيصال",
+"en": "receipt",
+"fa": "رسید",
+"lemma": "die Quittung",
+"sq": "faturë, dëftesë",
+"tr": "fiş, makbuz",
+"uk": "квитанція, чек"
+},
+"Quittungen": {
+"ar": "إيصال",
+"en": "receipt",
+"fa": "رسید",
+"lemma": "die Quittung",
+"sq": "faturë, dëftesë",
+"tr": "fiş, makbuz",
+"uk": "квитанція, чек"
 },
 "Quote": {
 "ar": "نسبة، حصة",
@@ -35782,6 +35962,15 @@
 "sq": "autoritet rregullator",
 "tr": "düzenleyici kurum",
 "uk": "регуляторний орган"
+},
+"Reha": {
+"ar": "إعادة التأهيل",
+"en": "rehab (rehabilitation clinic)",
+"fa": "توانبخشی",
+"lemma": "die Reha",
+"sq": "rehabilitim",
+"tr": "rehabilitasyon",
+"uk": "реабілітація"
 },
 "Rehe": {
 "ar": "يحمور، ظبي",
@@ -37655,6 +37844,15 @@
 "tr": "artık yıl",
 "uk": "високосний рік"
 },
+"Schatten": {
+"ar": "ظل",
+"en": "shadow",
+"fa": "سایه",
+"lemma": "der Schatten",
+"sq": "hije",
+"tr": "gölge",
+"uk": "тінь"
+},
 "Schauder": {
 "ar": "قشعريرة خوف",
 "en": "shudder, thrill of fear",
@@ -38807,6 +39005,15 @@
 "tr": "İsviçre",
 "uk": "Швейцарія"
 },
+"Schwelle": {
+"ar": "عتبة",
+"en": "threshold",
+"fa": "آستانه",
+"lemma": "die Schwelle",
+"sq": "prag",
+"tr": "eşik",
+"uk": "поріг"
+},
 "Schwermetall": {
 "ar": "معدن ثقيل",
 "en": "heavy metal",
@@ -39355,6 +39562,15 @@
 "sq": "petull e mbushur me mustardë",
 "tr": "hardal dolgulu pişi (Berliner)",
 "uk": "пончик із гірчицею"
+},
+"Senkung": {
+"ar": "التخفيض",
+"en": "reduction, cut",
+"fa": "کاهش",
+"lemma": "die Senkung",
+"sq": "ulje",
+"tr": "indirim, düşüş",
+"uk": "зниження"
 },
 "September": {
 "ar": "سبتمبر، أيلول",
@@ -41966,6 +42182,15 @@
 "tr": "elektrik kullanımı",
 "uk": "використання електроенергії"
 },
+"Strompreis": {
+"ar": "سعر الكهرباء",
+"en": "electricity price",
+"fa": "قیمت برق",
+"lemma": "der Strompreis",
+"sq": "çmimi i energjisë elektrike",
+"tr": "elektrik fiyatı",
+"uk": "ціна на електроенергію"
+},
 "Stromrechnung": {
 "ar": "فاتورة الكهرباء",
 "en": "electricity bill",
@@ -41983,6 +42208,15 @@
 "sq": "faturë e energjisë elektrike",
 "tr": "elektrik faturası",
 "uk": "рахунок за електроенергію"
+},
+"Stromsteuer": {
+"ar": "ضريبة الكهرباء",
+"en": "electricity tax",
+"fa": "مالیات برق",
+"lemma": "die Stromsteuer",
+"sq": "taksa mbi energjinë elektrike",
+"tr": "elektrik vergisi",
+"uk": "податок на електроенергію"
 },
 "Stromverbrauch": {
 "ar": "استهلاك الكهرباء",
@@ -44737,6 +44971,15 @@
 "sq": "përmbysja",
 "tr": "tersine çevirme",
 "uk": "поворот на протилежне"
+},
+"Umlagen": {
+"ar": "رسم إضافي",
+"en": "levy, surcharge",
+"fa": "عوارض اضافی",
+"lemma": "die Umlage",
+"sq": "tarifë shtesë",
+"tr": "ek ücret, pay",
+"uk": "збір, надбавка"
 },
 "Umlageschlüssel": {
 "ar": "قاعدة توزيع التكاليف المشتركة",
@@ -49310,6 +49553,15 @@
 "tr": "alet",
 "uk": "інструмент"
 },
+"Wermutstropfen": {
+"ar": "المنغِّص",
+"en": "drawback, fly in the ointment",
+"fa": "نقطه تلخ",
+"lemma": "der Wermutstropfen",
+"sq": "pika e hidhur",
+"tr": "işin acı tarafı",
+"uk": "ложка дьогтю"
+},
 "Wert": {
 "ar": "قيمة",
 "en": "value",
@@ -52118,6 +52370,15 @@
 "tr": "katkı payı",
 "uk": "доплата"
 },
+"Zuzahlungen": {
+"ar": "مساهمة في الدفع",
+"en": "co-payment",
+"fa": "سهم پرداخت بیمار",
+"lemma": "die Zuzahlung",
+"sq": "bashkëpagesë",
+"tr": "katkı payı",
+"uk": "доплата"
+},
 "Zweck": {
 "ar": "غرض",
 "en": "purpose",
@@ -54602,6 +54863,15 @@
 "tr": "ele almak",
 "uk": "братися до"
 },
+"angehoben": {
+"ar": "رفع",
+"en": "raise, increase",
+"fa": "افزایش دادن",
+"lemma": "anheben",
+"sq": "rris",
+"tr": "artırmak, yükseltmek",
+"uk": "підвищувати"
+},
 "angehört": {
 "ar": "انتمى إلى",
 "en": "belong to, be a member",
@@ -56348,6 +56618,15 @@
 "tr": "zahmetli, masraflı",
 "uk": "складний, затратний"
 },
+"aufzehren": {
+"ar": "يلتهم، يستنفد",
+"en": "eat up, use up",
+"fa": "بلعیدن، از بین بردن",
+"lemma": "aufzehren",
+"sq": "gllabëroj, shteroj",
+"tr": "eritmek, yiyip bitirmek",
+"uk": "з'їдати, поглинати"
+},
 "aufzubauen": {
 "ar": "نصب، أقام",
 "en": "set up",
@@ -58031,6 +58310,15 @@
 "tr": "nakit",
 "uk": "готівкою"
 },
+"bares": {
+"ar": "نقدي",
+"en": "cash (bares Geld: hard cash, real money)",
+"fa": "نقد",
+"lemma": "bar",
+"sq": "i gatshëm (para në dorë)",
+"tr": "nakit (nakit para)",
+"uk": "готівковий (живі гроші)"
+},
 "basteln": {
 "ar": "يصنع يدويًا",
 "en": "make, craft",
@@ -58723,6 +59011,15 @@
 "sq": "i anketuar",
 "tr": "ankete katılan",
 "uk": "опитаний"
+},
+"befreien": {
+"ar": "يعفي",
+"en": "exempt (sich befreien lassen: get an exemption)",
+"fa": "معاف کردن",
+"lemma": "befreien",
+"sq": "përjashtoj (marr përjashtim)",
+"tr": "muaf tutmak (muafiyet almak)",
+"uk": "звільняти (від оплати)"
 },
 "befreit": {
 "ar": "أعفى، حرّر",
@@ -62972,6 +63269,15 @@
 "tr": "Hristiyan",
 "uk": "християнський"
 },
+"chronisch": {
+"ar": "مزمن",
+"en": "chronically",
+"fa": "مزمن",
+"lemma": "chronisch",
+"sq": "në mënyrë kronike",
+"tr": "kronik olarak",
+"uk": "хронічно"
+},
 "da": {
 "ar": "هناك، موجود",
 "en": "there, here",
@@ -63439,6 +63745,15 @@
 "sq": "përveç kësaj, bashkë me të",
 "tr": "ayrıca, yanında",
 "uk": "до того ж"
+},
+"dazubezahlen": {
+"ar": "يدفع مبلغًا إضافيًا",
+"en": "pay extra, pay in addition",
+"fa": "پول اضافه پرداختن",
+"lemma": "dazubezahlen",
+"sq": "paguaj shtesë",
+"tr": "ek ödeme yapmak",
+"uk": "доплачувати"
 },
 "dazukommen": {
 "ar": "انضمّ",
@@ -68912,6 +69227,15 @@
 "tr": "ulaşmak",
 "uk": "досягати"
 },
+"erreichst": {
+"ar": "يبلغ، يصل إلى",
+"en": "reach",
+"fa": "رسیدن به",
+"lemma": "erreichen",
+"sq": "arrij",
+"tr": "ulaşmak",
+"uk": "досягати"
+},
 "erreicht": {
 "ar": "وصل، بلغ",
 "en": "reach",
@@ -73520,6 +73844,15 @@
 "tr": "ölçülen",
 "uk": "виміряний"
 },
+"gemischte": {
+"ar": "مختلط",
+"en": "mixed",
+"fa": "مختلط، دوگانه",
+"lemma": "gemischt",
+"sq": "i përzier",
+"tr": "karışık",
+"uk": "змішаний"
+},
 "gemäß": {
 "ar": "وفقًا ل",
 "en": "according to",
@@ -74563,6 +74896,15 @@
 "sq": "shoqëror",
 "tr": "toplumsal",
 "uk": "суспільний"
+},
+"gesenkt": {
+"ar": "خفّض",
+"en": "lower, reduce",
+"fa": "کاهش دادن",
+"lemma": "senken",
+"sq": "ul",
+"tr": "düşürmek, indirmek",
+"uk": "знижувати"
 },
 "gesetzlich": {
 "ar": "قانونياً",
@@ -77804,6 +78146,15 @@
 "tr": "bırakmak",
 "uk": "залишати"
 },
+"hinweg": {
+"ar": "على مدى",
+"en": "(über Jahre hinweg) over (years)",
+"fa": "در طول",
+"lemma": "hinweg",
+"sq": "(për vite) me radhë",
+"tr": "(yıllar) boyunca",
+"uk": "(протягом років)"
+},
 "hinwies": {
 "ar": "نبّه، أشار",
 "en": "point out",
@@ -78246,6 +78597,15 @@
 "uk": "вищий"
 },
 "höhere": {
+"ar": "أعلى",
+"en": "higher",
+"fa": "بالاتر",
+"lemma": "hoch",
+"sq": "më i lartë",
+"tr": "daha yüksek",
+"uk": "вищий"
+},
+"höherem": {
 "ar": "أعلى",
 "en": "higher",
 "fa": "بالاتر",
@@ -79162,6 +79522,15 @@
 "sq": "vjetor",
 "tr": "yıllık",
 "uk": "щорічний"
+},
+"jährlichen": {
+"ar": "سنوي",
+"en": "annual, yearly",
+"fa": "سالانه",
+"lemma": "jährlich",
+"sq": "vjetor",
+"tr": "yıllık",
+"uk": "річний"
 },
 "jährte": {
 "ar": "حلّت ذكراه",
@@ -86624,6 +86993,15 @@
 "tr": "kârlı olmak",
 "uk": "окупатися"
 },
+"rechnerisch": {
+"ar": "حسابيًا",
+"en": "on paper, mathematically",
+"fa": "از نظر حسابی",
+"lemma": "rechnerisch",
+"sq": "sipas llogarisë",
+"tr": "hesaben, kâğıt üzerinde",
+"uk": "за розрахунками"
+},
 "rechnet": {
 "ar": "حسب",
 "en": "calculate",
@@ -87964,6 +88342,15 @@
 "sq": "mbledh; (einsammeln) mbledh",
 "tr": "toplamak; (einsammeln) toplamak",
 "uk": "збирати; (einsammeln) збирати"
+},
+"sammle": {
+"ar": "يجمع",
+"en": "collect, keep",
+"fa": "جمع کردن",
+"lemma": "sammeln",
+"sq": "mbledh",
+"tr": "toplamak, biriktirmek",
+"uk": "збирати"
 },
 "samstags": {
 "ar": "أيام السبت",
@@ -89360,6 +89747,15 @@
 "tr": "koruyucu",
 "uk": "захисний"
 },
+"schützt": {
+"ar": "يحمي",
+"en": "protect",
+"fa": "محافظت کردن",
+"lemma": "schützen",
+"sq": "mbroj",
+"tr": "korumak",
+"uk": "захищати"
+},
 "schützte": {
 "ar": "حمى",
 "en": "protect",
@@ -90323,6 +90719,15 @@
 "tr": "daha dikkatli",
 "uk": "ретельніше"
 },
+"sorgt": {
+"ar": "يضمن",
+"en": "ensure (sorgen für)",
+"fa": "تضمین کردن",
+"lemma": "sorgen",
+"sq": "siguroj",
+"tr": "sağlamak",
+"uk": "забезпечувати"
+},
 "sorgte": {
 "ar": "تسبب في، وفّر، قلق",
 "en": "cause, provide for; worry",
@@ -90836,9 +91241,27 @@
 "tr": "hissetmek",
 "uk": "відчувати"
 },
+"spürt": {
+"ar": "يشعر بـ",
+"en": "feel, notice",
+"fa": "حس کردن",
+"lemma": "spüren",
+"sq": "ndiej",
+"tr": "hissetmek",
+"uk": "відчувати"
+},
 "spürte": {
 "ar": "شعر",
 "en": "feel, sense",
+"fa": "حس کردن",
+"lemma": "spüren",
+"sq": "ndiej",
+"tr": "hissetmek",
+"uk": "відчувати"
+},
+"spürten": {
+"ar": "شعر بـ",
+"en": "feel, notice",
 "fa": "حس کردن",
 "lemma": "spüren",
 "sq": "ndiej",
@@ -91222,6 +91645,15 @@
 "sq": "rritem, ngjitem",
 "tr": "yükselmek, artmak",
 "uk": "зростати, підніматися"
+},
+"steigende": {
+"ar": "متزايد",
+"en": "rising",
+"fa": "رو به افزایش",
+"lemma": "steigend",
+"sq": "në rritje",
+"tr": "artan",
+"uk": "зростаючий"
 },
 "steigert": {
 "ar": "زاد",
@@ -92626,6 +93058,15 @@
 "sq": "shkel; (antreten) fillon (punën)",
 "tr": "adım atmak; (antreten) başlamak",
 "uk": "ступати; (antreten) приступати"
+},
+"traten": {
+"ar": "خطا؛ (دخل حيز التنفيذ)",
+"en": "step; (in Kraft treten) come into force",
+"fa": "قدم گذاشتن؛ (اجرایی شدن)",
+"lemma": "treten",
+"sq": "shkel; (hyj në fuqi)",
+"tr": "adım atmak; (yürürlüğe girmek)",
+"uk": "ступати; (набувати чинності)"
 },
 "trauen": {
 "ar": "وثق، (sich zutrauen) وثق بقدرته",
@@ -95309,6 +95750,15 @@
 "tr": "tüketmek",
 "uk": "споживати"
 },
+"verbraucht": {
+"ar": "يستهلك",
+"en": "use, consume",
+"fa": "مصرف کردن",
+"lemma": "verbrauchen",
+"sq": "konsumoj",
+"tr": "tüketmek",
+"uk": "споживати"
+},
 "verbrauchte": {
 "ar": "مُستهلَك",
 "en": "consumed, used",
@@ -97172,6 +97622,15 @@
 "tr": "reçeteli",
 "uk": "рецептурний"
 },
+"verschreibungspflichtigen": {
+"ar": "لا يُصرف إلا بوصفة",
+"en": "prescription-only",
+"fa": "نسخه‌ای",
+"lemma": "verschreibungspflichtig",
+"sq": "që jepet me recetë",
+"tr": "reçeteli",
+"uk": "рецептурний"
+},
 "verschrieb": {
 "ar": "وصف (دواءً)",
 "en": "prescribe",
@@ -97864,6 +98323,15 @@
 "sq": "shtrenjtohem",
 "tr": "pahalılaşmak",
 "uk": "дорожчати"
+},
+"verteuerten": {
+"ar": "الذي ارتفع سعره",
+"en": "made more expensive",
+"fa": "گران‌شده",
+"lemma": "verteuern",
+"sq": "i shtrenjtuar",
+"tr": "pahalılaşmış",
+"uk": "подорожчалий"
 },
 "vertraglich": {
 "ar": "تعاقدي، بموجب العقد",
@@ -100009,6 +100477,15 @@
 },
 "wegwerfen": {
 "ar": "رمى، تخلّص من",
+"en": "throw away",
+"fa": "دور انداختن",
+"lemma": "wegwerfen",
+"sq": "hedh",
+"tr": "çöpe atmak",
+"uk": "викидати"
+},
+"wegwürfe": {
+"ar": "رمى",
 "en": "throw away",
 "fa": "دور انداختن",
 "lemma": "wegwerfen",
@@ -104165,6 +104642,15 @@
 "tr": "uygunluk, uyuşma",
 "uk": "відповідність"
 },
+"Überforderung": {
+"ar": "العبء المفرط",
+"en": "excessive burden, overload",
+"fa": "فشار بیش از حد",
+"lemma": "die Überforderung",
+"sq": "mbingarkesë",
+"tr": "aşırı yük",
+"uk": "надмірне навантаження"
+},
 "Übergabe": {
 "ar": "تسليم",
 "en": "handover",
@@ -105505,6 +105991,15 @@
 "sq": "kapërcej",
 "tr": "atlamak",
 "uk": "пропускати"
+},
+"übersteigen": {
+"ar": "يتجاوز",
+"en": "exceed",
+"fa": "فراتر رفتن از",
+"lemma": "übersteigen",
+"sq": "tejkaloj",
+"tr": "aşmak",
+"uk": "перевищувати"
 },
 "übertraf": {
 "ar": "تجاوز، فاق",

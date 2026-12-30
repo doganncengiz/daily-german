@@ -14035,7 +14035,8 @@
     "erk": "Eine Steuer, die man für jede verbrauchte Menge Strom an den Staat zahlt.",
     "bsp": "Die Stromsteuer ist ein Teil des Strompreises auf deiner Rechnung.",
     "dates": [
-      "2026-11-18"
+      "2026-11-18",
+      "2026-12-31"
     ],
     "sq": "taksa mbi energjinë elektrike",
     "tr": "elektrik vergisi",
@@ -14137,7 +14138,8 @@
     "erk": "Etwas gilt nur bis zu einem festen Datum und endet dann automatisch.",
     "bsp": "Mein erster Vertrag war auf ein Jahr befristet.",
     "dates": [
-      "2026-11-19"
+      "2026-11-19",
+      "2026-12-31"
     ],
     "sq": "me afat të caktuar",
     "tr": "süreli, belirli süreli",
@@ -19618,5 +19620,107 @@
     "es": "el incendio forestal",
     "fr": "le feu de forêt",
     "it": "l'incendio boschivo"
+  },
+  {
+    "de": "die Neuerung",
+    "en": "change, innovation, new rule",
+    "erk": "Etwas, das neu eingeführt wird, zum Beispiel ein neues Gesetz oder eine neue Regel.",
+    "bsp": "Zum 1. Januar treten einige Neuerungen in Kraft.",
+    "dates": [
+      "2026-12-31"
+    ],
+    "sq": "risia, ndryshimi",
+    "tr": "yenilik, değişiklik",
+    "uk": "нововведення",
+    "ar": "المستجدّ، التغيير الجديد",
+    "fa": "تغییر تازه، نوآوری",
+    "es": "la novedad",
+    "fr": "la nouveauté",
+    "it": "la novità"
+  },
+  {
+    "de": "die Ersparnis",
+    "en": "saving(s)",
+    "erk": "Das Geld, das man weniger ausgeben muss.",
+    "bsp": "Die Ersparnis liegt bei rund 68 Euro im Jahr.",
+    "dates": [
+      "2026-12-31"
+    ],
+    "sq": "kursimi",
+    "tr": "tasarruf",
+    "uk": "заощадження, економія",
+    "ar": "التوفير",
+    "fa": "صرفه‌جویی",
+    "es": "el ahorro",
+    "fr": "l'économie",
+    "it": "il risparmio"
+  },
+  {
+    "de": "die Zuzahlung",
+    "en": "co-payment",
+    "erk": "Ein Teil der Kosten, den Patienten selbst bezahlen; den Rest zahlt die Krankenkasse.",
+    "bsp": "Die Zuzahlung für Medikamente steigt ab Januar.",
+    "dates": [
+      "2026-12-31"
+    ],
+    "sq": "bashkëpagesa",
+    "tr": "katkı payı",
+    "uk": "доплата",
+    "ar": "المساهمة في الدفع",
+    "fa": "سهم پرداخت بیمار",
+    "es": "el copago",
+    "fr": "la participation forfaitaire",
+    "it": "il ticket"
+  },
+  {
+    "de": "verschreibungspflichtig",
+    "en": "prescription-only",
+    "erk": "Ein Medikament, das man nur mit einem Rezept vom Arzt bekommt.",
+    "bsp": "Antibiotika sind verschreibungspflichtig.",
+    "dates": [
+      "2026-12-31"
+    ],
+    "sq": "me recetë",
+    "tr": "reçeteye tabi",
+    "uk": "рецептурний",
+    "ar": "لا يُصرف إلا بوصفة طبية",
+    "fa": "نسخه‌ای (فقط با نسخه)",
+    "es": "con receta obligatoria",
+    "fr": "soumis à prescription",
+    "it": "soggetto a prescrizione"
+  },
+  {
+    "de": "die Packung",
+    "en": "pack, package",
+    "erk": "Eine Schachtel oder Verpackung, in der etwas verkauft wird.",
+    "bsp": "Für eine Packung zahlt man höchstens 15 Euro.",
+    "dates": [
+      "2026-12-31"
+    ],
+    "sq": "paketimi, kutia",
+    "tr": "paket, kutu",
+    "uk": "упаковка",
+    "ar": "العبوة",
+    "fa": "بسته",
+    "es": "el envase, el paquete",
+    "fr": "la boîte, le paquet",
+    "it": "la confezione"
+  },
+  {
+    "de": "die Belastungsgrenze",
+    "en": "(annual) co-payment cap",
+    "erk": "Eine Grenze: Mehr als diesen Betrag muss man im Jahr nicht selbst bezahlen.",
+    "bsp": "Die Belastungsgrenze liegt bei zwei Prozent des Bruttoeinkommens.",
+    "dates": [
+      "2026-12-31"
+    ],
+    "sq": "kufiri i ngarkesës",
+    "tr": "ödeme üst sınırı",
+    "uk": "межа навантаження",
+    "ar": "الحد الأقصى للتحمّل",
+    "fa": "سقف پرداخت",
+    "es": "el límite de carga",
+    "fr": "le plafond de participation",
+    "it": "il tetto di spesa"
   }
 ]

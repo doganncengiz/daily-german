@@ -1,0 +1,432 @@
+{
+  "id": "neuerungen",
+  "kurz": "Neuerungen 2027",
+  "untertitel": "Strom billiger, Medikamente teurer – was sich im Januar 2027 für Verbraucher änderte",
+  "datum": "2026-12-31",
+  "bereich": "Gesundheit und Alltag",
+  "texte": {
+    "A1": {
+      "titel": "Neu im Januar",
+      "absaetze": [
+        "Es ist Januar 2027. Familie Weber wohnt in Kassel. Im neuen Jahr ist einiges anders. Ein Brief kostet jetzt 1,15 Euro. Der *Strom* ist ein bisschen billiger. Vielleicht kann die Familie etwas Geld *sparen*. Aber das ist nicht sicher.",
+        "Herr Weber ist krank. Der Arzt gibt ihm ein *Rezept*. Herr Weber geht in die *Apotheke*. Das Medikament kostet dort jetzt mehr. Er bezahlt 7,50 Euro. Das sind 2,50 Euro mehr als im Dezember.",
+        "Auch im *Krankenhaus* bezahlt man mehr. Ein Tag kostet jetzt 15 Euro, nicht mehr 10 Euro. Frau Weber sagt: „Wir sammeln alle Quittungen. Es gibt eine Grenze. Mehr muss man im Jahr nicht bezahlen.“"
+      ],
+      "woerter": [
+        {
+          "de": "der Strom",
+          "en": "electricity",
+          "tr": "elektrik",
+          "sq": "energjia elektrike",
+          "uk": "електроенергія, струм",
+          "ar": "الكهرباء",
+          "fa": "برق"
+        },
+        {
+          "de": "sparen",
+          "en": "to save (money)",
+          "tr": "tasarruf etmek",
+          "sq": "kursej",
+          "uk": "заощаджувати",
+          "ar": "يوفّر",
+          "fa": "صرفه‌جویی کردن"
+        },
+        {
+          "de": "das Rezept",
+          "en": "prescription",
+          "tr": "reçete",
+          "sq": "receta",
+          "uk": "рецепт",
+          "ar": "الوصفة الطبية",
+          "fa": "نسخه (پزشک)"
+        },
+        {
+          "de": "die Apotheke",
+          "en": "pharmacy",
+          "tr": "eczane",
+          "sq": "farmacia",
+          "uk": "аптека",
+          "ar": "الصيدلية",
+          "fa": "داروخانه"
+        },
+        {
+          "de": "das Krankenhaus",
+          "en": "hospital",
+          "tr": "hastane",
+          "sq": "spitali",
+          "uk": "лікарня",
+          "ar": "المستشفى",
+          "fa": "بیمارستان"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Was ist im Januar 2027 ein bisschen billiger?",
+          "o": [
+            "Der Strom",
+            "Das Medikament",
+            "Der Brief"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wie viel bezahlt Herr Weber in der Apotheke?",
+          "o": [
+            "5 Euro",
+            "15 Euro",
+            "7,50 Euro"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was sammelt Familie Weber?",
+          "o": [
+            "Rezepte",
+            "Quittungen",
+            "Briefe"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "A2": {
+      "titel": "Aylin liest die Nachrichten",
+      "absaetze": [
+        "Am 2. Januar 2027 las Aylin beim Frühstück die Nachrichten. Dort stand, dass seit dem 1. Januar einige Preise anders waren.",
+        "Zuerst kam eine gute Nachricht: Der Strom wurde billiger. Wenn ein Haushalt im Jahr 3.500 Kilowattstunden *verbrauchte*, konnte er rund 68 Euro sparen. Aylin freute sich, weil ihre Familie ungefähr so viel Strom braucht. Aber im Artikel stand auch, dass andere Kosten im Strompreis stiegen. Vielleicht wird die *Stromrechnung* gar nicht kleiner.",
+        "Dann las sie über die Apotheke. Aylins Mutter braucht jeden Monat Medikamente. Für jede *Packung* muss sie zehn Prozent des Preises selbst bezahlen. *Bisher* waren das mindestens 5 und höchstens 10 Euro. Seit Januar sind es mindestens 7,50 und höchstens 15 Euro.",
+        "Später rief Aylin ihre Mutter an. „Sammle bitte jede *Quittung* aus der Apotheke“, sagte sie. „Es gibt eine Grenze. Wenn du sie erreichst, musst du nach einem Antrag bei der Krankenkasse nichts mehr dazubezahlen.“"
+      ],
+      "woerter": [
+        {
+          "de": "verbrauchen (verbrauchte)",
+          "en": "to use, to consume",
+          "tr": "tüketmek",
+          "sq": "konsumoj, harxhoj",
+          "uk": "споживати",
+          "ar": "يستهلك",
+          "fa": "مصرف کردن"
+        },
+        {
+          "de": "die Stromrechnung",
+          "en": "electricity bill",
+          "tr": "elektrik faturası",
+          "sq": "fatura e energjisë elektrike",
+          "uk": "рахунок за електроенергію",
+          "ar": "فاتورة الكهرباء",
+          "fa": "قبض برق"
+        },
+        {
+          "de": "die Packung",
+          "en": "pack, package",
+          "tr": "kutu, paket",
+          "sq": "paketimi, kutia",
+          "uk": "упаковка",
+          "ar": "العلبة",
+          "fa": "بسته"
+        },
+        {
+          "de": "bisher",
+          "en": "until now, previously",
+          "tr": "şimdiye kadar, önceden",
+          "sq": "deri tani, më parë",
+          "uk": "досі, раніше",
+          "ar": "حتى الآن، سابقًا",
+          "fa": "تاکنون، قبلاً"
+        },
+        {
+          "de": "die Quittung",
+          "en": "receipt",
+          "tr": "fiş, makbuz",
+          "sq": "fatura, dëftesa",
+          "uk": "квитанція, чек",
+          "ar": "الإيصال",
+          "fa": "رسید"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Warum freute sich Aylin zuerst?",
+          "o": [
+            "Weil die Medikamente billiger wurden.",
+            "Weil der Strom billiger wurde.",
+            "Weil ihre Mutter weniger Medikamente braucht."
+          ],
+          "c": 1
+        },
+        {
+          "q": "Wie viel kostet eine Packung seit Januar höchstens?",
+          "o": [
+            "10 Euro",
+            "7,50 Euro",
+            "15 Euro"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was soll Aylins Mutter sammeln?",
+          "o": [
+            "Die Quittungen aus der Apotheke",
+            "Die Stromrechnungen",
+            "Die Rezepte vom Arzt"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B1": {
+      "titel": "Was sich ab Januar 2027 änderte",
+      "absaetze": [
+        "Mit dem Jahr 2027 traten in Deutschland einige *Neuerungen* in Kraft. Der Mindestlohn stieg auf 14,60 Euro pro Stunde, das Deutschlandticket kostete nun 66,80 Euro im Monat, und für einen normalen Brief zahlte man 1,15 Euro. Zwei weitere Änderungen spürten viele Menschen direkt im Geldbeutel: beim Strom und in der Apotheke.",
+        "Die Stromsteuer für private Haushalte sank von 2,05 Cent auf 0,1 Cent pro Kilowattstunde. Eine Familie, die im Jahr 3.500 Kilowattstunden verbraucht, konnte so rund 68 Euro sparen. Ob diese *Ersparnis* wirklich auf der Rechnung ankam, war allerdings unsicher, weil gleichzeitig andere Kosten im Strompreis stiegen.",
+        "Für Patientinnen und Patienten wurde es dagegen teurer. Die *Zuzahlungen* für Medikamente und für Tage im Krankenhaus stiegen um 50 Prozent. Für eine Packung zahlte man nun mindestens 7,50 Euro und höchstens 15 Euro, für einen Tag im Krankenhaus 15 Euro statt 10 Euro. Damit niemand zu viel bezahlt, gibt es aber eine Grenze: Man muss im Jahr höchstens zwei Prozent seines *Bruttoeinkommens* für Zuzahlungen ausgeben. Wer diese Grenze erreicht, kann sich bei der Krankenkasse *befreien* lassen. Deshalb lohnt es sich, alle Quittungen zu sammeln, die man in der Apotheke bekommt."
+      ],
+      "woerter": [
+        {
+          "de": "die Neuerung",
+          "en": "change, new rule",
+          "tr": "yenilik, yeni düzenleme",
+          "sq": "risia, rregulli i ri",
+          "uk": "нововведення",
+          "ar": "التغيير الجديد",
+          "fa": "تغییر جدید، مقررات تازه"
+        },
+        {
+          "de": "die Ersparnis",
+          "en": "saving(s)",
+          "tr": "tasarruf",
+          "sq": "kursimi",
+          "uk": "економія",
+          "ar": "التوفير",
+          "fa": "صرفه‌جویی"
+        },
+        {
+          "de": "die Zuzahlung",
+          "en": "co-payment",
+          "tr": "katkı payı",
+          "sq": "bashkëpagesa",
+          "uk": "доплата (пацієнта)",
+          "ar": "المساهمة في الدفع",
+          "fa": "سهم پرداخت بیمار"
+        },
+        {
+          "de": "das Bruttoeinkommen",
+          "en": "gross income",
+          "tr": "brüt gelir",
+          "sq": "të ardhurat bruto",
+          "uk": "валовий дохід",
+          "ar": "الدخل الإجمالي",
+          "fa": "درآمد ناخالص"
+        },
+        {
+          "de": "sich befreien lassen",
+          "en": "to get an exemption",
+          "tr": "muafiyet almak",
+          "sq": "marr përjashtim",
+          "uk": "отримати звільнення (від оплати)",
+          "ar": "يحصل على إعفاء",
+          "fa": "معافیت گرفتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie viel kostete das Deutschlandticket ab Januar 2027?",
+          "o": [
+            "14,60 Euro im Monat",
+            "66,80 Euro im Monat",
+            "1,15 Euro pro Fahrt"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum war die Ersparnis beim Strom unsicher?",
+          "o": [
+            "Weil die Stromsteuer für Familien stieg.",
+            "Weil nur wenige Familien so viel Strom verbrauchen.",
+            "Weil gleichzeitig andere Kosten im Strompreis stiegen."
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was kann man tun, wenn man die Grenze erreicht?",
+          "o": [
+            "Sich bei der Krankenkasse befreien lassen",
+            "Die Quittungen in der Apotheke abgeben",
+            "Weniger Medikamente kaufen"
+          ],
+          "c": 0
+        }
+      ]
+    },
+    "B2": {
+      "titel": "Entlastung beim Strom, Mehrkosten in der Apotheke",
+      "absaetze": [
+        "Zum 1. Januar 2027 wurde die Stromsteuer für private Haushalte von 2,05 Cent auf 0,1 Cent pro Kilowattstunde gesenkt. Bei einem Jahresverbrauch von 3.500 Kilowattstunden ergibt sich daraus eine Entlastung von rund 68 Euro. Für einen Haushalt mit höherem Verbrauch fällt die Entlastung entsprechend größer aus. Die Senkung ist allerdings *befristet* und gilt zunächst nur bis zum 31. Dezember 2027.",
+        "Ob die Ersparnis tatsächlich bei den Verbrauchern ankommt, hängt vom jeweiligen Anbieter ab. Gleichzeitig steigen nämlich mehrere *Umlagen*, also Zusatzkosten, die im Strompreis enthalten sind. Auch die *Netzentgelte* für Gas werden erhöht. Ein Teil der Entlastung könnte dadurch wieder verloren gehen.",
+        "Deutlich teurer wird es für Patientinnen und Patienten: Die Zuzahlungen für Arzneimittel und Krankenhausaufenthalte steigen um die Hälfte. Bei *verschreibungspflichtigen* Medikamenten bleibt der Eigenanteil zwar bei zehn Prozent des Preises, er beträgt nun aber mindestens 7,50 Euro statt 5 Euro und höchstens 15 Euro statt 10 Euro pro Packung. Für jeden Tag im Krankenhaus oder in einer Reha werden künftig 15 Euro berechnet, bisher waren es 10 Euro.",
+        "Vor einer Überforderung schützt die *Belastungsgrenze*. Sie liegt bei zwei Prozent des jährlichen Bruttoeinkommens, für chronisch Kranke bei einem Prozent. Besonders Menschen, die dauerhaft auf Medikamente angewiesen sind, profitieren von dieser Regelung. Wer sie erreicht, kann sich von der Krankenkasse für den Rest des Jahres befreien lassen. Dafür müssen die Zahlungen nachgewiesen werden, weshalb Quittungen aus der Apotheke sorgfältig gesammelt werden sollten."
+      ],
+      "woerter": [
+        {
+          "de": "befristet",
+          "en": "temporary, time-limited",
+          "tr": "süreli, geçici",
+          "sq": "e përkohshme, me afat",
+          "uk": "тимчасовий, обмежений у часі",
+          "ar": "مؤقت، محدد المدة",
+          "fa": "موقت، مدت‌دار"
+        },
+        {
+          "de": "die Umlage",
+          "en": "levy, surcharge",
+          "tr": "ek ücret, pay",
+          "sq": "tarifa shtesë",
+          "uk": "збір, надбавка",
+          "ar": "الرسم الإضافي",
+          "fa": "عوارض اضافی"
+        },
+        {
+          "de": "das Netzentgelt",
+          "en": "grid fee",
+          "tr": "şebeke ücreti",
+          "sq": "tarifa e rrjetit",
+          "uk": "плата за користування мережею",
+          "ar": "رسوم الشبكة",
+          "fa": "هزینه استفاده از شبکه"
+        },
+        {
+          "de": "verschreibungspflichtig",
+          "en": "prescription-only",
+          "tr": "reçeteli",
+          "sq": "që jepet vetëm me recetë",
+          "uk": "рецептурний",
+          "ar": "لا يُصرف إلا بوصفة طبية",
+          "fa": "نسخه‌ای"
+        },
+        {
+          "de": "die Belastungsgrenze",
+          "en": "(annual) co-payment cap",
+          "tr": "(yıllık) katkı payı üst sınırı",
+          "sq": "kufiri vjetor i bashkëpagesave",
+          "uk": "річний ліміт доплат",
+          "ar": "الحد الأقصى السنوي للمساهمة",
+          "fa": "سقف سالانه سهم پرداخت"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Bis wann gilt die niedrigere Stromsteuer zunächst?",
+          "o": [
+            "Ohne zeitliche Begrenzung",
+            "Bis zum Sommer 2027",
+            "Bis zum 31. Dezember 2027"
+          ],
+          "c": 2
+        },
+        {
+          "q": "Was wird außer den Umlagen ebenfalls erhöht?",
+          "o": [
+            "Die Netzentgelte für Gas",
+            "Die Stromsteuer für Haushalte",
+            "Der Eigenanteil von zehn Prozent"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Wo liegt die Belastungsgrenze für chronisch Kranke?",
+          "o": [
+            "Bei zwei Prozent des Bruttoeinkommens",
+            "Bei einem Prozent des Bruttoeinkommens",
+            "Bei 15 Euro pro Tag"
+          ],
+          "c": 1
+        }
+      ]
+    },
+    "C1": {
+      "titel": "Ein Jahreswechsel mit Licht und Schatten",
+      "absaetze": [
+        "Wer zum Jahreswechsel 2026/27 auf die Neuerungen für Verbraucher blickte, fand eine gemischte Bilanz vor. Neben dem höheren Mindestlohn von 14,60 Euro pro Stunde, dem auf 66,80 Euro verteuerten Deutschlandticket und einem Briefporto von 1,15 Euro waren es vor allem zwei Änderungen, die sich unmittelbar im Geldbeutel bemerkbar machten: eine beim Strom, die andere in der Apotheke.",
+        "Die Stromsteuer für private Haushalte sank von 2,05 auf 0,1 Cent je Kilowattstunde, also nahezu auf null. *Rechnerisch* ergibt das bei 3.500 Kilowattstunden im Jahr eine Ersparnis von rund 68 Euro. Wie viel davon tatsächlich auf der Stromrechnung ankommt, dürfte letztlich vom jeweiligen Anbieter abhängen. Allerdings ist die Senkung zunächst bis Ende 2027 befristet. Zudem könnten steigende Umlagen einen Teil der Entlastung *aufzehren*, zumal auch die Netzentgelte für Gas angehoben werden.",
+        "Der *Wermutstropfen* betrifft Patientinnen und Patienten. Die Zuzahlungen steigen um die Hälfte: Bei verschreibungspflichtigen Arzneimitteln bleibt es zwar bei zehn Prozent des Preises, doch liegt der Mindestbetrag nun bei 7,50 statt 5 Euro, der Höchstbetrag bei 15 statt 10 Euro je Packung. Wer regelmäßig mehrere Präparate benötigt, spürt die Erhöhung damit gleich mehrfach. Für jeden Tag im Krankenhaus oder in der Reha werden künftig 15 Euro *fällig*.",
+        "Unbegrenzt zur Kasse gebeten wird allerdings niemand. Die Belastungsgrenze sorgt dafür, dass die Zuzahlungen eines Jahres zwei Prozent des Bruttoeinkommens nicht übersteigen; bei chronisch Kranken liegt sie bei einem Prozent. Für Menschen, die über Jahre hinweg auf Arzneimittel angewiesen sind, ist diese niedrigere Schwelle von erheblicher Bedeutung. Ist sie erreicht, kann man sich von der Krankenkasse für den Rest des Jahres befreien lassen. Wer seine Apothekenquittungen achtlos wegwürfe, verschenkte also womöglich bares Geld – ein guter Grund, sie das ganze Jahr über *aufzubewahren*."
+      ],
+      "woerter": [
+        {
+          "de": "rechnerisch",
+          "en": "mathematically, on paper",
+          "tr": "hesaben, kâğıt üzerinde",
+          "sq": "sipas llogarisë, në letër",
+          "uk": "за розрахунками",
+          "ar": "حسابيًا",
+          "fa": "از نظر حسابی، روی کاغذ"
+        },
+        {
+          "de": "aufzehren",
+          "en": "to eat up, to use up",
+          "tr": "eritmek, yiyip bitirmek",
+          "sq": "gllabëroj, shteroj",
+          "uk": "з'їдати, поглинати",
+          "ar": "يلتهم، يستنفد",
+          "fa": "بلعیدن، از بین بردن"
+        },
+        {
+          "de": "der Wermutstropfen",
+          "en": "drawback, fly in the ointment",
+          "tr": "işin acı tarafı",
+          "sq": "pika e hidhur",
+          "uk": "ложка дьогтю",
+          "ar": "المنغِّص",
+          "fa": "نقطه تلخ ماجرا"
+        },
+        {
+          "de": "fällig",
+          "en": "due, payable",
+          "tr": "ödenmesi gereken",
+          "sq": "që duhet paguar",
+          "uk": "належний до сплати",
+          "ar": "مستحق الدفع",
+          "fa": "قابل پرداخت"
+        },
+        {
+          "de": "aufbewahren",
+          "en": "to keep, to store",
+          "tr": "saklamak",
+          "sq": "ruaj",
+          "uk": "зберігати",
+          "ar": "يحتفظ بـ",
+          "fa": "نگه داشتن"
+        }
+      ],
+      "fragen": [
+        {
+          "q": "Wie hoch ist die Stromsteuer für private Haushalte seit Januar 2027?",
+          "o": [
+            "0,1 Cent je Kilowattstunde",
+            "2,05 Cent je Kilowattstunde",
+            "68 Cent je Kilowattstunde"
+          ],
+          "c": 0
+        },
+        {
+          "q": "Was könnte die Entlastung beim Strom teilweise aufzehren?",
+          "o": [
+            "Der höhere Mindestlohn",
+            "Steigende Umlagen",
+            "Die höheren Zuzahlungen"
+          ],
+          "c": 1
+        },
+        {
+          "q": "Warum lohnt es sich, Apothekenquittungen aufzubewahren?",
+          "o": [
+            "Weil man sie für das Rezept braucht.",
+            "Weil die Apotheke sonst den vollen Preis verlangt.",
+            "Weil man mit ihnen nachweisen kann, dass die Belastungsgrenze erreicht ist."
+          ],
+          "c": 2
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Deutsch-Lektion — 31. Dezember 2026</title>
+<style>
+  :root{
+    --page-bg:#ffffff;
+    --card-bg:#f6f2e9;
+    --badge-date-bg:#f3e6c8;
+    --badge-date-text:#7a6535;
+    --badge-level-bg:#e6f0e1;
+    --badge-level-text:#3f6b3f;
+    --label-grey:#9a9488;
+    --heading:#1c1c1c;
+    --body-text:#2c2c2a;
+    --border-soft:#eae5d6;
+    --tab-inactive-text:#8c8778;
+    --tab-active-bg:#2c2c2a;
+    --tab-active-text:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html{font-size:14px;}
+  body{
+    font-family:"Segoe UI",Helvetica,Arial,sans-serif;
+    background:var(--page-bg);
+    color:var(--body-text);
+    margin:0;
+    padding:32px 24px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;}
+  .badge{display:inline-block;padding:8px 16px;border-radius:999px;font-size:0.85rem;font-weight:600;}
+  .badge-date{background:var(--badge-date-bg);color:var(--badge-date-text);}
+  .badge-level{background:var(--badge-level-bg);color:var(--badge-level-text);}
+
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;}
+  nav button{
+    border:1px solid var(--border-soft);
+    background:#ffffff;
+    color:var(--tab-inactive-text);
+    border-radius:999px;
+    padding:9px 16px;
+    font-size:0.85rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{border-color:#d8d2bf;}
+  nav button.active{
+    background:var(--tab-active-bg);
+    color:var(--tab-active-text);
+    border-color:var(--tab-active-bg);
+  }
+
+  section.panel{display:none;}
+  section.panel.active{display:block;}
+
+  .label{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:0.78rem;
+    color:var(--label-grey);
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  h2.heading{font-size:1.5rem;font-weight:700;color:var(--heading);margin:0 0 20px 0;}
+
+  .card{position:relative;background:var(--card-bg);border-radius:20px;padding:32px 34px;}
+  .card p{font-size:1.02rem;line-height:1.75;margin:0 0 20px 0;}
+  .card p:last-child{margin-bottom:0;}
+
+  .next-btn{
+    position:absolute;right:24px;bottom:-20px;width:44px;height:44px;
+    border-radius:50%;background:#ffffff;border:1px solid var(--border-soft);
+    display:flex;align-items:center;justify-content:center;
+    cursor:pointer;color:#8c8778;font-size:1.1rem;
+  }
+  .next-btn:hover{color:var(--heading);}
+
+  table{width:100%;border-collapse:collapse;font-size:0.94rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e9e3d2;vertical-align:top;}
+  th{color:var(--label-grey);font-size:0.72rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;}
+  td:first-child{font-weight:600;color:var(--heading);}
+  tr:last-child td{border-bottom:none;}
+  .rep{font-style:italic;color:#a39d8c;font-weight:400;font-size:0.85em;}
+
+  ul.expr{list-style:none;padding:0;margin:0;}
+  ul.expr li{padding:14px 0;border-bottom:1px solid #e9e3d2;}
+  ul.expr li:last-child{border-bottom:none;padding-bottom:0;}
+  ul.expr li b{color:var(--heading);}
+  ul.expr li i{color:#6b6558;}
+
+  .grammar-block{margin-bottom:20px;}
+  .grammar-block:last-child{margin-bottom:0;}
+  .grammar-block b{color:var(--heading);}
+
+  .uebung-block{margin-bottom:24px;}
+  .uebung-block:last-child{margin-bottom:0;}
+  .uebung-block h3{
+    font-size:0.78rem;text-transform:uppercase;letter-spacing:.1em;
+    color:var(--label-grey);font-weight:700;margin:0 0 12px 0;
+  }
+  ol{padding-left:20px;margin:0;}
+  ol li{margin-bottom:8px;}
+  ol li:last-child{margin-bottom:0;}
+
+  .source{margin-top:34px;font-size:0.8rem;color:#a39d8c;font-style:italic;}
+
+  @media (max-width:760px){
+    body{padding:24px 16px 64px;}
+    .card{padding:24px 18px;}
+    #vokabular table,#vokabular tbody,#vokabular tr,#vokabular td{display:block;width:100%;}
+    #vokabular tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+    #vokabular tr:has(td){padding:14px 0;border-bottom:1px solid var(--border-soft);}
+    #vokabular td{padding:6px 0;border:0;overflow-wrap:anywhere;}
+    #vokabular td::before{display:block;font-size:.72rem;font-weight:700;color:var(--label-grey);margin-bottom:4px;}
+    #vokabular td:nth-child(1)::before{content:"Deutsch";}
+    #vokabular td:nth-child(2)::before{content:"Bedeutung";}
+    #vokabular td:nth-child(3)::before{content:"Einfache Erklärung";}
+    #vokabular td:nth-child(4)::before{content:"Beispielsatz";}
+    #vokabular th.group{display:block;width:100%;padding:16px 0 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-row">
+    <span class="badge badge-date">Donnerstag, 31. Dezember 2026</span>
+    <span class="badge badge-level">B1/B2 Niveau</span>
+  </div>
+  <nav>
+    <button data-tab="lese" class="active">Lesetext</button>
+    <button data-tab="vokabular">Vokabular</button>
+    <button data-tab="ausdruecke">Ausdrücke</button>
+    <button data-tab="grammatik">Grammatik</button>
+    <button data-tab="uebung">Übung</button>
+  </nav>
+  <section id="lese" class="panel active">
+    <div class="label">Lesetext · Vorbereitet am 30. Dezember</div>
+    <h2 class="heading">Strom billiger, Medikamente teurer: Was sich ab morgen für Verbraucher ändert</h2>
+    <div class="card">
+      <p>Heute ist Silvester – und morgen beginnt nicht nur ein neues Jahr. Zum 1. Januar 2027 treten auch einige <b>Neuerungen</b> in Kraft. Über den höheren Mindestlohn, das teurere Deutschlandticket und das neue Briefporto haben wir schon berichtet. Zwei weitere Änderungen spüren viele Menschen direkt im Geldbeutel: beim Strom und in der Apotheke.</p><p>Die gute Nachricht zuerst: Die <b>Stromsteuer</b> für private Haushalte sinkt von 2,05 Cent auf 0,1 Cent pro Kilowattstunde. Ein Haushalt, der im Jahr 3.500 Kilowattstunden verbraucht, spart so rechnerisch rund 68 Euro. Die Senkung ist allerdings <b>befristet</b>: Sie gilt zunächst nur bis zum 31. Dezember 2027. Ob die <b>Ersparnis</b> am Ende wirklich auf der Stromrechnung ankommt, ist nicht sicher. Denn gleichzeitig steigen mehrere Umlagen, also Zusatzkosten im Strompreis. Auch die Netzentgelte für Gas werden erhöht.</p><p>Weniger erfreulich ist die Nachricht für Patientinnen und Patienten: Die <b>Zuzahlungen</b> für Medikamente und für Aufenthalte im Krankenhaus steigen um 50 Prozent. Bei <b>verschreibungspflichtigen</b> Medikamenten zahlt man weiterhin zehn Prozent des Preises selbst – aber mindestens 7,50 Euro statt bisher 5 Euro und höchstens 15 Euro statt 10 Euro pro <b>Packung</b>. Für einen Tag im Krankenhaus oder in einer Reha werden künftig 15 Euro fällig, bisher waren es 10 Euro.</p><p>Damit niemand zu viel bezahlt, gibt es eine <b>Belastungsgrenze</b>: Für Zuzahlungen muss man höchstens zwei Prozent seines Bruttoeinkommens im Jahr ausgeben, chronisch Kranke nur ein Prozent. Wer diese Grenze erreicht, kann sich bei seiner Krankenkasse für den Rest des Jahres befreien lassen. Es lohnt sich also, die Quittungen aus der Apotheke zu sammeln.</p>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="vokabular" class="panel">
+    <div class="label">Vokabular</div>
+    <h2 class="heading">Schlüsselvokabular</h2>
+    <div class="card">
+      <table>
+        <tr><th>Deutsch</th><th>Englisch</th><th>Einfache Erklärung</th><th>Beispielsatz</th></tr>
+        <tr><td>die Stromsteuer <span class="rep">(Wiederholung)</span></td><td>electricity tax</td><td>Eine Steuer, die man für jede verbrauchte Menge Strom an den Staat zahlt.</td><td>Die Stromsteuer ist ein Teil des Strompreises auf deiner Rechnung.</td></tr><tr><td>befristet <span class="rep">(Wiederholung)</span></td><td>fixed-term, temporary</td><td>Etwas gilt nur bis zu einem festen Datum und endet dann automatisch.</td><td>Mein erster Vertrag war auf ein Jahr befristet.</td></tr><tr><td>die Neuerung</td><td>change, innovation, new rule</td><td>Etwas, das neu eingeführt wird, zum Beispiel ein neues Gesetz oder eine neue Regel.</td><td>Zum 1. Januar treten einige Neuerungen in Kraft.</td></tr><tr><td>die Ersparnis</td><td>saving(s)</td><td>Das Geld, das man weniger ausgeben muss.</td><td>Die Ersparnis liegt bei rund 68 Euro im Jahr.</td></tr><tr><td>die Zuzahlung</td><td>co-payment</td><td>Ein Teil der Kosten, den Patienten selbst bezahlen; den Rest zahlt die Krankenkasse.</td><td>Die Zuzahlung für Medikamente steigt ab Januar.</td></tr><tr><td>verschreibungspflichtig</td><td>prescription-only</td><td>Ein Medikament, das man nur mit einem Rezept vom Arzt bekommt.</td><td>Antibiotika sind verschreibungspflichtig.</td></tr><tr><td>die Packung</td><td>pack, package</td><td>Eine Schachtel oder Verpackung, in der etwas verkauft wird.</td><td>Für eine Packung zahlt man höchstens 15 Euro.</td></tr><tr><td>die Belastungsgrenze</td><td>(annual) co-payment cap</td><td>Eine Grenze: Mehr als diesen Betrag muss man im Jahr nicht selbst bezahlen.</td><td>Die Belastungsgrenze liegt bei zwei Prozent des Bruttoeinkommens.</td></tr>
+      </table>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="ausdruecke" class="panel">
+    <div class="label">Ausdrücke</div>
+    <h2 class="heading">Nützliche Ausdrücke</h2>
+    <div class="card">
+      <ul class="expr"><li><b>„etwas im Geldbeutel spüren“</b> — Eine Änderung merkt man direkt beim eigenen Geld.<br><i>Die höheren Zuzahlungen spüren viele im Geldbeutel.</i></li><li><b>„Die gute Nachricht zuerst:“</b> — Man erzählt zuerst das Positive, dann das Negative.<br><i>Die gute Nachricht zuerst: Der Strom wird billiger.</i></li><li><b>„rechnerisch“</b> — Wenn man es ausrechnet; in der Praxis kann es anders sein.<br><i>Rechnerisch spart ein Haushalt rund 68 Euro.</i></li><li><b>„fällig werden“</b> — Man muss etwas zu einem bestimmten Zeitpunkt bezahlen.<br><i>Für einen Tag im Krankenhaus werden 15 Euro fällig.</i></li><li><b>„Es lohnt sich, … zu …“</b> — Etwas zu tun bringt einen Vorteil.<br><i>Es lohnt sich, die Quittungen zu sammeln.</i></li></ul>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="grammatik" class="panel">
+    <div class="label">Grammatik</div>
+    <h2 class="heading">Grammatikbewusstsein</h2>
+    <div class="card">
+      <div class="grammar-block"><p><b>„von 2,05 auf 0,1 Cent“, „um 50 Prozent“ – Veränderungen beschreiben</b> Mit <i>steigen</i> und <i>sinken</i> nennt man mit <i>von</i> den alten Wert und mit <i>auf</i> den neuen Wert: „Die Stromsteuer sinkt <i>von</i> 2,05 Cent <i>auf</i> 0,1 Cent.“ Mit <i>um</i> nennt man den Unterschied: „Die Zuzahlungen steigen <i>um</i> 50 Prozent.“ – „Der Höchstbetrag steigt <i>um</i> 5 Euro <i>auf</i> 15 Euro.“ Auch nützlich: „15 Euro <i>statt bisher</i> 10 Euro“. Typischer Fehler: „Der Preis steigt zu 15 Euro.“ Richtig: „Der Preis steigt <i>auf</i> 15 Euro.“</p></div><div class="grammar-block"><p><b>„Wer diese Grenze erreicht, kann sich befreien lassen.“ – Sätze mit „wer“</b> Ein Satz mit <i>wer</i> meint jede Person, für die etwas gilt. Das Verb steht im <i>wer</i>-Satz am Ende, danach folgt direkt das Verb des Hauptsatzes: „<i>Wer</i> viele Medikamente <i>braucht</i>, <i>sollte</i> Quittungen sammeln.“ Wenn der Hauptsatz einen anderen Kasus braucht, steht oft ein Demonstrativpronomen am Anfang: „<i>Wer</i> chronisch krank ist, <i>dem</i> hilft eine niedrigere Grenze.“ Typischer Fehler: „Wer die Grenze erreicht, er kann …“ – im Nominativ braucht man kein zusätzliches Pronomen.</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+  <section id="uebung" class="panel">
+    <div class="label">Übung</div>
+    <h2 class="heading">Mini-Übung</h2>
+    <div class="card">
+      <div class="uebung-block"><h3>Verständnisfragen</h3><ol><li>Wie ändert sich die Stromsteuer für private Haushalte?</li><li>Warum ist nicht sicher, dass die Stromrechnung wirklich sinkt?</li><li>Wie viel zahlt man ab 2027 höchstens für eine Packung eines verschreibungspflichtigen Medikaments?</li></ol></div>
+      <div class="uebung-block"><h3>Schreibübungen</h3><ol><li>Beschreibe drei Preisänderungen ab 2027 mit „steigen/sinken von … auf …“ oder „um …“ (z. B. Deutschlandticket, Briefporto, Mindestlohn).</li><li>Schreibe zwei Sätze mit „Wer …, …“ über Tipps für das neue Jahr (z. B. „Wer Geld sparen will, …“).</li><li>Welche Neuerung spürst du im Geldbeutel? Schreibe 3–4 Sätze mit „im Geldbeutel spüren“ und „Es lohnt sich, … zu …“.</li></ol></div>
+      <div class="uebung-block"><h3>Sprechanlass</h3><p>Erzähle in fünf Sätzen: Welche Neuerung ab Januar 2027 ist für dich am wichtigsten – Strom, Medikamente, Deutschlandticket oder Mindestlohn? Wie bezahlt man Medikamente in deinem Heimatland? Was wünschst du dir für das neue Jahr? Benutze „die Neuerung“, „im Geldbeutel spüren“ und einen Satz mit „Wer …“.</p></div>
+      <div class="next-btn" onclick="goNext()">↓</div>
+    </div>
+  </section>
+
+  <p class="source">Quellen (Stand: 30. Dezember 2026): <a href="https://web.de/magazine/ratgeber/finanzen-verbraucher/mindestlohn-stromsteuer-hoeherekosten-januar-2027-43042990">web.de: Was sich für Verbraucher im Januar ändert, 29.12.2026</a>; <a href="https://www.radiobrocken.de/service/Neue-Gesetze-2027-Das-%C3%A4ndert-sich-ab-Januar-f%C3%BCr-Verbraucher-id1777320.html">Radio Brocken: Neue Gesetze 2027 – Das ändert sich ab Januar für Verbraucher, 17.12.2026</a>; <a href="https://www.verbraucherzentrale.nrw/aenderungen2027">Verbraucherzentrale NRW: Das ändert sich im Jahr 2027, Stand 23.12.2026</a>. Für B1/B2 vereinfacht. Die Ersparnis von 68 Euro ist eine Beispielrechnung für 3.500 Kilowattstunden im Jahr; wie stark der Strompreis tatsächlich sinkt, hängt vom Anbieter ab.</p>
+</div>
+
+
+
+<script>
+  const tabOrder = ['lese','vokabular','ausdruecke','grammatik','uebung'];
+  const buttons = document.querySelectorAll('nav button');
+  const panels = document.querySelectorAll('section.panel');
+
+  function activate(tabId){
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => activate(btn.dataset.tab)));
+
+  function goNext(){
+    const current = document.querySelector('section.panel.active').id;
+    const idx = tabOrder.indexOf(current);
+    const next = tabOrder[(idx + 1) % tabOrder.length];
+    activate(next);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+</script>
+</body>
+</html>

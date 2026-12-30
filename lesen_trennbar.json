@@ -17524,5 +17524,65 @@
     "fa": "بیان کردن، گفتن"
    }
   ]
+ },
+ "neuerungen": {
+  "A2": [
+   {
+    "p": 3,
+    "s": 0,
+    "verb": "rief",
+    "particle": "an",
+    "lemma": "anrufen",
+    "en": "call, phone",
+    "tr": "telefon etmek",
+    "sq": "telefonoj",
+    "uk": "телефонувати",
+    "ar": "اتّصل",
+    "fa": "تلفن زدن"
+   }
+  ],
+  "B2": [
+   {
+    "p": 0,
+    "s": 3,
+    "verb": "fällt",
+    "particle": "aus",
+    "lemma": "ausfallen",
+    "en": "turn out",
+    "tr": "sonuçlanmak",
+    "sq": "rezultoj",
+    "uk": "виявлятися",
+    "ar": "تكون النتيجة",
+    "fa": "از آب درآمدن"
+   },
+   {
+    "p": 1,
+    "s": 0,
+    "verb": "hängt",
+    "particle": "ab",
+    "lemma": "abhängen",
+    "en": "depend on",
+    "tr": "bağlı olmak",
+    "sq": "varem",
+    "uk": "залежати",
+    "ar": "يتوقّف على",
+    "fa": "بستگی داشتن"
+   }
+  ],
+  "C1": [
+   {
+    "p": 0,
+    "s": 0,
+    "verb": "fand",
+    "particle": "vor",
+    "lemma": "vorfinden",
+    "en": "find, come across",
+    "tr": "karşılaşmak, bulmak",
+    "sq": "gjej, has",
+    "uk": "застати, виявити",
+    "ar": "وجد أمامه",
+    "fa": "روبه‌رو شدن با، یافتن"
+   }
+  ]
  }
 }

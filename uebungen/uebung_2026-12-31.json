@@ -1,0 +1,49 @@
+{
+  "mc": [
+    {
+      "q": "Wie ändert sich die Stromsteuer für private Haushalte?",
+      "o": [
+        "Sie steigt von 10 auf 15 Cent pro Kilowattstunde.",
+        "Sie fällt ab 2027 ganz weg.",
+        "Sie sinkt von 2,05 auf 0,1 Cent pro Kilowattstunde."
+      ],
+      "c": 2,
+      "why": "Die Stromsteuer sinkt <b>von 2,05 Cent auf 0,1 Cent</b> pro Kilowattstunde. Ganz weg fällt sie nicht, und 10 bzw. 15 Euro sind die Zuzahlungen für einen Tag im Krankenhaus."
+    },
+    {
+      "q": "Warum ist nicht sicher, dass die Stromrechnung wirklich sinkt?",
+      "o": [
+        "Weil die Senkung erst 2028 beginnt.",
+        "Weil gleichzeitig mehrere Umlagen im Strompreis steigen.",
+        "Weil nur Firmen weniger Stromsteuer zahlen."
+      ],
+      "c": 1,
+      "why": "Gleichzeitig <b>steigen mehrere Umlagen</b>, also Zusatzkosten im Strompreis. Die Senkung beginnt am 1. Januar 2027 und gilt für private Haushalte."
+    },
+    {
+      "q": "Wie viel zahlt man ab 2027 höchstens für eine Packung eines verschreibungspflichtigen Medikaments?",
+      "o": [
+        "15 Euro.",
+        "7,50 Euro.",
+        "10 Euro."
+      ],
+      "c": 0,
+      "why": "Der Höchstbetrag steigt auf <b>15 Euro</b> pro Packung. 7,50 Euro ist der neue Mindestbetrag, und 10 Euro war der alte Höchstbetrag."
+    }
+  ],
+  "schreib": [
+    "Die Stromsteuer sinkt <b>von</b> 2,05 Cent <b>auf</b> 0,1 Cent. Die Zuzahlungen steigen <b>um</b> 50 Prozent. <span class=\"hint\">von = alter Wert, auf = neuer Wert, um = Unterschied.</span>",
+    "<b>Wer</b> viele Medikamente <b>braucht</b>, <b>sollte</b> die Quittungen sammeln. <span class=\"hint\">Im wer-Satz steht das Verb am Ende; danach folgt direkt das Verb des Hauptsatzes.</span>",
+    "<b>Die gute Nachricht zuerst:</b> Der Strom wird billiger. Die höheren Zuzahlungen <b>spüren</b> viele aber <b>im Geldbeutel</b>. <b>Es lohnt sich</b>, Quittungen <b>zu</b> sammeln. <span class=\"hint\">„Es lohnt sich“ + zu + Infinitiv am Ende.</span>"
+  ],
+  "sprech": {
+    "phrases": [
+      "Für mich ist die wichtigste Neuerung …",
+      "Ich spüre das im Geldbeutel, weil …",
+      "In meinem Heimatland zahlt man für Medikamente …",
+      "Wer …, der …",
+      "Für 2027 wünsche ich mir …"
+    ],
+    "modell": "„Für mich ist die wichtigste <b>Neuerung</b> der höhere Preis für das Deutschlandticket, weil ich jeden Tag mit der Bahn fahre. Die niedrigere <b>Stromsteuer</b> ist gut, aber ich glaube, ich <b>spüre</b> das kaum <b>im Geldbeutel</b>. In meinem Heimatland bezahlt man Medikamente oft komplett selbst. <b>Wer</b> in Deutschland krank ist, zahlt nur eine <b>Zuzahlung</b>. Für 2027 wünsche ich mir vor allem Gesundheit – dann brauche ich auch keine Apotheke.“"
+  }
+}
